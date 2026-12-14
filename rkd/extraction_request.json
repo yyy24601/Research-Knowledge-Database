@@ -1,6 +1,16 @@
 {
   "requested": "2026-12-14",
-  "campaign": "first-private-abstract-knowledge-extraction",
-  "limit": 20,
-  "purpose": "Import latest CLRD/RRL/Mechanism metadata and extract first unreviewed structured abstract summaries; preserve provenance and seed cards"
+  "campaign": "SPA-priority-autonomous-RKD",
+  "limit": 80,
+  "minutes": 40,
+  "priority": [
+    "Class-IL ∩ Few-shot ∩ Prototype",
+    "Continual Learning ∩ Few-shot ∩ Prototype",
+    "Class-IL ∩ Few-shot or Prototype",
+    "other intersections",
+    "individual core domains",
+    "remaining libraries"
+  ],
+  "rank_policy": "Within each topic tier: ICORE A* / A or CCF A, then B, then C/unranked; retain all venues",
+  "purpose": "Incremental abstract-level candidates, no paid model API; daily schedule enabled"
 }
