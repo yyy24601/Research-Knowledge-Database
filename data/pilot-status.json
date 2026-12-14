@@ -4,7 +4,7 @@
     "P0": 25,
     "P1": 8,
     "P2": 115,
-    "P3": 440,
+    "P3": 438,
     "P4": 10482,
     "P5": 38506
   },
@@ -18,15 +18,7 @@
   },
   "source_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
   "counts": {
-    "crossref_requests": 6,
-    "openalex_requests": 6,
-    "openalex_abstracts": 5,
-    "crossref_title_conflict": 1,
-    "openalex_title_conflict": 1,
-    "returned": 5,
-    "abstract_matched": 5,
-    "papers_extracted": 5,
-    "fields_extracted": 32
+    "returned": 0
   },
   "provider_state": {
     "arxiv": {
@@ -50,5 +42,5 @@
       "last_result": "ok"
     }
   },
-  "elapsed_seconds": 84.1
+  "elapsed_seconds": 0.0
 }
