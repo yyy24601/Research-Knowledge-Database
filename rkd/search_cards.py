@@ -1,5 +1,5 @@
 """Search saved knowledge cards and generate a compact browsable index."""
-import argparse,json,re
+import argparse,json,re,datetime as dt
 from collections import Counter
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
@@ -18,10 +18,10 @@ def focus_labels(r):
     proto=bool(m&{"prototype-learning","prototype"}) or bool(re.search(r"\b(?:prototyp\w*|centroid\w*)\b",t))
     return {"continual":cl,"class_il":cil,"few_shot":few,"prototype":proto}
 def progress(rows):
-    # Distinct arXiv IDs only; topic labels and completeness are not relevance or truth verification.
+    # Strong identifier groups; residual cross-identifier duplicates are possible.
     byid={}
     for r in rows:
-        aid=r.get("arxiv_id")
+        aid=r.get("arxiv_id") or ("doi:"+r["doi"] if r.get("doi") else None)
         if not aid:continue
         old=byid.get(aid)
         if old is None or len(r.get("fields",{}))>len(old.get("fields",{})):byid[aid]=r
@@ -41,7 +41,7 @@ def progress(rows):
         if ("research_problem" in fields or "research_question" in fields) and "research_gap" in fields and fields&{"key_insight","methodology","core_mechanism","contributions","novelty"} and len(fields)>=4:screening+=1
         if r.get("status") in {"abstract_reviewed","full_text_reviewed"}:reviewed+=1
         if r.get("scope")=="full_text":full_text+=1
-    report={"distinct_cards":len(byid),"focus_topic_candidates":focus,"focus_intersection_candidates":intersection,"focus_minimum_screening_fields":screening,"focus_review_status":dict(statuses),"focus_marked_reviewed":reviewed,"focus_full_text_cards":full_text,"focus_topic_counts":dict(groups),"all_field_counts":dict(field_counts),"focus_field_counts":dict(focus_fields),"milestones":[100,1000],"note":"Topic labels are retrieval hints. Minimum field completeness is not accuracy verification. Milestones track focus-topic candidates separately from completeness and reviewed records."}
+    report={"updated_utc":dt.datetime.now(dt.timezone.utc).isoformat(),"distinct_cards":len(byid),"source_provider_counts":dict(Counter(r.get("source_provider","legacy_or_seed") for r in byid.values())),"focus_topic_candidates":focus,"focus_intersection_candidates":intersection,"focus_minimum_screening_fields":screening,"focus_review_status":dict(statuses),"focus_marked_reviewed":reviewed,"focus_full_text_cards":full_text,"focus_topic_counts":dict(groups),"all_field_counts":dict(field_counts),"focus_field_counts":dict(focus_fields),"milestones":[100,1000],"note":"Distinct identifier groups may contain residual cross-ID duplicates. Topic labels are retrieval hints. Minimum field completeness is not accuracy verification. Milestones track focus-topic candidates separately from completeness and reviewed records."}
     target=ROOT/"data"/"progress.json"
     target.parent.mkdir(parents=True,exist_ok=True)
     target.write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf8")
