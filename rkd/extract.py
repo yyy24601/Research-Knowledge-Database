@@ -9,10 +9,12 @@ from urllib.request import Request, urlopen
 from urllib.error import HTTPError
 import xml.etree.ElementTree as ET
 import rkd
+from sources import Sources
 ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/"data"/"automatic"
 STATE=ROOT/"data"/"pilot-status.json"
 ATTEMPTS=ROOT/"data"/"extraction-attempts.json"
+PROVIDERS=ROOT/"data"/"provider-state.json"
 MODEL="google/flan-t5-base"
 NS={"a":"http://www.w3.org/2005/Atom"}
 
@@ -51,14 +53,17 @@ def main():
     a=p.parse_args();db=rkd.connect(a.db)
     deadline=time.monotonic()+a.minutes*60
     attempts=json.loads(ATTEMPTS.read_text()) if ATTEMPTS.exists() else {}
-    existing={x["arxiv_id"]:x for x in read_records() if x.get("arxiv_id") and x.get("fields")}
+    def identity(x):return x.get("arxiv_id") or ("doi:"+x["doi"] if x.get("doi") else None)
+    existing={identity(x):x for x in read_records() if identity(x) and x.get("fields")}
     def sufficiently_complete(x):
         keys=set(x.get("fields",{}))
         return len(keys)>=4 and bool(keys&{"research_problem","research_question"}) and "research_gap" in keys and bool(keys&{"key_insight","methodology","core_mechanism","contributions","novelty"})
     # Incomplete machine cards remain eligible for one revised extraction after a cooldown.
     done={aid for aid,x in existing.items() if x.get("status")!="machine_candidate_unreviewed" or sufficiently_complete(x) or attempts.get(aid,{}).get("quality_retries",0)>=1}
     rows=[json.loads(x[0]) for x in db.execute("SELECT metadata FROM papers WHERE active=1")]
-    rows=[r for r in rows if r["arxiv_id"] and not r["identity_conflict"] and r["arxiv_id"] not in done]
+    linked_dois={r["doi"] for r in rows if r.get("arxiv_id") and r.get("doi")}
+    linked_dois.update(x["doi"] for x in existing.values() if x.get("doi") and x.get("arxiv_id"))
+    rows=[r for r in rows if identity(r) and not r["identity_conflict"] and identity(r) not in done and (r.get("arxiv_id") or r["doi"] not in linked_dois)]
     # Topic labels are retrieval hints, not reviewed relevance. Overlap precedes venue tier.
     rank={"A*":0,"A":1,"B":2,"C":3}
     def priority(r):
@@ -71,42 +76,38 @@ def main():
         return (tier,min(rank.get(str(r["ccf"]).upper(),4),rank.get(str(r["icore"]).upper(),4)),not cil,-(r["year"] or 0),r["id"])
     # Count pending distinct arXiv IDs by priority, not topic memberships.
     all_pending={}
-    for r in sorted(rows,key=priority):all_pending.setdefault(r["arxiv_id"],r)
+    for r in sorted(rows,key=priority):all_pending.setdefault(identity(r),r)
     queue_counts=Counter("P"+str(priority(r)[0]) for r in all_pending.values())
     ranked_counts=Counter("P"+str(priority(r)[0]) for r in all_pending.values() if priority(r)[1]<=2)
     now=time.time()
-    rows=[r for r in rows if now-attempts.get(r["arxiv_id"],{}).get("time",0)>7*86400]
-    rows.sort(key=lambda r:(priority(r)[:2],r["arxiv_id"] in existing,priority(r)[2:]))
+    def eligible_now(r):
+        previous=attempts.get(identity(r),{})
+        return now>=previous.get("retry_at",previous.get("time",0)+7*86400)
+    rows=[r for r in rows if eligible_now(r)]
+    rows.sort(key=lambda r:(priority(r)[:2],identity(r) in existing,priority(r)[2:]))
     chosen={}
     for r in rows:
-        chosen.setdefault(r["arxiv_id"],r)
+        chosen.setdefault(identity(r),r)
         if len(chosen)>=max(1,min(a.limit,80)):break
     started=time.monotonic()
-    status={"requested":len(chosen),"pending_arxiv_by_priority":dict(queue_counts),"pending_high_rank_by_priority":dict(ranked_counts),"source_revision":subprocess.check_output(["git","-C",str(rkd.ROOT),"rev-parse","HEAD"],text=True).strip(),"counts":{}}
+    status={"requested":len(chosen),"pending_identifier_by_priority":dict(queue_counts),"pending_high_rank_by_priority":dict(ranked_counts),"source_revision":subprocess.check_output(["git","-C",str(rkd.ROOT),"rev-parse","HEAD"],text=True).strip(),"counts":{}}
     counts=Counter();OUT.mkdir(parents=True,exist_ok=True)
+    sources=Sources(PROVIDERS,counts,deadline)
     try:
         if not chosen:return
         entries=[]
         selected=list(chosen)
         for start in range(0,len(selected),20):
-            if time.monotonic()+180>=deadline:break
-            ids=selected[start:start+20]
-            try:
-                batch=evidence_source(ids)
-            except HTTPError as e:
-                counts["provider_http_"+str(e.code)]+=1
-                status["provider_error"]="arXiv HTTP "+str(e.code)+"; preserve earlier results and back off"
-                if e.code==429:
-                    try:status["retry_after_seconds"]=max(300,int(e.headers.get("Retry-After","300")))
-                    except (ValueError,TypeError):status["retry_after_seconds"]=300
+            if time.monotonic()+240>=deadline:break
+            subset={k:chosen[k] for k in selected[start:start+20]}
+            found=sources.collect(subset)
+            entries.extend(found.values())
+            for key in subset.keys()-found.keys():
+                attempts[key]={**attempts.get(key,{}),"time":time.time(),"retry_at":time.time()+1800,"state":"source_temporarily_unavailable"}
+            atomic(ATTEMPTS,attempts)
+            if not found:
+                # Preserve provider backoff and let the outer session wait/retry.
                 break
-            except (TimeoutError,OSError,ET.ParseError) as e:
-                status["provider_error"]=type(e).__name__
-                break
-            entries.extend(batch)
-            returned={rkd.norm_id(ent.findtext("a:id",default="",namespaces=NS),"arxiv_id") for ent in batch}
-            for aid in ids:
-                if aid not in returned:attempts[aid]={"time":time.time(),"state":"not_returned"}
             if start+20<len(selected):time.sleep(15)
         counts["returned"]=len(entries)
         if not entries:return
@@ -133,14 +134,14 @@ def main():
             "future_work":"What future work is explicitly proposed?"
         }
         for ent in entries:
-            uri=ent.findtext("a:id",default="",namespaces=NS)
-            aid=rkd.norm_id(uri,"arxiv_id")
+            aid=ent["key"]
+            uri=ent["url"]
             if time.monotonic()+120>=deadline:counts["time_budget_reached"]+=1;break
             if aid not in chosen:continue
-            r=chosen[aid];title=normalize(ent.findtext("a:title",default="",namespaces=NS))
+            r=chosen[aid];title=normalize(ent["title"])
             if rkd.lib.canon(title)!=rkd.lib.canon(r["title"]):
                 counts["identity_conflict"]+=1;attempts[aid]={"time":time.time(),"state":"identity_conflict"};continue
-            abstract=normalize(ent.findtext("a:summary",default="",namespaces=NS))
+            abstract=normalize(ent["abstract"])
             if not abstract:counts["abstract_missing"]+=1;attempts[aid]={"time":time.time(),"state":"abstract_missing"};continue
             counts["abstract_matched"]+=1
             fields={}
@@ -164,12 +165,13 @@ def main():
                 counts["no_accepted_fields"]+=1
                 attempts[aid]={"time":time.time(),"state":"no_accepted_fields","quality_retries":int(aid in existing)}
                 continue
-            card={"arxiv_id":aid,"title":title,"year":r["year"],"venue":r["venue"],"ccf":r["ccf"],"icore":r["icore"],"topics":r["memberships"],"paper_id":r["id"],"source_catalog_revision":status["source_revision"],"source_url":uri,"locator":"Abstract","scope":"abstract","source_version":uri,"source_sha256":hashlib.sha256(abstract.encode()).hexdigest(),"extractor":MODEL,"model_revision":model_revision,"status":"machine_candidate_unreviewed","claim_type":"candidate_author_reported","fields":fields}
+            card={"arxiv_id":r.get("arxiv_id"),"doi":r.get("doi"),"title":title,"year":r["year"],"venue":r["venue"],"ccf":r["ccf"],"icore":r["icore"],"topics":r["memberships"],"paper_id":r["id"],"source_catalog_revision":status["source_revision"],"source_url":uri,"locator":"Abstract","scope":"abstract","source_version":uri,"source_provider":ent["provider"],"source_identifier":ent["source_identifier"],"source_sha256":hashlib.sha256(abstract.encode()).hexdigest(),"extractor":MODEL,"model_revision":model_revision,"status":"machine_candidate_unreviewed","claim_type":"candidate_author_reported","fields":fields}
             previous=existing.get(aid)
             if previous and (len(fields)<len(previous.get("fields",{})) or (sufficiently_complete(previous) and not sufficiently_complete(card))):
                 counts["retained_previous"]+=1
             else:
-                atomic(OUT/(aid.replace("/","_")+".json"),card)
+                filename=aid.replace("/","_") if not aid.startswith("doi:") else "doi-"+hashlib.sha256(aid.encode()).hexdigest()[:32]
+                atomic(OUT/(filename+".json"),card)
                 counts["papers_extracted"]+=1;counts["fields_extracted"]+=len(fields)
             attempts[aid]={"time":time.time(),"state":"candidate_saved","quality_retries":int(aid in existing)}
             atomic(ATTEMPTS,attempts)
@@ -177,6 +179,7 @@ def main():
         status["pipeline_error"]=type(e).__name__+": "+str(e)[:250]
         raise
     finally:
+        status["provider_state"]=sources.providers
         status["counts"]=dict(counts)
         status["elapsed_seconds"]=round(time.monotonic()-started,1)
         atomic(ATTEMPTS,attempts)
