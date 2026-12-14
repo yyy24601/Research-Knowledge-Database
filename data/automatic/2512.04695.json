@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2512.04695",
+  "title": "TRINITY: An Evolved LLM Coordinator",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "04d750d708bc5bf8b776ea46",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2512.04695v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2512.04695v3",
+  "source_sha256": "668463742a6c4f201ef1e53b338367fb9498feb76b44c410bcbb858f9b2c84f2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Trinity is a lightweight coordinator that orchestrates collaboration among large language models.",
+    "research_problem": "weight-merging is limited by mismatched architectures and closed APIs"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2603.25501",
+  "title": "An Experimental Comparison of the Most Popular Approaches to Fake News Detection",
+  "year": 2026,
+  "venue": "Information Sciences",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "meta-learning"
+  ],
+  "paper_id": "02ac2e2b2ccd8ac10da495ba",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2603.25501v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2603.25501v1",
+  "source_sha256": "362ec3d20e88830548eae4553f68e472cd3675b01c8a7f072062db38b98d6395",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We evaluate 12 representative fake news detection approaches on 10 publicly available datasets.",
+    "key_insight": "A critical assessment of 12 representative fake news detection approaches",
+    "methodology": "A critical assessment of 12 representative fake news detection approaches"
+  }
+}

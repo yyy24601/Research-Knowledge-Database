@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2602.15740",
+  "title": "MRC-GAT: A Meta-Relational Copula-Based Graph Attention Network for Interpretable Multimodal Alzheimer's Disease Diagnosis",
+  "year": 2027,
+  "venue": "Artificial Intelligence in Medicine",
+  "ccf": "C",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "907c586acf2ae856702a7a90",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2602.15740v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2602.15740v1",
+  "source_sha256": "13559d8d07dbf2727d9f34085aacd6f2b13eb57744db80f811f2c96488ecaaee",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Meta-Relational Copula-Based Graph Attention Network (MRC-GAT)",
+    "key_insight": "Meta-Relational Copula-Based Graph Attention Network",
+    "contributions": "Meta-Relational Copula-Based Graph Attention Network",
+    "methodology": "Meta-Relational Copula-Based Graph Attention Network"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2612.14041",
+  "title": "FPGL: A Meta-Learned Implicit Neural Representation Framework for Medical Image Segmentation",
+  "year": 2027,
+  "venue": "Medical Image Analysis",
+  "ccf": "C",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "49eabdb304356316eab582cc",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2612.14041v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2612.14041v2",
+  "source_sha256": "ee8327e93292d18bef956ce5f67083347e0d685fa1ea10f47441a864549ceb9d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We introduce FPGL, a framework that adapts implicit neural representations for medical image segmentation by meta-learning a shared initialization.",
+    "research_gap": "We introduce FPGL, a framework that adapts implicit neural representations for medical segmentation by meta-learning a shared initialization",
+    "contributions": "FPGL is a framework that adapts implicit neural representations for medical image segmentation by meta-learning a shared initialization",
+    "key_findings": "We introduce FPGL, a framework that adapts implicit neural representations for medical segmentation by meta-learning a shared initialization."
+  }
+}

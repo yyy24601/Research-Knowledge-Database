@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2608.28209",
+  "title": "Generalized Context in Cross Attention for Transfer Learning of Disjoint Tabular Data",
+  "year": 2027,
+  "venue": "Neural Networks",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "meta-learning",
+    "transfer-learning"
+  ],
+  "paper_id": "1abd5e65f4e7525426fa73d4",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2608.28209v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2608.28209v1",
+  "source_sha256": "3523c12e71e905f4d8c4439a200af83a4a7f94946b09246146e8024b8cff630d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A generalized context learning approach to transfer learning to tabular data.",
+    "research_problem": "Cross-domain Attention Transfer Learning (CATTLE)",
+    "key_insight": "Cross-domain Attention Transfer Learning (CATTLE)",
+    "contributions": "Cross-domain Attention Transfer Learning",
+    "methodology": "Cross-domain Attention Transfer Learning (CATTLE)",
+    "key_findings": "a 3.7% average AUROC gain over the baseline methods"
+  }
+}

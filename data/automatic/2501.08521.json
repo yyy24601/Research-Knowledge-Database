@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2501.08521",
+  "title": "Mitigating Domain Shift in Federated Learning via Intra- and Inter-Domain Prototypes",
+  "year": 2027,
+  "venue": "Pattern Recognition",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "federated-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "ee7954b5dd1cd6d9b61840a8",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2501.08521v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2501.08521v3",
+  "source_sha256": "80493544f46e3b5f2b9f14b9bf7e5d2637fa6d33417e1f46bbee9cc03a47db76",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "a novel federated prototype learning method",
+    "contributions": "A novel federated prototype learning method"
+  }
+}

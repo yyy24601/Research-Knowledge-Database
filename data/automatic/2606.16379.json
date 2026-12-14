@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2606.16379",
+  "title": "Scalable and Interpretable Representation Alignment with Ordinal Similarity",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-learning",
+    "representation-similarity"
+  ],
+  "paper_id": "02d3bc887e0f1b0078d377d8",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2606.16379v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2606.16379v2",
+  "source_sha256": "c347220b1e8d5b5d37ff6920c3514dbc89411ff40332a6fe76a18b36ce5c73bf",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "methodology": "The Triplet and Quadruplet Similarity Indices"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2601.22581",
+  "title": "Cross-Domain Few-Shot Learning for Hyperspectral Image Classification Based on Mixup Foundation Model",
+  "year": 2027,
+  "venue": "Neural Networks",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "domain-adaptation",
+    "few-shot-learning"
+  ],
+  "paper_id": "917e9d7763b78f3315292c74",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2601.22581v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2601.22581v2",
+  "source_sha256": "580af68a3dd49adcb2fef94808f175e1dae8793ef0c9ed1b18c4a94bb6592d3f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "MIxup FOundation MOdel for Cross-domain Few-Shot Learning of Hyper-Spectral Image Classification"
+  }
+}

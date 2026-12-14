@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2509.12279",
+  "title": "Domain Adaptive SAR Wake Detection: Leveraging Similarity Filtering and Memory Guidance",
+  "year": 2027,
+  "venue": "Information Sciences",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "domain-adaptation",
+    "representation-similarity"
+  ],
+  "paper_id": "6d43b9eb94f62bebe71db9ed",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2509.12279v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2509.12279v1",
+  "source_sha256": "165f144ed663aaeea850a8303961d8825de074556be26410cdca37e2f7a7bf73",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "contributions": "SimMemDA framework for unsupervised domain adaptive ship wake detection",
+    "key_findings": "A Similarity-Guided and Memory-Guided Domain Adap- tation framework for unsupervised domain adaptive ship wake detection"
+  }
+}

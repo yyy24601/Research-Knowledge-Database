@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2602.18811",
+  "title": "Learning Multi-Modal Prototypes for Cross-Domain Few-Shot Object Detection",
+  "year": 2026,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation",
+    "few-shot-learning"
+  ],
+  "paper_id": "0758c1d1438464596535ec43",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2602.18811v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2602.18811v1",
+  "source_sha256": "584d2f3e7a25577db7c861e74b446dd4f60c241d9951c633ed4f650dda02db73",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "key_insight": "A dual-branch detector that Learns Multi-modal Prototypes",
+    "contributions": "A dual-branch detector that Learns Multi-modal Prototypes",
+    "methodology": "A dual-branch detector that Learns Multi-modal Prototypes"
+  }
+}

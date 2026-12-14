@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2510.00936",
+  "title": "Resolution as a Direction: Vector-Panning Feature Alignment for Cross-Resolution Re-Identification",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "00a643ce7ff7d7b75b9f117c",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2510.00936v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2510.00936v2",
+  "source_sha256": "bea353a748f752c0b232d25db8c6e80112357cc612f515992136b1aa0d51f24e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Cross-resolution person re-identification",
+    "key_insight": "Vector Panning Feature Alignment",
+    "contributions": "Vector Panning Feature Alignment",
+    "methodology": "Vector Panning Feature Alignment",
+    "key_findings": "Vector Panning Feature Alignment"
+  }
+}

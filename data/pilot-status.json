@@ -1,0 +1,11 @@
+{
+  "requested": 20,
+  "source_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "counts": {
+    "returned": 20,
+    "abstract_matched": 20,
+    "papers_extracted": 16,
+    "fields_extracted": 47,
+    "no_accepted_fields": 4
+  }
+}

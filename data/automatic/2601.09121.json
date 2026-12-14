@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2601.09121",
+  "title": "Beyond Seen Bounds: Class-Centric Polarization for Single-Domain Generalized Deep Metric Learning",
+  "year": 2027,
+  "venue": "Pattern Recognition",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "domain-generalization",
+    "metric-learning"
+  ],
+  "paper_id": "1f3ec5d48cf3fc68998009d2",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2601.09121v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2601.09121v1",
+  "source_sha256": "ccaaf293ad753d4d24560ad6ec03243425cfc16b66a3c437f8bef7e085422f9f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Single-domain generalized deep metric learning"
+  }
+}
