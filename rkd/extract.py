@@ -12,6 +12,7 @@ import rkd
 ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/"data"/"automatic"
 STATE=ROOT/"data"/"pilot-status.json"
+ATTEMPTS=ROOT/"data"/"extraction-attempts.json"
 MODEL="google/flan-t5-base"
 NS={"a":"http://www.w3.org/2005/Atom"}
 
@@ -45,17 +46,30 @@ def evidence_source(ids):
     return root.findall("a:entry",NS)
 
 def main():
-    p=argparse.ArgumentParser();p.add_argument("--db",type=Path,required=True);p.add_argument("--limit",type=int,default=20)
+    p=argparse.ArgumentParser();p.add_argument("--db",type=Path,required=True);p.add_argument("--limit",type=int,default=40);p.add_argument("--minutes",type=float,default=35)
     a=p.parse_args();db=rkd.connect(a.db)
+    deadline=time.monotonic()+a.minutes*60
+    attempts=json.loads(ATTEMPTS.read_text()) if ATTEMPTS.exists() else {}
     done={x["arxiv_id"] for x in read_records() if x.get("arxiv_id") and x.get("fields")}
     rows=[json.loads(x[0]) for x in db.execute("SELECT metadata FROM papers WHERE active=1")]
     rows=[r for r in rows if r["arxiv_id"] and not r["identity_conflict"] and r["arxiv_id"] not in done]
-    priority={"prototype-learning","few-shot-learning","metric-learning","meta-learning","representation-similarity"}
-    rows.sort(key=lambda r:(not bool(set(r["memberships"])&priority),not bool(r["ccf"] or r["icore"]),-(r["year"] or 0),r["id"]))
+    # Topic labels are retrieval hints, not reviewed relevance. Overlap precedes venue tier.
+    rank={"A*":0,"A":1,"B":2,"C":3}
+    def priority(r):
+        m=set(r["memberships"])
+        core=bool(m&{"CLRD","continual-learning","class-il","class-incremental-learning"})
+        cil=bool(m&{"class-il","class-incremental-learning"})
+        few="few-shot-learning" in m
+        proto=bool(m&{"prototype-learning","prototype"})
+        tier=0 if cil and few and proto else 1 if core and few and proto else 2 if cil and (few or proto) else 3 if sum((core,few,proto))>=2 else 4 if (core or few or proto) else 5
+        return (tier,min(rank.get(str(r["ccf"]).upper(),4),rank.get(str(r["icore"]).upper(),4)),not cil,-(r["year"] or 0),r["id"])
+    now=time.time()
+    rows=[r for r in rows if now-attempts.get(r["arxiv_id"],{}).get("time",0)>7*86400]
+    rows.sort(key=priority)
     chosen={}
     for r in rows:
         chosen.setdefault(r["arxiv_id"],r)
-        if len(chosen)>=max(1,min(a.limit,20)):break
+        if len(chosen)>=max(1,min(a.limit,80)):break
     status={"requested":len(chosen),"source_revision":subprocess.check_output(["git","-C",str(rkd.ROOT),"rev-parse","HEAD"],text=True).strip(),"counts":{}}
     counts=Counter();OUT.mkdir(parents=True,exist_ok=True)
     try:
@@ -87,14 +101,16 @@ def main():
         for ent in entries:
             uri=ent.findtext("a:id",default="",namespaces=NS)
             aid=rkd.norm_id(uri,"arxiv_id")
+            if time.monotonic()+120>=deadline:counts["time_budget_reached"]+=1;break
             if aid not in chosen:continue
             r=chosen[aid];title=normalize(ent.findtext("a:title",default="",namespaces=NS))
             if rkd.lib.canon(title)!=rkd.lib.canon(r["title"]):
-                counts["identity_conflict"]+=1;continue
+                counts["identity_conflict"]+=1;attempts[aid]={"time":time.time(),"state":"identity_conflict"};continue
             abstract=normalize(ent.findtext("a:summary",default="",namespaces=NS))
-            if not abstract:counts["abstract_missing"]+=1;continue
+            if not abstract:counts["abstract_missing"]+=1;attempts[aid]={"time":time.time(),"state":"abstract_missing"};continue
             counts["abstract_matched"]+=1
             fields={}
+            pending=[]
             for field,q in prompts.items():
                 # Require explicit cue for higher-risk fields; absent is not a negative finding.
                 cues={"research_gap":r"\b(?:however|lack|limited|limitation|challenge|existing|prior|previous|fail|unable)\w*\b",
@@ -102,19 +118,26 @@ def main():
                       "future_work":r"\b(?:future work|future research|we plan|we leave)\b"}
                 if field in cues and not re.search(cues[field],abstract,re.I):continue
                 prompt="Using ONLY the abstract, answer in one short paraphrased sentence. If not explicit, answer NOT STATED. "+q+"\nAbstract: "+abstract
-                inp=tokenizer(prompt,return_tensors="pt",truncation=True,max_length=512)
-                with torch.inference_mode():result=model.generate(**inp,max_new_tokens=64,num_beams=2,do_sample=False)
-                value=normalize(tokenizer.decode(result[0],skip_special_tokens=True))
-                if acceptable(value,abstract):fields[field]=value
-            if not fields:counts["no_accepted_fields"]+=1;continue
+                pending.append((field,prompt))
+            for start in range(0,len(pending),4):
+                part=pending[start:start+4]
+                inp=tokenizer([q for _,q in part],return_tensors="pt",padding=True,truncation=True,max_length=512)
+                with torch.inference_mode():result=model.generate(**inp,max_new_tokens=48,num_beams=1,do_sample=False)
+                for (field,_),value in zip(part,tokenizer.batch_decode(result,skip_special_tokens=True)):
+                    value=normalize(value)
+                    if acceptable(value,abstract):fields[field]=value
+            if not fields:counts["no_accepted_fields"]+=1;attempts[aid]={"time":time.time(),"state":"no_accepted_fields"};continue
             card={"arxiv_id":aid,"title":title,"year":r["year"],"venue":r["venue"],"ccf":r["ccf"],"icore":r["icore"],"topics":r["memberships"],"paper_id":r["id"],"source_catalog_revision":status["source_revision"],"source_url":uri,"locator":"Abstract","scope":"abstract","source_version":uri,"source_sha256":hashlib.sha256(abstract.encode()).hexdigest(),"extractor":MODEL,"model_revision":model_revision,"status":"machine_candidate_unreviewed","claim_type":"candidate_author_reported","fields":fields}
             atomic(OUT/(aid.replace("/","_")+".json"),card)
             counts["papers_extracted"]+=1;counts["fields_extracted"]+=len(fields)
+            attempts[aid]={"time":time.time(),"state":"candidate_saved"}
+            atomic(ATTEMPTS,attempts)
     except Exception as e:
         status["pipeline_error"]=type(e).__name__+": "+str(e)[:250]
         raise
     finally:
         status["counts"]=dict(counts)
+        atomic(ATTEMPTS,attempts)
         atomic(STATE,status)
         print(json.dumps(status,ensure_ascii=False))
 if __name__=="__main__":main()
