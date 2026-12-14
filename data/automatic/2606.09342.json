@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2606.09342",
+  "doi": null,
+  "title": "Parameter-Efficient Continual Learning for Automatic Speech Recognition",
+  "year": 2026,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "continual-learning",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "68eed502ef702bddb9e9d353",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2606.09342v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.09342v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.09342",
+  "source_sha256": "31f3baaeae6dfda0ae8e6712ee8dd705bd87721380328563ad3fceced9efb418",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Parameter-efficient continual learning is a simple yet effective method for speech foundation models.",
+    "research_problem": "Parameter-efficient continual learning",
+    "research_question": "Parameter-efficient continual learning",
+    "motivation": "Parameter-efficient continual learning",
+    "novelty": "Parameter-efficient continual learning",
+    "conclusion": "Parameter-efficient continual learning",
+    "research_gap": "Parameter-efficient continual learning",
+    "key_insight": "Parameter-efficient continual learning",
+    "contributions": "Parameter-efficient continual learning",
+    "methodology": "Parameter-efficient continual learning",
+    "key_findings": "Parameter-efficient continual learning"
+  }
+}

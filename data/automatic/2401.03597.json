@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2401.03597",
+  "doi": null,
+  "title": "Few-Shot Causal Representation Learning for Out-of-Distribution Generalization on Heterogeneous Graphs",
+  "year": 2025,
+  "venue": "IEEE Transactions on Knowledge and Data Engineering",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "meta-learning"
+  ],
+  "paper_id": "79a680a813f907774eed051c",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2401.03597v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2401.03597v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2401.03597",
+  "source_sha256": "533079c592709317739b6bc87854231ea7e2716e33817592d8d41bc5e71a8b27",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel Causal OOD Heterogeneous graph Few-shot Learning model",
+    "motivation": "to address the label sparsity issue in heterogeneous graphs"
+  }
+}

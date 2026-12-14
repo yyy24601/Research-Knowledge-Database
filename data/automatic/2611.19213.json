@@ -1,0 +1,43 @@
+{
+  "arxiv_id": "2611.19213",
+  "doi": "10.1007/s11263-026-03079-5",
+  "title": "Incremental Learning of Vision-Language Models via Task Subspace Projection and Dynamic LoRA",
+  "year": 2026,
+  "venue": "International Journal of Computer Vision",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "continual-learning",
+    "foundation-model",
+    "parameter-efficient",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "74bc82a327acc30c329161ac",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2611.19213v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.19213v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.19213",
+  "source_sha256": "3a3db7858fef9ec8907b0ccd71286505676f41f4775a533a1dc93e38ea648b84",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a TSP-DLoRA method for Multi-Domain Task-Incremental Learning (MTIL) with pre-trained models.",
+    "research_problem": "Task Subspace Projection and Dynamic Low Rank Adapter",
+    "research_question": "Task Subspace Projection and Dynamic Low Rank Adapter",
+    "motivation": "to overcome privacy concerns and memory constraints",
+    "novelty": "Task Subspace Projection and Dynamic Low Rank Adapter",
+    "conclusion": "We propose an effective and efficient TSP-DLoRA method for Multi-Domain Task-Incremental Learning",
+    "research_gap": "Task Subspace Projection and Dynamic Low Rank Adapter",
+    "key_insight": "Task Subspace Projection and Dynamic Low Rank Adapter",
+    "contributions": "The effectiveness of our proposed method",
+    "methodology": "Task Subspace Projection and Dynamic Low Rank Adapter",
+    "key_findings": "A TSP-DLoRA method for Multi-Domain Task-Incremental Learning"
+  }
+}

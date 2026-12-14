@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2511.14279",
+  "doi": null,
+  "title": "Free Lunch to Meet the Gap: Intermediate Domain Reconstruction for Cross-Domain Few-Shot Learning",
+  "year": 2025,
+  "venue": "International Journal of Computer Vision",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "1b0d599b79d35ea67608f28f",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2511.14279v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.14279v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.14279",
+  "source_sha256": "3dd8c37ddcd2c19e6220685ee689b509ee75b187077344d68f651a886231cf68",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a collaborative learning model for cross-domain few-shot learning.",
+    "research_problem": "Cross-Domain Few-Shot Learning",
+    "methodology": "Fast domain alignment method"
+  }
+}

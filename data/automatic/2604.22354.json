@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2604.22354",
+  "doi": "10.1109/tvcg.2025.3542475",
+  "title": "One Shot Learning for Edge Detection on Point Clouds",
+  "year": 2025,
+  "venue": "IEEE Transactions on Visualization and Computer Graphics",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "05f339ce82f23d0703086205",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2604.22354v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.22354v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.22354",
+  "source_sha256": "d15a40f6350a3fbd127db42f7ab985b8dbbbc1f397f56ffdf9a0bedc336b3ab7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to train a lightweight network",
+    "methodology": "One-Shot edge Feature Extraction Network"
+  }
+}

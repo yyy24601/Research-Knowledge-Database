@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2406.15734",
+  "doi": null,
+  "title": "RankAdaptor: Hierarchical Rank Allocation for Efficient Fine-Tuning Pruned LLMs via Performance Model",
+  "year": 2025,
+  "venue": "NAACL",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "CLRD",
+    "RRL",
+    "compression",
+    "meta-learning"
+  ],
+  "paper_id": "46eb7df3b3d2389ec66a6d3b",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2406.15734v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.15734v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.15734",
+  "source_sha256": "ff80cc2f03bad848f65541f46a6323e4e8660c3d0dcd7769ad53b3bdb6c89dd3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Recovering the performance of compressed LLMs"
+  }
+}

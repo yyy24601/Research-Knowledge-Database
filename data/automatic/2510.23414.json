@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2510.23414",
+  "doi": null,
+  "title": "Symmetria: A Synthetic Dataset for Learning in Point Clouds",
+  "year": 2026,
+  "venue": "International Journal of Computer Vision",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "38ffc0d876869fb46374057e",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2510.23414v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.23414v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.23414",
+  "source_sha256": "1c608145d0c1c96f56c4b975e38192e921b998f24b3738b88ab6828c26a3dbc8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to overcome the scarcity of extensive datasets"
+  }
+}

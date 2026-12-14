@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2508.21773",
+  "doi": null,
+  "title": "Unsupervised Video Continual Learning via Non-Parametric Deep Embedded Clustering",
+  "year": 2025,
+  "venue": "BMVC",
+  "ccf": "C",
+  "icore": "A",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "58cfca2c2dfa3d51a1d99825",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2508.21773v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.21773v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.21773",
+  "source_sha256": "021a73e7dc39bbd80422a33e6964b6909dd9e50b0cbb1124f86d8505d24eb0ee",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To address the under-explored problem of unsupervised video continual learning"
+  }
+}

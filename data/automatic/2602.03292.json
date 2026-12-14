@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2602.03292",
+  "doi": null,
+  "title": "A3-TTA: Adaptive Anchor Alignment Test-Time Adaptation for Image Segmentation",
+  "year": 2025,
+  "venue": "IEEE Transactions on Image Processing",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "057e20f985d217b1dbc7f123",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2602.03292v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.03292v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.03292",
+  "source_sha256": "81485cbc2e1fd03a1e6a983bb8ceb40293d5b82aa25787e4807849482e0560d2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A3-TTA is a test-time adaptation framework that constructs reliable pseudo-labels through anchor-guided supervision.",
+    "motivation": "to improve image segmentation model performance",
+    "novelty": "A3-TTA constructs reliable pseudo-labels through anchor-guided supervision",
+    "methodology": "pseudo-label-based methods"
+  }
+}

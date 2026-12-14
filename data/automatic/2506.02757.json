@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2506.02757",
+  "doi": null,
+  "title": "Investigating Mask-aware Prototype Learning for Tabular Anomaly Detection",
+  "year": 2026,
+  "venue": "IEEE Transactions on Knowledge and Data Engineering",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "e8e8558eaa062f0a9088cc0d",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2506.02757v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.02757v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.02757",
+  "source_sha256": "bb377d50a5f66ac1772d9bf16b50b520dec8e6d627808fa1910e37df9a80cb1d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a mask-based model for tabular anomaly detection.",
+    "motivation": "to design learnable masks",
+    "novelty": "We incorporate mask modeling and prototype learning into tabular anomaly detection",
+    "conclusion": "We incorporate mask modeling and prototype learning into tabular anomaly detection",
+    "key_insight": "mask modeling and prototype learning",
+    "contributions": "We incorporate mask modeling and prototype learning into tabular anomaly detection",
+    "methodology": "mask modeling and prototype learning",
+    "key_findings": "The model is a distribution-matching perspective"
+  }
+}

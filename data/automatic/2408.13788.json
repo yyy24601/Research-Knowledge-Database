@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2408.13788",
+  "doi": null,
+  "title": "3D-VirtFusion: Synthetic 3D Data Augmentation through Generative Diffusion Models and Controllable Editing",
+  "year": 2026,
+  "venue": "IEEE Transactions on Multimedia",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "ff1493ebd27c6623f2fa8400",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2408.13788v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2408.13788v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2408.13788",
+  "source_sha256": "98d6a9f774a1b4db3ab486a23db0b8483fe8e2b416e5526a78ebba50e4078b63",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To enhance the generalization and robustness of deep learning models.",
+    "contributions": "A new paradigm for 3D labeled training data"
+  }
+}

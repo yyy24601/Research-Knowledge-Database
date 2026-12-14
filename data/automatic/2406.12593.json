@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2406.12593",
+  "doi": null,
+  "title": "PromptDSI: Prompt-based Rehearsal-free Continual Learning for Document Retrieval",
+  "year": 2025,
+  "venue": "ECML PKDD",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "parameter-efficient",
+    "replay"
+  ],
+  "paper_id": "61d48b7e4ada94f7575239e8",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2406.12593v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.12593v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.12593",
+  "source_sha256": "817474d1a44270c6deea23515dba85903e7b7a1399271cbf4fbd25504c81e81a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "PromptDSI is a prompt-based, rehearsal-free continual learning approach for document retrieval.",
+    "motivation": "PromptDSI is a prompt-based, rehearsal-free continual learning approach for document retrieval",
+    "novelty": "PromptDSI is a prompt-based, rehearsal-free continual learning approach for document retrieval.",
+    "conclusion": "PromptDSI improves retrieval performance on new corpora",
+    "contributions": "PromptDSI improves retrieval performance on new corpora",
+    "key_findings": "PromptDSI improves retrieval performance on new corpora"
+  }
+}

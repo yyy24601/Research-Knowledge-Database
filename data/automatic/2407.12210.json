@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2407.12210",
+  "doi": null,
+  "title": "A Closer Look at Benchmarking Self-Supervised Pre-training with Image Classification",
+  "year": 2025,
+  "venue": "International Journal of Computer Vision",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "293d9a3ea83e95fea8b26a8a",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2407.12210v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.12210v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.12210",
+  "source_sha256": "bd8b8b3fa13574c1412801535b85b91740af11ca6e539f5f8eb246962206788e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to evaluate self-supervised learning methods",
+    "methodology": "In-domain evaluation protocols"
+  }
+}

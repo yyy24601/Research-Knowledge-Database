@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2611.06637",
+  "doi": null,
+  "title": "Human Motion Prediction via Continual Prior Compensation",
+  "year": 2026,
+  "venue": "TPAMI",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "e2205cccf1c5c2f5e63c00c9",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2611.06637v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.06637v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.06637",
+  "source_sha256": "d75ecfa8a7c85b601895caabec41e5da3ea0bc51e5d7aac690e061877e4975c2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel temporal continual learning framework for human motion prediction.",
+    "research_problem": "A novel temporal continual learning framework for human motion prediction",
+    "research_question": "A novel temporal continual learning framework called Continual Prior Compensation",
+    "motivation": "A novel temporal continual learning framework",
+    "novelty": "A novel temporal continual learning framework called Continual Prior Compensation",
+    "research_gap": "A novel temporal continual learning framework",
+    "key_findings": "A novel temporal continual learning framework called Continual Prior Compensation"
+  }
+}

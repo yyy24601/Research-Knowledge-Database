@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2502.07135",
+  "doi": null,
+  "title": "One-Shot Learning for k-SAT",
+  "year": 2025,
+  "venue": "Information and Computation",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "5c6c4e1725e2a1fa4835b00e",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2502.07135v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.07135v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.07135",
+  "source_sha256": "3407f51569372427d6e075d7de92f4230002250a58f85d88fcb6883f1268d7af",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new approach to the problem of one-shot learning of Markov random fields.",
+    "research_problem": "satisfiability threshold for one-shot learning of Markov random fields",
+    "research_question": "satisfiability threshold for one-shot learning",
+    "motivation": "to prove that one-shot learning is infeasible below the satisfiability threshold",
+    "contributions": "We show that the picture depends on the value of the parameter $$"
+  }
+}

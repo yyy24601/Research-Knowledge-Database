@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2603.16083",
+  "doi": null,
+  "title": "Structured prototype regularization for synthetic-to-real driving scene parsing",
+  "year": 2026,
+  "venue": "Science China Information Sciences",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "distribution-alignment",
+    "domain-adaptation",
+    "prototype-learning"
+  ],
+  "paper_id": "32da534e4de2e6813f0ba0d5",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2603.16083v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.16083v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.16083",
+  "source_sha256": "2b80077224298f5b0de465a388d6e00074f75fd074cdfa1b697ee8933f0d0f0e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To address the synthetic-to-real domain gap",
+    "research_gap": "Synthetic-to-real domain gap",
+    "contributions": "Improves driving scene parsing performance",
+    "methodology": "A novel unsupervised domain adaptation framework"
+  }
+}

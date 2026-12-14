@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2404.14851",
+  "doi": null,
+  "title": "From Matching to Generation: A Survey on Generative Information Retrieval",
+  "year": 2025,
+  "venue": "TOIS",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "survey"
+  ],
+  "paper_id": "836e35fc290b6d5c308017f1",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2404.14851v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.14851v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.14851",
+  "source_sha256": "0ca79d6244ee612ff7f9632c49000a972cc0a97a7cc3d7c611e75efa35f40a78",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Generative Document Retrieval: A Framework for Learning and Reliable Response Generation",
+    "research_question": "The advancements in GenIR",
+    "motivation": "to provide a comprehensive reference for researchers",
+    "conclusion": "The advancements in GenIR"
+  }
+}

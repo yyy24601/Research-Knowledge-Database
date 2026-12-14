@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2503.15060",
+  "doi": null,
+  "title": "Conjuring Positive Pairs for Efficient Unification of Representation Learning and Image Synthesis",
+  "year": 2026,
+  "venue": "WACV",
+  "ccf": null,
+  "icore": "A",
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "transfer-learning"
+  ],
+  "paper_id": "323326e2a44618a7d9dda600",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2503.15060v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.15060v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.15060",
+  "source_sha256": "1cdb01784144a328f259c6b33d438bfb79b89fb2e61d6665cc4aaadde02605e9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Sorcen is a novel unified SSL framework that leverages synergic Contrastive-Reconstruction objective.",
+    "motivation": "To bridge the gap between representation learning and generative modeling"
+  }
+}

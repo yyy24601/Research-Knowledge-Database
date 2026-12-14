@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2505.16220",
+  "doi": null,
+  "title": "Meta-PerSER: Few-Shot Listener Personalized Speech Emotion Recognition via Meta-learning",
+  "year": 2025,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "meta-learning"
+  ],
+  "paper_id": "798a4ae85aa2fc8467d3e46b",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2505.16220v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.16220v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.16220",
+  "source_sha256": "c17d04278eb3ef934c08f0081f71cec60369800fa6af449db5a77a9c42e7a3ae",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Meta-PerSER is a novel meta-learning framework that personalizes Speech Emotion Recognition by adapting to each listener's unique way of interpreting emotion.",
+    "motivation": "A novel meta-learning framework that personalizes Speech Emotion Recognition"
+  }
+}

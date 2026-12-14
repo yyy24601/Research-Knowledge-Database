@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2505.20216",
+  "doi": "10.21437/interspeech.2025-2393",
+  "title": "Continuous Learning for Children's ASR: Overcoming Catastrophic Forgetting with Elastic Weight Consolidation and Synaptic Intelligence",
+  "year": 2025,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "CLRD",
+    "RRL",
+    "online-learning",
+    "regularization"
+  ],
+  "paper_id": "6b4401dbc9bcfd9c8ca5607f",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2505.20216v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.20216v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.20216",
+  "source_sha256": "edecbe72d3873d00aa7c9cb012132f1c3016efbb70488fe22cffd689243e17c5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We present the first study addressing automatic speech recognition for children in an online learning setting.",
+    "research_problem": "Automatic speech recognition for children in an online learning setting",
+    "motivation": "To address automatic speech recognition for children in an online learning setting",
+    "key_insight": "A study addressing automatic speech recognition for children in an online learning setting",
+    "contributions": "A study addressing automatic speech recognition for children in an online learning setting",
+    "methodology": "A custom protocol on the MyST corpus",
+    "key_findings": "We achieve relative word error rate reductions of 5.21% with EWC and 4.36% with SI"
+  }
+}

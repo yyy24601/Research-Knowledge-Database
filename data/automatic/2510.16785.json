@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2510.16785",
+  "doi": "10.1007/s11263-026-03118-1",
+  "title": "Robust Reasoning Segmentation for Open-World MLLMs without Catastrophic Forgetting",
+  "year": 2026,
+  "venue": "International Journal of Computer Vision",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "a27d8335008d52c4b99c0264",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2510.16785v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.16785v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.16785",
+  "source_sha256": "18cc18218cbf9e1dce883ee51bfb9284402c392c46d9d9b17aee58d00c6e344d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To improve the quality of multimodal large language models",
+    "novelty": "LENS achieves segmentation performance competitive with retraining-based methods",
+    "key_findings": "LENS achieves segmentation performance competitive with retraining-based methods"
+  }
+}

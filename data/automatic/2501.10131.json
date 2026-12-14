@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2501.10131",
+  "doi": null,
+  "title": "ACE: Anatomically Consistent Embeddings in Composition and Decomposition",
+  "year": 2025,
+  "venue": "WACV",
+  "ccf": null,
+  "icore": "A",
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "self-supervised-learning"
+  ],
+  "paper_id": "155d443fe3ecc6f1c335cf83",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2501.10131v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.10131v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.10131",
+  "source_sha256": "ab41d3e5b300a3037bb996516073eb9b340ad25322aedd3f2f2ca60d502a5115",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel self-supervised learning approach to learning anatomically consistent embedding via composition and decomposition.",
+    "research_question": "A novel SSL method for medical imaging",
+    "motivation": "to overcome this limitation",
+    "conclusion": "ACE is a novel SSL method for medical imaging"
+  }
+}

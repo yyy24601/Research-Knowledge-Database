@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2508.12728",
+  "doi": null,
+  "title": "LLM-RIMSA: Large Language Models driven Reconfigurable Intelligent Metasurface Antenna Systems",
+  "year": 2026,
+  "venue": "IEEE Journal on Selected Areas in Communications",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "b8f2846ce7aad135b26de3e3",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2508.12728v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.12728v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.12728",
+  "source_sha256": "dde0748c22233876b954b8fcf0b263b5a4d3f16997f7c52f2f547ec14e66a15e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "LLM-RIMSA is a transformative framework that integrates large language models with a novel reconfigurable intelligent metasurface antenna architecture.",
+    "conclusion": "LLM-RIMSA is a transformative framework that integrates large language models with a novel reconfigurable intelligent metasurface antenna architecture"
+  }
+}

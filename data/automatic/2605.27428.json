@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2605.27428",
+  "doi": null,
+  "title": "$E^3$-Agent: An Executable and Evolving Agent for Resource Management of Edge Generative Inference",
+  "year": 2026,
+  "venue": "Science China Information Sciences",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "eeec7a503a075a2e430a6105",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2605.27428v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.27428v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.27428",
+  "source_sha256": "2cccf4aa775db3fcceb5fa4e64becee9363419814c6019079eccc17afa15d52f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel agent for edge AI generated content resource management.",
+    "research_problem": "A novel agent for edge AI generated content",
+    "research_question": "A novel agent for edge AI generated content",
+    "motivation": "A novel agent for edge AI generated content",
+    "novelty": "A novel agent for edge AI generated content",
+    "conclusion": "A novel agent for edge AI generated content",
+    "research_gap": "A novel agent for edge AI generated content"
+  }
+}

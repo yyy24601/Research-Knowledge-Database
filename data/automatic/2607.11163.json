@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2607.11163",
+  "doi": null,
+  "title": "Unified Gradient Projection: Language-Balanced Continual Learning for Multilingual Low-Resource ASR",
+  "year": 2026,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "85c2185b41c99b171bda8196",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2607.11163v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.11163v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.11163",
+  "source_sha256": "70fe43c94d0c9f0a996decaac1e5cc682ed2cce021ad527182b443d2edcebe5c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Unified Gradient Projection (UGP) reduces language-balanced replay bias and improves cross-lingual stability.",
+    "motivation": "To improve cross-lingual stability"
+  }
+}

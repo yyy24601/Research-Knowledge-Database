@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2403.12964",
+  "doi": null,
+  "title": "Enhancing Vision-Language Few-Shot Adaptation with Negative Learning",
+  "year": 2025,
+  "venue": "WACV",
+  "ccf": null,
+  "icore": "A",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "1f19e17ec2ec76434b9a8c51",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2403.12964v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.12964v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.12964",
+  "source_sha256": "4b02bd371a8a82704de69656d7c25bd243ce3c3d2bf1357e3b1c184f546e0b93",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "SimNL is a simple yet effective Negative Learning approach to improve the performance of large-scale pre-trained vision-language models.",
+    "motivation": "to improve the performance of vision-language models"
+  }
+}

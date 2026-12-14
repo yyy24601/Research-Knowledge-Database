@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2601.01963",
+  "doi": null,
+  "title": "Forget Less by Learning Together through Concept Consolidation",
+  "year": 2026,
+  "venue": "WACV",
+  "ccf": null,
+  "icore": "A",
+  "topics": [
+    "CLRD",
+    "regularization"
+  ],
+  "paper_id": "c59d8c2512a413e2df22ab76",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2601.01963v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.01963v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.01963",
+  "source_sha256": "4df417c047dc9b83b66067a104ec424919329bea91c9cec6bf359c4e1dc2fa81",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To improve conceptual retention and transfer",
+    "methodology": "A novel framework - Forget Less by Learning Together (FL2T)"
+  }
+}

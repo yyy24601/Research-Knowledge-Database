@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2502.01183",
+  "doi": null,
+  "title": "Enhancing Environmental Robustness in Few-shot Learning via Conditional Representation Learning",
+  "year": 2025,
+  "venue": "IEEE Transactions on Image Processing",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "30ffcf1b7d8bc01f948f6eba",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2502.01183v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.01183v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.01183",
+  "source_sha256": "2e66417f04dc5b1990a5a9d8d56875e6ae4823246d6807a63bd0d222a78682fe",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A novel conditional representation learning network",
+    "motivation": "to bridge the gap",
+    "novelty": "CRLNet surpasses the current state-of-the-art methods",
+    "key_insight": "Conditional representation learning network",
+    "key_findings": "A novel conditional representation learning network"
+  }
+}

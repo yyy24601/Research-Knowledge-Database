@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2608.23799",
+  "doi": null,
+  "title": "Restoring Without Forgetting: Continual Learning Across Image Degradations",
+  "year": 2026,
+  "venue": "BMVC",
+  "ccf": "C",
+  "icore": "A",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "62bca7397010bfb9b9b9b8d3",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2608.23799v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.23799v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.23799",
+  "source_sha256": "d1fdc9b95ed5f804ad00e7661dcb76deebd03a1650210a98e0693c17c5254270",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a framework for continuous domain-incremental learning for multi-degradation image restoration.",
+    "key_findings": "Restoring without Forgetting improves final average PSNR over sequential fine-tuning by 15.25 dB"
+  }
+}

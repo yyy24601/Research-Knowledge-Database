@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2506.03035",
+  "doi": null,
+  "title": "Leveraging Information Retrieval to Enhance Spoken Language Understanding Prompts in Few-Shot Learning",
+  "year": 2025,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "10c434ce4a66f1b61f9e2cd5",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2506.03035v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.03035v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.03035",
+  "source_sha256": "c2edafd06203a1dfea55525c52f825e43408324e8f1ee1101a09668e83f84daa",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel approach to enhance SLU task selection by leveraging information retrieval approaches.",
+    "research_problem": "A novel approach to SLU",
+    "motivation": "A novel approach to SLU",
+    "novelty": "lexical IR methods significantly enhance performance without increasing prompt length",
+    "key_insight": "A novel approach to SLU",
+    "contributions": "A novel approach to SLU",
+    "key_findings": "A novel information retrieval method for SLU task selection"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2510.15686",
+  "doi": null,
+  "title": "Few-Shot Demonstration-Driven Task Coordination and Trajectory Execution for Multi-Robot Systems",
+  "year": 2026,
+  "venue": "IROS",
+  "ccf": "C",
+  "icore": "A",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "506737f29579bb8653175f04",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2510.15686v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.15686v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.15686",
+  "source_sha256": "f8b429869322fb9a0fc63147380c5b5f598bc5c6ec9944da709d938c94e1a838",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "DDACE improves trajectory consistency"
+  }
+}

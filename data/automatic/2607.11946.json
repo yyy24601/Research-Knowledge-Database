@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2607.11946",
+  "doi": null,
+  "title": "Hybrid Continual Learning for Low-Resource Australian Aboriginal Language Identification",
+  "year": 2026,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "RRL",
+    "continual-learning",
+    "model-compression",
+    "transfer-learning"
+  ],
+  "paper_id": "c273b85bee4895ade2515857",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2607.11946v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.11946v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.11946",
+  "source_sha256": "34b52b021a10e136eedd2b8171db05183a01f7218bf4f395570864135e43eaf3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose two hybrid continual learning methods to adapt pre-tuning speech models for AAL identification while preserving previously learned knowledge.",
+    "motivation": "to improve language identification",
+    "conclusion": "We propose two hybrid continual learning methods",
+    "methodology": "Replay Augmented Elastic Weight Consolidation and Constraint Guided Knowledge Distillation"
+  }
+}

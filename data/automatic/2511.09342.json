@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2511.09342",
+  "doi": null,
+  "title": "A cross-modal pre-training framework with video data for improving performance and generalization of distributed acoustic sensing",
+  "year": 2026,
+  "venue": "Science China Information Sciences",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "6cd9a55fb5eb1b86325f8dd4",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2511.09342v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.09342v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.09342",
+  "source_sha256": "3dc69eb4702214e202c480ba02600dbf511db2e22f4ae51fbc0b5d913cb6c5c9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel framework for video-to-DAS cross-modal pre-training to mitigate data constraints.",
+    "research_question": "A framework for explicit temporal-frequency feature extraction and video-to-DAS cross-modal pre-training",
+    "motivation": "to overcome data constraints",
+    "novelty": "A novel framework for video-to-DAS cross-modal pre-training",
+    "research_gap": "not satisfactory in frequency analysis in temporal-dominated DAS data",
+    "contributions": "A novel framework for video-to-DAS cross-modal pre-training",
+    "key_findings": "We propose a novel framework for video-to-DAS cross-modal pre-training to mitigate data constraints."
+  }
+}

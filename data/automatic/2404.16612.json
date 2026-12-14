@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2404.16612",
+  "doi": null,
+  "title": "MuseumMaker: Continual Style Customization without Catastrophic Forgetting",
+  "year": 2025,
+  "venue": "TIP",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "72d6945b095c3556a650de24",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2404.16612v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.16612v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.16612",
+  "source_sha256": "855e7bbb5153bde292c7727b7ce9dbed9a388058341e2258275a0317a35eeb11",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To synthesize new user-provided styles"
+  }
+}

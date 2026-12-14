@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2505.06256",
+  "doi": null,
+  "title": "SpectrumFM: A Foundation Model for Intelligent Spectrum Management",
+  "year": 2026,
+  "venue": "IEEE Journal on Selected Areas in Communications",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "a64074cba8056ab4c08b172d",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2505.06256v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.06256v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.06256",
+  "source_sha256": "39032fe7b3117c8a36459daaf31242d14a9d6e9f1a0c1a3b3c9d360bf1ed8db0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel spectrum foundation model for spectrum management is proposed.",
+    "motivation": "to improve spectrum efficiency and achieving secure utilization of spectrum resources"
+  }
+}
