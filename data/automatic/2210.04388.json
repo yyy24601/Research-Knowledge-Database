@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2210.04388",
+  "doi": null,
+  "title": "Semi-supervised Semantic Segmentation with Prototype-based Consistency Regularization",
+  "year": 2022,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "561146b86bc937a1fb9cb71e",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2210.04388v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2210.04388v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2210.04388",
+  "source_sha256": "72995567c035adf6f7fa26a9e1f454f5c93030482a54cd43eb8218b3ad4d8af5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Semi-supervised semantic segmentation",
+    "research_question": "A challenge for such a per-pixel prediction task",
+    "motivation": "to improve the accuracy of semi-supervised semantic segmentation"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2210.04174",
+  "doi": null,
+  "title": "Grow and Merge: A Unified Framework for Continuous Categories Discovery",
+  "year": 2022,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "c873ddf2bf9ee1cdcf7d4f17",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2210.04174v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2210.04174v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2210.04174",
+  "source_sha256": "918590405ebd2bf102948ae89ef4bf97e988e04a69871c5db5fc7ffaedacd070",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "bf Continuous Category Discovery",
+    "research_question": "bf Continuous Category Discovery",
+    "motivation": "to address the bf CCD problem",
+    "key_insight": "bf Grow and Merge",
+    "contributions": "bf Continuous Category Discovery",
+    "methodology": "bf Grow and Merge"
+  }
+}

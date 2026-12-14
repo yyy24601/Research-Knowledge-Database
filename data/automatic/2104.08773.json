@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2104.08773",
+  "doi": null,
+  "title": "Cross-Task Generalization via Natural Language Crowdsourcing Instructions",
+  "year": 2022,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "adfd49bbd501331f8fb4e09b",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2104.08773v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2104.08773v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2104.08773",
+  "source_sha256": "afdb7b0c547ab5d45676bcf81405cd68caa26496892ed1ca4c460627fba88ffa",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A long-standing challenge in AI"
+  }
+}

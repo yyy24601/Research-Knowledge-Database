@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2203.00867",
+  "doi": null,
+  "title": "Incremental Transformer Structure Enhanced Image Inpainting with Masking Positional Encoding",
+  "year": 2022,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "d19a02a330ab2c387c1d0aa8",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2203.00867v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2203.00867v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2203.00867",
+  "source_sha256": "795adbcd4e69d2db0f62e8bdc0606d75873544a03f5b63eb26da84b00f35f237",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A structure restorer is proposed to improve the performance of image inpainting.",
+    "motivation": "to improve the performance of image inpainting"
+  }
+}

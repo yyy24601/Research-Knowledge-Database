@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2108.04106",
+  "doi": null,
+  "title": "Noisy Channel Language Model Prompting for Few-Shot Text Classification",
+  "year": 2022,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "3d9529acfb2cbd6b1ff0a5f0",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2108.04106v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2108.04106v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2108.04106",
+  "source_sha256": "5e25c6bed497c00fe57974253c6001718755fc9f2b45336ecddaa518669c83b7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve language model prompting"
+  }
+}

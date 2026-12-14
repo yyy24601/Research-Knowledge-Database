@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2301.09880",
+  "doi": null,
+  "title": "Probabilistic Bilevel Coreset Selection",
+  "year": 2022,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "a1e21e78610f2b299fdf31dc",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2301.09880v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2301.09880v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2301.09880",
+  "source_sha256": "faac2c24891cd8780a968324e040f477cfc409422b18723e7bda5dc41510a293",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A continuous probabilistic bilevel formulation of coreset selection"
+  }
+}

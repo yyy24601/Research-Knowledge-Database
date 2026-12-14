@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2112.01513",
+  "doi": null,
+  "title": "OW-DETR: Open-world Detection Transformer",
+  "year": 2022,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "c46d198daf4f1d53069d2a4e",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2112.01513v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2112.01513v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2112.01513",
+  "source_sha256": "fda8411622871b8915b21bb557006bcb32c271061c71f0bc6e456f23f3964aaf",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel end-to-end transformer-based framework for open-world object detection.",
+    "research_problem": "Open-world object detection",
+    "conclusion": "OW-DETR outperforms the recently introduced OWOD approach",
+    "key_findings": "OW-DETR outperforms the recently introduced OWOD approach"
+  }
+}

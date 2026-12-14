@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2210.16897",
+  "doi": null,
+  "title": "Time-rEversed diffusioN tEnsor Transformer: A new TENET of Few-Shot Object Detection",
+  "year": 2022,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "52c8e83059f36cde7e5df9bb",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2210.16897v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2210.16897v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2210.16897",
+  "source_sha256": "77dc29172a56ea2c1deb42b970c1879747dfa06b69b8c577c7a318e6a992ea86",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Few-shot Object Detection",
+    "research_question": "A time-rEversed diffusioN tEnsor Transformer (TENET)",
+    "motivation": "to address the challenging problem of Few-shot Object Detection",
+    "key_insight": "A Time-rEversed diffusioN tEnsor Transformer",
+    "contributions": "A Time-rEversed diffusioN tEnsor Transformer",
+    "methodology": "A Time-rEversed diffusioN tEnsor Transformer (TENET)",
+    "key_findings": "A Time-rEversed diffusioN tEnsor Transformer (TENET)"
+  }
+}

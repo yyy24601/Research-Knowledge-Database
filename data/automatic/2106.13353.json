@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2106.13353",
+  "doi": null,
+  "title": "Cutting Down on Prompts and Parameters: Simple Few-Shot Learning with Language Models",
+  "year": 2022,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "367fce346f0fc6a818647b58",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2106.13353v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2106.13353v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2106.13353",
+  "source_sha256": "4427c03c14f8eaa31accc1bb9fb017b1172129472fecd8fc1790c7d5cf7bc583",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel approach to finetuning prompting language models for few-shot learning.",
+    "motivation": "to improve few-shot learning",
+    "contributions": "Finetuning Prompting Language Models"
+  }
+}

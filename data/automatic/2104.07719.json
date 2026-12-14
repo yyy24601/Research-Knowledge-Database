@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2104.07719",
+  "doi": null,
+  "title": "Meta Faster R-CNN: Towards Accurate Few-Shot Object Detection with Attentive Feature Alignment",
+  "year": 2022,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "9fe430bb93170f5900377141",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2104.07719v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2104.07719v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2104.07719",
+  "source_sha256": "e82ee7e418b73388d07a0f87e398bedb716c44159b60265f54966e52ee1e3de2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Few-shot object detection",
+    "motivation": "to address the noisy proposal problem",
+    "research_gap": "A novel meta-learning based FSOD model",
+    "key_insight": "meta-learning based FSOD model",
+    "contributions": "meta-learning based few-shot object detection model"
+  }
+}

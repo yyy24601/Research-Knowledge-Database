@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2110.07905",
+  "doi": null,
+  "title": "Towards Better Plasticity-Stability Trade-off in Incremental Learning: A Simple Linear Connector",
+  "year": 2022,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "9573ce832f485d21316313db",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2110.07905v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2110.07905v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2110.07905",
+  "source_sha256": "f1343c043b23c0cec98c9d993c8a0e10cc71b83d2b3740ee1beb755ae45ee5d9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Mode connectivity in loss landscapes",
+    "research_question": "Mode connectivity in loss landscapes",
+    "motivation": "to achieve better plasticity-stability trade-off without any previous samples",
+    "contributions": "Mode connectivity in loss landscapes",
+    "key_findings": "Mode connectivity in loss landscapes"
+  }
+}

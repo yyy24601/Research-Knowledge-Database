@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2210.08500",
+  "doi": null,
+  "title": "This Patient Looks Like That Patient: Prototypical Networks for Interpretable Diagnosis Prediction from Clinical Text",
+  "year": 2022,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "ad28ecb6af6751e4f9fa66ee",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2210.08500v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2210.08500v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2210.08500",
+  "source_sha256": "eb4b60f862215993fb8f20bc1c4a40e3ba221dc15eca126c2ef868688ef4a4d3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "ProtoPatient outperforms existing baselines",
+    "key_findings": "ProtoPatient outperforms existing baselines"
+  }
+}

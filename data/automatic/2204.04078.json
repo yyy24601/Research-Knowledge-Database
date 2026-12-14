@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2204.04078",
+  "doi": null,
+  "title": "General Incremental Learning with Domain-aware Categorical Representations",
+  "year": 2022,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "representation"
+  ],
+  "paper_id": "7613abc4781681eb044f5bb7",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2204.04078v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2204.04078v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2204.04078",
+  "source_sha256": "3454164adb70cb2b4eab9a61b28f1f2f1a451aa687e7608fd0ed7cc37b705a9d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a domain-aware continual learning method based on the EM framework.",
+    "conclusion": "We develop a domain-aware continual learning method based on the EM framework.",
+    "key_insight": "A domain-aware continual learning method based on the EM framework",
+    "contributions": "A domain-aware continual learning method based on the EM framework",
+    "methodology": "A domain-aware continual learning method based on the EM framework",
+    "key_findings": "We develop a domain-aware continual learning method based on the EM framework"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2203.15102",
+  "doi": null,
+  "title": "Rethinking Semantic Segmentation: A Prototype View",
+  "year": 2022,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "38bc8ab93b7cbd2f8c0f99d2",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2203.15102v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2203.15102v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2203.15102",
+  "source_sha256": "ea27d8649f649f718261d5e2f8dcda798faef0af6a503b14b923a94c815d42a2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A nonparametric approach to de facto semantic segmentation.",
+    "research_question": "A nonparametric alternative based on non-learnable prototypes",
+    "motivation": "to explore the limitations of existing de facto semantic segmentation models",
+    "novelty": "Nonparametric alternative based on non-learnable prototypes",
+    "conclusion": "Nonparametric approach to de facto semantic segmentation",
+    "key_insight": "Nonparametric approach to semantic segmentation",
+    "contributions": "Nonparametric alternative based on non-learnable prototypes",
+    "key_findings": "Nonparametric approach to semantic segmentation"
+  }
+}

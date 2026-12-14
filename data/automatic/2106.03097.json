@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2106.03097",
+  "doi": null,
+  "title": "Preservation of the Global Knowledge by Not-True Distillation in Federated Learning",
+  "year": 2022,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "regularization"
+  ],
+  "paper_id": "486b9314fe3b71dc401e9db3",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2106.03097v5",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2106.03097v5",
+  "source_provider": "arxiv",
+  "source_identifier": "2106.03097",
+  "source_sha256": "c708d0743721d7e65ed8250c36732e0b4e69cde6728c85ac7ffccb326620b02f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve federated learning",
+    "key_insight": "Federated Not-True Distillation",
+    "contributions": "The global model forgets the knowledge from previous rounds",
+    "methodology": "Federated Not-True Distillation",
+    "key_findings": "Not-true classes are not able to access the global model"
+  }
+}

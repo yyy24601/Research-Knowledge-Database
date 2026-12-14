@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2209.13900",
+  "doi": null,
+  "title": "Disentangling Transfer in Continual Reinforcement Learning",
+  "year": 2022,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "transfer"
+  ],
+  "paper_id": "977dea45cac3e77352000527",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2209.13900v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2209.13900v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2209.13900",
+  "source_sha256": "94cbc35570722a2a9508f70f59f60298c5c694e0c23d0b94fee6a6e9a44b71a1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A Continual Learning Approach to Transfer Learning"
+  }
+}

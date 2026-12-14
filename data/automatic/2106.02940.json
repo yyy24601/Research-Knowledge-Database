@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2106.02940",
+  "doi": null,
+  "title": "Same State, Different Task: Continual Reinforcement Learning without Interference",
+  "year": 2022,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "8f4af696939624d553b5da3f",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2106.02940v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2106.02940v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2106.02940",
+  "source_sha256": "ee066c08335bc65039eb5ada70b5b66a2334d55ea1d236a060ea3d2a404a8b40",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a simple method, OWL, to address the problem of catastrophic forgetting.",
+    "research_question": "We propose a simple method, OWL, to address this challenge.",
+    "motivation": "To address the problem of catastrophic forgetting",
+    "novelty": "We propose a simple method, OWL, to address this challenge.",
+    "conclusion": "We propose a simple method, OWL, to address this challenge.",
+    "research_gap": "We propose a simple method, OWL, to address this challenge.",
+    "key_insight": "We propose a simple method, OWL, to address this challenge.",
+    "contributions": "We propose a simple method, OWL, to address this challenge.",
+    "key_findings": "We propose a simple method, OWL, to address this challenge."
+  }
+}

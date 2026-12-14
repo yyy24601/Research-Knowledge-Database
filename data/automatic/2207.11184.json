@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2207.11184",
+  "doi": null,
+  "title": "Multi-Faceted Distillation of Base-Novel Commonality for Few-shot Object Detection",
+  "year": 2022,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "685a6e58f98dc64d35558b71",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2207.11184v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2207.11184v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2207.11184",
+  "source_sha256": "62baf93e2fa7463bafa0f67495099c6bd8a18c5ccd0800b040f3ea1983a3b79e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Learning three types of class-agnostic commonalities between base and novel classes",
+    "motivation": "to learn three types of class-agnostic commonalities",
+    "key_insight": "A unified distillation framework based on a memory bank",
+    "contributions": "Learning three types of class-agnostic commonalities",
+    "methodology": "A unified distillation framework based on a memory bank"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2104.08786",
+  "doi": null,
+  "title": "Fantastically Ordered Prompts and Where to Find Them: Overcoming Few-Shot Prompt Order Sensitivity",
+  "year": 2022,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "722aba9ca2f5c2f8b7814d6c",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2104.08786v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2104.08786v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2104.08786",
+  "source_sha256": "ec7347cb5f2e0973be446a94d016fd821ec654f01dd4f091177b04d7d6d9e8f2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a generative approach to identifying permutations in language models that are able to perform well across a large range of tasks.",
+    "research_problem": "A few-shot approach to identifying permutations in GPT-3 language models",
+    "motivation": "to improve the performance of GPT-3",
+    "contributions": "We identify performant prompts for GPT-family models",
+    "key_findings": "We propose a generative development set to identify permutations that are a good fit for GPT-3"
+  }
+}

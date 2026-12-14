@@ -1,0 +1,34 @@
+{
+  "arxiv_id": null,
+  "doi": "10.24963/ijcai.2022/177",
+  "title": "Continual Semantic Segmentation Leveraging Image-level Labels and Rehearsal",
+  "year": 2022,
+  "venue": "IJCAI",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "replay"
+  ],
+  "paper_id": "a100d58d614ad2a90c2d4ba1",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://doi.org/10.24963/ijcai.2022/177",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.24963/ijcai.2022/177",
+  "source_provider": "crossref",
+  "source_identifier": "10.24963/ijcai.2022/177",
+  "source_sha256": "218c9424bf889a7dcd611d43240730a516909ec0f68f446499fd11f06b7c46e3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A weakly-supervised mechanism for continual semantic segmentation",
+    "research_question": "A weakly-supervised mechanism for continual semantic segmentation",
+    "motivation": "A novel rehearsal strategy for continuous semantic segmentation",
+    "novelty": "A novel rehearsal strategy for continuous semantic segmentation",
+    "contributions": "A weakly-supervised mechanism for continual semantic segmentation",
+    "methodology": "A weakly-supervised mechanism for continual semantic segmentation"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2206.11602",
+  "doi": null,
+  "title": "Prototype-Anchored Learning for Learning with Imperfect Annotations",
+  "year": 2022,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "73460a453c36839bf18eb6ce",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2206.11602v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2206.11602v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2206.11602",
+  "source_sha256": "c767b5172917ee4c969fa8e2c57cbe8a8a70c0e11f13bf26b161abfff25cd924",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel method for learning from imperfectly annotated data to learn unbiased classification models.",
+    "motivation": "to learn unbiased classification models from imperfectly annotated data",
+    "key_insight": "A simple yet effective method, namely prototype-anchored learning (PAL)",
+    "methodology": "A simple yet effective method, namely prototype-anchored learning (PAL)"
+  }
+}

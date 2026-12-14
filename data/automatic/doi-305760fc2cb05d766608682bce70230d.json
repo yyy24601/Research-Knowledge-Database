@@ -1,0 +1,30 @@
+{
+  "arxiv_id": null,
+  "doi": "10.24963/ijcai.2022/329",
+  "title": "CERT: Continual Pre-training on Sketches for Library-oriented Code Generation",
+  "year": 2022,
+  "venue": "IJCAI",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "bd34ff10ec234834f343d0da",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://doi.org/10.24963/ijcai.2022/329",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.24963/ijcai.2022/329",
+  "source_provider": "crossref",
+  "source_identifier": "10.24963/ijcai.2022/329",
+  "source_sha256": "0283adf8f642072d0065e11ca6d13851e7ec393a3c0cef753b92f49fe123058d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a model for library-oriented code generation using unlabelled data.",
+    "motivation": "to train a model for library-oriented code generation"
+  }
+}

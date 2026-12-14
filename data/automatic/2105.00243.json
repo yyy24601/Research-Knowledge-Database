@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2105.00243",
+  "doi": null,
+  "title": "FedProto: Federated Prototype Learning across Heterogeneous Clients",
+  "year": 2022,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "federated-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "82109a45b35ab8a0bab76d64",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2105.00243v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2105.00243v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2105.00243",
+  "source_sha256": "8db1b65eadbe01acc29e18fe5fe3b0d366a3a4d3ba650dd8071ae29291283df7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel federated prototype learning framework for federated learning.",
+    "research_problem": "Heterogeneity across clients in federated learning",
+    "motivation": "To improve the tolerance to heterogeneity",
+    "novelty": "A novel federated prototype learning framework",
+    "contributions": "A novel federated prototype learning framework",
+    "key_findings": "A novel federated prototype learning framework"
+  }
+}

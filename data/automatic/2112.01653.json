@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2112.01653",
+  "doi": null,
+  "title": "Learning Curves for Continual Learning in Neural Networks: Self-Knowledge Transfer and Forgetting",
+  "year": 2022,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "transfer"
+  ],
+  "paper_id": "9ab7175cdefbec549a11aeae",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2112.01653v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2112.01653v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2112.01653",
+  "source_sha256": "fcd180e121de9bcffd91d9d76d9b3c76027caa3d4431af0de6c84fb56d80956d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We investigate the generalization of neural networks in a case of continual learning.",
+    "research_question": "We investigate the generalization of neural networks in the neural tangent kernel regime that continually learn target functions from task to task.",
+    "motivation": "To deepen our understanding of sequential training",
+    "novelty": "We investigate the generalization of neural networks in the neural tangent kernel regime.",
+    "key_findings": "We empirically confirm these improvements and deterioration as self-knowledge transfer and forgetting in realistic training of deep neural networks."
+  }
+}

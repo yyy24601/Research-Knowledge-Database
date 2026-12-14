@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2207.10659",
+  "doi": null,
+  "title": "Novel Class Discovery without Forgetting",
+  "year": 2022,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "d085cde2be0d8a3838453af6",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2207.10659v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2207.10659v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2207.10659",
+  "source_sha256": "5c49488e547f83b471b154d7361458a870c356b05c5641e8b3ea0564782b44e1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Novel Class Discovery without Forgetting",
+    "research_question": "novel class discovery without forgetting",
+    "motivation": "to improve the performance of NCDwF",
+    "novelty": "Novel Class Discovery without Forgetting",
+    "key_insight": "Novel Class Discovery without Forgetting",
+    "contributions": "novel class discovery without forgetting",
+    "methodology": "novel class discovery without forgetting",
+    "key_findings": "novel class discovery without forgetting"
+  }
+}

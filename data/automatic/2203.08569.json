@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2203.08569",
+  "doi": null,
+  "title": "PMAL: Open Set Recognition via Robust Prototype Mining",
+  "year": 2022,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "c6a52bd8bcc70f79de340737",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2203.08569v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2203.08569v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2203.08569",
+  "source_sha256": "ef2503f00319e6c4e3f15632e7da6f1e6ac78b2d388cb2f206a88e91c42dc5b6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel framework for prototyping and learning open set representations.",
+    "research_problem": "Prototype Mining And Learning",
+    "research_question": "A novel Prototype Mining And Learning framework",
+    "motivation": "A novel Prototype Mining And Learning framework",
+    "novelty": "A novel Prototype Mining And Learning framework",
+    "key_insight": "Prototype Mining And Learning",
+    "contributions": "A novel Prototype Mining And Learning framework",
+    "methodology": "Prototype Mining And Learning",
+    "key_findings": "A novel Prototype Mining And Learning framework"
+  }
+}

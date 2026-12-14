@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2201.12604",
+  "doi": null,
+  "title": "Learning Fast, Learning Slow: A General Continual Learning Method based on Complementary Learning System",
+  "year": 2022,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "cd43c7217c3ba2260542e08a",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2201.12604v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2201.12604v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2201.12604",
+  "source_sha256": "707f8b341ce6df5a5b0f7d1be4a99ccefa3a2fdbb94cff4f3f12857d26dcac74",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to accumulate and retain knowledge"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2203.03970",
+  "doi": null,
+  "title": "On Generalizing Beyond Domains in Cross-Domain Continual Learning",
+  "year": 2022,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "a16a8d3a05e6796b809c7d7b",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2203.03970v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2203.03970v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2203.03970",
+  "source_sha256": "b9b22e48f6195bad83ea24c5545828f9d4e2fde37df719d8eb2c0197febb4c14",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Continuous learning under domain shifts",
+    "key_insight": "A more realistic scenario of continual learning under domain shifts",
+    "methodology": "Continuous learning under domain shifts"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2112.00911",
+  "doi": null,
+  "title": "ProtGNN: Towards Self-Explaining Graph Neural Networks",
+  "year": 2022,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "bf23cbcee85d06dbd49ecc13",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2112.00911v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2112.00911v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2112.00911",
+  "source_sha256": "60f0063c7d9657e7aab9ba57e2f89f6751482135b0afa4ebffbf92f5c5001e22",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Prototype Graph Neural Network",
+    "research_question": "Prototype Graph Neural Network",
+    "motivation": "To provide a new perspective on the explanations of GNNs",
+    "novelty": "Prototype Graph Neural Network",
+    "conclusion": "Prototype Graph Neural Network",
+    "research_gap": "Prototype Graph Neural Network",
+    "key_insight": "Prototype Graph Neural Network",
+    "contributions": "Prototype Graph Neural Network",
+    "methodology": "Prototype Graph Neural Network",
+    "key_findings": "Prototype Graph Neural Network"
+  }
+}

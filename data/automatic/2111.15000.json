@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2111.15000",
+  "doi": null,
+  "title": "Deformable ProtoPNet: An Interpretable Image Classifier Using Deformable Prototypes",
+  "year": 2022,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "c31864ccd0aeac67dfdf3deb",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2111.15000v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2111.15000v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2111.15000",
+  "source_sha256": "3a2e722653546663e3a59d7f0980423e9755820fab2ecbb8c86ca7422c803886",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Deformable prototypical part network",
+    "research_question": "A deformable prototypical part network",
+    "conclusion": "We present a deformable prototypical part network (Deformable ProtoPNet)",
+    "key_insight": "A deformable prototypical part network",
+    "contributions": "A deformable prototypical part network",
+    "methodology": "Deformable prototypical part network",
+    "key_findings": "A Deformable ProtoPNet can explicitly capture pose variations and context"
+  }
+}

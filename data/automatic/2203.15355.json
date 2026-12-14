@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2203.15355",
+  "doi": null,
+  "title": "Online Continual Learning on a Contaminated Data Stream with Blurry Task Boundaries",
+  "year": 2022,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "4bae6e796f0d5130ea0685fa",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2203.15355v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2203.15355v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2203.15355",
+  "source_sha256": "d111554c16f7fb93a4a6e0dc3a0b92b7c657e1ad5350410e7409d05e1ea98e0f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "diversity and purity of examples",
+    "conclusion": "balance diversity and purity in the episodic memory of continual learning models",
+    "research_gap": "diversity and purity of examples",
+    "contributions": "A novel strategy to manage and use the memory",
+    "key_findings": "diversity and purity in the episodic memory of continual learning models"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2204.04799",
+  "doi": null,
+  "title": "DualPrompt: Complementary Prompting for Rehearsal-free Continual Learning",
+  "year": 2022,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "parameter-efficient",
+    "replay"
+  ],
+  "paper_id": "7426d69ab59f0fa6ccc6bd73",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2204.04799v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2204.04799v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2204.04799",
+  "source_sha256": "5917e66f6bf1a533223560338d1f6cd6895ec779de440e1073a77da9a869fdde",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "DualPrompt is a simple yet effective framework for continuous learning."
+  }
+}

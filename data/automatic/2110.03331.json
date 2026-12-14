@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2110.03331",
+  "doi": null,
+  "title": "CLEVA-Compass: A Continual Learning EValuation Assessment Compass to Promote Research Transparency and Comparability",
+  "year": 2022,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "3b1e4316b0b83566dc609c67",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2110.03331v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2110.03331v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2110.03331",
+  "source_sha256": "88d8334eb5301b3a287bf1ae9552e905764e68044f166ac8fd28d444917ae07a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "CLEVA-Compass: Continual Learning EValuation Assessment Compass",
+    "research_question": "Continual Learning EValuation Assessment Compass",
+    "motivation": "Continual Learning EValuation Assessment Compass"
+  }
+}

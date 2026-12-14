@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2210.06579",
+  "doi": null,
+  "title": "Task-Free Continual Learning via Online Discrepancy Distance Learning",
+  "year": 2022,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "810a9bf8477095726cf0311f",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2210.06579v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2210.06579v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2210.06579",
+  "source_sha256": "00296767002062482034822ada276b35438c34187216b2262767c4fb3c9f9abf",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new theoretical framework for TFCL is proposed.",
+    "motivation": "A new theoretical framework for forgetting analysis during TFCL",
+    "research_gap": "A new theoretical analysis framework",
+    "key_insight": "A new theoretical analysis framework",
+    "contributions": "A new theoretical analysis framework",
+    "methodology": "A new theoretical analysis framework",
+    "key_findings": "A new theoretical framework for forgetting analysis during Task-Free Continual Learning"
+  }
+}

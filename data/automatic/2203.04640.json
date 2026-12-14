@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2203.04640",
+  "doi": null,
+  "title": "Memory Efficient Continual Learning with Transformers",
+  "year": 2022,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "69db17aedcdcdc94a5a6030f",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2203.04640v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2203.04640v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2203.04640",
+  "source_sha256": "50e92a6c7c1a5ba719166259396656c8521200dd13f43fdce5a03b08297e4a0f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to train a model incrementally"
+  }
+}

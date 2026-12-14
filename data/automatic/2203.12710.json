@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2203.12710",
+  "doi": null,
+  "title": "The Challenges of Continuous Self-Supervised Learning",
+  "year": 2022,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "496d3ba811140ae0ad9ca34e",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2203.12710v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2203.12710v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2203.12710",
+  "source_sha256": "81c469427cfd9880194f9d24188302a72178b8b3eba0c8bf7d4b40c702f65a5d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to learn representations from data in-the-wild"
+  }
+}

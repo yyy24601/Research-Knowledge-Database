@@ -1,0 +1,36 @@
+{
+  "arxiv_id": null,
+  "doi": "10.24963/ijcai.2022/446",
+  "title": "Learning from Students: Online Contrastive Distillation Network for General Continual Learning",
+  "year": 2022,
+  "venue": "IJCAI",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "regularization"
+  ],
+  "paper_id": "440e83df52ac4a2f2efca2af",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://doi.org/10.24963/ijcai.2022/446",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.24963/ijcai.2022/446",
+  "source_provider": "crossref",
+  "source_identifier": "10.24963/ijcai.2022/446",
+  "source_sha256": "45e68babbf93632c1ab1a494b00f6cd29438e0280dea42fa9ec67bf0dfd3a86f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Online Contrastive Distillation Network",
+    "research_question": "The goal of General Continual Learning",
+    "motivation": "to achieve promise performance on GCL",
+    "research_gap": "robust to model changes",
+    "key_insight": "Online Contrastive Distillation Network",
+    "contributions": "Online Contrastive Distillation Network",
+    "methodology": "Online Contrastive Distillation Network"
+  }
+}

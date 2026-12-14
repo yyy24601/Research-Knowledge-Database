@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2104.14805",
+  "doi": null,
+  "title": "Few-Shot Video Object Detection",
+  "year": 2022,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "61095e1776272078a1ce3ebf",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2104.14805v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2104.14805v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2104.14805",
+  "source_sha256": "12f8351726e2eed480e5680ef4ccd79d7b861513347aee2e2ff7b8c62ecfe98e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Few-Shot Video Object Detection",
+    "motivation": "to improve the performance of few-shot video object detection",
+    "key_insight": "Few-Shot Video Object Detection",
+    "contributions": "Few-Shot Video Object Detection",
+    "key_findings": "A novel Tube Proposal Network"
+  }
+}

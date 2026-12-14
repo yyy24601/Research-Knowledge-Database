@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2112.01882",
+  "doi": null,
+  "title": "Incremental Learning in Semantic Segmentation from Image Labels",
+  "year": 2022,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "72514f110e784fd99505ec3a",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2112.01882v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2112.01882v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2112.01882",
+  "source_sha256": "6fa613d5dd6cb332591603b7f1d4fe487e975f0d04c2c4e7b9156a039a984483",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Weakly Incremental Learning for Semantic Segmentation",
+    "research_question": "Weakly Incremental Learning for Semantic Segmentation",
+    "motivation": "Weakly Incremental Learning for Semantic Segmentation",
+    "novelty": "Weakly Incremental Learning for Semantic Segmentation",
+    "research_gap": "Weakly Incremental Learning for Semantic Segmentation",
+    "key_insight": "Weakly Incremental Learning for Semantic Segmentation",
+    "contributions": "Weakly Incremental Learning for Semantic Segmentation",
+    "methodology": "Weakly Incremental Learning for Semantic Segmentation",
+    "key_findings": "Weakly Incremental Learning for Semantic Segmentation"
+  }
+}

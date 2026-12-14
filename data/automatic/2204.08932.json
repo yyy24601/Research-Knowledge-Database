@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2204.08932",
+  "doi": null,
+  "title": "Learning to Imagine: Diversify Memory for Incremental Learning using Unlabeled Data",
+  "year": 2022,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "2e67a2be05c72782f761df66",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2204.08932v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2204.08932v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2204.08932",
+  "source_sha256": "73cdc25e231b03bf85a69605859812725e70976439193433be12d9720185edb1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to overcome catastrophic forgetting",
+    "contributions": "A learnable feature generator to diversify exemplars",
+    "methodology": "A learnable feature generator"
+  }
+}

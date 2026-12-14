@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2207.11169",
+  "doi": null,
+  "title": "Rethinking Few-Shot Object Detection on a Multi-Domain Benchmark",
+  "year": 2022,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "532d75cd5da54386dec34e48",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2207.11169v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2207.11169v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2207.11169",
+  "source_sha256": "e5b466fae97f9cf248f33dcc4106e3f87b0c8887baf70365f9ab0ad95fac544e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Few-shot object detection",
+    "motivation": "to evaluate FSOD algorithms",
+    "key_insight": "Multi-dOmain Few-Shot Object Detection",
+    "methodology": "Multi-dOmain Few-Shot Object Detection"
+  }
+}
