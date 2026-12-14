@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2511.07798",
+  "doi": "10.1609/aaai.v40i5.37338",
+  "title": "Divide-and-Conquer Decoupled Network for Cross-Domain Few-Shot Segmentation",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization",
+    "few-shot-learning"
+  ],
+  "paper_id": "0e87e760488b85ca4bdcbafb",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://doi.org/10.1609/aaai.v40i5.37338",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1609/aaai.v40i5.37338",
+  "source_provider": "crossref",
+  "source_identifier": "10.1609/aaai.v40i5.37338",
+  "source_sha256": "458cf54a2a5c51e4418fb3527f3543c3b2bcc17ca9b8535508ca955c5f9db169",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Cross-domain few-shot segmentation",
+    "research_question": "We propose a Divide-and-Conquer Decoupled Network (DCDNet)",
+    "conclusion": "We propose a Divide-and-Conquer Decoupled Network (DCDNet)",
+    "research_gap": "a new state-of-the-art for cross-domain few-shot segmentation",
+    "key_insight": "Divide-and-Conquer Decoupled Network",
+    "contributions": "A new state-of-the-art for cross-domain few-shot segmentation",
+    "key_findings": "We propose a Divide-and-Conquer Decoupled Network (DCDNet)"
+  }
+}

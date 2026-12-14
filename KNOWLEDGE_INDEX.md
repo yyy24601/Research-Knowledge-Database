@@ -2,7 +2,7 @@
 
 Machine candidates are not reviewed. Missing fields are unknown.
 
-Distinct cards: 354; focus-topic candidates: 344; intersection candidates: 336; minimum screening fields: 72.
+Distinct cards: 358; focus-topic candidates: 348; intersection candidates: 336; minimum screening fields: 73.
 
 [Detailed progress and field coverage](data/progress.json)
 
@@ -121,6 +121,7 @@ Distinct cards: 354; focus-topic candidates: 344; intersection candidates: 336; 
 | TART: Improved Few-shot Text Classification Using Task-Adaptive Reference Transformation | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://arxiv.org/abs/2306.02175v1) |
 | Compositional Prototypical Networks for Few-Shot Classification | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/2306.06584v1) |
 | Knowledge Transfer-Driven Few-Shot Class-Incremental Learning | abstract | machine_candidate_unreviewed | 7 | [Abstract](http://arxiv.org/abs/2306.10942v1) |
+| FedET: A Communication-Efficient Federated Class-Incremental Learning Framework Based on Enhanced Transformer | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://doi.org/10.24963/ijcai.2023/443) |
 | LPN: Language-guided Prototypical Network for few-shot classification | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://arxiv.org/abs/2307.01515v3) |
 | S3C: Self-Supervised Stochastic Classifiers for Few-Shot Class-Incremental Learning | abstract | machine_candidate_unreviewed | 6 | [Abstract](http://arxiv.org/abs/2307.02246v1) |
 | RanPAC: Random Projections and Pre-trained Models for Continual Learning | abstract | machine_candidate_unreviewed | 2 | [Abstract](http://arxiv.org/abs/2307.02251v3) |
@@ -175,6 +176,7 @@ Distinct cards: 354; focus-topic candidates: 344; intersection candidates: 336; 
 | FedProK: Trustworthy Federated Class-Incremental Learning via Prototypical Feature Knowledge Transfer | abstract | machine_candidate_unreviewed | 5 | [Abstract](http://arxiv.org/abs/2405.02685v1) |
 | Delve into Base-Novel Confusion: Redundancy Exploration for Few-Shot Class-Incremental Learning | abstract | machine_candidate_unreviewed | 10 | [Abstract](http://arxiv.org/abs/2405.04918v1) |
 | Few-Shot Class Incremental Learning via Robust Transformer Approach | abstract | machine_candidate_unreviewed | 1 | [Abstract](http://arxiv.org/abs/2405.05984v1) |
+| ActiveLLM: Large Language Model-Based Active Learning for Textual Few-Shot Scenarios | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://doi.org/10.1162/tacl.a.63) |
 | Bayesian Learning-driven Prototypical Contrastive Loss for Class-Incremental Learning | abstract | machine_candidate_unreviewed | 6 | [Abstract](http://arxiv.org/abs/2405.11067v3) |
 | InfRS: Incremental Few-Shot Object Detection in Remote Sensing Images | abstract | machine_candidate_unreviewed | 2 | [Abstract](http://arxiv.org/abs/2405.11293v1) |
 | Consistency-Guided Asynchronous Contrastive Tuning for Few-Shot Class-Incremental Tuning of Foundation Models | abstract | machine_candidate_unreviewed | 9 | [Abstract](http://arxiv.org/abs/2405.16625v2) |
@@ -274,6 +276,7 @@ Distinct cards: 354; focus-topic candidates: 344; intersection candidates: 336; 
 | Diffusion-Classifier Synergy: Reward-Aligned Learning via Mutual Boosting Loop for FSCIL | abstract | machine_candidate_unreviewed | 2 | [Abstract](http://arxiv.org/abs/2510.03608v3) |
 | SAFA-SNN: Sparsity-Aware On-Device Few-Shot Class-Incremental Learning with Fast-Adaptive Structure of Spiking Neural Network | abstract | machine_candidate_unreviewed | 2 | [Abstract](http://arxiv.org/abs/2510.03648v2) |
 | Class Incremental Medical Image Segmentation via Prototype-Guided Calibration and Dual-Aligned Distillation | abstract | machine_candidate_unreviewed | 10 | [Abstract](http://arxiv.org/abs/2511.07749v2) |
+| Divide-and-Conquer Decoupled Network for Cross-Domain Few-Shot Segmentation | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://doi.org/10.1609/aaai.v40i5.37338) |
 | Libra-MIL: Multimodal Prototypes Stereoscopic Infused with Task-specific Language Priors for Few-shot Whole Slide Image Classification | abstract | machine_candidate_unreviewed | 9 | [Abstract](http://arxiv.org/abs/2511.07941v1) |
 | BOFA: Bridge-Layer Orthogonal Low-Rank Fusion for CLIP-Based Class-Incremental Learning | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://doi.org/10.1609/aaai.v40i27.39461) |
 | Breaking Forgetting: Training-Free Few-Shot Class-Incremental Learning via Conditional Diffusion | abstract | machine_candidate_unreviewed | 7 | [Abstract](http://arxiv.org/abs/2511.18516v1) |
@@ -338,6 +341,7 @@ Distinct cards: 354; focus-topic candidates: 344; intersection candidates: 336; 
 | FEW-Shot Continual Learning with Weight Alignment and Positive Enhancement for Bioacoustic Event Detection | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://openalex.org/W4372266808) |
 | Disentangled Prototype-Guided Dynamic Memory Replay for Continual Learning in Acoustic Signal Classification | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://openalex.org/W4403447163) |
 | Few-Shot Class-Incremental Learning via Relation Knowledge Distillation | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://doi.org/10.1609/aaai.v35i2.16213) |
+| Class-Incremental Instance Segmentation via Multi-Teacher Networks | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://doi.org/10.1609/aaai.v35i2.16238) |
 | GSPA-3D: Geometric-Semantic Prototype Augmentation for 3D FSCIL | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://openalex.org/W7169789053) |
 | Few-Shot Continual Learning for Audio Classification | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://openalex.org/W3160262112) |
 | A few-shot class-incremental fault diagnosis model for non-analytical indicator diagrams based on serialization and contrastive learning | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://doi.org/10.1088/1361-6501/aec0b8) |

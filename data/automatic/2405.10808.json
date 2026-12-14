@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2405.10808",
+  "doi": "10.1162/tacl.a.63",
+  "title": "ActiveLLM: Large Language Model-Based Active Learning for Textual Few-Shot Scenarios",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "0fc4383e8bd52a570ef7dc52",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://doi.org/10.1162/tacl.a.63",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1162/tacl.a.63",
+  "source_provider": "crossref",
+  "source_identifier": "10.1162/tacl.a.63",
+  "source_sha256": "11ea1a283f07fb058ed9d77b5f833c5f6e7dbcda469f5a9089c7fa2811777ada",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "ActiveLLM improves the classification performance of BERT classifiers in few-shot scenarios",
+    "contributions": "ActiveLLM improves model performance across various learning setups"
+  }
+}

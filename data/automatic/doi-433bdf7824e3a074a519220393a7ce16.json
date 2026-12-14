@@ -1,0 +1,35 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1609/aaai.v35i2.16238",
+  "title": "Class-Incremental Instance Segmentation via Multi-Teacher Networks",
+  "year": 2021,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "c69a12c4b6e258774ecce3c6",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://doi.org/10.1609/aaai.v35i2.16238",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1609/aaai.v35i2.16238",
+  "source_provider": "crossref",
+  "source_identifier": "10.1609/aaai.v35i2.16238",
+  "source_sha256": "2dfd7aac14426fd5f56f37d2185483a8def7c4837949fea75856f5fa9a3efe1b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A method for incremental instance segmentation",
+    "motivation": "to address the problems of incremental learning",
+    "key_insight": "A method for incremental instance segmentation",
+    "contributions": "A method for incremental instance segmentation",
+    "methodology": "A method for incremental instance segmentation"
+  }
+}
