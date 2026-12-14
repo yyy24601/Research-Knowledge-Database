@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2508.09874",
+  "doi": null,
+  "title": "Memory Decoder: A Pretrained, Plug-and-Play Memory for Large Language Models",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "RRL",
+    "domain-adaptation",
+    "foundation-model"
+  ],
+  "paper_id": "c6928d429a61a4eb79d06bcb",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2508.09874v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.09874v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.09874",
+  "source_sha256": "598d768b419406cf8e9eac1f72eb38eb3195e13e33baa207e747837b6ba9bd22",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A plug-and-play memory architecture that enables efficient domain adaptation",
+    "novelty": "Memory Decoder enables efficient domain adaptation without changing the original model's parameters",
+    "key_findings": "Memory Decoder enables efficient domain adaptation without changing the original model's parameters"
+  }
+}

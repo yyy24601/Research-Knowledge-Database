@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2509.17552",
+  "doi": null,
+  "title": "Can LLMs Reason Over Non-Text Modalities in a Training-Free Manner? A Case Study with In-Context Representation Learning",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "d17a30163bfce0fdbf312405",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2509.17552v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.17552v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.17552",
+  "source_sha256": "463c11b653a86ac6b33d41ac492bf36e8be1ef43e95325eb5f49b2244e2b27e6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "In-Context Representation Learning",
+    "motivation": "To explore the feasibility of integrating non-text modality representations into text-based LLMs",
+    "key_insight": "In-Context Representation Learning",
+    "contributions": "In-Context Representation Learning",
+    "methodology": "In-Context Representation Learning"
+  }
+}

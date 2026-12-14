@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2501.14497",
+  "doi": null,
+  "title": "Evaluating and Improving Graph to Text Generation with Large Language Models",
+  "year": 2025,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "d6a72b718e4ee8d5b3d643a0",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2501.14497v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.14497v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.14497",
+  "source_sha256": "101beca1bf8c85cbf524ac2944f9e7f98685b3eb93157687e4c4f845b55ccc22",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We evaluate the prompting strategies of open-source large language models on graph-to-text generation tasks.",
+    "research_problem": "graph-to-text generation",
+    "motivation": "to improve graph-to-text generation",
+    "novelty": "A new graph-to-text dataset",
+    "key_insight": "A new graph-to-text dataset",
+    "contributions": "Improved graph-to-text generation",
+    "methodology": "A few-shot sample selection method"
+  }
+}

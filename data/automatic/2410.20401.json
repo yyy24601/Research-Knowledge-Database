@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2410.20401",
+  "doi": null,
+  "title": "Prototypical Extreme Multi-label Classification with a Dynamic Margin Loss",
+  "year": 2025,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "c6856a03577dc04b0ecf8ae9",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2410.20401v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2410.20401v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2410.20401",
+  "source_sha256": "e486711741dee8a29f55a1f9dd707406010a8b6700cb0a6f5d201bb2fb1add7d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "PRIME is a novel contrastive learning technique for XMC that reconciles efficiency and performance surpassing brute-force approaches."
+  }
+}

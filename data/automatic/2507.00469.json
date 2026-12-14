@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2507.00469",
+  "doi": null,
+  "title": "Bisecle: Binding and Separation in Continual Learning for Video Language Understanding",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "e57c5dcc0f63e8defd85f71a",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2507.00469v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.00469v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.00469",
+  "source_sha256": "cab1a3745530cbf494cb6f6bfd3a81d57c6c3111db0420270da6e98c61efef33",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel method for continuous learning of video-language visual language models.",
+    "research_problem": "Bisecle for video-language continual learning",
+    "research_question": "Bisecle for video-language continual learning",
+    "motivation": "to improve video-language continual learning",
+    "novelty": "Bisecle for video-language continual learning",
+    "conclusion": "We propose Bisecle for video-language continual learning",
+    "contributions": "Bisecle for video-language continual learning",
+    "key_findings": "Bisecle for video-language continual learning"
+  }
+}

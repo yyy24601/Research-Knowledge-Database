@@ -1,0 +1,42 @@
+{
+  "arxiv_id": "2505.16860",
+  "doi": null,
+  "title": "GCAL: Adapting Graph Models to Evolving Domain Shifts",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "RRL",
+    "domain-adaptation",
+    "information-theory"
+  ],
+  "paper_id": "e0a2db80c6ed8487b695498d",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2505.16860v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.16860v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.16860",
+  "source_sha256": "81732eb22204138afdb33af2762b4250e93f71de65e25004b3a31a06d28de154",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Graph Continual Adaptive Learning (GCAL) is a bilevel optimization strategy for adapting graph domains to multiple out-of-distribution graphs.",
+    "research_problem": "Graph Continual Adaptive Learning",
+    "research_question": "Graph Continual Adaptive Learning",
+    "motivation": "Graph Continual Adaptive Learning",
+    "novelty": "Graph Continual Adaptive Learning",
+    "conclusion": "Graph Continual Adaptive Learning (GCAL)",
+    "research_gap": "Graph Continual Adaptive Learning",
+    "key_insight": "Graph Continual Adaptive Learning",
+    "contributions": "Graph Continual Adaptive Learning",
+    "methodology": "Graph Continual Adaptive Learning",
+    "key_findings": "Graph Continual Adaptive Learning"
+  }
+}

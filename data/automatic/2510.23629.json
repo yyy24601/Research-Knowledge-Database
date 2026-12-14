@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2510.23629",
+  "doi": null,
+  "title": "Chain of Execution Supervision Promotes General Reasoning in Large Language Models",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "df59ac87636bdba614b7b005",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2510.23629v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.23629v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.23629",
+  "source_sha256": "20502c7217e973dee1afad05215523105ac3eea7ca9f8845801d4014104a2520",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We evaluate TracePile, a large-scale corpus of 2.6 million samples, and show consistent improvements in LLaMA3.1-8B.",
+    "motivation": "to improve reasoning in code"
+  }
+}

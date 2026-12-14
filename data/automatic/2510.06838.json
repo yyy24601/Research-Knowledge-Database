@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2510.06838",
+  "doi": null,
+  "title": "Crossing Domains without Labels: Distant Supervision for Term Extraction",
+  "year": 2025,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "cf2f34c2ae96a64414d70872",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2510.06838v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.06838v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.06838",
+  "source_sha256": "ce5a07750de81c9ace5c7218a552706ba57d5df07dd08bb05d85928003a9a2e3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a robust LLM-based model for automatic term extraction.",
+    "research_problem": "Automatic Term Extraction (ATE)",
+    "research_question": "A comprehensive benchmark spanning seven diverse domains",
+    "key_insight": "A robust LLM-based model for automatic term extraction",
+    "contributions": "A robust, scalable, and realistic evaluation setting for automatic term extraction",
+    "methodology": "A comprehensive benchmark spanning seven diverse domains",
+    "future_work": "A comprehensive benchmark spanning seven diverse domains"
+  }
+}

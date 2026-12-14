@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2412.05710",
+  "doi": null,
+  "title": "PromptRefine: Enhancing Few-Shot Performance on Low-Resource Indic Languages with Example Selection from Related Example Banks",
+  "year": 2025,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "multi-task-learning"
+  ],
+  "paper_id": "c00d0b1b3f8b6ef8d084a720",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2412.05710v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2412.05710v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2412.05710",
+  "source_sha256": "4325e71d226a902c2effc89f477e303173a2118a95afae06e2ee6d009d002656",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "PromptRefine is a novel Alternating Minimization approach for in-context learning on low-resource Indic languages.",
+    "motivation": "To improve in-context learning performance on low-resource Indic languages",
+    "novelty": "PromptRefine improves in-context learning performance on low-resource Indic languages",
+    "conclusion": "PromptRefine significantly outperforms existing frameworks for retrieving examples",
+    "contributions": "PromptRefine improves in-context learning on low-resource Indic languages",
+    "key_findings": "PromptRefine significantly outperforms existing frameworks for retrieving examples"
+  }
+}

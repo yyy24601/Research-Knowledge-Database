@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2504.12712",
+  "doi": null,
+  "title": "Convergence and Implicit Bias of Gradient Descent on Continual Linear Classification",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "e659ea135e543ffc0c66f882",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2504.12712v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.12712v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.12712",
+  "source_sha256": "3aaa0d8da1964fc78833491a8b71a6272a853713e0dd6c99eb6f8ac62e0d92a0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We study continuous learning on multiple linear classification tasks by sequentially running gradient descent for a fixed budget of iterations per task. We present a non-asymptotic analysis on cycle-averaged forgetting,",
+    "research_problem": "Continuous learning on multiple linear classification tasks by sequentially running gradient descent",
+    "novelty": "The directional convergence of the trained linear classifier to the joint max-margin solution"
+  }
+}

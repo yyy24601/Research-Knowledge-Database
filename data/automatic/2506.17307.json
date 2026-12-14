@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2506.17307",
+  "doi": null,
+  "title": "Learning to Adapt Frozen CLIP for Few-Shot Test-Time Domain Adaptation",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation",
+    "few-shot-learning"
+  ],
+  "paper_id": "c6beaa25bbf2b700780a00ae",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2506.17307v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.17307v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.17307",
+  "source_sha256": "abd78410e34738a4b07aa804b5ca66b63b31f65d62c157d3bdf57a9d999c2b29",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel domain-aware approach to adaptive model adaptation to a specific domain.",
+    "research_problem": "Few-shot Test-Time Domain Adaptation",
+    "motivation": "to learn domain-specific prompts",
+    "key_findings": "A domain-aware approach to adaptive model adaptation"
+  }
+}

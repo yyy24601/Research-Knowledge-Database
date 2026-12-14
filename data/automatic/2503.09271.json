@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2503.09271",
+  "doi": null,
+  "title": "DitHub: A Modular Framework for Incremental Open-Vocabulary Object Detection",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "model-merging",
+    "modular"
+  ],
+  "paper_id": "c1d68eac50f831c6d2a1947b",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2503.09271v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.09271v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.09271",
+  "source_sha256": "dca252d62c6141195219fec675722630edc0c9fee53c2bf4cbac26135f00b042",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to build and maintain a library of efficient adaptation modules"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2504.09522",
+  "doi": null,
+  "title": "How new data permeates LLM knowledge and how to dilute it",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "bed4fee14181cfea6ecb2e67",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2504.09522v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.09522v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.09522",
+  "source_sha256": "9bc3593d3f1e4a434019f388af9d72fc63468dbb619033842e3944f96cda5c49",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel approach to modulate the priming effect of new knowledge in language models.",
+    "research_problem": "Priming effect of new knowledge permeates language models",
+    "research_question": "The priming effect of new knowledge",
+    "motivation": "to improve the specificity of knowledge insertion in language models",
+    "research_gap": "We propose a stepping-stone text augmentation strategy and a ignore-k update pruning method to reduce undesirable priming effects.",
+    "key_findings": "Priming effect of new knowledge permeates through LLM's existing knowledge base"
+  }
+}

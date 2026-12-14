@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2409.14623",
+  "doi": null,
+  "title": "From Lazy to Rich: Exact Learning Dynamics in Deep Linear Networks",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "d2c01f7c9151f592c7a6be91",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2409.14623v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.14623v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.14623",
+  "source_sha256": "e9359e65aed69aba1008fc8ab6ad5f8a1179e71b814eddd9de9d8fec8adcb500",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "We investigate how initialization influences learning dynamics in deep linear neural networks",
+    "motivation": "to explore the impact of weight initialization on learning dynamics in deep neural networks",
+    "conclusion": "We explore how initialization influences learning dynamics in deep linear neural networks",
+    "contributions": "We explore how initialization influences learning dynamics in deep linear neural networks"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2406.04772",
+  "doi": null,
+  "title": "REP: Resource-Efficient Prompting for Rehearsal-Free Continual Learning",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "parameter-efficient",
+    "replay"
+  ],
+  "paper_id": "b5c03c96c435ca317586e6b6",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2406.04772v6",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.04772v6",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.04772",
+  "source_sha256": "9472f4ac35d6de746a4909ea6d6031170bc6a1a3fb11ea7b1cf5e5672664e5f2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose resource-efficient prompting (REP) for a novel method for rehearsing continuous learning."
+  }
+}

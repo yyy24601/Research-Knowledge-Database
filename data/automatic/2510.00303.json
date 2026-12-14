@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2510.00303",
+  "doi": null,
+  "title": "Looking Beyond the Known: Towards a Data Discovery Guided Open-World Object Detection",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "c12f85aa3c330abee0c15f8e",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2510.00303v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.00303v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.00303",
+  "source_sha256": "2a863fd0077b3a5b8e533185bca3b1af53ac5f2ee704efc867913941683f8204",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Combinatorial Open-World Detection",
+    "research_question": "Combinatorial Open-World Detection",
+    "novelty": "Combinatorial Open-World Detection",
+    "key_insight": "Combinatorial Open-World Detection",
+    "contributions": "Combinatorial Open-World Detection",
+    "methodology": "Combinatorial Open-World Detection",
+    "key_findings": "Combinatorial Open-World Detection"
+  }
+}

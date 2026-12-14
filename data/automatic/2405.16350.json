@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2405.16350",
+  "doi": null,
+  "title": "A Second-Order Perspective on Model Compositionality and Incremental Learning",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "cd9dc8f03c33cc320367f85d",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2405.16350v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.16350v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.16350",
+  "source_sha256": "9592ed43e224506593ac57ee9e9fdf6a625d2ad6d6d957503a7d744d8a26dc1a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a second-order Taylor approximation of the loss function to define compositionality in non-linear networks.",
+    "motivation": "to demystify compositionality in standard non-linear networks",
+    "key_findings": "The second-order Taylor approximation of the loss function"
+  }
+}

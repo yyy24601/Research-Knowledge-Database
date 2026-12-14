@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2507.22887",
+  "doi": null,
+  "title": "Where to show Demos in Your Prompt: A Positional Bias of In-Context Learning",
+  "year": 2025,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "b801eb54d7cc1ab79742a513",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2507.22887v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.22887v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.22887",
+  "source_sha256": "e3e3cdcb2ff5d8715009012f1e252d5ecfa59b21a5069a9d75fdb4538e69f248",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a systematic evaluation pipeline to study the positional bias of in-context learning.",
+    "research_problem": "Positional bias of in-context learning",
+    "research_question": "A positional bias of in-context learning",
+    "motivation": "A new positional bias of in-context learning",
+    "novelty": "A positional bias of in-context learning",
+    "conclusion": "We propose a systematic evaluation pipeline to study the positional bias of in-context learning.",
+    "research_gap": "A positional bias of in-context learning",
+    "key_insight": "A positional bias of in-context learning",
+    "contributions": "A new positional bias of in-context learning",
+    "methodology": "A systematic evaluation pipeline",
+    "key_findings": "DEMOS' POSITION IN PROMPT bias"
+  }
+}

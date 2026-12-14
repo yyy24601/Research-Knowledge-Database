@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2411.13451",
+  "doi": null,
+  "title": "AdaptAgent: Adapting Multimodal Web Agents with Few-Shot Learning from Human Demonstrations",
+  "year": 2025,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "e2d5700e08448fcdd2da7aec",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2411.13451v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2411.13451v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2411.13451",
+  "source_sha256": "94d908dd89ff27434805fe7915c5a93d5c2b1d873449babc1c566c5582cca734",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose building agents for few-shot adaptability using human demonstrations.",
+    "research_question": "We propose building agents for few-shot adaptability using human demonstrations",
+    "conclusion": "We propose building agents for few-shot adaptability using human demonstrations",
+    "contributions": "AdaptAgent framework for building multimodal web agents",
+    "key_findings": "We propose building agents for few-shot adaptability using human demonstrations"
+  }
+}

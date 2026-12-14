@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2510.19941",
+  "doi": null,
+  "title": "Are Greedy Task Orderings Better Than Random in Continual Linear Regression?",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "c727bf0d2c64344ab71ec36b",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2510.19941v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.19941v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.19941",
+  "source_sha256": "7092699916f996bf00c00e5bf870f7e9f5ce4856f8b8344fc2ef9cd9b26574fd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We analyze task orderings in continuous learning for linear regression.",
+    "research_question": "We focus on orderings that greedily maximize dissimilarity between consecutive tasks",
+    "contributions": "We analyze task orderings in continual learning for linear regression"
+  }
+}

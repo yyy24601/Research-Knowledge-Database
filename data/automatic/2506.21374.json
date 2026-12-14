@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2506.21374",
+  "doi": null,
+  "title": "Pay Attention to Small Weights",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "e0572c5896a3bcd8a1a6de9c",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2506.21374v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.21374v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.21374",
+  "source_sha256": "5b7573577f941a018e900e2e913dd2266217c04bc29866537b44a866e502e4b9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a dynamically updating parameter subsets during finetuning and propose a novel parameter-free method for minimizing the risk of catastrophic forgetting.",
+    "motivation": "to mitigate resource-intensive, both in terms of memory and computational cost"
+  }
+}

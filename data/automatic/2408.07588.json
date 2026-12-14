@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2408.07588",
+  "doi": null,
+  "title": "Adjusting Model Size in Continual Gaussian Processes: How Big is Big Enough?",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "b32f8e3ae79a9069f8fe3eac",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2408.07588v5",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2408.07588v5",
+  "source_provider": "arxiv",
+  "source_identifier": "2408.07588",
+  "source_sha256": "d47673574a91eae09591dc0de45bb4a1f4b07aedb486445902c856d017f2faca",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "This leads to the question \"How big is big enough?\"",
+    "motivation": "to improve machine learning"
+  }
+}

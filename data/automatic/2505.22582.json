@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2505.22582",
+  "doi": null,
+  "title": "Less, but Better: Efficient Multilingual Expansion for LLMs via Layer-wise Mixture-of-Experts",
+  "year": 2025,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "modular",
+    "representation-similarity"
+  ],
+  "paper_id": "b6d28b3effd43bbc8dacb33e",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2505.22582v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.22582v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.22582",
+  "source_sha256": "e13b81d1fc6fcdf179dd61b2afdd5b3df56bf70a9cd010c0ef0844350ed63346",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a layer-wise expert allocation algorithm to optimize the learning of new languages for existing large language models.",
+    "research_problem": "Continually expanding new languages for existing large language models",
+    "motivation": "to build powerful multilingual LLMs",
+    "conclusion": "We propose a layer-wise expert allocation algorithm to optimize the learning of new languages for existing large language models.",
+    "research_gap": "Continually expanding new languages",
+    "key_insight": "A layer-wise expert allocation algorithm",
+    "contributions": "We propose a layer-wise expert allocation algorithm to optimize the learning of new languages"
+  }
+}

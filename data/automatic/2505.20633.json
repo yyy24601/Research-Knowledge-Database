@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2505.20633",
+  "doi": null,
+  "title": "Test-Time Learning for Large Language Models",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "eda0cb656b75765548b95cb3",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2505.20633v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.20633v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.20633",
+  "source_sha256": "8c13f03388df52516a5537bccd260fc8a7a90b7add2b60f607075de526b72763",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve LLM performance",
+    "key_insight": "A Test-Time Learning paradigm for Large Language Models"
+  }
+}

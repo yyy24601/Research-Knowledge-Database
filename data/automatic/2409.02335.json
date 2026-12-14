@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2409.02335",
+  "doi": null,
+  "title": "What Do You See in Common? Learning Hierarchical Prototypes over Tree-of-Life to Discover Evolutionary Traits",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "b8e639637d265b8eb19a49b2",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2409.02335v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.02335v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.02335",
+  "source_sha256": "e21d78de3399fb6ed78f455c3f3da163f7a35ac6c937ba808983f3c227d6d0b9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Hierarchy aligned Commonality through Prototypical Networks",
+    "research_problem": "Hierarchy aligned Commonality through Prototypical Networks",
+    "research_question": "Hierarchy aligned Commonality through Prototypical Networks",
+    "motivation": "A grand challenge in biology",
+    "novelty": "Hierarchy aligned Commonality through Prototypical Networks",
+    "conclusion": "Hierarchy aligned Commonality through Prototypical Networks",
+    "key_insight": "Hierarchy aligned Commonality through Prototypical Networks",
+    "contributions": "Hierarchy aligned Commonality through Prototypical Networks",
+    "methodology": "Hierarchy aligned Commonality through Prototypical Networks",
+    "key_findings": "Hierarchy aligned Commonality through Prototypical Networks"
+  }
+}

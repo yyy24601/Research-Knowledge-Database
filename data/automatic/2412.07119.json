@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2412.07119",
+  "doi": null,
+  "title": "DiffCLIP: Few-shot Language-driven Multimodal Classifier",
+  "year": 2025,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "ed7060b03bdd188bbd5a2313",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2412.07119v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2412.07119v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2412.07119",
+  "source_sha256": "6dae1f76abefeb7540f94629dcb74d3a8b91eb653aff62faea9bac85de5e60f3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "DiffCLIP improves CLIP performance",
+    "key_findings": "DiffCLIP improves CLIP performance"
+  }
+}

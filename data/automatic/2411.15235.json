@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2411.15235",
+  "doi": null,
+  "title": "CODE-CL: Conceptor-Based Gradient Projection for Deep Continual Learning",
+  "year": 2025,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "c8e31df279ee5337a5943a88",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2411.15235v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2411.15235v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2411.15235",
+  "source_sha256": "adfefae09b9fd18f90cac5c61f729582548a307415d1dff0c0c4ad340f0e6e41",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Conceptor-based gradient projection for Deep Continual Learning",
+    "motivation": "to improve forward knowledge transfer",
+    "key_insight": "Conceptor-based gradient projection for Deep Continual Learning",
+    "methodology": "Conceptor-based gradient projection for Deep Continual Learning"
+  }
+}

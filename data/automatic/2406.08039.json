@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2406.08039",
+  "doi": null,
+  "title": "Differentially Private Prototypes for Imbalanced Transfer Learning",
+  "year": 2025,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "b54c7cb0858a6b0c15342ef2",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2406.08039v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.08039v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.08039",
+  "source_sha256": "7431945778827f112572232b4400f9f0c1d54b2e28c7503f1e37b5752d7ffdda",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Differentially Private Prototype Learning (DPPL) is a new paradigm for private transfer learning.",
+    "research_problem": "Differentially Private Prototype Learning",
+    "research_question": "Differentially Private Prototype Learning",
+    "motivation": "to overcome high privacy and low data regimes",
+    "novelty": "Differentially Private Prototype Learning",
+    "conclusion": "Differentially Private Prototype Learning (DPPL) is a new paradigm for private transfer learning",
+    "key_insight": "Differentially Private Prototype Learning",
+    "contributions": "Differentially Private Prototype Learning",
+    "methodology": "Differentially Private Prototype Learning",
+    "key_findings": "Differentially Private Prototype Learning"
+  }
+}

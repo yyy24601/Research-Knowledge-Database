@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2410.04468",
+  "doi": null,
+  "title": "Revisiting In-context Learning Inference Circuit in Large Language Models",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "d2d45d5df0a85d1854242bf0",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2410.04468v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2410.04468v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2410.04468",
+  "source_sha256": "f8e8f3b0d1734d7df59b519ed8b14d16e8a389fc43020669dd986537014f14ac",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "The proposed inference circuit"
+  }
+}

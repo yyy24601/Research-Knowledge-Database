@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2509.23683",
+  "doi": null,
+  "title": "Decentralized Dynamic Cooperation of Personalized Models for Federated Continual Learning",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "c6c9c2d0c0ee916ed8a34b7d",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2509.23683v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.23683v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.23683",
+  "source_sha256": "0143e137f4dc80087670ac72cf5031581d35163926219f88298946bc85f7fa83",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a decentralized dynamic cooperation framework for Federated continual learning.",
+    "research_problem": "decentralized dynamic cooperation framework for FCL",
+    "motivation": "to optimize model performance",
+    "novelty": "The decentralized dynamic cooperation framework for FCL",
+    "conclusion": "We propose a decentralized dynamic cooperation framework for FCL",
+    "key_insight": "Decentralized dynamic cooperation framework for Federated continual learning",
+    "contributions": "Decentralized dynamic cooperation framework for Federated continual learning",
+    "methodology": "Decentralized dynamic cooperation framework for Federated continual learning"
+  }
+}

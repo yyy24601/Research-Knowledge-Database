@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2503.14832",
+  "doi": null,
+  "title": "H2ST: Hierarchical Two-Sample Tests for Continual Out-of-Distribution Detection",
+  "year": 2025,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "d44ab2f0296dc7b8146bea5b",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2503.14832v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.14832v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.14832",
+  "source_sha256": "7840e9ee1c9f76ceae7844c591eabe535efcdaa83b55dbd032c091033fcd0075",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Continually detecting OOD samples",
+    "research_question": "Continually detecting OOD samples",
+    "motivation": "to improve the performance of existing task-level detection methods",
+    "novelty": "Hierarchical Two-Sample Tests",
+    "conclusion": "Hierarchical Two-Sample Tests",
+    "key_insight": "Hierarchical Two-sample Tests",
+    "contributions": "Hierarchical Two-Sample Tests",
+    "methodology": "Hierarchical Two-sample Tests",
+    "key_findings": "Hierarchical Two-Sample Tests"
+  }
+}

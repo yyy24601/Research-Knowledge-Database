@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2503.00677",
+  "doi": null,
+  "title": "Advancing Prompt-Based Methods for Replay-Independent General Continual Learning",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "parameter-efficient",
+    "replay"
+  ],
+  "paper_id": "d9cc64d46724e3f5a484b15f",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2503.00677v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.00677v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.00677",
+  "source_sha256": "b5924ae0a36616575408e189c57e4053f98797334cdc6a0809df85cb134339e4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to advance prompt-based methods in GCL",
+    "conclusion": "MISA is a plug-in approach to advance prompt-based methods in GCL",
+    "research_gap": "frozen pretrained backbone with appropriate prompt tuning",
+    "key_findings": "Significant performance gains of our approach compared to recent competitors"
+  }
+}

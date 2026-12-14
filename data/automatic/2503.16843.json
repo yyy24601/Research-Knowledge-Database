@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2503.16843",
+  "doi": null,
+  "title": "LoRASculpt: Sculpting LoRA for Harmonizing General and Specialized Knowledge in Multimodal Large Language Models",
+  "year": 2025,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "foundation-model",
+    "parameter-efficient"
+  ],
+  "paper_id": "b6bf278c8b56e1daa4385a28",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2503.16843v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.16843v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.16843",
+  "source_sha256": "8eac511494c3f592332bc34fa02dd598d706387ef1d3acbc69ac811fc5ee4b57",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To address the catastrophic forgetting issue and further promote knowledge harmonization in MLLMs"
+  }
+}

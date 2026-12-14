@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2410.10491",
+  "doi": null,
+  "title": "TWIST & SCOUT: Grounding Multimodal LLM-Experts by Forget-Free Tuning",
+  "year": 2025,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "modular"
+  ],
+  "paper_id": "e267a5f42c893393b19e7382",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2410.10491v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2410.10491v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2410.10491",
+  "source_sha256": "13d13b85083c164972f9dbf521e9086c8d39e7a5ed0d81098d3c00309346471b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To improve the performance of pre-trained MLLMs"
+  }
+}

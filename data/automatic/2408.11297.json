@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2408.11297",
+  "doi": null,
+  "title": "Making Large Vision Language Models to be Good Few-shot Learners",
+  "year": 2025,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "c35229364da71a763aab15b1",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2408.11297v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2408.11297v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2408.11297",
+  "source_sha256": "53d8e9c3b2941e5fd3da1062e02326b8b5bcd23d363bcbd1def51a08e077f5a5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a meta-learning strategy to improve the performance of large vision language models in few-shot classification.",
+    "research_problem": "We investigate LVLMs' performance in Few-shot classification",
+    "research_question": "We investigate LVLMs' performance in Few-shot classification",
+    "novelty": "We adopt the meta-learning strategy to teach large vision language models \"learn to learn\"",
+    "conclusion": "We propose meta-learning to improve the performance of Large Vision Language Models in Few-shot classification.",
+    "research_gap": "We propose meta-learning to improve the ability to learn few-shot support data for classification.",
+    "key_insight": "We propose meta-learning to teach large vision language models \"learn to learn\"",
+    "contributions": "We improve the performance of Large Vision Language Models in Few-shot classification",
+    "key_findings": "We propose meta-learning to improve the performance of Large Vision Language Models in Few-shot classification."
+  }
+}

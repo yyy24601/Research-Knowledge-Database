@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2505.08260",
+  "doi": null,
+  "title": "Few-shot Novel Category Discovery",
+  "year": 2025,
+  "venue": "IJCAI",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "ea3d9672334b662c438a7561",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2505.08260v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.08260v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.08260",
+  "source_sha256": "8775bc10460df1f957f4a33ad49f8468bea09d659f6fb81d39bce1b6d66120b8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Few-Shot Novel Category Discovery",
+    "motivation": "to improve the model's reasoning abilities",
+    "contributions": "Few-Shot Novel Category Discovery",
+    "methodology": "Few-Shot Novel Category Discovery"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2601.03483",
+  "doi": null,
+  "title": "CALM: Culturally Self-Aware Language Models",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "RRL",
+    "expert-routing",
+    "self-supervised-learning"
+  ],
+  "paper_id": "ed925954c0d913ca039a358a",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2601.03483v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.03483v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.03483",
+  "source_sha256": "b2f28c17c38b9f6fa71de3f9b46b654cc1f17b44c1a558f645ad2b5cbe14ce47",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to endow language models with cultural self-awareness"
+  }
+}

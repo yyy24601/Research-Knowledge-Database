@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2507.04790",
+  "doi": null,
+  "title": "Interaction-Merged Motion Planning: Effectively Leveraging Diverse Motion Datasets for Robust Planning",
+  "year": 2025,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "b876c3f2d9aa0f181d6cea5f",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2507.04790v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.04790v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.04790",
+  "source_sha256": "604022d978aba52d5af9af668767d6189c286e6bef90ef0c99ffc36292b1c83b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel method for integrating parameter checkpoints into motion planning.",
+    "research_problem": "Interaction-Merged Motion Planning",
+    "research_question": "Interaction-Merged Motion Planning",
+    "motivation": "to address domain imbalance",
+    "conclusion": "Interaction-Merged Motion Planning",
+    "key_insight": "Interaction-Merged Motion Planning",
+    "contributions": "Interaction-Merged Motion Planning",
+    "methodology": "Interaction-Merged Motion Planning",
+    "key_findings": "Interaction-Merged Motion Planning"
+  }
+}

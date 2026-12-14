@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2503.12941",
+  "doi": null,
+  "title": "HiDe-LLaVA: Hierarchical Decoupling for Continual Instruction Tuning of Multimodal Large Language Model",
+  "year": 2025,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "foundation-model",
+    "representation-similarity"
+  ],
+  "paper_id": "e93ae9617415a94a9d5a076f",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2503.12941v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.12941v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.12941",
+  "source_sha256": "4fad5f7b8a40a7f33863496f5df7667c9c51c519fd1912b76f8fe63948556fdb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "contributions": "A task-specific expansion and task-general fusion framework"
+  }
+}

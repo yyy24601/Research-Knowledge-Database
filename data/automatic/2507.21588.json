@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2507.21588",
+  "doi": null,
+  "title": "Progressive Homeostatic and Plastic Prompt Tuning for Audio-Visual Multi-Task Incremental Learning",
+  "year": 2025,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "parameter-efficient",
+    "task-il"
+  ],
+  "paper_id": "e4d6255cea9edf8eb84adb2e",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2507.21588v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.21588v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.21588",
+  "source_sha256": "70ff817d1954da2a0cd59a2fccee1c13277eccea4454070f8209b787b843fdd6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A three-stage Progressive Homeostatic and Plastic audio-visual prompt method.",
+    "research_problem": "Audio-visual multi-task incremental learning",
+    "motivation": "Achieves SOTA performance in different orders of four tasks",
+    "novelty": "A three-stage Progressive Homeostatic and Plastic audio-visual prompt method",
+    "conclusion": "The three-stage Progressive Homeostatic and Plastic audio-visual prompt method",
+    "key_insight": "A three-stage Progressive Homeostatic and Plastic audio-visual prompt",
+    "contributions": "A three-stage Progressive Homeostatic and Plastic audio-visual prompt method",
+    "key_findings": "A three-stage Progressive Homeostatic and Plastic audio-visual prompt method"
+  }
+}

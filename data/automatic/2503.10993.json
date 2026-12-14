@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2503.10993",
+  "doi": null,
+  "title": "Riemannian Geometric-based Meta Learning",
+  "year": 2025,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "meta-learning"
+  ],
+  "paper_id": "b7560896f91fcfa2f1938239",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2503.10993v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.10993v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.10993",
+  "source_sha256": "46f4ef1f904f0d099840d2573dfde4b0b49e6c40c92e8f23861edb764a495b3b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve parameter expressiveness and enable more efficient optimization",
+    "key_findings": "Stiefel-MAML consistently outperforms traditional MAML"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2506.24063",
+  "doi": null,
+  "title": "Continual Adaptation: Environment-Conditional Parameter Generation for Object Detection in Dynamic Scenarios",
+  "year": 2025,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "c36ebbdd24ada2123e31449d",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2506.24063v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.24063v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.24063",
+  "source_sha256": "c9cea5d05131947004b6ad50c8a0c30d935e1f934cf93711bc609a9f27eaddb9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new mechanism to generate specific parameter generation for continuous domain adaptive object detection tasks.",
+    "motivation": "to improve detectors' generalization ability",
+    "key_insight": "converting the fine-tuning process to a specific-parameter generation",
+    "methodology": "converting the fine-tuning process to a specific-parameter generation"
+  }
+}

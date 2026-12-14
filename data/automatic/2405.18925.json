@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2405.18925",
+  "doi": null,
+  "title": "Federated Continual Learning Goes Online: Uncertainty-Aware Memory Management for Vision Tasks and Beyond",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "uncertainty"
+  ],
+  "paper_id": "cf2b85046d2a9164313f9723",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2405.18925v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.18925v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.18925",
+  "source_sha256": "836527b3ef870c17c2ac2d76b132fbbceb7c11d29a0ea92befda496d722b2380",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose an uncertainty-aware memory-based approach to solve catastrophic forgetting in real-world settings.",
+    "conclusion": "We propose an uncertainty-aware memory-based approach to solve catastrophic forgetting",
+    "key_insight": "uncertainty-aware memory-based approach",
+    "key_findings": "A well-known problem encountered in FCL"
+  }
+}
