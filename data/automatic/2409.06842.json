@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2409.06842",
+  "doi": "10.1109/ijcb62174.2024.10744501",
+  "title": "Few-Shot Learning: Expanding ID Cards Presentation Attack Detection to Unknown ID Countries",
+  "year": 2024,
+  "venue": "IEEE International Joint Conference on Biometrics (IJCB)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "bb7a00fe61f13a565e9e57f1",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://openalex.org/W4404239395",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W4404239395",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W4404239395",
+  "source_sha256": "0372e094d3037f4d75ad8ea07157650b7029edf86bfbf89e23d2d98e9603e5c0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A Few-shot Learning Approach for Detecting Presentation Attacks on ID Cards",
+    "research_problem": "A Few-shot Learning Approach for Detecting Presentation Attacks on ID Cards",
+    "motivation": "A novel approach for detecting presentation attacks on ID Cards",
+    "novelty": "A Few-shot Learning Approach for Detecting Presentation Attacks on ID Cards",
+    "conclusion": "A Few-shot Learning Approach for Detecting Presentation Attacks on ID Cards",
+    "key_insight": "A Few-shot Learning Approach for Detecting Presentation Attacks on ID Cards",
+    "methodology": "A Few-shot Learning Approach for Detecting Presentation Attacks on ID Cards",
+    "key_findings": "A Few-shot Learning Approach for Detecting Presentation Attacks on ID Cards"
+  }
+}

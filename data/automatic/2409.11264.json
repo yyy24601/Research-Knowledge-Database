@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2409.11264",
+  "doi": "10.1109/ojsp.2025.3529315",
+  "title": "LC-Protonets: Multi-Label Few-Shot Learning for World Music Audio Tagging",
+  "year": 2025,
+  "venue": "IEEE Open Journal of Signal Processing",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "b75f1494b4d10b22e6b25324",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://openalex.org/W4406345421",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W4406345421",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W4406345421",
+  "source_sha256": "9ff6c228cf2c97abb1affcb1ad06e20d17cfaadff3915c922e0cb94d6fa8a071",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel label-comparison protocol for multi-label few-shot classification.",
+    "research_problem": "Multi-label few-shot classification",
+    "research_question": "The scalability of the proposed method",
+    "motivation": "to address the problem of multi-label few-shot classification",
+    "key_insight": "Label-Combination Prototypical Networks",
+    "methodology": "Label-Combination Prototypical Networks",
+    "key_findings": "LC-Protonets achieve high-level performance even without fine-tuning"
+  }
+}

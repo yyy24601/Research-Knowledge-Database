@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2506.00447",
+  "doi": "10.1109/sti64222.2024.10951048",
+  "title": "Performance Analysis of Few-Shot Learning Approaches for Bangla Handwritten Character and Digit Recognition",
+  "year": 2024,
+  "venue": "6th International Conference on Sustainable Technologies for Industry 5.0 (STI)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "5aa4c832403b67eb4627f7cb",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://openalex.org/W4409357096",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W4409357096",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W4409357096",
+  "source_sha256": "e7bd3598d33a40b36cfba28731153bef766d0f9505cf78d3fcee0b9f0819c30f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a hybrid network for few-shot learning for Bangla characters and digits recognition.",
+    "research_problem": "Few-shot learning for Bangla characters and numerals recognition",
+    "motivation": "to improve recognition accuracy of handwritten characters and digits"
+  }
+}
