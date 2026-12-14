@@ -1,0 +1,55 @@
+name: RKD private knowledge extraction
+on:
+  push:
+    branches: [main]
+    paths: ['rkd/extraction_request.json']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: rkd-private-writer
+  cancel-in-progress: false
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    permissions:
+      contents: write
+    env:
+      RKD_SOURCE_ROOT: ${{ github.workspace }}/source
+      HF_HUB_DISABLE_TELEMETRY: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: yyy24601/awesome-continual-learning
+          ref: clrd-automation
+          path: source
+          persist-credentials: false
+      - name: Import current bibliographic snapshot
+        run: |
+          python -m py_compile rkd/*.py
+          python rkd/rkd.py --db "$RUNNER_TEMP/rkd.sqlite" build | tee "$RUNNER_TEMP/import-summary.json"
+      - name: Install CPU inference dependencies
+        run: |
+          python -m pip install --disable-pip-version-check torch --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install --disable-pip-version-check 'transformers>=4.48,<5' sentencepiece safetensors
+      - name: Extract from up to 20 identity-matched abstracts
+        run: python rkd/extract.py --db "$RUNNER_TEMP/rkd.sqlite" --limit 20
+      - name: Persist results and searchable index
+        if: always()
+        run: |
+          python rkd/search_cards.py --index
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data KNOWLEDGE_INDEX.md
+          if [ -f "$RUNNER_TEMP/import-summary.json" ]; then
+            cp "$RUNNER_TEMP/import-summary.json" data/import-summary.json
+            git add data/import-summary.json
+          fi
+          if ! git diff --cached --quiet; then
+            git commit -m 'Save private RKD knowledge extraction checkpoint'
+            git fetch origin main
+            git rebase FETCH_HEAD
+            git push origin HEAD:main
+          fi
