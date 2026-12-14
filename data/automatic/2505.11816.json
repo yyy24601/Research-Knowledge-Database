@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2505.11816",
+  "doi": null,
+  "title": "Continuous Subspace Optimization for Continual Learning",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "5bc037e4299f233533e8aa9f",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2505.11816v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.11816v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.11816",
+  "source_sha256": "caf09f1b5e9f4da342710bc22f648ff8cb1ca123beacb49403db0bfdb8d5326b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Continuous Subspace Optimization for Continual Learning",
+    "research_problem": "Continuous Subspace Optimization for Continual Learning",
+    "research_question": "Continuous Subspace Optimization for Continual Learning",
+    "motivation": "Continuous Subspace Optimization for Continual Learning",
+    "novelty": "Continuous Subspace Optimization for Continual Learning",
+    "conclusion": "Continuous Subspace Optimization for Continual Learning significantly outperforms state-of-the-art methods",
+    "research_gap": "Continuous Subspace Optimization for Continual Learning",
+    "key_insight": "Continuous Subspace Optimization for Continual Learning",
+    "contributions": "Continuous Subspace Optimization for Continual Learning",
+    "methodology": "Continuous Subspace Optimization for Continual Learning",
+    "key_findings": "Continuous Subspace Optimization for Continual Learning"
+  }
+}

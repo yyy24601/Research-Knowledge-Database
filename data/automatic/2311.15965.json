@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2311.15965",
+  "doi": null,
+  "title": "FALCON: Fairness Learning via Contrastive Attention Approach to Continual Semantic Scene Understanding",
+  "year": 2025,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "564d6229d7abfbaa186e29c2",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2311.15965v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2311.15965v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2311.15965",
+  "source_sha256": "6ecc21e47c8c69a8662d1aa7a39630c285840e5c3a811092010a303949a5ecc4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Fairness Learning via Contrastive Attention Approach",
+    "research_question": "Fairness Learning via Contrastive Attention Approach",
+    "novelty": "Fairness Learning via Contrastive Attention Approach",
+    "key_insight": "Fairness Learning via Contrastive Attention Approach",
+    "contributions": "Fairness Learning via Contrastive Attention Approach",
+    "key_findings": "Fairness Learning via Contrastive Attention Approach"
+  }
+}

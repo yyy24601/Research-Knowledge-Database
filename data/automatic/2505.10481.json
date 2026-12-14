@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2505.10481",
+  "doi": "10.18653/v1/2025.emnlp-main.1238",
+  "title": "Logos as a Well-Tempered Pre-train for Sign Language Recognition",
+  "year": 2025,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "transfer-learning"
+  ],
+  "paper_id": "5a13bf33b22be208c22c60a0",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2505.10481v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.10481v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.10481",
+  "source_sha256": "24ea83dcb6226d3137a284ec2301f2d2a6cfd8a16124cb679540e3ed9deb6796",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel Russian Sign Language (RSL) dataset with pre-trained models for cross-language transfer learning.",
+    "research_problem": "Cross-language ISLR model training",
+    "research_question": "The challenge of cross-language ISLR model training, including transfer learning",
+    "motivation": "A novel Russian Sign Language (RSL) dataset",
+    "novelty": "A novel Russian Sign Language (RSL) dataset",
+    "research_gap": "A novel Russian Sign Language (RSL) dataset",
+    "key_insight": "A novel Russian Sign Language dataset",
+    "contributions": "A universal encoder for other language SLR tasks",
+    "methodology": "A novel Russian Sign Language (RSL) dataset",
+    "key_findings": "A novel Russian Sign Language dataset"
+  }
+}

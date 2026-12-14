@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2510.01165",
+  "doi": null,
+  "title": "GRAD: Generative Retrieval-Aligned Demonstration Sampler for Efficient Few-Shot Reasoning",
+  "year": 2025,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "55b1fac6a6d8df06217131c0",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2510.01165v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.01165v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.01165",
+  "source_sha256": "cd08047f5cbccc1b7f712d6121a7bb3714fe1ba35df1574f3a8fc929a5a7f159",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A dynamic demonstration-based approach to generating short demonstrations.",
+    "research_problem": "A dynamic demonstration-based approach",
+    "research_question": "A dynamic demonstration-based approach",
+    "motivation": "A dynamic demonstration-based approach",
+    "key_insight": "Generative Retrieval-Aligned Demonstrator",
+    "contributions": "A dynamic demonstration-based approach",
+    "key_findings": "A dynamic demonstration-based approach"
+  }
+}

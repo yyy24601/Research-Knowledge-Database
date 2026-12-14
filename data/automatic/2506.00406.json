@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2506.00406",
+  "doi": null,
+  "title": "iDPA: Instance Decoupled Prompt Attention for Incremental Medical Object Detection",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "48957b400246483ae60189d7",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2506.00406v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.00406v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.00406",
+  "source_sha256": "12a095f6cddcbb41a03f9a50bc68c184592efb45be0f0c63c95d98747e2ee736",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a framework for prompt-based learning that addresses the challenge of minimizing the complexity of the task and achieving a more direct transfer of prompt information while minimizing memory usage and mitigating catastrophic forgetting.",
+    "research_problem": "A framework for prompt-based learning",
+    "research_question": "A framework for prompt-based learning",
+    "motivation": "to overcome the conceptual gap between medical and natural domains",
+    "research_gap": "methodoutperforms existing SOTA methods",
+    "contributions": "methodoutperforms existing SOTA methods",
+    "key_findings": "A framework for prompt-based learning"
+  }
+}

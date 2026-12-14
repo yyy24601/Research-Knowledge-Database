@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2501.05635",
+  "doi": "10.1145/3690624.3709208",
+  "title": "Enhancing Unsupervised Graph Few-shot Learning via Set Functions and Optimal Transport",
+  "year": 2025,
+  "venue": "KDD",
+  "ccf": null,
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "4350ce1eb4ec6f0300aaed63",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2501.05635v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.05635v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.05635",
+  "source_sha256": "0a7a3614aebaad6809b6a63a4cf3c51628cfb66747efa53bfa485e7dacf08844",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel graph few-shot learning model utilizing set functions and optimal transport principles.",
+    "research_problem": "graph few-shot learning",
+    "motivation": "to improve unsupervised graph few-shot learning",
+    "conclusion": "STAR can capture more task-relevant information and enhance generalization capabilities",
+    "key_findings": "STAR can capture more task-relevant information and enhance generalization capabilities"
+  }
+}

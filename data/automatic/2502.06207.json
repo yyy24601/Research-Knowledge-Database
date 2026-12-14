@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2502.06207",
+  "doi": null,
+  "title": "Is LLM an Overconfident Judge? Unveiling the Capabilities of LLMs in Detecting Offensive Language with Annotation Disagreement",
+  "year": 2025,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "663726415ec10ece02dcf680",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2502.06207v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.06207v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.06207",
+  "source_sha256": "d55f9891971cc6fbd39415950e3cfca631c4f40448754c34b0b325621915a101",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A systematic review of large language models in detecting offensive language at varying levels of annotation agreement.",
+    "research_problem": "A systematic review of Large Language Models in detecting offensive language at varying levels of annotation agreement.",
+    "research_question": "A systematic review of large language models in detecting offensive language at varying levels of annotation agreement.",
+    "motivation": "To improve LLM-based offensive language detection",
+    "novelty": "A systematic review of large language models in detecting offensive language at varying levels of annotation agreement.",
+    "conclusion": "A systematic review of large language models in detecting offensive language at varying levels of annotation agreement.",
+    "research_gap": "A systematic review of large language models in detecting offensive language at varying levels of annotation agreement.",
+    "key_insight": "A systematic review of large language models in detecting offensive language at varying levels of annotation agreement.",
+    "contributions": "A systematic review of large language models in detecting offensive language at varying levels of annotation agreement.",
+    "methodology": "A systematic review of large language models",
+    "key_findings": "A systematic review of the performance of multiple Large Language Models in detecting offensive language at varying levels of annotation agreement."
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2503.07087",
+  "doi": null,
+  "title": "iManip: Skill-Incremental Learning for Robotic Manipulation",
+  "year": 2025,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "62abc8b1f11d169d271e7bdc",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2503.07087v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.07087v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.07087",
+  "source_sha256": "87237d1c1e77d4d4d392821c64fd0dd5e9513fddae0013746d63604b3139dc74",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose an incremental Manipulation framework to mitigate the effects of catastrophic forgetting in robotic manipulation.",
+    "motivation": "to develop a generalist agent with adaptive multiple manipulation skills",
+    "novelty": "We propose an incremental Manipulation framework, termed iManip, to mitigate the above issues.",
+    "conclusion": "We propose an incremental Manipulation framework, termed iManip, to mitigate the above issues.",
+    "contributions": "We propose an incremental Manipulation framework, termed iManip, to mitigate the above issues.",
+    "key_findings": "We propose an incremental Manipulation framework, termed iManip, to mitigate the above issues."
+  }
+}

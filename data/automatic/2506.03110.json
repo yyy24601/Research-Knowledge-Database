@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2506.03110",
+  "doi": null,
+  "title": "Revisiting Continuity of Image Tokens for Cross-domain Few-shot Learning",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "5cda1a9728488a5de5d2374a",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2506.03110v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.03110v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.03110",
+  "source_sha256": "0ecdabe11b1d14f77d6797a5fa4b91a64c9b6f93cbac9e59b3a6f0e992756652",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Cross-Domain Few-Shot Learning",
+    "motivation": "to improve the performance of Vision Transformer",
+    "novelty": "The emergence of a new paradigm for CDFSL",
+    "conclusion": "The emergence of a new method for CDFSL",
+    "key_insight": "The Cross-Domain Few-Shot Learning (CDFSL) task",
+    "contributions": "The Cross-Domain Few-Shot Learning (CDFSL) task",
+    "methodology": "a simple yet effective method for CDFSL",
+    "key_findings": "The emergence of larger patterns"
+  }
+}

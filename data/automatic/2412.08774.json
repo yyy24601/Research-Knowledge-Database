@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2412.08774",
+  "doi": null,
+  "title": "ProtoOcc: Accurate, Efficient 3D Occupancy Prediction Using Dual Branch Encoder-Prototype Query Decoder",
+  "year": 2025,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "65e522ce3caebefbfec67a24",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2412.08774v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2412.08774v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2412.08774",
+  "source_sha256": "2be669005170a566a947eaeb72bb64295c76e0005fe6e8cf8a6829d1e0e562d4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to predict occupancy states and semantic classes of 3D voxels"
+  }
+}

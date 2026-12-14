@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2510.17489",
+  "doi": null,
+  "title": "DETree: DEtecting Human-AI Collaborative Texts via Tree-Structured Hierarchical Representation Learning",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "4559f3d58e50c89e9ab9e43f",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2510.17489v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.17489v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.17489",
+  "source_sha256": "b1e517107e222936cfe1bb6bdeeb55ced33a214b053ec1692b625cd2ade15aa7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "DETree is a novel approach to detecting hybrid text generation through diverse collaborative processes.",
+    "motivation": "to improve performance in hybrid text detection tasks"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2509.09172",
+  "doi": null,
+  "title": "Bridging the Gap Between Ideal and Real-world Evaluation: Benchmarking AI-Generated Image Detection in Challenging Scenarios",
+  "year": 2025,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "64d38b6d3305c833bc2dfcfe",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2509.09172v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.09172v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.09172",
+  "source_sha256": "5db982dbb6e4ebbf564b264c08530b11c141144df593f21e2b23f34a6b326eea",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A comprehensive evaluation of detection models under real-world conditions.",
+    "research_problem": "Real-World Robustness Dataset",
+    "motivation": "A comprehensive evaluation of detection models under complex real-world conditions",
+    "novelty": "A comprehensive evaluation of detection models under complex real-world conditions.",
+    "conclusion": "A comprehensive evaluation of detection models under complex real-world conditions.",
+    "key_insight": "A comprehensive evaluation of detection models under complex real-world conditions.",
+    "contributions": "Real-World Robustness Dataset",
+    "methodology": "Real-World Robustness Dataset",
+    "key_findings": "A large-scale human study"
+  }
+}

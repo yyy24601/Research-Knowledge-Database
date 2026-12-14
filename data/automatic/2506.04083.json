@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2506.04083",
+  "doi": null,
+  "title": "A Generative Adaptive Replay Continual Learning Model for Temporal Knowledge Graph Reasoning",
+  "year": 2025,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "63a5627f516552129cb4cc03",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2506.04083v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.04083v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.04083",
+  "source_sha256": "8f3a15f91faeb636331edbf3088f4ae75a1cbcbe55394d735daf4aac70561f33",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A method for generating and adaptively replaying historical entity distribution representations from the whole historical context.",
+    "research_question": "A method for generating and adaptively replaying historical entity distribution representations from the whole historical context",
+    "novelty": "A method for generating and adaptively replaying historical entity distribution representations from the whole historical context.",
+    "research_gap": "A method for generating and adaptively replaying historical entity distribution representations from the whole historical context.",
+    "key_insight": "A method for generating and adaptively replaying historical entity distribution representations from the whole historical context.",
+    "contributions": "Deep Generative Adaptive Replay",
+    "methodology": "Deep Generative Adaptive Replay",
+    "key_findings": "A method for generating and adaptively replaying historical entity distribution representations from the whole historical context."
+  }
+}

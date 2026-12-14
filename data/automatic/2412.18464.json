@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2412.18464",
+  "doi": null,
+  "title": "MotifGPL: Motif-Enhanced Graph Prototype Learning for Deciphering Urban Social Segregation",
+  "year": 2025,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "6398c41bdfa98b5b86041839",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2412.18464v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2412.18464v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2412.18464",
+  "source_sha256": "35fa99070e9a8d3be47e5de04e4981960cfe995cc3b2a39f4a6d9b9a738858e0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A framework for identifying and analyzing the patterns of urban social segregation.",
+    "research_problem": "Motif-Enhanced Graph Prototype Learning",
+    "research_question": "The Motif-Enhanced Graph Prototype Learning framework",
+    "motivation": "to address social segregation",
+    "novelty": "Motif-Enhanced Graph Prototype Learning",
+    "research_gap": "A framework for analyzing urban spatial structures and resident mobility patterns",
+    "key_insight": "Motif-Enhanced Graph Prototype Learning",
+    "contributions": "Motif-Enhanced Graph Prototype Learning",
+    "methodology": "Motif-Enhanced Graph Prototype Learning",
+    "key_findings": "Motif-Enhanced Graph Prototype Learning"
+  }
+}

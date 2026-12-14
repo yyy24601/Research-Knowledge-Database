@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2412.19650",
+  "doi": null,
+  "title": "Toward Modality Gap: Vision Prototype Learning for Weakly-supervised Semantic Segmentation with CLIP",
+  "year": 2025,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "63e04ca6460a805dd3fc443c",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2412.19650v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2412.19650v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2412.19650",
+  "source_sha256": "72c11c7d446af650f85d005b87b3290efb796253d71b53a42015c61709c9c7b6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A Vision Prototype Learning framework for capturing high-quality localization maps.",
+    "research_problem": "A Vision Prototype Learning framework",
+    "research_question": "A Vision Prototype Learning framework",
+    "motivation": "To mitigate the impact of the modality gap",
+    "novelty": "A Vision Prototype Learning framework",
+    "conclusion": "We propose a Vision Prototype Learning framework to mitigate the impact of the modality gap between text and vision spaces.",
+    "research_gap": "A Vision Prototype Learning framework",
+    "contributions": "A Vision Prototype Learning framework",
+    "methodology": "A Vision Prototype Learning framework",
+    "key_findings": "A Vision Prototype Learning framework"
+  }
+}

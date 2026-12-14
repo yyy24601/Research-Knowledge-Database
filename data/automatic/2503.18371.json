@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2503.18371",
+  "doi": null,
+  "title": "Do Your Best and Get Enough Rest for Continual Learning",
+  "year": 2025,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "6edd5152b3af9c2cda0f1cb5",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2503.18371v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.18371v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.18371",
+  "source_sha256": "cdf29c3b3e91fbb111cb3c1a7baec2f9dd7ca53b24b7c2c8fc2421f3444bf22c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve long-term memory retention",
+    "novelty": "A replay method that guarantees the optimal recall interval",
+    "contributions": "Improves state-of-the-art continual learning methods"
+  }
+}

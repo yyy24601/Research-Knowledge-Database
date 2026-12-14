@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2506.00772",
+  "doi": null,
+  "title": "LIFT the Veil for the Truth: Principal Weights Emerge after Rank Reduction for Reasoning-Focused Supervised Fine-Tuning",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "58ec18f8eb0fef66df3d1582",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2506.00772v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.00772v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.00772",
+  "source_sha256": "6db80e273a97f1a429a0eda5cb6cd6e226b039355599b2e1c10572ab2fe24fd0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a sparse sparse fine-tuning method that maintains memory efficiency on par with popular parameter-efficient fine-tuning methods.",
+    "research_problem": "Low-rank Informed Sparse Fine-Tuning",
+    "novelty": "Low-rank Informed Sparse Fine-Tuning",
+    "conclusion": "Low-rank Informed Sparse Fine-Tuning (LIFT)",
+    "key_insight": "Low-rank Informed Sparse Fine-Tuning",
+    "contributions": "Low-rank Informed Sparse Fine-Tuning",
+    "methodology": "Low-rank Informed Sparse Fine-Tuning",
+    "key_findings": "Low-rank Informed Sparse Fine-Tuning"
+  }
+}

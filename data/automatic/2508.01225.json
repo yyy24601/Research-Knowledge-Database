@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2508.01225",
+  "doi": null,
+  "title": "Multi-Cache Enhanced Prototype Learning for Test-Time Generalization of Vision-Language Models",
+  "year": 2025,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "4ba5b3337619add58f04734c",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2508.01225v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.01225v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.01225",
+  "source_sha256": "ca7eeebfae186b94c0ed66a3ffbb045cf7a522bce6aeae4913c7ae0f65c3cd84",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Multi-Cache enhanced Prototype-based Test-Time Adaptation",
+    "research_question": "Multi-Cache enhanced Prototype-based Test-Time Adaptation",
+    "motivation": "to improve test-time adaptation",
+    "novelty": "Multi-Cache enhanced Prototype-based Test-Time Adaptation (MCP)",
+    "conclusion": "Multi-Cache enhanced Prototype-based Test-Time Adaptation (MCP)",
+    "research_gap": "Multi-Cache enhanced Prototype-based Test-Time Adaptation",
+    "key_insight": "Multi-Cache enhanced Prototype-based Test-Time Adaptation",
+    "contributions": "Multi-Cache enhanced Prototype-based Test-Time Adaptation",
+    "methodology": "Multi-Cache enhanced Prototype-based Test-Time Adaptation",
+    "key_findings": "A positive correlation between cache-enhanced performance and intra-class compactness"
+  }
+}

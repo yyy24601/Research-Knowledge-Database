@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2507.16656",
+  "doi": null,
+  "title": "P-CoT: A Pedagogically-motivated Participatory Chain-of-Thought Prompting for Phonological Reasoning in LLMs",
+  "year": 2025,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "71bde7d428f8ff593a57d1be",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2507.16656v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.16656v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.16656",
+  "source_sha256": "720626db88fa41486006260cbda7dc28424c9b52c300220aa8342587aacac722",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel Pedagogically-motivated Participatory Chain-of-Thought (P-CoT) prompt enhances performance in text-based large language models.",
+    "research_problem": "Pedagogically-motivated Participatory Chain-of-Thought (P-CoT) prompt",
+    "research_question": "Pedagogically-motivated Participatory Chain-of-Though (P-CoT) prompt",
+    "motivation": "Pedagogically-motivated Participatory Chain-of-Though",
+    "novelty": "Pedagogically-motivated Participatory Chain-of-Though (P-CoT) prompts consistently enhance performance",
+    "conclusion": "Pedagogically-motivated Participatory Chain-of-Though (P-CoT) prompts consistently enhance performance",
+    "key_insight": "Pedagogically-motivated Participatory Chain-of-Thought",
+    "contributions": "Pedagogically-motivated Participatory Chain-of-Thought (P-CoT) prompts consistently enhance performance",
+    "methodology": "Pedagogically-motivated Participatory Chain-of-Thought (P-CoT) prompt",
+    "key_findings": "Pedagogically-motivated Participatory Chain-of-Though (P-CoT) prompts consistently enhance performance",
+    "future_work": "Pedagogically-motivated Participatory Chain-of-Though"
+  }
+}

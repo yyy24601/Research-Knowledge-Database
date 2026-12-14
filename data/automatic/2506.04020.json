@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2506.04020",
+  "doi": null,
+  "title": "QQSUM: A Novel Task and Model of Quantitative Query-Focused Summarization for Review-based Product Question Answering",
+  "year": 2025,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "741275ad0232f9c596077f2a",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2506.04020v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.04020v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.04020",
+  "source_sha256": "f430c27f2cc342c1fef0d100402e118088ceef55f8cf1d11bb8808726438666e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Quantitative Query-Focused Summarization (QQSUM) is a novel task for review-based product question answering. It aims to summarize diverse customer opinions into representative Key Points (KP",
+    "research_problem": "Quantitative Query-Focused Summarization (QQSUM)",
+    "research_question": "Quantitative Query-Focused Summarization",
+    "motivation": "to improve product question answering",
+    "key_insight": "Quantitative Query-Focused Summarization",
+    "contributions": "Quantitative Query-Focused Summarization",
+    "methodology": "Quantitative Query-Focused Summarization"
+  }
+}

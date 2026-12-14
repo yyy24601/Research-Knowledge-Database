@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2505.23048",
+  "doi": null,
+  "title": "ProDiff: Prototype-Guided Diffusion for Minimal Information Trajectory Imputation",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "5496a873e349179a0c1785a4",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2505.23048v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.23048v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.23048",
+  "source_sha256": "3a60bbc2a9a8cdd755311d637cc41db735460eb584237e0b1d88837357981f30",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "ProDiff outperforms state-of-the-art methods",
+    "conclusion": "ProDiff improves accuracy by 6.28% on FourSquare and 2.52% on WuXi",
+    "key_findings": "ProDiff outperforms state-of-the-art methods"
+  }
+}

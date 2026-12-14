@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2502.11019",
+  "doi": null,
+  "title": "Unlocking the Power of Function Vectors for Characterizing and Mitigating Catastrophic Forgetting in Continual Instruction Tuning",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "4a04ce68d4b60a6968831a37",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2502.11019v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.11019v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.11019",
+  "source_sha256": "625658a69f20e72dbee174249b36f99edeaa47cf11991dcb87b55d52425dacc7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel function vector guided training method to mitigate catastrophic forgetting in large language models.",
+    "motivation": "to explore catastrophic forgetting",
+    "key_insight": "A novel function vector guided training methodology",
+    "methodology": "A novel function vector guided training method",
+    "future_work": "A novel function vector guided training methodology"
+  }
+}

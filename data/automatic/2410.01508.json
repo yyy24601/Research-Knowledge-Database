@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2410.01508",
+  "doi": null,
+  "title": "Disentangling Latent Shifts of In-Context Learning with Weak Supervision",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "49334ea181e26608f7174335",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2410.01508v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2410.01508v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2410.01508",
+  "source_sha256": "c12434d35b7bbe0e781fa1d9344bb916685e97ef42fe88cd0e34f84e9cd368fe",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Disentanglement of demonstration-induced latent shifts from those of the query",
+    "contributions": "Disentanglement of demonstration effects"
+  }
+}

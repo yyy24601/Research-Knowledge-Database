@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2509.16929",
+  "doi": null,
+  "title": "K-DeCore: Facilitating Knowledge Transfer in Continual Structured Knowledge Reasoning via Knowledge Decoupling",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "transfer"
+  ],
+  "paper_id": "731365d43e640a5eadc45ecf",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2509.16929v5",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.16929v5",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.16929",
+  "source_sha256": "f016628830740bb859f1a6b095238383f32ca75b9a9f0602e6ebd58c6f3a18f0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel framework for continuous structured knowledge reasoning, textscK-DeCore, is proposed.",
+    "research_problem": "Continual Structured Knowledge Reasoning",
+    "motivation": "A novel CSKR framework",
+    "key_findings": "A novel CSKR framework, textscK-DeCore"
+  }
+}

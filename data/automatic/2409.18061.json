@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2409.18061",
+  "doi": "10.1088/1742-5468/adf296",
+  "title": "Optimal Protocols for Continual Learning via Statistical Physics and Control Theory",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "continual-learning",
+    "transferability-estimation"
+  ],
+  "paper_id": "4712243d024edda03dea25f7",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2409.18061v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.18061v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.18061",
+  "source_sha256": "4ed613003a8ebbc7cdb19b7339e67fe3af26cfd58d4e9c7a6147826dfe965c4e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We combine exact equations for training dynamics with optimal control methods to achieve optimal learning protocols for continuous learning and multi-task tasks.",
+    "research_problem": "a theory for task-selection protocols maximising performance while minimising forgetting",
+    "motivation": "to improve the performance of artificial neural networks",
+    "novelty": "Using heuristics and optimal control methods, we propose a theory for task-selection protocols maximising performance while minimising forgetting.",
+    "research_gap": "a theory for task-selection protocols maximising performance while minimising forgetting",
+    "contributions": "We use a theoretical framework to improve the performance of task-selection protocols.",
+    "key_findings": "a theory for task-selection protocols maximising performance while minimising forgetting"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2412.15315",
+  "doi": null,
+  "title": "Enhancing Masked Time-Series Modeling via Dropping Patches",
+  "year": 2025,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "72eb91fddf77cfdf3195add7",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2412.15315v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2412.15315v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2412.15315",
+  "source_sha256": "46d631571d1a968e45bb628756a782f8d2de93256031f19e3960406af2ff38fc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "DropPatch improves the pre-training efficiency by a square-level advantage.",
+    "motivation": "to enhance existing masked time-series modeling",
+    "novelty": "DropPatch improves the pre-training efficiency by a square-level advantage",
+    "conclusion": "DropPatch improves the pre-training efficiency by a square-level advantage",
+    "contributions": "DropPatch improves the pre-training efficiency by a square-level advantage"
+  }
+}

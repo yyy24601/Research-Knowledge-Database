@@ -1,0 +1,41 @@
+{
+  "arxiv_id": "2507.12305",
+  "doi": null,
+  "title": "PROL : Rehearsal Free Continual Learning in Streaming Data via Prompt Online Learning",
+  "year": 2025,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "RRL",
+    "continual-learning",
+    "online-learning",
+    "parameter-efficient",
+    "replay"
+  ],
+  "paper_id": "46590c108d40cb9af708bd39",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2507.12305v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.12305v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.12305",
+  "source_sha256": "fb72384db5e68ca6624ee14445bc647fc933c58fcbe5426e1565febe65152a56",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel prompt-based method for online continual learning",
+    "research_problem": "A novel prompt-based method for online continual learning",
+    "research_question": "A novel prompt-based method for online continual learning",
+    "motivation": "to improve the performance of online continual learning",
+    "novelty": "A novel prompt-based method for online continual learning",
+    "research_gap": "A novel prompt-based method for online continual learning",
+    "key_insight": "prompt-based method for online continual learning",
+    "contributions": "A novel prompt-based method for online continual learning",
+    "key_findings": "A novel prompt-based method for online continual learning"
+  }
+}

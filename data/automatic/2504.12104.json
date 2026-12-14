@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2504.12104",
+  "doi": null,
+  "title": "Logits DeConfusion with CLIP for Few-Shot Learning",
+  "year": 2025,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "4d50e2e5d902710863065523",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2504.12104v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.12104v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.12104",
+  "source_sha256": "2fa8dfc1fea59695de088384bc81bd588399c7eaa6a571b75e5624e14d2470b4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Inter-class confusion in logits",
+    "motivation": "to address inter-class confusion",
+    "novelty": "combines our Multi-level Adapter Fusion module with our Inter-Class Deconfusion module",
+    "key_findings": "a novel method called Logits DeConfusion"
+  }
+}

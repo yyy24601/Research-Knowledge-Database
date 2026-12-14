@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2505.17982",
+  "doi": null,
+  "title": "Few-Shot Learning from Gigapixel Images via Hierarchical Vision-Language Alignment and Modeling",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "44f52594216626233f28c795",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2505.17982v5",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.17982v5",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.17982",
+  "source_sha256": "ce19a9535af04f0e41216bcf474ee0f07f77cb39a25c3f151c21b3e8d464d25f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "HiVE-MIL is a hierarchical vision-language framework that consistently outperforms both traditional MIL and recent VLM-based MIL approaches"
+  }
+}

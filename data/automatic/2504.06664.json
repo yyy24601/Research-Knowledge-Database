@@ -1,0 +1,41 @@
+{
+  "arxiv_id": "2504.06664",
+  "doi": null,
+  "title": "SEE: Continual Fine-tuning with Sequential Ensemble of Experts",
+  "year": 2025,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "RRL",
+    "modular",
+    "multi-task-learning"
+  ],
+  "paper_id": "4f6561441382c98fd851ea55",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2504.06664v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.06664v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.06664",
+  "source_sha256": "3238a8c067b29023b89395c1dc71b6be4b92295670fba611b6bd070c0faf4c13",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a distributed routing framework for continuous fine-tuning of large language models.",
+    "research_problem": "Sequential Ensemble of Experts",
+    "research_question": "Continual fine-tuning of large language models",
+    "motivation": "to address catastrophic forgetting",
+    "novelty": "SEE outperforms prior approaches",
+    "conclusion": "The Sequential Ensemble of Experts (SEE) framework outperforms prior approaches, including multi-task learning, in continual fine-tuning",
+    "research_gap": "Continual fine-tuning of large language models",
+    "key_insight": "Sequential Ensemble of Experts",
+    "contributions": "Sequential Ensemble of Experts",
+    "methodology": "Sequential Ensemble of Experts",
+    "key_findings": "Sequential Ensemble of Experts outperforms prior approaches"
+  }
+}

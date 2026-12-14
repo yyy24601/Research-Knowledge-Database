@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2509.19674",
+  "doi": null,
+  "title": "C^2Prompt: Class-aware Client Knowledge Interaction for Federated Continual Learning",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "parameter-efficient"
+  ],
+  "paper_id": "6921f9c6b9c0eedab794535a",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2509.19674v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.19674v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.19674",
+  "source_sha256": "ca2f25892c4d90df2943103b80614468af94c20059ca7a5bd72787a57234edec",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Class-aware Client Knowledge Interaction",
+    "research_question": "Class-aware Client Knowledge Interaction",
+    "motivation": "to address both temporal and spatial forgetting simultaneously",
+    "novelty": "Class-aware Client Knowledge Interaction",
+    "conclusion": "Class-aware Client Knowledge Interaction (C$2$Prompt) achieves state-of-the-art performance",
+    "research_gap": "Class-aware Client Knowledge Interaction",
+    "key_insight": "Class-aware Client Knowledge Interaction",
+    "contributions": "Class-aware Client Knowledge Interaction",
+    "key_findings": "Class-aware Client Knowledge Interaction (C$2$Prompt) improves class-wise knowledge coherence during prompt communication"
+  }
+}

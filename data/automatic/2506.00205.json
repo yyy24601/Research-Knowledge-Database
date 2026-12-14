@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2506.00205",
+  "doi": null,
+  "title": "Unlocking the Power of Rehearsal in Continual Learning: A Theoretical Perspective",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "576d4fe5eb4fe62f60dd8d7b",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2506.00205v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.00205v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.00205",
+  "source_sha256": "4bf9be245434f31f4715c27a256e6144e30ac3a7e432fc3dada55f852d4c392a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "Sequential Rehearsal performs better when tasks are less similar",
+    "conclusion": "We characterize forgetting and generalization error, and a novel hybrid Rehearsal method outperforms standard concurrent rehearsal.",
+    "contributions": "Theoretical analysis of rehearsal-based CL",
+    "key_findings": "We characterize forgetting and generalization error, and a novel hybrid Rehearsal method outperforms standard concurrent rehearsal."
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2505.15424",
+  "doi": null,
+  "title": "Gated Integration of Low-Rank Adaptation for Continual Learning of Large Language Models",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "foundation-model",
+    "parameter-efficient"
+  ],
+  "paper_id": "6b652bbad72a03104f57859e",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2505.15424v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.15424v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.15424",
+  "source_sha256": "4e4445b2b349383f18430e5c7b52b4cc8426be7220919a1e2c6860e38200b225",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A new method called gated integration of low-rank adaptation",
+    "key_insight": "Gated integration of low-rank adaptation",
+    "contributions": "Gated integration of low-rank adaptation",
+    "methodology": "gated integration of low-rank adaptation"
+  }
+}

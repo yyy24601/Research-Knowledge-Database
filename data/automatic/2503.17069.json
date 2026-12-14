@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2503.17069",
+  "doi": null,
+  "title": "PVChat: Personalized Video Chat with One-Shot Learning",
+  "year": 2025,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "4c2df839f2003b19cb0e220e",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2503.17069v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.17069v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.17069",
+  "source_sha256": "ceacc7db86f2e76c8c91fb380b727f047d55e70a7e18febbc538fc744b305eb2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A one-shot learning framework PVChat",
+    "motivation": "A one-shot learning framework",
+    "novelty": "A one-shot learning framework for personalized ViLLMs",
+    "research_gap": "A one-shot learning framework for personalized ViLLMs",
+    "methodology": "A one-shot learning framework PVChat",
+    "key_findings": "A one-shot learning framework for personalized ViLLMs"
+  }
+}

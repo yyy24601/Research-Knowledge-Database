@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2510.14051",
+  "doi": null,
+  "title": "Synchronization of Multiple Videos",
+  "year": 2025,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "50f18e7262577f7e215bcd9f",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2510.14051v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.14051v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.14051",
+  "source_sha256": "469a3a9c71ee6499229e9a064cc1b92da6a06a03268b4a7879b48a24325463f4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "synchronizing videos captured simultaneously from multiple cameras in the same scene",
+    "novelty": "Temporal Prototype Learning improves synchronization accuracy, efficiency, and robustness across diverse datasets",
+    "conclusion": "TPL improves synchronization accuracy, efficiency, and robustness across diverse datasets",
+    "key_findings": "Temporal Prototype Learning improves synchronization accuracy, efficiency, and robustness across diverse datasets"
+  }
+}

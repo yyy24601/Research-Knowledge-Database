@@ -2,7 +2,7 @@
   "providers": {
     "arxiv": {
       "failures": 0,
-      "next_allowed": 1797235019.1095169,
+      "next_allowed": 1797235504.4315383,
       "last_result": "ok"
     },
     "semantic_scholar": {

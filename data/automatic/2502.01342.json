@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2502.01342",
+  "doi": null,
+  "title": "Activation by Interval-wise Dropout: A Simple Way to Prevent Neural Networks from Plasticity Loss",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "7245e16574ef12dd5a66549d",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2502.01342v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.01342v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.01342",
+  "source_sha256": "ffb609cd2ed4d0936b68d2b0c8ee7a67f1b1cef1c9a3f52953dc307611a0ae8a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "AID (Activation by Interval-wise Dropout) is a novel method inspired by Dropout, designed to address plasticity loss.",
+    "conclusion": "AID maintains plasticity loss",
+    "contributions": "AID (Activation by Interval-wise Dropout)",
+    "key_findings": "AID (Activation by Interval-wise Dropout)"
+  }
+}

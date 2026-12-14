@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2504.05806",
+  "doi": null,
+  "title": "Meta-Continual Learning of Neural Fields",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "RRL",
+    "continual-learning",
+    "meta-learning"
+  ],
+  "paper_id": "4349fdfb4d4991a8aeb99f00",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2504.05806v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.05806v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.05806",
+  "source_sha256": "2e393285721574ac25e0f0616b17139eca092ca90cc6b4c70012c73821d3017e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel architecture combined with optimization-based meta-learning of neural fields.",
+    "motivation": "to overcome the limitations of existing methods for continual learning of neural fields",
+    "key_insight": "meta-learning of neural fields"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2506.11436",
+  "doi": null,
+  "title": "TAViS: Text-bridged Audio-Visual Segmentation with Foundation Models",
+  "year": 2025,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "4a976fc48034022dc090ac68",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2506.11436v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.11436v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.11436",
+  "source_sha256": "72a32ab4493f6dc895a7799f1fbbebb3279d2d0bec233ac649795d25fb9ffa57",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To address cross-modal alignment challenge"
+  }
+}

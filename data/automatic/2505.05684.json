@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2505.05684",
+  "doi": null,
+  "title": "Meta-Semantics Augmented Few-Shot Relational Learning",
+  "year": 2025,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "meta-learning"
+  ],
+  "paper_id": "71b6d8e1ee815d3e3e13825b",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2505.05684v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.05684v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.05684",
+  "source_sha256": "f843f610da2e2f78841c808e09f8efd95e14d15696f449ca1d8c93b2ccdb1afe",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "PromptMeta integrates meta-semantics with relational information for few-shot relational learning"
+  }
+}
