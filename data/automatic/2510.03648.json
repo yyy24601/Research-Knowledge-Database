@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2510.03648",
+  "title": "SAFA-SNN: Sparsity-Aware On-Device Few-Shot Class-Incremental Learning with Fast-Adaptive Structure of Spiking Neural Network",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "class-il",
+    "class-incremental-learning",
+    "compression",
+    "continual-learning",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "32138bbfd722bccb0b267a6c",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2510.03648v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2510.03648v2",
+  "source_sha256": "8882aa386bc5e91c0af7850e082683aa15a777d6dabb2256ee19a398da938955",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a sparsity-aware neural network-based method for on-device few-shot class-incremental learning.",
+    "research_gap": "Sparsity-Aware neuronal dynamics and Fast Adaptive structure"
+  }
+}

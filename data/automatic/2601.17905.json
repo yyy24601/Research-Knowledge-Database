@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2601.17905",
+  "title": "Feature-Space Generative Models for One-Shot Class-Incremental Learning",
+  "year": 2026,
+  "venue": "IEEE International Conference on Image Processing (ICIP)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "5e401f753a0aa06f5042b43f",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2601.17905v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2601.17905v1",
+  "source_sha256": "b2cce9d1176cebc6f9e3dd9cd390520c9b034a78c692322226cfedc56b249204",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Few-shot class-incremental learning",
+    "motivation": "to improve recognition of novel classes"
+  }
+}

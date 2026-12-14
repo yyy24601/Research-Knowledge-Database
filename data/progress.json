@@ -1,0 +1,51 @@
+{
+  "distinct_cards": 97,
+  "focus_topic_candidates": 87,
+  "focus_intersection_candidates": 80,
+  "focus_minimum_screening_fields": 18,
+  "focus_review_status": {
+    "abstract_reviewed": 2,
+    "machine_candidate_unreviewed": 85
+  },
+  "focus_marked_reviewed": 2,
+  "focus_full_text_cards": 0,
+  "focus_topic_counts": {
+    "few_shot": 72,
+    "prototype": 49,
+    "continual": 78,
+    "class_il": 68
+  },
+  "all_field_counts": {
+    "research_problem": 58,
+    "core_mechanism": 3,
+    "abstract_summary": 54,
+    "contributions": 57,
+    "key_findings": 44,
+    "research_gap": 24,
+    "key_insight": 47,
+    "research_question": 30,
+    "conclusion": 29,
+    "motivation": 61,
+    "methodology": 42,
+    "novelty": 35
+  },
+  "focus_field_counts": {
+    "research_problem": 51,
+    "core_mechanism": 2,
+    "abstract_summary": 49,
+    "contributions": 50,
+    "key_findings": 38,
+    "research_gap": 21,
+    "key_insight": 42,
+    "research_question": 30,
+    "conclusion": 29,
+    "motivation": 61,
+    "methodology": 37,
+    "novelty": 35
+  },
+  "milestones": [
+    100,
+    1000
+  ],
+  "note": "Topic labels are retrieval hints. Minimum field completeness is not accuracy verification. Milestones track focus-topic candidates separately from completeness and reviewed records."
+}

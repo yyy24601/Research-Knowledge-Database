@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2405.11293",
+  "title": "InfRS: Incremental Few-Shot Object Detection in Remote Sensing Images",
+  "year": 2024,
+  "venue": "IEEE Transactions on Geoscience and Remote Sensing",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "85b38b3cdf40cd64905adcb4",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2405.11293v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2405.11293v1",
+  "source_sha256": "0a003777270ae71555c7e051499f62850b310c2ad0cc6db9d51d57116fdfb4a6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel infRS technique for incremental few-shot object detection in remote sensing images.",
+    "motivation": "to improve the performance on existing baselines"
+  }
+}

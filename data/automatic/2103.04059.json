@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2103.04059",
+  "title": "Semantic-aware Knowledge Distillation for Few-Shot Class-Incremental Learning",
+  "year": 2021,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning",
+    "regularization"
+  ],
+  "paper_id": "1d859870d1393e892eb07b82",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2103.04059v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2103.04059v2",
+  "source_sha256": "aff86369e009c381d12b07e7ccb3a9a057109608fc3f2f25d95196ac507e57d1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Few-shot class incremental learning",
+    "motivation": "to address the problem of FSCIL",
+    "novelty": "A distillation algorithm to address the problem of FSCIL",
+    "research_gap": "A distillation algorithm to address the problem of FSCIL",
+    "key_insight": "A distillation algorithm to address the problem of FSCIL",
+    "contributions": "A distillation algorithm to address the problem of Few-shot class incremental learning",
+    "key_findings": "A distillation algorithm to address the problem of Few-shot class incremental learning"
+  }
+}

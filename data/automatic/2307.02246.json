@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2307.02246",
+  "title": "S3C: Self-Supervised Stochastic Classifiers for Few-Shot Class-Incremental Learning",
+  "year": 2022,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "721b89a5f9a37411a700c265",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2307.02246v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2307.02246v1",
+  "source_sha256": "0ec0e5e7fc2e0f9279ba70687da4e5a3c78c330e6931774a09567df5b89c6ffd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a self-supervised stochastic classifier to counter both the challenges of few-shot class-incremental learning and the catastrophic forgetting of previously learnt classes.",
+    "research_problem": "A self-supervised stochastic classifier",
+    "motivation": "to counter both challenges in Few-shot class-incremental learning",
+    "key_insight": "A self-supervised stochastic classifier",
+    "contributions": "A self-supervised stochastic classifier",
+    "methodology": "Self-supervised stochastic classifier"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2012.01415",
+  "title": "Prototype-based Incremental Few-Shot Semantic Segmentation",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "few-shot-learning",
+    "prototype",
+    "prototype-learning"
+  ],
+  "paper_id": "887ded0432d9e637b09208c4",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2012.01415v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2012.01415v2",
+  "source_sha256": "29c3f590f91b8b50da1c3f79e26ef28c447b752001e78621c5cca0d823baf673",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Prototype-based Incremental Few-Shot Segmentation",
+    "motivation": "To overcome the limitations of existing models iniFSS",
+    "novelty": "Prototype-based Incremental Few-Shot Segmentation",
+    "research_gap": "Prototype-based Incremental Few-Shot Segmentation",
+    "key_insight": "Prototype-based Incremental Few-Shot Segmentation",
+    "contributions": "Prototype-based Incremental Few-Shot Segmentation",
+    "methodology": "Prototype-based Incremental Few-Shot Segmentation",
+    "key_findings": "Prototype-based Incremental Few-Shot Segmentation"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2004.10956",
+  "title": "Few-Shot Class-Incremental Learning",
+  "year": 2020,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning"
+  ],
+  "paper_id": "3681230059289c0c2b168724",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2004.10956v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2004.10956v2",
+  "source_sha256": "074ed1bdf109ed3b9a1c2cea0a3161f6630940b43fd5534cdc1350e07d0818a6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel neural gas model for class-incremental learning.",
+    "research_problem": "A few-shot class-incremental learning problem",
+    "research_question": "We propose the TOpology-Preserving knowledge InCrementer (TOPIC) framework.",
+    "motivation": "To improve the representation learning for few-shot class-incremental learning",
+    "novelty": "We propose the TOpology-Preserving knowledge InCrementer (TOPIC) framework.",
+    "conclusion": "We propose the TOpology-Preserving knowledge InCrementer framework.",
+    "research_gap": "A few-shot class-incremental learning problem",
+    "key_insight": "A novel neural gas network",
+    "contributions": "A novel class-incremental learning framework",
+    "methodology": "A neural gas network",
+    "key_findings": "We propose the TOpology-Preserving knowledge InCrementer framework."
+  }
+}

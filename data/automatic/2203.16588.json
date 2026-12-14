@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2203.16588",
+  "title": "Constrained Few-shot Class-incremental Learning",
+  "year": 2022,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning"
+  ],
+  "paper_id": "8c721af327cb413de29eaf91",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2203.16588v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2203.16588v1",
+  "source_sha256": "ad347c9b85e484d872a3d0666de3fdb84eb86b42ab4e611339e7fbb3d061af0c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to meet the memory and computational constraints",
+    "novelty": "C-FSCIL outperforms the baselines with remarkable accuracy and compression",
+    "conclusion": "C-FSCIL outperforms the baselines with remarkable accuracy and compression",
+    "key_findings": "C-FSCIL outperforms the baselines with remarkable accuracy and compression"
+  }
+}

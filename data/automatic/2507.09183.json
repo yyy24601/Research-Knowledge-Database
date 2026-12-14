@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2507.09183",
+  "title": "Revisiting Pool-based Prompt Learning for Few-shot Class-incremental Learning",
+  "year": 2025,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning",
+    "parameter-efficient"
+  ],
+  "paper_id": "91e6ef733fc3869e2ae89416",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2507.09183v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2507.09183v2",
+  "source_sha256": "8afb13335d356c737c0ac5d516347d06e5b154a4ed932e09fec116d593a4657a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "The first study of current prompt pool methods in Few-Shot Class-Incremental Learning"
+  }
+}

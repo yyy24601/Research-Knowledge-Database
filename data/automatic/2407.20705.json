@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2407.20705",
+  "title": "PIP: Prototypes-Injected Prompt for Federated Class Incremental Learning",
+  "year": 2024,
+  "venue": "CIKM",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "parameter-efficient",
+    "prototype",
+    "prototype-learning"
+  ],
+  "paper_id": "adbda1741314c6dbdc4a6c62",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2407.20705v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2407.20705v1",
+  "source_sha256": "f8b72168c2937bba5fd50c2c0c05675388a7787628b4901b984d0ff3c40ab826",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel rehearsal-free method for FCIL named prototypes-injected prompt",
+    "research_problem": "A novel rehearsal-free method for Federated Class Incremental Learning",
+    "research_question": "A novel rehearsal-free method for FCIL named prototypes-injected prompt",
+    "motivation": "A novel rehearsal-free method for FCIL named prototypes-injected prompt",
+    "novelty": "A novel rehearsal-free method for FCIL named prototypes-injected prompt",
+    "conclusion": "A novel rehearsal-free method for FCIL named prototypes-injected prompt",
+    "research_gap": "A novel rehearsal-free method for FCIL named prototypes-injected prompt",
+    "key_insight": "prototype injection on prompt learning",
+    "contributions": "A novel rehearsal-free method for FCIL named prototypes-injected prompt",
+    "key_findings": "A novel rehearsal-free method for FCIL named prototypes-injected prompt"
+  }
+}

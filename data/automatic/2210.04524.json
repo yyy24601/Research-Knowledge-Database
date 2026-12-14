@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2210.04524",
+  "title": "Margin-Based Few-Shot Class-Incremental Learning with Class-Level Overfitting Mitigation",
+  "year": 2022,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning"
+  ],
+  "paper_id": "d5b1a367289c2fa6931fbe59",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2210.04524v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2210.04524v1",
+  "source_sha256": "f39fd81cdb3b4afc2dcdeee9bed97cff670e14a8e9a414ecae6652be3ae7fb74",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel margin-based FSCIL method to mitigate the class-level overfitting problem.",
+    "research_problem": "A novel margin-based FSCIL method to mitigate the class-level overfitting problem",
+    "motivation": "to achieve state-of-the-art performance",
+    "novelty": "A novel margin-based FSCIL method to mitigate the class-level overfitting problem",
+    "research_gap": "A novel margin-based FSCIL method to mitigate the class-level overfitting problem",
+    "key_insight": "A novel margin-based FSCIL method to mitigate the class-level overfitting problem",
+    "contributions": "A novel margin-based FSCIL method to mitigate the class-level overfitting problem"
+  }
+}

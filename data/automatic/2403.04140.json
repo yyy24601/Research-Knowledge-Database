@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2403.04140",
+  "title": "Contrastive Augmented Graph2Graph Memory Interaction for Few Shot Continual Learning",
+  "year": 2025,
+  "venue": "IEEE Transactions on Circuits and Systems for Video Technology",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "RRL",
+    "continual-learning",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "8e8fb604a7eabdee82bebbc6",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2403.04140v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2403.04140v1",
+  "source_sha256": "06636e0ddd3322f8ae30c90fc12fa4a2702bb00b5f5009d311cd1dbbc87bb198",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a local graph preservation mechanism to improve local structures for better G2G alignment and prevent local feature collapse.",
+    "research_problem": "Few-Shot Class-Incremental Learning",
+    "research_question": "We propose the Local Graph Preservation (LGP) mechanism",
+    "motivation": "to improve local geometric structure",
+    "conclusion": "We propose the Local Graph Preservation mechanism to address sample scarcity in classes from new sessions."
+  }
+}

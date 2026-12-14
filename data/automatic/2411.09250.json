@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2411.09250",
+  "title": "Embedding Space Allocation with Angle-Norm Joint Classifiers for Few-Shot Class-Incremental Learning",
+  "year": 2025,
+  "venue": "Neural Networks",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "0b4caf4de7e0b17beeaa3259",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2411.09250v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2411.09250v2",
+  "source_sha256": "84d4d249c5acabbf9dc67fe9665f44088701d979a3765b22da9c4f85e55cb872",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "class-center guided embedding Space Allocation with Angle-Norm joint classifiers",
+    "research_question": "The challenge (i) of class-incremental learning",
+    "key_insight": "Class-center guided embedding Space Allocation with Angle-Norm joint classifiers",
+    "contributions": "SAAN can achieve state-of-the-art performance",
+    "methodology": "class-center guided embedding Space Allocation with Angle-Norm joint classifiers"
+  }
+}

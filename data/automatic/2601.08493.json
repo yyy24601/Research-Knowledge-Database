@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2601.08493",
+  "title": "PKI: Prior Knowledge-Infused Neural Network for Few-Shot Class-Incremental Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning"
+  ],
+  "paper_id": "688fb573b3160da373a0a333",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2601.08493v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2601.08493v1",
+  "source_sha256": "6210328853f0da2ecbfe0f578e3ca3fc4f6282f25b82b22d14d73f06591672c1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a prior knowledge-infused neural network to facilitate FSCIL.",
+    "research_problem": "Few-shot class-incremental learning",
+    "research_question": "We propose a prior knowledge-infused neural network (PKI) to facilitate Few-shot class-incremental learning",
+    "motivation": "to continuously adapt a model on a limited number of new-class examples",
+    "conclusion": "We propose a prior knowledge-infused neural network to facilitate FSCIL",
+    "research_gap": "Prior knowledge-infused neural network",
+    "key_insight": "prior knowledge-infused neural network",
+    "contributions": "A prior knowledge-infused neural network",
+    "methodology": "A prior knowledge-infused neural network",
+    "key_findings": "We propose a prior knowledge-infused neural network (PKI) to facilitate FSCIL"
+  }
+}

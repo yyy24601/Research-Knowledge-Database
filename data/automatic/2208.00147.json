@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2208.00147",
+  "title": "Few-Shot Class-Incremental Learning from an Open-Set Perspective",
+  "year": 2022,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning"
+  ],
+  "paper_id": "a35daedece44efd28a5ee343",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2208.00147v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2208.00147v1",
+  "source_sha256": "850085b27963cde68a7cf8f8b60e1ff111da0a76975ffd1c33587de2f9def120",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new approach to FSCIL and propose a new approach to class classification.",
+    "research_problem": "A novel approach to Few-Shot Class-Incremental Learning",
+    "research_question": "We propose a more comprehensive and practical setting for the FSCIL task and propose a method -- Augmented Angular Loss Incremental Classification (ALICE).",
+    "motivation": "A more comprehensive and practical setting for Few-Shot Class-Incremental Learning",
+    "novelty": "A more comprehensive and practical setting for Few-Shot Class-Incremental Learning",
+    "conclusion": "We propose a more comprehensive and practical setting for the FSCIL task and propose a method -- Augmented Angular Loss Incremental Classification (ALICE).",
+    "research_gap": "A novel approach to class classification",
+    "key_insight": "We propose a more comprehensive and practical setting for the FSCIL task and propose a method -- Augmented Angular Loss Incremental Classification (ALICE).",
+    "contributions": "A novel approach to class classification",
+    "methodology": "A novel approach to class-incremental learning",
+    "key_findings": "We propose a more comprehensive and practical setting for the FSCIL task."
+  }
+}

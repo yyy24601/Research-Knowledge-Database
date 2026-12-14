@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2607.02254",
+  "title": "Cross Domain Few-Shot Class-Incremental Audio Classification Via Adversarial Contrastive Learning",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning",
+    "self-supervised-learning"
+  ],
+  "paper_id": "28c758dae6bd2db87abd31f9",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2607.02254v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2607.02254v1",
+  "source_sha256": "2326fe06f53f57628046c76f00d330890b6850388949d2bb744c4215c81d80e2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "contributions": "A strategy of adversarial contrastive training"
+  }
+}

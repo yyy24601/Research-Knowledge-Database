@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2603.04321",
+  "title": "SPRINT: Semi-supervised Prototypical Representation for Few-Shot Class-Incremental Tabular Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning",
+    "prototype",
+    "prototype-learning",
+    "representation"
+  ],
+  "paper_id": "d1bb67b52ac32088303e841e",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2603.04321v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2603.04321v1",
+  "source_sha256": "9833d2e4dcd3ed6feae911da37fd7bbc00a338922c9b7c612f60ebd0be3422b4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "SPRINT is the first FSCIL framework for tabular distributions."
+  }
+}

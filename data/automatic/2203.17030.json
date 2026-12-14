@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2203.17030",
+  "title": "Few-Shot Class-Incremental Learning by Sampling Multi-Phase Tasks",
+  "year": 2022,
+  "venue": "TPAMI",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "c41cdafa846f78115162ff7d",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2203.17030v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2203.17030v2",
+  "source_sha256": "b8f4e780d715b665f6c299663d5a62d049ca9054e219420ca0ad9f1797a850e6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A meta-learning framework for few-shot class-incremental learning",
+    "key_insight": "A meta-learning framework for few-shot class-incremental learning"
+  }
+}

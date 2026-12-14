@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2606.04528",
+  "title": "Optical-Guided Neural Collapse for SAR Few-Shot Class Incremental Learning",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning",
+    "representation-learning"
+  ],
+  "paper_id": "b3dd3bedee93e6eafc010ba4",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2606.04528v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2606.04528v1",
+  "source_sha256": "b0aa5ee612c7dc3e520b574a45315abba49bb07366103a99cfea781c94f3a46a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To improve the accuracy and the trade-off between final performance and performance degradation",
+    "key_insight": "A neural collapse framework for class-incremental learning",
+    "methodology": "A neural collapse framework for few-shot class-incremental learning"
+  }
+}

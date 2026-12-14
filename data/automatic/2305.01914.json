@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2305.01914",
+  "title": "Causal Interventions-based Few-Shot Named Entity Recognition",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "RRL",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "a55976bbb19efe97a0e9107c",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2305.01914v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2305.01914v1",
+  "source_sha256": "2d829fff1057981906bf4ba357365756b85eaa1eae4fa0eabacc7afb070a8548",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A causal intervention-based few-shot named entity recognition method.",
+    "research_problem": "Few-shot named entity recognition",
+    "research_question": "A causal intervention-based few-shot NER method",
+    "motivation": "to alleviate the problem of the spurious correlation in few-shot NER",
+    "novelty": "A causal intervention-based few-shot NER method",
+    "key_insight": "causal intervention-based few-shot NER method",
+    "contributions": "A causal intervention-based few-shot named entity recognition method",
+    "methodology": "causal intervention-based few-shot NER method",
+    "key_findings": "A causal intervention-based few-shot NER method"
+  }
+}

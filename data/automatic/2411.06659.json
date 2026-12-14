@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2411.06659",
+  "title": "An Efficient Memory Module for Graph Few-Shot Class-Incremental Learning",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "c661e4a14e869e10e39f85ab",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2411.06659v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2411.06659v1",
+  "source_sha256": "faf3a5f28fb5702770034e27d2897f71c69626bad838986ce0ebb916172eff3b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We introduce Mecoin, an efficient method for building and maintaining memory.",
+    "motivation": "to address the catastrophic forgetting problem in graph representation learning",
+    "novelty": "Mecoin shows superior performance in accuracy and forgetting rate",
+    "conclusion": "Mecoin shows superior performance in accuracy and forgetting rate",
+    "key_findings": "Mecoin shows superior performance in accuracy and forgetting rate"
+  }
+}

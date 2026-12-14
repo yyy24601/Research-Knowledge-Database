@@ -1,0 +1,42 @@
+{
+  "arxiv_id": "2506.19558",
+  "title": "Consistency-Driven Calibration and Matching for Few-Shot Class-Incremental Learning",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning",
+    "prototype-learning",
+    "uncertainty"
+  ],
+  "paper_id": "32a10bb5050b18ba21ea0398",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2506.19558v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2506.19558v2",
+  "source_sha256": "1fd3c27bac56afb7517a5f7ef791f5a611fc4b631af499c12835565bfaecc3a2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Consistency-driven Calibration and Matching (ConCM) is a framework for rethinking the optimization dilemma from the perspective of feature-structure dual consistency.",
+    "research_problem": "Consistency-driven Calibration and Matching",
+    "research_question": "Consistency-driven Calibration and Matching",
+    "motivation": "to mitigate the knowledge conflict inherent in FSCIL",
+    "novelty": "Consistency-driven Calibration and Matching",
+    "conclusion": "Consistency-driven Calibration and Matching",
+    "research_gap": "Consistency-driven Calibration and Matching",
+    "key_insight": "Consistency-driven Calibration and Matching",
+    "contributions": "Consistency-driven Calibration and Matching",
+    "methodology": "Consistency-driven Calibration and Matching",
+    "key_findings": "Consistency-driven Calibration and Matching"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2611.00022",
+  "title": "Diagnosing Prototype Estimation in Few-Shot Class-Incremental Learning: Training-Free Geometry Selection and Unlabeled-Query Prototype Rectification",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "covariance-estimation",
+    "few-shot-learning",
+    "prototype",
+    "prototype-learning"
+  ],
+  "paper_id": "0883744208bebdc9ed02ec8f",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2611.00022v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2611.00022v2",
+  "source_sha256": "270487b78a98b33043b1c6fced4f1693c680ff91d67bfacefe6068b799a9701a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a retrospective matched counterfactual for FSCIL, a method for estimating prototype head gap.",
+    "research_question": "The residual head gap is sensitive to noisy novel-class means",
+    "motivation": "to improve prototype radius and covariance shrinkage",
+    "novelty": "The baseline for FSCIL is a finite-sample mechanism, whereas the baseline for FSCIL is a weaker base-only encoder.",
+    "methodology": "A retrospective matched counterfactual",
+    "key_findings": "A retrospective matched counterfactual"
+  }
+}

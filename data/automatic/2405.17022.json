@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2405.17022",
+  "title": "Compositional Few-Shot Class-Incremental Learning",
+  "year": 2024,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning",
+    "representation-similarity"
+  ],
+  "paper_id": "907d84936788a1b99c17c25d",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2405.17022v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2405.17022v1",
+  "source_sha256": "7a769d90b9def642d05517d5fe5ef95b60386b4987cb5402529b3a4a5944d25d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a cognitive-inspired method for compositional learning.",
+    "research_problem": "Few-shot class-incremental learning",
+    "motivation": "to imitate human compositional learning",
+    "conclusion": "We propose a cognitive-inspired method for the FSCIL task.",
+    "methodology": "A cognitive-inspired method for compositional learning",
+    "key_findings": "We propose a cognitive-inspired method for the FSCIL task."
+  }
+}

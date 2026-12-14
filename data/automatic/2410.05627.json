@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2410.05627",
+  "title": "CLOSER: Towards Better Representation Learning for Few-Shot Class-Incremental Learning",
+  "year": 2024,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning",
+    "information-theory"
+  ],
+  "paper_id": "8e8829aaef489df49017f9d7",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2410.05627v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2410.05627v1",
+  "source_sha256": "2d92146408443a70783de0b45bab30d9f9da9bcdf375a96812fa25f365488e02",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a simple yet seemingly counter-intuitive representation learning method that addresses the unique challenge of few-shot class-incremental learning.",
+    "research_problem": "few-shot class-incremental learning",
+    "research_question": "achieving the transferability and discriminability of the learned representation",
+    "novelty": "the closer different classes are, the better for FSCIL",
+    "contributions": "the closer different classes are, the better for FSCIL",
+    "key_findings": "promoting the spread of features"
+  }
+}

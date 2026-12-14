@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2510.03608",
+  "title": "Diffusion-Classifier Synergy: Reward-Aligned Learning via Mutual Boosting Loop for FSCIL",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning"
+  ],
+  "paper_id": "229cd9c030e994c60b7ca6a6",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2510.03608v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2510.03608v3",
+  "source_sha256": "7a240aa00cd2a355c0cd9ac0aaba7cdc11c0fbd3c79d656a31a51e65c6cde67c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel framework for diffusion-classifier synergy that enables a mutual boosting loop between diffusion model and FSCIL classifier.",
+    "motivation": "A mutual boosting loop between diffusion model and FSCIL classifier"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2609.39839",
+  "title": "Dynamic LoRA-Experts and Prototype-Ensemble Matching for Class-Incremental Learning",
+  "year": 2026,
+  "venue": "Applied Sciences",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "modular",
+    "parameter-efficient",
+    "prototype",
+    "prototype-learning"
+  ],
+  "paper_id": "a7621b8487b416aad8f9d4d0",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2609.39839v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2609.39839v1",
+  "source_sha256": "ee46d9bdcf3ffbbbff5b9f0645b6dff6ac22290471f52147c41e2c79028e1c8c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A two-stage rehearsal-free framework for class-incremental learning.",
+    "research_problem": "Dynamic LoRA-Experts and Prototype-Ensemble Matching",
+    "conclusion": "DLEPEM is a two-stage rehearsal-free framework for class-incremental learning.",
+    "key_insight": "Dynamic LoRA-Experts and Prototype-Ensemble Matching",
+    "contributions": "Dynamic LoRA-Experts and Prototype-Ensemble Matching",
+    "methodology": "Dynamic LoRA-Experts and Prototype-Ensemble Matching"
+  }
+}

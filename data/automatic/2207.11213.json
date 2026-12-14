@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2207.11213",
+  "title": "Few-Shot Class-Incremental Learning via Entropy-Regularized Data-Free Replay",
+  "year": 2022,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning",
+    "regularization",
+    "replay"
+  ],
+  "paper_id": "cecef0110fb23ef382fc7d76",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2207.11213v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2207.11213v1",
+  "source_sha256": "d4f6499eef7eb07fed84d0ba00c364c4d3789ac44c6f2f7f255e6a51baf98d96",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a data-free replay method that synthesizes uncertainty-free examples without accessing real data.",
+    "key_insight": "Using data-free replay",
+    "contributions": "A data-free replay that synthesizes data by a generator without accessing real data"
+  }
+}

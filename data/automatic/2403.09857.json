@@ -1,0 +1,42 @@
+{
+  "arxiv_id": "2403.09857",
+  "title": "Few-Shot Class Incremental Learning with Attention-Aware Self-Adaptive Prompt",
+  "year": 2024,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning",
+    "information-theory",
+    "parameter-efficient"
+  ],
+  "paper_id": "a3fcf841d2de97f5bdbb07c3",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2403.09857v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2403.09857v3",
+  "source_sha256": "58098a963ee38ec46264840ea06b1e8ca2e1817874a418cca2dd1df4aae22458",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel Attention-aware Self-adaptive Prompt (ASP) is proposed to improve the learning of few-shot incremental tasks.",
+    "research_problem": "Attention-aware Self-adaptive Prompt",
+    "research_question": "Attention-aware Self-adaptive Prompt",
+    "motivation": "Attention-aware Self-adaptive Prompt",
+    "novelty": "Attention-aware Self-adaptive Prompt",
+    "conclusion": "Attention-aware Self-adaptive Prompt",
+    "research_gap": "Attention-aware Self-adaptive Prompt",
+    "key_insight": "Attention-aware Self-adaptive Prompt",
+    "contributions": "Attention-aware Self-adaptive Prompt",
+    "methodology": "Attention-aware Self-adaptive Prompt",
+    "key_findings": "Attention-aware Self-adaptive Prompt"
+  }
+}

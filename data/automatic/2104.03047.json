@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2104.03047",
+  "title": "Few-Shot Incremental Learning with Continually Evolved Classifiers",
+  "year": 2021,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning"
+  ],
+  "paper_id": "74476552a9ca9eb421392483",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2104.03047v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2104.03047v1",
+  "source_sha256": "39689fe954ef40e04fbe245ef35b8c9e22c401c2524d63eb17ea757092141bdc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Few-shot class-incremental learning",
+    "novelty": "We propose a pseudo incremental learning task to optimize graph parameters by sampling data from the base dataset.",
+    "conclusion": "We propose a pseudo incremental learning task to optimize graph parameters by sampling data from the base dataset.",
+    "research_gap": "We propose a pseudo incremental learning task to optimize graph parameters by sampling data from the base dataset.",
+    "contributions": "We propose a pseudo incremental learning task to optimize graph parameters by sampling data from the base dataset.",
+    "key_findings": "We propose a pseudo incremental learning task to optimize graph parameters by sampling data from the base dataset."
+  }
+}

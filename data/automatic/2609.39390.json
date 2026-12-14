@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2609.39390",
+  "title": "Decoupled and Distilled: Task-Adaptive LoRA-Teachers with Ensemble Knowledge Transfer for Few-Shot Class-Incremental Learning",
+  "year": 2027,
+  "venue": "Neurocomputing",
+  "ccf": "C",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning",
+    "parameter-efficient",
+    "regularization",
+    "transfer"
+  ],
+  "paper_id": "161422f74d4531b72a4ed572",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2609.39390v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2609.39390v1",
+  "source_sha256": "47e564e6f0ccb59b5886deb7e388ba5661a850369453f102dc329d5c5e67f862",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "TALON is a task-adaptive LoRA-Teachers with Ensemble Knowledge Transfer framework that achieves comparable or better mean average accuracy across four FSCIL benchmarks.",
+    "motivation": "TALON (Task-Adaptive LoRA-Teachers with Ensemble Knowledge Transfer)",
+    "novelty": "TALON (Task-Adaptive LoRA-Teachers with Ensemble Knowledge Transfer)"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2304.00426",
+  "title": "Learning with Fantasy: Semantic-Aware Virtual Contrastive Constraint for Few-Shot Class-Incremental Learning",
+  "year": 2023,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning"
+  ],
+  "paper_id": "f8722a96e781a7e2708f1cb5",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2304.00426v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2304.00426v1",
+  "source_sha256": "f5210c64c89621117077279b93d7fe9dcb5348c2b4a1be3dec198fde52359ba8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel method that facilitates class separation and novel class generalization by introducing virtual classes to SCL.",
+    "research_problem": "Semantic-Aware Virtual Contrastive model",
+    "research_question": "We propose Semantic-Aware Virtual Contrastive model (SAVC)",
+    "motivation": "to learn to classify new classes continuously from limited samples without forgetting the old classes",
+    "novelty": "We propose Semantic-Aware Virtual Contrastive model (SAVC) that significantly boosts base class separation and novel class generalization",
+    "conclusion": "We propose Semantic-Aware Virtual Contrastive model (SAVC) that significantly boosts base class separation and novel class generalization",
+    "research_gap": "naive supervised contrastive learning",
+    "key_insight": "Semantic-Aware Virtual Contrastive model",
+    "contributions": "Semantic-Aware Virtual Contrastive model",
+    "methodology": "Semantic-Aware Virtual Contrastive model",
+    "key_findings": "We propose Semantic-Aware Virtual Contrastive model (SAVC)"
+  }
+}

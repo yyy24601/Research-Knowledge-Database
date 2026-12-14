@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2610.07008",
+  "title": "Learning to Curate What You Generate for Generalizable Few-Shot Class-Incremental Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning"
+  ],
+  "paper_id": "48740d195ef26b5c69ccc27a",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2610.07008v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2610.07008v1",
+  "source_sha256": "3a5f2f948c552165bf4ba50f81e7aef6dfa46b98f8563836805affb3535d6199",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a framework that curates trustworthy synthetic knowledge for G-FSCIL.",
+    "motivation": "to learn new classes from limited annotations while preserving prior knowledge",
+    "key_insight": "Curate trustworthy synthetic knowledge for G-FSCIL",
+    "contributions": "Curate trustworthy synthetic knowledge for G-FSCIL",
+    "methodology": "a framework that curates trustworthy synthetic knowledge for stable G-FSCIL"
+  }
+}

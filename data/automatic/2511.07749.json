@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2511.07749",
+  "title": "Class Incremental Medical Image Segmentation via Prototype-Guided Calibration and Dual-Aligned Distillation",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "class-incremental-learning",
+    "continual-learning",
+    "prototype-learning",
+    "representation-similarity"
+  ],
+  "paper_id": "62a3c6096880788db931e9c9",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2511.07749v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2511.07749v2",
+  "source_sha256": "d0a0d8174e233264bca5ec91f146bb8cabb55d86e0b61201d3340e3fb33c0fa8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose Prototype-Guided Calibration Distillation and Dual-Aligned Prototype Distillation for Class Incremental Medical Image Segmentation.",
+    "research_problem": "Class incremental medical image segmentation",
+    "research_question": "Prototype-Guided Calibration Distillation",
+    "motivation": "To mitigate the above issues",
+    "novelty": "Prototype-Guided Calibration Distillation",
+    "conclusion": "We propose Prototype-Guided Calibration Distillation and Dual-Aligned Prototype Distillation for Class Incremental Medical Image Segmentation",
+    "key_insight": "Prototype-Guided Calibration Distillation",
+    "contributions": "Prototype-Guided Calibration Distillation and Dual-Aligned Prototype Distillation",
+    "methodology": "Prototype-Guided Calibration Distillation",
+    "key_findings": "Prototype-Guided Calibration Distillation and Dual-Aligned Prototype Distillation"
+  }
+}

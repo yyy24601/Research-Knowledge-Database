@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2112.12819",
+  "title": "Graph Few-shot Class-incremental Learning",
+  "year": 2021,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "85267361fe8bde99f4df0922",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2112.12819v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2112.12819v1",
+  "source_sha256": "532ac1ed8dee027fc74184987195dd848ed8854927b88af32bd7ca3fbd729303",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a graph meta-learning framework based on task-level attention and node class prototypes to improve the ability to incrementally learn new classes.",
+    "research_problem": "Graph Few-shot Class-incremental (Graph FCL) problem",
+    "motivation": "A Graph Few-shot Class-incremental problem",
+    "novelty": "A Hierarchical-Attention-based Graph Meta-learning framework",
+    "conclusion": "We propose a Hierarchical-Attention-based Graph Meta-learning framework, HAG-Meta.",
+    "research_gap": "A Hierarchical-Attention-based Graph Meta-learning framework",
+    "key_insight": "A Hierarchical-Attention-based Graph Meta-learning framework",
+    "contributions": "A Hierarchical-Attention-based Graph Meta-learning framework",
+    "methodology": "A Hierarchical-Attention-based Graph Meta-learning framework",
+    "key_findings": "We propose a Hierarchical-Attention-based Graph Meta-learning framework, HAG-Meta."
+  }
+}

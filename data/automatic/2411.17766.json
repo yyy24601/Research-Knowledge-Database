@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2411.17766",
+  "title": "Dual Prototypes for Adaptive Pre-Trained Model in Class-Incremental Learning",
+  "year": 2026,
+  "venue": "Neural Networks",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "class-incremental-learning",
+    "continual-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "8d20e69a6f9a791c7ce0be9b",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2411.17766v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2411.17766v4",
+  "source_sha256": "96cac85a979c1e41c3ac47f2ba06f3af5047edfa4862db5ca7fcb7df5300ac21",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Dual-Prototype Network with Task-wise Adaptation for Class-Incremental Learning",
+    "research_problem": "Dual-Prototype Network with Task-wise Adaptation",
+    "research_question": "A Dual-Prototype Network with Task-wise Adaptation for Class-incremental Learning",
+    "motivation": "to learn new classes while retaining previous knowledge",
+    "novelty": "Dual-Prototype Network with Task-wise Adaptation",
+    "conclusion": "Dual-Prototype Network with Task-wise Adaptation for Class-Incremental Learning",
+    "research_gap": "Dual-Prototype Network with Task-wise Adaptation",
+    "key_insight": "Dual-Prototype Network with Task-wise Adaptation",
+    "contributions": "Dual-Prototype Network with Task-wise Adaptation",
+    "methodology": "Dual-Prototype Network with Task-wise Adaptation",
+    "key_findings": "Dual-Prototype Network with Task-wise Adaptation"
+  }
+}

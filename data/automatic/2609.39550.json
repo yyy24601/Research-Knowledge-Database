@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2609.39550",
+  "title": "Hyperbolic Prototype Routing for Rehearsal-Free Class-Incremental Learning",
+  "year": 2026,
+  "venue": "IEEE International Conference on Multimedia and Expo (ICME)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "modular",
+    "parameter-efficient-adaptation",
+    "prototype",
+    "prototype-learning",
+    "replay"
+  ],
+  "paper_id": "a38a005a683498a00b7504f0",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2609.39550v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2609.39550v1",
+  "source_sha256": "404f373ce32f5992d84ae980f44ea52d03a7b03a01825f7cc81aaca5df46bb92",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A framework for continuous learning",
+    "conclusion": "We propose Hyperbolic Prototype Routing (HyPro) for continual learning."
+  }
+}

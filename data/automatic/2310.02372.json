@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2310.02372",
+  "title": "ProtoNER: Few shot Incremental Learning for Named Entity Recognition using Prototypical Networks",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning",
+    "prototype",
+    "prototype-learning"
+  ],
+  "paper_id": "16fe230afe466ab4a28875bc",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2310.02372v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2310.02372v1",
+  "source_sha256": "bdb667b541ccf019378f029242f31266e3a5cac3e25f0640b94376685386daac",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the performance of existing model",
+    "research_gap": "No dependency on dataset used for initial training of the model",
+    "key_insight": "Prototypical Network based end-to-end KVP extraction model",
+    "contributions": "Prototypical Network based end-to-end KVP extraction model"
+  }
+}

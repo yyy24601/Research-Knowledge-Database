@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2605.11904",
+  "title": "Beyond Point-wise Neural Collapse: A Topology-Aware Hierarchical Classifier for Class-Incremental Learning",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "prototype-learning",
+    "representation-learning"
+  ],
+  "paper_id": "e890b0fc6e368592b59ce423",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2605.11904v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2605.11904v1",
+  "source_sha256": "a664840ab17bd166acedd9fe362edac5732e3a8896b75440b42783b1dca253a1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the effectiveness and robustness of Class-Incremental Learning"
+  }
+}

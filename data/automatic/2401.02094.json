@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2401.02094",
+  "title": "PILoRA: Prototype Guided Incremental LoRA for Federated Class-Incremental Learning",
+  "year": 2024,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "class-incremental-learning",
+    "continual-learning",
+    "meta-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "3dd4802654b13c713de69b01",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2401.02094v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2401.02094v2",
+  "source_sha256": "ca548a5ab7ecc24b4d94367e6f030bf62132113c4dbab5fe0154b8ff0decfa8b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a simple and effective method named PILoRA to mitigate catastrophic forgetting and data heterogeneity under low communication costs.",
+    "research_question": "We propose a simple and effective method named PILoRA",
+    "motivation": "To mitigate catastrophic forgetting and data heterogeneity under low communication costs",
+    "novelty": "We propose a simple and effective method named PILoRA",
+    "conclusion": "We propose Incremental LoRA to mitigate catastrophic forgetting",
+    "key_findings": "We propose Incremental LoRA to mitigate catastrophic forgetting"
+  }
+}

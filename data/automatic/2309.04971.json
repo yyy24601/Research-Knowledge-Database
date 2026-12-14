@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2309.04971",
+  "title": "Prompt Learning With Knowledge Memorizing Prototypes For Generalized Few-Shot Intent Detection",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "few-shot-learning",
+    "parameter-efficient",
+    "prototype",
+    "prototype-learning"
+  ],
+  "paper_id": "a7d368869590ad292e9d8ba6",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2309.04971v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2309.04971v1",
+  "source_sha256": "75cd7dcc8094e0b749ea264666d86abbde884674e4e02f6a495e4dc1ff4907d4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to address the dilemma",
+    "contributions": "A two-stage learning framework"
+  }
+}

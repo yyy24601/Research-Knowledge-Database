@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2405.19568",
+  "title": "Organizing Background to Explore Latent Classes for Incremental Few-shot Semantic Segmentation",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "482a3598fc09d445c0c798dd",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2405.19568v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2405.19568v1",
+  "source_sha256": "7cd33143be77212fdad0dc91e9a954231467fb7e327d05975292887632316d0b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "The goal of incremental Few-shot Semantic Segmentation (iFSS)",
+    "contributions": "A new state of the art",
+    "key_findings": "A new state of the art"
+  }
+}

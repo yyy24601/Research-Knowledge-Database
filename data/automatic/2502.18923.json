@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2502.18923",
+  "title": "Brain-inspired analogical mixture prototypes for few-shot class-incremental learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning",
+    "prototype",
+    "prototype-learning"
+  ],
+  "paper_id": "f8588f35dbfe1fa1a631ca16",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2502.18923v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2502.18923v1",
+  "source_sha256": "820ac141813932fef2427520f90723ecf3c40e1465209bcd14947c5c2e8651e2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Brain-inspired Analogical Mixture Prototypes (BAMP) is a novel approach to class-incremental learning.",
+    "research_problem": "Brain-inspired Analogical Mixture Prototypes",
+    "research_question": "Brain-inspired Analogical Mixture Prototypes",
+    "motivation": "Brain-inspired Analogical Mixture Prototypes",
+    "key_insight": "Brain-inspired Analogical Mixture Prototypes",
+    "contributions": "Brain-inspired Analogical Mixture Prototypes",
+    "methodology": "Brain-inspired Analogical Mixture Prototypes"
+  }
+}

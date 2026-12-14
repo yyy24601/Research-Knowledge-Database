@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2506.15720",
+  "title": "Tripartite Weight-Space Ensemble for Few-Shot Class-Incremental Learning",
+  "year": 2025,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning"
+  ],
+  "paper_id": "c6709d6054638d7607b37eeb",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2506.15720v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2506.15720v1",
+  "source_sha256": "b3226cd347353b008591c45fc2c5b88e0933b2e8f7c6d7be1869372bd769879c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel FSCIL method to efficiently update the model with a few examples.",
+    "motivation": "to improve the learning of new concepts",
+    "key_findings": "We propose a tripartite weight-space ensemble (Tri-WE)"
+  }
+}

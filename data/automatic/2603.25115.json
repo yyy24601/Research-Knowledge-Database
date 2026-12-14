@@ -1,0 +1,41 @@
+{
+  "arxiv_id": "2603.25115",
+  "title": "When Sensing Varies with Contexts: Context Probing for Tactile Few-Shot Class-Incremental Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "RRL",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "092daccab49c4f8ab15da4d5",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2603.25115v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2603.25115v2",
+  "source_sha256": "b40505255bc61a3a3a5755fa148958e5df066533bb8f272d5cd30cef258399dc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Context-Probing Few-Shot Class-Incremental Learning (CoP-FSCIL) is a context-aware framework for tactile FSCIL.",
+    "research_problem": "Context-Probing Few-Shot Class-Incremental Learning",
+    "research_question": "Context-Probing Few-Shot Class-Incremental Learning",
+    "motivation": "Context-Probing Few-Shot Class-Incremental Learning",
+    "novelty": "Context-Probing Few-Shot Class-Incremental Learning",
+    "conclusion": "Context-Probing Few-Shot Class-Incremental Learning",
+    "key_insight": "Context-Probing Few-Shot Class-Incremental Learning",
+    "contributions": "Context-Probing Few-Shot Class-Incremental Learning",
+    "methodology": "Context-Probing Few-Shot Class-Incremental Learning",
+    "key_findings": "Context-Probing Few-Shot Class-Incremental Learning"
+  }
+}

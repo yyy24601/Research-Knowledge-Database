@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2411.16064",
+  "title": "Multi-Granularity Class Prototype Topology Distillation for Class-Incremental Source-Free Unsupervised Domain Adaptation",
+  "year": 2025,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "class-incremental-learning",
+    "continual-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "797c519ca12f97c463558f41",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2411.16064v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2411.16064v4",
+  "source_sha256": "6809eb289ebb7d3f79117f8d2c4e0ff26c257bbe671b3509d3bc1a81ef92add4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Class-Incremental Source-Free Unsupervised Domain Adaptation",
+    "research_question": "The Class-Incremental Source-Free Unsupervised Domain Adaptation problem",
+    "motivation": "to address the Class-Incremental Source-Free Unsupervised Domain Adaptation problem",
+    "novelty": "The Multi-Granularity Class Prototype Topology Distillation algorithm effectively transfers the source knowledge to the class-incremental target domain.",
+    "key_insight": "Multi-Granularity Class Prototype Topology Distillation",
+    "contributions": "Multi-Granularity Class Prototype Topology Distillation"
+  }
+}

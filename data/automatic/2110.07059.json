@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2110.07059",
+  "title": "Subspace Regularizers for Few-Shot Class Incremental Learning",
+  "year": 2022,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning",
+    "regularization"
+  ],
+  "paper_id": "dfc81bda14d14a8afaea2cc1",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2110.07059v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2110.07059v2",
+  "source_sha256": "907e078fcc863d3f8a30e0907e324e231ab947c4093146d6a1a5e96036e23f55",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A simple geometric regularization scheme for few-shot incremental learning",
+    "research_question": "A simple geometric regularization of class representations",
+    "motivation": "A simple geometric regularization scheme for few-shot incremental learning",
+    "novelty": "A simple geometric regularization scheme for few-shot incremental learning",
+    "research_gap": "A simple geometric regularization scheme for few-shot incremental learning",
+    "key_insight": "A simple geometric regularization scheme for few-shot incremental learning",
+    "contributions": "A simple geometric regularization of class representations",
+    "methodology": "A simple geometric regularization scheme for few-shot incremental learning",
+    "key_findings": "A simple geometric regularization of class representations"
+  }
+}
