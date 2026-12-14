@@ -4,6 +4,8 @@ on:
     branches: [main]
     paths: ['rkd/extraction_request.json']
   workflow_dispatch:
+  schedule:
+    - cron: '23 3 * * *'
 permissions:
   contents: read
 concurrency:
@@ -12,7 +14,7 @@ concurrency:
 jobs:
   extract:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 55
     permissions:
       contents: write
     env:
@@ -34,8 +36,8 @@ jobs:
         run: |
           python -m pip install --disable-pip-version-check torch --index-url https://download.pytorch.org/whl/cpu
           python -m pip install --disable-pip-version-check 'transformers>=4.48,<5' sentencepiece safetensors
-      - name: Extract from up to 20 identity-matched abstracts
-        run: python rkd/extract.py --db "$RUNNER_TEMP/rkd.sqlite" --limit 20
+      - name: Extract prioritized papers within bounded daily budget
+        run: python rkd/extract.py --db "$RUNNER_TEMP/rkd.sqlite" --limit 80 --minutes 40
       - name: Persist results and searchable index
         if: always()
         run: |
