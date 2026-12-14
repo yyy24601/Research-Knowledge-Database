@@ -1,0 +1,43 @@
+{
+  "arxiv_id": "2605.17571",
+  "doi": null,
+  "title": "Stable Routing for Mixture-of-Experts in Class-Incremental Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "expert-routing",
+    "modular"
+  ],
+  "paper_id": "b38db5150e5c49357862a5cd",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2605.17571v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.17571v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.17571",
+  "source_sha256": "5a6b98b1421f46cb042d81043f8cf04c0768825421d250b39827f8352629a25b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Stable Routing for MoE is a routing-level framework for expandable MoE in class-incremental learning.",
+    "research_problem": "Stable Routing for MoE",
+    "research_question": "Stable Routing for MoE",
+    "motivation": "To improve the accuracy of class-incremental learning",
+    "novelty": "Stable Routing for MoE",
+    "conclusion": "Stable Routing for MoE",
+    "research_gap": "Stable Routing for MoE",
+    "key_insight": "Stable Routing for MoE",
+    "contributions": "Stable Routing for MoE",
+    "key_findings": "Stable Routing for MoE"
+  }
+}

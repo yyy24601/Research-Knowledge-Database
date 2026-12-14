@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "1905.08772",
+  "doi": "10.1016/j.eswa.2019.05.023",
+  "title": "A Text Classification Framework for Simple and Effective Early Depression Detection Over Social Media Streams",
+  "year": 2019,
+  "venue": "Expert Systems with Applications",
+  "ccf": "C",
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "e7a440e48527a3a0d384d6ec",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/1905.08772v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1905.08772v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1905.08772",
+  "source_sha256": "2c8ed2e23621c1199c023774049291f03c9eee7e053bd5eb29ea06003e22265e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "SS3 is a novel supervised learning model for text classification that naturally supports incremental classification/learning.",
+    "conclusion": "SS3 is a novel supervised learning model for text classification that naturally supports incremental classification/learning"
+  }
+}

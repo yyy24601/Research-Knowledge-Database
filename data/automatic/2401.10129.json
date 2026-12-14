@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2401.10129",
+  "doi": "10.1007/s10044-024-01285-w",
+  "title": "Few-shot learning for COVID-19 Chest X-Ray Classification with Imbalanced Data: An Inter vs. Intra Domain Study",
+  "year": 2024,
+  "venue": "Pattern Analysis and Applications",
+  "ccf": "C",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "f171e3c14c9cf0c586aec369",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2401.10129v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2401.10129v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2401.10129",
+  "source_sha256": "033216e7b6f9859e79b3b4c88739e8b65af706911be01fce321ca8fb2451667b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A Siamese neural network architecture for addressing data scarcity and distribution imbalance in few-shot learning scenarios.",
+    "research_problem": "A Siamese neural network architecture to mitigate the effects of data scarcity and distribution imbalance",
+    "research_question": "A methodology based on Siamese neural networks",
+    "motivation": "A methodology based on Siamese neural networks",
+    "novelty": "A Siamese neural network architecture to mitigate the effects of data scarcity and distribution imbalance",
+    "research_gap": "A methodology based on Siamese neural networks",
+    "key_insight": "A methodology based on Siamese neural networks",
+    "contributions": "A Siamese neural network approach to mitigate the effects of data scarcity and distribution imbalance",
+    "methodology": "A Siamese neural network architecture",
+    "key_findings": "A Siamese neural network architecture to mitigate the effects of data scarcity and distribution imbalance"
+  }
+}

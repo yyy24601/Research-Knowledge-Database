@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2605.14785",
+  "doi": null,
+  "title": "Understanding Imbalanced Forgetting in Class-Incremental Learning with Class-Balanced Rehearsal",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "54a8f63632525ec82a67ec5c",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2605.14785v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.14785v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.14785",
+  "source_sha256": "c1e30a90f2895c021ce52fc86add7207acc614d1200966ae0f55c0ff665b3d07",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new approach to the problem of imbalanced forgetting in class-incremental learning.",
+    "motivation": "To explore the phenomenon of imbalanced forgetting in class-incremental learning.",
+    "conclusion": "We propose a new last-layer coefficient that captures the effects of imbalanced forgetting in class-incremental learning.",
+    "methodology": "A step-wise optimization analysis"
+  }
+}

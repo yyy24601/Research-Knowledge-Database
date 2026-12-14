@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2601.03063",
+  "doi": null,
+  "title": "Study of Class-Incremental Radio Frequency Fingerprint Recognition Without Storing Exemplars",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "69924280da01e6e06023ebb7",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2601.03063v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.03063v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.03063",
+  "source_sha256": "0551f4cdfebf0411c5e95996d86e98cb67bc8e5679d4a4b9439f5f54267f3a0f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a class-incremental learning framework for RFF recognition.",
+    "motivation": "A class-incremental learning framework for RFF recognition",
+    "key_insight": "A class-incremental learning framework for RFF recognition",
+    "methodology": "A class-incremental learning framework"
+  }
+}

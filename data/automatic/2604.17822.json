@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2604.17822",
+  "doi": null,
+  "title": "GR4CIL: Gap-compensated Routing for CLIP-based Class Incremental Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "foundation-model",
+    "modular"
+  ],
+  "paper_id": "af3ae3f8bd3ee1fb501c61b0",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2604.17822v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.17822v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.17822",
+  "source_sha256": "5c3d8c1cc66444fa9040409050f1e61e092d99ec8fad87ed57bf5b4b96645da9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "GR4CIL combines task discrimination and knowledge routing for CLIP-based CIL",
+    "conclusion": "GR4CIL provides a framework for class-incremental learning",
+    "key_findings": "GR4CIL consistently outperforms strong baselines"
+  }
+}

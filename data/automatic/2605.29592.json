@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2605.29592",
+  "doi": null,
+  "title": "Non-Forgetting Knowledge Allocation with Bi-level Competition for Class-Incremental Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "7c10289af8820dd265094260",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2605.29592v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.29592v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.29592",
+  "source_sha256": "4e7fc42ff9096d1e8ea3100b6660dc0cc43970b88366b410e2c6988e92a9bebd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A non-forgetting allocator with bi-level competition is proposed to improve the performance of old tasks.",
+    "research_problem": "Non-Forgetting Allocation with Bi-Level Competition",
+    "research_question": "A Non-Forgetting Allocation with Bi-Level Competition",
+    "motivation": "to improve the performance of old tasks",
+    "novelty": "A Non-Forgetting Allocation with Bi-Level Competition",
+    "key_insight": "Non-Forgetting Allocation with Bi-Level Competition",
+    "contributions": "Non-Forgetting Allocation with Bi-Level Competition",
+    "key_findings": "A Non-Forgetting Allocation with Bi-Level Competition"
+  }
+}

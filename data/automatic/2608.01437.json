@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2608.01437",
+  "doi": null,
+  "title": "Beyond Routing Saturation: A Long-Horizon Class-Incremental Perspective on Expert Routing in Multimodal Continual Instruction Tuning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "expert-routing",
+    "modular"
+  ],
+  "paper_id": "75974c150db1a1641377bf87",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2608.01437v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.01437v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.01437",
+  "source_sha256": "8102775509d87641ed417e4f8c0326dd9f824308fd5dbd64821ca8c0b2b4aae8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "FLEX is a 34-task long-horizon MCIT benchmark with weakened textual fingerprints.",
+    "motivation": "to expose the task-identification problem underlying expert routing",
+    "conclusion": "FLEX exposes the expanding task-identification challenge"
+  }
+}

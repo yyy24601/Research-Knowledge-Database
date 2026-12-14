@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2301.00740",
+  "doi": null,
+  "title": "P3DC-Shot: Prior-Driven Discrete Data Calibration for Nearest-Neighbor Few-Shot Classification",
+  "year": 2023,
+  "venue": "Image and Vision Computing",
+  "ccf": "C",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "a4d5747b1764638e4ed43b1d",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2301.00740v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2301.00740v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2301.00740",
+  "source_sha256": "61641f3c71557c9df7f8444d87b6fb75de86b222fe424f76a3b256730e4784fc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve nearest-neighbor based few-shot classification"
+  }
+}

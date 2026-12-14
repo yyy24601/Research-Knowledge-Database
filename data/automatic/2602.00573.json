@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2602.00573",
+  "doi": null,
+  "title": "When Classes Evolve: A Benchmark and Framework for Stage-Aware Class-Incremental Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "7e2e98d019eea4919c0b55a9",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2602.00573v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.00573v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.00573",
+  "source_sha256": "9a8c568303787bd7d47626504975c3b363c6b13a2a62a953a0880c6d3c4c9b5b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Class-Incremental Learning (CIL)",
+    "motivation": "to learn new classes while mitigating catastrophic forgetting of previously learned knowledge",
+    "key_findings": "STAGE consistently outperforms strong competitors"
+  }
+}

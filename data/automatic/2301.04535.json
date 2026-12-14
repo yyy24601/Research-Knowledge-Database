@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2301.04535",
+  "doi": null,
+  "title": "Few-shot Learning for Cross-Target Stance Detection by Aggregating Multimodal Embeddings",
+  "year": 2024,
+  "venue": "IEEE Transactions on Computational Social Systems",
+  "ccf": "C",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "b97c664dc6eb768cead4e6f3",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2301.04535v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2301.04535v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2301.04535",
+  "source_sha256": "c567d3f4770b891b86e626a50c3a0555a80517a75f1704f8d8ab08ef3c7a8340",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Cross-target stance detection in social media"
+  }
+}

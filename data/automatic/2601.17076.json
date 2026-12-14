@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2601.17076",
+  "doi": null,
+  "title": "E2PL: Effective and Efficient Prompt Learning for Incomplete Multi-view Multi-Label Class Incremental Learning",
+  "year": 2026,
+  "venue": "Proceedings of the ACM Web Conference",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "parameter-efficient",
+    "self-supervised-learning"
+  ],
+  "paper_id": "605c8f497c314851babc5911",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2601.17076v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.17076v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.17076",
+  "source_sha256": "a48a1045546eff42e6fb0d3937d6fc4088b395c066ce3deb977b00858ea42462",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to address heterogeneous missing views and dynamic class expansion",
+    "conclusion": "Effective and Efficient Prompt Learning framework for IMvMLCIL",
+    "contributions": "Effective and Efficient Prompt Learning",
+    "key_findings": "Effective and Efficient Prompt Learning framework for IMvMLCIL"
+  }
+}

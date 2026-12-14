@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2401.10966",
+  "doi": "10.1109/jbhi.2024.3357453",
+  "title": "HOPE: Hybrid-granularity Ordinal Prototype Learning for Progression Prediction of Mild Cognitive Impairment",
+  "year": 2024,
+  "venue": "IEEE Journal of Biomedical and Health Informatics",
+  "ccf": "C",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "b9999b0b5181db09c070826a",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2401.10966v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2401.10966v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2401.10966",
+  "source_sha256": "e4409f7e9730cfdf3e7feca27c56bbc3e1b02c010ecb1300ac57b1f2a9d45fd8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel Hybrid-granularity Ordinal PrototypE learning method to characterize AD ordinal progression for MCI progression prediction.",
+    "research_problem": "Hybrid-granularity Ordinal PrototypE learning",
+    "motivation": "to characterize AD ordinal progression",
+    "novelty": "Hybrid-granularity Ordinal PrototypE learning",
+    "conclusion": "We propose a novel Hybrid-granularity Ordinal PrototypE learning method to characterize AD ordinal progression for MCI progression prediction.",
+    "key_insight": "Hybrid-granularity Ordinal PrototypE learning",
+    "contributions": "Hybrid-granularity Ordinal PrototypE learning",
+    "methodology": "Hybrid-granularity Ordinal PrototypE learning",
+    "key_findings": "Hybrid-granularity Ordinal PrototypE learning"
+  }
+}

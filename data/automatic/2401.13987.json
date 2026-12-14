@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2401.13987",
+  "doi": null,
+  "title": "Cross-Domain Few-Shot Learning via Adaptive Transformer Networks",
+  "year": 2024,
+  "venue": "Knowledge-Based Systems",
+  "ccf": "C",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "898b2657bd33e851f8650b34",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2401.13987v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2401.13987v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2401.13987",
+  "source_sha256": "0014d132ffc57cb337cefd280916734cefdf82dee78c983c14560a8f661c3a37",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel adaptive transformer network for cross-domain few-shot learning",
+    "motivation": "to improve the consistency and reliability of the predictions"
+  }
+}

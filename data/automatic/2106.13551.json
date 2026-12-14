@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2106.13551",
+  "doi": null,
+  "title": "Circumpapillary OCT-Focused Hybrid Learning for Glaucoma Grading Using Tailored Prototypical Neural Networks",
+  "year": 2021,
+  "venue": "Artificial Intelligence in Medicine",
+  "ccf": "C",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "aa3249a2b148cff10859846d",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2106.13551v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2106.13551v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2106.13551",
+  "source_sha256": "134a35d5714d1b89aa35ed65a5c145b8974c5ed6b3b608a7f1e27ac6da8a9a63",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel framework for glaucoma detection using raw circumpapillary B-scans.",
+    "motivation": "A novel framework for glaucoma detection",
+    "novelty": "A novel framework for glaucoma grading using raw circumpapillary B-scans",
+    "key_insight": "A novel framework for glaucoma grading using raw circumpapillary B-scans",
+    "contributions": "A novel framework for glaucoma grading",
+    "methodology": "A novel framework for glaucoma grading using raw circumpapillary B-scans",
+    "key_findings": "A novel framework for glaucoma grading using raw circumpapillary B-scans"
+  }
+}

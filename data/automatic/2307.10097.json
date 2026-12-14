@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2307.10097",
+  "doi": "10.1016/j.engappai.2024.109021",
+  "title": "Boundary-Refined Prototype Generation: A General End-to-End Paradigm for Semi-Supervised Semantic Segmentation",
+  "year": 2024,
+  "venue": "Engineering Applications of Artificial Intelligence",
+  "ccf": "C",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "e8ecb268fc0a0ee498835f04",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2307.10097v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2307.10097v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2307.10097",
+  "source_sha256": "5b6d3962d9a362ff694c381438eaded4df5b6c36c070dbccac855f2aa8f1a764",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel end-to-end boundary-refined prototype generation method for classification of feature-based features.",
+    "research_question": "We propose a novel end-to-end boundary-refined prototype generation method",
+    "motivation": "to leverage unlabeled data through latent supervision",
+    "novelty": "We propose a novel end-to-end boundary-refined prototype generation method",
+    "conclusion": "We propose a novel end-to-end boundary-refined prototype generation method",
+    "key_insight": "A novel end-to-end boundary-refined prototype generation method",
+    "contributions": "A novel end-to-end boundary-refined prototype generation method",
+    "methodology": "end-to-end boundary-refined prototype generation",
+    "key_findings": "We propose a novel end-to-end boundary-refined prototype generation method"
+  }
+}

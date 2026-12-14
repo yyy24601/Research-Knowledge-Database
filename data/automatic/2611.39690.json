@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2611.39690",
+  "doi": "10.1016/j.media.2024.103112",
+  "title": "Boosting Knowledge Diversity, Accuracy, and Stability via Tri-Enhanced Distillation for Domain Continual Medical Image Segmentation",
+  "year": 2024,
+  "venue": "Medical Image Analysis",
+  "ccf": "C",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "model-compression",
+    "regularization"
+  ],
+  "paper_id": "fc6827056e07a1b6580079f1",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2611.39690v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.39690v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.39690",
+  "source_sha256": "d700df185b9782fde0fd069ebe23cd53ebc77d8d491b8a8a66a2c9cdf780f876",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A tri-enhanced distillation framework for domain continual medical image segmentation.",
+    "research_question": "The challenge of catastrophic forgetting",
+    "motivation": "to address the challenge of catastrophic forgetting",
+    "novelty": "A tri-enhanced distillation framework",
+    "contributions": "A tri-enhanced distillation framework",
+    "key_findings": "A tri-enhanced distillation framework"
+  }
+}

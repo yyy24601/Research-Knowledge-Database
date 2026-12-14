@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2107.03279",
+  "doi": "10.1016/j.imavis.2021.104249",
+  "title": "Introducing the structural bases of typicality effects in deep learning",
+  "year": 2021,
+  "venue": "Image and Vision Computing",
+  "ccf": "C",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "e22e5b95e5a6792d97b109b3",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2107.03279v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2107.03279v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2107.03279",
+  "source_sha256": "f3f55e0aaaf2daf6d02625a8bf16ef8fea2a4191b0fbb4dff0189537e616651f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "contributions": "A novel Computational Prototype Model",
+    "methodology": "A novel Computational Prototype Model (CPM)"
+  }
+}

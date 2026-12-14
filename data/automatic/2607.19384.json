@@ -1,0 +1,42 @@
+{
+  "arxiv_id": "2607.19384",
+  "doi": null,
+  "title": "SUM: Unified Geometric Surgery on Spatio-Temporal Adaptation Vectors for Federated Class Incremental Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "federated-learning",
+    "multi-task-learning"
+  ],
+  "paper_id": "0a045d3c98adc36e1f6cbafe",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2607.19384v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.19384v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.19384",
+  "source_sha256": "d76813bfbe87df19678a154164d7ea731371b1fc1f1b5eece84d16928bc7272d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a unified multi-task learning framework that mitigates spatial and temporal interference in a shared parameter space.",
+    "research_problem": "Federated Class Incremental Learning",
+    "research_question": "We propose Unified Geometric Surgery on Spatio-Temporal Adaptation Vectors (SUM)",
+    "motivation": "We propose Unified Geometric Surgery on Spatio-Temporal Adaptation Vectors (SUM)",
+    "conclusion": "Unified Geometric Surgery on Spatio-Temporal Adaptation Vectors",
+    "key_insight": "Unified Geometric Surgery on Spatio-Temporal Adaptation Vectors",
+    "contributions": "Unified Geometric Surgery on Spatio-Temporal Adaptation Vectors",
+    "methodology": "Unified Geometric Surgery on Spatio-Temporal Adaptation Vectors",
+    "key_findings": "Unified Geometric Surgery on Spatio-Temporal Adaptation Vectors"
+  }
+}

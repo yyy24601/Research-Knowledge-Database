@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2602.00144",
+  "doi": null,
+  "title": "Scalable Analytic Classifiers with Associative Drift Compensation for Class-Incremental Learning of Vision Transformers",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "425b6b220191ed99cc02db93",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2602.00144v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.00144v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.00144",
+  "source_sha256": "4ca77c40192b36e0f89c9ca8c8bcd1aa262de3c6a7062b726979d568416d8b38",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Class-incremental learning with Vision Transformers",
+    "motivation": "to overcome a computational bottleneck",
+    "novelty": "Low-Rank Factorized RGDA",
+    "conclusion": "Low-Rank Factorized RGDA",
+    "research_gap": "Low-Rank Factorized RGDA",
+    "key_insight": "Low-Rank Factorized RGDA",
+    "contributions": "Low-Rank Factorized RGDA",
+    "methodology": "Low-Rank Factorized RGDA",
+    "key_findings": "Low-Rank Factorized RGDA"
+  }
+}

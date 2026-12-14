@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2612.05306",
+  "doi": null,
+  "title": "Frozen Task Modules as Router Views for Rehearsal-Free Class-Incremental Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "modular",
+    "parameter-efficient-adaptation",
+    "replay"
+  ],
+  "paper_id": "78e66e551f1a08a0eb91eaa0",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2612.05306v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.05306v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.05306",
+  "source_sha256": "3f1d7f7d6edc2668b9196faeea970671826ebdabba830127cf50fd0361bb17fe",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel routing algorithm for asynchronous learning.",
+    "research_question": "A novel routing algorithm for analytic learning",
+    "motivation": "A novel method for rehearsing-free class-incremental learners",
+    "novelty": "Router Views improve accuracy by up to 1.48 points",
+    "conclusion": "Router Views improve accuracy by up to 1.48 points",
+    "contributions": "Router Views improve accuracy of analytic learners by up to 1.48 points"
+  }
+}

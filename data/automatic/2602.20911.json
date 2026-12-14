@@ -1,0 +1,41 @@
+{
+  "arxiv_id": "2602.20911",
+  "doi": null,
+  "title": "From Isolation to Integration: Building an Adaptive Expert Forest for Pre-Trained Model-based Class-Incremental Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "foundation-model",
+    "modular"
+  ],
+  "paper_id": "86ece89e433e6d0218d4c70e",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2602.20911v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.20911v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.20911",
+  "source_sha256": "8fc3bd8b96d4fe448fa088cbc4860a1966baf67ca10b3d221c71dd08b4218e7d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose the Semantic-guided Adaptive Expert Forest (SAEF) for class-incremental learning.",
+    "research_problem": "Semantic-guided Adaptive Expert Forest",
+    "motivation": "to learn new classes without forgetting old ones",
+    "novelty": "SAEF achieves SOTA performance",
+    "conclusion": "We propose the Semantic-guided Adaptive Expert Forest (SAEF)",
+    "key_insight": "Semantic-guided Adaptive Expert Forest",
+    "contributions": "Semantic-guided Adaptive Expert Forest",
+    "methodology": "Semantic-guided Adaptive Expert Forest",
+    "key_findings": "Semantic-guided Adaptive Expert Forest"
+  }
+}

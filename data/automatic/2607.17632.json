@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2607.17632",
+  "doi": null,
+  "title": "TypiCore: A Hybrid Active Query Strategy for Class-Incremental Learning on Time Series",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "8141ccab1b4d30f9b1f52ce3",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2607.17632v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.17632v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.17632",
+  "source_sha256": "490634fa6a4c1dcb27ef34078ec47b1f614d08f2ae8476c2a8d6bc29f879cf79",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Active Class-Incremental Learning for multivariate time series",
+    "novelty": "A novel hybrid query strategy that alternates typicality-based and diversity-based sample selection across active learning cycles",
+    "conclusion": "A novel hybrid query strategy that alternates typicality-based and diversity-based sample selection across active learning cycles",
+    "research_gap": "A novel hybrid query strategy that alternates typicality-based and diversity-based sample selection across active learning cycles",
+    "key_insight": "A novel hybrid query strategy that alternates typicality-based and diversity-based sample selection across active learning cycles",
+    "methodology": "Active Class-Incremental Learning",
+    "key_findings": "A novel hybrid query strategy that alternates typicality-based and diversity-based sample selection across active learning cycles"
+  }
+}

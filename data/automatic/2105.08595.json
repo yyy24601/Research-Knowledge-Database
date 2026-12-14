@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2105.08595",
+  "doi": null,
+  "title": "ACAE-REMIND for Online Continual Learning with Compressed Feature Replay",
+  "year": 2021,
+  "venue": "PRL",
+  "ccf": "C",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "compression",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "e0e722e0a673b320dd4c4653",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2105.08595v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2105.08595v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2105.08595",
+  "source_sha256": "ee647601f611588239d3e3c9b7dc3fe6fda8e5c589cea9428e5b06e7383882e8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A auxiliary classifier auto-encoder module for feature replay at intermediate layers with high compression rates.",
+    "research_problem": "Auxiliary classifier auto-encoder",
+    "research_question": "Auxiliary classifier auto-encoder",
+    "key_insight": "Auxiliary classifier auto-encoder",
+    "contributions": "Auxiliary classifier auto-encoder",
+    "methodology": "Auxiliary classifier auto-encoder"
+  }
+}

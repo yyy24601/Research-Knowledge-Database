@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2006.11968",
+  "doi": "10.1016/j.neucom.2020.10.069",
+  "title": "A sparse code increases the speed and efficiency of neuro-dynamic programming for optimal control tasks with correlated inputs",
+  "year": 2021,
+  "venue": "Neurocomputing",
+  "ccf": "C",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "compression"
+  ],
+  "paper_id": "320d01df120bfb9eaf17cf5b",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2006.11968v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2006.11968v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2006.11968",
+  "source_sha256": "72fd84d40a8ab313f61e6a5dcbadd4736456657fd196785474bd81b8632742a4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Sparse codes in neuroscience"
+  }
+}

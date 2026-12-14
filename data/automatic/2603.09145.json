@@ -1,0 +1,43 @@
+{
+  "arxiv_id": "2603.09145",
+  "doi": null,
+  "title": "Counterfactual Feature Regularization for Expansion-Based Class-Incremental Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "modular",
+    "regularization",
+    "representation-learning"
+  ],
+  "paper_id": "aa2d4487a53b89afc177248a",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2603.09145v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.09145v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.09145",
+  "source_sha256": "e51017399061b9595e8dae56769f35bfb29d579ef557171586638ed8d933f871",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A probabilistic regularization method for expansion-based CIL to mitigate feature collision.",
+    "research_problem": "A Probability of Necessity and Sufficiency-based Regularization Method for Class Incremental Learning",
+    "research_question": "A probabilistic regularization method for expansion-based CIL",
+    "motivation": "To mitigate catastrophic forgetting by freezing old features",
+    "novelty": "A Probability of Necessity and Sufficiency-based Regularization Method to Guide Class Incremental Learning",
+    "conclusion": "A Probability of Necessity and Sufficiency-based Regularization Method to Guide Class Incremental Learning",
+    "contributions": "Regularization of feature expansion in Class Incremental Learning",
+    "methodology": "A probabilistic regularization method",
+    "key_findings": "A probabilistic regularization method for expansion-based CIL"
+  }
+}

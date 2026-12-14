@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2611.36251",
+  "doi": null,
+  "title": "One Adapter, One Pass: Are Modular Adapters Necessary for Class-Incremental Learning?",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "modular",
+    "parameter-efficient"
+  ],
+  "paper_id": "0ddeceaa352621716fbb6f6f",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2611.36251v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.36251v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.36251",
+  "source_sha256": "9a3241f7b8993593e88ba0a3904b5e3789da8841a518fbde54dd99e48d1c9ff8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a single adapter that maintains learning, but isolating knowledge in additional adapters.",
+    "research_problem": "Whether multiple adapters are necessary",
+    "research_question": "Whether multiple adapters are necessary",
+    "novelty": "Single adapter outperforms multi-adapter methods",
+    "key_insight": "Multiple adapters are necessary",
+    "contributions": "We question whether multiple adapters are necessary",
+    "key_findings": "A single adapter outperforms multi-adapter methods on all three benchmarks"
+  }
+}

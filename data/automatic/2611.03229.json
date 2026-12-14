@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2611.03229",
+  "doi": null,
+  "title": "CL3DOD: Understanding the Stability-Plasticity Dilemma in Outdoor Class-Incremental 3D Object Detection",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "model-compression"
+  ],
+  "paper_id": "51ae7fe2751e766a4b133c36",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2611.03229v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.03229v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.03229",
+  "source_sha256": "d4da4bbb14df3585f06c9341a92843b95971ea9d45753924ce3491459fdcfb12",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Class-incremental 3D object detection",
+    "motivation": "to provide a unified cross-benchmark analysis of outdoor class-incremental 3D object detection",
+    "contributions": "unified cross-benchmark analysis of outdoor class-incremental 3D object detection",
+    "key_findings": "CL3DOD achieves a more favorable stability-plasticity balance than controlled incremental baselines"
+  }
+}
