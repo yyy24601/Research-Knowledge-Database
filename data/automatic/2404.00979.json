@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2404.00979",
+  "doi": null,
+  "title": "PDF: A Probability-Driven Framework for Open World 3D Point Cloud Semantic Segmentation",
+  "year": 2024,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "31fd2dee06d75328c36cf329",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2404.00979v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.00979v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.00979",
+  "source_sha256": "7d65dfb5952bf3a76027b0413514ca650611fb2f62a5912aa5aae4696e9147f0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A Probability-Driven Framework for Open World Semantic Segmentation",
+    "research_problem": "A Probability-Driven Framework (PDF) for open world semantic segmentation",
+    "research_question": "A Probability-Driven Framework (PDF) for open world semantic segmentation",
+    "motivation": "A probability-driven framework for open world semantic segmentation",
+    "novelty": "A Probability-Driven Framework for Open World Semantic Segmentation",
+    "conclusion": "A Probability-Driven Framework for Open World Semantic Segmentation",
+    "methodology": "A Probability-Driven Framework (PDF) for open world semantic segmentation",
+    "key_findings": "A Probability-Driven Framework for Open World Semantic Segmentation"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2403.03477",
+  "doi": null,
+  "title": "Continual Segmentation with Disentangled Objectness Learning and Class Recognition",
+  "year": 2024,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "6cee92933dca8f0691bfd99c",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2403.03477v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.03477v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.03477",
+  "source_sha256": "beeab276a40e9bb7428cd134331d06a747aff0289515e140e0b0c8d2cd3126ab",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "CoMasTRe is a method for continuous segmentation that improves objectness and reduces the forgetting of old classes.",
+    "motivation": "to improve continuous segmentation"
+  }
+}

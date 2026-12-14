@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2402.02653",
+  "doi": null,
+  "title": "Learning with Mixture of Prototypes for Out-of-Distribution Detection",
+  "year": 2024,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "4e4050f8e99c483dd5bd6e73",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2402.02653v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.02653v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.02653",
+  "source_sha256": "b0c896491986d91f2db518c001a69666cc0e9f94e08826694deef5577ba3a40a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "PrototypicAl Learning with a Mixture of prototypes (PALM) is a novel method for out-of-distribution detection.",
+    "research_problem": "PrototypicAl Learning with a Mixture of prototypes",
+    "research_question": "PrototypicAl Learning with a Mixture of prototypes",
+    "motivation": "to improve OOD detection",
+    "novelty": "PrototypicAl Learning with a Mixture of prototypes",
+    "conclusion": "PrototypicAl Learning with a Mixture of prototypes",
+    "research_gap": "PrototypicAl Learning with a Mixture of prototypes",
+    "key_insight": "PrototypicAl Learning with a Mixture of prototypes",
+    "contributions": "PrototypicAl Learning with a Mixture of prototypes",
+    "methodology": "PrototypicAl Learning with a Mixture of prototypes",
+    "key_findings": "PrototypicAl Learning with a Mixture of prototypes"
+  }
+}

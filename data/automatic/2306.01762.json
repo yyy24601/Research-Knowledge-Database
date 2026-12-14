@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2306.01762",
+  "doi": null,
+  "title": "Rapid Plug-in Defenders",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "49f7ba2a84c8951cfcad5de3",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2306.01762v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2306.01762v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2306.01762",
+  "source_sha256": "ac6cd27020fd04aff94be94f332611bd233f69b5103bf15f27201ea45f7f41f8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel method for evaluating pre-trained transformer models for rapid adversarial training.",
+    "research_question": "A novel method for enhancing robustness without altering the deployed model",
+    "conclusion": "CeTaD is a novel method for rapid adaptability to different attacks and different application scenarios without altering the deployed model.",
+    "key_findings": "CeTaD is a novel method for enhancing robustness without altering the deployed model"
+  }
+}

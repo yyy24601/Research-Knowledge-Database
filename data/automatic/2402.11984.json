@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2402.11984",
+  "doi": null,
+  "title": "Hebbian Learning based Orthogonal Projection for Continual Learning of Spiking Neural Networks",
+  "year": 2024,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "384a5c2b66b4a701b542f924",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2402.11984v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.11984v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.11984",
+  "source_sha256": "24fff92a1da7e4ef2031dc411a4c91fc81e6994abe31b7e17c35c38b87f9d44e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "neural network models suffer from catastrophic forgetting"
+  }
+}

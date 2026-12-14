@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2311.17076",
+  "doi": null,
+  "title": "Compositional Chain-of-Thought Prompting for Large Multimodal Models",
+  "year": 2024,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "4b4431eaa9c6b3721616f625",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2311.17076v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2311.17076v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2311.17076",
+  "source_sha256": "16b40a625bc7b137b250759e18c5c2a4cef3302a57333d9df2e3347885dcd3f3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Compositional Chain-of-Thought (CCoT) is a novel zero-shot Chain-of-Thought prompting method that utilizes scene graphs in order to extract compositional knowledge from an L",
+    "research_problem": "Compositional Chain-of-Thought",
+    "research_question": "Compositional Chain-of-Thought",
+    "motivation": "to improve LMM performance",
+    "novelty": "Compositional Chain-of-Thought",
+    "conclusion": "Compositional Chain-of-Thought (CCoT) improves LMM performance on several vision and language VL compositional benchmarks",
+    "research_gap": "Compositional Chain-of-Thought",
+    "key_insight": "Compositional Chain-of-Thought",
+    "contributions": "Compositional Chain-of-Thought",
+    "methodology": "Compositional Chain-of-Thought"
+  }
+}

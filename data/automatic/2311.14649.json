@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2311.14649",
+  "doi": null,
+  "title": "Learning in Deep Factor Graphs with Gaussian Belief Propagation",
+  "year": 2024,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "3386632c89a39483dcd25006",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2311.14649v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2311.14649v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2311.14649",
+  "source_sha256": "0500c7818e059f89d399f7d81fc865457eb1415549722aaf4c24ae1b613a47f7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Learning in Gaussian Factor Graphs",
+    "motivation": "to do learning in Gaussian factor graphs",
+    "contributions": "Learning in Gaussian Factor Graphs",
+    "methodology": "A method to do learning in Gaussian factor graphs"
+  }
+}

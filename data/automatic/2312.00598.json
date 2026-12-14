@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2312.00598",
+  "doi": null,
+  "title": "Learning from One Continuous Video Stream",
+  "year": 2024,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "413140d3b747e08b19630ffe",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2312.00598v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2312.00598v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2312.00598",
+  "source_sha256": "da1ab259d6667c867a1f36445201dd7f2b5d8ca54a429d0810c4261cbcfd8d5d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A framework for online learning from a single continuous video stream",
+    "research_problem": "A framework for online learning from a single continuous video stream",
+    "research_question": "A framework for online learning from a single continuous video stream",
+    "motivation": "to learn from a single continuous video stream",
+    "research_gap": "There is very little prior work on it",
+    "key_insight": "A framework for online learning from a single continuous video stream",
+    "contributions": "A framework for online learning from a single continuous video stream",
+    "methodology": "A framework for online learning from a single continuous video stream"
+  }
+}

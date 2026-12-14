@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2402.05140",
+  "doi": null,
+  "title": "Tag-LLM: Repurposing General-Purpose LLMs for Specialized Domains",
+  "year": 2024,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "437d0280ec83e9de95120633",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2402.05140v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.05140v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.05140",
+  "source_sha256": "f279b04a38c8e0d5b68903e3b8e848599cff8149caa74a06adcc0aa43fa7d922",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel model-agnostic framework for learning custom input tags",
+    "motivation": "to learn custom input tags",
+    "novelty": "A novel model-agnostic framework for learning custom input tags",
+    "research_gap": "A novel model-agnostic framework for learning custom input tags",
+    "key_insight": "A novel model-agnostic framework for learning custom input tags",
+    "contributions": "A novel model-agnostic framework for learning custom input tags",
+    "methodology": "A novel, model-agnostic framework for learning custom input tags",
+    "key_findings": "A novel model-agnostic framework for learning custom input tags"
+  }
+}

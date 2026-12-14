@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2308.12462",
+  "doi": null,
+  "title": "Overcoming Generic Knowledge Loss with Selective Parameter Update",
+  "year": 2024,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "3b85c2f17b76e61fc1664987",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2308.12462v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2308.12462v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2308.12462",
+  "source_sha256": "a9d8ed1f338c6c7fce6de8a451ba6deb33caef78703677926722fe5ec82d1a18",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to maintain the transferability and generalizability of foundation models"
+  }
+}

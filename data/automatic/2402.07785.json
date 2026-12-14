@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2402.07785",
+  "doi": null,
+  "title": "HYPO: Hyperspherical Out-of-Distribution Generalization",
+  "year": 2024,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "5ffd53b9b6ee01ad6315723e",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2402.07785v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.07785v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.07785",
+  "source_sha256": "6f9c12cc94e975375efa59bde895306955e49646745b1cc9aae85f3cdb629db0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "HYPO (HYPerspherical OOD generalization)",
+    "motivation": "to learn domain-invariant representations",
+    "novelty": "HYPO (HYPerspherical OOD generalization)",
+    "contributions": "HYPO (HYPerspherical OOD generalization)",
+    "key_findings": "HYPO (HYPerspherical OOD generalization)"
+  }
+}

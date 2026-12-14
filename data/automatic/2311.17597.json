@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2311.17597",
+  "doi": null,
+  "title": "Continual Self-supervised Learning: Towards Universal Multi-modal Medical Data Representation Learning",
+  "year": 2024,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "representation"
+  ],
+  "paper_id": "328d10feadde0224246fddd2",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2311.17597v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2311.17597v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2311.17597",
+  "source_sha256": "20b858f2e9cc8a1a4b039c3c1bf4279928ba3fe0bcfff1666e830398e4364eaa",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to balance modal conflicts and prevent catastrophic forgetting",
+    "contributions": "Continuous self-supervised learning",
+    "key_findings": "Continuous self-supervised learning"
+  }
+}

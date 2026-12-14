@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2407.10704",
+  "doi": null,
+  "title": "Quantized Prompt for Efficient Generalization of Vision-Language Models",
+  "year": 2024,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "compression",
+    "foundation-model",
+    "parameter-efficient"
+  ],
+  "paper_id": "61b5b78ae661484db5390160",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2407.10704v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.10704v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.10704",
+  "source_sha256": "e18f77175a53fb3782a0a68b155d9ac6d59dfb6839172043cd3fea3b1b9445a1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a method for regularizing vision-language models using quantization.",
+    "novelty": "Quantization for regularizing vision-language model",
+    "conclusion": "We propose a method for regularizing vision-language models.",
+    "contributions": "Quantization for regularizing vision-language model"
+  }
+}

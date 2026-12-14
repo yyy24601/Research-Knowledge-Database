@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2406.06046",
+  "doi": null,
+  "title": "MATES: Model-Aware Data Selection for Efficient Pretraining with Data Influence Models",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "55e37cbfd320c1164a997501",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2406.06046v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.06046v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.06046",
+  "source_sha256": "28a56bc8668457c7b01c43f3045b9ba6edfdc9dee25ab3f3b6e9b1f5efa0163c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "We introduce model-aware data selection with data influence models (MATES)",
+    "motivation": "to improve language model pretraining efficiency",
+    "novelty": "MATES significantly outperforms random data selection on extensive downstream tasks",
+    "conclusion": "We propose a model-aware data selection with data influence models (MATES) that can be used to improve pretraining data selection efficiency.",
+    "contributions": "MATES significantly outperforms random data selection on extensive downstream tasks",
+    "key_findings": "MATES significantly outperforms random data selection on extensive downstream tasks"
+  }
+}

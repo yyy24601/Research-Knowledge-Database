@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2408.02103",
+  "doi": null,
+  "title": "Effective Demonstration Annotation for In-Context Learning via Language Model-Based Determinantal Point Process",
+  "year": 2024,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "30ec09ded8df84279cbacdef",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2408.02103v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2408.02103v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2408.02103",
+  "source_sha256": "4ccd99a3b0068bc55874a281f1f8915479aa68db810d2153033ceab748c11809",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a language model-based Determinant Point Process that simultaneously considers uncertainty and diversity of unlabeled instances for optimal selection.",
+    "research_problem": "Language Model-based Determinant Point Process",
+    "motivation": "To refine the language model-based Determinant Point Process",
+    "novelty": "We propose a language model-based Determinant Point Process that simultaneously considers uncertainty and diversity of unlabeled instances for optimal selection.",
+    "conclusion": "We propose a language model-based Determinant Point Process that simultaneously considers uncertainty and diversity of unlabeled instances for optimal selection.",
+    "key_insight": "Language Model-based Determinant Point Process",
+    "methodology": "Language Model-based Determinant Point Process"
+  }
+}

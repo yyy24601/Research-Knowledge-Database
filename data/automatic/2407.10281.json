@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2407.10281",
+  "doi": null,
+  "title": "Beyond Prompt Learning: Continual Adapter for Efficient Rehearsal-Free Continual Learning",
+  "year": 2024,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "parameter-efficient",
+    "replay"
+  ],
+  "paper_id": "5be8a3ad0f52d955d6bee418",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2407.10281v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.10281v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.10281",
+  "source_sha256": "14df3d940a6d0907a016fb958982747c707f3ee6bb21c2c4621e5b679cf011c1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A beyond prompt learning approach to the RFCL task",
+    "motivation": "A beyond prompt learning approach to the RFCL task",
+    "novelty": "A beyond prompt learning approach to the RFCL task",
+    "research_gap": "A beyond prompt learning approach to the RFCL task",
+    "key_insight": "A beyond prompt learning approach to the RFCL task",
+    "contributions": "A beyond prompt learning approach to the RFCL task",
+    "methodology": "A beyond prompt learning approach to the RFCL task",
+    "key_findings": "A beyond prompt learning approach to the RFCL task"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2404.01628",
+  "doi": null,
+  "title": "Learning Equi-angular Representations for Online Continual Learning",
+  "year": 2024,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "representation"
+  ],
+  "paper_id": "48277ffda2791b619aac7472",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2404.01628v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.01628v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.01628",
+  "source_sha256": "704e4afb8fd97ab821aca60d8f2530f02056420ff9a8e379fb564d9125552815",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to address the underfitted solution due to insufficient training for prompt model update",
+    "contributions": "A method for continuous continuous learning"
+  }
+}

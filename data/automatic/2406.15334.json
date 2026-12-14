@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2406.15334",
+  "doi": null,
+  "title": "Multimodal Task Vectors Enable Many-Shot Multimodal In-Context Learning",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "49866e53cd6de076ced38e5a",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2406.15334v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.15334v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.15334",
+  "source_sha256": "7487ef0d2ca8487fef8367cc8d8110e6cbc8f96a288a15856e2aa6fe552f38ba",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a multimodal approach to multimodal in-context learning by leveraging multimodal task vectors.",
+    "motivation": "to enable many-shot in-context learning"
+  }
+}

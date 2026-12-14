@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2402.15823",
+  "doi": null,
+  "title": "Parameter-efficient Prompt Learning for 3D Point Cloud Understanding",
+  "year": 2024,
+  "venue": "ICRA",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "56f4f74c0574606d0fdf4d7e",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2402.15823v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.15823v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.15823",
+  "source_sha256": "07b94c3257b6528bd1e39ae66262a18833ad27e670c9ffd0803081508d98446c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "parameter-efficient prompt tuning method",
+    "research_question": "Parameter-efficient prompt tuning method",
+    "motivation": "Parameter-efficient prompt tuning",
+    "novelty": "Parameter-efficient prompt tuning method",
+    "conclusion": "Parameter-efficient prompt tuning method",
+    "research_gap": "parameter-efficient prompt tuning method",
+    "key_insight": "Parameter-efficient prompt tuning method",
+    "contributions": "Parameter-efficient prompt tuning method",
+    "methodology": "Parameter-efficient prompt tuning method",
+    "key_findings": "parameter-efficient prompt tuning method"
+  }
+}

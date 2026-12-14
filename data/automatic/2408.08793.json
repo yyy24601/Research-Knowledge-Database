@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2408.08793",
+  "doi": null,
+  "title": "Backward-Compatible Aligned Representations via an Orthogonal Transformation Layer",
+  "year": 2024,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "representation"
+  ],
+  "paper_id": "62956829b9f0be782473e689",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2408.08793v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2408.08793v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2408.08793",
+  "source_sha256": "66a944c18ce7c4e6e0c4c7ebfc93e71c293022fc12d9a8ea1d78dd5108db0aa9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose an orthogonal transformation to achieve compatibility with old models and integrate new information.",
+    "motivation": "To achieve compatibility with previous models",
+    "novelty": "We achieve compatibility with previous models and integrate new information.",
+    "research_gap": "A backward-compatible training method",
+    "key_insight": "A backward-compatible training method for visual retrieval",
+    "methodology": "A backward-compatible training method",
+    "key_findings": "We propose an orthogonal transformation to achieve compatibility with old models and integrate new information."
+  }
+}

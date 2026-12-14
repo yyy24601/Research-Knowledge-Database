@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2409.20181",
+  "doi": null,
+  "title": "Reference Trustable Decoding: A Training-Free Augmentation Paradigm for Large Language Models",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "3a838c303684d7940e838ae2",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2409.20181v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.20181v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.20181",
+  "source_sha256": "c17f788f0683ef21660bd795a3f14bbb74183915de4d97a99239c4d782c8c253",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Reference Trustable Decoding (RTD) is a paradigm for augmenting large language models to downstream tasks without fine-tuning.",
+    "research_question": "We propose Reference Trustable Decoding (RTD)",
+    "motivation": "to augment large language models to downstream tasks",
+    "conclusion": "Reference Trustable Decoding (RTD) establishes a new paradigm for augmenting models to downstream tasks",
+    "research_gap": "We propose Reference Trustable Decoding (RTD)"
+  }
+}

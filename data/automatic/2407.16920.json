@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2407.16920",
+  "doi": null,
+  "title": "Train-Attention: Meta-Learning Where to Focus in Continual Knowledge Learning",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "4b72ff56a088e0351f82a2a0",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2407.16920v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.16920v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.16920",
+  "source_sha256": "5253a7cc0e935aea749a220c44ad17525bc586f04c2084a43822e8d10ca3a2e4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel approach to continual knowledge learning in large language models.",
+    "research_problem": "Continuous knowledge learning (CKL) in large language models",
+    "research_question": "A novel CKL approach termed Train-Attention-Augmented Language Model (TAALM)",
+    "motivation": "to address the shortcomings of standard training procedures",
+    "novelty": "Train-Attention-Augmented Language Model",
+    "research_gap": "Inefficiencies of standard training procedures",
+    "key_insight": "Train-Attention-Augmented Language Model",
+    "contributions": "Train-Attention-Augmented Language Model",
+    "methodology": "Train-Attention-Augmented Language Model",
+    "key_findings": "A novel CKL approach termed Train-Attention-Augmented Language Model (TAALM)"
+  }
+}

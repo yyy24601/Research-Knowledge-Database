@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2406.08607",
+  "doi": null,
+  "title": "Reversing the Forget-Retain Objectives: An Efficient LLM Unlearning Framework from Logit Difference",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "5038499feaaf6dfdc709ea06",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2406.08607v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.08607v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.08607",
+  "source_sha256": "f89d29ec1057d6702d7bfb2e5900b29a5495af6061c97675d047d74aedfe3b35",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Unlearning from Logit Difference",
+    "research_question": "Unlearning from Logit Difference",
+    "motivation": "To address concerns of LLMs in terms of privacy, copyright, etc.",
+    "novelty": "Unlearning from Logit Difference",
+    "research_gap": "A novel unlearning framework called Unlearning from Logit Difference",
+    "key_insight": "Unlearning from Logit Difference",
+    "contributions": "Unlearning from Logit Difference",
+    "methodology": "Unlearning from Logit Difference"
+  }
+}

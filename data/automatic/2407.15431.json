@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2407.15431",
+  "doi": "10.1145/3637528.3671952",
+  "title": "Pre-Training and Prompting for Few-Shot Node Classification on Text-Attributed Graphs",
+  "year": 2024,
+  "venue": "KDD",
+  "ccf": null,
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "42d2daf7a8d4941a8982a2e7",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2407.15431v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.15431v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.15431",
+  "source_sha256": "57a14a1574a45d3a3a451901f835790db38a5e9261e776adc3599fd87a1f2605",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To improve the performance of graph few-shot learning on text-attributed graphs."
+  }
+}

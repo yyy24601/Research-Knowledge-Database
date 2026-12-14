@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2406.02915",
+  "doi": null,
+  "title": "Visual-Text Cross Alignment: Refining the Similarity Score in Vision-Language Models",
+  "year": 2024,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "35a87fe855a4bb244a91d6a1",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2406.02915v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.02915v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.02915",
+  "source_sha256": "830a116aae63f27cd3806d91e209aed61467f7bb8b53ad9ecaeab5ac4f0572f8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We present a method called weighted visual-text cross alignment (WCA) that significantly improves zero-shot performance across various datasets.",
+    "research_problem": "Weighted visual-text cross alignment",
+    "research_question": "We present a method called weighted visual-text cross alignment (WCA)",
+    "motivation": "to improve zero-shot performance",
+    "conclusion": "We present a method called weighted visual-text cross alignment (WCA)",
+    "research_gap": "We present a method called weighted visual-text cross alignment (WCA)",
+    "key_insight": "weighted visual-text cross alignment",
+    "contributions": "Weighted visual-text cross alignment",
+    "methodology": "weighted visual-text cross alignment"
+  }
+}

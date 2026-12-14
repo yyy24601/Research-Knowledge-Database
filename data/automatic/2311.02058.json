@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2311.02058",
+  "doi": null,
+  "title": "LOTUS: Continual Imitation Learning for Robot Manipulation Through Unsupervised Skill Discovery",
+  "year": 2024,
+  "venue": "ICRA",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "5596a0405500dfde5891d31d",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2311.02058v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2311.02058v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2311.02058",
+  "source_sha256": "6afc512e699b66471d2b358911990af6d0b281c1e45b7726fd1de2bffe508fa9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "superior knowledge transfer ability"
+  }
+}

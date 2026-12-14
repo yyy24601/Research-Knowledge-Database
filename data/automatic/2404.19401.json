@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2404.19401",
+  "doi": null,
+  "title": "UniFS: Universal Few-shot Instance Perception with Point Representations",
+  "year": 2024,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "4f489d7f5dbe0fd22c3bde8f",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2404.19401v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.19401v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.19401",
+  "source_sha256": "5b692afbccb8568702ae276096c074742b99bb5d64ac54d444e5c5a5d5ef6a90",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the performance of few-shot learning methods"
+  }
+}

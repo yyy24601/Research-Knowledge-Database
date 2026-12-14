@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2403.12553",
+  "doi": null,
+  "title": "Pretraining Codomain Attention Neural Operators for Solving Multiphysics PDEs",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "4a0d36d404431bc56aacc561",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2403.12553v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.12553v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.12553",
+  "source_sha256": "1514b76f5e2ff00101cf87ee31172357ed6399aaa93d52a234f24315851899b0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Codomain Attention Neural Operator (CoDA-NO) is a novel neural operator architecture for learning multiphysics PDEs.",
+    "research_problem": "Codomain Attention Neural Operator",
+    "research_question": "Codomain Attention Neural Operator",
+    "motivation": "Codomain Attention Neural Operator",
+    "conclusion": "Codomain Attention Neural Operator outperforms existing methods by over 36%",
+    "key_insight": "Codomain Attention Neural Operator",
+    "contributions": "Codomain Attention Neural Operator",
+    "methodology": "Codomain Attention Neural Operator",
+    "key_findings": "CoDA-NO outperforms existing methods by over 36%"
+  }
+}

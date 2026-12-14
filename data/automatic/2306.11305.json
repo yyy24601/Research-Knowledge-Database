@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2306.11305",
+  "doi": null,
+  "title": "Progressive Fourier Neural Representation for Sequential Video Compilation",
+  "year": 2024,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "representation"
+  ],
+  "paper_id": "31ba028cee655dc34b0d15d4",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2306.11305v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2306.11305v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2306.11305",
+  "source_sha256": "1b71a4d82d4908eaecc8be3f989fc1133daab44343097f574dcdfb5afe8eab38",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Progression Fourier Neural Representation",
+    "motivation": "Motivated by continual learning",
+    "key_insight": "Progressive Fourier Neural Representation",
+    "contributions": "Progressive Fourier Neural Representation",
+    "methodology": "Progressive Fourier Neural Representation"
+  }
+}

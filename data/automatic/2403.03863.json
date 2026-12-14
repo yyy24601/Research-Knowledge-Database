@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2403.03863",
+  "doi": null,
+  "title": "X-Shot: A Unified System to Handle Frequent, Few-shot and Zero-shot Learning Simultaneously in Classification",
+  "year": 2024,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "meta-learning"
+  ],
+  "paper_id": "41cfeef9f417a4ed2ef22c4a",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2403.03863v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.03863v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.03863",
+  "source_sha256": "e83e1d12653f054ab4570de3ede822aab25d3d3d1d75c9dd83fad0e143d6f43f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to solve X-shot"
+  }
+}

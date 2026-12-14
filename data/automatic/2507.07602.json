@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2507.07602",
+  "doi": null,
+  "title": "Advancing Medical Image Segmentation via Self-supervised Instance-adaptive Prototype Learning",
+  "year": 2024,
+  "venue": "IJCAI",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "543ff401b4fe81eaf076e296",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2507.07602v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.07602v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.07602",
+  "source_sha256": "a2a29ac063a836160d147b75aec92e603fb355ab39ca55beafd4f42974639eba",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel method for generating instance-adaptive prototypes for medical image segmentation.",
+    "research_problem": "A novel self-supervised filtering strategy to prioritize foreground pixels during training of a transformer decoder",
+    "research_question": "A novel self-supervised filtering strategy to prioritize foreground pixels during training of the transformer decoder",
+    "motivation": "A novel self-supervised filtering strategy to prioritize foreground pixels during training of a transformer decoder",
+    "novelty": "A novel self-supervised filtering strategy to prioritize foreground pixels during training of the transformer decoder",
+    "conclusion": "A novel self-supervised filtering strategy to prioritize foreground pixels during training of a transformer decoder",
+    "research_gap": "A novel self-supervised filtering strategy to prioritize foreground pixels during training of a transformer decoder",
+    "key_insight": "A novel self-supervised filtering strategy to prioritize foreground pixels during training of a transformer decoder",
+    "contributions": "A novel self-supervised filtering strategy to prioritize foreground pixels during training of a transformer decoder",
+    "key_findings": "A novel self-supervised filtering strategy to prioritize foreground pixels during training of the transformer decoder"
+  }
+}

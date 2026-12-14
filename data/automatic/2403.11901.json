@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2403.11901",
+  "doi": null,
+  "title": "Larimar: Large Language Models with Episodic Memory Control",
+  "year": 2024,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "30b7d136ef10f64900121850",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2403.11901v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.11901v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.11901",
+  "source_sha256": "d8ff59b53cfca5e54d0879e285abe3e404443a301ebab82d554254ef51fe75c4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Larimar is a brain-inspired architecture for enhancing large language models with a distributed episodic memory.",
+    "motivation": "to improve large language models",
+    "key_findings": "Larimar's architecture is a brain-inspired architecture for enhancing LLMs with a distributed episodic memory."
+  }
+}

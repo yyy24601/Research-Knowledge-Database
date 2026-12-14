@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2401.01646",
+  "doi": null,
+  "title": "Prototypical Information Bottlenecking and Disentangling for Multimodal Cancer Survival Prediction",
+  "year": 2024,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "information-theory",
+    "prototype-learning"
+  ],
+  "paper_id": "42f67432e8122d5db0e45b5e",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2401.01646v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2401.01646v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2401.01646",
+  "source_sha256": "49fb011b054b9c63c3573bd6105c4054050249b4477dac5cb6af137d7252274e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel framework for multimodal learning for cancer survival prediction.",
+    "research_problem": "Prototypical Information Bottlenecking and Disentangling",
+    "research_question": "Prototypical Information Bottlenecking and Disentangling",
+    "motivation": "to improve cancer survival prediction",
+    "novelty": "Prototypical Information Bottlenecking and Disentangling",
+    "conclusion": "Prototypical Information Bottlenecking and Disentangling (PIBD)",
+    "key_insight": "Prototypical Information Bottlenecking and Disentangling",
+    "contributions": "Prototypical Information Bottlenecking and Disentangling",
+    "methodology": "Prototypical Information Bottlenecking and Disentangling",
+    "key_findings": "Prototypical Information Bottlenecking and Disentangling"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2404.11018",
+  "doi": null,
+  "title": "Many-Shot In-Context Learning",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "meta-learning"
+  ],
+  "paper_id": "4d41958e6d9e6fb5809c8a31",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2404.11018v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.11018v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.11018",
+  "source_sha256": "99196f186b55adf8e7152bcc52973826807964826625e4d3b3f08ccdfb157824",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We investigate reinforcement and unsupervised in-context learning in large language models.",
+    "research_problem": "Reinforced and Unsupervised ICL",
+    "motivation": "to investigate large language models",
+    "research_gap": "Reinforced and Unsupervised ICL",
+    "key_insight": "Reinforced and Unsupervised ICL",
+    "methodology": "Reinforced or Unsupervised ICL"
+  }
+}

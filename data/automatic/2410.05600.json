@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2410.05600",
+  "doi": null,
+  "title": "Bridging Modalities: Enhancing Cross-Modality Hate Speech Detection with Few-Shot In-Context Learning",
+  "year": 2024,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "61ec5bd5d4ae572841444ba8",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2410.05600v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2410.05600v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2410.05600",
+  "source_sha256": "c6674d23c62aaf4b35d3b59b37caaa5b7b8c0ce68e41fc6d48ceb7774dcfec5f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Text-based examples of hate speech can significantly enhance the classification accuracy of vision-language hate speech.",
+    "conclusion": "Text-based hate speech examples outperform vision-language demonstrations in few-shot learning settings",
+    "contributions": "The transferability of hate speech detection between modalities",
+    "methodology": "Few-shot in-context learning with large language models",
+    "key_findings": "Text-based hate speech examples outperform vision-language demonstrations in few-shot learning settings"
+  }
+}

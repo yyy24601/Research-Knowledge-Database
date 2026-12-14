@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2312.10115",
+  "doi": null,
+  "title": "SkySense: A Multi-Modal Remote Sensing Foundation Model Towards Universal Interpretation for Earth Observation Imagery",
+  "year": 2024,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "3659a7f91c47d02017da31d1",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2312.10115v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2312.10115v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2312.10115",
+  "source_sha256": "144d63af7bd0825d1e15d2dd2f7ace98d39e28ff76d8fef47217e811c42899ba",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "a generic billion-scale model for Earth Observation",
+    "motivation": "to provide a generic model for Earth Observation",
+    "research_gap": "a generic billion-scale model for Earth Observation",
+    "key_insight": "a generic billion-scale model for Earth Observation",
+    "contributions": "a generic billion-scale model for Earth Observation",
+    "methodology": "a generic billion-scale model",
+    "future_work": "a generic billion-scale model for Earth Observation"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2407.14738",
+  "doi": null,
+  "title": "Flatness-aware Sequential Learning Generates Resilient Backdoors",
+  "year": 2024,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "32323f33a97a53a79e81b673",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2407.14738v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.14738v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.14738",
+  "source_sha256": "686215b9da135d1a95043b8b2db4203f4f7bcb7a6c3d12c6be5227503a89e6b7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel framework that can generate resilient backdoors.",
+    "research_problem": "re-formulate backdoor training through the lens of continual learning",
+    "motivation": "to counter catastrophic forgetting",
+    "contributions": "re-formulate backdoor training through the lens of continual learning"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2401.11719",
+  "doi": null,
+  "title": "SFC: Shared Feature Calibration in Weakly Supervised Semantic Segmentation",
+  "year": 2024,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "60000fc600e5ba7d2dbc8bb7",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2401.11719v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2401.11719v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2401.11719",
+  "source_sha256": "ce9159b014a58358728811a002cc34df4c9a05241eede02070438c20b7e78261",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a Shared Feature Calibration method for CAM generation.",
+    "research_question": "We propose a Shared Feature Calibration method for CAM generation",
+    "motivation": "to improve CAM boundaries",
+    "conclusion": "We propose a Shared Feature Calibration method for CAM generation.",
+    "research_gap": "We propose a Shared Feature Calibration method for CAM generation",
+    "key_findings": "We propose a Shared Feature Calibration method for CAM generation"
+  }
+}

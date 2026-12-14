@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2407.05005",
+  "doi": null,
+  "title": "Personalized Federated Domain-Incremental Learning based on Adaptive Knowledge Matching",
+  "year": 2024,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "domain-il"
+  ],
+  "paper_id": "3992b1be07007d65d74505c7",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2407.05005v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.05005v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.05005",
+  "source_sha256": "6470f0d9968585817bbdda32b6b7885eb2db6d9adc9e8517223a1ce2ea7d5530",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A novel adaptive knowledge matching-based personalized FDIL approach",
+    "key_insight": "A novel adaptive knowledge matching-based personalized FDIL approach"
+  }
+}

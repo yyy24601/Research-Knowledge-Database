@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2404.19335",
+  "doi": null,
+  "title": "StablePT: Towards Stable Prompting for Few-shot Learning via Input Separation",
+  "year": 2024,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "612fb916704e74b9e89b9455",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2404.19335v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.19335v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.19335",
+  "source_sha256": "6e928430b97fd919dbf5ef05b90a3b597e91a9c13b8d4b2d16ca6c7ac1ec79b1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve model performance"
+  }
+}
