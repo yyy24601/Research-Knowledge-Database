@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2309.11172",
+  "doi": null,
+  "title": "Partition-A-Medical-Image: Extracting Multiple Representative Sub-regions for Few-shot Medical Image Segmentation",
+  "year": 2024,
+  "venue": "IEEE Transactions on Instrumentation and Measurement",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "90305658ab21a7a5375bfdac",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2309.11172v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2309.11172v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2309.11172",
+  "source_sha256": "adf2c5c9e8d315b4de70a64b5f7223829d9a7739e9ef393f4df37384a1f4cfbc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel Prototypical Representation Debiasing module is proposed to improve the performance of FSMIS methods.",
+    "research_question": "A novel Prototypical Representation Debiasing module",
+    "motivation": "A more promising solution for medical image segmentation tasks",
+    "novelty": "A novel Prototypical Representation Debiasing module",
+    "research_gap": "A novel Prototypical Representation Debiasing module",
+    "key_insight": "A novel Prototypical Representation Debiasing module",
+    "contributions": "A novel Prototypical Representation Debiasing module",
+    "methodology": "A novel Prototypical Representation Debiasing module",
+    "key_findings": "A novel Prototypical Representation Debiasing module"
+  }
+}

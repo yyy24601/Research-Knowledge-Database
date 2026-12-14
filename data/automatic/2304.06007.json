@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2304.06007",
+  "doi": null,
+  "title": "GPr-Net: Geometric Prototypical Network for Point Cloud Few-Shot Learning",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "3a635f7ce2599e0db08350b0",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2304.06007v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2304.06007v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2304.06007",
+  "source_sha256": "dffc4256fc077507d2b617dc40c543ace17722c71c38fcaa6790639d18be2761",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve few-shot learning"
+  }
+}

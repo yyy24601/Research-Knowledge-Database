@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2411.12259",
+  "doi": null,
+  "title": "Prototype Optimization with Neural ODE for Few-Shot Learning",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "a4c0e3ae91f18fe9e54c18e0",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2411.12259v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2411.12259v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2411.12259",
+  "source_sha256": "36035e8b011d36d14e2589c6f60ecb32197eade255ed5654480d8437e772ae64",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel prototype optimization framework to rectify prototype bias by introducing a meta-optimizer to optimize prototypes.",
+    "research_problem": "Meta-optimizer to optimize prototypes",
+    "research_question": "A novel prototype optimization framework to rectify prototype bias",
+    "motivation": "to improve computational efficiency",
+    "conclusion": "We propose a novel prototype optimization framework to rectify prototype bias by introducing a meta-optimizer to optimize prototypes.",
+    "research_gap": "A novel prototype optimization framework to rectify prototype bias",
+    "key_insight": "Meta-optimizer to optimize prototypes",
+    "contributions": "Meta-optimizer to optimize prototypes",
+    "key_findings": "A novel prototyping framework to rectify prototype bias"
+  }
+}

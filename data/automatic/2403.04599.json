@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2403.04599",
+  "doi": null,
+  "title": "Contrastive Continual Learning with Importance Sampling and Prototype-Instance Relation Distillation",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "prototype",
+    "prototype-learning",
+    "regularization"
+  ],
+  "paper_id": "73e0f822ad6e34004b292438",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2403.04599v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.04599v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.04599",
+  "source_sha256": "d9a5ad2c4322ac04c52f99afa2ef1cb16318c345fa74ba4b33f90238aa013e2d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Contrastive Continual Learning via Importance Sampling",
+    "research_question": "Contrastive Continual Learning via Importance Sampling",
+    "novelty": "Contrastive Continual Learning via Importance Sampling",
+    "conclusion": "Contrastive Continual Learning via Importance Sampling",
+    "key_insight": "Contrastive Continual Learning via Importance Sampling",
+    "contributions": "Contrastive Continual Learning via Importance Sampling",
+    "methodology": "Contrastive Continual Learning via Importance Sampling",
+    "key_findings": "Contrastive Continual Learning via Importance Sampling"
+  }
+}

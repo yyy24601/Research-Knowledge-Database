@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2303.02954",
+  "doi": null,
+  "title": "Centroid Distance Distillation for Effective Rehearsal in Continual Learning",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "prototype",
+    "prototype-learning",
+    "regularization",
+    "replay"
+  ],
+  "paper_id": "5e00cf2f58f352396f635040",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2303.02954v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.02954v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.02954",
+  "source_sha256": "473229f94047a783e5c5a3efedccec223e965563784df8b2f06a2de5b9b72af1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "The continual domain drift problem with centroid distance distillation",
+    "research_question": "A method for sampling data points based on constructed centroid distances",
+    "motivation": "to solve catastrophic forgetting in continual learning",
+    "key_insight": "centroid caching mechanism for sampling data points based on constructed centroids",
+    "contributions": "A method for reducing the continual domain drift of old tasks in continuous learning"
+  }
+}

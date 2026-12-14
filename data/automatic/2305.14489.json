@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2305.14489",
+  "doi": null,
+  "title": "Are Large Language Models Robust Coreference Resolvers?",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "few-shot-learning",
+    "foundation-model"
+  ],
+  "paper_id": "38e98253fb852f732995f86b",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2305.14489v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.14489v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.14489",
+  "source_sha256": "7486cdea4b838a056bfb1a9ecf327e2c6138a182a3ad32404073bd4a357ee902",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Achieving prompt-based coreference resolution",
+    "research_question": "Achieving prompt-based coreference resolution",
+    "motivation": "to extend coreference resolution across domains and languages",
+    "conclusion": "We show that prompt-based coreference resolution can outperform current unsupervised coreference systems",
+    "key_insight": "A method for extending coreference resolution across domains and languages",
+    "contributions": "Achieving prompt-based coreference resolution",
+    "methodology": "prompt-based coreference resolution",
+    "key_findings": "We show that prompt-based coreference resolution can outperform current unsupervised coreference systems"
+  }
+}

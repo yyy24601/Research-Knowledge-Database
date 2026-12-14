@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2312.06710",
+  "doi": null,
+  "title": "Class-Prototype Conditional Diffusion Model with Gradient Projection for Continual Learning",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "continual-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "f898b624681d6b9c06c6a019",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2312.06710v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2312.06710v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2312.06710",
+  "source_sha256": "df067676ced3bf600df9b0316fe8164eb338e569dc6a73a41266ead50460d392",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A key hurdle in continual learning",
+    "motivation": "to improve the model's memory capabilities",
+    "key_insight": "Gradient Projection Class-Prototype Conditional Diffusion Model",
+    "contributions": "Gradient Projection Class-Prototype Conditional Diffusion Model",
+    "methodology": "Gradient Projection Class-Prototype Conditional Diffusion Model",
+    "key_findings": "Gradient Projection Class-Prototype Conditional Diffusion Model"
+  }
+}

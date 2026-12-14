@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2212.06461",
+  "doi": null,
+  "title": "A Statistical Model for Predicting Generalization in Few-Shot Classification",
+  "year": 2023,
+  "venue": "31st European Signal Processing Conference (EUSIPCO)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "4f2bfd0c69bf2bb56b1cf3c7",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2212.06461v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2212.06461v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2212.06461",
+  "source_sha256": "88c723fe768dbe765026b53eab38b7f74588d110009bf5ee90436a0c58e51593",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose an unbiased estimator for the distances between class-conditional densities and integrate it into our numerical analysis.",
+    "research_problem": "We propose an unbiased estimator for class-conditional densities and integrate it in our numerical analysis.",
+    "motivation": "A Gaussian model of the feature distribution",
+    "novelty": "We propose an unbiased estimator for class-conditional densities and integrate it in our numerical analysis.",
+    "conclusion": "We propose an unbiased estimator for class-conditional densities and integrate it in our numerical analysis.",
+    "key_insight": "A Gaussian model of the feature distribution",
+    "contributions": "We propose an unbiased estimator for class-conditional densities and integrate it in our numerical analysis",
+    "methodology": "A Gaussian model of the feature distribution"
+  }
+}

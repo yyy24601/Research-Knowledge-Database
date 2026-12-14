@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2303.05739",
+  "doi": null,
+  "title": "LEDetection: A Simple Framework for Semi-Supervised Few-Shot Object Detection",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "few-shot-learning"
+  ],
+  "paper_id": "e5d41d4253445a11eeed77e8",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2303.05739v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.05739v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.05739",
+  "source_sha256": "687249ac03fabd93a8cf6dcf53ce65c9c54d13be2cf15f19c027ae4548ebe87d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose SoftER Teacher, a robust detector combining pseudo-labeling and consistency learning on region proposals, to harness unlabeled data for improved few-shot detection.",
+    "research_problem": "Few-shot object detection",
+    "research_question": "A novel task of few-shot object detection",
+    "motivation": "to improve semi-supervised few-shot object detection"
+  }
+}

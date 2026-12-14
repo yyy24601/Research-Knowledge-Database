@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2404.10307",
+  "doi": null,
+  "title": "Learnable Prompt for Few-Shot Semantic Segmentation in Remote Sensing Domain",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "few-shot-learning",
+    "parameter-efficient"
+  ],
+  "paper_id": "d90680fdf12b574d79b27119",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2404.10307v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.10307v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.10307",
+  "source_sha256": "ea7bdc6de7f0f4bcbde2884951b83de8d8556a7570f01e24ac94cf30ce3c42fb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to mitigate catastrophic forgetting",
+    "conclusion": "We propose a patch-and-stitch technique to address discontinuities along patch boundaries.",
+    "contributions": "A patch-and-stitch technique",
+    "key_findings": "We propose a patch-and-stitch technique to address discontinuities along patch boundaries."
+  }
+}

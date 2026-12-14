@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2305.12217",
+  "doi": null,
+  "title": "PromptNER: A Prompting Method for Few-shot Named Entity Recognition via k Nearest Neighbor Search",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "555e9af1832d733689f01dd6",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2305.12217v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.12217v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.12217",
+  "source_sha256": "e3ce1bcae0051c8c84af24fead15f1a962d0db6fa0196bbfae81ae92a75d4a64",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "PromptNER: a novel prompting method for few-shot Named Entity Recognition",
+    "research_problem": "PromptNER: a novel prompting method for few-shot Named Entity Recognition",
+    "motivation": "PromptNER: a novel prompting method for few-shot Named Entity Recognition",
+    "novelty": "PromptNER: a novel prompting method for Few-shot Named Entity Recognition",
+    "conclusion": "PromptNER: a novel prompting method for few-shot Named Entity Recognition",
+    "research_gap": "PromptNER: a novel prompting method for Few-shot Named Entity Recognition",
+    "key_insight": "PromptNER: a novel prompting method for few-shot Named Entity Recognition",
+    "contributions": "PromptNER: a novel prompting method for Few-shot Named Entity Recognition",
+    "key_findings": "PromptNER: a novel prompting method for Few-shot Named Entity Recognition"
+  }
+}

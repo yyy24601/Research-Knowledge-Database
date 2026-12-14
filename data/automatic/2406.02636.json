@@ -1,0 +1,41 @@
+{
+  "arxiv_id": "2406.02636",
+  "doi": null,
+  "title": "Strengthening Network Intrusion Detection in IoT Environments with Self-Supervised Learning and Few Shot Learning",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "ab639caf906b46a4d9dbf846",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2406.02636v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.02636v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.02636",
+  "source_sha256": "5d382631d26e63551341ba83ebfe21b1a2dcf833bf85214cec246da0aee65f7a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel intrusion detection approach for the Internet of Things.",
+    "research_problem": "A novel intrusion detection approach designed to address imbalanced datasets",
+    "research_question": "A novel intrusion detection approach designed to address imbalanced datasets",
+    "motivation": "A novel intrusion detection approach designed to address underrepresented attack classes",
+    "novelty": "A novel intrusion detection approach designed to address underrepresented attack classes",
+    "conclusion": "A novel intrusion detection approach designed to address underrepresented attack classes.",
+    "research_gap": "A novel intrusion detection approach designed to address underrepresented attack classes",
+    "key_insight": "A novel intrusion detection approach designed to address underrepresented attack classes",
+    "contributions": "A novel intrusion detection approach designed to address underrepresented attack classes",
+    "methodology": "A novel intrusion detection approach designed to address underrepresented attack classes",
+    "key_findings": "A novel intrusion detection approach designed to address underrepresented attack classes"
+  }
+}

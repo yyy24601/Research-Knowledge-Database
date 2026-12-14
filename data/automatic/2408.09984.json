@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2408.09984",
+  "doi": null,
+  "title": "Boosting Open-Domain Continual Learning via Leveraging Intra-domain Category-aware Prototype",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "prototype",
+    "prototype-learning"
+  ],
+  "paper_id": "cd173e4a1930db63d6cd6b32",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2408.09984v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2408.09984v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2408.09984",
+  "source_sha256": "61a466a09aad41e78cea1e29e8d0aefd344c06bb5815f241032cd1f9a583a822",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "utilizing intra-domain category-aware prototypes for ODCL in CLIP",
+    "motivation": "to improve the efficacy of Open-Domain Continual Learning",
+    "novelty": "Using intra-domain category-aware prototypes for ODCL in CLIP",
+    "research_gap": "Using intra-domain category-aware prototypes for ODCL in CLIP",
+    "key_insight": "A training-free Task-ID discriminator method",
+    "contributions": "Using intra-domain category-aware prototypes for ODCL in CLIP"
+  }
+}

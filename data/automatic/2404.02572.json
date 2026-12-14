@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2404.02572",
+  "doi": null,
+  "title": "Incremental Learning with Concept Drift Detection and Prototype-based Embeddings for Graph Stream Classification",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "prototype",
+    "prototype-learning"
+  ],
+  "paper_id": "e40f357cbc25b3d9da2bc6cf",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2404.02572v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.02572v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.02572",
+  "source_sha256": "ba7bbe3e931caaa57e191d932595ceb3cd51f26762cf1baa9813708b816ee13d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A novel method for graph stream classification",
+    "novelty": "A novel method for graph stream classification",
+    "conclusion": "A novel method for graph stream classification",
+    "key_insight": "A novel method for graph stream classification",
+    "contributions": "Learning from graph streams",
+    "key_findings": "A novel method for graph stream classification"
+  }
+}

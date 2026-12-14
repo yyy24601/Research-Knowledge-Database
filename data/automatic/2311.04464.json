@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2311.04464",
+  "doi": null,
+  "title": "Enhancing Few-shot CLIP with Semantic-Aware Fine-Tuning",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "few-shot-learning",
+    "foundation-model"
+  ],
+  "paper_id": "bd830ab90e1462783b13fe63",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2311.04464v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2311.04464v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2311.04464",
+  "source_sha256": "b53b4c589f1198e6606314ad7c9b1eb00f6e8225d68a1bac9a739ac46638ad0f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new attention pooling layer for few-shot adaptation tasks.",
+    "motivation": "to improve the conventional few-shot CLIP",
+    "key_insight": "Semantic-Aware FinE-tuning",
+    "contributions": "Semantic-Aware FinE-tuning"
+  }
+}

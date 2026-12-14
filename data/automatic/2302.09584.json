@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2302.09584",
+  "doi": null,
+  "title": "DGP-Net: Dense Graph Prototype Network for Few-Shot SAR Target Recognition",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "9c1884b4d80a14a1e363e8b0",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2302.09584v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2302.09584v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2302.09584",
+  "source_sha256": "9205e3b9939b08cbc7d51375ed4962c6cb755f2a1c74bdbc7dd438c69cee997c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "key_insight": "A dense graph prototype network",
+    "contributions": "A dense graph prototype network"
+  }
+}

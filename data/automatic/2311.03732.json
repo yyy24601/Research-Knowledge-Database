@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2311.03732",
+  "doi": null,
+  "title": "Learning to Learn for Few-shot Continual Active Learning",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "few-shot-learning"
+  ],
+  "paper_id": "f47c87baf46ed81ad0cf5a36",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2311.03732v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2311.03732v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2311.03732",
+  "source_sha256": "226de7e255bafe32d11dcb8aaee7c76613b22d960af37a367eaa01c7dc812c59",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Meta-Continual Active Learning",
+    "research_question": "Meta-Continual Active Learning",
+    "novelty": "Meta-Continual Active Learning",
+    "conclusion": "Meta-Continual Active Learning",
+    "research_gap": "Meta-Continual Active Learning",
+    "key_insight": "Meta-Continual Active Learning",
+    "contributions": "Meta-Continual Active Learning",
+    "methodology": "Meta-Continual Active Learning",
+    "key_findings": "Meta-Continual Active Learning"
+  }
+}

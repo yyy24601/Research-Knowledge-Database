@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2311.15414",
+  "doi": null,
+  "title": "KOPPA: Improving Prompt-based Continual Learning with Key-Query Orthogonal Projection and Prototype-based One-Versus-All",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "parameter-efficient",
+    "prototype",
+    "prototype-learning"
+  ],
+  "paper_id": "24185b5d8e757cbbf5a87ecf",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2311.15414v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2311.15414v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2311.15414",
+  "source_sha256": "a7458351510b5afb56ea5a5fd82c42c76a4ce2bff074ab11d5bf27f01ca20c97",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel key-query learning strategy based on orthogonal projection",
+    "research_question": "A novel key-query learning strategy based on orthogonal projection",
+    "motivation": "A novel key-query learning strategy based on orthogonal projection",
+    "research_gap": "A novel key-query learning strategy based on orthogonal projection",
+    "key_insight": "A novel key-query learning strategy based on orthogonal projection",
+    "contributions": "A novel key-query learning strategy based on orthogonal projection",
+    "methodology": "A novel key-query learning strategy based on orthogonal projection",
+    "key_findings": "A novel key-query learning strategy based on orthogonal projection"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2305.10868",
+  "doi": null,
+  "title": "Advancing Incremental Few-shot Semantic Segmentation via Semantic-guided Relation Alignment and Adaptation",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "few-shot-learning"
+  ],
+  "paper_id": "c6787ef65ecabb7d69dbf051",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2305.10868v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.10868v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.10868",
+  "source_sha256": "8589413bd9e5a0ad352fcc3f50fdfcca8e3d0da3d1de3cae24671178810498d6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a semantic-guided Relation Alignment and Adaptation method that fully considers the guidance of prior semantic information.",
+    "research_problem": "Semantic-guided Relation Alignment and Adaptation",
+    "research_question": "Semantic-guided Relation Alignment and Adaptation",
+    "novelty": "Semantic-guided Relation Alignment and Adaptation",
+    "conclusion": "Semantic-guided Relation Alignment and Adaptation",
+    "key_insight": "Semantic-guided Relation Alignment and Adaptation",
+    "contributions": "Semantic-guided Relation Alignment and Adaptation",
+    "methodology": "Semantic-guided Relation Alignment and Adaptation",
+    "key_findings": "Semantic-guided Relation Alignment and Adaptation"
+  }
+}

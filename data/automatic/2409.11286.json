@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2409.11286",
+  "doi": null,
+  "title": "Enhancing Few-Shot Classification without Forgetting through Multi-Level Contrastive Constraints",
+  "year": 2024,
+  "venue": "IEEE International Conference on Multimedia and Expo (ICME)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "838429e5abdc342623730592",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2409.11286v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.11286v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.11286",
+  "source_sha256": "5119404cd592ceda9e2954e14bcb8dfe6fd513c486967bca0792838005fc7c36",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the semantic gap between existing and past prediction distributions",
+    "key_insight": "Multi-Level Contrastive Constraints",
+    "contributions": "A novel Multi-Level Contrastive Constraints framework",
+    "key_findings": "A novel Multi-Level Contrastive Constraints framework"
+  }
+}

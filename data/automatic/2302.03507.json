@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2302.03507",
+  "doi": null,
+  "title": "Meta-Learning Siamese Network for Few-Shot Text Classification",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "0ec1220bbeb3b7c85b8967a0",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2302.03507v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2302.03507v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2302.03507",
+  "source_sha256": "5018a2a0687eba434fe3ad652104953b51af3aec34e4ec76d46bfe5154cd32e8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Meta-learning Siamese Networks",
+    "research_problem": "Meta-learning Siamese Network",
+    "research_question": "Meta-learning Siamese Network",
+    "conclusion": "Meta-learning Siamese Network",
+    "key_insight": "Meta-learning Siamese Network",
+    "methodology": "Meta-learning Siamese Network",
+    "key_findings": "Meta-learning Siamese Network"
+  }
+}

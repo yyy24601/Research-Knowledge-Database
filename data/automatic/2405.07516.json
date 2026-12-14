@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2405.07516",
+  "doi": null,
+  "title": "Support-Query Prototype Fusion Network for Few-shot Medical Image Segmentation",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "ce7288f3460b58cc5ffb726c",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2405.07516v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.07516v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.07516",
+  "source_sha256": "1c8300318eb57d9e8b5fb82d8d342d1e4e75a4ec9b813d1f31df1a580164a9ef",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel support-query prototype fusion network for deep learning.",
+    "research_problem": "A novel Support-Query Prototype Fusion Network",
+    "research_question": "A novel Support-Query Prototype Fusion Network",
+    "motivation": "to mitigate the drawbacks of prototyping",
+    "novelty": "A novel Support-Query Prototype Fusion Network",
+    "conclusion": "We propose a novel Support-Query Prototype Fusion Network (SQPFNet) to mitigate this drawback",
+    "research_gap": "A novel Support-Query Prototype Fusion Network",
+    "key_insight": "A novel Support-Query Prototype Fusion Network",
+    "contributions": "A novel Support-Query Prototype Fusion Network",
+    "key_findings": "A novel Support-Query Prototype Fusion Network"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2407.16145",
+  "doi": null,
+  "title": "Improved Few-Shot Image Classification Through Multiple-Choice Questions",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "67feaa7e20bd2e3907f80a15",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2407.16145v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.16145v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.16145",
+  "source_sha256": "e01e111255f04a522c167cc9292f70a57d2bebcbe4207d1f1192447e4ee66c3a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A few-shot VQA model for image classification",
+    "research_question": "A few-shot method to boost VQA performance for image classification",
+    "motivation": "A few-shot method to improve VQA performance for image classification",
+    "research_gap": "A few-shot method to improve VQA performance for image classification",
+    "contributions": "A simple method to boost VQA performance for image classification",
+    "methodology": "A few-shot method to boost VQA performance for image classification"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2302.09779",
+  "doi": null,
+  "title": "Incremental Few-Shot Object Detection via Simple Fine-Tuning Approach",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "few-shot-learning"
+  ],
+  "paper_id": "cca9c7b17a76d9c8c612c117",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2302.09779v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2302.09779v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2302.09779",
+  "source_sha256": "095306e572c81fdddda0175267b51b92b9ce8a611a247cec55bb531e1643613e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a simple fine-tuning-based approach for incremental few-shot object detection.",
+    "motivation": "to improve the performance of incremental few-shot object detection",
+    "key_insight": "The Incremental Two-stage Fine-tuning Approach",
+    "contributions": "The Incremental Two-stage Fine-tuning Approach",
+    "methodology": "A simple fine-tuning-based approach"
+  }
+}

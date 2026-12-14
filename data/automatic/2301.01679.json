@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2301.01679",
+  "doi": "10.3390/s23052621",
+  "title": "COVID-Net USPro: An Open-Source Explainable Few-Shot Deep Prototypical Network to Monitor and Detect COVID-19 Infection from Point-of-Care Ultrasound Images",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "a57679143ac810ae75ac36b7",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2301.01679v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2301.01679v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2301.01679",
+  "source_sha256": "87c42cd471e968956b12ab6f7603d9d9f6baf5bb46b530677a97a3b54a3076fc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "COVID-Net USPro is a few-shot deep prototypical network that detects COVID-19 positive cases with high accuracy and recall from minimal ultrasound images.",
+    "motivation": "to accelerate the diagnosis of COVID-19",
+    "novelty": "99.65% overall accuracy, 99.7% recall and 99.67% precision",
+    "key_findings": "99.65% overall accuracy, 99.7% recall and 99.67% precision"
+  }
+}

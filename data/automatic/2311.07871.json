@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2311.07871",
+  "doi": null,
+  "title": "Dual-channel Prototype Network for few-shot Classification of Pathological Images",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "3319c41786cdad2b80bc0ef0",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2311.07871v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2311.07871v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2311.07871",
+  "source_sha256": "9417f3cef6ba42ebd3df50350aca8c52e9ec898c40b8b7fcf0cb1f791fe59743",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "The Dual-channel Prototype Network",
+    "motivation": "to tackle the challenge of classifying pathological images with limited samples",
+    "research_gap": "The Dual-channel Prototype Network",
+    "key_insight": "Dual-channel Prototype Network",
+    "contributions": "Dual-channel Prototype Network",
+    "methodology": "Dual-channel Prototype Network",
+    "key_findings": "The Dual-channel Prototype Network (DCPN) achieves the benchmarks of supervised learning"
+  }
+}

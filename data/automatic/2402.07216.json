@@ -1,0 +1,41 @@
+{
+  "arxiv_id": "2402.07216",
+  "doi": null,
+  "title": "A novel spatial-frequency domain network for zero-shot incremental learning",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "continual-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "6505ce251fd24a26d542f953",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2402.07216v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.07216v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.07216",
+  "source_sha256": "bc69cdb2f3fbc4c4641e0868d5a2b33b4f39e6741d3b51212858eeab44e6580a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel Spatial-Frequency Domain Network (SFDNet) is proposed to improve the Zero-Shot Translation for Class Incremental algorithm.",
+    "research_problem": "A novel Spatial-Frequency Domain Network (SFDNet)",
+    "research_question": "A novel Spatial-Frequency Domain Network (SFDNet)",
+    "motivation": "A novel Spatial-Frequency Domain Network",
+    "novelty": "A novel Spatial-Frequency Domain Network (SFDNet)",
+    "conclusion": "A novel Spatial-Frequency Domain Network (SFDNet)",
+    "research_gap": "A novel Spatial-Frequency Domain Network (SFDNet)",
+    "key_insight": "A novel Spatial-Frequency Domain Network",
+    "contributions": "A novel Spatial-Frequency Domain Network",
+    "methodology": "A novel Spatial-Frequency Domain Network (SFDNet)",
+    "key_findings": "A novel Spatial-Frequency Domain Network (SFDNet)"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2302.02055",
+  "doi": null,
+  "title": "Implicit Geometry and Interaction Embeddings Improve Few-Shot Molecular Property Prediction",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "e6d478c41d3cbea1f1e6864e",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2302.02055v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2302.02055v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2302.02055",
+  "source_sha256": "d36e3f976267e8f71e116795ac400bdf9b89ea0cd6dd24fd1e3596fb2cd92b96",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "few-shot molecular property prediction",
+    "motivation": "to improve the performance of few-shot molecular property prediction",
+    "novelty": "a few-shot learning algorithm",
+    "contributions": "improves few-shot molecular property prediction",
+    "key_findings": "a few-shot learning algorithm that is designed for fast adaptation to new tasks"
+  }
+}

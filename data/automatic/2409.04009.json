@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2409.04009",
+  "doi": null,
+  "title": "Large Margin Prototypical Network for Few-shot Relation Classification with Fine-grained Features",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "6931f206217859d710f1d80b",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2409.04009v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.04009v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.04009",
+  "source_sha256": "acd3132b1d8af721640b4610336f116ffa626e90db16373c8bf07391be720459",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a framework for few-shot RC that can generalize well on long-tail relations.",
+    "research_problem": "Few-shot Relation Classification",
+    "research_question": "We propose a framework for few-shot RC that can generalize well on long-tail relations.",
+    "motivation": "to improve a modern framework of metric learning for few-shot RC",
+    "conclusion": "We propose a framework for few-shot RC that can generalize well on long-tail relations.",
+    "key_insight": "We propose a framework for few-shot RC that can generalize well on long-tail relations.",
+    "key_findings": "We propose a framework for few-shot RC that can generalize well on long-tail relations."
+  }
+}

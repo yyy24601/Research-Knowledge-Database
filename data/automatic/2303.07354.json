@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2303.07354",
+  "doi": null,
+  "title": "MetaTroll: Few-shot Detection of State-Sponsored Trolls with Transformer Adapters",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "few-shot-learning",
+    "parameter-efficient"
+  ],
+  "paper_id": "e9bc36474d2b26b7757e6e2b",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2303.07354v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.07354v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.07354",
+  "source_sha256": "e5e682bb7a05e4b505c267797ea2d0d73197d834d4dcceaddaaf53421c707510",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "MetaTroll is a text-based troll detection model based on meta-learning framework.",
+    "motivation": "to combat misinformation at scale"
+  }
+}

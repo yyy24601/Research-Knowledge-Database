@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2304.05832",
+  "doi": null,
+  "title": "Few Shot Semantic Segmentation: a review of methodologies, benchmarks, and open challenges",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "73c2e07fecf7630b8e0a9821",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2304.05832v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2304.05832v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2304.05832",
+  "source_sha256": "53fb2a5b2dcdc8d9eb98fc4e0e92fe770f02a0487e9ba70a17829d40da76bf94",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A comprehensive survey of Few-Shot Semantic Segmentation.",
+    "research_problem": "Few-Shot Semantic Segmentation",
+    "research_question": "Few-Shot Semantic Segmentation",
+    "motivation": "to explore the intricacies of Few-Shot Semantic Segmentation",
+    "novelty": "A comprehensive survey of Few-Shot Semantic Segmentation",
+    "conclusion": "A comprehensive survey of Few-Shot Semantic Segmentation",
+    "key_insight": "Few-Shot Semantic Segmentation",
+    "contributions": "Few-Shot Semantic Segmentation",
+    "methodology": "Few-Shot Semantic Segmentation",
+    "key_findings": "A comprehensive survey of Few-Shot Semantic Segmentation"
+  }
+}

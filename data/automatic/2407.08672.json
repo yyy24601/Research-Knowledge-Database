@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2407.08672",
+  "doi": null,
+  "title": "NODE-Adapter: Neural Ordinary Differential Equations for Better Vision-Language Reasoning",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "e850af1ab631d7d2346fd92f",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2407.08672v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.08672v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.08672",
+  "source_sha256": "93cd12910c6694bfaf90a8e58c8eb2669e7663deca5341d8f430de58c96a3f0d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel method for prototyping vision-language reasoning",
+    "research_question": "A novel method called NODE-Adapter",
+    "motivation": "To improve vision-language reasoning",
+    "research_gap": "A novel method called NODE-Adapter",
+    "contributions": "A novel method for vision-language reasoning"
+  }
+}

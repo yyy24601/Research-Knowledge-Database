@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2302.10601",
+  "doi": null,
+  "title": "Few-shot Detection of Anomalies in Industrial Cyber-Physical System via Prototypical Network and Contrastive Learning",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "9f60f083647ec0bf2cb58c62",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2302.10601v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2302.10601v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2302.10601",
+  "source_sha256": "adf5f2e2195aaffd494dc9b6eba6676214b31712db8ba015550311e3573b8c84",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A few-shot anomaly detection model",
+    "research_gap": "A few-shot anomaly detection model",
+    "key_insight": "A few-shot anomaly detection model",
+    "contributions": "A few-shot anomaly detection model",
+    "methodology": "A few-shot anomaly detection model",
+    "key_findings": "A few-shot anomaly detection model"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2303.09447",
+  "doi": null,
+  "title": "Steering Prototypes with Prompt-tuning for Rehearsal-free Continual Learning",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "parameter-efficient",
+    "prototype",
+    "prototype-learning",
+    "replay"
+  ],
+  "paper_id": "ee6a030b2fff03bbb07cf9da",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2303.09447v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.09447v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.09447",
+  "source_sha256": "8b15b454dfe19df2f485e5db89f37c107146c34e7db6733a32556adcb872e3f6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel approach to asynchronous continuous learning with a contrastive learning objective.",
+    "research_question": "A novel scheme for continuous learning systems",
+    "motivation": "To improve the performance of continuous learning systems.",
+    "novelty": "4% to 6% improvement",
+    "key_findings": "4% to 6% improvement over state-of-the-art methods"
+  }
+}

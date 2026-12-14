@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2308.11201",
+  "doi": null,
+  "title": "Masked Cross-image Encoding for Few-shot Segmentation",
+  "year": 2023,
+  "venue": "IEEE International Conference on Multimedia and Expo (ICME)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "e9474a2e496816057714772a",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2308.11201v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2308.11201v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2308.11201",
+  "source_sha256": "8f6b8cfd8b684df679f9d349871a0675712f4e3fbf66556ba9269ba578acc312",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A joint learning method for few-shot segmentation",
+    "research_problem": "Masked Cross-Image Encoding",
+    "research_question": "Masked Cross-Image Encoding",
+    "motivation": "Masked Cross-Image Encoding",
+    "novelty": "Masked Cross-Image Encoding",
+    "conclusion": "Masked Cross-Image Encoding",
+    "research_gap": "Masked Cross-Image Encoding",
+    "key_insight": "Masked Cross-Image Encoding",
+    "contributions": "Masked Cross-Image Encoding",
+    "methodology": "Masked Cross-Image Encoding",
+    "key_findings": "Masked Cross-Image Encoding"
+  }
+}

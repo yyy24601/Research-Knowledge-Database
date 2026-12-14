@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2205.01586",
+  "doi": null,
+  "title": "Simpler is Better: off-the-shelf Continual Learning Through Pretrained Backbones",
+  "year": 2022,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "continual-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "5b6fb5a69469bc7cffb33bf2",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2205.01586v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2205.01586v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2205.01586",
+  "source_sha256": "5219c05bb609ebde5fdda257ead8d4f89a05a3e7b3b90e3d8e6f872dad8b3969",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A simple pipeline for continuous learning of computer vision problems.",
+    "research_problem": "Continual Learning of Computer Vision problems",
+    "research_question": "Continual Learning of Computer Vision problems",
+    "motivation": "to improve the quality of the results",
+    "research_gap": "Continual Learning of Computer Vision problems",
+    "key_insight": "Continual Learning of Computer Vision problems",
+    "contributions": "Continual Learning of Computer Vision problems",
+    "methodology": "Continual Learning of Computer Vision problems"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2502.06632",
+  "doi": null,
+  "title": "Few-Shot Classification and Anatomical Localization of Tissues in SPECT Imaging",
+  "year": 2024,
+  "venue": "IEEE Nuclear Science Symposium (NSS), Medical Imaging Conference (MIC) and Room Temperature Semiconductor Detector Conference (RTSD)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "9d6a417aba4fb1911e5f4e8e",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2502.06632v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.06632v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.06632",
+  "source_sha256": "b0ba159ddfd2a8ba645f6cb0adfeeefbfbb6afd297513de42c229af2102697f2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Prototypical Networks and PRNet for Few-shot Classification and Localization in Single Photon Emission Computed Tomography",
+    "research_problem": "Accurate classification and anatomical localization",
+    "research_question": "Accurate classification and anatomical localization",
+    "novelty": "Prototypical Networks and PRNet for few-shot classification and localization",
+    "conclusion": "Prototypical Networks and PRNet for few-shot classification and localization",
+    "research_gap": "Accurate classification and anatomical localization",
+    "key_insight": "Prototypical Networks and the Propagation-Reconstruction Network",
+    "contributions": "Accurate classification and anatomical localization",
+    "methodology": "Prototypical Networks and the Propagation-Reconstruction Network (PRNet)",
+    "key_findings": "Prototypical Networks and PRNet for few-shot classification and localization"
+  }
+}

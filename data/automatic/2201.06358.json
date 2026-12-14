@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2201.06358",
+  "doi": null,
+  "title": "Few-shot image segmentation for cross-institution male pelvic organs using registration-assisted prototypical learning",
+  "year": 2022,
+  "venue": "IEEE 19th International Symposium on Biomedical Imaging (ISBI)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "12a14631f0cb8ca220c3d631",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2201.06358v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2201.06358v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2201.06358",
+  "source_sha256": "26372d505dfc93ac7c09806f838ae0b3371f4ec4c5cb773603f33fe9019e22ac",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel 3D few-shot interclass segmentation network for medical images.",
+    "research_problem": "A few-shot interclass segmentation network for medical images",
+    "research_question": "A few-shot interclass segmentation network for medical images",
+    "motivation": "A novel class of medical images",
+    "novelty": "3D few-shot interclass segmentation network for medical images",
+    "conclusion": "A novel class of medical image segmentation networks",
+    "key_insight": "A novel class of medical image segmentation networks",
+    "contributions": "A novel class of medical image segmentation networks",
+    "methodology": "A few-shot interclass segmentation network for medical images",
+    "key_findings": "A novel class of medical images can be segmented using a 3D few-shot interclass segmentation network."
+  }
+}

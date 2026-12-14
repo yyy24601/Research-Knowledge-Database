@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2403.17130",
+  "doi": null,
+  "title": "Exploring the potential of prototype-based soft-labels data distillation for imbalanced data classification",
+  "year": 2022,
+  "venue": "24th International Symposium on Symbolic and Numeric Algorithms for Scientific Computing (SYNASC)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "5f25a1dc58403c63748359fb",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2403.17130v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.17130v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.17130",
+  "source_sha256": "8e23e50c26d04b2412f4de9f3f7c9aa1a9aa0edc164314cba1901725e2c7baa7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A simple distillation technique for ML classification"
+  }
+}

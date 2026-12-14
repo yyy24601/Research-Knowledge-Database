@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2111.00698",
+  "doi": null,
+  "title": "Influential Prototypical Networks for Few Shot Learning: A Dermatological Case Study",
+  "year": 2022,
+  "venue": "IEEE 19th International Symposium on Biomedical Imaging (ISBI)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "1a0eae45593bb42cb30a87f9",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2111.00698v5",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2111.00698v5",
+  "source_provider": "arxiv",
+  "source_identifier": "2111.00698",
+  "source_sha256": "15a8e7d7795d405e4fdb0290c81603929694bb2ac7a7cd549b6ce42ecf78658e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel novel version of prototypical network",
+    "motivation": "A novel few shot learning strategy",
+    "key_insight": "A novel version of prototypical network",
+    "methodology": "A novel version of prototypical network"
+  }
+}

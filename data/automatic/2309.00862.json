@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2309.00862",
+  "doi": null,
+  "title": "Big-model Driven Few-shot Continual Learning",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "few-shot-learning"
+  ],
+  "paper_id": "23264558327435c2a6e5b5e7",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2309.00862v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2309.00862v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2309.00862",
+  "source_sha256": "737147e07e24caa09a04826ac6050b6eef9afdf44b46a671d704411bf79e0296",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Few-shot continual learning",
+    "key_insight": "Big-model driven Few-shot Continual Learning",
+    "contributions": "Big-model driven Few-shot Continual Learning",
+    "methodology": "Big-model driven Few-shot Continual Learning"
+  }
+}

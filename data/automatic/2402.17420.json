@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2402.17420",
+  "doi": null,
+  "title": "PANDAS: Prototype-based Novel Class Discovery and Detection",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "prototype",
+    "prototype-learning"
+  ],
+  "paper_id": "84b3bae82a2f91b08bda6792",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2402.17420v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.17420v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.17420",
+  "source_sha256": "c6fcd6d966c5aa5d04c2440ae19d7b246b3bb48abb18cc7d4749cfacac05c94c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A method for novel class discovery and detection.",
+    "motivation": "to extend a detector trained for a set of base classes"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2311.17096",
+  "doi": null,
+  "title": "Robust Transductive Few-shot Learning via Joint Message Passing and Prototype-based Soft-label Propagation",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "0dd4f78e8dcad693d223c5ce",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2311.17096v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2311.17096v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2311.17096",
+  "source_sha256": "d16a81e9802d34da5bea45de1df66ff78cef3f34cd9f62779a6ecb488d37cc41",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel approach to transductive few-shot learning.",
+    "research_problem": "A novel approach to transductive few-shot learning",
+    "research_question": "A novel approach to transductive few-shot learning",
+    "novelty": "A novel and efficient transductive FSL approach",
+    "conclusion": "A novel and efficient transductive FSL approach",
+    "key_insight": "Prototype-based Soft-label Propagation",
+    "contributions": "Prototype-based Soft-label Propagation",
+    "methodology": "Prototype-based Soft-label Propagation",
+    "key_findings": "A novel approach to transductive few-shot learning"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2306.14369",
+  "doi": null,
+  "title": "Few-Shot Continual Learning via Flat-to-Wide Approaches",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "few-shot-learning"
+  ],
+  "paper_id": "9c4944ee21de5e0b28116ab2",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2306.14369v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2306.14369v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2306.14369",
+  "source_sha256": "c0f573989707e71112f7aa7c22507e9dd8af8d3e2202c530adaf402be6249992",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A few-shot continual learning approach to address the catastrophic forgetting problem.",
+    "motivation": "to address the catastrophic forgetting problem",
+    "novelty": "FLat-tO-WidE AppRoach",
+    "conclusion": "A few-shot continual learning approach",
+    "research_gap": "FLat-tO-WidE AppRoach",
+    "key_insight": "FLat-tO-WidE AppRoach",
+    "contributions": "FLat-tO-WidE AppRoach",
+    "methodology": "FLat-tO-WidE AppRoach",
+    "key_findings": "FLat-tO-WidE AppRoach"
+  }
+}
