@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2606.04798",
+  "doi": "10.1145/3830727.3834833",
+  "title": "BayaHAR: Lightweight Bayesian Few-Shot User Adaptation for On-Device Personalized Human Activity Recognition",
+  "year": 2026,
+  "venue": "ACM International Symposium on Wearable Computers (ISWC)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "72b9d1b13058b5a2a5ac35d7",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://openalex.org/W7214892943",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7214892943",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7214892943",
+  "source_sha256": "15793242560643b0f9ffcd15fab07fbbc1f231b58f75d492cd2b1f3de7d17576",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A gradient-free framework for personalizing pre-pre-adaptation HAR classifiers"
+  }
+}

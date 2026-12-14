@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2505.24852",
+  "doi": "10.1109/jssc.2025.3645640",
+  "title": "Chameleon: A Multiplier-Free Temporal Convolutional Network Accelerator for End-to-End Few-Shot and Continual Learning from Sequential Data",
+  "year": 2026,
+  "venue": "IEEE Journal of Solid-State Circuits",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "continual-learning",
+    "few-shot-learning"
+  ],
+  "paper_id": "30f742cf6e1c035f8990deb3",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://openalex.org/W4416843440",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W4416843440",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W4416843440",
+  "source_sha256": "1eb123684c2b344160986c4f1ce28742b3567bd2ceb49a70e1d6fd100cd1bbc9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Chameleon is a unified learning and inference architecture that supports few-shot learning and continual learning on sequential data and inference on 16-kHz raw audio."
+  }
+}

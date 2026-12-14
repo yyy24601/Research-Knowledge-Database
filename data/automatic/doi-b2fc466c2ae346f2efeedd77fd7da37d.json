@@ -1,0 +1,39 @@
+{
+  "arxiv_id": null,
+  "doi": "10.3390/app16199769",
+  "title": "Semantic-Enhanced Fuzzy Prototypical Network for Few-Shot Fault Diagnosis of Transformer On-Load Tap Changers",
+  "year": 2026,
+  "venue": "Applied Sciences",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "1fa606068c969803bf71bc64",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://doi.org/10.3390/app16199769",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.3390/app16199769",
+  "source_provider": "crossref",
+  "source_identifier": "10.3390/app16199769",
+  "source_sha256": "bd05926ee03f22e2bf5b5d59f7c69da950a72347ac07d2d73db342307272a8bd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A Semantic-Enhanced Fuzzy Prototypical Network for Few-Shot OLTC Fault Diagnosis",
+    "research_problem": "Semantic-Enhanced Fuzzy Prototypical Network",
+    "research_question": "A Semantic-Enhanced Fuzzy Prototypical Network for Few-Shot OLTC Fault Diagnosis",
+    "motivation": "A Semantic-Enhanced Fuzzy Prototypical Network for Few-Shot OLTC Fault Diagnosis",
+    "novelty": "A Semantic-Enhanced Fuzzy Prototypical Network for Few-Shot OLTC Fault Diagnosis",
+    "research_gap": "A Semantic-Enhanced Fuzzy Prototypical Network for Few-Shot OLTC Fault Diagnosis",
+    "key_insight": "Semantic-Enhanced Fuzzy Prototypical Network",
+    "contributions": "Semantic-Enhanced Fuzzy Prototypical Network",
+    "methodology": "Semantic-Enhanced Fuzzy Prototypical Network",
+    "key_findings": "A Semantic-Enhanced Fuzzy Prototypical Network for Few-Shot OLTC Fault Diagnosis"
+  }
+}

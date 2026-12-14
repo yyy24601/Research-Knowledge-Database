@@ -1,0 +1,40 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1117/12.3138030",
+  "title": "Few-shot learning-based rapid classification of optical defects in substation equipment",
+  "year": 2026,
+  "venue": "International Conference on Graph Neural Networks, Photonic Sensing, and Intelligence (GNNPS )",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "53f00e6aba56c572cf961aa1",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://doi.org/10.1117/12.3138030",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1117/12.3138030",
+  "source_provider": "crossref",
+  "source_identifier": "10.1117/12.3138030",
+  "source_sha256": "f6b97cc5b236249747af3c82b042b74d1b6b5235d5523d9b32cf97cdf2d170e2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Covariance-calibrated adaptive prototype network for gradient-free few-shot classification",
+    "research_problem": "Covariance-calibrated adaptive prototype network for gradient-free few-shot classification",
+    "research_question": "A covariance-calibrated adaptive prototype network for gradient-free few-shot classification",
+    "motivation": "A covariance-calibrated adaptive prototype network for gradient-free few-shot classification",
+    "novelty": "Covariance-calibrated adaptive prototype network for gradient-free few-shot classification",
+    "conclusion": "Covariance-calibrated adaptive prototype network for gradient-free few-shot classification",
+    "key_insight": "Covariance-calibrated adaptive prototype network",
+    "contributions": "Covariance-calibrated adaptive prototype network for gradient-free few-shot classification",
+    "methodology": "Covariance-calibrated adaptive prototype network",
+    "key_findings": "Covariance-calibrated adaptive prototype network"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "arxiv_id": null,
+  "doi": "10.32014/2026.2518-1726.491",
+  "title": "DATA-EFFICIENT DETECTION OF EMERGING CYBERATTACKS USING FEW-SHOT LEARNING",
+  "year": 2026,
+  "venue": "NEWS OF THE NATIONAL ACADEMY OF SCIENCES OF THE REPUBLIC OF KAZAKHSTAN",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "be17e131c871f5c08eb19525",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://doi.org/10.32014/2026.2518-1726.491",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.32014/2026.2518-1726.491",
+  "source_provider": "crossref",
+  "source_identifier": "10.32014/2026.2518-1726.491",
+  "source_sha256": "0165df6b32234b66e8795822a8d139d48f44e9b856f87aa6c87e3d69c7c22283",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A reliable prototype learning framework for few-shot cyberattack detection",
+    "research_question": "A reliable prototype learning framework for few-shot cyberattack detection",
+    "motivation": "A reliable prototype learning framework for few-shot cyberattack detection",
+    "conclusion": "A reliable prototype learning framework for few-shot cyberattack detection",
+    "research_gap": "A reliable prototype learning framework for few-shot cyberattack detection",
+    "key_insight": "A reliability-weighted prototype learning framework for few-shot cyberattack detection",
+    "contributions": "A reliable prototype learning framework for few-shot cyberattack detection",
+    "methodology": "A reliability-weighted prototype learning framework for few-shot cyberattack detection",
+    "key_findings": "A reliable prototype learning framework for few-shot cyberattack detection"
+  }
+}

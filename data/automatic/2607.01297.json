@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2607.01297",
+  "doi": "10.1109/taslpro.2026.3678833",
+  "title": "Few-Shot Open-Set Audio Classification Using Attention Information-Fused Prototypes",
+  "year": 2026,
+  "venue": "IEEE Transactions on Audio, Speech and Language Processing",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "23945fdb1075cf3051d419e7",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://openalex.org/W7143276403",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7143276403",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7143276403",
+  "source_sha256": "08760794b5e61f2ed8e0ea212dd6972ea57b10c20ce8f72347cd2cdf3716d619",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A method for Few-shot Open-set Audio Classification",
+    "motivation": "to improve audio classification",
+    "novelty": "Our method has advantage over prior methods in AUROC and accuracy",
+    "research_gap": "A method for Few-shot Open-set Audio Classification",
+    "key_insight": "A method for Few-shot Open-set Audio Classification",
+    "contributions": "A method for Few-shot Open-set Audio Classification",
+    "methodology": "A method for Few-shot Open-set Audio Classification"
+  }
+}

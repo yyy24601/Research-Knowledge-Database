@@ -1,0 +1,39 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1088/1361-6501/aeca69",
+  "title": "Few-shot fault diagnosis of hydraulic systems via relation-mahalanobis ensemble metric learning",
+  "year": 2026,
+  "venue": "Measurement Science and Technology",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "5f9a8d3c69f3b71fff1829f7",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://doi.org/10.1088/1361-6501/aeca69",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1088/1361-6501/aeca69",
+  "source_provider": "crossref",
+  "source_identifier": "10.1088/1361-6501/aeca69",
+  "source_sha256": "575da8e9f5a4d06d4b06f49f03721aab38fe9a8066b11cfe6297255e2288483b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A Relation-Mahalanobis Ensemble Metric Learning framework for few-shot fault diagnosis of hydraulic systems.",
+    "research_problem": "Few-shot fault diagnosis of hydraulic systems",
+    "research_question": "A Relation-Mahalanobis Ensemble Metric Learning framework for few-shot fault diagnosis of hydraulic systems",
+    "motivation": "A few-shot fault diagnosis of hydraulic systems",
+    "novelty": "A Relation-Mahalanobis Ensemble Metric Learning framework for few-shot fault diagnosis of hydraulic systems",
+    "conclusion": "A Relation-Mahalanobis Ensemble Metric Learning framework for few-shot fault diagnosis of hydraulic systems",
+    "key_insight": "A Relation-Mahalanobis Ensemble Metric Learning framework for few-shot fault diagnosis of hydraulic systems",
+    "contributions": "A Relation-Mahalanobis Ensemble Metric Learning framework for Few-Shot Fault Diagnosis of Hydraulic Systems",
+    "methodology": "A Relation-Mahalanobis Ensemble Metric Learning framework for few-shot fault diagnosis of hydraulic systems",
+    "key_findings": "A Relation-Mahalanobis Ensemble Metric Learning framework for few-shot fault diagnosis of hydraulic systems"
+  }
+}
