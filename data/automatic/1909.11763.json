@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "1909.11763",
+  "doi": null,
+  "title": "Improved Schemes for Episodic Memory-based Lifelong Learning",
+  "year": 2020,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "514b3ff3b7887541d8c40f6a",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/1909.11763v7",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1909.11763v7",
+  "source_provider": "arxiv",
+  "source_identifier": "1909.11763",
+  "source_sha256": "be564c8ba543af7afc968f8cee61ca2b122ce6be5f83e616d1f9f6231e0f288e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose two improved schemes for episodic memory based lifelong learning, MEGA-I and MEGA-II.",
+    "research_problem": "A-GEM and MEGA-II",
+    "research_question": "We propose two improved schemes for episodic memory based lifelong learning",
+    "motivation": "A new perspective on episodic memory based lifelong learning",
+    "novelty": "We propose two improved schemes for episodic memory based lifelong learning, MEGA-I and MEGA-II.",
+    "research_gap": "A new unified view of episodic memory based approaches",
+    "key_insight": "A new approach for episodic memory based lifelong learning",
+    "contributions": "A unified view of episodic memory based approaches",
+    "key_findings": "We propose two improved schemes for episodic memory based lifelong learning"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2003.09553",
+  "doi": null,
+  "title": "Adversarial Continual Learning",
+  "year": 2020,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "504ee80c81492a2954eb93a0",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2003.09553v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2003.09553v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2003.09553",
+  "source_sha256": "01f37cff2235218a7efbca0fe7b9b55083fe86807fc427c954de58ef87174a0d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to learn new tasks without forgetting previously learned ones",
+    "methodology": "A novel hybrid continual learning framework"
+  }
+}

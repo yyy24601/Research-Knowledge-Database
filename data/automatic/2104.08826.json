@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2104.08826",
+  "doi": null,
+  "title": "GPT3Mix: Leveraging Large-scale Language Models for Text Augmentation",
+  "year": 2021,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "f9fc53a74a4cad4888c50f15",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2104.08826v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2104.08826v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2104.08826",
+  "source_sha256": "b3aeea46f70583c052b2c4fe073ed7774705cd0bcbc6d5c33210c1e22eaf333e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A novel data augmentation technique",
+    "contributions": "A novel data augmentation technique"
+  }
+}

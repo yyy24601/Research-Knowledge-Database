@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2006.06051",
+  "doi": null,
+  "title": "Learning to Incentivize Other Learning Agents",
+  "year": 2020,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "9af576f5e9c9dada3b53e5d7",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2006.06051v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2006.06051v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2006.06051",
+  "source_sha256": "997fb6f1d78ce7e4477f5c67e0153918c69408c99d6a8cb6e9e6f6be0edcfe7c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new incentive function for RL agents in a multi-agent environment.",
+    "research_problem": "Reinforcement Learning (RL) agents",
+    "motivation": "to ensure the common good in a multi-agent future"
+  }
+}

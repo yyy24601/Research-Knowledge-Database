@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2010.00352",
+  "doi": null,
+  "title": "Meta-Consolidation for Continual Learning",
+  "year": 2020,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "regularization"
+  ],
+  "paper_id": "5de574ca7775eca35efc0182",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2010.00352v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2010.00352v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2010.00352",
+  "source_sha256": "81476eb6e5fe98eaeb750c017cf4613caaf815da909a209a311a9723b76acdd7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "MERLIN: Meta-Consolidation for Continual Learning",
+    "novelty": "MERLIN: Meta-Consolidation for Continual Learning",
+    "conclusion": "MERLIN: Meta-Consolidation for Continual Learning",
+    "key_findings": "MERLIN: Meta-Consolidation for Continual Learning"
+  }
+}

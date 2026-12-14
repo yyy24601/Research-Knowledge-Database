@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2003.04390",
+  "doi": null,
+  "title": "Meta-Baseline: Exploring Simple Meta-Learning for Few-Shot Learning",
+  "year": 2021,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "f01c293e14380966afb3e77b",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2003.04390v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2003.04390v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2003.04390",
+  "source_sha256": "7bd0c039d86a234095fab0eb0aa1cc51efd0c3f4d483a1235cc69e3e20e20c47",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a simple meta-learning method for few-shot learning.",
+    "research_question": "meta-learning over a whole-classification pre-trained model",
+    "motivation": "to improve few-shot learning",
+    "key_insight": "Meta-learning over a whole-classification pre-trained model",
+    "methodology": "Meta-learning over a whole-classification pre-trained model"
+  }
+}

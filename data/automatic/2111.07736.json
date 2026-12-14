@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2111.07736",
+  "doi": null,
+  "title": "Continual Learning via Local Module Composition",
+  "year": 2021,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "modular"
+  ],
+  "paper_id": "d5d53572103e47af5ec0a434",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2111.07736v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2111.07736v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2111.07736",
+  "source_sha256": "d2c7345012c3d98aae67c2185124c6bbd1c714cef83a15601c70641188939168",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Local module composition is a novel approach to modular CL.",
+    "conclusion": "Local module composition is a compelling solution to continual learning",
+    "key_findings": "Local module composition is a compelling solution to continual learning"
+  }
+}

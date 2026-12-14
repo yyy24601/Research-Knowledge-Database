@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2106.06273",
+  "doi": null,
+  "title": "TrafficStream: A Streaming Traffic Flow Forecasting Framework Based on Graph Neural Networks and Continual Learning",
+  "year": 2021,
+  "venue": "IJCAI",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "d8bab931bcb6ed62bb9713a0",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2106.06273v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2106.06273v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2106.06273",
+  "source_sha256": "651b91bfa6bd3298f79f858b1c69944adf520e5bc8b92c4e23f5b449afffb444",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Streaming Traffic Flow Forecasting Framework",
+    "research_question": "Streaming Traffic Flow Forecasting Framework, TrafficStream",
+    "motivation": "to improve the efficiency of transportation systems",
+    "novelty": "Streaming Traffic Flow Forecasting Framework, TrafficStream",
+    "research_gap": "Streaming Traffic Flow Forecasting Framework",
+    "key_insight": "Streaming Traffic Flow Forecasting Framework",
+    "contributions": "Streaming Traffic Flow Forecasting Framework",
+    "methodology": "Streaming Traffic Flow Forecasting Framework, TrafficStream",
+    "key_findings": "Streaming Traffic Flow Forecasting Framework, TrafficStream"
+  }
+}

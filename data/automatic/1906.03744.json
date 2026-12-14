@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "1906.03744",
+  "doi": null,
+  "title": "Generative Continual Concept Learning",
+  "year": 2020,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "97da3a0ea8f407dac3ae25b1",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/1906.03744v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1906.03744v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1906.03744",
+  "source_sha256": "471c25b0dcf65be85c9ebadb25c841d92033122a58b4863dad37611aaa593e52",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Learning concepts efficiently in a continual learning setting",
+    "motivation": "to learn concepts efficiently",
+    "contributions": "Learning concepts efficiently in a continual learning setting"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2009.05668",
+  "doi": null,
+  "title": "KSM: Fast Multiple Task Adaption via Kernel-wise Soft Mask Learning",
+  "year": 2021,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "f2b19b2f3022abacf03aebf3",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2009.05668v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2009.05668v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2009.05668",
+  "source_sha256": "3ae24f8c886a1cc1e71dd40e312a2a09ceff6bc2a15ac3176e326b11d1268dec",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A new training method called textitkernel-wise Soft Mask",
+    "conclusion": "We propose a new training method called textitkernel-wise Soft Mask (KSM)",
+    "key_insight": "textitkernel-wise Soft Mask",
+    "contributions": "A new training method called textitkernel-wise Soft Mask",
+    "key_findings": "A new training method called textitkernel-wise Soft Mask"
+  }
+}

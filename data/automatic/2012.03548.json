@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2012.03548",
+  "doi": null,
+  "title": "Reset-Free Lifelong Learning with Skill-Space Planning",
+  "year": 2020,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "85fb5343f9eaa332d99602f8",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2012.03548v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2012.03548v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2012.03548",
+  "source_sha256": "4e12026d6f4f7352ec9f3418b7c5ee9254c33e9b7781ffeff0fe724bff435a5c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A non-episodic lifelong reinforcement learning approach"
+  }
+}

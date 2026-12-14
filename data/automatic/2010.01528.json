@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2010.01528",
+  "doi": null,
+  "title": "Remembering for the Right Reasons: Explanations Reduce Catastrophic Forgetting",
+  "year": 2020,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "403efbc635f87d11d18c670f",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2010.01528v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2010.01528v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2010.01528",
+  "source_sha256": "4bc9ef04465d122e03e3f9ee279d934a466d2e2e45ddc4994b8d5711f5c1fe58",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel training paradigm that further reduces forgetting and improves model explanations.",
+    "research_problem": "Reminding for the Right Reasons",
+    "motivation": "To improve model explanations",
+    "novelty": "Reminding for the Right Reasons",
+    "conclusion": "Reminding for the Right Reasons",
+    "key_insight": "Reminding for the Right Reasons",
+    "contributions": "Reminding for the Right Reasons",
+    "methodology": "Reminding for the Right Reasons",
+    "key_findings": "Reminding for the Right Reasons"
+  }
+}

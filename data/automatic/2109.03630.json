@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2109.03630",
+  "doi": null,
+  "title": "Discrete and Soft Prompting for Multilingual Models",
+  "year": 2021,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "d164624f503cb4447ac8232a",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2109.03630v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2109.03630v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2109.03630",
+  "source_sha256": "72b0fa9ec607796635e2bdf6f1d3f5cf779c660b2d4ee6a58039f6288e51874e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "key_insight": "Discrete and soft prompting perform better than finetuning in multilingual cases",
+    "methodology": "Discrete and soft prompting"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "1912.10739",
+  "doi": null,
+  "title": "Improving Optical Flow on a Pyramid Level",
+  "year": 2020,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "3046b0058653d8546f8d39a8",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/1912.10739v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1912.10739v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1912.10739",
+  "source_sha256": "61e50c625aff132a4dace7845f68f7bc8cb603b094ed5ef83fd3094d1f000593",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A coarse-to-fine spatial feature pyramid concept",
+    "research_question": "A coarse-to-fine spatial feature pyramid concept",
+    "motivation": "to improve the computational tractability and efficiency of optical flow estimation",
+    "novelty": "A review of the coarse-to-fine spatial feature pyramid concept",
+    "key_insight": "A coarse-to-fine spatial feature pyramid concept",
+    "contributions": "A review of the coarse-to-fine spatial feature pyramid concept",
+    "methodology": "A coarse-to-fine spatial feature pyramid concept",
+    "key_findings": "A new state-of-the-art optical flow estimation network"
+  }
+}

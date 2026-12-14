@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "1912.08866",
+  "doi": null,
+  "title": "Continuous Meta-Learning without Tasks",
+  "year": 2020,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "52ce3fa1bce5764e01f9e014",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/1912.08866v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1912.08866v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1912.08866",
+  "source_sha256": "05759cd9def8f9c3502f49ae3cc62cb6a8bd14497a5fdd3a10534df2b794fd4b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "meta-learning via online changepoint analysis",
+    "research_question": "meta-learning via online changepoint analysis",
+    "novelty": "A meta-learning algorithm with a differentiable Bayesian changepoint detection scheme",
+    "conclusion": "We present meta-learning via online changepoint analysis (MOCA)",
+    "research_gap": "A meta-learning algorithm with a differentiable Bayesian changepoint detection scheme",
+    "key_insight": "A meta-learning algorithm with a differentiable Bayesian changepoint detection scheme",
+    "contributions": "meta-learning via online changepoint analysis",
+    "methodology": "meta-learning via online changepoint analysis",
+    "key_findings": "A meta-learning algorithm with a differentiable Bayesian changepoint detection scheme"
+  }
+}

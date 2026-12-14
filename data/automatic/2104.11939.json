@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2104.11939",
+  "doi": null,
+  "title": "Piggyback GAN: Efficient Lifelong Learning for Image Conditioned Generation",
+  "year": 2020,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "71da9b96db4b263fe6962473",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2104.11939v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2104.11939v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2104.11939",
+  "source_sha256": "4edd17f9711c129340e62c8991c5246f0c0d1527d085e33081f4f38795899f56",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Accurately and efficiently train a parameter efficient framework for catastrophic forgetting"
+  }
+}

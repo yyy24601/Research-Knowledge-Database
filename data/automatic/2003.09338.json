@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2003.09338",
+  "doi": null,
+  "title": "Selecting Relevant Features from a Multi-domain Representation for Few-shot Classification",
+  "year": 2020,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "multi-task-learning"
+  ],
+  "paper_id": "7c36a4d7315bed8d344731e1",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2003.09338v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2003.09338v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2003.09338",
+  "source_sha256": "587585e6733c5ccce39e70a9326a9909714ab4bd110fcfde3fd9a638aa0889c1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A new strategy based on feature selection",
+    "research_question": "A new strategy based on feature selection",
+    "motivation": "A simple non-parametric classifier built on top of semantically different feature extractors",
+    "novelty": "A new strategy based on feature selection",
+    "research_gap": "A new strategy based on feature selection",
+    "key_insight": "A new strategy based on feature selection",
+    "contributions": "A new strategy based on feature selection",
+    "methodology": "A simple non-parametric classifier built on top of semantically different feature extractors"
+  }
+}

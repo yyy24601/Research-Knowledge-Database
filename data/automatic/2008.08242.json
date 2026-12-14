@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2008.08242",
+  "doi": null,
+  "title": "LIRA: Lifelong Image Restoration from Unknown Blended Distortions",
+  "year": 2020,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "6b5953da6df01b4100b3a471",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2008.08242v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2008.08242v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2008.08242",
+  "source_sha256": "e5dd1139452d93d7b7ae5bf2eda523805635086bcc74e6bd68faa3280a9dce1c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel lifelong image restoration problem for blended distortions.",
+    "research_question": "We propose a neural growing strategy for blended distortion removal tasks.",
+    "motivation": "To alleviate this problem",
+    "conclusion": "We propose a neural growing strategy that can incorporate a new expert branch and continuously accumulate new knowledge without interfering with learned knowledge.",
+    "research_gap": "A novel lifelong image restoration problem for blended distortions",
+    "key_insight": "A neural growing strategy",
+    "contributions": "A novel lifelong image restoration problem for blended distortions",
+    "methodology": "A neural growing strategy"
+  }
+}

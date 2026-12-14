@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2103.02051",
+  "doi": null,
+  "title": "Cross-Gradient Aggregation for Decentralized Learning from Non-IID data",
+  "year": 2021,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "fc76e192ee1058b6837c1f85",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2103.02051v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2103.02051v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2103.02051",
+  "source_sha256": "1b03df5ec850df8ce7573d726906fdc1007d7a185c004d7dcbd095c840c12db0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to achieve competitive performance",
+    "conclusion": "We propose Cross-Gradient Aggregation (CGA)"
+  }
+}

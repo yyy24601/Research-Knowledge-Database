@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2006.06958",
+  "doi": null,
+  "title": "Understanding the Role of Training Regimes in Continual Learning",
+  "year": 2020,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "a19d96b1ad34a66f6ecc035a",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2006.06958v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2006.06958v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2006.06958",
+  "source_sha256": "168ecd854ae60ddd1f459a9187097b2de392212ae30fa02a4c55da00ccc26717",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "key_insight": "a geometrical property of the local minima found for each task",
+    "methodology": "dropout, learning rate decay, and batch size"
+  }
+}

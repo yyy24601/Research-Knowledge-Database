@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2006.10909",
+  "doi": null,
+  "title": "Neural Topic Modeling with Continual Lifelong Learning",
+  "year": 2020,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "700e5d88572e8ba84c10f2c0",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2006.10909v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2006.10909v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2006.10909",
+  "source_sha256": "df8332ab995f0cdf5500457234e74271ba517c170f6068dae621e0f6852cbd72",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A lifelong learning framework for neural topic modeling",
+    "research_question": "A lifelong learning framework for neural topic modeling",
+    "motivation": "to improve future learning",
+    "novelty": "A lifelong learning framework for neural topic modeling",
+    "key_insight": "A lifelong learning framework for neural topic modeling",
+    "contributions": "A lifelong learning framework for neural topic modeling",
+    "methodology": "Lifelong neural topic modeling",
+    "key_findings": "A lifelong neural topic modeling framework for neural topic modeling"
+  }
+}

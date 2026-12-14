@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2104.08835",
+  "doi": null,
+  "title": "CrossFit: A Few-shot Learning Challenge for Cross-task Generalization in NLP",
+  "year": 2021,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "transferability-estimation"
+  ],
+  "paper_id": "f106318de7c0351cf31d71aa",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2104.08835v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2104.08835v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2104.08835",
+  "source_sha256": "8631aec4f2af8140bc7750df764c7e55104e807fba85dfb08873a9f3273ace7c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to build better few-shot learners across diverse NLP tasks"
+  }
+}

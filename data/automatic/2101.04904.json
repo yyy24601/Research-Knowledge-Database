@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2101.04904",
+  "doi": null,
+  "title": "EEC: Learning to Encode and Regenerate Images for Continual Learning",
+  "year": 2020,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "5b72d0760fc07e221a50f62c",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2101.04904v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2101.04904v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2101.04904",
+  "source_sha256": "b1f348909b1138f1566fec5e9465ca3a4232246f2e45fc81d94c6fd3686c7396",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To cope with memory limitations"
+  }
+}

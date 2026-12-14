@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2112.02706",
+  "doi": null,
+  "title": "Achieving Forgetting Prevention and Knowledge Transfer in Continual Learning",
+  "year": 2021,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "transfer"
+  ],
+  "paper_id": "ee60743a0ae6c6b658c23906",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2112.02706v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2112.02706v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2112.02706",
+  "source_sha256": "63054af8dfd45df01600a09b66dad9850569b31d021d8ee8245a790d9e8e5b01",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "CTR is a novel model for continuous learning.",
+    "conclusion": "CTR is a novel model to solve the problem of catastrophic forgetting",
+    "key_findings": "CTR can improve CL performance"
+  }
+}

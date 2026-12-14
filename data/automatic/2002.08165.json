@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2002.08165",
+  "doi": null,
+  "title": "Using Hindsight to Anchor Past Knowledge in Continual Learning",
+  "year": 2021,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "d225048aad277de314a24b83",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2002.08165v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2002.08165v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2002.08165",
+  "source_sha256": "57c11c721376c41ef90ad70ed3b80ddfd9de7267974330534326443e88dbb75f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We combine experience replay with an anchoring objective to improve the standard experience replay.",
+    "research_problem": "A new objective that we call anchoring",
+    "motivation": "to improve the standard experience replay",
+    "methodology": "A new objective that we call anchoring"
+  }
+}

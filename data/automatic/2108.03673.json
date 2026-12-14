@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2108.03673",
+  "doi": null,
+  "title": "RECALL: Replay-based Continual Learning in Semantic Segmentation",
+  "year": 2021,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "ec286a389c6b3ee1ff1283cd",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2108.03673v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2108.03673v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2108.03673",
+  "source_sha256": "877fbd0e58c96d5a46ef5d829b65b279317eee9a12d07a5b5d95e853ed3c5915",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel method for re-learning old classes and re-learning old classes.",
+    "motivation": "to learn new classes",
+    "conclusion": "We propose two sources for replay data."
+  }
+}
