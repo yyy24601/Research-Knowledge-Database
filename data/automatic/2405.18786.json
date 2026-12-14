@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2405.18786",
+  "doi": null,
+  "title": "MOKD: Cross-domain Finetuning for Few-shot Classification via Maximizing Optimized Kernel Dependence",
+  "year": 2024,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "10b37c5a7a1f89e436058239",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2405.18786v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.18786v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.18786",
+  "source_sha256": "79c6a8a148f054b293616b5e2318829c80c6ee3a5e46b48a3e360140545c0bd2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to learn class-specific representations",
+    "key_insight": "A bi-level optimization framework",
+    "methodology": "A bi-level optimization framework"
+  }
+}

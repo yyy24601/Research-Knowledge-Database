@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2503.14254",
+  "doi": null,
+  "title": "CTSAC: Curriculum-Based Transformer Soft Actor-Critic for Goal-Oriented Robot Exploration",
+  "year": 2025,
+  "venue": "ICRA",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "RRL",
+    "meta-learning",
+    "parameter-efficient"
+  ],
+  "paper_id": "f85b577ecc485137df02ab4d",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2503.14254v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.14254v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.14254",
+  "source_sha256": "dcdc53d90cb9926d52a170d75e4c62cb7c262de6415cba6b21429bff7e0e0b03",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A Curriculum Learning-based Transformer Reinforcement Learning Algorithm (CTSAC)",
+    "research_question": "A Curriculum Learning-based Transformer Reinforcement Learning Algorithm (CTSAC)",
+    "motivation": "to improve both exploration efficiency and transfer performance",
+    "novelty": "A Curriculum Learning-based Transformer Reinforcement Learning Algorithm (CTSAC)",
+    "research_gap": "A Curriculum Learning-based Transformer Reinforcement Learning Algorithm",
+    "key_insight": "Curriculum Learning-based Transformer Reinforcement Learning Algorithm",
+    "contributions": "Improves exploration efficiency and transfer performance",
+    "methodology": "Curriculum Learning-based Transformer Reinforcement Learning Algorithm",
+    "key_findings": "A Curriculum Learning-based Transformer Reinforcement Learning Algorithm (CTSAC)"
+  }
+}

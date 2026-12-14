@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2406.14596",
+  "doi": null,
+  "title": "VLM Agents Generate Their Own Memories: Distilling Experience into Embodied Programs of Thought",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "04d944b5d50be154aea47ba1",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2406.14596v7",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.14596v7",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.14596",
+  "source_sha256": "55f2d81f347eedc04d4ea23871e4b6abf2ba6ef379a0d74eb9d742cb75423199",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose In-Context Abstraction Learning (ICAL) to improve learning performance of large-scale generative language and vision-language models.",
+    "research_problem": "In-Context Abstraction Learning",
+    "research_question": "We propose In-Context Abstraction Learning (ICAL)",
+    "motivation": "To improve learning performance",
+    "novelty": "We propose In-Context Abstraction Learning (ICAL)",
+    "conclusion": "We propose In-Context Abstraction Learning (ICAL)",
+    "key_insight": "In-Context Abstraction Learning",
+    "contributions": "In-Context Abstraction Learning",
+    "methodology": "In-Context Abstraction Learning",
+    "key_findings": "We propose In-Context Abstraction Learning (ICAL)"
+  }
+}

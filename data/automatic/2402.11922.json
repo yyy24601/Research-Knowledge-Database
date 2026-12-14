@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2402.11922",
+  "doi": null,
+  "title": "Spatio-Temporal Few-Shot Learning via Diffusive Neural Network Generation",
+  "year": 2024,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "12522a37325a971883acd4e6",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2402.11922v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.11922v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.11922",
+  "source_sha256": "4eee9a1d89af1f057ce264fcd70fb5f284cd5f031b5551a97bbaade1b50a5d62",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to bridge data scarcity",
+    "conclusion": "GPD is a novel generative pre-training framework"
+  }
+}

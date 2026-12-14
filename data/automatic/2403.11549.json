@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2403.11549",
+  "doi": null,
+  "title": "Boosting Continual Learning of Vision-Language Models via Mixture-of-Experts Adapters",
+  "year": 2024,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "foundation-model",
+    "modular",
+    "parameter-efficient"
+  ],
+  "paper_id": "25ea110099a2f9995318d4dd",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2403.11549v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.11549v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.11549",
+  "source_sha256": "5163814f1a76837f0a0680039536f8170bef5da46765ffac889a0534eeb9b34f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Parameter-efficient continual learning framework",
+    "research_question": "Parameter-efficient continual learning framework",
+    "motivation": "Parameter-efficient continual learning",
+    "research_gap": "Parameter-efficient continual learning framework",
+    "key_insight": "Parameter-efficient continual learning framework",
+    "contributions": "Parameter-efficient continual learning"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2406.19225",
+  "doi": null,
+  "title": "ProtoGMM: Multi-prototype Gaussian-Mixture-based Domain Adaptation Model for Semantic Segmentation",
+  "year": 2024,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "1e9680384de81a77ff27ed8d",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2406.19225v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.19225v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.19225",
+  "source_sha256": "d982e9d99a9776f1ecd319c63073ac7c65f5c4c37d14dfd2f4776f3109c0c68c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a multi-prototype Gaussian-Mixture-based (ProtoGMM) model to achieve a multi-prototype contrastive learning approach for domain adaptive semantic segmentation.",
+    "research_problem": "Domain adaptive semantic segmentation",
+    "motivation": "to achieve improved intra-class semantic similarity",
+    "novelty": "Multi-prototype Gaussian-Mixture-based (ProtoGMM) model",
+    "research_gap": "We propose the multi-prototype Gaussian-Mixture-based (ProtoGMM) model",
+    "key_insight": "Multi-prototype Gaussian-Mixture-based (ProtoGMM) model",
+    "contributions": "Multi-prototype contrastive learning",
+    "methodology": "Multi-prototype Gaussian-Mixture-based (ProtoGMM) model",
+    "key_findings": "We propose the multi-prototype Gaussian-Mixture-based (ProtoGMM) model"
+  }
+}

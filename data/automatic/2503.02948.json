@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2503.02948",
+  "doi": null,
+  "title": "ExpertGenQA: Open-ended QA generation in Specialized Domains",
+  "year": 2025,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "f1bf59c042fc0fd9efb99d88",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2503.02948v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.02948v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.02948",
+  "source_sha256": "1bff9c7f81e36967a0a7d0c940b85be2d2489eddb74233a028c3234c6f02049e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "ExpertGenQA: A few-shot learning and structured topic and style categorization protocol for generating comprehensive domain-specific QA pairs."
+  }
+}

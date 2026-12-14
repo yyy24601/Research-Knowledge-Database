@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2403.02649",
+  "doi": null,
+  "title": "Few-shot Learner Parameterization by Diffusion Time-steps",
+  "year": 2024,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "00f769b1045a2de1b5306aab",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2403.02649v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.02649v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.02649",
+  "source_sha256": "d6e4460788bae4bbcc9e2354c89d6f946b19872465f8ce321045ca872382b4c7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve few-shot learning",
+    "key_insight": "Time-step Few-shot (TiF) learner",
+    "contributions": "Time-step Few-shot learner",
+    "methodology": "Time-step Few-shot learner",
+    "key_findings": "Time-step Few-shot learner"
+  }
+}

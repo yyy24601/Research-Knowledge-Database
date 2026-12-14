@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2402.12048",
+  "doi": null,
+  "title": "Model Tailor: Mitigating Catastrophic Forgetting in Multi-modal Large Language Models",
+  "year": 2024,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "foundation-model",
+    "model-merging"
+  ],
+  "paper_id": "1410940c2536b5aef34359eb",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2402.12048v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.12048v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.12048",
+  "source_sha256": "30c63d8479b776f9e1e28c7d4f7c2c7019f18560c3e2abf771478dd81e5392a1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A comprehensive analysis of catastrophic forgetting in multi-modal large language models.",
+    "research_problem": "Catastrophic forgetting in multi-modal large language models",
+    "research_question": "A comprehensive analysis of catastrophic forgetting in multi-modal large language models",
+    "motivation": "A comprehensive analysis of catastrophic forgetting in multi-modal large language models",
+    "novelty": "A comprehensive analysis of catastrophic forgetting in multi-modal large language models",
+    "conclusion": "A comprehensive analysis of catastrophic forgetting in multi-modal large language models",
+    "research_gap": "A comprehensive analysis of catastrophic forgetting in multi-modal large language models",
+    "key_insight": "A comprehensive analysis of catastrophic forgetting in multi-modal large language models",
+    "contributions": "A comprehensive analysis of catastrophic forgetting in multi-modal large language models",
+    "key_findings": "A comprehensive analysis of catastrophic forgetting in multi-modal large language models"
+  }
+}

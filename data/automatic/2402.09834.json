@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2402.09834",
+  "doi": "10.1145/3637528.3671913",
+  "title": "All in One and One for All: A Simple yet Effective Method towards Cross-domain Graph Pretraining",
+  "year": 2024,
+  "venue": "KDD",
+  "ccf": null,
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "155a57a299d4fc795b4c6283",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2402.09834v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.09834v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.09834",
+  "source_sha256": "3505842d282c05963b2eb46be59dd7a7704e4bdeb2e99beb6cba389ba49cdd2d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel approach to pretraining graphs for few-shot learning.",
+    "research_problem": "Graph COordinators for PrEtraining",
+    "research_question": "Graph COordinators for PrEtraining",
+    "motivation": "to enhance few-shot learning",
+    "novelty": "Graph COordinators for PrEtraining",
+    "key_insight": "Graph COordinators for PrEtraining",
+    "contributions": "Graph COordinators for PrEtraining",
+    "methodology": "Graph COordinators for PrEtraining",
+    "key_findings": "Graph COordinators for PrEtraining"
+  }
+}

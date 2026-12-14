@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2402.14646",
+  "doi": null,
+  "title": "CoLoRA: Continuous low-rank adaptation for reduced implicit neural modeling of parameterized partial differential equations",
+  "year": 2024,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "29153f4240f0d33bdb1ff438",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2402.14646v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.14646v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.14646",
+  "source_sha256": "c0e3ba33655b84e6bca10a0fa20527ec9d19951903757f64ec8c3e102aec5d51",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A neural network adaptation to a given partial differential equation",
+    "research_problem": "Continuous Low Rank Adaptation",
+    "motivation": "Predict evolution of solution fields",
+    "conclusion": "Continuous Low Rank Adaptation (CoLoRA)",
+    "key_insight": "Continuous Low Rank Adaptation",
+    "contributions": "Continuous Low Rank Adaptation",
+    "methodology": "Continuous Low Rank Adaptation"
+  }
+}

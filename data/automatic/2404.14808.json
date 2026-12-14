@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2404.14808",
+  "doi": null,
+  "title": "Visual-Augmented Dynamic Semantic Prototype for Generative Zero-Shot Learning",
+  "year": 2024,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "0f14e6d68dab6e9c404efd26",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2404.14808v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.14808v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.14808",
+  "source_sha256": "88c9a17f1566f95c4341091cc58140966d3b3c9d46c5e1274705770e565e7250",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Visual-Augmented Dynamic Semantic Prototype",
+    "research_gap": "Visual-Augmented Dynamic Semantic prototype method",
+    "contributions": "Visual-Augmented Dynamic Semantic Prototype"
+  }
+}

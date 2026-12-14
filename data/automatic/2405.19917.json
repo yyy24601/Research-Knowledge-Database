@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2405.19917",
+  "doi": null,
+  "title": "Multimodal Cross-Domain Few-Shot Learning for Egocentric Action Recognition",
+  "year": 2024,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "0317d84e6c677665a375d6a0",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2405.19917v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.19917v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.19917",
+  "source_sha256": "9084a421fab3bc8689f8de12ca19f5891ea7796d64bef728f5143236ee951aa4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve adaptability to the target domain and improve inference cost"
+  }
+}

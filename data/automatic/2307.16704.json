@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2307.16704",
+  "doi": null,
+  "title": "Lookbehind-SAM: k steps back, 1 step forward",
+  "year": 2024,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "1261b21e5a3a3de493cb58df",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2307.16704v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2307.16704v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2307.16704",
+  "source_sha256": "f3a140b20b3281b9e80d3f2a7993308810506c44725e00d4f978a4f3fff4fb43",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Aiming to maximize loss-sharpness trade-offs"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2508.08612",
+  "doi": null,
+  "title": "Hierarchical Visual Prompt Learning for Continual Video Instance Segmentation",
+  "year": 2025,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "fac7ae222e3446fb8adb26b3",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2508.08612v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.08612v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.08612",
+  "source_sha256": "fc85f88ed71cf932b74cb3ffd81458323cb2e842df5d186ec99a5cc53bb4f305",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Hierarchical Visual Prompt Learning",
+    "research_question": "A novel Hierarchical Visual Prompt Learning model that overcomes catastrophic forgetting of previous categories",
+    "motivation": "To overcome catastrophic forgetting of previous categories",
+    "novelty": "Hierarchical Visual Prompt Learning",
+    "research_gap": "Hierarchical Visual Prompt Learning",
+    "key_insight": "Hierarchical Visual Prompt Learning",
+    "contributions": "Hierarchical Visual Prompt Learning",
+    "methodology": "Hierarchical Visual Prompt Learning",
+    "key_findings": "Hierarchical Visual Prompt Learning"
+  }
+}

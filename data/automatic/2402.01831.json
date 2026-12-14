@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2402.01831",
+  "doi": null,
+  "title": "Audio Flamingo: A Novel Audio Language Model with Few-Shot Learning and Dialogue Abilities",
+  "year": 2024,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "2553c42181622742d0bb3877",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2402.01831v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.01831v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.01831",
+  "source_sha256": "12de9784b2162cc1551c94990c7063619069b73993f07951851a1e4f7044536a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose Audio Flamingo, a novel audio language model with strong audio understanding abilities, a strong multi-turn dialogue ability, and a strong multi-turn language ability.",
+    "research_problem": "Augmenting large language models",
+    "research_question": "A novel audio language model with strong audio understanding abilities",
+    "motivation": "to enhance large language models",
+    "conclusion": "A novel audio language model with strong audio understanding abilities",
+    "key_insight": "A novel audio language model with strong audio understanding abilities",
+    "contributions": "A novel audio language model with strong audio understanding abilities",
+    "methodology": "A novel audio language model with strong audio understanding abilities",
+    "key_findings": "A novel audio language model with strong audio understanding abilities"
+  }
+}

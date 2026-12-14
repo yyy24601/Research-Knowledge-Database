@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2404.17642",
+  "doi": null,
+  "title": "Empowering Large Language Models for Textual Data Augmentation",
+  "year": 2024,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "2d71d06c00871c7e5016c7bd",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2404.17642v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.17642v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.17642",
+  "source_sha256": "9798cfaf7c830373fd56c65253ed8dea58e11a2ddd6feed8eeed95ca81245bc2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new approach to generate large-scale augmentation instructions and select the most suitable task-informed instructions, thereby enabling LLMs to generate high-quality augmented data for different downstream tasks.",
+    "research_problem": "A new approach to augmenting textual data",
+    "research_question": "A new solution to the problem of augmentation of textual data",
+    "motivation": "to generate high-quality augmented data",
+    "contributions": "A new approach to augmenting textual data"
+  }
+}

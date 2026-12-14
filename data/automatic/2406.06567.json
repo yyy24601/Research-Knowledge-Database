@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2406.06567",
+  "doi": null,
+  "title": "DHA: Learning Decoupled-Head Attention from Transformer Checkpoints via Adaptive Heads Fusion",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "0b38326115cc185e88129148",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2406.06567v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.06567v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.06567",
+  "source_sha256": "bb235b52560529a8663f87f26429515cbccaec9be6c0c504e7dbef43778c5125",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "We design a Decoupled-Head Attention mechanism",
+    "motivation": "To optimize attention mechanisms",
+    "research_gap": "We propose a Decoupled-Head Attention mechanism",
+    "key_findings": "We construct a Decoupled-Head Attention mechanism"
+  }
+}

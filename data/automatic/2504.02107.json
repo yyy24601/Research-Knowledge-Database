@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2504.02107",
+  "doi": null,
+  "title": "TiC-LM: A Web-Scale Benchmark for Time-Continual LLM Pretraining",
+  "year": 2025,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "f74bad0706ca97da7482b7d5",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2504.02107v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.02107v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.02107",
+  "source_sha256": "351ae4d9155cfccfecc3810ba9a33c5f676874801c3b39754ff736e3d86e01cf",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the quality of continuous language learning",
+    "novelty": "A web-scale dataset for time-continual pretraining of large language models",
+    "conclusion": "We propose a web-scale dataset for time-continual pretraining of large language models derived from 114 dumps of Common Crawl (CC)",
+    "research_gap": "A web-scale dataset for time-continual pretraining of large language models",
+    "key_insight": "A web-scale dataset for time-continual pretraining of large language models",
+    "contributions": "A web-scale dataset for time-continual pretraining of large language models",
+    "methodology": "A web-scale dataset for time-continual pretraining of large language models",
+    "key_findings": "We propose a web-scale dataset for time-continual pretraining of large language models derived from 114 dumps of Common Crawl (CC)"
+  }
+}

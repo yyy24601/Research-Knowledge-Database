@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2506.04595",
+  "doi": null,
+  "title": "Hierarchical-Task-Aware Multi-modal Mixture of Incremental LoRA Experts for Embodied Continual Learning",
+  "year": 2025,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "modular",
+    "parameter-efficient"
+  ],
+  "paper_id": "f3d2aff2ee4de1d92543eb3c",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2506.04595v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.04595v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.04595",
+  "source_sha256": "a475e75f406226bd75a7588a8baf7771a815d3fb301f70c7be28efdb4cd186ce",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A method for preserving prior knowledge while continuously learning new tasks.",
+    "motivation": "To address the need for embodied learning",
+    "key_insight": "Hierarchical Embodied Continual Learning Setups",
+    "contributions": "A method for preserving prior knowledge while continuously learning new tasks",
+    "methodology": "Task-aware Mixture of Incremental LoRA Experts",
+    "key_findings": "A Task-aware Mixture of Incremental LoRA Experts (Task-aware MoILE) method"
+  }
+}

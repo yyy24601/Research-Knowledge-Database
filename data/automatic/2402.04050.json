@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2402.04050",
+  "doi": null,
+  "title": "Connecting the Dots: Collaborative Fine-tuning for Black-Box Vision-Language Models",
+  "year": 2024,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "1c41d85249c16737ae78ccc3",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2402.04050v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.04050v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.04050",
+  "source_sha256": "8cec1eff5235d0bd495f98f244079da6e195dd68e82883b010682badf5a5aae8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel collaborative training algorithm for fine-tuning black-box vision-language models.",
+    "research_problem": "A novel collaborative training algorithm for fine-tuning black-box vision-language models",
+    "research_question": "A novel collaborative training algorithm for fine-tuning black-box vision-language models",
+    "motivation": "A novel collaborative training algorithm for fine-tuning black-box vision-language models",
+    "novelty": "A novel collaborative training algorithm for visual-language models",
+    "conclusion": "A novel collaborative training algorithm for fine-tuning black-box vision-language models",
+    "key_insight": "A novel collaborative training algorithm for fine-tuning black-box vision-language models",
+    "contributions": "A novel collaborative training algorithm for fine-tuning black-box vision-language models",
+    "methodology": "A textbfCollabotextbfrative textbfFine-textbfTuning (textbfCraFT",
+    "key_findings": "A novel collaborative training algorithm for visual-language models"
+  }
+}

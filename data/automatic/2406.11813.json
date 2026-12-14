@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2406.11813",
+  "doi": null,
+  "title": "How Do Large Language Models Acquire Factual Knowledge During Pretraining?",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "2b1554ac3938eb156a65cda0",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2406.11813v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.11813v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.11813",
+  "source_sha256": "0f740fd419c54a1894396ff2bbc1938d59dbe1ac192a9cd9d5ed5a3800ecfc27",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We report on the dynamics of factual knowledge acquisition in large language models during pretraining.",
+    "research_problem": "A study of how large language models acquire factual knowledge during pretraining",
+    "research_question": "The dynamics of factual knowledge acquisition during pretraining",
+    "motivation": "To provide plausible explanations for recent behavior of large language models",
+    "novelty": "A study of factual knowledge acquisition in large language models.",
+    "key_insight": "A study of how large language models acquire factual knowledge during pretraining.",
+    "contributions": "A study of the dynamics of factual knowledge acquisition in large language models",
+    "key_findings": "The dynamics of factual knowledge acquisition in large language models"
+  }
+}

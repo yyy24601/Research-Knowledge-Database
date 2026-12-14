@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2401.07128",
+  "doi": null,
+  "title": "EHRAgent: Code Empowers Large Language Models for Few-shot Complex Tabular Reasoning on Electronic Health Records",
+  "year": 2024,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "1847a2b2d60a15ac0a4d48ef",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2401.07128v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2401.07128v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2401.07128",
+  "source_sha256": "857cf312df478ca4e7deb050a3787aede07eeefc2aec438f7b6d8e35e96d0191",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "EHRAgent is an LLM agent empowered with a code interface",
+    "contributions": "EHRAgent is an LLM agent empowered with a code interface"
+  }
+}

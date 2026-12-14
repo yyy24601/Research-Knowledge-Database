@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2401.17623",
+  "doi": null,
+  "title": "Neighboring Perturbations of Knowledge Editing on Large Language Models",
+  "year": 2024,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "06bd3b50f699cb72606660ea",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2401.17623v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2401.17623v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2401.17623",
+  "source_sha256": "6b2809f292a4bbd18b2843be0f3d8c35e0faf9185002f2262574acf9de4da87e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Appending new knowledge to large language models perturbs neighboring knowledge",
+    "motivation": "to investigate the effect of appending new knowledge to large language models",
+    "novelty": "Appending new knowledge to LLMs perturbs neighboring knowledge",
+    "conclusion": "Appending new knowledge to LLMs perturbs neighboring knowledge",
+    "research_gap": "Appending new knowledge to large language models",
+    "key_insight": "Appending via Preservation and Prevention",
+    "contributions": "Appending new knowledge to large language models perturbs neighboring knowledge",
+    "methodology": "Appending via Preservation and Prevention",
+    "key_findings": "Appending new knowledge to LLMs perturbs neighboring knowledge"
+  }
+}

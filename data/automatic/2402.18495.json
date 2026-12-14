@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2402.18495",
+  "doi": null,
+  "title": "ROG$_{PL}$: Robust Open-Set Graph Learning via Region-Based Prototype Learning",
+  "year": 2024,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "20ccb23b085a2d8e156aaea4",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2402.18495v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.18495v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.18495",
+  "source_sha256": "d4e609526ef9cd7326bcee3c7d9d23b8210cc837bcea4d76945b62cf7a4f04b4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel open-set graph learning framework for complex noisy graph data.",
+    "research_problem": "Robust open-set learning on complex noisy graph data",
+    "research_question": "Robust open-set learning on complex noisy graph data",
+    "motivation": "Robust open-set learning",
+    "novelty": "Robust open-set learning",
+    "contributions": "Robust open-set learning",
+    "key_findings": "Robust open-set learning on complex noisy graph data"
+  }
+}

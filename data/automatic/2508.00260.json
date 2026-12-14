@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2508.00260",
+  "doi": null,
+  "title": "Instruction-Grounded Visual Projectors for Continual Learning of Generative Vision-Language Models",
+  "year": 2025,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "continual-learning",
+    "foundation-model",
+    "transferability-estimation"
+  ],
+  "paper_id": "fa5b310717ef618cc0fb9cf6",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2508.00260v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.00260v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.00260",
+  "source_sha256": "a781f394c861e0b969708a2c0ff8fa2a71fcc25d5733f24b3b97602ffb42ecc7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the translation of visual information"
+  }
+}

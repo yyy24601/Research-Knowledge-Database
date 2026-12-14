@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2410.20219",
+  "doi": null,
+  "title": "Pseudo-Label Enhanced Prototypical Contrastive Learning for Uniformed Intent Discovery",
+  "year": 2024,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "033c5aaa02b7a0794d7cfcb3",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2410.20219v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2410.20219v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2410.20219",
+  "source_sha256": "16f1c72e44d9e1516410eae7bc7bf15609bf1339eb969bc2492198de6c09aea2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a Pseudo-Label enhanced Prototypical Contrastive Learning model for uniformed intent discovery.",
+    "motivation": "to bridge the gap between representation and clustering",
+    "conclusion": "We propose a Pseudo-Label enhanced Prototypical Contrastive Learning model for uniformed intent discovery",
+    "key_insight": "Pseudo-Label enhanced Prototypical Contrastive Learning",
+    "contributions": "Pseudo-Label enhanced Prototypical Contrastive Learning",
+    "methodology": "Pseudo-Label enhanced Prototypical Contrastive Learning",
+    "key_findings": "Pseudo-Label enhanced Prototypical Contrastive Learning"
+  }
+}

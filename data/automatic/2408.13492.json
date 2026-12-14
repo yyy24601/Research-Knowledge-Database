@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2408.13492",
+  "doi": null,
+  "title": "Online Continuous Generalized Category Discovery",
+  "year": 2024,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "06e7fe91c35f5068a4c97687",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2408.13492v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2408.13492v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2408.13492",
+  "source_sha256": "650a4e68fddb136537723999db8871f22e021f98197fa988fabdc479db30fbbc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Online Continuous Generalized Category Discovery",
+    "motivation": "to improve the performance of AI"
+  }
+}

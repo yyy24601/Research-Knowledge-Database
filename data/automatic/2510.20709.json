@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2510.20709",
+  "doi": null,
+  "title": "Separating the what and how of compositional computation to enable reuse and continual learning",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "RRL",
+    "continual-learning",
+    "online-learning"
+  ],
+  "paper_id": "fe763b939a5050d8713c1aca",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2510.20709v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.20709v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.20709",
+  "source_sha256": "c2114574167864c9a61cb0e6ba7367201e0987fd40569b084a770997f2dbdcd1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel two-system approach to continuous learning and the compositional reuse of learned computations in recurrent neural networks.",
+    "conclusion": "We develop a novel two-system learning framework that can learn a large family of compositional cognitive tasks commonly studied in neuroscience.",
+    "key_insight": "A novel two-system approach to continuous learning and compositional reuse of learned computations in recurrent neural network models",
+    "methodology": "A novel two-system approach",
+    "key_findings": "We propose a novel two-system learning framework that can learn a large family of tasks in a single-trial framework, and infer the latent epoch structure as a time-varying computational context within"
+  }
+}

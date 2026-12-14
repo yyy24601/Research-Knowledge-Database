@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2402.10353",
+  "doi": null,
+  "title": "Prompt-Based Bias Calibration for Better Zero/Few-Shot Learning of Language Models",
+  "year": 2024,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "0990e9a5f265243c30277be3",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2402.10353v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.10353v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.10353",
+  "source_sha256": "43ce2e942e912fe98e6ae4bc21a5d97fc5244844993021e28132be54a746e859",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "methodology": "Null-input prompting method"
+  }
+}

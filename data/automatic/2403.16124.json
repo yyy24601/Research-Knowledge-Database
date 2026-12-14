@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2403.16124",
+  "doi": null,
+  "title": "Enhancing Visual Continual Learning with Language-Guided Supervision",
+  "year": 2024,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "1c1e0fb579fad05901b8da2a",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2403.16124v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.16124v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.16124",
+  "source_sha256": "ebf1405f600630b2d7bee51ed02de4c4a9f4e5c053236e1fc4126d098b1fe01e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "We propose a semantic knowledge from pretrained language models to replace the classifier head in continuual learning.",
+    "research_question": "We propose a semantic knowledge from pretrained language models to replace the classifier head in a continuous learning paradigm.",
+    "motivation": "To improve the quality of learning",
+    "conclusion": "We propose a semantic knowledge from pretrained language models to mitigate forgetting and improve the Top-1 accuracy",
+    "research_gap": "We propose a semantic knowledge from pretrained language models to replace the classifier head in a continual learning paradigm.",
+    "key_insight": "We propose a semantic knowledge from pretrained language models to replace the classifier head in a continuous learning paradigm.",
+    "methodology": "We use semantic knowledge from pretrained language models to generate semantic targets for each class."
+  }
+}

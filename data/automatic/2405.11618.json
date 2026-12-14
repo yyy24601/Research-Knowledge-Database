@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2405.11618",
+  "doi": null,
+  "title": "Transcriptomics-guided Slide Representation Learning in Computational Pathology",
+  "year": 2024,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "29c62e2c846e1c153f8c28ea",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2405.11618v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.11618v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.11618",
+  "source_sha256": "bf80b653be0c1f100d08cb64d7b2c3c3dd273e9498a1b05ffa64c935e5cb4096",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Slide and Expression Pre-Training",
+    "motivation": "to learn slide embeddings from giga-pixel whole-slide images",
+    "novelty": "Tangle is a multimodal pre-training strategy for learning slide embeddings from giga-pixel whole-slide images.",
+    "conclusion": "We use gene expression profiles to guide slide embeddings",
+    "contributions": "Using gene expression profiles to guide slide representation learning"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2507.07831",
+  "doi": null,
+  "title": "Rethinking Query-based Transformer for Continual Image Segmentation",
+  "year": 2025,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "f0c732a38df0c350caf0361f",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2507.07831v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.07831v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.07831",
+  "source_sha256": "754f8e7870e77a42457eb6decbc1a68654727247178be1b762fd06d119857a80",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "SimCIS is a simple yet powerful baseline for class-incremental/continual image segmentation.",
+    "motivation": "to train an image segmenter in stages"
+  }
+}

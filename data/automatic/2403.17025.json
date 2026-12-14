@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2403.17025",
+  "doi": null,
+  "title": "Boosting Few-Shot Learning via Attentive Feature Regularization",
+  "year": 2024,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "05d0ea617b26aac7dbf31cba",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2403.17025v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.17025v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.17025",
+  "source_sha256": "b8e4186d094f73a9bf9227cbbff5d150b6db146f52f037a0bccc88a2c30e001e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new method for detecting and resolving the problem of recurrent classification error in few-shot learning.",
+    "research_problem": "Attention-based feature regularization",
+    "key_insight": "Attention-based feature regularization"
+  }
+}

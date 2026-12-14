@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2405.17402",
+  "doi": null,
+  "title": "THREAD: Thinking Deeper with Recursive Spawning",
+  "year": 2025,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "fdf441e6acc66fd05c325da9",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2405.17402v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.17402v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.17402",
+  "source_sha256": "e51fad14de5d5d5459cfbf17992a5f7a2a85a1696bc3da05baf9c7142ee8b906",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose Thinking Recursively and Dynamically (ThReaD) for LLM task solving and question answering.",
+    "motivation": "To address the challenge of LLM task solving and question answering",
+    "key_insight": "Thinking Recursively and Dynamically"
+  }
+}

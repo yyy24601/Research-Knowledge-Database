@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2502.11740",
+  "doi": null,
+  "title": "Mitigating Visual Knowledge Forgetting in MLLM Instruction-tuning via Modality-decoupled Gradient Descent",
+  "year": 2025,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "f23bc0ce5fc7a0aa1142000a",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2502.11740v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.11740v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.11740",
+  "source_sha256": "336ce80faa722f49f7ff38af33f71c94cad7703ea614bbcf0413c7895d54eeee",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Modality-decoupled gradient descent (MDGD)",
+    "motivation": "to mitigate visual forgetting",
+    "novelty": "Modality-decoupled gradient descent (MDGD) maintains effective rank of visual representations while mitigating over-compression effects",
+    "research_gap": "Modality-decoupled gradient descent",
+    "key_insight": "Modality-decoupled gradient descent",
+    "contributions": "MDGD effectively mitigates visual forgetting from pre-trained tasks",
+    "methodology": "modality-decoupled gradient descent"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2405.01002",
+  "doi": null,
+  "title": "Spider: A Unified Framework for Context-dependent Concept Segmentation",
+  "year": 2024,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "0efab1c1881f4e4282f7d111",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2405.01002v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.01002v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.01002",
+  "source_sha256": "f74d2560aac2fd34efcaa368fa8abaa97dc0183b9626d2b7f27dce60e413047f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to train a single model",
+    "key_insight": "unified model with a single set of parameters, Spider"
+  }
+}

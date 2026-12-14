@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2403.19137",
+  "doi": null,
+  "title": "CLAP4CLIP: Continual Learning with Probabilistic Finetuning for Vision-Language Models",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "foundation-model"
+  ],
+  "paper_id": "21f378f8b987cfe0a045ccd7",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2403.19137v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.19137v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.19137",
+  "source_sha256": "13e237f8a25f72ab7e582355ff110aa0ceb2f66afe7ee0b61356c16d4b4106a3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Continual LeArning with Probabilistic finetuning",
+    "research_problem": "Continual learning with Probabilistic finetuning",
+    "research_question": "Continual LeArning with Probabilistic finetuning",
+    "motivation": "Continual learning with Probabilistic finetuning",
+    "novelty": "Continual LeArning with Probabilistic finetuning",
+    "conclusion": "Continual LeArning with Probabilistic finetuning",
+    "research_gap": "Continual LeArning with Probabilistic finetuning",
+    "key_insight": "Continual LeArning with Probabilistic finetuning",
+    "contributions": "Continual LeArning with Probabilistic finetuning",
+    "methodology": "Continual LeArning with Probabilistic finetuning",
+    "key_findings": "Continual LeArning with Probabilistic finetuning"
+  }
+}

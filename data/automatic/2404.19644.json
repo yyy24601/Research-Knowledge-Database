@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2404.19644",
+  "doi": null,
+  "title": "MetaCoCo: A New Few-Shot Classification Benchmark with Spurious Correlation",
+  "year": 2024,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "0ff3492e537a1f6494b7db19",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2404.19644v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.19644v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.19644",
+  "source_sha256": "3b3c0b8ed493160c0acc1b83a4db3c664e132563086d139b6e682e13b06d6bfe",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Meta Concept Context (MetaCoCo) is a benchmark with spurious-correlation shifts collected from real-world scenarios.",
+    "motivation": "to provide a benchmark for evaluation of spurious-correlation shifts in few-shot classification",
+    "conclusion": "Meta Concept Context (MetaCoCo) is a benchmark with spurious-correlation shifts collected from real-world scenarios."
+  }
+}
