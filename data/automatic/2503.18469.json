@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2503.18469",
+  "doi": null,
+  "title": "CFReID: Continual Few-shot Person Re-Identification",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "0f4d108dc8c2f7ffbde595d4",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2503.18469v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.18469v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.18469",
+  "source_sha256": "90a2313214679d3ba897f8d1ed85e0c7da6389afcbdab7ebb42160c2a8a5bb62",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Continual Few-shot ReID",
+    "research_question": "We propose a new paradigm called Continual Few-shot ReID (CFReID)",
+    "conclusion": "We propose a new paradigm called Continual Few-shot ReID (CFReID)",
+    "research_gap": "We propose a new paradigm called Continual Few-shot ReID (CFReID)",
+    "methodology": "A Stable Distribution Alignment framework",
+    "key_findings": "We propose a new paradigm called Continual Few-shot ReID (CFReID)"
+  }
+}

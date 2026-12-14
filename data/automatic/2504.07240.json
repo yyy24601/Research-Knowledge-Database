@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2504.07240",
+  "doi": null,
+  "title": "Prototype-Based Continual Learning with Label-free Replay Buffer and Cluster Preservation Loss",
+  "year": 2025,
+  "venue": "CVPR Workshop",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "prototype",
+    "prototype-learning",
+    "replay"
+  ],
+  "paper_id": "375264ea281ae18ed28b690f",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2504.07240v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.07240v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.07240",
+  "source_sha256": "ca3e2ed5107aeb1429cd53c1ddf7d0ee40b00133b35dfe6251c7ffa15e88a696",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A method for automatic selection of prototypes without labels for class-incremental and domain-incremental learning.",
+    "research_problem": "A method for automatic selection of prototypes without labels",
+    "research_question": "A method for automatic selection of prototypes without labels",
+    "motivation": "to improve continuous learning",
+    "conclusion": "We propose a method for preserving prior information and facilitating continual adaptation.",
+    "key_insight": "A method for automatic selection of prototypes without labels",
+    "contributions": "The proposed method can maintain prior information and facilitating continual adaptation",
+    "methodology": "A method for automatic selection of prototypes without labels",
+    "key_findings": "A method for preserving prior information and facilitating continual adaptation"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "arxiv_id": "2511.20696",
+  "doi": null,
+  "title": "Prototype-Guided Non-Exemplar Continual Learning for Cross-subject EEG Decoding",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "prototype",
+    "prototype-learning",
+    "replay"
+  ],
+  "paper_id": "c5225540e3e3ce0ea4dad5a7",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2511.20696v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.20696v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.20696",
+  "source_sha256": "1c61a0755741db41bb0c3b76a7bd5046d20c115ac65c4da275b21ca11ba5fbde",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Prototype-guided Non-Exemplar Continual Learning (ProNECL) preserves prior knowledge without accessing historical EEG samples.",
+    "research_problem": "Prototype-guided Non-Exemplar Continual Learning",
+    "research_question": "Prototype-guided Non-Exemplar Continual Learning",
+    "motivation": "Prototype-guided Non-Exemplar Continual Learning",
+    "novelty": "Prototype-guided Non-Exemplar Continual Learning",
+    "conclusion": "Prototype-guided Non-Exemplar Continual Learning (ProNECL)",
+    "research_gap": "Prototype-guided Non-Exemplar Continual Learning",
+    "key_insight": "Prototype-guided Non-Exemplar Continual Learning",
+    "contributions": "Prototype-guided Non-Exemplar Continual Learning",
+    "methodology": "Prototype-guided Non-Exemplar Continual Learning",
+    "key_findings": "Prototype-guided Non-Exemplar Continual Learning"
+  }
+}

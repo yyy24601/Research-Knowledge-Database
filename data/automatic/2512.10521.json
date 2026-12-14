@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2512.10521",
+  "doi": null,
+  "title": "Take a Peek: Efficient Encoder Adaptation for Few-Shot Semantic Segmentation via LoRA",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "few-shot-learning",
+    "parameter-efficient"
+  ],
+  "paper_id": "7f59aaee8b772cce9ecffa5f",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2512.10521v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.10521v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.10521",
+  "source_sha256": "444bb153f8a765676911f311c399a301e818ff7c58b74d55219d468f0c0c4bb1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Few-shot semantic segmentation",
+    "motivation": "to improve encoder adaptability",
+    "contributions": "Improves encoder adaptability for FSS and cross-domain FSS"
+  }
+}

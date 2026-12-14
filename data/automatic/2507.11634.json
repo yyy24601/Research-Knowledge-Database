@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2507.11634",
+  "doi": null,
+  "title": "Cross-lingual Few-shot Learning for Persian Sentiment Analysis with Incremental Adaptation",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "2d301bebf19bcf731e95e605",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2507.11634v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.11634v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.11634",
+  "source_sha256": "d75d8865192b547eeacaa28e9bf6be6eac15f3d022ee861eba956e963a2f3ad3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "XLM-RoBERTa and mDeBERTa achieved high performances, reaching 96% accuracy on Persian sentiment analysis.",
+    "contributions": "Using few-shot learning and incremental learning methods in Persian",
+    "methodology": "Few-shot learning and incremental learning"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2409.05466",
+  "doi": null,
+  "title": "Proto-OOD: Enhancing OOD Object Detection with Prototype Feature Similarity",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "few-shot-learning",
+    "prototype-learning",
+    "representation-similarity"
+  ],
+  "paper_id": "5711373662bac0645b361897",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2409.05466v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.05466v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.05466",
+  "source_sha256": "30ca68eeff49be393ca77c1a409945bfefd8f2496f06806eeb981b6c79903c8d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A novel OOD detection network structure",
+    "motivation": "A novel OOD detection network structure",
+    "conclusion": "We propose using prototype similarity for OOD detection.",
+    "research_gap": "A novel OOD detection network structure"
+  }
+}

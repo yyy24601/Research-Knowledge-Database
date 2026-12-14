@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2505.11878",
+  "doi": null,
+  "title": "AdaptMol: Adaptive Fusion from Sequence String to Topological Structure for Few-shot Drug Discovery",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "b12a4678d95675b7aa313fdc",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2505.11878v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.11878v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.11878",
+  "source_sha256": "e07d0119b4c1d71e115143952be5abfb4f9ed11325b4aa7a914c1b75cb6d0870",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "AdaptMol is a prototypical network integrating Adaptive multimodal fusion for Molecular representation.",
+    "motivation": "AdaptMol is a prototypical network integrating Adaptive multimodal fusion for Molecular representation",
+    "novelty": "AdaptMol achieves state-of-the-art performance in most cases",
+    "conclusion": "AdaptMol achieves state-of-the-art performance in most cases",
+    "key_findings": "AdaptMol achieves state-of-the-art performance in most cases"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2512.22349",
+  "doi": null,
+  "title": "Human-like visual computing advances explainability and few-shot learning in deep neural networks for complex physiological data",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "39058b6385675c25b5024e41",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2512.22349v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.22349v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.22349",
+  "source_sha256": "49595bde3309a5d68ef3eafadc04ce239c214a9c7bab2b1e4b80506224875954",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A perception-informed pseudo-colouring technique",
+    "key_insight": "Perception-informed pseudo-colouring",
+    "methodology": "Perception-informed pseudo-colouring"
+  }
+}

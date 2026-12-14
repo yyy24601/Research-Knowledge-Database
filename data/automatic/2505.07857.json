@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2505.07857",
+  "doi": null,
+  "title": "Enhanced Urdu Intent Detection with Large Language Models and Prototype-Informed Predictive Pipelines",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "51bbc43d3f0226e1b418f0fa",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2505.07857v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.07857v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.07857",
+  "source_sha256": "871885d95e8e06a78ca1e7d2aff338aa8583a126347cc030a4ed12191b657383",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel contrastive learning approach for Urdu language intent detection.",
+    "motivation": "To empower Urdu language specific intent detection",
+    "research_gap": "lacks few-shot strategy based intent detection predictors",
+    "methodology": "re-train pre-trained language models"
+  }
+}

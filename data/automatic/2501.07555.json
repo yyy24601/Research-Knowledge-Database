@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2501.07555",
+  "doi": null,
+  "title": "Dynamic Prototype Rehearsal for Continual ECG Arrhythmia Detection",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "prototype",
+    "prototype-learning",
+    "replay"
+  ],
+  "paper_id": "8027eccc9d1d5d64cebd5a57",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2501.07555v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.07555v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.07555",
+  "source_sha256": "a497e4d6f1da67dbec62739826becfef386ef2fb84266729daa478bd292615b2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "DREAM-CL is a novel continuous learning method for ECG arrhythmia detection.",
+    "motivation": "DREAM-CL is a novel CL method for ECG arrhythmia detection",
+    "conclusion": "DREAM-CL is a novel CL method for ECG arrhythmia detection"
+  }
+}

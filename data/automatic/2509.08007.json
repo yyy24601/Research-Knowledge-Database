@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2509.08007",
+  "doi": null,
+  "title": "Expert-Guided Explainable Few-Shot Learning for Medical Image Diagnosis",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "e73df2e0e476983b6d349c1e",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2509.08007v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.08007v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.08007",
+  "source_sha256": "5530bb77756ffe805e92892a8074a829bdae379a0983d2c2540192689f9fe3ec",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Expert-guided explainable few-shot learning framework",
+    "contributions": "Expert-guided explanation loss",
+    "methodology": "Expert-guided explainable few-shot learning framework"
+  }
+}

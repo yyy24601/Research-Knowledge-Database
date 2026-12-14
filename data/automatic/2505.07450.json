@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2505.07450",
+  "doi": null,
+  "title": "Prototype Augmented Hypernetworks for Continual Learning",
+  "year": 2025,
+  "venue": "CVPR Workshop",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "prototype",
+    "prototype-learning"
+  ],
+  "paper_id": "804f6106606ca6bb1968264a",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2505.07450v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.07450v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.07450",
+  "source_sha256": "b49a2f5b785794edd8de53532a3c4eaa7d89b024aae02b320dc9d1f10e30f27e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "We propose Prototype-Augmented Hypernetworks (PAH)",
+    "motivation": "To mitigate catastrophic forgetting",
+    "conclusion": "We propose Prototype-Augmented Hypernetworks (PAH)"
+  }
+}

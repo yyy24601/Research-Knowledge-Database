@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2407.19306",
+  "doi": null,
+  "title": "Symmetrical Joint Learning Support-query Prototypes for Few-shot Segmentation",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "0f2fcbcf75ab1cab13eb1b2a",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2407.19306v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.19306v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.19306",
+  "source_sha256": "1a8c82109a25751c87d8910188c20e4ec8c4ecb07b407fe920f41b847160d60b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "The critical issue of intra-class variation",
+    "research_question": "The critical issue of intra-class variation",
+    "motivation": "to address the critical issue of intra-class variation"
+  }
+}

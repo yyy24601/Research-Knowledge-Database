@@ -1,0 +1,41 @@
+{
+  "arxiv_id": "2504.15517",
+  "doi": null,
+  "title": "Few-Shot Vision-Language Action-Incremental Policy Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "few-shot-learning",
+    "foundation-model",
+    "meta-learning"
+  ],
+  "paper_id": "21c48bc2a8aa01a3c4059539",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2504.15517v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.15517v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.15517",
+  "source_sha256": "a51900090954670f1df2348df3bde5ca3288357e46e12bd3ab4d15c6348f51ee",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a Task-prOmpt graPh evolutIon poliCy (TOPIC) to address the few-shot action-incremental learning challenge.",
+    "research_problem": "Few-Shot Action-Incremental Learning (FSAIL)",
+    "research_question": "A Task-prOmpt graPh evolutIon poliCy (TOPIC)",
+    "motivation": "to address the few-shot action-incremental learning challenge",
+    "novelty": "TOPIC pioneers few-shot continual learning in the robotic manipulation task",
+    "conclusion": "A Task-prOmpt graPh evolutIon poliCy (TOPIC)",
+    "research_gap": "A Task-prOmpt graPh evolutIon poliCy",
+    "key_insight": "Task-prOmpt graPh evolutIon poliCy",
+    "contributions": "TOPIC pioneers few-shot continual learning in the robotic manipulation task",
+    "key_findings": "A Task-prOmpt graPh evolutIon poliCy"
+  }
+}

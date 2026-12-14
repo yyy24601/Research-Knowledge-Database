@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2203.04095",
+  "doi": null,
+  "title": "Contrastive Enhancement Using Latent Prototype for Few-Shot Segmentation",
+  "year": 2024,
+  "venue": "Digital Signal Processing",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "32af4cd57e124cf9892516cf",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2203.04095v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2203.04095v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2203.04095",
+  "source_sha256": "929fbb8855bebe05e09d0aa707427addc3b3b94f583f6c372a04619dffce1898",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "key_insight": "Contrastive enhancement approach using latent prototypes"
+  }
+}

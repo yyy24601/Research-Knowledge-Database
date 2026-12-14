@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2412.02228",
+  "doi": null,
+  "title": "BANER: Boundary-Aware LLMs for Few-Shot Named Entity Recognition",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "121c7531a38c773f5cc06775",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2412.02228v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2412.02228v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2412.02228",
+  "source_sha256": "1d5ccb0108495e60bb2457608fc436b8a1a454099047165284e58c0b763409f8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Boundary-Aware LLMs for Few-Shot Named Entity Recognition",
+    "motivation": "to improve few-shot named entity recognition",
+    "novelty": "Boundary-Aware LLMs for Few-Shot Named Entity Recognition",
+    "research_gap": "boundary-aware contrastive learning strategy",
+    "key_insight": "Boundary-Aware LLMs for Few-Shot Named Entity Recognition",
+    "contributions": "Boundary-Aware LLMs for Few-Shot Named Entity Recognition",
+    "methodology": "boundary-aware contrastive learning strategy",
+    "key_findings": "Boundary-Aware LLMs for Few-Shot Named Entity Recognition"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2403.01554",
+  "doi": null,
+  "title": "Transformers for Supervised Online Continual Learning",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "continual-learning",
+    "few-shot-learning",
+    "meta-learning"
+  ],
+  "paper_id": "05dc2c7e2c39312f2beabbc0",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2403.01554v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.01554v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.01554",
+  "source_sha256": "caf75338aea62275bbd9dd87ce3c950554bb23466033c7e6baf69cfb41bd36dc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to learn a predictor",
+    "novelty": "We use transformers to learn a predictor for a sequence of examples"
+  }
+}

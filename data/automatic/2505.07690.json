@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2505.07690",
+  "doi": null,
+  "title": "Beyond CLIP Generalization: Against Forward&Backward Forgetting Adapter for Continual Learning of Vision-Language Models",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "continual-learning",
+    "few-shot-learning",
+    "foundation-model",
+    "parameter-efficient"
+  ],
+  "paper_id": "4c410df82a7bb2824438508e",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2505.07690v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.07690v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.07690",
+  "source_sha256": "b06463b5ed9e526570bc08b3221ef7e468bff9c27f90e39b57f683d3741bdabb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel MTIL framework, AFA, is proposed to address the problem of multi-domain task incremental learning.",
+    "research_problem": "Multi-domain task incremental learning",
+    "research_question": "A novel MTIL framework",
+    "motivation": "to address the problem of multi-domain task incremental learning",
+    "research_gap": "Zero-shot recognition capability",
+    "contributions": "A novel MTIL framework"
+  }
+}

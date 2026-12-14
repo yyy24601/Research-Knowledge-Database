@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2505.03827",
+  "doi": null,
+  "title": "MISE: Meta-knowledge Inheritance for Social Media-Based Stressor Estimation",
+  "year": 2025,
+  "venue": "Proceedings of the ACM on Web Conference",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "few-shot-learning",
+    "meta-learning"
+  ],
+  "paper_id": "008a095dfb89a02d43327f77",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2505.03827v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.03827v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.03827",
+  "source_sha256": "75a676d1d55505e9b3bf42059cffd65900c1c6785be0c8feede4868d0cf0d3b3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a meta-learning framework for stressor estimation that is enriched by a meta-knowledge inheritance mechanism.",
+    "research_problem": "meta-learning based stressor estimation",
+    "research_question": "meta-learning based stressor estimation framework",
+    "motivation": "to improve machine understanding of stressors",
+    "novelty": "meta-knowledge inheritance mechanism",
+    "conclusion": "meta-knowledge inheritance mechanism",
+    "key_insight": "meta-knowledge inheritance mechanism",
+    "contributions": "meta-knowledge inheritance mechanism",
+    "key_findings": "meta-knowledge inheritance mechanism"
+  }
+}

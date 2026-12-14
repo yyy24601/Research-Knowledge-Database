@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2402.15713",
+  "doi": null,
+  "title": "Making Pre-trained Language Models Better Continual Few-Shot Relation Extractors",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "few-shot-learning",
+    "foundation-model"
+  ],
+  "paper_id": "3e243834da873cd16289577d",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2402.15713v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.15713v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.15713",
+  "source_sha256": "26d98df22ea72cbf86fab502cdf7648326ab61533120fb1cb748f759108dd1ac",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel contrastive learning framework for CFRE.",
+    "research_problem": "Continual Few-shot Relation Extraction",
+    "research_question": "A novel contrastive learning framework for a few-shot relation extractor",
+    "motivation": "To improve the accuracy of CFRE models",
+    "novelty": "A novel contrastive learning framework for CFRE",
+    "conclusion": "A novel contrastive learning framework for CFRE",
+    "key_insight": "A novel contrastive learning framework for CFRE",
+    "contributions": "A novel contrastive learning framework for CFRE",
+    "methodology": "A novel contrastive learning framework",
+    "key_findings": "A novel contrastive learning framework for CFRE"
+  }
+}

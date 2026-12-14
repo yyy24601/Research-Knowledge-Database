@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2510.18326",
+  "doi": null,
+  "title": "Enhancing Few-Shot Classification of Benchmark and Disaster Imagery with ABHFA-Net",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "3920a76c838510622decfc11",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2510.18326v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.18326v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.18326",
+  "source_sha256": "43c4785d9d78181e4aa39a71ef29afa6e182cdc0711341af6f813626200f8489",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel few-shot learning framework that improves class classification performance in disaster-related images.",
+    "research_problem": "Disaster-related image classification",
+    "motivation": "to improve classification performance",
+    "conclusion": "ABHFA-Net is a strong and practical solution for few-shot disaster image classification",
+    "key_insight": "Attention Bhattacharyya Distance-based Feature Aggregation Network",
+    "methodology": "Attention Bhattacharyya Distance-based Feature Aggregation Network"
+  }
+}

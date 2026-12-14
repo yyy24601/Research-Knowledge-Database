@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2508.18075",
+  "doi": null,
+  "title": "Few-shot Unknown Class Discovery of Hyperspectral Images with Prototype Learning and Clustering",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "fc4652c48e22dbf4e7c84b8b",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2508.18075v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.18075v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.18075",
+  "source_sha256": "aee567da54cb9451345f30d2e4134a3e7971b55049e877801fd7f8382e4c8901",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Open-set few-shot hyperspectral image classification"
+  }
+}

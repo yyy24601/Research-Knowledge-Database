@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2510.18422",
+  "doi": null,
+  "title": "AWSPNet: Attention-based Dual-Tree Wavelet Scattering Prototypical Network for MIMO Radar Target Recognition and Jamming Suppression",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "1e0b1edc3fb5bfc96b8ba727",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2510.18422v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.18422v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.18422",
+  "source_sha256": "953d710a06d5d78fd40722a5e054aa71c42887d8856e21f8bb16992413c52f0b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A deep learning framework for simultaneous radar target recognition and jamming suppression.",
+    "research_problem": "A deep learning framework for simultaneous radar target recognition and jamming suppression",
+    "motivation": "A deep learning framework for simultaneous radar target recognition and jamming suppression.",
+    "contributions": "A deep learning framework for simultaneous radar target recognition and jamming suppression",
+    "methodology": "Attention-based dual-tree wavelet scattering prototypical network",
+    "key_findings": "A deep learning framework for simultaneous radar target recognition and jamming suppression"
+  }
+}

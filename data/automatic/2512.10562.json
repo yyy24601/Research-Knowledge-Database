@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2512.10562",
+  "doi": null,
+  "title": "Data-Efficient American Sign Language Recognition via Few-Shot Prototypical Networks",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "d14fd1f409d3d3dd23939fc5",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2512.10562v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.10562v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.10562",
+  "source_sha256": "d3fabbd5aea44361d5f5e561d22dbedde0f40ccbe9e3507101bbf9e34d232fa0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A Few-Shot Prototypical Network framework for a skeleton encoder.",
+    "motivation": "A Few-Shot Prototypical Network framework for Isolated Sign Language Recognition"
+  }
+}

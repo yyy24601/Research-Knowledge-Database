@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2412.10110",
+  "doi": null,
+  "title": "Label-template based Few-Shot Text Classification with Contrastive Learning",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "23187ca5fbe50c060bf22a15",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2412.10110v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2412.10110v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2412.10110",
+  "source_sha256": "213483769c6dc27a53b3c7c7b2d0fbc08f8bb18a84479c2ec2f36f159d21b7ad",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a simple and effective few-shot text classification framework based on label templates.",
+    "research_problem": "A simple and effective few-shot text classification framework",
+    "research_question": "A simple and effective few-shot text classification framework",
+    "motivation": "to improve the performance of meta-learner",
+    "novelty": "A simple and effective few-shot text classification framework.",
+    "conclusion": "We propose a simple and effective few-shot text classification framework.",
+    "research_gap": "A simple and effective few-shot text classification framework",
+    "key_insight": "A simple and effective few-shot text classification framework",
+    "contributions": "A simple and effective few-shot text classification framework",
+    "key_findings": "A simple and effective few-shot text classification framework"
+  }
+}

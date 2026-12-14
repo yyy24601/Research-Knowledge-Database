@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2509.11020",
+  "doi": null,
+  "title": "Improving Fungi Prototype Representations for Few-Shot Classification",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "1e987d8f45a3ee1c33614ea9",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2509.11020v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.11020v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.11020",
+  "source_sha256": "0c0ee3e41ddec4a51117ec1832d3947e84ce1362b978219ab813c45cfc1e14ba",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A robust deep learning method based on prototypical networks",
+    "research_question": "A robust deep learning method based on prototypical networks",
+    "motivation": "A robust deep learning method based on prototypical networks",
+    "novelty": "A robust deep learning method based on prototypical networks",
+    "conclusion": "A robust deep learning method based on prototypical networks",
+    "key_insight": "A robust deep learning method based on prototypical networks",
+    "contributions": "robust deep learning method",
+    "methodology": "A robust deep learning method based on prototypical networks",
+    "key_findings": "A robust deep learning method based on prototypical networks"
+  }
+}

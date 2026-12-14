@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2405.17587",
+  "doi": null,
+  "title": "RAGSys: Item-Cold-Start Recommender as RAG System",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "052307da4b2cb2bda6e25cb7",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2405.17587v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.17587v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.17587",
+  "source_sha256": "07b1ea8cbf55037d2e6c40ed5f6453fdf0d9cd57c21e46b036253e8edddca400",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A demonstration retrieval system for In-Context Learning",
+    "motivation": "A demonstration retrieval system for In-Context Learning",
+    "key_insight": "A demonstration retrieval system for In-Context Learning",
+    "contributions": "A demonstration retrieval system for In-Context Learning",
+    "methodology": "A demonstration retrieval system for In-Context Learning",
+    "key_findings": "A demonstration retrieval system for In-Context Learning"
+  }
+}

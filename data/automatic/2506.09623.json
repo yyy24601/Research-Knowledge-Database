@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2506.09623",
+  "doi": null,
+  "title": "Analytic Task Scheduler: Recursive Least Squares Based Method for Continual Learning in Embodied Foundation Models",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "continual-learning",
+    "few-shot-learning",
+    "foundation-model"
+  ],
+  "paper_id": "f0a7fe7c93773286ba2b8874",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2506.09623v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.09623v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.09623",
+  "source_sha256": "06666c74915cf218971c9df3743c801ed27bb0ba838222cc19b74ec072351de4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Analytic Task Scheduler (ATS) is a novel framework for continual learning in embodied foundation models.",
+    "motivation": "Continuous learning in embodied foundation models"
+  }
+}

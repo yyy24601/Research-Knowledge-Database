@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2508.09263",
+  "doi": null,
+  "title": "LLM Empowered Prototype Learning for Zero and Few-Shot Tasks on Tabular Data",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "e47c8908f9a26f1f349447de",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2508.09263v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.09263v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.09263",
+  "source_sha256": "997a1c7d017b50ad486a7e5ffb5089b32f8f6ffbbf878316c447381e96ab6a1d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel LLM-based prototype estimation framework for tabular learning",
+    "research_question": "A novel LLM-based prototype estimation framework for tabular learning",
+    "motivation": "to develop a novel LLM-based prototype estimation framework for tabular learning",
+    "novelty": "A novel LLM-based prototype estimation framework for tabular learning",
+    "research_gap": "A novel LLM-based prototype estimation framework for tabular learning",
+    "key_insight": "A novel LLM-based prototype estimation framework for tabular learning",
+    "contributions": "A novel LLM-based prototype estimation framework for tabular learning",
+    "methodology": "A novel LLM-based prototype estimation framework for tabular learning"
+  }
+}

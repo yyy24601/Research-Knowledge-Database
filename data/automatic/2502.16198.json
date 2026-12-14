@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2502.16198",
+  "doi": null,
+  "title": "An Autonomous Network Orchestration Framework Integrating Large Language Models with Continual Reinforcement Learning",
+  "year": 2025,
+  "venue": "IEEE Communications Magazine",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "few-shot-learning",
+    "foundation-model"
+  ],
+  "paper_id": "73a52b822fbf68c5c92c83cc",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2502.16198v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.16198v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.16198",
+  "source_sha256": "18d26782e03242c4a676e5e006931e34d2461a9401a0442953cdb8a6c4f88827",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A framework for autonomous reinforcement coordination for a SemCom-enabled SAGIN.",
+    "research_question": "A framework for autonomous reinforcement coordination for a SemCom-enabled SAGIN",
+    "motivation": "to achieve global coverage, massive connectivity, and ultra-stringent requirements",
+    "novelty": "A framework for autonomous Reinforcement Coordination",
+    "conclusion": "A framework for autonomous reinforcement coordination for a SemCom-enabled SAGIN",
+    "key_findings": "A framework for autonomous reinforcement coordination for a SemCom-enabled SAGIN"
+  }
+}

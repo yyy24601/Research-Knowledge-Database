@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2605.11710",
+  "doi": null,
+  "title": "Unlocking Compositional Generalization in Continual Few-Shot Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "RRL",
+    "few-shot-learning",
+    "representation-learning"
+  ],
+  "paper_id": "fa05dc97b652f40e89870cf3",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2605.11710v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.11710v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.11710",
+  "source_sha256": "185beaa9f92a7995e0ef097c498f5e6a7cb0163690e6967986434a9b7802b44f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a dual-phase architecture that decouples representation learning from compositional inference.",
+    "research_problem": "A dual-phase strategy that decouples representation learning from compositional inference",
+    "motivation": "To decouple representation learning from compositional inference",
+    "novelty": "We propose a dual-phase strategy that decouples representation learning from compositional inference.",
+    "research_gap": "A dual-phase strategy that decouples representation learning from compositional inference",
+    "key_insight": "A dual-phase strategy that decouples representation learning from compositional inference",
+    "contributions": "A dual-phase strategy that decouples representation learning from compositional inference",
+    "methodology": "A dual-phase strategy that strictly decouples representation learning from compositional inference",
+    "key_findings": "We propose a dual-phase strategy that decouples representation learning from compositional inference."
+  }
+}

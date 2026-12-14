@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2506.12031",
+  "doi": null,
+  "title": "Improving Generalization in Heterogeneous Federated Continual Learning via Spatio-Temporal Gradient Matching with Prototypical Coreset",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "continual-learning",
+    "prototype",
+    "prototype-learning"
+  ],
+  "paper_id": "1b0824dec28a34a366f275a7",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2506.12031v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.12031v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.12031",
+  "source_sha256": "5f8bce52043b41f80be86794b9d89a2efba30126909124f0ee6a27f39ba1df7b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel approach to generative replay that mitigates catastrophic forgetting and data heterogeneity.",
+    "research_question": "A more practical and challenging FCL setting",
+    "motivation": "A novel approach to generative replay",
+    "novelty": "A novel approach to generative replay",
+    "research_gap": "A novel approach to generative replay",
+    "key_insight": "Spatio-Temporal grAdient Matching with network-free prototype",
+    "contributions": "Spatio-Temporal grAdient Matching with network-free Prototype",
+    "methodology": "Spatio-Temporal grAdient Matching with network-free prototype",
+    "key_findings": "A novel approach to generative replay"
+  }
+}

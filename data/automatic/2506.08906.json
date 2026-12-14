@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2506.08906",
+  "doi": null,
+  "title": "Hyperbolic Dual Feature Augmentation for Open-Environment",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "few-shot-learning",
+    "meta-learning"
+  ],
+  "paper_id": "e176f636761ca5e87e4e80c1",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2506.08906v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.08906v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.08906",
+  "source_sha256": "0223ec40f29be4f8fe9cc4c1ece4e57cd58be0306025c893c55f2a9b971bb991",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A hyperbolic dual feature augmentation method for open-environment",
+    "motivation": "to enhance the generalization ability of learning algorithms with hyperbolic geometry",
+    "key_insight": "A hyperbolic dual feature augmentation method for open-environment",
+    "contributions": "A hyperbolic dual feature augmentation method for open-environment",
+    "methodology": "A hyperbolic dual feature augmentation method for open-environment"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2509.24547",
+  "doi": null,
+  "title": "LEAF: A Robust Expert-Based Framework for Few-Shot Continual Event Detection",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "few-shot-learning",
+    "modular"
+  ],
+  "paper_id": "574d8ed5325bab0999b04e0d",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2509.24547v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.24547v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.24547",
+  "source_sha256": "b468e885fbb5e2168b75edc4b80eecf44342d75eac144fb293ccc7b92b87f027",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose LEAF, a novel and robust expert-based framework for Few-shot Continual Event Detection.",
+    "conclusion": "LEAF is a novel and robust expert-based framework for Few-shot Continual Event Detection",
+    "key_findings": "LEAF is a novel and robust expert-based framework for Few-shot Continual Event Detection"
+  }
+}

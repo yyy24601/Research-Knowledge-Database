@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2501.14205",
+  "doi": null,
+  "title": "Serving Long-Context LLMs at the Mobile Edge: Test-Time Reinforcement Learning-based Model Caching and Inference Offloading",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "f6dda83d18b3c0425191a6a8",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2501.14205v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.14205v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.14205",
+  "source_sha256": "2d610bb537516ecb5c52c110838e17d16b7e2a1f5663213998e11931c965dc9e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Optimizing LLM serving at edge servers",
+    "motivation": "to optimize LLM serving"
+  }
+}

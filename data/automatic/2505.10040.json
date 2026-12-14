@@ -1,0 +1,41 @@
+{
+  "arxiv_id": "2505.10040",
+  "doi": null,
+  "title": "Instance-Prototype Affinity Learning for Non-Exemplar Continual Graph Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "prototype",
+    "prototype-learning",
+    "replay"
+  ],
+  "paper_id": "c38c20cc48358af506bcc3a8",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2505.10040v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.10040v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.10040",
+  "source_sha256": "604edd652ab423cc2c09c14925bc824f17a1c78ad004f34b90a5d420d2b68327",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel paradigm for Non-Exemplar Continual Graph Learning (NECGL) that exploits graph structural information and a Decision Boundary Perception mechanism to improve the performance of NEC",
+    "research_problem": "We propose Instance-Prototype Affinity Learning (IPAL)",
+    "research_question": "We propose Instance-Prototype Affinity Learning (IPAL)",
+    "motivation": "A novel paradigm for Non-Exemplar Continual Graph Learning",
+    "novelty": "We propose Instance-Prototype Affinity Learning (IPAL)",
+    "conclusion": "We propose Instance-Prototype Affinity Learning (IPAL)",
+    "research_gap": "We propose Instance-Prototype Affinity Learning (IPAL)",
+    "key_insight": "Instance-Prototype Affinity Learning",
+    "contributions": "We propose Instance-Prototype Affinity Learning (IPAL)",
+    "methodology": "Instance-Prototype Affinity Learning",
+    "key_findings": "We propose Instance-Prototype Affinity Learning (IPAL)"
+  }
+}

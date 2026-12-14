@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2502.09152",
+  "doi": null,
+  "title": "Vertical Federated Continual Learning via Evolving Prototype Knowledge",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "continual-learning",
+    "federated-learning",
+    "prototype",
+    "prototype-learning"
+  ],
+  "paper_id": "3cbc26ba246b3ed22f6417fa",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2502.09152v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.09152v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.09152",
+  "source_sha256": "a11bfbe01f1cdfe3a6fcbc64470798ed7dcd881cce8d53d8e33c3eec7cb0f6e7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Vertical Federated Continual Learning via Evolving Prototype Knowledge",
+    "motivation": "to address the challenges of class and feature continual learning",
+    "novelty": "V-LETO outperforms the state-of-the-art method",
+    "key_insight": "Vertical Federated Continual Learning via Evolving Prototype Knowledge",
+    "methodology": "vertical federated continual learning method"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2503.18042",
+  "doi": null,
+  "title": "DualCP: Rehearsal-Free Domain-Incremental Learning via Dual-Level Concept Prototype",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "domain-il",
+    "prototype",
+    "prototype-learning",
+    "replay"
+  ],
+  "paper_id": "14a402f91dba8b2803d80588",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2503.18042v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.18042v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.18042",
+  "source_sha256": "b88bc451c984623ed3f1eb6b425242300d8b7444ad60ef6d85196614f9dcd78a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Dual-level Concept Prototypes",
+    "novelty": "The dual-level concept prototypes are more practical",
+    "conclusion": "We propose a Coarse-to-Fine calibrator to align image features with DualCP.",
+    "key_insight": "Dual-level Concept Prototypes",
+    "contributions": "The authors propose a C2F module to optimize our C2F module",
+    "methodology": "Dual-level Concept Prototypes"
+  }
+}

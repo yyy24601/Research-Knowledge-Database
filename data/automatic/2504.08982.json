@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2504.08982",
+  "doi": null,
+  "title": "Adaptive Additive Parameter Updates of Vision Transformers for Few-Shot Continual Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "few-shot-learning"
+  ],
+  "paper_id": "c5da36d4c3e251ae028a21d7",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2504.08982v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.08982v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.08982",
+  "source_sha256": "475e9920d2fe6d065edb36124c456325021919390981a77bee4e83c9417ac3af",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel novel FSCIL framework that leverages a frozen Vision Transformer backbone augmented with parameter-efficient additive updates.",
+    "research_problem": "Few-shot class incremental learning",
+    "motivation": "A novel novel FSCIL framework that leverages a frozen Vision Transformer backbone augmented with parameter-efficient additive updates",
+    "contributions": "A novel novel FSCIL framework that leverages a frozen Vision Transformer backbone augmented with parameter-efficient additive updates"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2412.02983",
+  "doi": null,
+  "title": "Prototypical Few-Shot Medical Image Semantic Segmentation with Background Fusion",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning",
+    "representation-similarity"
+  ],
+  "paper_id": "2ceba6879d7cde588d2408c1",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2412.02983v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2412.02983v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2412.02983",
+  "source_sha256": "d8b69e2f9dcc186129a40971953a0a8a9b4206bd8a3173d089085d2452beff55",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new background-fused prototype approach for Few-shot Semantic Segmentation in medical images.",
+    "research_problem": "A new background-fused prototype approach for Few-shot Semantic Segmentation in medical images",
+    "motivation": "to improve the performance of previous FSS models",
+    "novelty": "The background-fused prototype approach for FSS in medical images is a generic plug-in that can be seamlessly integrated with existing FSS models.",
+    "key_insight": "A new background-fused prototype approach for Few-shot Semantic Segmentation in medical images",
+    "methodology": "A generic plug-in",
+    "key_findings": "The background in medical images is a commonality of background subjects in the support image."
+  }
+}
