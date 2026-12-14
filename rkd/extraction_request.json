@@ -1,0 +1,6 @@
+{
+  "requested": "2026-12-14",
+  "campaign": "first-private-abstract-knowledge-extraction",
+  "limit": 20,
+  "purpose": "Import latest CLRD/RRL/Mechanism metadata and extract first unreviewed structured abstract summaries; preserve provenance and seed cards"
+}
