@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2305.14335",
+  "doi": "10.1109/tip.2023.3279660",
+  "title": "Prototype Adaption and Projection for Few- and Zero-shot 3D Point Cloud Semantic Segmentation",
+  "year": 2023,
+  "venue": "IEEE Transactions on Image Processing",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "bd908a054e0d834026d0412a",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2305.14335v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.14335v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.14335",
+  "source_sha256": "acf62cae03f15d1a430dbae09d7beed5bcef14001e8d8a3288cd2bc84fcaa68f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "few-shot and zero-shot 3D point cloud semantic segmentation",
+    "motivation": "to improve the performance of few-shot 3D point cloud segmentation",
+    "key_insight": "Query-Guided Prototype Adaption",
+    "methodology": "Query-Guided Prototype Adaption"
+  }
+}

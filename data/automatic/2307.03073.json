@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2307.03073",
+  "doi": null,
+  "title": "Proto-CLIP: Vision-Language Prototypical Network for Few-Shot Learning",
+  "year": 2024,
+  "venue": "IROS",
+  "ccf": "C",
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "c41a26658a092d4802ee9f96",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2307.03073v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2307.03073v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2307.03073",
+  "source_sha256": "a65ff699c375a2fd9754b2d45e2530d6646aafb54df930b1e9ca83bfd8133e76",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "Motivated by unimodal prototypical networks for few-shot learning",
+    "novelty": "Proto-CLIP utilizes image prototypes and text prototypes for few-shot learning",
+    "conclusion": "Proto-CLIP has both training-free and fine-tuned variants",
+    "key_findings": "Proto-CLIP has both training-free and fine-tuned variants"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2212.08952",
+  "doi": null,
+  "title": "Learning from Taxonomy: Multi-label Few-Shot Classification for Everyday Sound Recognition",
+  "year": 2024,
+  "venue": "ICASSP",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "51344258496cd63a11242bbe",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2212.08952v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2212.08952v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2212.08952",
+  "source_sha256": "6bdee75695e2e0885d8b410a99a18784d99df9bf001d3782d5adea13fe976eb4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel label-dependent prototypical network for few-shot audio classification.",
+    "research_question": "The use of audio taxonomy in few-shot learning",
+    "motivation": "to improve model performance",
+    "novelty": "A novel label-dependent prototypical network",
+    "contributions": "A new database for few-shot audio classification",
+    "methodology": "A new database named FSD-FS",
+    "key_findings": "A novel label-dependent prototypical network"
+  }
+}

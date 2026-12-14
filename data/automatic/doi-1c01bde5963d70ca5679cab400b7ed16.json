@@ -1,0 +1,39 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/wacv61042.2026.00773",
+  "title": "NAPP: Noise-Adaptive Prototype Perturbation for Few-Shot Learning",
+  "year": 2026,
+  "venue": "WACV",
+  "ccf": null,
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "2e1ccfd57dbfac5fe363d6fa",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://openalex.org/W7160276526",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7160276526",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7160276526",
+  "source_sha256": "0176a1ef52cee4cc47d528f3332078f200f877fec5142e557ea23bf50851a4c8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose Noise-Adaptive Prototype Perturbation Network (NAPP) to improve robustness and generalization for few-shot learning.",
+    "research_problem": "Noise-Adaptive Prototype Perturbation Network",
+    "research_question": "Noise-Adaptive Prototype Perturbation Network",
+    "motivation": "To address the challenges of few-shot learning",
+    "novelty": "Noise-Adaptive Prototype Perturbation Network",
+    "conclusion": "Noise-Adaptive Prototype Perturbation Network",
+    "key_insight": "Noise-Adaptive Prototype Perturbation Network",
+    "contributions": "Noise-Adaptive Prototype Perturbation Network",
+    "methodology": "Noise-Adaptive Prototype Perturbation Network",
+    "key_findings": "Noise-Adaptive Prototype Perturbation Network"
+  }
+}

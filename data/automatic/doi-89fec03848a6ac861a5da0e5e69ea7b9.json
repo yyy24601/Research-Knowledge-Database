@@ -1,0 +1,33 @@
+{
+  "arxiv_id": null,
+  "doi": "10.21437/interspeech.2024-1758",
+  "title": "Fully Few-shot Class-incremental Audio Classification Using Expandable Dual-embedding Extractor",
+  "year": 2024,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning"
+  ],
+  "paper_id": "2717dcdeec83939e0e6afc76",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://openalex.org/W4402111586",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W4402111586",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W4402111586",
+  "source_sha256": "96a200b3b04bec51b21f907f2a0116b4303fc19347285c3f075f0df87b252a08",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "The proposed model exceeds seven baseline ones in average accuracy with statistical significance.",
+    "conclusion": "We propose a method using expandable dual-embedding extractor to solve this problem."
+  }
+}

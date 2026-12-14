@@ -1,0 +1,39 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/tmm.2023.3280011",
+  "title": "Few-Shot Class-Incremental Audio Classification Using Dynamically Expanded Classifier With Self-Attention Modified Prototypes",
+  "year": 2024,
+  "venue": "IEEE Transactions on Multimedia",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning",
+    "prototype",
+    "prototype-learning"
+  ],
+  "paper_id": "e364879a9c59e37050579035",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://openalex.org/W4378194825",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W4378194825",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W4378194825",
+  "source_sha256": "0770168c5b43d7603ab83fb71a29b8b55c528db733def11ad90d30b4cd01a2bc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A method for few-shot class-incremental audio classification",
+    "motivation": "A method for few-shot class-incremental audio classification",
+    "research_gap": "A method for few-shot class-incremental audio classification",
+    "key_insight": "A method for few-shot class-incremental audio classification",
+    "contributions": "A method for few-shot class-incremental audio classification",
+    "methodology": "A method for few-shot class-incremental audio classification"
+  }
+}

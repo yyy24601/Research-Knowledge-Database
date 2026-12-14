@@ -1,0 +1,37 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1145/3503161.3548160",
+  "title": "Semantics-Driven Generative Replay for Few-Shot Class Incremental Learning",
+  "year": 2022,
+  "venue": "Proceedings of the 30th ACM International Conference on Multimedia",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning",
+    "replay"
+  ],
+  "paper_id": "2afb939d07a274cdf0ab1869",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://openalex.org/W4304086130",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W4304086130",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W4304086130",
+  "source_sha256": "2a8dd30d49eeab0b84a187b41c4fd1a1098de72ecbde80c921b68d4ca5141d05",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "few-shot class incremental learning",
+    "motivation": "A generative modeling-based FSCIL framework",
+    "key_insight": "generative modeling-based FSCIL framework",
+    "contributions": "A generative modeling-based FSCIL framework",
+    "methodology": "generative modeling-based FSCIL framework"
+  }
+}

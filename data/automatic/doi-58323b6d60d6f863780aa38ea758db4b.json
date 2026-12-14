@@ -1,0 +1,41 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/jstars.2026.3748647",
+  "title": "Physics-Guided Semisupervised Prototype Learning for Few-Shot Class-Incremental SAR Target Recognition",
+  "year": 2026,
+  "venue": "IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "dafdbb5a1dcb4b881bf6d93c",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://openalex.org/W7224606609",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7224606609",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7224606609",
+  "source_sha256": "39c1382ae6f2dfd866aaa4e9f32fe03a8b6bbf59e8e716d7b61adc03ad1a3830",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A physics-guided semisupervised prototype learning framework for synthetic aperture radar automatic target recognition",
+    "research_problem": "A physics-guided semisupervised prototype learning framework",
+    "research_question": "A physics-guided semisupervised prototype learning framework",
+    "motivation": "A physics-guided semisupervised prototype learning framework",
+    "novelty": "A physics-guided semisupervised prototype learning framework",
+    "conclusion": "We propose a physics-guided semisupervised prototype learning framework that outperforms representative methods in terms of average accuracy and performance drop.",
+    "key_insight": "A physics-guided semisupervised prototype learning framework",
+    "contributions": "A physics-guided semisupervised prototype learning framework",
+    "methodology": "A physics-guided semisupervised prototype learning framework",
+    "key_findings": "A physics-guided semisupervised prototype learning framework"
+  }
+}

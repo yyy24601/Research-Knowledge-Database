@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2306.06584",
+  "doi": null,
+  "title": "Compositional Prototypical Networks for Few-Shot Classification",
+  "year": 2023,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "1294eb1d20bbdc7881fdbbab",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2306.06584v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2306.06584v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2306.06584",
+  "source_sha256": "3a78c75038bcc7cdb602802c00f052cd362f9afa1d2822acb1b330d983ef24af",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "reusing the transferable feature extractor",
+    "motivation": "to explicitly learn some fine-grained and transferable meta-knowledge",
+    "conclusion": "Learning a component prototype for each human-annotated attribute",
+    "contributions": "Learning a transferable prototype for each human-annotated attribute"
+  }
+}

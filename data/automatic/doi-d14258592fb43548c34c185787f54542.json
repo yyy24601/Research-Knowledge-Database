@@ -1,0 +1,31 @@
+{
+  "arxiv_id": null,
+  "doi": "10.3390/app162311840",
+  "title": "When Does Prototype Calibration Help Task-Conditioned Few-Shot Point Cloud Classification?",
+  "year": 2026,
+  "venue": "Applied Sciences",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "0c10c699c8d5ddec02882580",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://doi.org/10.3390/app162311840",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.3390/app162311840",
+  "source_provider": "crossref",
+  "source_identifier": "10.3390/app162311840",
+  "source_sha256": "dc9d37305c01a09f87204faef3af30e8bbc384caafe8aa96b326d6e9edafe73f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A simple model for point cloud classification.",
+    "motivation": "to improve the accuracy of class prototypes"
+  }
+}

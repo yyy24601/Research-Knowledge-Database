@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2204.05751",
+  "doi": null,
+  "title": "Decomposed Meta-Learning for Few-Shot Named Entity Recognition",
+  "year": 2022,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "6c0b97b2e2ced2ede2e82bf7",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2204.05751v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2204.05751v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2204.05751",
+  "source_sha256": "1c9395922e5c90a57582fdf402aa62ef99f06105410aacf6572852c1ad53f7ec",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A decomposed meta-learning approach to few-shot named entity recognition",
+    "research_question": "A decomposed meta-learning approach",
+    "motivation": "A meta-learning approach to few-shot named entity recognition",
+    "key_insight": "A decomposed meta-learning approach to few-shot named entity recognition",
+    "contributions": "A decomposed meta-learning approach to few-shot named entity recognition",
+    "methodology": "A decomposed meta-learning approach",
+    "key_findings": "A decomposed meta-learning approach to few-shot named entity recognition"
+  }
+}

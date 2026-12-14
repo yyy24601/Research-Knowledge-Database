@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2408.15657",
+  "doi": null,
+  "title": "TeFF: Tracking-enhanced Forgetting-free Few-shot 3D LiDAR Semantic Segmentation",
+  "year": 2024,
+  "venue": "IROS",
+  "ccf": "C",
+  "icore": "A",
+  "topics": [
+    "CLRD",
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "4178fce4e7edcb3b9e0ec5dc",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2408.15657v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2408.15657v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2408.15657",
+  "source_sha256": "b21bda6b55750694f59639591cdbd99de2958d12033c7f2d5eb90e0548d134c4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A few-shot semantic segmentation method for autonomous driving.",
+    "research_problem": "A few-shot semantic segmentation problem for autonomous driving",
+    "research_question": "A few-shot semantic segmentation problem",
+    "motivation": "to improve the model's ability to learn on novel classes",
+    "contributions": "A step forward in few-shot 3D LiDAR semantic segmentation",
+    "key_findings": "A few-shot semantic segmentation for autonomous driving"
+  }
+}

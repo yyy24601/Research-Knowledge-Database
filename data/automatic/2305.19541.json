@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2305.19541",
+  "doi": "10.1109/tmm.2023.3253301",
+  "title": "Few-Shot Speaker Identification Using Lightweight Prototypical Network with Feature Grouping and Interaction",
+  "year": 2023,
+  "venue": "IEEE Transactions on Multimedia",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "9b6fe7e8e4abe7156c153790",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2305.19541v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.19541v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.19541",
+  "source_sha256": "0924a03131fe10c65f6345a6916acafcabdb8629f43f02e7014ba7e2231cac39",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a lightweight prototypical network for few-shot speaker identification using a lightweight prototypical network.",
+    "research_problem": "A lightweight prototypical network for few-shot speaker identification",
+    "research_question": "A lightweight prototypical network for few-shot speaker identification",
+    "motivation": "A lightweight prototypical network for few-shot speaker identification",
+    "novelty": "A lightweight prototypical network with a lightweight embedding module",
+    "research_gap": "A lightweight prototypical network for few-shot speaker identification",
+    "key_insight": "A lightweight prototypical network for few-shot speaker identification",
+    "contributions": "A lightweight prototypical network for few-shot speaker identification",
+    "methodology": "A lightweight prototypical network",
+    "key_findings": "A lightweight prototypical network for few-shot speaker identification"
+  }
+}

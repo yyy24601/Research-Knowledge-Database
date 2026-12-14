@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2212.00465",
+  "doi": null,
+  "title": "FoPro: Few-Shot Guided Robust Webly-Supervised Prototypical Learning",
+  "year": 2023,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "970093198de77a6f8e07f93e",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2212.00465v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2212.00465v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2212.00465",
+  "source_sha256": "ffc00ec09663a4de6a189135b2818385d350e7cc877152d9c56855dbb2941f06",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Few-shot guided Prototypical representation learning",
+    "research_question": "Few-shot guided Prototypical representation learning method",
+    "motivation": "to leverage numerous and accessible data from the Internet",
+    "novelty": "Few-shot guided Prototypical",
+    "research_gap": "Few-shot guided Prototypical representation learning method",
+    "key_insight": "Few-shot guided Prototypical representation learning method",
+    "contributions": "Few-shot guided Prototypical representation learning",
+    "methodology": "Few-shot guided Prototypical representation learning",
+    "key_findings": "Few-shot guided Prototypical representation learning"
+  }
+}

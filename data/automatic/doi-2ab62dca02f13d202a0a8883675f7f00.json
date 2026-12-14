@@ -1,0 +1,42 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1609/aaai.v39i15.33770",
+  "title": "Few-Shot Audio-Visual Class-Incremental Learning with Temporal Prompting and Regularization",
+  "year": 2025,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning",
+    "parameter-efficient",
+    "regularization"
+  ],
+  "paper_id": "9de6b88d9ba53dd6817bd3db",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://doi.org/10.1609/aaai.v39i15.33770",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1609/aaai.v39i15.33770",
+  "source_provider": "crossref",
+  "source_identifier": "10.1609/aaai.v39i15.33770",
+  "source_sha256": "b2c3596eab0f7846f13c3bdab2fd94ee9ddb59de559cc89beaa3ad24a049b590",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A framework based on Vision Transformer to solve Few-Shot Audio-Visual Class-Incremental Learning (FS-AVCIL)",
+    "research_problem": "Few-Shot Audio-Visual Class-Incremental Learning",
+    "research_question": "The unexplored Few-Shot Audio-Visual Class-Incremental Learning (FS-AVCIL)",
+    "motivation": "to improve audio-visual classification",
+    "novelty": "A framework based on Vision Transformer to solve Few-Shot Audio-Visual Class-Incremental Learning",
+    "key_insight": "A framework based on Vision Transformer to solve Few-Shot Audio-Visual Class-Incremental Learning",
+    "contributions": "A framework based on Vision Transformer to solve Few-Shot Audio-Visual Class-Incremental Learning",
+    "methodology": "A framework based on Vision Transformer",
+    "key_findings": "A framework based on Vision Transformer to solve Few-Shot Audio-Visual Class-Incremental Learning"
+  }
+}

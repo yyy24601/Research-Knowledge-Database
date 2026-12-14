@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2309.13563",
+  "doi": null,
+  "title": "Multivariate Prototype Representation for Domain-Generalized Incremental Learning",
+  "year": 2024,
+  "venue": "Computer Vision and Image Understanding",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "continual-learning",
+    "prototype",
+    "prototype-learning",
+    "representation"
+  ],
+  "paper_id": "0b7c33914969a52226ea971b",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2309.13563v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2309.13563v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2309.13563",
+  "source_sha256": "0044d90a53e5648aed3aa0db2cba439d042d05d26ab105d83a232078dcec0928",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Domain-Generalized Class-Incremental Learning",
+    "research_question": "Domain-Generalized Class-Incremental Learning",
+    "key_insight": "Domain-Generalized Class-Incremental Learning",
+    "contributions": "Domain-Generalized Class-Incremental Learning",
+    "methodology": "Domain-Generalized Class-Incremental Learning"
+  }
+}

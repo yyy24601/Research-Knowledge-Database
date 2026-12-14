@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2204.09903",
+  "doi": null,
+  "title": "Beyond the Prototype: Divide-and-conquer Proxies for Few-shot Segmentation",
+  "year": 2022,
+  "venue": "IJCAI",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "3a5d71f3aa055a247d21452a",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2204.09903v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2204.09903v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2204.09903",
+  "source_sha256": "d9ca0bdbfd82eb2398cc3cbde94cd29d3885eacde0cff1c62980aca84e39222e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to develop appropriate and reliable information as a guide at the \"episode\" level",
+    "key_insight": "divide-and-conquer proxies",
+    "contributions": "A novel self-reasoning scheme",
+    "methodology": "A novel self-reasoning scheme"
+  }
+}

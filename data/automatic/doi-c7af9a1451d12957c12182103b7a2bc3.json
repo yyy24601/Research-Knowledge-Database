@@ -1,0 +1,38 @@
+{
+  "arxiv_id": null,
+  "doi": "10.21437/interspeech.2023-1610",
+  "title": "Few-shot Class-incremental Audio Classification Using Stochastic Classifier",
+  "year": 2023,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning"
+  ],
+  "paper_id": "a834a76f7b5cf16c39d5e052",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://openalex.org/W4385823439",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W4385823439",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W4385823439",
+  "source_sha256": "57c159ac3c9852716cb6623639f941514550d28edc3bb4b364c957b47168a7d6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "few-shot class-incremental audio classification",
+    "research_question": "A method for few-shot class-incremental audio classification",
+    "motivation": "to improve the accuracy and performance of existing audio classification methods",
+    "novelty": "Few-shot class-incremental audio classification",
+    "key_insight": "A method for few-shot class-incremental audio classification",
+    "contributions": "Few-shot class-incremental audio classification",
+    "methodology": "few-shot class-incremental audio classification"
+  }
+}

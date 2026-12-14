@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2109.13023",
+  "doi": null,
+  "title": "An Enhanced Span-based Decomposition Method for Few-Shot Sequence Labeling",
+  "year": 2022,
+  "venue": "NAACL",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "08a013734a21bc1d4997847d",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2109.13023v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2109.13023v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2109.13023",
+  "source_sha256": "f4097a470a387b24df292ae95043df78cf333f1e611f25f320548b021c5ed36a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "ESD is a Enhanced Span-based Decomposition method for Few-Shot Sequence Labeling.",
+    "motivation": "to generalize on an emerging, resource-scarce domain"
+  }
+}

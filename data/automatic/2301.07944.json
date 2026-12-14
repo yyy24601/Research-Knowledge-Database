@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2301.07944",
+  "doi": null,
+  "title": "Revisiting the Spatial and Temporal Modeling for Few-shot Action Recognition",
+  "year": 2023,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "34f3643884d899cbf60e1a02",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2301.07944v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2301.07944v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2301.07944",
+  "source_sha256": "755119e55575fd49e38257add3cf6b12fa6c21b07bd9d534e86abfd62b0df50d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve few-shot action recognition"
+  }
+}

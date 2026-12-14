@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2207.05068",
+  "doi": null,
+  "title": "Few-Shot Semantic Relation Prediction across Heterogeneous Graphs",
+  "year": 2023,
+  "venue": "IEEE Transactions on Knowledge and Data Engineering",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "7f10f76f8c04347d06a7c8ef",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2207.05068v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2207.05068v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2207.05068",
+  "source_sha256": "3862797cc5d673bade845590cf83d35037d3aa93637da9c475b5662fe9fbc983",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A novel and challenging problem of few-shot semantic relation prediction across heterogeneous graphs",
+    "novelty": "MetaGS is a meta-learning based graph neural network for Semantic relation prediction",
+    "conclusion": "MetaGS is a meta-learning based graph neural network for Semantic relation prediction",
+    "key_findings": "MetaGS is a meta-learning based graph neural network for Semantic relation prediction"
+  }
+}

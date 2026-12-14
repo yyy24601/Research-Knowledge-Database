@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2110.04474",
+  "doi": null,
+  "title": "A Mutual learning framework for Few-shot Sound Event Detection",
+  "year": 2022,
+  "venue": "ICASSP",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "135a509bb94925dfdc809681",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2110.04474v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2110.04474v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2110.04474",
+  "source_sha256": "fc4f4d3259d423e53a8f4fee8eb0f975dbb0cb1725666407e5e5845323430700",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel mutual learning framework with transductive learning aims at iteratively updating class prototypes and feature extractor.",
+    "research_problem": "few-shot bioacoustic event detection",
+    "research_question": "A novel mutual learning framework with transductive learning",
+    "motivation": "to improve the class prototypes and feature extractor",
+    "key_insight": "A novel mutual learning framework with transductive learning",
+    "contributions": "A novel mutual learning framework with transductive learning",
+    "methodology": "a novel mutual learning framework with transductive learning",
+    "key_findings": "A novel mutual learning framework with transductive learning"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/taslpro.2025.3610050",
+  "title": "Few-Shot Class-Incremental Audio Classification Using Pseudo-Incrementally Trained Embedding Learner and Continually Updated Stochastic Classifier",
+  "year": 2025,
+  "venue": "IEEE Transactions on Audio, Speech and Language Processing",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning"
+  ],
+  "paper_id": "749acfc5d9cd0a432d790718",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://openalex.org/W4414199237",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W4414199237",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W4414199237",
+  "source_sha256": "18ac75afc53b506665f2c8a9230c4cba5acc63b1d4e4d022a3df40b7e1429a89",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to achieve satisfactory FCAC performance"
+  }
+}

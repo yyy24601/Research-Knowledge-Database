@@ -1,0 +1,37 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/cvippr69607.2026.11604509",
+  "title": "GSPA-3D: Geometric-Semantic Prototype Augmentation for 3D FSCIL",
+  "year": 2026,
+  "venue": "Asia Conference on Computer Vision, Image Processing and Pattern Recognition (CVIPPR)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "1339010a0481d029e86a9bb4",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://openalex.org/W7169789053",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7169789053",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7169789053",
+  "source_sha256": "d708d09c991b3595d7eafee0f83a5793f041c3dc44f3f68c06d202a7c8b391d1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a geometric-semantic prototype augmentation framework for 3D few-shot class-incremental learning.",
+    "research_problem": "Few-shot class-incremental learning for 3D point cloud recognition",
+    "motivation": "to address catastrophic forgetting and unstable prototype estimation under extreme data scarcity",
+    "novelty": "GSPA-3D achieves a final accuracy of 79.5% on ModelNet40",
+    "conclusion": "GSPA-3D achieves a final accuracy of 79.5% on ModelNet40",
+    "key_findings": "GSPA-3D achieves a final accuracy of 79.5% on ModelNet40"
+  }
+}

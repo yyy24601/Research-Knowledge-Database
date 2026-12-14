@@ -1,0 +1,36 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1609/aaai.v35i2.16213",
+  "title": "Few-Shot Class-Incremental Learning via Relation Knowledge Distillation",
+  "year": 2021,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning",
+    "regularization"
+  ],
+  "paper_id": "7ef02985b66232d98b53b44a",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://doi.org/10.1609/aaai.v35i2.16213",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1609/aaai.v35i2.16213",
+  "source_provider": "crossref",
+  "source_identifier": "10.1609/aaai.v35i2.16213",
+  "source_sha256": "a7b90ed294d6740df0023cc3a9aa728c13c3ec2ecc5d763744e5bc2f8a27fb9e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Few-shot class incremental learning",
+    "key_insight": "exemplar relation distillation incremental learning framework",
+    "contributions": "exemplar relation distillation incremental learning framework",
+    "methodology": "exemplar relation distillation incremental learning framework"
+  }
+}

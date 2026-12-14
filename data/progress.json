@@ -1,53 +1,60 @@
 {
-  "distinct_cards": 268,
-  "focus_topic_candidates": 258,
-  "focus_intersection_candidates": 251,
-  "focus_minimum_screening_fields": 50,
+  "updated_utc": "2026-12-14T06:08:22.821360+00:00",
+  "distinct_cards": 329,
+  "source_provider_counts": {
+    "legacy_or_seed": 268,
+    "arxiv": 40,
+    "openalex": 17,
+    "crossref": 4
+  },
+  "focus_topic_candidates": 319,
+  "focus_intersection_candidates": 312,
+  "focus_minimum_screening_fields": 64,
   "focus_review_status": {
     "abstract_reviewed": 2,
-    "machine_candidate_unreviewed": 256
+    "machine_candidate_unreviewed": 317
   },
   "focus_marked_reviewed": 2,
   "focus_full_text_cards": 0,
   "focus_topic_counts": {
-    "few_shot": 205,
-    "prototype": 132,
-    "continual": 204,
-    "class_il": 148
+    "few_shot": 264,
+    "prototype": 180,
+    "continual": 224,
+    "class_il": 161
   },
   "all_field_counts": {
-    "research_gap": 63,
-    "research_problem": 160,
+    "research_gap": 77,
+    "research_problem": 196,
+    "key_insight": 164,
+    "contributions": 186,
+    "key_findings": 140,
+    "abstract_summary": 182,
     "core_mechanism": 3,
-    "key_findings": 112,
-    "contributions": 150,
-    "key_insight": 131,
-    "abstract_summary": 150,
-    "research_question": 97,
-    "methodology": 124,
-    "motivation": 203,
-    "novelty": 98,
-    "conclusion": 93,
+    "research_question": 123,
+    "methodology": 158,
+    "motivation": 253,
+    "novelty": 125,
+    "conclusion": 114,
     "future_work": 1
   },
   "focus_field_counts": {
-    "research_gap": 60,
-    "research_problem": 153,
+    "research_gap": 74,
+    "research_problem": 189,
+    "key_insight": 159,
+    "contributions": 179,
+    "key_findings": 134,
+    "abstract_summary": 177,
     "core_mechanism": 2,
-    "key_findings": 106,
-    "contributions": 143,
-    "key_insight": 126,
-    "abstract_summary": 145,
-    "research_question": 97,
-    "methodology": 119,
-    "motivation": 203,
-    "novelty": 98,
-    "conclusion": 93,
+    "research_question": 123,
+    "methodology": 153,
+    "motivation": 253,
+    "novelty": 125,
+    "conclusion": 114,
     "future_work": 1
   },
   "milestones": [
     100,
     1000
   ],
-  "note": "Topic labels are retrieval hints. Minimum field completeness is not accuracy verification. Milestones track focus-topic candidates separately from completeness and reviewed records."
+  "note": "Distinct identifier groups may contain residual cross-ID duplicates. Topic labels are retrieval hints. Minimum field completeness is not accuracy verification. Milestones track focus-topic candidates separately from completeness and reviewed records."
 }

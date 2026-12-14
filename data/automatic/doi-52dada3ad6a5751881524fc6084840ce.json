@@ -1,0 +1,37 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1088/1361-6501/aec0b8",
+  "title": "A few-shot class-incremental fault diagnosis model for non-analytical indicator diagrams based on serialization and contrastive learning",
+  "year": 2026,
+  "venue": "Measurement Science and Technology",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning",
+    "self-supervised-learning"
+  ],
+  "paper_id": "7175ed8c67ff640dd633f72d",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://doi.org/10.1088/1361-6501/aec0b8",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1088/1361-6501/aec0b8",
+  "source_provider": "crossref",
+  "source_identifier": "10.1088/1361-6501/aec0b8",
+  "source_sha256": "ee1d148c2b754e990ec95527d751e354987d794598036ba71319931e4b0fb68f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A serialization method for non-analytical indicator diagrams is proposed to improve diagnostic accuracy and catastrophic forgetting in Few-Shot Class-Incremental Learning.",
+    "research_problem": "Serialization and contrastive learning for non-analytical indicator diagrams",
+    "motivation": "A serialization method for non-analytical indicator diagrams",
+    "key_insight": "Serialization and contrastive learning",
+    "contributions": "Serialization and contrastive learning",
+    "methodology": "serialization and contrastive learning"
+  }
+}

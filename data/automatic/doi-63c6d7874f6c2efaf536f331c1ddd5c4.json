@@ -1,0 +1,40 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/cnml68938.2026.11453189",
+  "title": "Prototype-Enhanced Graph Prompt Learning for Few-Shot Node Classification",
+  "year": 2026,
+  "venue": "International Conference on Communication Networks and Machine Learning (CNML)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "051374a3e3f933117e433666",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://openalex.org/W7147674591",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7147674591",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7147674591",
+  "source_sha256": "a1e52fe540ee22b5e8530f0a9f8c34e637377f6b450facdae551b283f5462e34",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A prototype-enhanced graph prompt learning framework.",
+    "research_problem": "A prototype-enhanced graph prompt learning framework",
+    "research_question": "A prototype-enhanced graph prompt learning framework",
+    "motivation": "A prototype-enhanced graph prompt learning framework",
+    "novelty": "A prototype-enhanced graph prompt learning framework",
+    "conclusion": "A prototype-enhanced graph prompt learning framework",
+    "research_gap": "A prototype-enhanced graph prompt learning framework",
+    "key_insight": "A prototype-enhanced graph prompt learning framework",
+    "contributions": "A prototype-enhanced graph prompt learning framework",
+    "methodology": "A prototype-enhanced graph prompt learning framework",
+    "key_findings": "A prototype-enhanced graph prompt learning framework"
+  }
+}

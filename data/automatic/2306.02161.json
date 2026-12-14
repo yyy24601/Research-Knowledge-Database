@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2306.02161",
+  "doi": null,
+  "title": "Few-Shot Open-Set Learning for On-Device Customization of KeyWord Spotting Systems",
+  "year": 2023,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "5bad14dacdef78d6147742a3",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2306.02161v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2306.02161v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2306.02161",
+  "source_sha256": "740e993605c2e32667c8fbf0211a6d34fd42018ec76d384a963b2044c56bf6b0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A few-shot learning method for open-set KWS classification by combining a deep feature encoder and a prototype-based classifier.",
+    "research_problem": "A personalized KeyWord Spotting pipeline",
+    "research_question": "A personalized KeyWord Spotting pipeline",
+    "motivation": "A personalized KeyWord Spotting pipeline",
+    "novelty": "A few-shot learning method for open-set KWS classification",
+    "conclusion": "A few-shot learning method for open-set KWS classification",
+    "key_insight": "A few-shot learning method for open-set KWS classification",
+    "contributions": "A few-shot learning method for open-set KWS classification",
+    "methodology": "A few-shot learning method for open-set KWS classification",
+    "key_findings": "A few-shot learning method for open-set KWS classification"
+  }
+}

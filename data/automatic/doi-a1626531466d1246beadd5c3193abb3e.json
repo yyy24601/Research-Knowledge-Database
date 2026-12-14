@@ -1,0 +1,40 @@
+{
+  "arxiv_id": null,
+  "doi": "10.21437/interspeech.2024-1823",
+  "title": "Few-Shot Keyword-Incremental Learning with Total Calibration",
+  "year": 2024,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "few-shot-learning",
+    "uncertainty"
+  ],
+  "paper_id": "27687a3a2c4739bc8727e11b",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://openalex.org/W4402112528",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W4402112528",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W4402112528",
+  "source_sha256": "7d7b241e396086f252e012b2d1f337fac93f2cf622bfd3dff71b786aa508f974",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel few-shot class-incremental learning approach for keyword spotting.",
+    "research_problem": "Few-shot keyword-Incremental Learning with total caLibration",
+    "research_question": "A novel few-shot keyword-Incremental Learning with total caLibration",
+    "motivation": "A novel few-shot class-incremental learning approach for keyword spotting",
+    "novelty": "Few-shot keyword-Incremental Learning with total caLibration",
+    "conclusion": "FILL is a novel few-shot class-incremental learning approach for keyword spotting",
+    "key_insight": "Few-shot keyword-Incremental Learning with total caLibration",
+    "contributions": "Few-shot keyword-Incremental Learning with total caLibration",
+    "methodology": "Few-shot keyword-Incremental Learning with total caLibration",
+    "key_findings": "Few-shot keyword-Incremental Learning with total caLibration"
+  }
+}

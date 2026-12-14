@@ -1,0 +1,36 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/taslp.2024.3385287",
+  "title": "Few-Shot Class-Incremental Audio Classification With Adaptive Mitigation of Forgetting and Overfitting",
+  "year": 2024,
+  "venue": "IEEE/ACM Transactions on Audio, Speech, and Language Processing",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning"
+  ],
+  "paper_id": "7a24e7677a428ad15df2978b",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://openalex.org/W4394564382",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W4394564382",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W4394564382",
+  "source_sha256": "1df244f1f7f3d1b2b9b2fc1e909ff4c64ff090b39468aea6355b6806d4295757",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Few-shot Class-incremental Audio Classification",
+    "motivation": "to improve the model's stability",
+    "key_insight": "A few-shot Class-incremental Audio Classification method",
+    "contributions": "A method for Few-shot Class-incremental Audio Classification",
+    "methodology": "A few-shot Class-incremental Audio Classification method"
+  }
+}

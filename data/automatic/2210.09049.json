@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2210.09049",
+  "doi": null,
+  "title": "SpanProto: A Two-stage Span-based Prototypical Network for Few-shot Named Entity Recognition",
+  "year": 2022,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "e8d15e83fa83f2d549d9f399",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2210.09049v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2210.09049v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2210.09049",
+  "source_sha256": "bb30b4997cdf07891a797c477deb5ecf704e5abed4fbea086fa26bd2b3e8b125",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Few-shot Named Entity Recognition",
+    "research_question": "A seminal span-based prototypical network",
+    "motivation": "A seminal span-based prototypical network",
+    "novelty": "A seminal span-based prototypical network",
+    "key_insight": "A seminal span-based prototypical network",
+    "contributions": "A seminal span-based prototypical network",
+    "methodology": "A seminal span-based prototypical network"
+  }
+}

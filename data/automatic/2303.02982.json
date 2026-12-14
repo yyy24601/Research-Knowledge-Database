@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2303.02982",
+  "doi": null,
+  "title": "CLIP-guided Prototype Modulating for Few-shot Action Recognition",
+  "year": 2023,
+  "venue": "International Journal of Computer Vision",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "1cdedaea724198a0746f9f12",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2303.02982v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.02982v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.02982",
+  "source_sha256": "9ae9a5e105c7df2914c48de91ce054b911acb1ec50591a05e03a01fa94086f65",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a CLIP-guided prototype modulating framework called CLIP-FSAR."
+  }
+}

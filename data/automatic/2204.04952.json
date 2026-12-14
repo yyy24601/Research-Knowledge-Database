@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2204.04952",
+  "doi": null,
+  "title": "MGIMN: Multi-Grained Interactive Matching Network for Few-shot Text Classification",
+  "year": 2022,
+  "venue": "NAACL",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "513a579d6dd2204357533d89",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2204.04952v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2204.04952v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2204.04952",
+  "source_sha256": "3a818f8cff3f96c5c9d2393fc3b476ce3ee9845c5281f19df0eb8060b56a8c1e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A meta-learning based method for class-wise matching.",
+    "key_findings": "Meta-learning based method MGIMN"
+  }
+}

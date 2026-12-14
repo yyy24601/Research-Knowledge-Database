@@ -1,0 +1,35 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/smc63593.2026.11789268",
+  "title": "Prototype-Guided Cross-Modal Contextualization for Few-Shot Class-Incremental Learning *",
+  "year": 2026,
+  "venue": "Conference proceedings/Conference proceedings - IEEE International Conference on Systems, Man, and Cybernetics",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "1d02037b5b0b551253aee98d",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://openalex.org/W7239725018",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7239725018",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7239725018",
+  "source_sha256": "efc38269c49cad1c345aaa3ef3690c881f39450c7765406b212cb6f015bbfe6c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose prototype-guided cross-modal contextualization (PGC) to improve the prediction robustness of few-shot class-incremental learning.",
+    "conclusion": "We propose prototype-guided cross-modal contextualization (PGC)",
+    "methodology": "prototype-guided cross-modal contextualization",
+    "key_findings": "A prototype-guided cross-modal contextualization method"
+  }
+}

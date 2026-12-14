@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2307.01515",
+  "doi": "10.1109/tcsvt.2024.3456127",
+  "title": "LPN: Language-guided Prototypical Network for few-shot classification",
+  "year": 2025,
+  "venue": "IEEE Transactions on Circuits and Systems for Video Technology",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "5564d9b016fd0dfe7ca32eac",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2307.01515v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2307.01515v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2307.01515",
+  "source_sha256": "aa3b09c7477e7c3acf10251831c57221cab62a1d17e9ba7a6794de648a52f811",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A Language-guided Prototypical Network for Few-shot Classification",
+    "motivation": "A language-guided prototypical network for few-shot classification",
+    "novelty": "A Language-guided Prototypical Network for Few-shot Classification",
+    "research_gap": "A Language-guided Prototypical Network for Few-shot Classification",
+    "key_insight": "A Language-guided Prototypical Network for Few-shot Classification",
+    "contributions": "A Language-guided Prototypical Network for Few-shot Classification",
+    "methodology": "A Language-guided Prototypical Network for Few-shot Classification"
+  }
+}

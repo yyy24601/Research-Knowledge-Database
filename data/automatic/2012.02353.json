@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2012.02353",
+  "doi": null,
+  "title": "Few-Shot Event Detection with Prototypical Amortized Conditional Random Field",
+  "year": 2021,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "578f1f2c2a601a0acccef3ef",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2012.02353v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2012.02353v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2012.02353",
+  "source_sha256": "bcb018ebd58b90d9011aba86d32ea33b1c2fd1ce701fbcbfc67284b414e7a877",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel unified model for event detection",
+    "motivation": "to solve event detection"
+  }
+}

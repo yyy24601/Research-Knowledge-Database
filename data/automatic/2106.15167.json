@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2106.15167",
+  "doi": null,
+  "title": "Learning from Miscellaneous Other-Class Words for Few-shot Named Entity Recognition",
+  "year": 2021,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "8316b5cd169987442f49eac9",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2106.15167v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2106.15167v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2106.15167",
+  "source_sha256": "31669a0b9c71ae48bd7078fec1bfd026447f142a2a4a380e58ad56fc0db0bf3c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Mining Undefined Classes from Other-class",
+    "motivation": "to improve few-shot Named Entity Recognition",
+    "novelty": "Mining Undefined Classes from Other-class",
+    "research_gap": "Mining Undefined Classes from Other-class",
+    "key_insight": "Mining Undefined Classes from Other-class",
+    "contributions": "Mining Undefined Classes from Other-class",
+    "methodology": "Mining Undefined Classes from Other-class",
+    "key_findings": "Mining Undefined Classes from Other-class"
+  }
+}

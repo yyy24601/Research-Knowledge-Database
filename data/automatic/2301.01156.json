@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2301.01156",
+  "doi": null,
+  "title": "Reference Twice: A Simple and Unified Baseline for Few-Shot Instance Segmentation",
+  "year": 2024,
+  "venue": "TPAMI",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "44fc361a32d816ecbb49f1a4",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2301.01156v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2301.01156v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2301.01156",
+  "source_sha256": "47495cc7250ade372da7e1a7d7ac5db877bd0a0052c079ae160174fddc7dfbb5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Few-Shot Instance Segmentation",
+    "research_question": "A novel transformer-based baseline that avoids overfitting",
+    "motivation": "A novel transformer-based baseline that avoids overfitting",
+    "novelty": "A novel transformer-based baseline that avoids overfitting",
+    "conclusion": "A novel transformer-based baseline that avoids overfitting",
+    "research_gap": "A novel transformer-based baseline that avoids overfitting",
+    "contributions": "A novel transformer-based baseline that avoids overfitting",
+    "key_findings": "A novel transformer-based baseline that avoids overfitting"
+  }
+}

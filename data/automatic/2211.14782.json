@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2211.14782",
+  "doi": null,
+  "title": "Breaking Immutable: Information-Coupled Prototype Elaboration for Few-Shot Object Detection",
+  "year": 2023,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "3fb59d9f73d21444d207f892",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2211.14782v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2211.14782v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2211.14782",
+  "source_sha256": "9ff95c090d99cf1312814a6f8aa0c6487b9849e524e12639069aa575ab9c08f1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose an Information-Coupled Prototype Elaboration method to generate specific and representative prototypes for each query image.",
+    "research_problem": "A method for generating specific and representative prototypes for each query image",
+    "research_question": "A method to generate specific and representative prototypes for each query image",
+    "motivation": "to generate specific and representative prototypes for each query image",
+    "novelty": "A method to generate specific and representative prototypes for each query image",
+    "conclusion": "We propose an Information-Coupled Prototype Elaboration method to generate specific and representative prototypes for each query image.",
+    "research_gap": "A method to generate specific and representative prototypes for each query image",
+    "key_insight": "A method to generate specific and representative prototypes for each query image",
+    "contributions": "A method for generating specific and representative prototypes for each query image",
+    "key_findings": "A method to generate specific and representative prototypes for each query image"
+  }
+}
