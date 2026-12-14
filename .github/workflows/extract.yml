@@ -58,6 +58,9 @@ jobs:
           set -euo pipefail
           python -m py_compile rkd/*.py
           python rkd/rkd.py --db "$RUNNER_TEMP/rkd.sqlite" build | tee "$RUNNER_TEMP/import-summary.json"
+      - name: Validate recovery logic
+        if: steps.budget.outputs.minutes != '0'
+        run: python -m unittest discover -s tests -p 'test_*.py'
       - name: Install CPU inference dependencies
         if: steps.budget.outputs.minutes != '0'
         run: |
@@ -72,6 +75,7 @@ jobs:
           set -euo pipefail
           end=$(( $(cat "$RUNNER_TEMP/rkd-session-start") + SESSION_MINUTES * 60 ))
           batch=0
+          failures=0
           mkdir -p data
           cp "$RUNNER_TEMP/import-summary.json" data/import-summary.json
           persist() {
@@ -93,12 +97,45 @@ jobs:
             rc=0
             python rkd/extract.py --db "$RUNNER_TEMP/rkd.sqlite" --limit 80 --minutes "$minutes" || rc=$?
             persist
-            if [ "$rc" -ne 0 ]; then exit "$rc"; fi
-            if python -c 'import json,sys; s=json.load(open("data/pilot-status.json")); c=s.get("counts",{}); sys.exit(0 if not s.get("requested") or s.get("provider_error") or not c.get("returned") else 1)'; then
-              echo "Provider unavailable or queue exhausted; stop until the next scheduled session."
-              break
+            # Save first, then recover transient errors within the session budget.
+            if [ "$rc" -ne 0 ]; then
+              failures=$((failures+1))
+              delay=$((120 * failures))
+              if [ "$delay" -gt 900 ]; then delay=900; fi
+              if [ "$failures" -ge 3 ]; then
+                echo "::warning::Repeated extraction errors; preserve checkpoints and allow watchdog to restart later."
+                exit "$rc"
+              fi
+            else
+              failures=0
+              delay=$(python - <<'PY'
+          import json,time
+          s=json.load(open("data/pilot-status.json"))
+          c=s.get("counts",{})
+          if not s.get("requested"): print(900)
+          elif not c.get("returned"): print(300)
+          elif not c.get("papers_extracted") and not c.get("retained_previous"): print(120)
+          else: print(15)
+          PY
+              )
             fi
+            if [ "$(( $(date +%s) + delay + 600 ))" -ge "$end" ]; then break; fi
+            echo "Checkpoint saved; next batch after ${delay}s (provider-specific cooldowns remain enforced)."
+            sleep "$delay"
           done
+      - name: Preserve recovery state after interruption
+        if: always() && steps.budget.outputs.minutes != '0'
+        uses: actions/upload-artifact@v4
+        with:
+          name: rkd-recovery-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            data/automatic/
+            data/provider-state.json
+            data/extraction-attempts.json
+            data/pilot-status.json
+            data/progress.json
+          if-no-files-found: ignore
+          retention-days: 3
       - name: Clean temporary source database
         if: always()
         run: rm -f "$RUNNER_TEMP/rkd.sqlite"
