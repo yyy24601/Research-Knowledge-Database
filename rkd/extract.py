@@ -35,7 +35,8 @@ def acceptable(s,source):
     if not s or len(words(s))<4 or len(words(s))>65 or s.casefold().strip(". ") in {"not stated","not specified","unknown","not available"}:return False
     if re.search(r"\b(?:as an ai|cannot answer|not stated|not specified|unknown)\b",s,re.I):return False
     a=words(s);b=words(source)
-    if len(a)>=12 and any(tuple(a[i:i+12]) in {tuple(b[j:j+12]) for j in range(max(0,len(b)-11))} for i in range(len(a)-11)):return False
+    source_ngrams={tuple(b[j:j+12]) for j in range(max(0,len(b)-11))}
+    if len(a)>=12 and any(tuple(a[i:i+12]) in source_ngrams for i in range(len(a)-11)):return False
     if any(n not in source for n in re.findall(r"\b\d+(?:\.\d+)?%?\b",s)):return False
     return True
 
@@ -70,16 +71,35 @@ def main():
     for r in rows:
         chosen.setdefault(r["arxiv_id"],r)
         if len(chosen)>=max(1,min(a.limit,80)):break
+    started=time.monotonic()
     status={"requested":len(chosen),"source_revision":subprocess.check_output(["git","-C",str(rkd.ROOT),"rev-parse","HEAD"],text=True).strip(),"counts":{}}
     counts=Counter();OUT.mkdir(parents=True,exist_ok=True)
     try:
         if not chosen:return
-        try:entries=evidence_source(list(chosen))
-        except HTTPError as e:
-            counts["provider_http_"+str(e.code)]+=1
-            status["provider_error"]="arXiv HTTP "+str(e.code)+"; stop without repeated requests"
-            return
+        entries=[]
+        selected=list(chosen)
+        for start in range(0,len(selected),20):
+            if time.monotonic()+180>=deadline:break
+            ids=selected[start:start+20]
+            try:
+                batch=evidence_source(ids)
+            except HTTPError as e:
+                counts["provider_http_"+str(e.code)]+=1
+                status["provider_error"]="arXiv HTTP "+str(e.code)+"; preserve earlier results and back off"
+                if e.code==429:
+                    try:status["retry_after_seconds"]=max(300,int(e.headers.get("Retry-After","300")))
+                    except (ValueError,TypeError):status["retry_after_seconds"]=300
+                break
+            except (TimeoutError,OSError,ET.ParseError) as e:
+                status["provider_error"]=type(e).__name__
+                break
+            entries.extend(batch)
+            returned={rkd.norm_id(ent.findtext("a:id",default="",namespaces=NS),"arxiv_id") for ent in batch}
+            for aid in ids:
+                if aid not in returned:attempts[aid]={"time":time.time(),"state":"not_returned"}
+            if start+20<len(selected):time.sleep(15)
         counts["returned"]=len(entries)
+        if not entries:return
         from transformers import AutoTokenizer, AutoModelForSeq2SeqLM
         import torch
         torch.set_num_threads(min(4,os.cpu_count() or 2))
@@ -137,6 +157,7 @@ def main():
         raise
     finally:
         status["counts"]=dict(counts)
+        status["elapsed_seconds"]=round(time.monotonic()-started,1)
         atomic(ATTEMPTS,attempts)
         atomic(STATE,status)
         print(json.dumps(status,ensure_ascii=False))
