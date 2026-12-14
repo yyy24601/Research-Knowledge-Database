@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2605.26857",
+  "doi": null,
+  "title": "Generalist Graph Anomaly Detection via Prototype-Based Distillation",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "graph-learning",
+    "model-compression",
+    "prototype-learning"
+  ],
+  "paper_id": "5413ffc768a872ffb774c3c8",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2605.26857v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.26857v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.26857",
+  "source_sha256": "09db5fc704ad36f0b00b3ec8821ba400e072858f41b764803251a41e05fb38d7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "ProMoS is a novel unsupervised generalist GAD framework that detects anomalies by modeling the abundant normality in unlabeled data.",
+    "motivation": "to train a single detector transferable across new graphs",
+    "key_findings": "ProMoS is the first unsupervised generalist GAD framework"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2606.12258",
+  "doi": null,
+  "title": "Bridging Day and Night: Unsupervised Cross-Domain Re-Identification with Synergistic Prompt and Prototype Learning",
+  "year": 2026,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "prototype-learning",
+    "representation-learning"
+  ],
+  "paper_id": "78581aab83274781ce0c6e50",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2606.12258v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.12258v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.12258",
+  "source_sha256": "61ae926562986614c5e98f3ff21c5a4950ec8ff8c7c794bb0c22acd8d879da04",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel framework for unsupervised day-night re-identification",
+    "motivation": "A novel framework for unsupervised day-night re-identification",
+    "contributions": "A novel framework for unsupervised day-night re-identification",
+    "key_findings": "A novel framework for unsupervised day-night re-identification"
+  }
+}

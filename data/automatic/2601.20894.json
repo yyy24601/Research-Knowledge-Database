@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2601.20894",
+  "doi": null,
+  "title": "Is Parameter Isolation Better for Prompt-Based Continual Learning?",
+  "year": 2026,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "parameter-efficient"
+  ],
+  "paper_id": "5cd8b0f07df28819d16d03d2",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2601.20894v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.20894v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.20894",
+  "source_sha256": "e5868bd2f17c8a256d19305a5cab6e0c1c12ca72f1dbef2c7ecbb942cce70f76",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A prompt-sharing framework for continual learning.",
+    "research_problem": "A prompt-sharing framework",
+    "research_question": "A prompt-sharing framework",
+    "motivation": "to address catastrophic forgetting",
+    "novelty": "A prompt-sharing framework",
+    "conclusion": "A prompt-sharing framework",
+    "research_gap": "A prompt-sharing framework",
+    "key_insight": "A prompt-sharing framework",
+    "contributions": "A prompt-sharing framework",
+    "key_findings": "A prompt-sharing framework"
+  }
+}

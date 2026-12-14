@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2509.21730",
+  "doi": null,
+  "title": "ProPerSim: Developing Proactive and Personalized AI Assistants through User-Assistant Simulation",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "588cab30a9005a25b7c13051",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2509.21730v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.21730v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.21730",
+  "source_sha256": "2e24cecb392ce2c95b9f31b56216b7d7f286eac3a1a3ea4812bd4e0e8ec0e384",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to bridge the gap"
+  }
+}

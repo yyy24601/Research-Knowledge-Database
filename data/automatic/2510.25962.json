@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2510.25962",
+  "doi": null,
+  "title": "On the Dataless Training of Neural Networks",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "6fc6467e1a082c62467e3ca4",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2510.25962v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.25962v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.25962",
+  "source_sha256": "699feb219be388047e27f17ab0cdc7d71321ab635400909e6544dfe794f12073",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A dataless neural network setting for optimization.",
+    "research_problem": "A dataless neural network setting for optimization",
+    "research_question": "A dataless setting for optimization",
+    "motivation": "to optimize in the training-data-free setting",
+    "contributions": "A survey of neural networks for optimization in the training-data-free setting",
+    "key_findings": "A dataless neural network setting"
+  }
+}

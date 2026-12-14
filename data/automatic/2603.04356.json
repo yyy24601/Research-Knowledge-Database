@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2603.04356",
+  "doi": null,
+  "title": "RoboCasa365: A Large-Scale Simulation Framework for Training and Benchmarking Generalist Robots",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "RRL",
+    "multi-task-learning"
+  ],
+  "paper_id": "67e735483a29217ddcc3d60d",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2603.04356v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.04356v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.04356",
+  "source_sha256": "c52fcfe76db730575388ad96bd50fd39ef81fcd5ff6a6d5790713764a4f71ecc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "RoboCasa365 is a comprehensive simulation benchmark for household mobile manipulation.",
+    "conclusion": "RoboCasa365 is a comprehensive simulation benchmark for systematic evaluation"
+  }
+}

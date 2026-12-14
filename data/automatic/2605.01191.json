@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2605.01191",
+  "doi": null,
+  "title": "Sentinel-VLA: A Metacognitive VLA Model with Active Status Monitoring for Dynamic Reasoning and Error Recovery",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "605c7a1ff842b919c10f9544",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2605.01191v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.01191v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.01191",
+  "source_sha256": "c463e2ff036537024078e4f40605ed7eec9abc09dba867a8b11cf1d604709237",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the performance of vision-language-action models",
+    "novelty": "Sentinel-VLA improves task success rate by over 30% compared to the SOTA model"
+  }
+}

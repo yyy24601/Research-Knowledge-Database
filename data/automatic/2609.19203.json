@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2609.19203",
+  "doi": null,
+  "title": "Position: It is Time to Virtualize Foundation Models with a Self-evolving Operating System Layer",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "66788ebada1999819a11bfcd",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2609.19203v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.19203v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.19203",
+  "source_sha256": "a7a4a37e2e8d886a9021e197c31a454afb31a0477fcccd895c4eb33b7612dc87",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A Foundation Model Operating System (FMOS) is needed to virtualize foundation models.",
+    "research_problem": "Foundation Model Operating System",
+    "motivation": "to make AI applications more efficient",
+    "novelty": "The FMOS virtualizes FM interactions analogous to how virtual machines abstract physical hardware",
+    "conclusion": "Foundation Model Operating System (FMOS)",
+    "key_insight": "Foundation Model Operating System",
+    "contributions": "Foundation Model Operating System",
+    "methodology": "Foundation Model Operating System"
+  }
+}

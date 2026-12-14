@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2601.18510",
+  "doi": null,
+  "title": "Just-In-Time Reinforcement Learning: Continual Learning in LLM Agents Without Gradient Updates",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "RRL",
+    "continual-learning",
+    "meta-learning",
+    "reinforcement-learning"
+  ],
+  "paper_id": "67687ea6429921deb0dca6af",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2601.18510v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.18510v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.18510",
+  "source_sha256": "dc9c5be61bcb651361adba968937aabda7a399d464e39d0a1d254c6c3be72e9d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Just-In-Time Reinforcement Learning",
+    "research_question": "Just-In-Time Reinforcement Learning",
+    "motivation": "Just-In-Time Reinforcement Learning",
+    "novelty": "Just-In-Time Reinforcement Learning",
+    "conclusion": "Just-In-Time Reinforcement Learning",
+    "key_insight": "Just-In-Time Reinforcement Learning",
+    "contributions": "Just-In-Time Reinforcement Learning",
+    "methodology": "Just-In-Time Reinforcement Learning",
+    "key_findings": "Just-In-Time Reinforcement Learning"
+  }
+}

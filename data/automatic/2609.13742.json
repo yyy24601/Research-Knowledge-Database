@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2609.13742",
+  "doi": null,
+  "title": "Hyper-LLaVA: Hyperbolic Uncertainty-aware Modality-Balanced Routing for Multimodal Continual Instruction Tuning",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "modular",
+    "uncertainty"
+  ],
+  "paper_id": "6de78ae5fb526d5226100554",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2609.13742v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.13742v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.13742",
+  "source_sha256": "4f4418a7ba91a5bd369ad60d7cf9a61c096627d9d1e4d00b3a2c9bf954be608c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Hyperbolic Uncertainty-aware Modality-Balanced Routing (Hyper-LLaVA) improves parameter routing capacity based on cross-modality task feature uncertainty modeling.",
+    "research_problem": "Hyperbolic Uncertainty-aware Modality-Balanced Routing",
+    "research_question": "Hyperbolic Uncertainty-aware Modality-Balanced Routing",
+    "novelty": "Hyperbolic Uncertainty-aware Modality-Balanced Routing",
+    "conclusion": "Hyperbolic Uncertainty-aware Modality-Balanced Routing",
+    "research_gap": "Hyperbolic Uncertainty-aware Modality-Balanced Routing",
+    "key_insight": "Hyperbolic Uncertainty-aware Modality-Balanced Routing",
+    "contributions": "Hyperbolic Uncertainty-aware Modality-Balanced Routing",
+    "methodology": "Hyperbolic Uncertainty-aware Modality-Balanced Routing",
+    "key_findings": "Hyperbolic Uncertainty-aware Modality-Balanced Routing"
+  }
+}

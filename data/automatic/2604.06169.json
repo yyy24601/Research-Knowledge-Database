@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2604.06169",
+  "doi": null,
+  "title": "In-Place Test-Time Training",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "81c7ce962d63c3eba27eb57c",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2604.06169v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.06169v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.06169",
+  "source_sha256": "c77d759c6f4127e135e93dfa1884b6fb2b523b7e128edd14f4cd482cf862f1e7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "In-Place Test-Time Training (In-Place TTT) is a framework that seamlessly endows LLMs with Test-Time Training ability.",
+    "research_problem": "In-Place Test-Time Training",
+    "research_question": "In-Place Test-Time Training",
+    "motivation": "To improve language modeling",
+    "novelty": "In-Place Test-Time Training",
+    "conclusion": "In-Place Test-Time Training (In-Place TTT) is a promising step towards a paradigm of continual learning in LLMs.",
+    "key_insight": "In-Place Test-Time Training",
+    "contributions": "In-Place Test-Time Training",
+    "methodology": "In-Place Test-Time Training",
+    "key_findings": "In-Place Test-Time Training"
+  }
+}

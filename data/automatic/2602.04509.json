@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2602.04509",
+  "doi": null,
+  "title": "Model-Dowser: Data-Free Importance Probing to Mitigate Catastrophic Forgetting in Multimodal Large Language Models",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "535776d870c1a240b4a727f7",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2602.04509v7",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.04509v7",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.04509",
+  "source_sha256": "4a9e1ceb3ae07eb05b1828ffde1312be41286d9e5e9d94fe8d5599d22734317f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Model-Dowser is a novel sparse fine-tuning approach for multimodal large language models.",
+    "motivation": "to improve performance on downstream applications",
+    "key_findings": "Model-Dowser effectively mitigates catastrophic forgetting and consistently outperforms prior methods"
+  }
+}

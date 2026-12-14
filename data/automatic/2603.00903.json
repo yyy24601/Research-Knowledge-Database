@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2603.00903",
+  "doi": null,
+  "title": "Principled Fast and Meta Knowledge Learners for Continual Reinforcement Learning",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "865e3ac02864d7d0aa96e92d",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2603.00903v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.00903v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.00903",
+  "source_sha256": "ecb902bad5f6138bed011ee2df2aeb1de1b66ae9b10c4e50ccb62ab3f680ab66",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A dual-learner framework for continual Reinforcement Learning",
+    "research_question": "A dual-learner framework",
+    "motivation": "to address continual Reinforcement Learning problems",
+    "novelty": "The meta learner incrementally integrates new experiences by explicitly minimizing catastrophic forgetting",
+    "conclusion": "The meta learner incrementally integrates new experiences by explicitly minimizing catastrophic forgetting",
+    "contributions": "A dual-learner framework",
+    "key_findings": "The meta learner incrementally integrates new experiences by explicitly minimizing catastrophic forgetting"
+  }
+}

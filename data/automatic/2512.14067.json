@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2512.14067",
+  "doi": null,
+  "title": "Efficient-DLM: From Autoregressive to Diffusion Language Models, and Beyond in Speed",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "6424357e1ecda0e5fbee98ee",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2512.14067v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.14067v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.14067",
+  "source_sha256": "5ea9f7dbcf950b4e80baecc2d4d3f61bce7006cf9b84aa785b1090d4297b13e6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "AR-to-dLM conversion",
+    "motivation": "To improve learning efficiency and improve accuracy",
+    "key_insight": "A continuous pretraining scheme with a block-wise attention pattern",
+    "methodology": "AR-to-dLM conversion"
+  }
+}

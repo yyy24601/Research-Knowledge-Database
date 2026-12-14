@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2601.05858",
+  "doi": null,
+  "title": "CLewR: Curriculum Learning with Restarts for Machine Translation Preference Learning",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "6cb6c647b36a3631ca2a4e67",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2601.05858v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.05858v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.05858",
+  "source_sha256": "0ba372eb2c1d3560bc435a469def6477e5bfff632dd9e9814ce250287ee93957",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We introduce a novel curriculum learning strategy with restarts (CLewR) to improve MT performance.",
+    "research_problem": "curriculum learning strategy with restarts",
+    "research_question": "curriculum learning strategy with restarts",
+    "motivation": "to improve MT performance",
+    "novelty": "curriculum learning strategy with restarts",
+    "key_insight": "curriculum learning strategy with restarts",
+    "methodology": "curriculum learning strategy with restarts",
+    "key_findings": "curriculum learning strategy with restarts"
+  }
+}

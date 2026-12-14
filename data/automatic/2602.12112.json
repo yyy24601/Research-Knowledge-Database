@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2602.12112",
+  "doi": null,
+  "title": "Few-Shot Design Optimization by Exploiting Auxiliary Information",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "gradient-conflict"
+  ],
+  "paper_id": "8a32e17b2718e8f9158c4a1b",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2602.12112v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.12112v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.12112",
+  "source_sha256": "ad851b14fd059dc2fb0784ae795c679b9fff7f27f43f9d7ae91d204aaed96df8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel approach for accelerating optimization of design tasks by utilizing auxiliary feedback to achieve more accurate few-shot prediction and faster optimization.",
+    "research_problem": "A novel design problem and large-scale benchmark for the latter",
+    "research_question": "A novel design problem and large-scale benchmark for the latter",
+    "motivation": "A novel approach for accelerating optimization of design tasks",
+    "conclusion": "We develop a novel approach for accelerating optimization of design tasks beyond the task history.",
+    "research_gap": "We develop a novel approach for accelerating optimization of design tasks beyond the task history.",
+    "key_insight": "A novel approach for accelerating optimization of design tasks",
+    "contributions": "A novel approach for accelerating optimization of design tasks",
+    "methodology": "A novel approach for accelerating optimization of design tasks",
+    "key_findings": "We develop a novel approach for accelerating optimization of design tasks beyond the task history."
+  }
+}

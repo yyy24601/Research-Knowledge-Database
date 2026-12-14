@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2607.02423",
+  "doi": null,
+  "title": "Neuron-Aware Active Few-Shot Learning for LLMs",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "5506ff8b80df24f2e82be328",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2607.02423v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.02423v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.02423",
+  "source_sha256": "06fecff64bff6e4cc8faf72cd919268ac7ce37113c4e5fd00fb52a5d3788f1bf",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "NeuFS is a neuron-aware Active Few-Shot Learning framework that addresses the problem of identifying few-shot samples and identifying informative and challenging few-shot samples.",
+    "motivation": "To bridge knowledge gaps",
+    "conclusion": "NeuFS is a Neuron-Aware Active Few-Shot Learning framework that addresses the knowledge gaps in Active Few-Shot Learning."
+  }
+}

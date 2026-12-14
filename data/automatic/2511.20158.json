@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2511.20158",
+  "doi": null,
+  "title": "Harmonious Parameter Adaptation in Continual Visual Instruction Tuning for Safety-Aligned MLLMs",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "75447138117948b627d2ebe5",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2511.20158v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.20158v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.20158",
+  "source_sha256": "776c0b33071c5c84c13a9088b846b54dfd3ba015f71a96fefeb6456765a31b85",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose Harmonious Parameter Adaptation (HPA) for safety-aligned multimodal large language models.",
+    "research_question": "Achieving a harmonious balance between safety and task performance",
+    "motivation": "to mitigate potential risks"
+  }
+}

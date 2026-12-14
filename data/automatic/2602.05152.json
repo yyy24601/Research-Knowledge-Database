@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2602.05152",
+  "doi": null,
+  "title": "RAG without Forgetting: Continual Query-Infused Key Memory",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "538cd30735da1db6079eda92",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2602.05152v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.05152v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.05152",
+  "source_sha256": "bd4a4c88c46262831c330afef645a6fdadb9b70b49d2236627dff9be20890f5e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Evolving Retrieval Memory (ERM) is a training-free framework that transforms query-time gains into persistent retrieval improvements."
+  }
+}

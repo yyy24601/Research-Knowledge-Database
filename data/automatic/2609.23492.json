@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2609.23492",
+  "doi": null,
+  "title": "CE$^4$L: Continual Ego, Exo, and Ego-Exo Learning",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "7d589617d52759540474833d",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2609.23492v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.23492v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.23492",
+  "source_sha256": "8487bce517b5da2c4a77b76ee5188a070bc0fc658a3643e3044d135d6523c313",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Continual Ego, Exo, and Ego-Exo Learning",
+    "research_question": "Continual Ego, Exo, and Ego-Exo Learning",
+    "motivation": "Continual Ego, Exo, and Ego-Exo Learning",
+    "novelty": "Continual Ego, Exo, and Ego-Exo Learning",
+    "conclusion": "Continual Ego, Exo, and Ego-Exo Learning",
+    "key_insight": "Video Incremental Subspace-routed Task Adapters",
+    "contributions": "Continual Ego, Exo, and Ego-Exo Learning",
+    "methodology": "Continual Ego, Exo, and Ego-Exo Learning",
+    "key_findings": "Continual Ego, Exo, and Ego-Exo Learning"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2603.00624",
+  "doi": null,
+  "title": "IDER: IDempotent Experience Replay for Reliable Continual Learning",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "5e97dd85bf9bb5f7b4ed9a18",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2603.00624v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.00624v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.00624",
+  "source_sha256": "b5f44c18c108fc3c6c3fb03256609ba22e1076dfe3e32418bdbed65ccfa49aca",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose idempotent experience replay (IDER) to improve prediction reliability and accuracy while simultaneously boosting accuracy and reducing forgetting.",
+    "conclusion": "We propose idempotent experience replay (IDER)"
+  }
+}

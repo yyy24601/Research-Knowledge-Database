@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2601.08499",
+  "doi": null,
+  "title": "EfficientFSL: Enhancing Few-Shot Classification via Query-Only Tuning in Vision Transformers",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "6ad6bd31fcc8a6c890bc751f",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2601.08499v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.08499v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.08499",
+  "source_sha256": "75eef359429c2d8287c49919216d748701ef7186efd6a8206d253209936ab244",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "EfficientFSL is a query-only fine-tuning framework for few-shot classification with ViT.",
+    "motivation": "EfficientFSL achieves competitive performance while significantly reducing computational overhead",
+    "novelty": "EfficientFSL achieves competitive performance while significantly reducing computational overhead",
+    "conclusion": "EfficientFSL achieves competitive performance while significantly reducing computational overhead",
+    "key_findings": "EfficientFSL achieves competitive performance while significantly reducing computational overhead"
+  }
+}

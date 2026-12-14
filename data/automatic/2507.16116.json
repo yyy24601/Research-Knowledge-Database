@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2507.16116",
+  "doi": null,
+  "title": "Pusa V1.0: Unlocking Temporal Control in Pretrained Video Diffusion Models via Vectorized Timestep Adaptation",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "8f23b41cf54548577a87b80d",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2507.16116v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.16116v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.16116",
+  "source_sha256": "8da1fb245cea1522494b21a8d63b407ef4a7e77c4c45dd2f400ef791868bbfa5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We present textbfPusa V1.0, a versatile model that leverages textbfvectorized timestep adaptation (VTA) to enable fine-grained temporal control",
+    "motivation": "democratizing high-fidelity video generation",
+    "conclusion": "We present textbfPusa V1.0, a versatile model that leverages textbfvectorized timestep adaptation (VTA) to enable fine-grained temporal control",
+    "methodology": "Textbf Pusa V1.0"
+  }
+}

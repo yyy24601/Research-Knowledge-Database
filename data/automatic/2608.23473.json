@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2608.23473",
+  "doi": null,
+  "title": "MetaCaster: Meta-Harness-Optimized Agent for End-to-End Few-Shot Learning of Lightweight Time Series Forecasters",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "58aa29976589c1bdc38af740",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2608.23473v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.23473v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.23473",
+  "source_sha256": "b9b7b7aae8d6e7d6130e6e1871acd4b6523c9e6edf3a12cf32618b233feefc32",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "meta-harness-optimized multi-agent framework"
+  }
+}

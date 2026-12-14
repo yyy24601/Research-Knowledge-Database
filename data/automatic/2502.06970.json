@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2502.06970",
+  "doi": null,
+  "title": "Weight Space Learning for Certifiable Few-shot Transfer Learning",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "transfer-learning"
+  ],
+  "paper_id": "6074bd85bcad50b3b1419de0",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2502.06970v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.06970v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.06970",
+  "source_sha256": "776083b44cf78d1ab0dff338f88d8e01f8f6421cc9f8fc187455702591b09a2f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to provide non-vacuous generalisation guarantees for downstream tasks"
+  }
+}

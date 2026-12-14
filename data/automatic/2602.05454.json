@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2602.05454",
+  "doi": null,
+  "title": "Attention Retention for Continual Learning with Vision Transformers",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "51b465ce855ddb44c68617ed",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2602.05454v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.05454v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.05454",
+  "source_sha256": "3ad000d0f1ab2c7ed71504cc321225b7d914db0564a5a5d7a91f82183ce7ac84",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel attention-retaining framework to mitigate catastrophic forgetting in Continual Learning.",
+    "research_problem": "Attention drift in Vision Transformers",
+    "research_question": "Attention drift in Vision Transformers",
+    "motivation": "Attention drift in Visual Transformers",
+    "novelty": "Attention drift in Vision Transformers",
+    "conclusion": "Attention drift in Vision Transformers is a primary source of catastrophic forgetting",
+    "research_gap": "Attention drift in Vision Transformers",
+    "key_insight": "Attention drift in Vision Transformers",
+    "contributions": "Attention-retaining framework to mitigate catastrophic forgetting",
+    "methodology": "Attention drift in Vision Transformers",
+    "key_findings": "Attention drift in Vision Transformers is a primary source of catastrophic forgetting"
+  }
+}

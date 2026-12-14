@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2609.38925",
+  "doi": null,
+  "title": "Prototype-guided Bilateral Alignment Multimodal Federated Learning",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning",
+    "prototype-learning",
+    "self-supervised-learning"
+  ],
+  "paper_id": "550b74eb7907c95b313cade5",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2609.38925v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.38925v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.38925",
+  "source_sha256": "e8d951b38a763389043af9812ddead42cdf9afba38b27f01ae81e037b9fbf975",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel framework for multimodal federated learning that addresses heterogeneous feature spaces and collectively aggregating decisions.",
+    "motivation": "to improve multimodal federated learning",
+    "conclusion": "We propose a novel design for multimodal federated learning that effectively outperforms state-of-the-art baselines."
+  }
+}

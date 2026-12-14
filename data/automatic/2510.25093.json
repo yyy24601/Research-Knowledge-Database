@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2510.25093",
+  "doi": null,
+  "title": "Continual Low-Rank Adapters for LLM-based Generative Recommender Systems",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "69ded0ef60cdcd7224274602",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2510.25093v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.25093v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.25093",
+  "source_sha256": "c1a12bb2cbd2671b62b0f40ffa73eb481fe3fb4de7c78fedaabde172ca6fe014",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose PESO (Proximally rEgularized Single evolving lOra) for continuous adaptation in recommendation.",
+    "novelty": "PESO consistently outperforms existing LoRA-based continual learning methods",
+    "conclusion": "PESO consistently outperforms existing LoRA-based continual learning methods",
+    "key_findings": "PESO consistently outperforms existing LoRA-based continual learning methods"
+  }
+}

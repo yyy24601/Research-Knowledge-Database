@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2601.07636",
+  "doi": null,
+  "title": "Beyond Sharpness: A Flatness Decomposition Framework for Efficient Continual Learning",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "continual-learning",
+    "gradient-conflict"
+  ],
+  "paper_id": "703c7846a772f857289e33b3",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2601.07636v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.07636v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.07636",
+  "source_sha256": "48e33eded40b2ce015f91630980599b5293c133c9240b1ecebdf11248219a074",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve model generalization"
+  }
+}

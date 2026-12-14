@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2603.15117",
+  "doi": null,
+  "title": "MMKU-Bench: A Multimodal Update Benchmark for Diverse Visual Knowledge",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "76b23705f228b0d57299bc22",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2603.15117v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.15117v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.15117",
+  "source_sha256": "ffdde15c4aadf6ef74a3cf092f04b22ca41bb203d3a865307ef05d012ef5645e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "MMKU-Bench is a comprehensive evaluation benchmark for multimodal knowledge updating."
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2510.06270",
+  "doi": null,
+  "title": "MCCE: A Framework for Multi-LLM Collaborative Search in Discrete Spaces with Similarity-Filtered Preference Learning",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "6495bec5ff610dbd1e4b8e00",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2510.06270v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.06270v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.06270",
+  "source_sha256": "f9fd65d82ce3877c7fa79dfb80a015cab83b937eecd38f25df5f5181287fdd69",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A hybrid framework for multi-objective discrete optimization.",
+    "research_problem": "Multi-objective discrete optimization problems",
+    "motivation": "to improve the capabilities of closed-source LLMs",
+    "conclusion": "We introduce Multi-LLM Collaborative Co-evolution (MCCE)",
+    "key_insight": "Multi-LLM Collaborative Co-evolution",
+    "contributions": "Multi-LLM Collaborative Co-evolution",
+    "methodology": "Multi-LLM Collaborative Co-evolution",
+    "key_findings": "Multi-LLM Collaborative Co-evolution"
+  }
+}

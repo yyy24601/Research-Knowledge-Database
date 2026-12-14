@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2506.17585",
+  "doi": null,
+  "title": "Cite Pretrain: Retrieval-Free Knowledge Attribution for Large Language Models",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "799dcfcf84a45e137f40bb23",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2506.17585v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.17585v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.17585",
+  "source_sha256": "12e75717ee2dfc77097fc5a7314f1dc77a9210073e0c917a9b8a029650476986",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "contributions": "Active Indexing improves citation precision over Passive Indexing"
+  }
+}

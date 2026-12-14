@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2606.12809",
+  "doi": null,
+  "title": "MLUBench: A Benchmark for Lifelong Unlearning Evaluation in MLLMs",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "6504023acb38aa4beb1c5804",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2606.12809v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.12809v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.12809",
+  "source_sha256": "3bddcb35db9d215e08602802c5e240667ca231f06f0070cb8fe257b06d562f42",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose LUMoE, an effective method for MLLM lifelong unlearning.",
+    "motivation": "to provide a comprehensive benchmark for lifelong unlearning",
+    "conclusion": "We propose LUMoE, an effective method."
+  }
+}

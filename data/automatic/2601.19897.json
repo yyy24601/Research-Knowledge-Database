@@ -1,0 +1,42 @@
+{
+  "arxiv_id": "2601.19897",
+  "doi": null,
+  "title": "Self-Distillation Enables Continual Learning",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "RRL",
+    "continual-learning",
+    "regularization",
+    "reinforcement-learning"
+  ],
+  "paper_id": "5d16646c262b0e59c91062ae",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2601.19897v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.19897v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.19897",
+  "source_sha256": "1f1e99d006bfa67992f159aefca389ad60f37e63390bda6f42ec65f512d212f8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Self-Distillation Fine-Tuning (SDFT) is a simple method that enables on-policy learning directly from demonstrations.",
+    "research_problem": "Self-Distillation Fine-Tuning",
+    "research_question": "Self-Distillation Fine-Tuning",
+    "motivation": "Self-Distillation Fine-Tuning",
+    "novelty": "Self-Distillation Fine-Tuning",
+    "conclusion": "Self-Distillation Fine-Tuning",
+    "research_gap": "Self-Distillation Fine-Tuning",
+    "key_insight": "Self-Distillation Fine-Tuning",
+    "contributions": "Self-Distillation Fine-Tuning",
+    "methodology": "Self-Distillation Fine-Tuning",
+    "key_findings": "Self-Distillation Fine-Tuning"
+  }
+}

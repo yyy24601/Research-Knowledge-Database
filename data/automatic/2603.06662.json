@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2603.06662",
+  "doi": null,
+  "title": "DynaTokens: Controlling Token Dynamics for Continual Video-Language Understanding",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "8875bdf782dd218f5fdf5202",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2603.06662v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.06662v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.06662",
+  "source_sha256": "046043caa6b946b48b8f2a280b5c5e3b68a80d934b167d8c5f035fadbe5d1a4c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Continual VideoQA with multimodal LLMs remains challenging",
+    "research_question": "Continual VideoQA with multimodal LLMs remains challenging",
+    "conclusion": "DynaTokens enables robust cross-modal continual transfer",
+    "contributions": "DynaTokens enables robust cross-modal continual transfer"
+  }
+}

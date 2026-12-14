@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2606.12633",
+  "doi": null,
+  "title": "ECA: Efficient Continual Alignment for Open-Ended Image-to-Text Generation",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "7c09450448b68e92fc06401c",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2606.12633v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.12633v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.12633",
+  "source_sha256": "f796a55404f49c002fd50fe9f15d76cfb31ef0ec41ecc51a3012bdee1c575669",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose Efficient Continual Alignment for Open-ended Image-to-Text Generation."
+  }
+}

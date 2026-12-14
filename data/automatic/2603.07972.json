@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2603.07972",
+  "doi": null,
+  "title": "Adaptive Collaboration with Humans: Metacognitive Policy Optimization for Multi-Agent LLMs with Continual Learning",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "8da774bc6df5da1a267d9a72",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2603.07972v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.07972v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.07972",
+  "source_sha256": "fc66626c6f1b9f474b8c913c8cdf1af82a67ffa08798d7d1ac1522cdb4f56878",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Scaling collaboration through multi-agent systems",
+    "research_question": "The next frontier lies in scaling collaboration through multi-agent systems",
+    "novelty": "HILA, equipped with Dual-Loop Policy Optimization, consistently outperforms advanced MAS",
+    "conclusion": "We propose the Human-In-the-Loop Multi-Agent Collaboration framework, a principled paradigm for human-agent collaboration.",
+    "research_gap": "purely autonomous MAS remain ''closed-world'' systems",
+    "key_insight": "Human-In-the-Loop Multi-Agent Collaboration",
+    "contributions": "Human-In-the-Loop Multi-Agent Collaboration",
+    "methodology": "Human-In-the-Loop Multi-Agent Collaboration",
+    "key_findings": "Dual-Loop Policy Optimization"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2605.16883",
+  "doi": null,
+  "title": "SE-GA: Memory-Augmented Self-Evolution for GUI Agents",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "72609d7a540fc741f64307b5",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2605.16883v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.16883v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.16883",
+  "source_sha256": "52c1bf4c614ac05a55f2c2c66d3ac4eeb1bf31743814a45eb9f0ce064b6baaab",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Self-Evolving GUI Agent",
+    "research_question": "Self-Evolving GUI Agent",
+    "motivation": "Self-Evolving GUI Agent",
+    "novelty": "SE-GA achieves state-of-the-art performance",
+    "conclusion": "Self-Evolving GUI Agent",
+    "research_gap": "Self-Evolving GUI Agent",
+    "key_insight": "Self-Evolving GUI Agent",
+    "contributions": "Self-Evolving GUI Agent",
+    "methodology": "Self-Evolving GUI Agent",
+    "key_findings": "Self-Evolving GUI Agent"
+  }
+}

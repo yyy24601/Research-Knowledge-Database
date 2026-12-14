@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2605.04308",
+  "doi": null,
+  "title": "Memory as a Markov Matrix: Sample Efficient Knowledge Expansion via Token-to-Dictionary Mapping",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "modular"
+  ],
+  "paper_id": "59b8cdf7d659b9dbd0b3951e",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2605.04308v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.04308v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.04308",
+  "source_sha256": "569b984e80a1bab8bf015343d9c065d86603c85244dd57f5fe0d7d12d920042e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to learn a Markov process over tokens"
+  }
+}

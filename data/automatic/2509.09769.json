@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2509.09769",
+  "doi": null,
+  "title": "MimicDroid: In-Context Learning for Humanoid Robot Manipulation from Human Play Videos",
+  "year": 2026,
+  "venue": "ICRA",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "69971dd49b5e6bb9924f2ebb",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2509.09769v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.09769v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.09769",
+  "source_sha256": "8e78453e225e07d5c2031e47f5d6c5edb888edf028d43540ceddaca05f5a0681",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "MimicDroid is a scalable, unlabeled training data source for humanoid robots."
+  }
+}

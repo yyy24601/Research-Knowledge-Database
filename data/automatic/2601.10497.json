@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2601.10497",
+  "doi": null,
+  "title": "MERGETUNE: Continued Fine-Tuning of Vision-Language Models",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "foundation-model",
+    "model-merging"
+  ],
+  "paper_id": "5615275162edfd49069269b2",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2601.10497v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.10497v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.10497",
+  "source_sha256": "a9c83e186f8e45b8a79432855cd6472bbf00d705a21610074eee4618eff2db4d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the harmonic mean of CoOp"
+  }
+}

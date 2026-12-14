@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2603.08423",
+  "doi": null,
+  "title": "Tactile Recognition of Both Shapes and Materials with Automatic Feature Optimization-Enabled Meta Learning",
+  "year": 2026,
+  "venue": "ICRA",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "meta-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "59767e4c7d98449f88fb40f2",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2603.08423v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.08423v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.08423",
+  "source_sha256": "1339df9c400081928dd564d776d24c5899a7795d8f8958b07244adedfbacdda1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel automatic feature optimization-enabled prototypical network to realize meta-learning",
+    "research_question": "A prototypical network to realize meta-learning",
+    "motivation": "to realize meta-learning",
+    "novelty": "A prototypical network to realize meta-learning",
+    "contributions": "automatic feature optimization-enabled prototypical network to realize meta-learning",
+    "key_findings": "A prototypical network to realize meta-learning"
+  }
+}

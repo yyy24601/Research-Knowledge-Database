@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2602.07381",
+  "doi": null,
+  "title": "When the Model Said 'No Comment', We Knew Helpfulness Was Dead, Honesty Was Alive, and Safety Was Terrified",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "7e0e3c4746550c81560ba808",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2602.07381v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.07381v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.07381",
+  "source_sha256": "2d01ead1e049b270ddea4216e8e75984c032152566fec1de023983e68665bb76",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "AlignX is a two-stage framework for a two-stage approach to a problem of Axis Collapse."
+  }
+}

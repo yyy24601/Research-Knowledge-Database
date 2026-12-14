@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2605.29776",
+  "doi": null,
+  "title": "Improving CLIP Adaptation by Breaking Tail Alignment for Source-Free Cross-Domain Few-Shot Learning",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "661e861e7bdb2cb9b4dac645",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2605.29776v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.29776v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.29776",
+  "source_sha256": "88b7f7183a80f5c35ba38cdf1541dce379d17612ffa067c530e28dd920668f95",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose Adaptive Tail-Head Alignment (ATHA) for CLIP, a novel target-domain few-shot finetuning strategy for CDFSL.",
+    "research_problem": "Adaptive Tail-Head Alignment",
+    "research_question": "We propose Adaptive Tail-Head Alignment (ATHA) for CLIP",
+    "motivation": "Adaptive Tail-Head Alignment",
+    "novelty": "Adaptive Tail-Head Alignment",
+    "conclusion": "We propose Adaptive Tail-Head Alignment (ATHA) for CLIP.",
+    "research_gap": "Adaptive Tail-Head Alignment",
+    "key_insight": "Adaptive Tail-Head Alignment",
+    "contributions": "Adaptive Tail-Head Alignment",
+    "methodology": "Adaptive Tail-Head Alignment",
+    "key_findings": "Adaptive Tail-Head Alignment"
+  }
+}

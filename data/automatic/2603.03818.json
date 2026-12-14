@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2603.03818",
+  "doi": null,
+  "title": "Pretrained Vision-Language-Action Models are Surprisingly Resistant to Forgetting in Continual Learning",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "foundation-model"
+  ],
+  "paper_id": "7a93e1ddc4e026e49a70bc24",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2603.03818v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.03818v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.03818",
+  "source_sha256": "282cc79c70fb0e4226ac6d94c8b375f84a2d20808fc91e862fb0c91ccdb24c82",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Pretraining improves downstream continual learning performance.",
+    "motivation": "Pretraining improves continual learning performance",
+    "novelty": "Pretraining plays a critical role in downstream continual learning performance",
+    "conclusion": "Pretraining plays a critical role in downstream continual learning performance",
+    "research_gap": "Pretraining plays a critical role in downstream continual learning performance",
+    "contributions": "Pretraining plays a critical role in downstream continual learning performance",
+    "key_findings": "Pretraining plays a critical role in downstream continual learning performance"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2604.21300",
+  "doi": null,
+  "title": "Explainable Disentangled Representation Learning for Generalizable Authorship Attribution in the Era of Generative AI",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "few-shot-learning",
+    "representation-learning",
+    "self-supervised-learning"
+  ],
+  "paper_id": "59816dc9c82ffe2cbb646a72",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2604.21300v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.21300v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.21300",
+  "source_sha256": "272aefdf57ac3ae078a1abbdce69b6cd389e2e7f44389e3ca854c8549fc9b538",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to learn robust representations of authorial style",
+    "key_insight": "Explainable Authorship Variational Autoencoder",
+    "contributions": "Explainable Authorship Variational Autoencoder",
+    "methodology": "Explainable Authorship Variational Autoencoder"
+  }
+}

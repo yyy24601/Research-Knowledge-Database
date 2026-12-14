@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2603.26192",
+  "doi": null,
+  "title": "HAD: Heterogeneity-Aware Distillation for Lifelong Heterogeneous Learning",
+  "year": 2026,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "regularization"
+  ],
+  "paper_id": "645e0a51fb1aeb43ffed92ba",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2603.26192v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.26192v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.26192",
+  "source_sha256": "d9d8b13c35bdd1335800fc52c516648cad8be0615f3b29d2bab53e7f1d6728ef",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel method for lifelong heterogeneous learning in dense prediction.",
+    "research_question": "A novel lifelong heterogeneous learning method",
+    "motivation": "to instantiate lifelong heterogeneous learning",
+    "conclusion": "We propose the Heterogeneity-Aware Distillation method",
+    "key_findings": "A novel method for lifelong heterogeneous learning"
+  }
+}

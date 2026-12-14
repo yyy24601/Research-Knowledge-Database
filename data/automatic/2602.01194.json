@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2602.01194",
+  "doi": null,
+  "title": "EMFormer: Efficient Multi-Scale Transformer for Accumulative Context Weather Forecasting",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "5d70f53d769766edd661a61d",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2602.01194v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.01194v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.01194",
+  "source_sha256": "619c3f4a2b4d3bfaae510bf62cda1d67f0b70289102a1755599306e0fae10c05",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve long-context modeling while reducing computational overhead",
+    "novelty": "EMFormer achieves strong performance in weather forecasting and extreme event prediction while reducing computational overhead",
+    "key_insight": "Efficient Multi-scale Transformer",
+    "key_findings": "EMFormer achieves strong performance in weather forecasting and extreme event prediction while delivering a 5.69x speedup over conventional multi-scale modules"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2604.14489",
+  "doi": null,
+  "title": "CobwebTM: Probabilistic Concept Formation for Lifelong and Hierarchical Topic Modeling",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "5267bab468d383e2abc4af11",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2604.14489v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.14489v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.14489",
+  "source_sha256": "6be4537118ffd5999a6bab4bd70e890ddade54b08e34abfb81f191fb7586cc3c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "CobwebTM is a lifelong hierarchical topic model based on incremental probabilistic concept formation.",
+    "conclusion": "CobwebTM is an efficient approach to topic modeling"
+  }
+}
