@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2601.14751",
+  "doi": "10.1109/icassp55912.2026.11461503",
+  "title": "Inverse-Hessian Regularization for Continual Learning in ASR",
+  "year": 2026,
+  "venue": "ICASSP",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "regularization"
+  ],
+  "paper_id": "c24af8c9a3cdb88ada9084b0",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2601.14751v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.14751v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.14751",
+  "source_sha256": "a74d645f313042e455a803b74338c7da4e0d5193b7db3b341d6c7ff28eb78943",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose Inverse Hessian Regularization (IHR), a memory-free approach for continual learning in automatic speech recognition.",
+    "research_question": "We propose Inverse Hessian Regularization (IHR) for continual learning in automatic speech recognition",
+    "motivation": "A memory-free approach for continual learning in automatic speech recognition",
+    "conclusion": "We propose Inverse Hessian Regularization (IHR) for continual learning in automatic speech recognition that incorporates curvature information into the merging step.",
+    "research_gap": "A memory-free approach for continual learning in automatic speech recognition",
+    "key_findings": "We propose Inverse Hessian Regularization (IHR) for continual learning in automatic speech recognition that incorporates curvature information into the merging step."
+  }
+}

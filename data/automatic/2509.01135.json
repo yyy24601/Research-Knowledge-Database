@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2509.01135",
+  "doi": null,
+  "title": "Learning Domain- and Class-Disentangled Prototypes for Domain-Generalized EEG Emotion Recognition",
+  "year": 2026,
+  "venue": "IEEE Transactions on Affective Computing",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "domain-generalization",
+    "prototype-learning"
+  ],
+  "paper_id": "9c13e2bcdfd8fc25d6152d53",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2509.01135v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.01135v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.01135",
+  "source_sha256": "da33d86adb6525288d6971331f34935b424e85e8340c1101fca9e103c001f770",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Multi-domain Aggregation Transfer learning framework with domain-class prototypes for emotion recognition under completely unseen target domains",
+    "motivation": "Emotion recognition under completely unseen target domains",
+    "novelty": "A Multi-domain Aggregation Transfer Learning framework with domain-class prototypes for emotion recognition under completely unseen target domains",
+    "research_gap": "A Multi-domain Aggregation Transfer Learning framework with domain-class prototypes for emotion recognition under completely unseen target domains",
+    "key_insight": "Multi-domain Aggregation Transfer learning framework with domain-class prototypes",
+    "contributions": "Multi-domain Aggregation Transfer learning framework with domain-class prototypes for emotion recognition under completely unseen target domains",
+    "methodology": "Multi-domain Aggregation Transfer learning framework with domain-class prototypes"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2503.18998",
+  "doi": null,
+  "title": "FACE: Few-shot Adapter with Cross-view Fusion for Cross-subject EEG Emotion Recognition",
+  "year": 2026,
+  "venue": "IEEE Transactions on Affective Computing",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "domain-adaptation",
+    "few-shot-learning",
+    "meta-learning"
+  ],
+  "paper_id": "3a36ce4e2750d535a0d06bfe",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2503.18998v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.18998v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.18998",
+  "source_sha256": "72f3058da53621f98a10725cd10a44c2be0b46a0627d90dd95d3719ec504d180",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A cross-view fusion method for cross-subject EEG emotion recognition.",
+    "research_problem": "Cross-subject EEG emotion recognition",
+    "research_question": "FACE for cross-subject EEG emotion recognition",
+    "novelty": "FACE for cross-subject EEG emotion recognition",
+    "conclusion": "FACE for cross-subject EEG emotion recognition",
+    "key_insight": "FACE for cross-subject EEG emotion recognition",
+    "contributions": "FACE for cross-subject EEG emotion recognition",
+    "key_findings": "FACE for cross-subject EEG emotion recognition"
+  }
+}

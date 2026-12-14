@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2602.01653",
+  "doi": null,
+  "title": "Low-Complexity Multi-Agent Continual Learning for Stacked Intelligent Metasurface-Assisted Secure Communications",
+  "year": 2026,
+  "venue": "IEEE Transactions on Wireless Communications",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "3216c7c4caa7142ce290c652",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2602.01653v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.01653v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.01653",
+  "source_sha256": "97f60da784937ab1e051cc495fb3daa1434d62fd5a820ee4b22f1a4d70eb0a52",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel architecture for stacked intelligent metasurfaces is proposed.",
+    "research_problem": "A novel system architecture for stacked intelligent metasurfaces",
+    "motivation": "A novel system architecture for multi-user multiple-input multiple-output (MIMO) systems",
+    "novelty": "A novel system architecture for multi-user multiple-input multiple-output (MIMO) systems",
+    "conclusion": "A novel system architecture for multi-user multiple-input multiple-output (MIMO) systems",
+    "key_insight": "A novel system architecture",
+    "contributions": "A novel system architecture for multi-user multiple-input multiple-output (MIMO) systems",
+    "methodology": "A novel system architecture",
+    "key_findings": "A novel system architecture for multi-user multiple-input multiple-output (MIMO) systems"
+  }
+}

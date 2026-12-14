@@ -1,0 +1,32 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/tsc.2025.3583174",
+  "title": "Sparse-FCL: Sparse Federated Continual Learning for Evolving Mobile Edge Computing Environments",
+  "year": 2025,
+  "venue": "IEEE Transactions on Services Computing",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "compression",
+    "continual-learning"
+  ],
+  "paper_id": "6a485da771aeb6c5aec2bd3b",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://www.semanticscholar.org/paper/6709aec5c39f38e64ac3442c2dab053c02c3dac7",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/6709aec5c39f38e64ac3442c2dab053c02c3dac7",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "6709aec5c39f38e64ac3442c2dab053c02c3dac7",
+  "source_sha256": "3ba63e32b434aaf3bdb3c6407ec06cdb34fd1e23524f305ebce7d9b70fc6b7ac",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "Sparse-FCL achieves superior accuracy under high sparsity levels",
+    "conclusion": "Sparse-FCL achieves superior accuracy under high sparsity levels and improves model performance",
+    "key_findings": "Sparse-FCL achieves superior accuracy under high sparsity levels"
+  }
+}

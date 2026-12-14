@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2611.30358",
+  "doi": "10.1016/j.patcog.2025.111869",
+  "title": "Boosting zero-shot learning through neuro-symbolic integration",
+  "year": 2026,
+  "venue": "Pattern Recognition",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "b1e1e051a281c4e3dc3c0cb1",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2611.30358v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.30358v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.30358",
+  "source_sha256": "2223c9f60548da562583f543353a60a957884f4c68e10fe933666651a1f4971a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Fuzzy Logic Prototypical Network",
+    "motivation": "to improve ZSL capabilities",
+    "key_insight": "Fuzzy Logic Prototypical Network"
+  }
+}

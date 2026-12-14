@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2607.08374",
+  "doi": "10.1109/taffc.2026.3712379",
+  "title": "Large-Language-Models-as-a-Judge in Theory-Agnostic Adaptive Metric-Alignment for Prototypical Networks in Personality Recognition",
+  "year": 2026,
+  "venue": "IEEE Transactions on Affective Computing",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "b5d635fe391f0069ec14ca2e",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2607.08374v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.08374v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.08374",
+  "source_sha256": "e3fee6e5c37524758144e479939531c9ea43896ce8cf98a219d3cbd8aa583046",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to learn unified latent pseudo-faces",
+    "novelty": "JAM ((J)udge for (A)daptive (M)etric-Alignment)",
+    "conclusion": "JAM improves cross-framework generalization and performance",
+    "contributions": "JAM improves cross-framework generalization and performance",
+    "key_findings": "JAM improves cross-framework generalization and performance"
+  }
+}

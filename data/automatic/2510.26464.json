@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2510.26464",
+  "doi": null,
+  "title": "Towards Fine-Grained Vision-Language Alignment for Few-Shot Anomaly Detection",
+  "year": 2026,
+  "venue": "Pattern Recognition",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "representation-similarity"
+  ],
+  "paper_id": "ba15f245b9c31abb7f60bb86",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2510.26464v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.26464v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.26464",
+  "source_sha256": "b584d69b0eac276b391049fac93186d3cc6dfe41ab976af9393b2aebd27b75d9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel framework called FineGrainedAD to improve anomaly localization performance.",
+    "motivation": "to improve anomaly localization performance",
+    "key_insight": "Multi-Level Fine-Grained Semantic Caption",
+    "contributions": "Improve anomaly localization performance",
+    "methodology": "Multi-Level Fine-Grained Semantic Caption"
+  }
+}

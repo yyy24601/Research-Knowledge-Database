@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2603.01941",
+  "doi": null,
+  "title": "BAED: a New Paradigm for Few-shot Graph Learning with Explanation in the Loop",
+  "year": 2026,
+  "venue": "Neural Networks",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "few-shot-learning",
+    "graph-learning",
+    "representation-learning"
+  ],
+  "paper_id": "88454dbad14871f3c23cbe54",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2603.01941v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.01941v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.01941",
+  "source_sha256": "ede2c3428f20052261438bc85178018b13c518393906922af4b57727d024d046",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "BAED is a novel explanation-in-the-loop framework for Few-Shot Graph Learning.",
+    "motivation": "to introduce the first explanation-in-the-loop framework for Few-Shot Graph Learning",
+    "conclusion": "BAED is a pioneer in explaining few-shot graph representation learning"
+  }
+}

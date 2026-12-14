@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2608.09258",
+  "doi": null,
+  "title": "Task-Oriented Formation Decision via Reinforcement Learning: Herding an Attacking Swarm",
+  "year": 2026,
+  "venue": "IEEE Transactions on Automation Science and Engineering",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "d89caf313eeb8c488c988d1a",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2608.09258v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.09258v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.09258",
+  "source_sha256": "7016a077c07fcb9d390eabf02eb5f3cf48f8b57273fc94685f3bef447f1eb192",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new parameter-oriented formation decision problem for multi-robot systems.",
+    "research_problem": "A task-oriented formation decision problem",
+    "research_question": "A task-oriented formation decision problem",
+    "motivation": "A task-oriented formation decision problem",
+    "conclusion": "We propose a new parameter-oriented formation decision problem with a focus on the herding task.",
+    "research_gap": "A new parameter-oriented formation decision problem",
+    "key_insight": "A new parameter-oriented formation decision problem",
+    "contributions": "A new method for the task-oriented formation decision problem",
+    "methodology": "A parameter-oriented formation decision problem",
+    "key_findings": "We propose a new parameter-oriented formation decision problem"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2601.16516",
+  "doi": null,
+  "title": "Rethinking Large Language Models For Irregular Time Series Classification In Critical Care",
+  "year": 2026,
+  "venue": "ICASSP",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "b9ef4ca5613fdca12a4631fd",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2601.16516v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.16516v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.16516",
+  "source_sha256": "a503484f58b9df22014a49a1230179610a38001e3c6e07c32272e076c19f030e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A systematic testbed to evaluate the effectiveness of LLMs for time series modeling on irregular ICU time series.",
+    "research_problem": "The time series encoder and the multimodal alignment strategy",
+    "research_question": "The time series encoder and the multimodal alignment strategy",
+    "motivation": "to evaluate the effectiveness of LLMs for TSM",
+    "novelty": "The encoder design is more critical than the alignment strategy",
+    "conclusion": "The encoder design is more critical than the alignment strategy",
+    "key_insight": "Large Language Models for Time Series Modeling",
+    "contributions": "The effectiveness of Large Language Models for TSM",
+    "key_findings": "The encoder design is more critical than the alignment strategy"
+  }
+}

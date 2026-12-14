@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2601.15889",
+  "doi": "10.1109/icassp55912.2026.11460979",
+  "title": "A Stabilized Hybrid Active Noise Control Algorithm of GFANC and FxNLMS with Online Clustering",
+  "year": 2026,
+  "venue": "ICASSP",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "853e10b4304548957082b26f",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2601.15889v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.15889v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.15889",
+  "source_sha256": "080a731f9ca829369852cdd21952f2391db313790bd495ce362dcb356b2e09c3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A hybrid GFANC-FxNLMS algorithm is proposed to leverage the complementary advantages of both approaches.",
+    "research_problem": "A hybrid GFANC-FxNLMS algorithm",
+    "research_question": "A hybrid GFANC-FxNLMS algorithm",
+    "motivation": "A hybrid GFANC-FxNLMS algorithm",
+    "conclusion": "A hybrid GFANC-FxNLMS algorithm",
+    "research_gap": "A hybrid GFANC-FxNLMS algorithm",
+    "contributions": "A hybrid GFANC-FxNLMS algorithm",
+    "key_findings": "A hybrid GFANC-FxNLMS algorithm"
+  }
+}

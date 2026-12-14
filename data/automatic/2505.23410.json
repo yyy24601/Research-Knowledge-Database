@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2505.23410",
+  "doi": null,
+  "title": "From Parameters to Prompts: Understanding and Mitigating the Factuality Gap between Fine-Tuned LLMs",
+  "year": 2026,
+  "venue": "ICASSP",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "35bc13a18d03ca544cd28fe7",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2505.23410v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.23410v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.23410",
+  "source_sha256": "3f10914f0bf615a811ff98d5829f2997172addb4dd2e826260ae6e4cf25fd6f5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new approach to the problem of factuality in large language models by examining the impact of supervised fine-tuning data on the factuality gap.",
+    "motivation": "to evaluate the effectiveness of Factual knowledge extraction",
+    "conclusion": "We prove that in-context learning can effectively compensate for shortcomings in fine-tuning data and play a dominant role in knowledge extraction.",
+    "methodology": "supervised fine-tuning data"
+  }
+}

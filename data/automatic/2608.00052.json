@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2608.00052",
+  "doi": null,
+  "title": "Hybrid-Field Sparse Channel Representation and Recovery for XL-RIS-Assisted mmWave MIMO Systems",
+  "year": 2026,
+  "venue": "IEEE Transactions on Wireless Communications",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "compression",
+    "representation"
+  ],
+  "paper_id": "92455a82d795a7a2b35594d4",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2608.00052v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.00052v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.00052",
+  "source_sha256": "895a4639c76bb5031896e4cc96cd679ed96474b675eb3c246e3a5ef2daccf11e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a dual-timescale channel estimation framework that decouples sparse dictionary representation and recovery.",
+    "research_problem": "A dual-timescale channel estimation framework that decouples sparse dictionary representation and recovery",
+    "motivation": "A dual-timescale channel estimation framework that decouples sparse dictionary representation and recovery",
+    "key_insight": "A dual-timescale channel estimation framework that decouples sparse dictionary representation and recovery",
+    "contributions": "A dual-timescale channel estimation framework that decouples sparse dictionary representation and recovery",
+    "methodology": "A dual-timescale channel estimation framework"
+  }
+}

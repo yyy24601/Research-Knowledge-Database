@@ -1,0 +1,30 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/tpds.2025.3531123",
+  "title": "Loci: Federated Continual Learning of Heterogeneous Tasks at Edge",
+  "year": 2025,
+  "venue": "IEEE Transactions on Parallel and Distributed Systems",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "27835e12072152dbe42121d1",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://www.semanticscholar.org/paper/f3997836d4a2b1722e728058bd7ecd2bce22dd84",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/f3997836d4a2b1722e728058bd7ecd2bce22dd84",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "f3997836d4a2b1722e728058bd7ecd2bce22dd84",
+  "source_sha256": "f2d92e9911a0ef7b7f8088edc18fcb48fb1b8fd51160c98494152075974512ca",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to provide efficient on-device training for existing deep learning applications",
+    "contributions": "Loci improves model accuracy by 32.48% without increasing training time"
+  }
+}

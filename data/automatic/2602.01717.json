@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2602.01717",
+  "doi": null,
+  "title": "BBPE16: UTF-16-based byte-level byte-pair encoding for improved multilingual speech recognition",
+  "year": 2026,
+  "venue": "ICASSP",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "4cc802e7044017b9d88caa70",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2602.01717v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.01717v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.01717",
+  "source_sha256": "7baa8367676acde6c8e62323438e538ad0fcbdf042491803b716763c14ac0cc7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To improve the accuracy of multilingual automatic speech recognition"
+  }
+}

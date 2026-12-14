@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2404.06970",
+  "doi": null,
+  "title": "Hybrid Multi-stage Decoding for Few-shot NER with Entity-aware Contrastive Learning",
+  "year": 2025,
+  "venue": "IJCNN",
+  "ccf": "C",
+  "icore": "B",
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "meta-learning"
+  ],
+  "paper_id": "21913f5cbd4fc022af81c3b9",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2404.06970v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.06970v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.06970",
+  "source_sha256": "ed43c8b85b5e5b46dc913f6541771c883cb82aaebd70e3d7c19fe2244a384fda",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the NER"
+  }
+}

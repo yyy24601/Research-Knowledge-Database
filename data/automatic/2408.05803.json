@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2408.05803",
+  "doi": "10.1109/tmi.2024.3435450",
+  "title": "Prototype Learning Guided Hybrid Network for Breast Tumor Segmentation in DCE-MRI",
+  "year": 2025,
+  "venue": "IEEE Transactions on Medical Imaging",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "047380d0202733029afdea53",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2408.05803v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2408.05803v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2408.05803",
+  "source_sha256": "1c3397257a4db2bfa21beb0664f2586ea5c33b07c1b0e072eb4592b7b5b3bffa",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A hybrid network based on convolution neural network and transformer layers for automated breast tumor segmentation",
+    "research_problem": "A hybrid network for automated breast tumor segmentation",
+    "research_question": "A hybrid network for automated breast tumor segmentation",
+    "motivation": "to achieve superior performance than state-of-the-art methods",
+    "novelty": "A hybrid network based on convolution neural network and transformer layers",
+    "conclusion": "A hybrid network based on convolution neural network and transformer layers achieves superior performance than state-of-the-art methods, while maintaining balance between segmentation accuracy and computational cost.",
+    "research_gap": "A hybrid network based on convolution neural network and transformer layers",
+    "key_insight": "A hybrid network via the combination of convolution neural network and transformer layers",
+    "contributions": "A hybrid network for automated breast tumor segmentation",
+    "methodology": "A hybrid network via the combination of convolution neural network and transformer layers",
+    "key_findings": "A hybrid network based on convolution neural network and transformer layers"
+  }
+}

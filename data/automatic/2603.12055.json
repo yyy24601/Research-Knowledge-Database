@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2603.12055",
+  "doi": "10.1109/tcsvt.2026.3723096",
+  "title": "Continual Learning with Vision-Language Models via Semantic-Geometry Preservation",
+  "year": 2026,
+  "venue": "IEEE Transactions on Circuits and Systems for Video Technology",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "foundation-model"
+  ],
+  "paper_id": "6698fbc244b8c850a1eeb316",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2603.12055v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.12055v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.12055",
+  "source_sha256": "ba80198f51ae585dc917b35e7c9d020ad0096c22034425b28c385fe104810f4f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Semantic Geometry Preservation for Continual Learning",
+    "research_problem": "Semantic Geometry Preservation for Continual Learning",
+    "research_question": "Semantic Geometry Preservation for Continual Learning",
+    "motivation": "to improve stability and forward transfer",
+    "novelty": "Semantic Geometry Preservation for Continual Learning",
+    "conclusion": "Semantic Geometry Preservation for Continual Learning",
+    "key_insight": "Semantic Geometry Preservation for Continual Learning",
+    "contributions": "Semantic Geometry Preservation for Continual Learning",
+    "methodology": "Semantic Geometry Preservation for Continual Learning",
+    "key_findings": "Semantic Geometry Preservation for Continual Learning"
+  }
+}

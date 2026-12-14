@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2510.04166",
+  "doi": null,
+  "title": "Multi Language Models for On-the-Fly Syntax Highlighting",
+  "year": 2026,
+  "venue": "Journal of Systems and Software",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "meta-learning"
+  ],
+  "paper_id": "f1e3d6e1810f3092995fadf3",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2510.04166v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.04166v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.04166",
+  "source_sha256": "b3a29234041437153c892010f15fb526c400d16c1ca881304f2514e019e0451e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel unified model capable of highlighting up to six mainstream programming languages",
+    "motivation": "to meet the demands of on-the-fly syntax highlighting"
+  }
+}

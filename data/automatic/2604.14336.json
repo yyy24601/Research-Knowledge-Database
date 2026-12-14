@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2604.14336",
+  "doi": null,
+  "title": "Mistake gating leads to energy and memory efficient continual learning",
+  "year": 2026,
+  "venue": "Neural Computation",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "continual-learning",
+    "online-learning"
+  ],
+  "paper_id": "53df83edac278b5c9f15629c",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2604.14336v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.14336v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.14336",
+  "source_sha256": "c9a0d299058c5d05a3b73e82226854ca1ecd96f534ae0275b5387153d6e68477",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to reduce the number of updates the network needs to make",
+    "key_insight": "'memorized mistake-gated learning'"
+  }
+}

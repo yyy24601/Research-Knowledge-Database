@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2602.22259",
+  "doi": null,
+  "title": "Orthogonal Weight Modification Enhances Learning Scalability and Convergence Efficiency without Gradient Backpropagation",
+  "year": 2026,
+  "venue": "ICASSP",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "c389d9f0f90856a52d1c90bd",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2602.22259v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.22259v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.22259",
+  "source_sha256": "f5fe1a4754cf9b3d14bbace74426b8b2e20e6acba6aac948a7f732b330aede10",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a perturbation-based approach to weight modification on neuromorphic systems.",
+    "research_problem": "LOw-rank Cluster Orthogonal (LOCO) weight modification",
+    "motivation": "To improve the performance and scalability of non-BP methods",
+    "research_gap": "LOw-rank Cluster Orthogonal (LOCO) weight modification",
+    "key_insight": "LOw-rank Cluster Orthogonal"
+  }
+}

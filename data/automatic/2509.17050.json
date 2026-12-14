@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2509.17050",
+  "doi": null,
+  "title": "Geodesic Prototype Matching via Diffusion Maps for Interpretable Fine-Grained Recognition",
+  "year": 2026,
+  "venue": "ICASSP",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "4eaeb748e19a7c7b50600f9e",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2509.17050v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.17050v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.17050",
+  "source_sha256": "f660a3b7edfa39881c9d4afe821c3310da788544345aed023fa358365e0d5c76",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel paradigm for prototyping deep visual features by grounding similarity in the intrinsic geometry of deep features.",
+    "motivation": "to mitigate this mismatch"
+  }
+}

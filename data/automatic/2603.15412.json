@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2603.15412",
+  "doi": null,
+  "title": "The Metric Slingshot: Navigational Reuse as Width-Optimal Structural Decoupling in Continual Learning",
+  "year": 2026,
+  "venue": "Neural Computation",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "35aebf7383b1ed21165f46c5",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2603.15412v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.15412v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.15412",
+  "source_sha256": "af5fa42e4126447fe612b751e61e0ef813208d10550ad49985d3d695ab450ddf",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "contributions": "complexity-theoretic account of navigation in non-spatial domain"
+  }
+}

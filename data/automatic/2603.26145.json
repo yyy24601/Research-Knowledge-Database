@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2603.26145",
+  "doi": null,
+  "title": "Efficient Few-Shot Learning for Edge AI via Knowledge Distillation on MobileViT",
+  "year": 2026,
+  "venue": "ICASSP",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "few-shot-learning",
+    "model-compression"
+  ],
+  "paper_id": "698c44f3b2adfbd1b5535d31",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2603.26145v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.26145v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.26145",
+  "source_sha256": "5dbcb36f402f02c012b823240837f7920fff42e5d5381090a5062fb375c74178",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the accuracy of deep learning models"
+  }
+}

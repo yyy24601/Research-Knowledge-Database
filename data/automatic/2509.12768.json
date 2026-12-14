@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2509.12768",
+  "doi": "10.1109/ijcnn64981.2025.11227827",
+  "title": "BATR-FST: Bi-Level Adaptive Token Refinement for Few-Shot Transformers",
+  "year": 2025,
+  "venue": "IJCNN",
+  "ccf": "C",
+  "icore": "B",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "1750c039598b91abe7396ebe",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2509.12768v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.12768v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.12768",
+  "source_sha256": "328ebd5222ceab018a755e797c4640e33cc6d5eec1478ba7cdced4227acca987",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Bi-Level Adaptive Token Refinement for Few-Shot Transformers",
+    "research_question": "Bi-Level Adaptive Token Refinement for Few-Shot Transformers",
+    "motivation": "To address the challenges of refining token-level interactions and developing a strong inductive bias",
+    "novelty": "Bi-Level Adaptive Token Refinement for Few-Shot Transformers",
+    "conclusion": "Bi-Level Adaptive Token Refinement for Few-Shot Transformers",
+    "research_gap": "Bi-Level Adaptive Token Refinement for Few-Shot Transformers",
+    "key_insight": "Bi-Level Adaptive Token Refinement for Few-Shot Transformers",
+    "contributions": "Bi-Level Adaptive Token Refinement for Few-Shot Transformers",
+    "methodology": "Bi-Level Adaptive Token Refinement for Few-Shot Transformers",
+    "key_findings": "Bi-Level Adaptive Token Refinement for Few-Shot Transformers"
+  }
+}

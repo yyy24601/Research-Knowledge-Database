@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2601.20224",
+  "doi": null,
+  "title": "Feature Projection Learning for Better Vision-Language Reasoning",
+  "year": 2026,
+  "venue": "ICASSP",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "prototype-learning",
+    "self-supervised-learning"
+  ],
+  "paper_id": "117e3b1b019d24dfc160c2eb",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2601.20224v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.20224v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.20224",
+  "source_sha256": "60beeec182765b5093ddbfeca42ee58612380b129e10f16976ab3807bdc2a35d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a simple yet efficient method called textittextbfFeature textbfProjection textbfLearning(FPL",
+    "research_problem": "A simple yet efficient method called textittextbfFeature textbfProjection textbfLearning(FPL)",
+    "research_question": "A simple yet efficient and effective method called textittextbfFeature textbfProjection textbfLearning(FPL)",
+    "novelty": "A simple yet efficient and effective method called textittextbfFeature textbfProjection textbfLearning(FPL)",
+    "conclusion": "We propose a simple yet efficient and effective method called textittextbfFeature textbfProjection textbfLearning(",
+    "research_gap": "A simple yet efficient method called textittextbfFeature textbfProjection textbfLearning(FPL)",
+    "key_insight": "A simple yet efficient and effective method called textittextbfFeature textbfProjection textbfLearning(FPL)",
+    "contributions": "A simple yet efficient method called textittextbfFeature textbfProjection textbfLearning(FPL)",
+    "methodology": "A simple yet efficient and effective method called textittextbfFeature textbfProjection textbfLearning(FPL)",
+    "key_findings": "A simple yet efficient and effective method called textittextbfFeature textbfProjection textbfLearning(FPL)"
+  }
+}

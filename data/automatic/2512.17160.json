@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2512.17160",
+  "doi": null,
+  "title": "Can Synthetic Images Serve as Effective and Efficient Class Prototypes?",
+  "year": 2026,
+  "venue": "ICASSP",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "e7bc5f084df52ffdeb1eddd1",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2512.17160v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.17160v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.17160",
+  "source_sha256": "872f991e92f8210306abfa96af11aaf141fd6f646b752102cb9c9526c3526f0d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel paradigm for zero-shot image classification.",
+    "research_problem": "Contrastive Language-Image Pre-training via Large-Language-Model-based Generation",
+    "research_question": "A novel paradigm for classification",
+    "motivation": "to improve the accuracy and cost of visual language-image classification",
+    "conclusion": "We propose a novel paradigm for zero-shot image classification",
+    "research_gap": "A novel paradigm for classification",
+    "key_insight": "A novel paradigm for classification",
+    "contributions": "A novel paradigm for classification",
+    "methodology": "Contrastive Language-Image Pre-training via Large-Language-Model-based Generation",
+    "key_findings": "A novel paradigm for classification"
+  }
+}

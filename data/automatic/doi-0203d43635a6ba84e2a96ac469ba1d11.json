@@ -1,0 +1,29 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1145/3820769",
+  "title": "Combating Knowledge Diversity and Catastrophic Forgetting in UAV-Assisted Collaborative Vehicular Learning: A Game-Theoretic Approach",
+  "year": 2026,
+  "venue": "ACM Transactions on Autonomous and Adaptive Systems",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "85a018b1c3d7145084ddd16f",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://doi.org/10.1145/3820769",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1145/3820769",
+  "source_provider": "crossref",
+  "source_identifier": "10.1145/3820769",
+  "source_sha256": "cdf5c4c3e018a9948727e01b9c71e190d5d58b89890184e37a48bf33d2a3816c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Knowledge diversity and catastrophic forgetting",
+    "motivation": "to tackle knowledge diversity and catastrophic forgetting"
+  }
+}

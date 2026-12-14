@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2601.13198",
+  "doi": null,
+  "title": "The Achilles' Heel of Angular Margins: A Chebyshev Polynomial Fix for Speaker Verification",
+  "year": 2026,
+  "venue": "ICASSP",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "6acfbadae2d3afb1c3e7f733",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2601.13198v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.13198v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.13198",
+  "source_sha256": "3c71c61c3e8a24d5299ffa24a14f60f4931527942af3b8fc75c314eae014d346",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve metric learning loss"
+  }
+}

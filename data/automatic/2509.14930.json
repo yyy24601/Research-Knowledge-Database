@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2509.14930",
+  "doi": "10.1109/icassp55912.2026.11464272",
+  "title": "Cross-Modal Knowledge Distillation for Speech Large Language Models",
+  "year": 2026,
+  "venue": "ICASSP",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model",
+    "regularization"
+  ],
+  "paper_id": "fc4ddbde22f7638184aabbf9",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2509.14930v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.14930v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.14930",
+  "source_sha256": "4c4f8deaf80b4285133b415214e807f0d1cc7838292b1ae0d6313c2cdc805173",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "A cross-modal knowledge distillation framework",
+    "key_insight": "A cross-modal knowledge distillation framework",
+    "methodology": "A cross-modal knowledge distillation framework",
+    "key_findings": "A cross-modal knowledge distillation framework"
+  }
+}

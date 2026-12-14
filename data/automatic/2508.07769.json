@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2508.07769",
+  "doi": null,
+  "title": "Dream4D: Lifting Camera-Controlled I2V towards Spatiotemporally Consistent 4D Generation",
+  "year": 2026,
+  "venue": "Computer Graphics Forum",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "a3946432466383a8d2b2e57d",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2508.07769v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.07769v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.07769",
+  "source_sha256": "9f607687943fd17f3e6b148ff79db8b7031c15f20ef80a7eab37abc641f347a2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel framework for controllable 4D generation and neural reconstruction.",
+    "motivation": "A synergy of controllable video generation and neural 4D reconstruction"
+  }
+}
