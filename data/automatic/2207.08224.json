@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2207.08224",
+  "doi": null,
+  "title": "Learning with Recoverable Forgetting",
+  "year": 2022,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "0c95d303a0f24d39d94359e5",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2207.08224v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2207.08224v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2207.08224",
+  "source_sha256": "a7d280146831b56c47bc669c548d7e93d87c1d424f1c358df1c15b5ce4c786bc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Learning wIth Recoverable Forgetting",
+    "research_question": "Learning wIth Recoverable Forgetting",
+    "novelty": "Learning wIth Recoverable Forgetting",
+    "conclusion": "Learning wIth Recoverable Forgetting (LIRF)",
+    "key_insight": "Learning wIth Recoverable Forgetting",
+    "contributions": "Learning wIth Recoverable Forgetting",
+    "methodology": "Learning wIth Recoverable Forgetting",
+    "key_findings": "Learning wIth Recoverable Forgetting"
+  }
+}

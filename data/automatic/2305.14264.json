@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2305.14264",
+  "doi": null,
+  "title": "Active Learning Principles for In-Context Learning with Large Language Models",
+  "year": 2023,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "d254c58497fc230278f82e7e",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2305.14264v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.14264v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.14264",
+  "source_sha256": "e801879e74cba47e681e8e20669385ea1599fc7a1085199ea8fe0091feba3335",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A pool-based Active Learning algorithm for in-context learning.",
+    "research_problem": "A pool-based Active Learning problem for in-context learning",
+    "research_question": "A pool-based Active Learning problem over a single iteration",
+    "motivation": "A pool-based Active Learning algorithm for in-context learning",
+    "novelty": "A pool-based Active Learning algorithm outperforms all other methods, including random sampling",
+    "conclusion": "A pool-based Active Learning algorithm for in-context learning",
+    "key_insight": "A pool-based Active Learning algorithm for in-context learning",
+    "contributions": "A pool-based Active Learning algorithm for in-context learning",
+    "methodology": "A pool-based Active Learning algorithm",
+    "key_findings": "A pool-based Active Learning algorithm outperforms all other methods, including random sampling"
+  }
+}

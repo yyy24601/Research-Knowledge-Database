@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2302.01386",
+  "doi": null,
+  "title": "Continual Learning with Scaled Gradient Projection",
+  "year": 2023,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "c4e5029bd16d06ea6dfd6a11",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2302.01386v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2302.01386v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2302.01386",
+  "source_sha256": "27ce229774eb446a4bbbc0d3648efb42046ec26c63f06a91f39432f5b4839862",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a Scaled Gradient Projection method for new learning while minimizing forgetting.",
+    "research_question": "A Scaled Gradient Projection method",
+    "motivation": "to improve new learning while minimizing forgetting",
+    "novelty": "A Scaled Gradient Projection method",
+    "research_gap": "A Scaled Gradient Projection method"
+  }
+}

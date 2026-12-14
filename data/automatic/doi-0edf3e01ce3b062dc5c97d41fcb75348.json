@@ -1,0 +1,30 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1609/aaai.v36i6.20634",
+  "title": "Adaptive Orthogonal Projection for Batch and Online Continual Learning",
+  "year": 2022,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "1b5dc02b740d5a9b543d003e",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://www.semanticscholar.org/paper/6abfc9fc3716efc58843ac02aafb39e403426df2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/6abfc9fc3716efc58843ac02aafb39e403426df2",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "6abfc9fc3716efc58843ac02aafb39e403426df2",
+  "source_sha256": "5c1fbbb7023b6ce9519d17d135a4fb289b0e0dd5a5cbee05199e05758c4705a1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel method, AOP, to resolve catastrophic forgetting in continuous learning.",
+    "conclusion": "AOP (Adaptive Orthogonal Projection)"
+  }
+}

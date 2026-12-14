@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2305.00454",
+  "doi": null,
+  "title": "Few-shot Classification via Ensemble Learning with Multi-Order Statistics",
+  "year": 2023,
+  "venue": "IJCAI",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "d952ebcb9c228d4129779603",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2305.00454v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.00454v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.00454",
+  "source_sha256": "17daff5cc0fc88d73c5e1655534827778cec5e284ca4d471e28b40ddd740f1f3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel method for ensemble learning with multi-order statistics.",
+    "research_problem": "Ensemble Learning with Multi-Order Statistics",
+    "research_question": "A novel method called Ensemble Learning with Multi-Order Statistics",
+    "motivation": "To address the need for transfer learning",
+    "novelty": "A novel method called Ensemble Learning with Multi-Order Statistics",
+    "conclusion": "We propose Ensemble Learning with Multi-Order Statistics (ELMOS)",
+    "key_insight": "Ensemble Learning with Multi-Order Statistics",
+    "contributions": "Ensemble Learning with Multi-Order Statistics",
+    "methodology": "Ensemble Learning with Multi-Order Statistics",
+    "key_findings": "A novel method called Ensemble Learning with Multi-Order Statistics"
+  }
+}

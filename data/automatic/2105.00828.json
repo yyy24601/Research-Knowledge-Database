@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2105.00828",
+  "doi": null,
+  "title": "Memorisation versus Generalisation in Pre-trained Language Models",
+  "year": 2022,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "1aad3c6c22f1385a9f2e92e1",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2105.00828v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2105.00828v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2105.00828",
+  "source_sha256": "0fbeea8bec91325de05fae051e3048c0dc1e97e6e3eddec594b7b4f817949b5e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel extension to state-of-the-art pre-trained language models that improves their generalisation and memory capabilities in noisy and low-resource scenarios.",
+    "motivation": "to gain a better understanding of how these models learn"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2305.17682",
+  "doi": null,
+  "title": "One Network, Many Masks: Towards More Parameter-Efficient Transfer Learning",
+  "year": 2023,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "d1b5b06db5a45caa7a9c68b2",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2305.17682v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.17682v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.17682",
+  "source_sha256": "ffe713dfe7c92c0a5a81616fe081d15dda73de33f5c9a8736a2dafb49ae66522",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "parameter-efficient transfer learning",
+    "motivation": "to achieve even greater storage reduction",
+    "research_gap": "parameter-efficient transfer learning",
+    "key_insight": "parameter-efficient transfer learning"
+  }
+}

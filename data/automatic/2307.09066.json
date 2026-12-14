@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2307.09066",
+  "doi": null,
+  "title": "PatchCT: Aligning Patch Set and Label Set with Conditional Transport for Multi-Label Image Classification",
+  "year": 2023,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "ef2d9f5e1d2be529e869a48f",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2307.09066v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2307.09066v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2307.09066",
+  "source_sha256": "dfcbe4870e0fdd6f96cb8c0ab329131a6adbab21e134250274823af0f2b693f1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A method for multi-label classification of images and labels.",
+    "research_problem": "A method for multi-label image classification",
+    "research_question": "A multi-label image classification task",
+    "motivation": "A method for multi-label classification",
+    "novelty": "A model that can be applied to multi-label classification",
+    "conclusion": "We propose a conditional transport theory to bridge the acknowledged gap between the image and label domains.",
+    "research_gap": "A model for multi-label image classification",
+    "contributions": "A method for multi-label classification",
+    "methodology": "A conditional transport theory",
+    "key_findings": "A model for multi-label classification"
+  }
+}

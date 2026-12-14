@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2303.15015",
+  "doi": null,
+  "title": "Towards Open Temporal Graph Neural Networks",
+  "year": 2023,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "f4075ed7f08d25b33197dedb",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2303.15015v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.15015v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.15015",
+  "source_sha256": "455eac1cd3c1269c495ad117e77510b4b7ba70de59f1867ed8b70fcca2d16b9e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A general and principled learning approach for open temporal graphs",
+    "research_question": "A general and principled learning approach for open temporal graphs",
+    "motivation": "A general and principled learning approach for open temporal graphs",
+    "novelty": "A general and principled learning approach for open temporal graphs",
+    "conclusion": "A general and principled learning approach for open temporal graphs",
+    "key_insight": "A general and principled learning approach for open temporal graphs",
+    "contributions": "A general and principled learning approach for open temporal graphs",
+    "methodology": "A general and principled learning approach for open temporal graphs",
+    "key_findings": "A general and principled learning approach for open temporal graphs"
+  }
+}

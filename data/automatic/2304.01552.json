@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2304.01552",
+  "doi": null,
+  "title": "Meta-Learning with a Geometry-Adaptive Preconditioner",
+  "year": 2023,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "eb8e89f21d931354c2854799",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2304.01552v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2304.01552v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2304.01552",
+  "source_sha256": "a3feab149142461ad183123c1a52110efa7b0fbc504eb3b69e6819401cb3b241",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Geometry-Adaptive Preconditioned gradient descent",
+    "motivation": "to overcome the limitations in MAML",
+    "novelty": "Geometry-Adaptive Preconditioned gradient descent",
+    "key_insight": "Geometry-Adaptive Preconditioned gradient descent",
+    "contributions": "Geometry-Adaptive Preconditioned gradient descent",
+    "methodology": "Geometry-Adaptive Preconditioned gradient descent",
+    "key_findings": "Geometry-Adaptive Preconditioned gradient descent"
+  }
+}

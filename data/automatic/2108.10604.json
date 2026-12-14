@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2108.10604",
+  "doi": null,
+  "title": "Prompt-Learning for Fine-Grained Entity Typing",
+  "year": 2022,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "22212ec84170f5ba6e0e0bd1",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2108.10604v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2108.10604v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2108.10604",
+  "source_sha256": "3fdd088b429c219a995566ddbc798af510752ca361dce6e7e3cb83f8b10b7fc5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a self-supervised approach to prompt-learning to automatically summarize the information of entity types.",
+    "research_problem": "A simple and effective prompt-learning pipeline",
+    "motivation": "to improve the learning of language models",
+    "novelty": "We propose a self-supervised approach to prompt-learning to automatically summarize the information of entity types.",
+    "conclusion": "We propose a self-supervised approach to prompt-learning to automatically summarize the information of entity types.",
+    "key_insight": "A simple and effective prompt-learning pipeline",
+    "contributions": "A simple and effective prompt-learning pipeline",
+    "key_findings": "We propose a self-supervised approach to prompt-learning to automatically summarize the information of entity types."
+  }
+}

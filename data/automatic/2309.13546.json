@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2309.13546",
+  "doi": null,
+  "title": "DFRD: Data-Free Robustness Distillation for Heterogeneous Federated Learning",
+  "year": 2023,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "regularization"
+  ],
+  "paper_id": "c62ba88bec436dc6e85469ef",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2309.13546v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2309.13546v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2309.13546",
+  "source_sha256": "57b5430483935c4897d9553760c461baae73b314f193be3338c0214e73ae30af",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new method for Federated Learning (DFRD)",
+    "motivation": "to learn a robust global model",
+    "novelty": "DFRD achieves significant performance gains compared to SOTA baselines",
+    "conclusion": "We propose a new FL method (namely DFRD)",
+    "key_findings": "DFRD achieves significant performance gains compared to SOTA baselines"
+  }
+}

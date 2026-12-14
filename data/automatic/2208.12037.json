@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2208.12037",
+  "doi": null,
+  "title": "Symbolic Replay: Scene Graph as Prompt for Continual Learning on VQA Task",
+  "year": 2023,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "parameter-efficient",
+    "replay"
+  ],
+  "paper_id": "e42ae6e7279c65ce5c07f5e6",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2208.12037v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2208.12037v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2208.12037",
+  "source_sha256": "05cf92fa6c435d3af8ec776918eca971b92159c56e39b6e001e3070e165abc9a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Continual Learning on Visual quEstion answering",
+    "research_question": "Continual Learning on Visual quEstion answering",
+    "motivation": "to develop advanced VQA systems",
+    "novelty": "Scene Graph as Prompt for Symbolic Replay",
+    "research_gap": "Continual Learning on Visual quEstion answering",
+    "key_insight": "Continual Learning on Visual quEstion answering",
+    "methodology": "Scene Graph as Prompt for Symbolic Replay",
+    "key_findings": "A benchmark for Continual Learning On Visual quEstion answering"
+  }
+}

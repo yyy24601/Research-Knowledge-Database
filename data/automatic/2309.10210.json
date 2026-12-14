@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2309.10210",
+  "doi": null,
+  "title": "ProtoKD: Learning from Extremely Scarce Data for Parasite Ova Recognition",
+  "year": 2023,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "d94a0bfd38db92648659db74",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2309.10210v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2309.10210v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2309.10210",
+  "source_sha256": "0bd4cc9f3542d07c506f3da8bc6156dbb0b4b2904b06d5a3ee0977262f004ae1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "ProtoKD is a novel approach to multi-class ova recognition using extremely scarce data.",
+    "research_problem": "Multi-class parasitic ova recognition",
+    "motivation": "to accelerate the development of deep learning models for early parasite detection",
+    "novelty": "ProtoKD achieves state-of-the-art performance",
+    "key_findings": "ProtoKD achieves state-of-the-art performance"
+  }
+}

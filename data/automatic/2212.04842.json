@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2212.04842",
+  "doi": null,
+  "title": "PIVOT: Prompting for Video Continual Learning",
+  "year": 2023,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "parameter-efficient"
+  ],
+  "paper_id": "fe548d52c99bfe9a5554a65b",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2212.04842v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2212.04842v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2212.04842",
+  "source_sha256": "19851f592c444709cc084a38adbc73661d36d99f6cb10442876ce0788c37c98e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Continuous learning for video data",
+    "motivation": "to improve state-of-the-art methods"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2303.02001",
+  "doi": null,
+  "title": "Zero-shot Object Counting",
+  "year": 2023,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "ce11f4bdf0dcfa7e9cfd2b04",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2303.02001v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.02001v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.02001",
+  "source_sha256": "3a3832b0192735a04f8be4f0e99c1ef6ecf7f734a4d37554db28526011999b04",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "zero-shot object counting",
+    "research_question": "zero-shot object counting",
+    "motivation": "to count object instances of an arbitrary class at test time",
+    "novelty": "zero-shot object counting",
+    "key_insight": "zero-shot object counting",
+    "contributions": "zero-shot object counting",
+    "methodology": "zero-shot object counting"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2303.11114",
+  "doi": null,
+  "title": "SeiT: Storage-Efficient Vision Training with Tokens Using 1% of Pixel Storage",
+  "year": 2023,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "d046f67d054fbdaa1d22bc29",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2303.11114v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.11114v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.11114",
+  "source_sha256": "13a0093d2ccdee4e15f5451ece4cb4f031d613727aa8721052c188dfc27541ee",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "storage-efficient training for vision classifiers for large-scale datasets",
+    "research_question": "storage-efficient training strategy for vision classifiers for large-scale datasets",
+    "motivation": "to achieve more generalizable and ground-breaking vision models",
+    "key_insight": "storage-efficient training strategy for vision classifiers for large-scale datasets"
+  }
+}

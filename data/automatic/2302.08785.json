@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2302.08785",
+  "doi": null,
+  "title": "Few-shot 3D LiDAR Semantic Segmentation for Autonomous Driving",
+  "year": 2023,
+  "venue": "ICRA",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "efa997e9ae25b4e896cd4e3a",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2302.08785v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2302.08785v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2302.08785",
+  "source_sha256": "aef99fba74598a9fbf313dca1373307a07608160c50f8e5cd7c16e8b86b9aaca",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "methodology": "few-shot semantic segmentation"
+  }
+}

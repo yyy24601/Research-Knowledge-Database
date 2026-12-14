@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2203.14952",
+  "doi": null,
+  "title": "Energy-based Latent Aligner for Incremental Learning",
+  "year": 2022,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "2a2d8c48e5135a9e933cd127",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2203.14952v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2203.14952v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2203.14952",
+  "source_sha256": "b1ac0f739e65c29c4c3747fa4f59113324feaaccc7e490e060b052c57931d79b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "ELI: Energy-based Latent Aligner for Incremental Learning",
+    "research_question": "ELI: Energy-based Latent Aligner for Incremental Learning",
+    "motivation": "ELI: Energy-based Latent Aligner for Incremental Learning",
+    "novelty": "ELI: Energy-based Latent Aligner for Incremental Learning",
+    "research_gap": "ELI: Energy-based Latent Aligner for Incremental Learning",
+    "key_insight": "ELI: Energy-based Latent Aligner for Incremental Learning",
+    "contributions": "ELI: Energy-based Latent Aligner for Incremental Learning",
+    "key_findings": "ELI: Energy-based Latent Aligner for Incremental Learning"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2306.04529",
+  "doi": null,
+  "title": "Git-Theta: A Git Extension for Collaborative Development of Machine Learning Models",
+  "year": 2023,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "c73155183033052a938e2465",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2306.04529v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2306.04529v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2306.04529",
+  "source_sha256": "588b92153d4fe7edf14b8a2e39d98b8f0c8ab945262a97368aba0098c2c568ad",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "enabling collaborative and continual improvement of machine learning models",
+    "motivation": "enabling collaborative and continual improvement of machine learning models"
+  }
+}

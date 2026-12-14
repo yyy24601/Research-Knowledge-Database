@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2302.00902",
+  "doi": null,
+  "title": "Language Quantized AutoEncoders: Towards Unsupervised Text-Image Alignment",
+  "year": 2023,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "d3db2030895d214fd5afa825",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2302.00902v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2302.00902v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2302.00902",
+  "source_sha256": "fab40adf850ff159f4c3c88d12a43bcbba62efbc70a452d8e1c246285b73a143",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A simple yet effective approach called Language-Quantized AutoEncoder",
+    "novelty": "A simple yet effective approach called Language-Quantized AutoEncoder",
+    "key_findings": "A novel approach to a problem that is largely unsupervised"
+  }
+}

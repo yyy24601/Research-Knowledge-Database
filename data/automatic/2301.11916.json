@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2301.11916",
+  "doi": null,
+  "title": "Large Language Models Are Latent Variable Models: Explaining and Finding Good Demonstrations for In-Context Learning",
+  "year": 2023,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "ed740f5ea8bd3c209ecc5069",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2301.11916v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2301.11916v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2301.11916",
+  "source_sha256": "87074d1f4d0f00e568a8d310e97e865dcbaf1c2f559a827777d9348772336dad",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To explore the in-context learning phenomenon through a Bayesian lens"
+  }
+}

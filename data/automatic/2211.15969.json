@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2211.15969",
+  "doi": null,
+  "title": "Isolation and Impartial Aggregation: A Paradigm of Incremental Learning without Interference",
+  "year": 2023,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "c2e54c9f659c257ccd4311cf",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2211.15969v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2211.15969v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2211.15969",
+  "source_sha256": "f248a86b3bff242568e548342b06e10511cddfc8785530b5a6ab7ee506a36b12",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new stage-isolation based incremental learning framework.",
+    "research_problem": "A brand-new stage-isolation based incremental learning framework",
+    "research_question": "A brand-new stage-isolation based incremental learning framework",
+    "motivation": "to avoid obvious stage learning bottlenecks",
+    "novelty": "A brand-new stage-isolation based incremental learning framework",
+    "conclusion": "A brand-new stage-isolation based incremental learning framework",
+    "key_insight": "A brand-new stage-isolation based incremental learning framework",
+    "contributions": "A brand-new stage-isolation based incremental learning framework",
+    "methodology": "stage-isolation based incremental learning framework",
+    "key_findings": "A brand-new stage-isolation based incremental learning framework"
+  }
+}

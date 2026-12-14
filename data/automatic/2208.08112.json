@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2208.08112",
+  "doi": null,
+  "title": "DLCFT: Deep Linear Continual Fine-Tuning for General Incremental Learning",
+  "year": 2022,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "0e96a4a00645bf3c610341c7",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2208.08112v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2208.08112v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2208.08112",
+  "source_sha256": "794946a380d4dcd5747e6530b4066c6f6e9ece6914b0577bd8268e1b0b01facf",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a linear model with a quadratic parameter regularization method for continuous learning.",
+    "research_problem": "We propose a linear model where parameter regularization methods can be applied to class-incremental learning problems.",
+    "motivation": "We propose a linear model where parameter regularization methods can be applied to class-incremental learning problems.",
+    "novelty": "We propose a linear model where parameter regularization methods can be applied to class-incremental learning tasks.",
+    "conclusion": "We propose a linear model where parameter regularization methods can be applied to class-incremental learning problems.",
+    "research_gap": "We propose a linear model where parameter regularization methods can be applied to class-incremental learning problems.",
+    "key_insight": "We propose a linear model where parameter regularization methods can be applied to class-incremental learning problems.",
+    "contributions": "We propose a linear model where parameter regularization methods can be applied to class-incremental learning problems.",
+    "methodology": "A linear model with quadratic parameter regularization method",
+    "key_findings": "We propose a linear model where parameter regularization methods can be applied to class-incremental learning problems."
+  }
+}

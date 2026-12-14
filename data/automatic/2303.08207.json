@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2303.08207",
+  "doi": null,
+  "title": "Is forgetting less a good inductive bias for forward transfer?",
+  "year": 2023,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "transfer"
+  ],
+  "paper_id": "fecaf7d8a028f99e89d7aa43",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2303.08207v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.08207v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.08207",
+  "source_sha256": "401567efefdf03330629c5a0efa7ab2d2440751a263e4722749f6d654df35bd3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A new way to measure forward transfer of knowledge",
+    "research_question": "A study of forward transfer of knowledge",
+    "novelty": "A better forward transfer",
+    "conclusion": "We find that less forgetful representations lead to a better forward transfer",
+    "key_insight": "A new way to measure forward transfer of knowledge",
+    "contributions": "A stronger correlation between retaining past information and learning efficiency on new tasks",
+    "methodology": "A continual learning algorithm",
+    "key_findings": "We find that less forgetful representations lead to a better forward transfer"
+  }
+}

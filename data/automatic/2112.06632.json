@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2112.06632",
+  "doi": null,
+  "title": "Lifelong Unsupervised Domain Adaptive Person Re-identification with Coordinated Anti-forgetting and Adaptation",
+  "year": 2022,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "1ef38cd07b6ec7ea7c220351",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2112.06632v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2112.06632v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2112.06632",
+  "source_sha256": "c5ffc157fbb3bf9fecac5e1673639bb2b7cce77931e3057f7bd2329f62af1b55",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A lifelong unsupervised domain adaptive person re-identification task",
+    "research_question": "A new task, Lifelong Unsupervised Domain Adaptive (LUDA) person re-identification",
+    "motivation": "to address more practical scenarios",
+    "novelty": "A meta-based Coordinated Data Replay strategy for old knowledge distillation/inheritance",
+    "research_gap": "A novel lifelong unsupervised domain adaptive person re-identification task",
+    "key_insight": "A new task, Lifelong Unsupervised Domain Adaptive (LUDA) person re-identification",
+    "contributions": "A novel lifelong unsupervised domain adaptive person re-identification task",
+    "methodology": "A meta-based Coordinated Data Replay strategy",
+    "key_findings": "A novel lifelong unsupervised domain adaptive person re-identification task"
+  }
+}

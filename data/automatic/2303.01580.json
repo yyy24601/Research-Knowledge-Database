@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2303.01580",
+  "doi": null,
+  "title": "Mixture of Soft Prompts for Controllable Data Generation",
+  "year": 2023,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "cae66787037da1f5bb8b960a",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2303.01580v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.01580v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.01580",
+  "source_sha256": "0062ec06dc403b64fd198084eb13f51699660bd925a4f8961a2ae6b0bb783b0c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a method for generating natural text using large language models.",
+    "research_question": "The difficulty of using LLMs for direct prediction",
+    "motivation": "A data-centric approach for applying large language models to complex prediction tasks",
+    "novelty": "The Mixture of Soft Prompts method is a parameter-efficient procedure for generating data in a controlled manner.",
+    "key_insight": "Mixture of Soft Prompts",
+    "contributions": "Mixture of Soft Prompts",
+    "methodology": "Mixture of Soft Prompts",
+    "key_findings": "We propose Mixture of Soft Prompts (MSP) for generating data in a controlled manner."
+  }
+}

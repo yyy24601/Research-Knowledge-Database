@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2311.16102",
+  "doi": null,
+  "title": "Diffusion-TTA: Test-time Adaptation of Discriminative Models via Generative Feedback",
+  "year": 2023,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "edf372e28712467534fa6554",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2311.16102v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2311.16102v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2311.16102",
+  "source_sha256": "635a10e44beec185d245346bba9b2c5f889172e2e1ba0d302190527ccc2e4721",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to be great test-time adapters for discriminative models"
+  }
+}

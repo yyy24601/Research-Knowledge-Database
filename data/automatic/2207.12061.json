@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2207.12061",
+  "doi": null,
+  "title": "Balancing Stability and Plasticity through Advanced Null Space in Continual Learning",
+  "year": 2022,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "0c6344ae1f84fe4085239e23",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2207.12061v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2207.12061v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2207.12061",
+  "source_sha256": "1f6a30dfaa88769b09db389eb6abf3e9160d81c47bc21349ee13fc5fc64655b2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A new continual learning approach, Advanced Null Space",
+    "research_question": "A new continual learning approach, Advanced Null Space",
+    "research_gap": "A new continual learning approach, Advanced Null Space",
+    "contributions": "A new continual learning approach",
+    "methodology": "A new continual learning approach, Advanced Null Space"
+  }
+}

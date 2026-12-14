@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2110.03215",
+  "doi": null,
+  "title": "Towards Continual Knowledge Learning of Language Models",
+  "year": 2022,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "01037b9932b6272c4706b4af",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2110.03215v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2110.03215v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2110.03215",
+  "source_sha256": "ca2923ffec9ef8b84afdbcd3169f5b6b636526bd060311ced811debd952a8f8c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to push the community towards better maintenance of ever-changing LMs"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2303.11165",
+  "doi": null,
+  "title": "Computationally Budgeted Continual Learning: What Does Matter?",
+  "year": 2023,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "eab0a9a673d0acf24cf1c1e1",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2303.11165v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.11165v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.11165",
+  "source_sha256": "56b320dc6d121aadef35f562a2620fb7fba79ca084cb903064d79c05eded6da5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to train models on streams of incoming data",
+    "novelty": "The performance of traditional CL approaches in a compute-constrained setting"
+  }
+}

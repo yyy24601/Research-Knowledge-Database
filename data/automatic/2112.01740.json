@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2112.01740",
+  "doi": "10.1007/978-3-031-19842-7_25",
+  "title": "AirDet: Few-Shot Detection without Fine-tuning for Autonomous Exploration",
+  "year": 2022,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "113302c404c009131fc7e9c3",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2112.01740v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2112.01740v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2112.01740",
+  "source_sha256": "db3bb78d729604cd136c79e13d0e7b18845b76b486014dc3e5186e2ec18b1fb6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Few-shot object detection",
+    "motivation": "to solve the problem of few-shot object detection",
+    "research_gap": "not sufficient offline fine-tuning stage",
+    "key_findings": "AirDet achieves comparable or even better results than many fine-tuned methods"
+  }
+}

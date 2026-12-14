@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2301.11500",
+  "doi": null,
+  "title": "Understanding Incremental Learning of Gradient Descent: A Fine-grained Analysis of Matrix Sensing",
+  "year": 2023,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "f518487ce3bb400080e9b7fb",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2301.11500v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2301.11500v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2301.11500",
+  "source_sha256": "4b01fab25cb9e0071fe63a54df5367bc1f14bfe6253140ab8b7b7da8a734c709",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A fine-grained analysis of the dynamics of Gradient Descent for the matrix sensing problem.",
+    "research_question": "The dynamics of Gradient Descent for the matrix sensing problem",
+    "motivation": "A theoretical analysis of the dynamics of Gradient Descent for the matrix sensing problem",
+    "conclusion": "The dynamics of Gradient Descent for the matrix sensing problem",
+    "contributions": "A fine-grained analysis of the dynamics of Gradient Descent for the matrix sensing problem"
+  }
+}

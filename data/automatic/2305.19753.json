@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2305.19753",
+  "doi": null,
+  "title": "The Tunnel Effect: Building Data Representations in Deep Neural Networks",
+  "year": 2023,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "representation"
+  ],
+  "paper_id": "d23673f04cafc176e4b17c56",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2305.19753v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.19753v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.19753",
+  "source_sha256": "1fa1b074fe63fbebc6fd2ba7f126e0c3ff90a024e55cf225b22019f51812fa5e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A tunnel-based neural network for supervised image classification.",
+    "research_question": "The tunnel's behavior",
+    "motivation": "A deep neural network trained for supervised image classification",
+    "novelty": "A tunnel degrades out-of-distribution generalization",
+    "conclusion": "The tunnel degrades out-of-distribution generalization",
+    "contributions": "Deep neural networks learn more complex data representations",
+    "key_findings": "The tunnel degrades out-of-distribution generalization"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2210.13979",
+  "doi": null,
+  "title": "Meta-learning Pathologies from Radiology Reports using Variance Aware Prototypical Networks",
+  "year": 2022,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "000a63ea62970f399533af6d",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2210.13979v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2210.13979v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2210.13979",
+  "source_sha256": "746353a0df09243c43d78df63af81003b222228a454885e670ba5c6ebb228d43",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the model"
+  }
+}

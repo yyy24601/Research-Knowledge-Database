@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2302.11939",
+  "doi": null,
+  "title": "One Fits All:Power General Time Series Analysis by Pretrained LM",
+  "year": 2023,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "d7f2e1c672707c2129506d58",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2302.11939v6",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2302.11939v6",
+  "source_provider": "arxiv",
+  "source_identifier": "2302.11939",
+  "source_sha256": "41a82f144bee8c9d3ad137a64f718f161e6705507383780572f1150a6d76f33d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We use language or CV models for time series analysis.",
+    "motivation": "to bridge the domain gap",
+    "conclusion": "We address the challenge of the lack of a large amount of data for training."
+  }
+}

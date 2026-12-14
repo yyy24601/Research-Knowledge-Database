@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2301.13411",
+  "doi": null,
+  "title": "Few-Shot Object Detection via Variational Feature Aggregation",
+  "year": 2023,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "e990a8c5b7e8017d21b9c92e",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2301.13411v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2301.13411v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2301.13411",
+  "source_sha256": "8eddbed1cae7488fedd331004a61ba5394f92c7652d4ff8e4c4f79b2af09308c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "meta-learning framework with two novel feature aggregation schemes",
+    "key_insight": "meta-learning framework with two novel feature aggregation schemes",
+    "methodology": "Class-Agnostic Aggregation (CAA) method"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2112.04467",
+  "doi": null,
+  "title": "CoMPS: Continual Meta Policy Search",
+  "year": 2022,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "071fc7e392d27d68bb8dcec3",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2112.04467v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2112.04467v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2112.04467",
+  "source_sha256": "7ad86eb2f9501b62980f159d971e4f5922698955b9c835c22fe133d010c9ad1c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "Aim to achieve high reward over any sequence of tasks quickly",
+    "key_insight": "A new continual meta-learning method",
+    "contributions": "CoMPS outperforms prior continual learning and off-policy meta-reinforcement methods"
+  }
+}

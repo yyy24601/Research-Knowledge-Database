@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2303.03988",
+  "doi": null,
+  "title": "DINet: Deformation Inpainting Network for Realistic Face Visually Dubbing on High Resolution Video",
+  "year": 2023,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "e3e0ea18789363524bb43d0e",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2303.03988v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.03988v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.03988",
+  "source_sha256": "fd960cbfb8f053ca612be67e5a4122ba9c21d195fdfb300eda0d25206fb2b1ae",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A Deformation Inpainting Network for High-Resolution Face Visual Dubbing",
+    "research_problem": "A Deformation Inpainting Network (DINet) for High-Resolution Face Visual Dubbing",
+    "research_question": "A Deformation Inpainting Network (DINet) for high-resolution face visually dubbing",
+    "motivation": "To address the above problem",
+    "conclusion": "A Deformation Inpainting Network for High-Resolution Face Visual Dubbing",
+    "key_insight": "A Deformation Inpainting Network",
+    "contributions": "A Deformation Inpainting Network for High-Resolution Face Visual Dubbing",
+    "key_findings": "A Deformation Inpainting Network for High-Resolution Face Visual Dubbing"
+  }
+}

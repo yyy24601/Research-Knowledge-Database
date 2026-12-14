@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2305.00380",
+  "doi": null,
+  "title": "DualHSIC: HSIC-Bottleneck and Alignment for Continual Learning",
+  "year": 2023,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "c41fcbf5f8d3ac0a26d28246",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2305.00380v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.00380v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.00380",
+  "source_sha256": "b01ca62d14bf63d0e56602c1503f4bff2dff37e604b81b79391d7aa5d64006bf",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the performance of existing rehearsal-based methods"
+  }
+}

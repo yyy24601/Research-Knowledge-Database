@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2302.01128",
+  "doi": null,
+  "title": "Mnemosyne: Learning to Train Transformers with Transformers",
+  "year": 2023,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "fdc5b979c31c1945575f3878",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2302.01128v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2302.01128v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2302.01128",
+  "source_sha256": "2e0a202d64b87f1c33c755483db8c1fcf1dbafcbb3dcaeaa3616181d6c89eafc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to learn to train entire neural network architectures"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2305.14657",
+  "doi": null,
+  "title": "Dealing with Cross-Task Class Discrimination in Online Continual Learning",
+  "year": 2023,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "e00b6fc5dabffd78aac4613d",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2305.14657v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.14657v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.14657",
+  "source_sha256": "f5cc6b08b0214ea852dbbc6a2d0b6766d3b88d75202f2cb917efa419c5fa59fa",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A novel optimization objective with a gradient-based adaptive method",
+    "motivation": "A new method to solve cross-task class discrimination",
+    "key_insight": "A novel optimization objective with a gradient-based adaptive method",
+    "contributions": "A novel optimization objective with a gradient-based adaptive method",
+    "methodology": "A novel optimization objective with a gradient-based adaptive method"
+  }
+}

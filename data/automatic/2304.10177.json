@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2304.10177",
+  "doi": null,
+  "title": "Regularizing Second-Order Influences for Continual Learning",
+  "year": 2023,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "regularization"
+  ],
+  "paper_id": "be89fd61510c72ad49818628",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2304.10177v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2304.10177v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2304.10177",
+  "source_sha256": "1378b5b09a8ddf53403f68597990bfe43106837b8d92652c67f9737feadecf86",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A novel selection objective",
+    "novelty": "A novel selection objective",
+    "conclusion": "We propose a novel selection objective, which also has clear connections to two widely adopted criteria.",
+    "research_gap": "A novel selection objective",
+    "contributions": "A novel selection objective",
+    "key_findings": "A novel selection objective is proposed"
+  }
+}

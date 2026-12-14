@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2302.11346",
+  "doi": null,
+  "title": "Task-Aware Information Routing from Common Representation Space in Lifelong Learning",
+  "year": 2023,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "modular",
+    "representation"
+  ],
+  "paper_id": "db3fd0ccdf411fde3db601c2",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2302.11346v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2302.11346v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2302.11346",
+  "source_sha256": "22a4fe0c840d74af481bf5baa00727611fbc0456e736fc582ca92596dd10e397",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the performance of continuous learning"
+  }
+}
