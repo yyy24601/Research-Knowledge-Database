@@ -1,0 +1,34 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1609/aaai.v39i22.34535",
+  "title": "Region-Based Optimization in Continual Learning for Audio Deepfake Detection",
+  "year": 2025,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "9b98b4739318b03bf4a4c652",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://doi.org/10.1609/aaai.v39i22.34535",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1609/aaai.v39i22.34535",
+  "source_provider": "crossref",
+  "source_identifier": "10.1609/aaai.v39i22.34535",
+  "source_sha256": "d4d9b6077d09235179f47d2a99ce3ce1da09d143541a270bca1b83a48e9f8468",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a continual learning method for audio deepfake detection.",
+    "research_problem": "Region-Based Optimization for audio deepfake detection",
+    "motivation": "To address the diverse and evolving nature of real-world deepfake",
+    "novelty": "A continual learning method for audio deepfake detection",
+    "contributions": "Region-Based Optimization for audio deepfake detection",
+    "key_findings": "A continual learning method for audio deepfake detection"
+  }
+}

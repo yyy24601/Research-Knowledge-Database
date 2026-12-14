@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2511.05095",
+  "doi": null,
+  "title": "Real-World Adverse Weather Image Restoration via Dual-Level Reinforcement Learning with High-Quality Cold Start",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "7827cec0fe7bb2bff39da920",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2511.05095v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.05095v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.05095",
+  "source_sha256": "f759e86462ae86e8609630ef47f5aabc545415173bbbdf68f7f9b8a1cb587a89",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A dual-level reinforcement learning framework for cold-start training of weather-specific restoration models.",
+    "research_problem": "Adverse weather severely impairs real-world visual perception",
+    "motivation": "to improve real-world visual perception",
+    "conclusion": "HFLS-Weather for cold-start training",
+    "key_findings": "Adverse weather severely impairs real-world visual perception"
+  }
+}

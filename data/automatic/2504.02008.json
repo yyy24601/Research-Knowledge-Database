@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2504.02008",
+  "doi": null,
+  "title": "Test-time Adaptation for Foundation Medical Segmentation Model without Parametric Updates",
+  "year": 2025,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "a9fc380742046b4529db961b",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2504.02008v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.02008v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.02008",
+  "source_sha256": "9882f93b752f5c02440292e663bd4449c73f01fbea81ba4d7e4f6c1b40ebbc55",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "maximizing factorized conditional probabilities of the posterior prediction probability",
+    "motivation": "to optimize image embeddings"
+  }
+}

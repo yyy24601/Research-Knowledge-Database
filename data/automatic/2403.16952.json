@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2403.16952",
+  "doi": null,
+  "title": "Data Mixing Laws: Optimizing Data Mixtures by Predicting Language Modeling Performance",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "78022d36264f22967c234cb1",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2403.16952v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.16952v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.16952",
+  "source_sha256": "b9d7cbbfa17f60f4ef942dcba1ccd42131341b9845f9766f5f694116fe5e0200",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a nested method for predicting the performance of large models trained on massive data under different training steps.",
+    "motivation": "to optimize model performance"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2509.23602",
+  "doi": null,
+  "title": "Deep Taxonomic Networks for Unsupervised Hierarchical Prototype Discovery",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "bayesian-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "95a0ec35455722b5c3a8b21f",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2509.23602v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.23602v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.23602",
+  "source_sha256": "34acf19017728da1e88e9c6fbe4784c6284e74ecd9e6933035bfdda3fcc6a895",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel deep latent variable approach to deep hierarchical clustering, a novel deep latent variable approach designed to bridge the gap between hierarchical classification and hierarchical classification.",
+    "research_problem": "A novel deep latent variable approach designed to bridge the gap between hierarchical classification and hierarchical taxonomies",
+    "research_question": "A novel deep latent variable approach designed to bridge these gaps",
+    "motivation": "A novel deep latent variable approach designed to bridge the gap between hierarchical classification and hierarchical clustering.",
+    "novelty": "A novel deep latent variable approach designed to bridge the gap between hierarchical classification and hierarchical classification.",
+    "research_gap": "A novel deep latent variable approach designed to bridge the gap between hierarchical classification and hierarchical classification",
+    "key_insight": "A novel deep latent variable approach designed to bridge the gap between hierarchical classification and hierarchical classification.",
+    "key_findings": "A novel deep latent variable approach designed to bridge these gaps"
+  }
+}

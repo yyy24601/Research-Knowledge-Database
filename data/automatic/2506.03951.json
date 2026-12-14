@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2506.03951",
+  "doi": null,
+  "title": "Rethinking the Stability-Plasticity Trade-off in Continual Learning from an Architectural Perspective",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "80830c4cf94bc63da86d53f3",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2506.03951v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.03951v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.03951",
+  "source_sha256": "2c1fca929352830682754ecf2d3e9320ba43813594ba89d916bc320adab7d1b0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Dual-Arch is a plug-in component for Continual Learning."
+  }
+}

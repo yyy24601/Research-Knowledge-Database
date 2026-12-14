@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2503.04655",
+  "doi": null,
+  "title": "CLDyB: Towards Dynamic Benchmarking for Continual Learning with Pre-trained Models",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "foundation-model"
+  ],
+  "paper_id": "873de1ee2024955c44cd0787",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2503.04655v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.04655v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.04655",
+  "source_sha256": "ca647acbf91f082f62a45f07fd1aa52b43fb085218783ba1588caf7779f9df2a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "CL on dynamic benchmarks",
+    "research_question": "We describe CL on dynamic benchmarks (CLDyB)",
+    "motivation": "to evaluate CL methods",
+    "conclusion": "We describe CL on dynamic benchmarks (CLDyB)",
+    "key_insight": "CL on dynamic benchmarks",
+    "contributions": "CL on dynamic benchmarks",
+    "methodology": "CL on dynamic benchmarks",
+    "key_findings": "We describe CL on dynamic benchmarks (CLDyB)"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2505.14125",
+  "doi": null,
+  "title": "Contrastive Consolidation of Top-Down Modulations Achieves Sparsely Supervised Continual Learning",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "RRL",
+    "compression",
+    "continual-learning",
+    "regularization",
+    "transfer-learning"
+  ],
+  "paper_id": "7fd1aac37c82f6a66e21bf53",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2505.14125v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.14125v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.14125",
+  "source_sha256": "30fdff6b117c63ab946028a52047dd714582012259c4dd0e768afe44c6c10b87",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "task-modulated contrastive learning",
+    "research_question": "We introduce task-modulated contrastive learning (TMCL)",
+    "motivation": "to integrate top-down information continuously and without supervision",
+    "conclusion": "We introduce task-modulated contrastive learning (TMCL)",
+    "key_insight": "Task-modulated contrastive learning",
+    "methodology": "task-modulated contrastive learning",
+    "key_findings": "We introduce task-modulated contrastive learning (TMCL)"
+  }
+}

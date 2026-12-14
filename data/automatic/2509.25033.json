@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2509.25033",
+  "doi": null,
+  "title": "VT-FSL: Bridging Vision and Text with LLMs for Few-Shot Learning",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "b1b2bbb341202d8615e9c0c2",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2509.25033v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.25033v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.25033",
+  "source_sha256": "80e8fb43984c9d89d5b4408a80bf9d0820d4e123d33448e3fd3dae09486d4a6c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel framework for few-shot learning that constructs precise cross-modal prompts conditioned on large language models and support images.",
+    "novelty": "VT-FSL constructs precise cross-modal prompts conditioned on Large Language Models and support images, seamlessly integrating them through a geometry-aware alignment"
+  }
+}

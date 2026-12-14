@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2505.22911",
+  "doi": null,
+  "title": "Hierarchical Material Recognition from Local Appearance",
+  "year": 2025,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "7b35238ca46230b08dcde424",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2505.22911v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.22911v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.22911",
+  "source_sha256": "7c2e2d1fe0d2b26540429a578ae07ede5adea7a493863cf6365ace5a21f90682",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A taxonomy of materials for hierarchical recognition from local appearance.",
+    "research_problem": "Hierarchical material recognition based on graph attention networks",
+    "research_question": "A taxonomy of materials for hierarchical recognition from local appearance",
+    "motivation": "A taxonomy of materials for hierarchical recognition from local appearance",
+    "novelty": "A taxonomy of materials for hierarchical recognition from local appearance",
+    "key_insight": "A taxonomy of materials for hierarchical recognition from local appearance",
+    "contributions": "A taxonomy of materials for hierarchical recognition from local appearance",
+    "methodology": "A taxonomy of materials for hierarchical recognition from local appearance",
+    "key_findings": "A taxonomy of materials for hierarchical recognition from local appearance"
+  }
+}

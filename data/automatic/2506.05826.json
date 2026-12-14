@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2506.05826",
+  "doi": null,
+  "title": "Learning Along the Arrow of Time: Hyperbolic Geometry for Backward-Compatible Representation Learning",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "representation"
+  ],
+  "paper_id": "985f3842e6747cb39b868eef",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2506.05826v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.05826v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.05826",
+  "source_sha256": "9191978a7d7589d154e04f01f23abebb0c37f91738b8c0d9ac3213e5cb5df134",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a hyperbolic geometry approach to backward compatible representation learning.",
+    "research_problem": "A method for backward compatible representation learning",
+    "motivation": "to improve the compatibility of new models",
+    "contributions": "A method for backward compatible representation learning",
+    "methodology": "A backward compatible representation learning method"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2506.23468",
+  "doi": null,
+  "title": "NavMorph: A Self-Evolving World Model for Vision-and-Language Navigation in Continuous Environments",
+  "year": 2025,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "9f832916f2f42d5ff30853c4",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2506.23468v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.23468v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.23468",
+  "source_sha256": "05303eddbbdbac1fd2394984910903bded664a2297c6ad31aba4dd52612958a2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "NavMorph achieves notable performance improvements on popular VLN-CE benchmarks",
+    "key_findings": "NavMorph achieves notable performance improvements on popular VLN-CE benchmarks"
+  }
+}

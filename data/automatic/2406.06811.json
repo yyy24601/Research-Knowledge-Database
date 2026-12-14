@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2406.06811",
+  "doi": null,
+  "title": "Learning Continually by Spectral Regularization",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "RRL",
+    "meta-learning",
+    "regularization"
+  ],
+  "paper_id": "75b5abcc5be02413288ec6a6",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2406.06811v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.06811v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.06811",
+  "source_sha256": "d8facb3a18746a49b0bccf0feeae80402b3a21798cd48893452466d8fd461d3a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We develop a new spectral regularizer for continual learning that better sustains the singular values of the neural network parameters at initialization.",
+    "research_problem": "Spectral regularization for continual learning",
+    "motivation": "Continual learning algorithms seek to mitigate loss of plasticity",
+    "novelty": "Spectral regularization improves trainability and performance across a range of model architectures",
+    "key_findings": "Spectral regularization improves trainability and performance across a range of model architectures"
+  }
+}

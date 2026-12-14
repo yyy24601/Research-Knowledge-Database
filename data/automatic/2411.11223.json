@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2411.11223",
+  "doi": null,
+  "title": "Efficient Transfer Learning for Video-language Foundation Models",
+  "year": 2025,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "81b262e7c3758b32d53dbb2e",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2411.11223v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2411.11223v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2411.11223",
+  "source_sha256": "5679ca7e803d891cf5dfdabbd9666ddff2639d5ed0476e0d958fb22a9a82fb91",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A parameter-efficient Multi-modal Spatio-Temporal Adapter",
+    "motivation": "Parameter-efficient Multi-modal Spatio-Temporal Adapter",
+    "novelty": "Parameter-efficient Multi-modal Spatio-Temporal Adapter",
+    "research_gap": "A parameter-efficient Multi-modal Spatio-Temporal Adapter",
+    "key_insight": "A parameter-efficient Multi-modal Spatio-Temporal Adapter",
+    "contributions": "Parameter-efficient Multi-modal Spatio-Temporal Adapter",
+    "methodology": "A parameter-efficient Multi-modal Spatio-Temporal Adapter"
+  }
+}

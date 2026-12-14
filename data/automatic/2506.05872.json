@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2506.05872",
+  "doi": null,
+  "title": "Domain-RAG: Retrieval-Guided Compositional Image Generation for Cross-Domain Few-Shot Object Detection",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "870c3c2751c8ad95992edda9",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2506.05872v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.05872v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.05872",
+  "source_sha256": "c9972055249c3d22097451c51296ddd14c7e7c6c67694dd8fdee26b841d8e52c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Domain-RAG is a training-free, retrieval-guided compositional image generation framework for Cross-Domain Few-Shot Object Detection."
+  }
+}

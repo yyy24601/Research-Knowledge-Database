@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2502.01866",
+  "doi": null,
+  "title": "Online Curvature-Aware Replay: Leveraging $\\mathbf{2^{nd}}$ Order Information for Online Continual Learning",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "9bd68c5182dbb9ce4a3e81f7",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2502.01866v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.01866v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.01866",
+  "source_sha256": "a015b46e5e42707fadc267738804e6027bbbc5189d36ecea4eab6d5aa614340f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Online Curvature-Aware Replay",
+    "motivation": "To solve the problem of instabilities after the task shift",
+    "novelty": "Online Curvature-Aware Replay",
+    "key_insight": "Online Curvature-Aware Replay",
+    "contributions": "Online Curvature-Aware Replay",
+    "methodology": "Online Curvature-Aware Replay"
+  }
+}

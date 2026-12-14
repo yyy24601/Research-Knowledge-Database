@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2507.20834",
+  "doi": null,
+  "title": "Rethinking Few Shot CLIP Benchmarks: A Critical Analysis in the Inductive Setting",
+  "year": 2025,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "ae86a6ba92c658ae43cdbbff",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2507.20834v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.20834v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.20834",
+  "source_sha256": "269be4d7bae8fd826ba8d5729cf7df12695fd29f23de0e0628d1cb0b4dff1323",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve CLIP-based few-shot classification",
+    "contributions": "Improved few-shot classification"
+  }
+}

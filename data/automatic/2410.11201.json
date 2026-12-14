@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2410.11201",
+  "doi": null,
+  "title": "Tree of Attributes Prompt Learning for Vision-Language Models",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "79ad006f4f29f9fe6edc35c8",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2410.11201v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2410.11201v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2410.11201",
+  "source_sha256": "301147a674aa015200842b99c888ff04a3096ed32127140c9c4408f3fe445c69",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Tree of Attributes Prompt learning (TAP) is a novel approach to learning visual attributes from LLMs.",
+    "research_problem": "Tree of Attributes Prompt learning",
+    "research_question": "Tree of Attributes Prompt learning",
+    "motivation": "to learn the rich context indicated in the category name",
+    "novelty": "Tree of Attributes Prompt learning",
+    "conclusion": "Tree of Attributes Prompt learning",
+    "research_gap": "Tree of Attributes Prompt learning",
+    "key_insight": "Tree of Attributes Prompt learning",
+    "contributions": "Tree of Attributes Prompt learning",
+    "methodology": "Tree of Attributes Prompt learning",
+    "key_findings": "Tree of Attributes Prompt learning"
+  }
+}

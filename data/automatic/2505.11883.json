@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2505.11883",
+  "doi": null,
+  "title": "MINGLE: Mixture of Null-Space Gated Low-Rank Experts for Test-Time Continual Model Merging",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "model-merging",
+    "modular",
+    "parameter-efficient"
+  ],
+  "paper_id": "7db79b4d49cbb7613ce7cf7a",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2505.11883v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.11883v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.11883",
+  "source_sha256": "8303c851235f37013d47feeb19545364f0413e063909609845f295ba6021255f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "MINGLE is a novel framework for TTCMM.",
+    "motivation": "to address parameter interference among tasks"
+  }
+}

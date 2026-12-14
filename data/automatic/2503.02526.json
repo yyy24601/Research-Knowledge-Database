@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2503.02526",
+  "doi": null,
+  "title": "A Theory of Initialisation's Impact on Specialisation",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "transferability-estimation"
+  ],
+  "paper_id": "aa52cfc382284c66b61ed0c5",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2503.02526v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.02526v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.02526",
+  "source_sha256": "3b6f4df7bc81a19d96fc0f67c21b5efb91bbe6d6f35e0220e93437a3c8eaa686",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "We show that specialisation by weight imbalance and high weight entropy can favour specialised solutions.",
+    "key_insight": "weight imbalance and high weight entropy can favour specialised solutions",
+    "key_findings": "We show that specialisation by weight imbalance and high weight entropy can favour specialised solutions"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2507.02395",
+  "doi": null,
+  "title": "Continual Multiple Instance Learning with Enhanced Localization for Histopathological Whole Slide Image Analysis",
+  "year": 2025,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "96a2f931763e8e550ca8dff4",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2507.02395v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.02395v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.02395",
+  "source_sha256": "8949f72051ddeb166a20b45600d91eab529a629469fdef3441feb9157b964841",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Continual Multiple Instance Learning with Enhanced Localization",
+    "research_question": "Continual Multiple Instance Learning with Enhanced Localization",
+    "motivation": "Continual Multiple Instance Learning with Enhanced Localization",
+    "novelty": "Continual Multiple Instance Learning with Enhanced Localization",
+    "conclusion": "Continual Multiple Instance Learning with Enhanced Localization",
+    "research_gap": "Continual Multiple Instance Learning with Enhanced Localization",
+    "key_insight": "Continual Multiple Instance Learning with Enhanced Localization",
+    "contributions": "Continual Multiple Instance Learning with Enhanced Localization",
+    "methodology": "Continual Multiple Instance Learning with Enhanced Localization",
+    "key_findings": "Continual Multiple Instance Learning with Enhanced Localization"
+  }
+}

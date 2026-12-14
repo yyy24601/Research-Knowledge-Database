@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2510.20994",
+  "doi": null,
+  "title": "VESSA: Video-based objEct-centric Self-Supervised Adaptation for Visual Foundation Models",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "7cb06007dc5a2faa528fb09f",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2510.20994v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.20994v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.20994",
+  "source_sha256": "36834cff32a4740cde073f8b28e75eac9305c795f5d32a06dbf40c2e89711eb4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve vision foundation models"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2506.11672",
+  "doi": null,
+  "title": "Dynamic Mixture of Curriculum LoRA Experts for Continual Multimodal Instruction Tuning",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "modular",
+    "parameter-efficient"
+  ],
+  "paper_id": "acaaffd552c154a967268efd",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2506.11672v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.11672v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.11672",
+  "source_sha256": "b476715d69cb54447bd1610677caa28f7cf12bf3c48e75c562f56f3a973e78b2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Dynamic Mixture of Curriculum LoRA Experts (D-MoLE)",
+    "motivation": "to evolve MLLM architecture",
+    "novelty": "D-MoLE significantly outperforms state-of-the-art baselines",
+    "research_gap": "A novel Dynamic Mixture of Curriculum LoRA Experts (D-MoLE) method",
+    "key_insight": "Dynamic Mixture of Curriculum LoRA Experts",
+    "contributions": "Dynamic Mixture of Curriculum LoRA Experts (D-MoLE) method",
+    "methodology": "Dynamic Mixture of Curriculum LoRA Experts"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2510.19314",
+  "doi": null,
+  "title": "Continual Knowledge Adaptation for Reinforcement Learning",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "a1abef31cd8c9832a48a959e",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2510.19314v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.19314v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.19314",
+  "source_sha256": "70b9f5a4bd611038f44eb8b87079b80a1365e65985e99f156ed3e40c4e693221",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Continual Knowledge Adaptation for Reinforcement Learning",
+    "research_problem": "Continual Knowledge Adaptation for Reinforcement Learning",
+    "research_question": "Continual Knowledge Adaptation for Reinforcement Learning",
+    "motivation": "Continual Knowledge Adaptation for Reinforcement Learning",
+    "novelty": "Continual Knowledge Adaptation for Reinforcement Learning",
+    "conclusion": "Continual Knowledge Adaptation for Reinforcement Learning",
+    "research_gap": "Continual Knowledge Adaptation for Reinforcement Learning",
+    "key_insight": "Continual Knowledge Adaptation for Reinforcement Learning",
+    "contributions": "Continual Knowledge Adaptation for Reinforcement Learning",
+    "methodology": "Continual Knowledge Adaptation for Reinforcement Learning",
+    "key_findings": "Continual Knowledge Adaptation for Reinforcement Learning"
+  }
+}

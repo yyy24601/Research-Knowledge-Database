@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2505.20970",
+  "doi": null,
+  "title": "Measuring Representational Shifts in Continual Learning: A Linear Transformation Perspective",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "representation"
+  ],
+  "paper_id": "a9c234fb756b8bddbdedb770",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2505.20970v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.20970v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.20970",
+  "source_sha256": "3253476300357dd698976b8e2f277a40bd648db4dff0b6179b02c8b77ab368a6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A new metric called representation discrepancy",
+    "research_question": "Theoretical analysis of representation forgetting",
+    "motivation": "To better understand the behavior of continual learning",
+    "research_gap": "A new metric called representation discrepancy",
+    "key_insight": "A new metric called representation discrepancy",
+    "contributions": "We provide the first theoretical analysis of representation forgetting",
+    "methodology": "A new metric called representation discrepancy",
+    "key_findings": "We support our theoretical findings through experiments on real image datasets"
+  }
+}

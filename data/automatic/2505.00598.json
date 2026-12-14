@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2505.00598",
+  "doi": null,
+  "title": "Fast and Low-Cost Genomic Foundation Models via Outlier Removal",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "a0dedafcfba7df1131f46986",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2505.00598v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.00598v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.00598",
+  "source_sha256": "8b9fdb8c0bc6f60e6039ae5e54c8e0b0d896fc0e9fbf2a52701a41a1ff36e6eb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "GERM is a genomic foundation model with strong compression performance and fast adaptability.",
+    "motivation": "to address the challenge of scarce computational resources in genomic modeling",
+    "novelty": "GERM consistently delivers superior performance",
+    "key_findings": "GERM consistently delivers superior performance"
+  }
+}

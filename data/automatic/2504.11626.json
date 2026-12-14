@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2504.11626",
+  "doi": null,
+  "title": "Improving Instruct Models for Free: A Study on Partial Adaptation",
+  "year": 2025,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "7d108d3a4bbe1e395549d1c4",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2504.11626v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.11626v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.11626",
+  "source_sha256": "66f512ea6afc93173a855ccfc529a070aaa667f3776df5abf4ab4cfac3e9c981",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "The performance trajectory between base and instruct models",
+    "motivation": "to improve in-context learning"
+  }
+}

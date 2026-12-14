@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2406.17808",
+  "doi": null,
+  "title": "Training-Free Exponential Context Extension via Cascading KV Cache",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "b2db8c10aca1e6799d4277d9",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2406.17808v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.17808v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.17808",
+  "source_sha256": "dc7d96b9e1e0a6db2b377abadf126dc714606e6cf74561554ae4507b1ba19346",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the computational efficiency of large language models",
+    "contributions": "Improves the computational efficiency of large language models"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2410.07832",
+  "doi": null,
+  "title": "LaB-CL: Localized and Balanced Contrastive Learning for improving parking slot detection",
+  "year": 2025,
+  "venue": "ICRA",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "9661800fd7f270d36c933b4f",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2410.07832v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2410.07832v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2410.07832",
+  "source_sha256": "aa6cb056b2d25f58de7d95285352c3b02113beddf36abddbf1902aeb1948d2fd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve parking slot detection",
+    "key_insight": "Localized and Balanced Contrastive Learning for improving parking slot detection",
+    "methodology": "supervised contrastive learning framework for parking slot detection"
+  }
+}

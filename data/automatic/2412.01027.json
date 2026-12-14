@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2412.01027",
+  "doi": null,
+  "title": "Unleashing In-context Learning of Autoregressive Models for Few-shot Image Manipulation",
+  "year": 2025,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "79e1133b2e0681ac929c2f20",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2412.01027v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2412.01027v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2412.01027",
+  "source_sha256": "10c7fc093bafb8521726aaf3e6bf58bc0ae4487abc7d01a91a072bb33b842bf0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel multi-modal autoregressive model",
+    "research_question": "A novel multi-modal autoregressive model",
+    "motivation": "to mitigate linguistic ambiguity",
+    "novelty": "A novel multi-modal autoregressive model",
+    "conclusion": "We propose a novel multi-modal autoregressive model, dubbed $textbfInstaManip$, that can $textbfinsta$ntly learn a",
+    "key_insight": "A novel multi-modal autoregressive model",
+    "contributions": "A novel multi-modal autoregressive model",
+    "methodology": "a novel multi-modal autoregressive model"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2412.10817",
+  "doi": null,
+  "title": "Enhance Vision-Language Alignment with Noise",
+  "year": 2025,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "bayesian-learning",
+    "few-shot-learning"
+  ],
+  "paper_id": "91baf382d1bc13e16c61ac6d",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2412.10817v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2412.10817v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2412.10817",
+  "source_sha256": "11d19b7f171459165c9bf09e0e2ad7787e9b84c92f6bc0b122a719345f398a8b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "enhancing the alignment between visual and linguistic modalities in downstream tasks",
+    "motivation": "to fine-tune vision-language models",
+    "key_insight": "Positive-incentive Noise Injector"
+  }
+}

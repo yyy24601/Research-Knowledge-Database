@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2503.12053",
+  "doi": null,
+  "title": "Ferret: An Efficient Online Continual Learning Framework under Varying Memory Constraints",
+  "year": 2025,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "acc056792fe35206cbb945cc",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2503.12053v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.12053v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.12053",
+  "source_sha256": "aea774f1119a7a3dbfd818db4d1ad006cd0716160c770beadbb93b23e6f4b3f0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "achieving real-time learning within varying memory constraints"
+  }
+}

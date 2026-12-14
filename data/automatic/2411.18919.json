@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2411.18919",
+  "doi": null,
+  "title": "Federated Continual Graph Learning",
+  "year": 2025,
+  "venue": "KDD",
+  "ccf": null,
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "aacc00c180cd8eafe9483f9a",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2411.18919v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2411.18919v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2411.18919",
+  "source_sha256": "483200cb998a8bb67925b570538b2c434c4694426a1b297b646ae5675f17e5aa",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Federated Continual Graph Learning",
+    "research_question": "Managing evolving graph data",
+    "motivation": "to mitigate local and global knowledge loss",
+    "key_insight": "Federated Continual Graph Learning",
+    "methodology": "Federated Continual Graph Learning"
+  }
+}

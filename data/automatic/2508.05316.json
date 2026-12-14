@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2508.05316",
+  "doi": null,
+  "title": "Divide-and-Conquer for Enhancing Unlabeled Learning, Stability, and Plasticity in Semi-supervised Continual Learning",
+  "year": 2025,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "9d21438ddc585baf6f757201",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2508.05316v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.05316v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.05316",
+  "source_sha256": "a80c5eb283c08550f91d22f00a8041c6c1da01b8adcdf6dfeb368385b21cf0fe",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new approach to supervised continual learning",
+    "research_problem": "Semi-supervised continual learning",
+    "motivation": "to reduce annotation costs while managing continual data arrival",
+    "novelty": "USP outperforms prior SSCL methods",
+    "conclusion": "USP outperforms prior SSCL methods",
+    "key_findings": "USP outperforms prior SSCL methods"
+  }
+}

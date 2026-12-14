@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2511.13880",
+  "doi": null,
+  "title": "AnaCP: Toward Upper-Bound Continual Learning via Analytic Contrastive Projection",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "97c624697a9d09c725d38be0",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2511.13880v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.13880v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.13880",
+  "source_sha256": "dee655f91c4cb1bda970b95bc80c12f73e6046e56a3753c106c8b5ee32606abc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "This paper studies the problem of class-incremental learning (CIL)",
+    "motivation": "to improve the performance of class-incremental learning"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2501.13453",
+  "doi": null,
+  "title": "Spurious Forgetting in Continual Learning of Language Models",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "942863f5c0847a88b5e4cd15",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2501.13453v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.13453v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.13453",
+  "source_sha256": "e92db004b1d3967782a9027fc5c8f5a9f6e1e2f599ac4169bd65b50a39720b20",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A perplexing phenomenon in continual learning",
+    "motivation": "to explore the perplexing phenomenon in continual learning",
+    "contributions": "A perplexing phenomenon in continual learning"
+  }
+}

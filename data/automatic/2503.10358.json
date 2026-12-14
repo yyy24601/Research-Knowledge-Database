@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2503.10358",
+  "doi": null,
+  "title": "ConceptGuard: Continual Personalized Text-to-Image Generation with Forgetting and Confusion Mitigation",
+  "year": 2025,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "8e0ca1d719e1c9f2441cd039",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2503.10358v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.10358v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.10358",
+  "source_sha256": "9b5d74fd7b7e600979ccd3fcf960f2fc192de87a859b34b718eaa71a3dcba0ce",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A comprehensive approach to ad-hoc concept-binding and memory preservation.",
+    "motivation": "To tackle conceptual forgetting and concept confusion in the continual customization"
+  }
+}

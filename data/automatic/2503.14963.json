@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2503.14963",
+  "doi": null,
+  "title": "Continual Multimodal Contrastive Learning",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "acfd8a53882fc4cffd4ffd39",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2503.14963v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.14963v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.14963",
+  "source_sha256": "9a565e9b4c646abea93f03ded1a8efdd009e8b2ba13c9a4be62f83ec3f05311c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We formulate Continual Multimodal Contrastive Learning through two specialized principles of stability and plasticity.",
+    "research_problem": "Continual Multimodal Contrastive Learning",
+    "research_question": "Continual Multimodal Contrastive Learning",
+    "motivation": "Continual Multimodal Contrastive Learning",
+    "novelty": "Continual Multimodal Contrastive Learning",
+    "conclusion": "We formulate CMCL through two specialized principles of stability and plasticity.",
+    "research_gap": "Continual Multimodal Contrastive Learning",
+    "key_insight": "Continual Multimodal Contrastive Learning",
+    "contributions": "Continual Multimodal Contrastive Learning",
+    "methodology": "Continual Multimodal Contrastive Learning",
+    "key_findings": "Continual Multimodal Contrastive Learning"
+  }
+}

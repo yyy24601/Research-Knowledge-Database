@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2505.20259",
+  "doi": null,
+  "title": "Lifelong Safety Alignment for Language Models",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "90f0867ae2854d280ca4001a",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2505.20259v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.20259v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.20259",
+  "source_sha256": "25de0b0c596063146d234d81b2b0ccee0e7db3fc169d82c4b83f441435a66008",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A lifelong safety alignment framework for LLMs",
+    "research_question": "A lifelong safety alignment framework",
+    "motivation": "to prepare LLMs for highly flexible jailbreaking attacks",
+    "conclusion": "The framework enables LLMs to continuously adapt to new and evolving jailbreaking strategies"
+  }
+}

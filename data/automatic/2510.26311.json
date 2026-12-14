@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2510.26311",
+  "doi": null,
+  "title": "Model Inversion with Layer-Specific Modeling and Alignment for Data-Free Continual Learning",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "7cfca9d7bd6dbc8b1179719b",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2510.26311v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.26311v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.26311",
+  "source_sha256": "136f5b00a8f7d5b3eb12d96440061654ecba351e124cceb2ee982448698a176d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose Per-layer Model Inversion (PMI) to improve the efficiency of continuous learning.",
+    "research_problem": "Model inversion in predictive models",
+    "research_question": "We propose Per-layer Model Inversion (PMI)",
+    "novelty": "Per-layer Model Inversion",
+    "conclusion": "We propose Per-layer Model Inversion (PMI) to improve efficiency and compatibility across multiple CL settings.",
+    "research_gap": "We propose Per-layer Model Inversion (PMI)",
+    "key_insight": "Per-layer Model Inversion",
+    "contributions": "Per-layer Model Inversion",
+    "methodology": "Per-layer Model Inversion",
+    "key_findings": "We propose Per-layer Model Inversion (PMI)"
+  }
+}

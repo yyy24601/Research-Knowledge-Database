@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2402.06434",
+  "doi": null,
+  "title": "Where is the Truth? The Risk of Getting Confounded in a Continual World",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "8d524dbeacfddd61a45dbf43",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2402.06434v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.06434v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.06434",
+  "source_sha256": "a60f987c7a99f8a5acfff6a0c5e6056cead190649d982b4803efce7d1e479291",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We describe a continuous confounded dataset, the ConCon dataset, and show that the confounding problem is far beyond the standard forgetting problem.",
+    "motivation": "to provide a formal description of continual confounders"
+  }
+}

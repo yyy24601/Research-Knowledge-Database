@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2506.09108",
+  "doi": null,
+  "title": "SensorLM: Learning the Language of Wearable Sensors",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "991468d6f7a9a3e0b256606a",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2506.09108v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.09108v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.09108",
+  "source_sha256": "a85cd71e8aec1687a894455282329a632f7415cc708c00530dc4e29013192cc2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the accuracy of sensor-language representations"
+  }
+}

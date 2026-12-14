@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2501.14278",
+  "doi": null,
+  "title": "Active Learning for Continual Learning: Keeping the Past Alive in the Present",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "9387cbe071ac30a612382f1c",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2501.14278v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.14278v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.14278",
+  "source_sha256": "324f3db424f421c5e4420a312637ac5abb2f188a980de0aedb3238d9b1b02eed",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "AccuACL, Accumulated informativeness-based Active Continual Learning, is a novel active continuous learning algorithm that improves the accuracy and forgetting of continuous learning tasks."
+  }
+}

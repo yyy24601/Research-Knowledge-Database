@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2509.25711",
+  "doi": null,
+  "title": "ProbMed: A Probabilistic Framework for Medical Multimodal Binding",
+  "year": 2025,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "a39cde599477c89100d82970",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2509.25711v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.25711v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.25711",
+  "source_sha256": "d8259cbda1f60789c2bb186f43718dfdc618abb8549fd9437c93fd38a4f41957",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "ProbMED is a multimodal Med-VLPM that integrates multiple modalities for prognostication.",
+    "motivation": "to improve the integration of multiple modalities for prognostication",
+    "conclusion": "ProbMED improves intra-modality binding and improves inter-modality binding",
+    "key_insight": "Probabilistic Modality-Enhanced Diagnosis",
+    "contributions": "Probabilistic Modality-Enhanced Diagnosis"
+  }
+}

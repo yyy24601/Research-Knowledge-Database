@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2501.08737",
+  "doi": null,
+  "title": "Resource-Constrained Federated Continual Learning: What Does Matter?",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "8b97510a1db03ccc23d95d3d",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2501.08737v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.08737v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.08737",
+  "source_sha256": "4f268bfa36580b992a1b6b20805cd8dc54d191d715a2b2501d8a9e01d19f3cb7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We revisit the problem of resource-constrained FCL and analyze the performance of state-of-the-art FCL approaches.",
+    "motivation": "to explore the limitations of existing FCL approaches",
+    "methodology": "A large-scale benchmark",
+    "key_findings": "We study the performance of state-of-the-art FCL approaches under resource-constrained settings.",
+    "future_work": "A large-scale benchmark of Federated Continual Learning"
+  }
+}

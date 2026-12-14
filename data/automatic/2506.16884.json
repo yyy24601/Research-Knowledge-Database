@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2506.16884",
+  "doi": null,
+  "title": "The Importance of Being Lazy: Scaling Limits of Continual Learning",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "continual-learning",
+    "transferability-estimation"
+  ],
+  "paper_id": "ad6163de2ed3feb59a55a397",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2506.16884v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.16884v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.16884",
+  "source_sha256": "30f85b2e49eb18ccf720cf00ebb6bfc4714c0923527bc7348ca67c129032781f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We study the impact of model scale and feature learning in continual learning.",
+    "motivation": "to provide a unified perspective on the role of model scale and feature learning in continual learning",
+    "key_findings": "We find that high feature learning is only beneficial with highly similar tasks."
+  }
+}

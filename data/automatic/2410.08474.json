@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2410.08474",
+  "doi": null,
+  "title": "SPORTU: A Comprehensive Sports Understanding Benchmark for Multimodal Large Language Models",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "82aac6155ab115196b18112e",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2410.08474v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2410.08474v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2410.08474",
+  "source_sha256": "c5c667ae8774b8ee3e0e5bf376b2c75b389793343d5e8ad01ea2a2bf5c0ff73b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We evaluate four prevalent LLMs using few-shot learning and chain-of-thought prompting on SPORTU-text.",
+    "motivation": "to evaluate multimodal large language models' capabilities"
+  }
+}
