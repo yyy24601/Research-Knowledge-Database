@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "1910.07104",
+  "doi": null,
+  "title": "Orthogonal Gradient Descent for Continual Learning",
+  "year": 2020,
+  "venue": "AISTATS",
+  "ccf": "C",
+  "icore": "A",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "837540cb92db7ee52a9ad3b2",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/1910.07104v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1910.07104v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1910.07104",
+  "source_sha256": "26f6cf669831b9707d294c88dadcc638e867818c1eec7633fa84f1a69f7b96bc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose an approach to limit the direction of the gradient updates to avoid catastrophic forgetting.",
+    "research_problem": "The Orthogonal Gradient Descent method",
+    "motivation": "to improve the performance of neural networks",
+    "novelty": "The Orthogonal Gradient Descent method",
+    "research_gap": "A method to limit the direction of the gradient updates",
+    "contributions": "The Orthogonal Gradient Descent method",
+    "methodology": "A method to restrict the direction of the gradient updates",
+    "key_findings": "The Orthogonal Gradient Descent method"
+  }
+}

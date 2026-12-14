@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "1910.04112",
+  "doi": null,
+  "title": "Continual Learning Using Bayesian Neural Networks",
+  "year": 2020,
+  "venue": "TPAMI",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "524f3ae97ca4844c39c51754",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/1910.04112v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1910.04112v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1910.04112",
+  "source_sha256": "8cc4df33b95f09d27ac1fe9dc8bc6ce2102fa7a6d0044af46e65b0f57474ddbb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A method for minimizing catastrophic forgetting in continuous learning models.",
+    "research_problem": "Continual Bayesian Learning Networks (CBLN)",
+    "research_question": "Continual Bayesian Learning Networks (CBLN)",
+    "motivation": "to address the catastrophic forgetting problem",
+    "novelty": "Continual Bayesian Learning Networks (CBLN)",
+    "key_insight": "Continual Bayesian Learning Networks",
+    "contributions": "Continual Bayesian Learning Networks",
+    "methodology": "Continual Bayesian Learning Networks",
+    "key_findings": "Continual Bayesian Learning Networks (CBLN)"
+  }
+}

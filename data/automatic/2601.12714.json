@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2601.12714",
+  "doi": null,
+  "title": "P2L-CA: An Effective Parameter Tuning Framework for Rehearsal-Free Multi-Label Class-Incremental Learning",
+  "year": 2027,
+  "venue": "Pattern Recognition",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "2a389c2ca886b73417858076",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2601.12714v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.12714v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.12714",
+  "source_sha256": "c32528ae2cd2b8a9db16a070fe96f7798b660bfcaf3c3de53860865756fee41d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "P2L-CA achieves substantial improvements over state-of-the-art methods and demonstrates strong generalization in CIL scenarios"
+  }
+}

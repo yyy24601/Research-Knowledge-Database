@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2203.14098",
+  "doi": "10.1109/tpami.2022.3163806",
+  "title": "Uncertainty-aware Contrastive Distillation for Incremental Semantic Segmentation",
+  "year": 2022,
+  "venue": "TPAMI",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "regularization",
+    "uncertainty"
+  ],
+  "paper_id": "01f9e22c8aedca3e37c4eb8b",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2203.14098v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2203.14098v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2203.14098",
+  "source_sha256": "330f89ad7a53b8fc50a189d09933f736d03d912cff273389fbda8a8d65361aa7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel distillation framework, Uncertainty-aware Contrastive Distillation (method), which can be used in synergy with previous IL approaches.",
+    "research_question": "A fundamental and challenging problem in deep learning",
+    "motivation": "to mitigate catastrophic forgetting",
+    "novelty": "A novel distillation framework",
+    "conclusion": "We propose a novel distillation framework, Uncertainty-aware Contrastive Distillation (method)",
+    "key_insight": "Uncertainty-aware Contrastive Distillation",
+    "methodology": "Uncertainty-aware Contrastive Distillation",
+    "key_findings": "A novel distillation framework"
+  }
+}

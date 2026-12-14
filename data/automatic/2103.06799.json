@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2103.06799",
+  "doi": null,
+  "title": "Towards Continual Learning for Multilingual Machine Translation via Vocabulary Substitution",
+  "year": 2021,
+  "venue": "NAACL",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "12a4286a8d1c1f42d0e48dce",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2103.06799v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2103.06799v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2103.06799",
+  "source_sha256": "41998e8f2fa3fa7fedfbcc476637beae21e42a4072cf181a5dd1946033c58bc5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A vocabulary adaptation scheme for multilingual machine translation",
+    "contributions": "paving the way towards efficient continual learning for multilingual machine translation"
+  }
+}

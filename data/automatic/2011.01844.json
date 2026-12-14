@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2011.01844",
+  "doi": "10.1016/j.neunet.2020.12.003",
+  "title": "A Comprehensive Study of Class Incremental Learning Algorithms for Visual Tasks",
+  "year": 2021,
+  "venue": "Neural Networks",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "d2897234ca2dbb4ed8fa372f",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2011.01844v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2011.01844v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2011.01844",
+  "source_sha256": "afeff5cc91008a0f0f0f79e09746e7585d0a56a9111ec25acda1372773260fc1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A common conceptual and experimental framework for class-incremental learning.",
+    "research_question": "A unified formalization of the class-incremental learning problem",
+    "motivation": "to improve the quality of learning",
+    "novelty": "if a bounded memory of past classes is allowed or not",
+    "contributions": "a unified formalization of the class-incremental learning problem",
+    "methodology": "A second type of approaches"
+  }
+}

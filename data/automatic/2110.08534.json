@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2110.08534",
+  "doi": null,
+  "title": "Lifelong Pretraining: Continually Adapting Language Models to Emerging Corpora",
+  "year": 2022,
+  "venue": "NAACL",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "98fa7f5386cc8b266e459934",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2110.08534v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2110.08534v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2110.08534",
+  "source_sha256": "464f42897eb1f05293f089a9cd0f8e8923f6a282a28116921b7b80b6d4cb8b10",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Continuous pretraining of language models",
+    "motivation": "to improve downstream performance",
+    "research_gap": "a lifelong language model pretraining challenge",
+    "key_insight": "Continuous pretraining of language models",
+    "methodology": "Continuously pretrain a language model",
+    "key_findings": "Continuous pretraining of language models"
+  }
+}

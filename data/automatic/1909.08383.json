@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "1909.08383",
+  "doi": "10.1109/tpami.2021.3057446",
+  "title": "A continual learning survey: Defying forgetting in classification tasks",
+  "year": 2021,
+  "venue": "TPAMI",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "survey"
+  ],
+  "paper_id": "a672809eb3f41617065b86bf",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/1909.08383v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1909.08383v3",
+  "source_provider": "arxiv",
+  "source_identifier": "1909.08383",
+  "source_sha256": "a37843c948a51bda49361d1a2622bd6f3ad4da305c4facc88b0ed1adda49fb11",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We analyze the state-of-the-art of continuous learning methods and compare their performance on three benchmarks.",
+    "key_findings": "We evaluate the state-of-the-art continuous learning methods and 4 baselines on three benchmarks."
+  }
+}

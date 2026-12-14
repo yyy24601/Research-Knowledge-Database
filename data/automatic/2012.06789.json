@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2012.06789",
+  "doi": null,
+  "title": "Knowledge Capture and Replay for Continual Learning",
+  "year": 2022,
+  "venue": "WACV",
+  "ccf": null,
+  "icore": "A",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "626a32483e07240ec80fd7fe",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2012.06789v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2012.06789v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2012.06789",
+  "source_sha256": "a5df10976dc4764141b7abab84a3ee553e32f71ef16759f57e6f2889cd2c7539",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to capture learned knowledge representation",
+    "novelty": "Flashcards are a recursive function of predefined random image patterns.",
+    "key_findings": "Flashcards are effective in capturing learned knowledge representation"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2007.12000",
+  "doi": null,
+  "title": "ADER: Adaptively Distilled Exemplar Replay Towards Continual Learning for Session-based Recommendation",
+  "year": 2020,
+  "venue": "RecSys",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "regularization",
+    "replay"
+  ],
+  "paper_id": "ccae1c78ffa7a8292594be1e",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2007.12000v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2007.12000v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2007.12000",
+  "source_sha256": "5775144b174032aa259d1d5b2f1aead12f568960bd81f6b66c2b4afb5f1e2c17",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A method to mitigate catastrophic forgetting in neural session-based recommenders.",
+    "novelty": "ADER consistently outperforms other baselines",
+    "key_insight": "Adaptively Distilled Exemplar Replay",
+    "methodology": "Adaptively Distilled Exemplar Replay",
+    "key_findings": "ADER consistently outperforms other baselines"
+  }
+}

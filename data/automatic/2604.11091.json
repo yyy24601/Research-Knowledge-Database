@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2604.11091",
+  "doi": null,
+  "title": "LDEPrompt: Layer-importance guided Dual Expandable Prompt Pool for Pre-trained Model-based Class-Incremental Learning",
+  "year": 2026,
+  "venue": "ICASSP",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "foundation-model",
+    "parameter-efficient"
+  ],
+  "paper_id": "890a2b08dc5c27c760cbf1dc",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2604.11091v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.11091v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.11091",
+  "source_sha256": "f8232f84335d1a9e1c402b09ef2a3a1cf9e4af2dbbd00f31ae10de854b184781",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a textbfLayer-importance guided textbfDual textbfExpandable textbfPromp",
+    "research_problem": "textbfLayer-importance guided textbfDual textbfExpandable textbfPrompt Pool",
+    "research_question": "textbfLayer-importance guided textbfDual textbfExpandable textbfPrompt Pool",
+    "novelty": "textbfLayer-importance guided textbfDual textbfExpandable textbfPrompt Pool",
+    "conclusion": "We propose a textbfLayer-importance guided textbfDual textbfExpandable textbfPromp",
+    "key_insight": "textbfLayer-importance guided textbfDual textbfExpandable textbfPrompt Pool",
+    "methodology": "textbfLayer-importance guided textbfDual textbfExpandable textbfPrompt Pool"
+  }
+}

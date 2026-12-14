@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2103.15421",
+  "doi": null,
+  "title": "Improved Meta-Learning Training for Speaker Verification",
+  "year": 2021,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "5d422913e936ac89e1799ed1",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2103.15421v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2103.15421v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2103.15421",
+  "source_sha256": "c7c3f02de8028461420de74ffaf6e1619e90e16e0b3c9edfaaeff08171abfcec",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We introduce two methods to improve the meta-learning training for speaker verification.",
+    "research_problem": "A method to improve the meta-learning training for speaker verification",
+    "research_question": "A method to improve the meta-learning training for speaker verification",
+    "motivation": "to improve the meta-learning training for speaker verification",
+    "conclusion": "We introduce two methods to improve the meta-learning training for speaker verification in this paper.",
+    "research_gap": "A method to improve the meta-learning training for speaker verification",
+    "key_insight": "A method to improve the meta-learning training for speaker verification",
+    "contributions": "A method to improve the meta-learning training for speaker verification"
+  }
+}

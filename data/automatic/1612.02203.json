@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "1612.02203",
+  "doi": "10.1109/tpami.2017.2745568",
+  "title": "A Functional Regression approach to Facial Landmark Tracking",
+  "year": 2018,
+  "venue": "TPAMI",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "74cf91d6a39549ee895f1a82",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/1612.02203v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1612.02203v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1612.02203",
+  "source_sha256": "fa5f83b9230542ff3cfb514ad7faa5d6f5d973d46b5322ec9f341d76fa2d1917",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A functional regression solution to the least squares problem.",
+    "research_problem": "A functional regression solution to the least squares problem",
+    "research_question": "A functional regression solution to the least squares problem",
+    "motivation": "A functional Regression solution to the least squares problem",
+    "novelty": "A Functional Regression solution to the least squares problem",
+    "research_gap": "A Functional Regression solution to the least squares problem",
+    "key_insight": "A Functional Regression solution to the least squares problem",
+    "contributions": "A functional Regression solution to the least squares problem",
+    "methodology": "A functional regression solution to the least squares problem",
+    "key_findings": "A functional regression solution to the least squares problem"
+  }
+}

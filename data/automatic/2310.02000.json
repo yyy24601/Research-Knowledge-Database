@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2310.02000",
+  "doi": null,
+  "title": "MUSCLE: Multi-task Self-supervised Continual Learning to Pre-train Deep Models for X-ray Images of Multiple Body Parts",
+  "year": 2022,
+  "venue": "MICCAI",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "foundation-model"
+  ],
+  "paper_id": "61fad6d81755303e6143d100",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2310.02000v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2310.02000v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2310.02000",
+  "source_sha256": "435c58b97db490f3d4b54a23541ff0b73e1c6d1e7190cb9aa02b2214e8ef5f56",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve representation learning of X-ray image analysis"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2110.08855",
+  "doi": null,
+  "title": "Online Continual Learning Via Candidates Voting",
+  "year": 2022,
+  "venue": "WACV",
+  "ccf": null,
+  "icore": "A",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "e567c4cd2b706a6340d4b73c",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2110.08855v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2110.08855v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2110.08855",
+  "source_sha256": "acdbbb309b0c696353bb25683a8b763a0abc05ab8ff4521d9a51ec53b2ff04b0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Continual learning in online scenario",
+    "research_question": "A method for online continual learning under class-incremental setting",
+    "novelty": "A memory-efficient method for online continual learning under class-incremental setting",
+    "key_insight": "A method for online continual learning under class-incremental setting",
+    "contributions": "A memory-efficient method for online continual learning",
+    "key_findings": "A memory-efficient method for online continual learning under class-incremental setting"
+  }
+}

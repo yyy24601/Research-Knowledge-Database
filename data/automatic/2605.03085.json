@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2605.03085",
+  "doi": "10.1016/j.ins.2026.123997",
+  "title": "Adaptive Data Compression and Reconstruction for Memory-Bounded EEG Continual Learning",
+  "year": 2027,
+  "venue": "Information Sciences",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "compression",
+    "continual-learning"
+  ],
+  "paper_id": "7adaca3c567d4d8be55417f6",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2605.03085v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.03085v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.03085",
+  "source_sha256": "9711743e19161ad7b62a4cc2a912ab9740373379014276e1f1403d7efae6140e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose Adaptive Data Compression and Reconstruction (ADaCoRe) for Unsupervised Individual Continual Learning (UICL) by utilizing morphology-aware selection, compression, and reconstruction.",
+    "research_problem": "Adaptive Data Compression and Reconstruction",
+    "research_question": "Adaptive Data Compression and Reconstruction (ADaCoRe) for Unsupervised Individual Continual Learning",
+    "motivation": "Adaptive Data Compression and Reconstruction",
+    "novelty": "Adaptive Data Compression and Reconstruction",
+    "conclusion": "Adaptive Data Compression and Reconstruction (ADaCoRe) for Unsupervised Individual Continual Learning",
+    "research_gap": "Adaptive Data Compression and Reconstruction",
+    "key_insight": "Adaptive Data Compression and Reconstruction",
+    "contributions": "Adaptive Data Compression and Reconstruction",
+    "methodology": "Adaptive Data Compression and Reconstruction",
+    "key_findings": "Adaptive Data Compression and Reconstruction (ADaCoRe) for Unsupervised Individual Continual Learning"
+  }
+}

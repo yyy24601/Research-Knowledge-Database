@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2112.03271",
+  "doi": null,
+  "title": "Adapting BERT for Continual Learning of a Sequence of Aspect Sentiment Classification Tasks",
+  "year": 2021,
+  "venue": "NAACL",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "98efc721e6e84a905d1da8bc",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2112.03271v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2112.03271v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2112.03271",
+  "source_sha256": "ed1f91cf7e16291ebb4541bb543b56d1c42d058871ac4b56fef87fd1dcefb776",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel capsule network based model that incrementally learns a sequence of aspect sentiment classification tasks.",
+    "research_problem": "A continual learning system that incrementally learns a sequence of ASC tasks",
+    "research_question": "A continual learning system that incrementally learns a sequence of ASC tasks"
+  }
+}

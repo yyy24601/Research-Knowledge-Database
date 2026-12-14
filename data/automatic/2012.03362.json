@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2012.03362",
+  "doi": null,
+  "title": "Self-Training for Class-Incremental Semantic Segmentation",
+  "year": 2022,
+  "venue": "TNNLS",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "3794dbf9d71ff4469bc80a35",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2012.03362v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2012.03362v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2012.03362",
+  "source_sha256": "5ecaa256c52fd2fb4650938370d57823dbf46cd271203b7126bacdf44bc487dc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Self-training of neural networks",
+    "motivation": "to address catastrophic forgetting of previously learned knowledge",
+    "contributions": "Self-training of previous knowledge"
+  }
+}

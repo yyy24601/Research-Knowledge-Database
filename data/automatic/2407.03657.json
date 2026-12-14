@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2407.03657",
+  "doi": "10.1109/icassp49660.2025.10887631",
+  "title": "UCIL: An Unsupervised Class Incremental Learning Approach for Sound Event Detection",
+  "year": 2025,
+  "venue": "ICASSP",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "85039df09ed9c63dacfaee5d",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2407.03657v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.03657v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.03657",
+  "source_sha256": "54108977fb5b04dd4aa6506206c0172fab261a117bf15c21f846d0866827b51c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A class-incremental learning framework for sound event detection.",
+    "research_problem": "Class-incremental learning (CIL) for sound event detection",
+    "research_question": "A class-incremental learning framework for sound event detection",
+    "motivation": "to improve sound event detection",
+    "novelty": "A class-incremental learning framework with a distillation loss function",
+    "conclusion": "A class-incremental learning framework for sound event detection",
+    "contributions": "A new approach to sound event detection",
+    "key_findings": "A class-incremental learning framework for sound event detection"
+  }
+}

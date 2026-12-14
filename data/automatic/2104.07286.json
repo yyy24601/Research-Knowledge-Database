@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2104.07286",
+  "doi": "10.21437/interspeech.2021-794",
+  "title": "Continual Learning for Fake Audio Detection",
+  "year": 2021,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "059bec8a76912acd0f2f5e2a",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2104.07286v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2104.07286v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2104.07286",
+  "source_sha256": "33e541b445224118745a036316bcce6d6870e1d39ac2d9cdbba3bf12c28fc70f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A continuous-learning-based method to detect fake without forgetting.",
+    "research_problem": "Detecting fake without forgetting",
+    "key_insight": "Detecting fake without forgetting",
+    "contributions": "Detecting fake without forgetting",
+    "methodology": "Detecting fake without forgetting"
+  }
+}

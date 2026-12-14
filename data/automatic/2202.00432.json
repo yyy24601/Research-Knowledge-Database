@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2202.00432",
+  "doi": null,
+  "title": "Continual Attentive Fusion for Incremental Learning in Semantic Segmentation",
+  "year": 2022,
+  "venue": "TMM",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "86a73b9e49187288b7f69fc6",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2202.00432v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2202.00432v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2202.00432",
+  "source_sha256": "e41a7250897dbdc51e3e602395f015195df271bf4a737f64e8035d65c83c3522",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Attention-based semantic segmentation",
+    "research_question": "A novel attentive feature distillation approach to mitigate catastrophic forgetting",
+    "motivation": "Aiming at devising strategies to counteract catastrophic forgetting",
+    "research_gap": "A novel attentive feature distillation approach to mitigate catastrophic forgetting",
+    "key_insight": "A novel attentive feature distillation approach to mitigate catastrophic forgetting",
+    "contributions": "A novel attentive feature distillation approach to mitigate catastrophic forgetting",
+    "key_findings": "A novel attentive feature distillation approach to mitigate catastrophic forgetting"
+  }
+}

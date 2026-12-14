@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2207.02158",
+  "doi": null,
+  "title": "Class-Specific Semantic Reconstruction for Open Set Recognition",
+  "year": 2022,
+  "venue": "TPAMI",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "2eac02d871daba67489613da",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2207.02158v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2207.02158v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2207.02158",
+  "source_sha256": "4be633382b6b205a7fbbb10daca3a8e58b1dbe642c4191c00808576267daa9d2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Class-Specific Semantic Reconstruction",
+    "research_question": "Class-Specific Semantic Reconstruction",
+    "motivation": "to integrate the power of AE and prototype learning",
+    "novelty": "Class-Specific Semantic Reconstruction",
+    "key_insight": "Class-Specific Semantic Reconstruction",
+    "contributions": "A novel method that integrates the power of AE and prototype learning",
+    "methodology": "Class-Specific Semantic Reconstruction",
+    "key_findings": "A novel method for class-specific semantic reconstruction"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "1906.12218",
+  "doi": null,
+  "title": "Continual Rare-Class Recognition with Emerging Novel Subclasses",
+  "year": 2019,
+  "venue": "ECML PKDD",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "4b12a04e8f1460b2c181c57b",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/1906.12218v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1906.12218v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1906.12218",
+  "source_sha256": "20d7829c7de878ee5bc66d89b89c1f2129f5adc7c741bb01a1127ed9feabfe14",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to learn to recognize future of-interest instances over a continuous stream",
+    "contributions": "RaRecognize outperforms state-of-the-art baselines"
+  }
+}
