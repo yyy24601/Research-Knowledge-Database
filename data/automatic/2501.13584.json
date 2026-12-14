@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2501.13584",
+  "title": "Towards Robust Incremental Learning under Ambiguous Supervision",
+  "year": 2025,
+  "venue": "IJCAI",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "continual-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "78cebb280cfd90b4da089781",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2501.13584v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2501.13584v4",
+  "source_sha256": "608d29f6d46d50eec1ee63c7cef7695ccb18cd8234ff8913cd561f6be37cfe39",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Learning with a Prototype-Guided Disambiguation and Replay Algorithm",
+    "research_problem": "Incremental Partial Label Learning",
+    "motivation": "to mitigate label ambiguity and catastrophic forgetting",
+    "conclusion": "PGDR mitigates label ambiguity and catastrophic forgetting",
+    "research_gap": "ambiguity and catastrophic forgetting",
+    "key_insight": "Prototype-Guided Disambiguation and Replay Algorithm",
+    "contributions": "Prototype-Guided Disambiguation and Replay Algorithm",
+    "methodology": "Prototype-Guided Disambiguation and Replay Algorithm",
+    "key_findings": "PGDR achieves superior disambiguation ability"
+  }
+}

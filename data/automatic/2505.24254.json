@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2505.24254",
+  "title": "Rethinking Continual Learning with Progressive Neural Collapse",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "continual-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "db1fe84b7b5be5d768dcc9c9",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2505.24254v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2505.24254v2",
+  "source_sha256": "2eaa77ed22299314bb386b405afec406b0b6c83749557d2d68d43fed1869e5d3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "ProNC is a novel framework that completely eliminates the need of a fixed global ETF in CL.",
+    "motivation": "to fully unlock the potential of ETF in CL",
+    "research_gap": "Fixed global ETF in CL"
+  }
+}

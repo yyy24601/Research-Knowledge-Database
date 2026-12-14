@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2603.05952",
+  "title": "Unify the Views: View-Consistent Prototype Learning for Few-Shot Segmentation",
+  "year": 2026,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "25dc09aefd1f9d94e9c91c77",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2603.05952v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2603.05952v1",
+  "source_sha256": "542a3a8270e402b5346a50f81a8962a99e45d912dd394d5683c8125bd994ce7f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve class-specific prototypes"
+  }
+}

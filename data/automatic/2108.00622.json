@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2108.00622",
+  "title": "Recurrent Mask Refinement for Few-Shot Medical Image Segmentation",
+  "year": 2021,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "03e59c2b443964dd92b3e450",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2108.00622v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2108.00622v2",
+  "source_sha256": "69f18ccf85dc740b7fb61a79794eec88f966cb9327f90a4218892d998b3fd19a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel framework for few-shot medical image segmentation based on prototypical networks.",
+    "research_question": "A framework for few-shot medical image segmentation based on prototypical networks",
+    "novelty": "A framework for few-shot medical image segmentation based on prototypical networks",
+    "conclusion": "A framework for few-shot medical image segmentation based on prototypical networks",
+    "key_insight": "A framework for few-shot medical image segmentation based on prototypical networks",
+    "contributions": "A framework for few-shot medical image segmentation based on prototypical networks",
+    "methodology": "A framework for few-shot medical image segmentation based on prototypical networks",
+    "key_findings": "A framework for few-shot medical image segmentation based on prototypical networks"
+  }
+}

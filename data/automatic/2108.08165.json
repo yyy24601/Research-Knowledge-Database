@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2108.08165",
+  "title": "Generalized and Incremental Few-Shot Learning by Explicit Learning and Calibration without Forgetting",
+  "year": 2021,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "few-shot-learning",
+    "uncertainty"
+  ],
+  "paper_id": "336572822f2167ef6131909f",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2108.08165v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2108.08165v1",
+  "source_sha256": "0d4f0e9d9d7cf108cb97a9b540c6df02b686d04d61ff9cb21ff549909f932987",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a three-stage framework for generalized and incremental few-shot learning.",
+    "research_problem": "A three-stage framework for novel classes from only few samples per class",
+    "research_question": "A three-stage framework that allows to explicitly address these challenges",
+    "motivation": "to address the three major challenges",
+    "novelty": "A three-stage framework that explicitly addresses these challenges",
+    "key_insight": "A three-stage framework that allows to explicitly address these challenges",
+    "contributions": "A three-stage framework that explicitly addresses these challenges",
+    "methodology": "A three-stage framework",
+    "key_findings": "A three-stage framework for novel and base few-shot learning"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2603.02286",
+  "title": "Beyond Prompt Degradation: Prototype-guided Dual-pool Prompting for Incremental Object Detection",
+  "year": 2026,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "parameter-efficient",
+    "prototype",
+    "prototype-learning"
+  ],
+  "paper_id": "0b705adca320f46482867d2c",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2603.02286v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2603.02286v1",
+  "source_sha256": "69c89ecb10ba343732ea4f696fae8379b853b429bd73dada7a7b2e544b63b6e8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "PDP is a novel prompt-decoupled framework for incremental object detection.",
+    "research_problem": "Incremental Object Detection (IOD)",
+    "motivation": "to continuously learn new object categories without forgetting previously learned ones",
+    "conclusion": "PDP achieves state-of-the-art performance on MS-COCO and PASCAL VOC benchmarks",
+    "research_gap": "prompt coupling and prompt drift",
+    "key_findings": "PDP achieves state-of-the-art performance on MS-COCO and PASCAL VOC benchmarks"
+  }
+}

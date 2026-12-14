@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2507.01884",
+  "title": "Self-Reinforcing Prototype Evolution with Dual-Knowledge Cooperation for Semi-Supervised Lifelong Person Re-Identification",
+  "year": 2025,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "prototype",
+    "prototype-learning"
+  ],
+  "paper_id": "cd5b4d014eb9179360c383a6",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2507.01884v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2507.01884v2",
+  "source_sha256": "d47e348043bd991448289bcc12cd37aefd13c52e04da5ed7d821d60055f7e50a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Self-Reinforcing Prototype Evolution with Dual-Knowledge Cooperation framework",
+    "research_question": "Self-Reinforcing Prototype Evolution with Dual-Knowledge Cooperation framework",
+    "motivation": "to improve the utilization of unlabeled data",
+    "novelty": "Self-Reinforcing Prototype Evolution with Dual-Knowledge Cooperation framework",
+    "conclusion": "Self-Reinforcing Prototype Evolution with Dual-Knowledge Cooperation framework",
+    "research_gap": "Self-Reinforcing Prototype Evolution with Dual-Knowledge Cooperation framework",
+    "key_insight": "Self-Reinforcing Prototype Evolution with Dual-Knowledge Cooperation framework",
+    "contributions": "Self-Reinforcing Prototype Evolution with Dual-Knowledge Cooperation framework",
+    "methodology": "Self-Reinforcing Prototype Evolution with Dual-Knowledge Cooperation framework",
+    "key_findings": "Self-Reinforcing Prototype Evolution with Dual-Knowledge Cooperation framework"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2107.14053",
+  "title": "Few-Shot and Continual Learning with Attentive Independent Mechanisms",
+  "year": 2021,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "few-shot-learning"
+  ],
+  "paper_id": "14602144b5f7dfc68edf811c",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2107.14053v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2107.14053v1",
+  "source_sha256": "e9de02d1bcb10a50b9751327c65a2a450ddf1d2a9e47e83b4be298fd4cd67192",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "few-shot learning and continual learning",
+    "conclusion": "Attentive Independent Mechanisms (AIM)"
+  }
+}

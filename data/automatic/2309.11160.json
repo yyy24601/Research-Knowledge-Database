@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2309.11160",
+  "title": "Multi-grained Temporal Prototype Learning for Few-shot Video Object Segmentation",
+  "year": 2023,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "90fdecd6499866d91133ffc2",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2309.11160v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2309.11160v1",
+  "source_sha256": "4ca738800ea06a45848af0d7fcd584ff8504d81a341621b23f39fc548e5eb5f8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a state-of-the-art few-shot image segmentation method that leverages external support guidance information with adaptive query guidance cues.",
+    "contributions": "A state-of-the-art few-shot image segmentation method"
+  }
+}

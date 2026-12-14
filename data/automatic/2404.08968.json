@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2404.08968",
+  "title": "MCPNet: An Interpretable Classifier via Multi-Level Concept Prototypes",
+  "year": 2024,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "few-shot-learning",
+    "prototype-learning",
+    "representation-similarity"
+  ],
+  "paper_id": "eae0efba8a8cdda1bebbced3",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2404.08968v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2404.08968v3",
+  "source_sha256": "0d8e719c5c1b9f875fe549575afb656e9c5d8006fba9e343a1a0c7dcfc471a8a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Multi-Level Concept Prototypes Classifier",
+    "motivation": "to improve the explanations of black box classifier models",
+    "contributions": "Multi-Level Concept Prototypes Classifier"
+  }
+}

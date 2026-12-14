@@ -8,7 +8,8 @@
   "topics": [
     "RRL",
     "domain-adaptation",
-    "few-shot-learning"
+    "few-shot-learning",
+    "prototype-learning"
   ],
   "paper_id": "0758c1d1438464596535ec43",
   "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
@@ -22,8 +23,13 @@
   "status": "machine_candidate_unreviewed",
   "claim_type": "candidate_author_reported",
   "fields": {
+    "research_problem": "A dual-branch detector that Learns Multi-modal Prototypes",
+    "research_question": "A dual-branch detector that Learns Multi-modal Prototypes",
+    "motivation": "A dual-branch detector that Learns Multi-modal Prototypes",
+    "novelty": "A dual-branch detector that Learns Multi-modal Prototypes",
     "key_insight": "A dual-branch detector that Learns Multi-modal Prototypes",
     "contributions": "A dual-branch detector that Learns Multi-modal Prototypes",
-    "methodology": "A dual-branch detector that Learns Multi-modal Prototypes"
+    "methodology": "A dual-branch detector that Learns Multi-modal Prototypes",
+    "key_findings": "A dual-branch detector that Learns Multi-modal Prototypes"
   }
 }

@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "1810.07218",
+  "title": "Incremental Few-Shot Learning with Attention Attractor Networks",
+  "year": 2019,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "few-shot-learning"
+  ],
+  "paper_id": "1cc411ae7c466cdb22ec1ce5",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/1810.07218v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/1810.07218v3",
+  "source_sha256": "75579217536fbaec9ee5ed3b2e124066a58f452c805c07c4260e27e5b3786057",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A meta-learning model for learning novel classes",
+    "research_question": "A meta-learning model for learning novel classes",
+    "motivation": "A meta-learning model for learning novel classes",
+    "novelty": "A meta-learning model that regularizes the learning of novel classes",
+    "research_gap": "A meta-learning model that regularizes the learning of novel classes",
+    "contributions": "A meta-learning model for learning novel classes",
+    "key_findings": "A meta-learning model that regularizes the learning of novel classes"
+  }
+}

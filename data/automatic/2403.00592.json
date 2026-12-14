@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2403.00592",
+  "title": "Rethinking Few-shot 3D Point Cloud Semantic Segmentation",
+  "year": 2024,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "dde28d037582f700890784e0",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2403.00592v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2403.00592v1",
+  "source_sha256": "2f67a7b7a6e2be9317e9f6da233bed985885966d7aa29aa4514d958b21557966",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new benchmark for few-shot 3D point cloud semantic segmentation.",
+    "research_problem": "few-shot 3D point cloud semantic segmentation",
+    "research_question": "We propose a novel FS-PCS model",
+    "motivation": "to address two significant issues in the state-of-the-art",
+    "novelty": "We propose a novel FS-PCS model.",
+    "conclusion": "We propose a novel FS-PCS model.",
+    "research_gap": "Few-shot 3D point cloud semantic segmentation",
+    "key_findings": "We propose a novel FS-PCS model based on correlation optimization"
+  }
+}

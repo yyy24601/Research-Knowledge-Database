@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2503.12745",
+  "title": "ProtoDepth: Unsupervised Continual Depth Completion with Prototypes",
+  "year": 2025,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "prototype",
+    "prototype-learning"
+  ],
+  "paper_id": "3e15e1f90c67a5e78a008083",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2503.12745v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2503.12745v1",
+  "source_sha256": "977d2b6b86dfeb5f425808e7e3f50ac5954774e06ed57653c3d98aff517d9690",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to learn a new domain",
+    "novelty": "ProtoDepth does not forget when test-time domain identity is known",
+    "conclusion": "ProtoDepth achieves the state of the art in continuous learning of unsupervised depth completion"
+  }
+}

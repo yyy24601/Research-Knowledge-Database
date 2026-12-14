@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2104.01893",
+  "title": "Adaptive Prototype Learning and Allocation for Few-Shot Segmentation",
+  "year": 2021,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "222001ae241f5eb7421ab67b",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2104.01893v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2104.01893v2",
+  "source_sha256": "6b8fede14bbfc47b39118161136b2cc6626d83fccdb6fde0afc8550b25d81443",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose two novel modules, superpixel-guided clustering and guided prototype allocation, for multiple prototype extraction and allocation.",
+    "research_problem": "A novel superpixel-guided clustering and guided prototype allocation",
+    "motivation": "to improve the performance of few-shot segmentation",
+    "novelty": "We propose two novel modules, superpixel-guided clustering and guided prototype allocation, for multiple prototype extraction and allocation.",
+    "conclusion": "We propose two novel modules, superpixel-guided clustering and guided prototype allocation, for multiple prototype extraction and allocation.",
+    "research_gap": "A lightweight model and adapts to object scale and shape variation",
+    "contributions": "A novel modular model for multiple prototype extraction and allocation"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2507.19140",
+  "title": "Balancing Conservatism and Aggressiveness: Prototype-Affinity Hybrid Network for Few-Shot Segmentation",
+  "year": 2025,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "0016b18dba102a4a2fc0e3be",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2507.19140v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2507.19140v1",
+  "source_sha256": "d1acacc6ccf4c80a2d2eda29349012700ffc801908cfcdf85d67053613f78fcb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a Prototype-Affinity Hybrid Network for Few-Shot Segmentation (PAHNet) which introduces a Prototype-guided Feature Enhancement module and an Attention Score",
+    "research_question": "The few-shot segmentation task",
+    "motivation": "to improve the segmentation performance",
+    "key_findings": "A novel approach to few-shot segmentation"
+  }
+}

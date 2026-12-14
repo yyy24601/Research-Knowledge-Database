@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "1812.00543",
+  "title": "Few-Shot Self Reminder to Overcome Catastrophic Forgetting",
+  "year": 2018,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "few-shot-learning"
+  ],
+  "paper_id": "614233acd2f8636bb90989d6",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/1812.00543v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/1812.00543v1",
+  "source_sha256": "b2f9e4c6872899c343dd953b14ff118c1fede3880559f7d0c0c0a97df7881b83",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We present a simple yet surprisingly effective method of preventing catastrophic forgetting.",
+    "motivation": "to prevent catastrophic forgetting",
+    "key_insight": "Few-shot Self Reminder",
+    "contributions": "Few-shot Self Reminder",
+    "methodology": "Few-shot Self Reminder"
+  }
+}

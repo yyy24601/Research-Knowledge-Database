@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2410.12474",
+  "title": "Mind the Gap Between Prototypes and Images in Cross-domain Finetuning",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "35229a74bcd04c51b9284982",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2410.12474v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2410.12474v2",
+  "source_sha256": "bf699634c6385158965f8e3168e7fcf28d8516eaf87e6b3446f77ca06f4b138e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A simple yet effective method, contrastive prototype-image adaptation",
+    "research_question": "The problem of a gap between prototype and image representations",
+    "motivation": "to adapt different transformations for prototypes and images",
+    "novelty": "The state-of-the-art performance of CoPA is better than CLIP",
+    "key_insight": "Contrastive prototype-image adaptation",
+    "contributions": "Contrastive prototype-image adaptation",
+    "methodology": "Contrastive prototype-image adaptation"
+  }
+}

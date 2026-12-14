@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2407.08536",
+  "title": "Exemplar-free Continual Representation Learning via Learnable Drift Compensation",
+  "year": 2024,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "prototype-learning",
+    "replay",
+    "representation"
+  ],
+  "paper_id": "f3d624b1d32822bd7f893037",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2407.08536v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2407.08536v1",
+  "source_sha256": "911b4934dddbda6b26f13ccf3c74a670643af9427b685070bc4fb5065bba0ff1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Learning from a prototype is a challenge for continual representation learning. Learning from a prototype is a challenge for continual representation learning. Learning from a prototype is a challenge for continual representation learning. Learning from",
+    "research_problem": "Learning from scratch and starting from a small first task",
+    "conclusion": "Learning from scratch and starting from a small first task",
+    "key_findings": "Learning from scratch and starting from a small first task"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2407.13974",
+  "title": "Continual Learning for Remote Physiological Measurement: Minimize Forgetting and Simplify Inference",
+  "year": 2024,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "continual-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "acf31e1262da7ecd1b7204e9",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2407.13974v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2407.13974v1",
+  "source_sha256": "98e201537199b198ba550adaea4adcc419b041916b152dde9718350393be9497",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "ADDP is a novel method for continual learning for rPPG measurement.",
+    "research_problem": "Continuous learning for rPPG measurement",
+    "motivation": "to improve rPPG measurement",
+    "conclusion": "ADDP is a novel method for continual learning for rPPG measurement."
+  }
+}

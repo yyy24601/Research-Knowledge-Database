@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2108.09017",
+  "title": "DeFRCN: Decoupled Faster R-CNN for Few-Shot Object Detection",
+  "year": 2021,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "8833e9ba94e1e490b4fbda7c",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2108.09017v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2108.09017v1",
+  "source_sha256": "7f718ec0af30f728634ae7b1eb95c31b6e7c49e78c4e1598510ca45375d73d3c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a simple yet effective architecture, Decoupled Faster R-CNN (DeFRCN).",
+    "research_problem": "Decoupled Faster R-CNN",
+    "motivation": "A new state-of-the-art in few-shot detection",
+    "research_gap": "A simple yet effective architecture",
+    "key_insight": "Decoupled Faster R-CNN",
+    "contributions": "Decoupled Faster R-CNN",
+    "methodology": "Decoupled Faster R-CNN"
+  }
+}

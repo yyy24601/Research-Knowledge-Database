@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2308.00301",
+  "title": "Online Prototype Learning for Online Continual Learning",
+  "year": 2023,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "continual-learning",
+    "prototype",
+    "prototype-learning"
+  ],
+  "paper_id": "b2046aaac90a122ae1955e89",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2308.00301v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2308.00301v1",
+  "source_sha256": "c3fa923106d1249942744594f2dcc75ae27ec69a95a6b66b5f1a18be39f544f3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose an online prototype learning framework for online continual learning.",
+    "research_question": "Why online continual learning fails to generalize well from a new perspective of shortcut learning",
+    "novelty": "The online prototype learning framework for online continual learning",
+    "conclusion": "We propose online prototype learning (OnPro) framework for online continual learning",
+    "key_findings": "Online continual learning fails to generalize well from a new perspective of shortcut learning"
+  }
+}

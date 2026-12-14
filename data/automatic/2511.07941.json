@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2511.07941",
+  "title": "Libra-MIL: Multimodal Prototypes Stereoscopic Infused with Task-specific Language Priors for Few-shot Whole Slide Image Classification",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "5df2cb8fe368233abd5e81f3",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2511.07941v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2511.07941v1",
+  "source_sha256": "6b83e4bc97a88452d9a2bb1605267f777a9ec3ffd6bb7e67074d324e56ba8c20",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel approach to Multimodal Prototype-based Multi-Instance Learning",
+    "research_question": "A novel approach to Multimodal Prototype-based Multi-Instance Learning",
+    "motivation": "A novel approach to multimodal multi-instance learning",
+    "novelty": "A novel approach to multimodal multi-instance learning",
+    "research_gap": "A novel approach to multimodal multi-instance learning",
+    "key_insight": "Multimodal Prototype-based Multi-Instance Learning",
+    "contributions": "Multimodal Prototype-based Multi-Instance Learning",
+    "methodology": "Multimodal Prototype-based Multi-Instance Learning",
+    "key_findings": "A novel approach to multimodal multi-instance learning"
+  }
+}

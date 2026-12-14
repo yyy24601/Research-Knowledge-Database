@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2410.10454",
+  "title": "Improve Meta-learning for Few-Shot Text Classification with All You Can Acquire from the Tasks",
+  "year": 2024,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "e6e8483a36ee63a6cee3ea45",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2410.10454v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2410.10454v1",
+  "source_sha256": "18af6dc31f701ae2c7378cdb28db4404891838f45c4f46ca602de645c68c9dc6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel solution to address the problem of class prototyping from support set samples by utilizing label information to construct a task-adaptive metric space.",
+    "motivation": "to improve few-shot text classification",
+    "research_gap": "A novel task-adaptive metric space",
+    "key_insight": "A novel method to approximate class prototypes from support set samples",
+    "contributions": "A novel method for few-shot text classification"
+  }
+}

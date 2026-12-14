@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2606.05695",
+  "title": "Revisiting Prototype Rehearsal for Exemplar-Free Continual Learning: Manifold-Aware Boundary Sampling with Adaptive Class-Balanced Loss",
+  "year": 2026,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "continual-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "e0e7f2c23d46b3214433692e",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2606.05695v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2606.05695v1",
+  "source_sha256": "f47002bd7bd0fc778eaed3b6dd749ecc0cb0152301e0e8eaa75abe9f66921e72",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel method for exemplar-free class-incremental learning that improves performance over time.",
+    "research_problem": "We propose a manifold-aware variant that restores its competitiveness in EFCIL.",
+    "research_question": "We propose a manifold-aware variant that restores its competitiveness in EFCIL",
+    "motivation": "to reduce catastrophic forgetting",
+    "novelty": "A manifold-aware variant that restores its competitiveness in EFCIL",
+    "conclusion": "We propose a manifold-aware variant that restores its competitiveness in EFCIL.",
+    "research_gap": "A manifold-aware variant that restores its competitiveness in EFCIL",
+    "key_insight": "A manifold-aware variant that restores its competitiveness in EFCIL",
+    "key_findings": "We propose a manifold-aware variant that restores its competitiveness in EFCIL."
+  }
+}

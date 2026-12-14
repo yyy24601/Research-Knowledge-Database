@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2003.08561",
+  "title": "XtarNet: Learning to Extract Task-Adaptive Representation for Incremental Few-Shot Learning",
+  "year": 2020,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "few-shot-learning",
+    "representation"
+  ],
+  "paper_id": "2f526acae03e620eb2396962",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2003.08561v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2003.08561v2",
+  "source_sha256": "9b0f8e2b8c6a516c9edf64061f69289d3f9f16b2ffd0b9a30236e79f6d8bab92",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "XtarNet achieves state-of-the-art incremental few-shot learning performance",
+    "key_findings": "XtarNet achieves state-of-the-art incremental few-shot learning performance"
+  }
+}

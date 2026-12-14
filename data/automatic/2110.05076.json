@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2110.05076",
+  "title": "A Closer Look at Prototype Classifier for Few-shot Image Classification",
+  "year": 2022,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "8fe9830b0678d34d155af975",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2110.05076v5",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2110.05076v5",
+  "source_sha256": "c39a0d126ed7a93d3d95998b385754ebafae4c67d86992356c7238b42fe39608",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the performance of prototype classifiers",
+    "methodology": "A prototypical classifier without training a new linear classifier or meta-learning"
+  }
+}

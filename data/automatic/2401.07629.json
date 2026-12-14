@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2401.07629",
+  "title": "Fine-Grained Prototypes Distillation for Few-Shot Object Detection",
+  "year": 2024,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "few-shot-learning",
+    "meta-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "e8363f64013856340022e882",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2401.07629v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2401.07629v2",
+  "source_sha256": "e31b17a0e2501508d727c82ed82f7b79d17bb5927981b776a274cc820b120fc4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel meta-learning method for novel object detection.",
+    "research_problem": "Few-shot object detection",
+    "motivation": "to capture the distinctive local context for novel object detection",
+    "novelty": "Fine-Grained Feature Aggregation",
+    "key_insight": "Fine-Grained Feature Aggregation"
+  }
+}

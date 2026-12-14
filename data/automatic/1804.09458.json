@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "1804.09458",
+  "title": "Dynamic Few-Shot Visual Learning without Forgetting",
+  "year": 2018,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "few-shot-learning"
+  ],
+  "paper_id": "90edf29217e2037f75365712",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/1804.09458v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/1804.09458v1",
+  "source_sha256": "27ce0ee556e78fa312d9601ec3bd8538ee14625dc5b62afe06af21df32622c22",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Mimicking the same behavior on machine learning vision systems",
+    "research_question": "Mimicking the same behavior on machine learning vision systems",
+    "motivation": "Mimicking the same behavior on machine learning vision systems",
+    "research_gap": "accuracy on the base categories",
+    "key_insight": "few-shot classification weight generator",
+    "contributions": "Mimicking the same behavior on machine learning vision systems",
+    "methodology": "few-shot classification weight generator"
+  }
+}

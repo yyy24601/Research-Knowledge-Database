@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2309.12814",
+  "title": "Domain Adaptive Few-Shot Open-Set Learning",
+  "year": 2023,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "2a0866e8d672eb775d876ff7",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2309.12814v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2309.12814v1",
+  "source_sha256": "912061ec9f25da556d691f877189d3e386303f531da9c094f5c62423f03148d7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Domain Adaptive Few-Shot Open Set Recognition (DA-FSOS) and meta-learning architecture DAFOSNET.",
+    "research_problem": "Domain Adaptive Few-Shot Open Set Recognition",
+    "research_question": "Domain Adaptive Few-Shot Open Set Recognition",
+    "novelty": "Domain Adaptive Few-Shot Open Set Recognition",
+    "research_gap": "Domain Adaptive Few-Shot Open Set Recognition",
+    "key_insight": "Domain Adaptive Few-Shot Open Set Recognition",
+    "contributions": "Domain Adaptive Few-Shot Open Set Recognition",
+    "methodology": "Domain Adaptive Few-Shot Open Set Recognition",
+    "key_findings": "Domain Adaptive Few-Shot Open Set Recognition"
+  }
+}

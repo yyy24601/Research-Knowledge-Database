@@ -3,7 +3,7 @@
   "pending_arxiv_by_priority": {
     "P0": 19,
     "P1": 8,
-    "P2": 118,
+    "P2": 107,
     "P3": 459,
     "P4": 10243,
     "P5": 37115
@@ -20,9 +20,9 @@
   "counts": {
     "returned": 80,
     "abstract_matched": 80,
-    "papers_extracted": 78,
-    "fields_extracted": 439,
-    "no_accepted_fields": 2
+    "papers_extracted": 76,
+    "fields_extracted": 376,
+    "no_accepted_fields": 4
   },
-  "elapsed_seconds": 890.8
+  "elapsed_seconds": 910.9
 }

@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2105.05312",
+  "title": "Incremental Few-Shot Instance Segmentation",
+  "year": 2021,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "few-shot-learning"
+  ],
+  "paper_id": "1ec15813893f8a0fe2f63023",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2105.05312v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2105.05312v1",
+  "source_sha256": "7dbefea56617c883527473b3de35c2b3ba554c3eff1d95b9f88200258926cd5a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose an incremental approach to few-shot instance segmentation by learning discriminative embeddings for object instances that are merged into class representatives.",
+    "research_problem": "We present the first incremental approach to few-shot instance segmentation: iMTFA.",
+    "motivation": "We present the first incremental approach to few-shot instance segmentation: iMTFA.",
+    "conclusion": "We present the first incremental approach to few-shot instance segmentation: iMTFA.",
+    "key_insight": "We propose an incremental approach to few-shot instance segmentation by learning discriminative embeddings for object instances that are merged into class representatives.",
+    "contributions": "We present the first incremental approach to few-shot instance segmentation: iMTFA.",
+    "key_findings": "We propose an incremental approach to few-shot instance segmentation"
+  }
+}

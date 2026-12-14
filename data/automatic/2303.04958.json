@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2303.04958",
+  "title": "NIFF: Alleviating Forgetting in Generalized Few-Shot Object Detection via Neural Instance Feature Forging",
+  "year": 2023,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "few-shot-learning"
+  ],
+  "paper_id": "49578c8ab06232747d8d6f1f",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2303.04958v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2303.04958v1",
+  "source_sha256": "a3c51e392f5b6de167565e8a3a23136b84c3348dfa42fa2cbc00645deb3ccb0a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A promise of Generalized Few-shot Object Detection",
+    "key_insight": "A data-free knowledge distillation approach for G-FSOD",
+    "contributions": "data-free knowledge distillation",
+    "methodology": "A data-free knowledge distillation approach for G-FSOD"
+  }
+}

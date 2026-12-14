@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2111.14806",
+  "title": "Coarse-To-Fine Incremental Few-Shot Learning",
+  "year": 2022,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "few-shot-learning"
+  ],
+  "paper_id": "09491088061618310ee16e29",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2111.14806v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2111.14806v1",
+  "source_sha256": "25f613586568a78a89fff15c9ffa4f0c5a3a15012dd5086699e8f7a5ec295268",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A hybrid natural problem of coarse-to-fine few-shot recognition as a CIL problem named C2FSCIL.",
+    "research_question": "A hybrid natural problem of coarse-to-fine few-shot recognition",
+    "motivation": "to learn new classes",
+    "contributions": "A simple, effective, and theoretically-sound strategy Knowe",
+    "methodology": "A simple, effective, and theoretically-sound strategy Knowe"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2309.14062",
+  "title": "FeCAM: Exploiting the Heterogeneity of Class Distributions in Exemplar-Free Continual Learning",
+  "year": 2023,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "continual-learning",
+    "prototype-learning",
+    "replay"
+  ],
+  "paper_id": "87095568a316e5c7a9111fd3",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2309.14062v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2309.14062v3",
+  "source_sha256": "2a5789cdef5ea517b998f699adf8ff2f9267d67b3ed911f447bd509ab75eb94a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the performance of class-incremental learning",
+    "conclusion": "We revisit the anisotropic Mahalanobis distance for CIL.",
+    "research_gap": "We revisit the anisotropic Mahalanobis distance for CIL.",
+    "key_insight": "A neural network for class-incremental learning",
+    "contributions": "We revisit the anisotropic Mahalanobis distance for CIL",
+    "methodology": "A neural network for class-incremental learning"
+  }
+}

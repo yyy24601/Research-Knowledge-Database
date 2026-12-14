@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2304.11598",
+  "title": "Transductive Few-shot Learning with Prototype-based Label Propagation by Iterative Graph Refinement",
+  "year": 2023,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "08a3085af1402134269c7d63",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2304.11598v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2304.11598v1",
+  "source_sha256": "65b3f2901ecda8e6aab57995360d75f88b3c94815164aa5a529d41bab90b21bc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel prototype-based label propagation method for few-shot learning.",
+    "research_problem": "A novel prototype-based label propagation method for few-shot learning",
+    "motivation": "A novel prototype-based label propagation",
+    "research_gap": "A novel prototype-based label propagation",
+    "key_insight": "A novel prototype-based label propagation",
+    "contributions": "A novel prototype-based label propagation",
+    "methodology": "A novel prototype-based label propagation"
+  }
+}

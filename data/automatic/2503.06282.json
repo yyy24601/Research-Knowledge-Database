@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2503.06282",
+  "title": "From Dataset to Real-world: General 3D Object Detection via Generalized Cross-domain Few-shot Learning",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "6c4f5be8f21e8938c4d400a4",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2503.06282v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2503.06282v2",
+  "source_sha256": "326cff54f7bb86d4e96af397fa04ce239ee3031633e9df106a1d2229f9b3cd6b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A generalized cross-domain few-shot task in 3D object detection"
+  }
+}

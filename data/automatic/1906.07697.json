@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "1906.07697",
+  "title": "Fast and Flexible Multi-Task Classification Using Conditional Neural Adaptive Processes",
+  "year": 2019,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "76a9b49db434e8330db76af1",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/1906.07697v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/1906.07697v2",
+  "source_sha256": "7305c808f53a844b710443f24cb6c854a2e9e8fb819fd14c2d6bd0bbca28d67d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A method for transfer learning"
+  }
+}

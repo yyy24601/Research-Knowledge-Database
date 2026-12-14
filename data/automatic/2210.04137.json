@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2210.04137",
+  "title": "Few-Shot Continual Active Learning by a Robot",
+  "year": 2022,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "few-shot-learning"
+  ],
+  "paper_id": "ec6a2edc0fb03ce5c8f21981",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2210.04137v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2210.04137v2",
+  "source_sha256": "14127772ecb317f526a4a036cb0c4a87b1e51526905b282dede4471bbe24175e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a framework for continuous learning that can continuously learn new object classes from a few labeled training examples.",
+    "research_problem": "A challenge but realistic continual learning problem",
+    "research_question": "A challenging but realistic continual learning problem",
+    "motivation": "A challenge but realistic continual learning problem",
+    "novelty": "A framework for continuous learning that can continuously learn new object classes from a few labeled training examples.",
+    "research_gap": "A framework for continuous learning that can continuously learn new object classes from a few labeled training examples",
+    "key_insight": "A framework for continuous learning that can continuously learn new object classes from a few labeled training examples",
+    "contributions": "A framework for continuous learning that can continuously learn new object classes from a few labeled training examples",
+    "methodology": "A framework that can continuously learn new object classes from a few labeled training examples",
+    "key_findings": "A framework for continuous learning that can continuously learn new object classes from a few labeled training examples"
+  }
+}

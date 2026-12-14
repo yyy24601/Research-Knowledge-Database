@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2003.04668",
+  "title": "Incremental Few-Shot Object Detection",
+  "year": 2020,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "few-shot-learning"
+  ],
+  "paper_id": "c7da629fb6bd0573a418078e",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2003.04668v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2003.04668v2",
+  "source_sha256": "0883c02ac4e8a6ad1d91fe63132d7f99185fb8c793c3aa770b54cd9ff28d252b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Incremental Few-Shot Detection",
+    "research_question": "The Incremental Few-Shot Detection problem setting",
+    "motivation": "to go beyond existing object detection methods",
+    "key_insight": "OpeN-ended Centre nEt",
+    "contributions": "The feasibility of iFSD for the first time",
+    "methodology": "OpeN-ended Centre nEt",
+    "key_findings": "The iFSD problem setting is a novel class detection task."
+  }
+}

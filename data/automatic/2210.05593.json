@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2210.05593",
+  "title": "Prototypical VoteNet for Few-Shot 3D Point Cloud Object Detection",
+  "year": 2022,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "4c475cb293f5f0f20e8c2f2c",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2210.05593v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2210.05593v2",
+  "source_sha256": "65fec3eb68beecfd61a79ce7603f4b45de43ada65496b870b1043c490f331ac9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Prototypical VoteNet is a novel 3D point cloud object detection method that utilizes two new modules: Prototypical Vote Module and Prototypical Head Module.",
+    "motivation": "To evaluate Prototypical VoteNet in a few-shot 3D point cloud object detection setting",
+    "conclusion": "Prototypical VoteNet is a novel method for 3D point cloud object detection."
+  }
+}

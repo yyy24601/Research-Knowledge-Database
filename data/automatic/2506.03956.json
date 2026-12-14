@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2506.03956",
+  "title": "Adapt before Continual Learning",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "continual-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "73c2aae8cc8a70873dc6c293",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2506.03956v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2506.03956v4",
+  "source_sha256": "4d17e647557022f5c21fa84edbccecc7da7f28ef77760bf4ef042fe80d9adabd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Adapting PTMs before the core CL process",
+    "research_question": "Adapting PTMs before the core CL process",
+    "motivation": "Adapting PTMs before the core CL process",
+    "novelty": "Adapting PTMs before the core CL process",
+    "conclusion": "Adapting PTMs before the core CL process",
+    "key_insight": "Adapting PTMs before the core CL process",
+    "contributions": "Adapting PTMs before the core CL process",
+    "methodology": "Adapting PTMs before the core CL process",
+    "key_findings": "Adapting PTMs before the core CL process"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2103.13885",
+  "title": "Supervised Contrastive Replay: Revisiting the Nearest Class Mean Classifier in Online Class-Incremental Continual Learning",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "prototype",
+    "prototype-learning",
+    "replay"
+  ],
+  "paper_id": "4cc988340576075e7e1dd32b",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2103.13885v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2103.13885v3",
+  "source_sha256": "0ab402a66b866f06f0988e7ed30516ad0fa4bd1f3d469ddc2a8cc9cfa74bdb85",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Online class-incremental continual learning",
+    "motivation": "to learn new classes continuously from an online non-stationary data stream"
+  }
+}

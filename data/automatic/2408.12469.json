@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2408.12469",
+  "title": "Envisioning Class Entity Reasoning by Large Language Models for Few-shot Learning",
+  "year": 2025,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "7b572addf7f29c1011d3f3c2",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2408.12469v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2408.12469v1",
+  "source_sha256": "0c7f307c77220d72400047a0777fae5c28f2aecd8dbd497027bb6f4a00b5cecc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A novel framework for Few-shot learning",
+    "motivation": "A novel framework for few-shot learning",
+    "novelty": "A novel framework for Few-shot learning",
+    "conclusion": "We propose a novel framework for Few-shot learning",
+    "research_gap": "A novel framework for Few-shot learning",
+    "key_insight": "A novel framework for Few-shot learning",
+    "contributions": "A novel framework for few-shot learning",
+    "methodology": "A novel framework for Few-shot learning",
+    "key_findings": "A novel framework for Few-shot learning"
+  }
+}

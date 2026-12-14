@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2308.04952",
+  "title": "Prototypical Kernel Learning and Open-set Foreground Perception for Generalized Few-shot Semantic Segmentation",
+  "year": 2023,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "c2d6d6bb2528acd9d4a4cc1c",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2308.04952v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2308.04952v3",
+  "source_sha256": "232bf0e05ec0e2dac38e699625b8b60d921429edd70806f02f968a3475a01217",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a method for generalized Few-shot Semantic Segmentation (GFSS) to simultaneously segment unseen classes and seen classes during evaluation.",
+    "motivation": "to combine prototypical kernel learning and open-set foreground perception",
+    "key_insight": "Jointing prototypical kernel learning and open-set foreground perception",
+    "contributions": "Jointing prototypical kernel learning and open-set foreground perception",
+    "methodology": "Jointing the prototypical kernel learning and open-set foreground perception"
+  }
+}

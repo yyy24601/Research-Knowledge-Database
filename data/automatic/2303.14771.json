@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2303.14771",
+  "title": "Prototype-Sample Relation Distillation: Towards Replay-Free Continual Learning",
+  "year": 2023,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "continual-learning",
+    "prototype",
+    "prototype-learning",
+    "regularization",
+    "replay"
+  ],
+  "paper_id": "bc47be202cea5dbbd8a48807",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2303.14771v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2303.14771v2",
+  "source_sha256": "382e5580a499f560e0d31f0bc1734f3919af72da1334f9ed605efd47e877ffbf",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Continual learning balancing effective adaptation while combating catastrophic forgetting",
+    "motivation": "to overcome catastrophic forgetting"
+  }
+}

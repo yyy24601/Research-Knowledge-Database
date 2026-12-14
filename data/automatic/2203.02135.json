@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2203.02135",
+  "title": "Continual Few-shot Relation Learning via Embedding Space Regularization and Data Augmentation",
+  "year": 2022,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "few-shot-learning",
+    "regularization"
+  ],
+  "paper_id": "4963b83a952f6353ab09ac83",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2203.02135v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2203.02135v1",
+  "source_sha256": "94613be53e6921657ddc9d23bae3913bcb41e645bfd252c798950ca24bf77143",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Continuous few-shot relation learning",
+    "motivation": "A novel method based on embedding space regularization and data augmentation",
+    "novelty": "A novel method based on embedding space regularization and data augmentation",
+    "research_gap": "A novel method based on embedding space regularization and data augmentation",
+    "key_insight": "A novel method based on embedding space regularization and data augmentation",
+    "contributions": "A novel method for continuous few-shot relation learning",
+    "methodology": "A novel method based on embedding space regularization and data augmentation"
+  }
+}

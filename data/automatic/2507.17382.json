@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2507.17382",
+  "title": "Continual Generalized Category Discovery: Learning and Forgetting from a Bayesian Perspective",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "bayesian-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "ddce017db3c9cf774e901a0e",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2507.17382v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2507.17382v1",
+  "source_sha256": "4161cecccb698c33ee82a422993d4af3b036d36d2fc1a2b3c795d6ade7d156b1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Variational Bayes C-GCD",
+    "research_question": "Variational Bayes C-GCD",
+    "motivation": "to improve C-GCD performance",
+    "novelty": "Variational Bayes C-GCD",
+    "conclusion": "Variational Bayes C-GCD",
+    "research_gap": "Variational Bayes C-GCD",
+    "key_insight": "Variational Bayes C-GCD",
+    "contributions": "Variational Bayes C-GCD",
+    "methodology": "Variational Bayes C-GCD",
+    "key_findings": "Variational Bayes C-GCD"
+  }
+}

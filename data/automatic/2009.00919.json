@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2009.00919",
+  "title": "Continual Prototype Evolution: Learning Online from Non-Stationary Data Streams",
+  "year": 2021,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "prototype",
+    "prototype-learning"
+  ],
+  "paper_id": "aac803448204b8c144c1b0d6",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2009.00919v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2009.00919v4",
+  "source_sha256": "4608055f53fa8bb9bd95ffde14f024e8ea626f5d5eaaad0503876c407d5b2a3b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A system for learning prototypes from streaming data.",
+    "research_question": "Learning prototypes online from streaming data",
+    "motivation": "A system addressing both problems"
+  }
+}
