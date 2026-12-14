@@ -1,0 +1,41 @@
+{
+  "arxiv_id": "2412.13228",
+  "doi": "10.1109/bibm62325.2024.10821940",
+  "title": "TSEML: A task-specific embedding-based method for few-shot classification of cancer molecular subtypes",
+  "year": 2024,
+  "venue": "IEEE International Conference on Bioinformatics and Biomedicine (BIBM)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "cfc977aa9bbacca9658cb982",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://openalex.org/W4406238194",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W4406238194",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W4406238194",
+  "source_sha256": "d09f5fa85cad6f37272b2f68772aa76fbe67fbc1c2979cf20e0a527233891eee",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a task-specific meta-learning framework for cancer molecular subtype classification and auxiliary cancer classification.",
+    "research_problem": "Few-shot molecular subtype classification",
+    "research_question": "A few-shot molecular subtype classification problem in heterogeneous and small cancer datasets",
+    "motivation": "to enhance precise diagnosis and personalized treatment",
+    "novelty": "We introduce a task-specific embedding-based meta-learning framework (TSEML) to address the few-shot molecular subtype classification problem in heterogeneous and small cancer datasets.",
+    "conclusion": "We introduce a task-specific embedding-based meta-learning framework (TSEML) to address the few-shot molecular subtype classification problem in heterogeneous and small cancer datasets.",
+    "research_gap": "A task-specific embedding-based meta-learning framework for cancer molecular subtype classification and auxiliary cancer classification",
+    "key_insight": "A task-specific embedding-based meta-learning framework for cancer molecular subtype classification and auxiliary cancer classification",
+    "contributions": "A task-specific meta-learning framework for cancer molecular subtype classification and auxiliary cancer classification",
+    "methodology": "A task-specific embedding-based meta-learning framework",
+    "key_findings": "We introduce a task-specific embedding-based meta-learning framework (TSEML) to address the few-shot molecular subtype classification problem in heterogeneous and small cancer datasets."
+  }
+}

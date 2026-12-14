@@ -12,17 +12,17 @@
     },
     "crossref": {
       "failures": 0,
-      "next_allowed": 1797228829.7879815,
+      "next_allowed": 1797228907.136951,
       "last_result": "ok"
     },
     "openalex": {
       "failures": 0,
-      "next_allowed": 1797228830.879987,
+      "next_allowed": 1797228914.3392699,
       "last_result": "ok"
     }
   },
   "openalex_daily": {
     "day": "2026-12-14",
-    "requests": 33
+    "requests": 39
   }
 }

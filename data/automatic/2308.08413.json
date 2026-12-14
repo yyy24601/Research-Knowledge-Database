@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2308.08413",
+  "doi": "10.1145/3583780.3615142",
+  "title": "Knowledge-Enhanced Multi-Label Few-Shot Product Attribute-Value Extraction",
+  "year": 2023,
+  "venue": "Proceedings of the 32nd ACM International Conference on Information and Knowledge Management",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "5d88464ad64aa7e7377db897",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://openalex.org/W4385965955",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W4385965955",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W4385965955",
+  "source_sha256": "b8bdd7a529c4468090cbeaa1ecbd6a9e312856813ef67bd730f5bd6a4539408a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A Knowledge-Enhanced Attentive Framework for Multi-Label Few-Shot Learning",
+    "motivation": "to learn more discriminative prototypes",
+    "novelty": "A Knowledge-Enhanced Attentive Framework for Multi-Label Few-Shot Learning",
+    "research_gap": "A Knowledge-Enhanced Attentive Framework for Multi-Label Few-Shot Learning",
+    "key_insight": "Knowledge-Enhanced Attentive Framework",
+    "contributions": "A Knowledge-Enhanced Attentive Framework for Multi-Label Few-Shot Learning",
+    "methodology": "A Knowledge-Enhanced Attentive Framework (KEAF)",
+    "key_findings": "A Knowledge-Enhanced Attentive Framework for Multi-Label Few-Shot Learning"
+  }
+}

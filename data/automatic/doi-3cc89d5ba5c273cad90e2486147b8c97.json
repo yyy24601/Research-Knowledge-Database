@@ -1,0 +1,37 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/access.2024.3482105",
+  "title": "Disentangled Prototype-Guided Dynamic Memory Replay for Continual Learning in Acoustic Signal Classification",
+  "year": 2024,
+  "venue": "IEEE Access",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "prototype",
+    "prototype-learning",
+    "replay"
+  ],
+  "paper_id": "e96692edf541253a53bcf41b",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://openalex.org/W4403447163",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W4403447163",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W4403447163",
+  "source_sha256": "deee6c7a65c9aef5d252c64a41b9c0e2391d4a71c94bebd919ad661f05ee1ca1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Disentangled Prototype-guided Dynamic Memory Replay",
+    "research_question": "Disentangled Prototype-guided Dynamic Memory Replay",
+    "motivation": "to improve memory retention",
+    "key_insight": "Disentangled Prototype-guided Dynamic Memory Replay",
+    "contributions": "Disentangled Prototype-guided Dynamic Memory Replay",
+    "methodology": "Disentangled Prototype-guided Dynamic Memory Replay"
+  }
+}

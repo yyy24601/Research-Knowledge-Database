@@ -2,7 +2,7 @@
 
 Machine candidates are not reviewed. Missing fields are unknown.
 
-Distinct cards: 348; focus-topic candidates: 338; intersection candidates: 331; minimum screening fields: 70.
+Distinct cards: 353; focus-topic candidates: 343; intersection candidates: 336; minimum screening fields: 72.
 
 [Detailed progress and field coverage](data/progress.json)
 
@@ -111,6 +111,7 @@ Distinct cards: 348; focus-topic candidates: 338; intersection candidates: 331; 
 | Causal Interventions-based Few-Shot Named Entity Recognition | abstract | machine_candidate_unreviewed | 9 | [Abstract](http://arxiv.org/abs/2305.01914v1) |
 | ContrastNet: A Contrastive Learning Framework for Few-Shot Text Classification | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2305.09269v1) |
 | Mitigating Catastrophic Forgetting for Few-Shot Spoken Word Classification Through Meta-Learning | abstract | machine_candidate_unreviewed | 6 | [Abstract](http://arxiv.org/abs/2305.13080v1) |
+| Learning to detect an animal sound from five examples | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://openalex.org/W4385741800) |
 | MIANet: Aggregating Unbiased Instance and General Information for Few-Shot Semantic Segmentation | abstract | machine_candidate_unreviewed | 2 | [Abstract](http://arxiv.org/abs/2305.13864v1) |
 | Prototype Adaption and Projection for Few- and Zero-shot 3D Point Cloud Semantic Segmentation | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://arxiv.org/abs/2305.14335v1) |
 | Condensed Prototype Replay for Class Incremental Learning | abstract | machine_candidate_unreviewed | 1 | [Abstract](http://arxiv.org/abs/2305.16143v1) |
@@ -130,6 +131,7 @@ Distinct cards: 348; focus-topic candidates: 338; intersection candidates: 331; 
 | Few-shot Class-Incremental Semantic Segmentation via Pseudo-Labeling and Knowledge Distillation | abstract | machine_candidate_unreviewed | 4 | [Abstract](http://arxiv.org/abs/2308.02790v1) |
 | Prototypical Kernel Learning and Open-set Foreground Perception for Generalized Few-shot Semantic Segmentation | abstract | machine_candidate_unreviewed | 5 | [Abstract](http://arxiv.org/abs/2308.04952v3) |
 | Few-shot Class-incremental Learning for Classification and Object Detection: A Survey | abstract | machine_candidate_unreviewed | 8 | [Abstract](http://arxiv.org/abs/2308.06764v3) |
+| Knowledge-Enhanced Multi-Label Few-Shot Product Attribute-Value Extraction | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://openalex.org/W4385965955) |
 | Boosting Few-shot Action Recognition with Graph-guided Hybrid Matching | abstract | machine_candidate_unreviewed | 5 | [Abstract](http://arxiv.org/abs/2308.09346v1) |
 | Image-Object-Specific Prompt Learning for Few-Shot Class-Incremental Learning | abstract | machine_candidate_unreviewed | 8 | [Abstract](http://arxiv.org/abs/2309.02833v2) |
 | Prompt Learning With Knowledge Memorizing Prototypes For Generalized Few-Shot Intent Detection | abstract | machine_candidate_unreviewed | 2 | [Abstract](http://arxiv.org/abs/2309.04971v1) |
@@ -210,6 +212,7 @@ Distinct cards: 348; focus-topic candidates: 338; intersection candidates: 331; 
 | Video-to-Task Learning via Motion-Guided Attention for Few-Shot Action Recognition | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2411.11335v1) |
 | Multi-Granularity Class Prototype Topology Distillation for Class-Incremental Source-Free Unsupervised Domain Adaptation | abstract | machine_candidate_unreviewed | 6 | [Abstract](http://arxiv.org/abs/2411.16064v4) |
 | Dual Prototypes for Adaptive Pre-Trained Model in Class-Incremental Learning | abstract | machine_candidate_unreviewed | 11 | [Abstract](http://arxiv.org/abs/2411.17766v4) |
+| TSEML: A task-specific embedding-based method for few-shot classification of cancer molecular subtypes | abstract | machine_candidate_unreviewed | 11 | [Abstract](https://openalex.org/W4406238194) |
 | Enhancing Generalized Few-Shot Semantic Segmentation via Effective Knowledge Transfer | abstract | machine_candidate_unreviewed | 7 | [Abstract](http://arxiv.org/abs/2412.15835v1) |
 | Adapter Merging with Centroid Prototype Mapping for Scalable Class-Incremental Learning | abstract | machine_candidate_unreviewed | 7 | [Abstract](http://arxiv.org/abs/2412.18219v2) |
 | Noise-Tolerant Hybrid Prototypical Learning with Noisy Web Data | abstract | machine_candidate_unreviewed | 2 | [Abstract](http://arxiv.org/abs/2501.02476v1) |
@@ -332,6 +335,7 @@ Distinct cards: 348; focus-topic candidates: 338; intersection candidates: 331; 
 | Few-Shot Audio-Visual Class-Incremental Learning with Temporal Prompting and Regularization | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://doi.org/10.1609/aaai.v39i15.33770) |
 | ProtoSynNet: An LLM-Enhanced Prototype Meta-Learning Framework for Few-Shot Drug Synergy Prediction in Data-Scarce Cell Lines | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://openalex.org/W7242118820) |
 | FEW-Shot Continual Learning with Weight Alignment and Positive Enhancement for Bioacoustic Event Detection | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://openalex.org/W4372266808) |
+| Disentangled Prototype-Guided Dynamic Memory Replay for Continual Learning in Acoustic Signal Classification | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://openalex.org/W4403447163) |
 | Few-Shot Class-Incremental Learning via Relation Knowledge Distillation | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://doi.org/10.1609/aaai.v35i2.16213) |
 | GSPA-3D: Geometric-Semantic Prototype Augmentation for 3D FSCIL | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://openalex.org/W7169789053) |
 | Few-Shot Continual Learning for Audio Classification | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://openalex.org/W3160262112) |
@@ -352,6 +356,7 @@ Distinct cards: 348; focus-topic candidates: 338; intersection candidates: 331; 
 | Few-shot Class-incremental Audio Classification Using Stochastic Classifier | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://openalex.org/W4385823439) |
 | DATA-EFFICIENT DETECTION OF EMERGING CYBERATTACKS USING FEW-SHOT LEARNING | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://doi.org/10.32014/2026.2518-1726.491) |
 | When Does Prototype Calibration Help Task-Conditioned Few-Shot Point Cloud Classification? | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://doi.org/10.3390/app162311840) |
+| Federated continual learning based on prototype learning | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://openalex.org/W4401775618) |
 | Few-shot fault diagnosis of hydraulic systems via relation-mahalanobis ensemble metric learning | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://doi.org/10.1088/1361-6501/aeca69) |
 | Few-Shot Class-Incremental Audio Classification Using Dynamically Expanded Classifier With Self-Attention Modified Prototypes | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://openalex.org/W4378194825) |
 | Prototype-Guided Cross-Modal Contextualization for Few-Shot Class-Incremental Learning * | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://openalex.org/W7239725018) |

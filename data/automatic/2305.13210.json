@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2305.13210",
+  "doi": "10.1016/j.ecoinf.2023.102258",
+  "title": "Learning to detect an animal sound from five examples",
+  "year": 2023,
+  "venue": "Ecological Informatics",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "45bab75775612910e197ea6f",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://openalex.org/W4385741800",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W4385741800",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W4385741800",
+  "source_sha256": "4d426a91704d9df9cbb63814af489ee213b515b3de9fcc3a42a95257fb55f75d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve bioacoustic sound detection",
+    "methodology": "A few-shot learning framework"
+  }
+}

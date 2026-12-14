@@ -1,0 +1,35 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1360/ssi-2023-0239",
+  "title": "Federated continual learning based on prototype learning",
+  "year": 2024,
+  "venue": "SCIENTIA SINICA Informationis",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "prototype",
+    "prototype-learning"
+  ],
+  "paper_id": "fcde980847a538ba1d5b8eb9",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://openalex.org/W4401775618",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W4401775618",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W4401775618",
+  "source_sha256": "d294a4af59452253f62140306964c653b3af9071d315541759dcffb8e3d0a1cf",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A prototype-based federated continual learning approach.",
+    "research_question": "A prototype-based federated continual learning approach",
+    "motivation": "a promising approach that enables ongoing learning and collaboration among participants",
+    "conclusion": "A prototype-based federated continual learning approach",
+    "key_findings": "a prototype-based federated continual learning approach"
+  }
+}
