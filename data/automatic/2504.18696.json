@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2504.18696",
+  "title": "Active Few-Shot Learning for Vertex Classification Starting from an Unlabeled Dataset",
+  "year": 2025,
+  "venue": "IJCNN",
+  "ccf": "C",
+  "icore": "B",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "4878a74cd6a255f0380071fb",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2504.18696v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2504.18696v1",
+  "source_sha256": "3b1a392209dfeda52fcbc25a62959bb26a687d6e9b020057f83031f153002287",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Few-shot learners assume a class oracle",
+    "motivation": "to learn from a few labeled vertices only"
+  }
+}

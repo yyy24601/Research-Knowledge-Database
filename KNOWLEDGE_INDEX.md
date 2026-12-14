@@ -2,7 +2,7 @@
 
 Machine candidates are not reviewed. Missing fields are unknown.
 
-Distinct cards: 250; focus-topic candidates: 240; intersection candidates: 233; minimum screening fields: 46.
+Distinct cards: 268; focus-topic candidates: 258; intersection candidates: 251; minimum screening fields: 50.
 
 [Detailed progress and field coverage](data/progress.json)
 
@@ -61,7 +61,9 @@ Distinct cards: 250; focus-topic candidates: 240; intersection candidates: 233; 
 | Few-Shot Continual Active Learning by a Robot | abstract | machine_candidate_unreviewed | 10 | [Abstract](http://arxiv.org/abs/2210.04137v2) |
 | Margin-Based Few-Shot Class-Incremental Learning with Class-Level Overfitting Mitigation | abstract | machine_candidate_unreviewed | 7 | [Abstract](http://arxiv.org/abs/2210.04524v1) |
 | Prototypical VoteNet for Few-Shot 3D Point Cloud Object Detection | abstract | machine_candidate_unreviewed | 3 | [Abstract](http://arxiv.org/abs/2210.05593v2) |
+| Self-Regularized Prototypical Network for Few-Shot Semantic Segmentation | abstract | machine_candidate_unreviewed | 8 | [Abstract](http://arxiv.org/abs/2210.16829v1) |
 | Prototypical quadruplet for few-shot class incremental learning | abstract | machine_candidate_unreviewed | 3 | [Abstract](http://arxiv.org/abs/2211.02947v3) |
+| Few-shot Medical Image Segmentation with Cycle-resemblance Attention | abstract | machine_candidate_unreviewed | 2 | [Abstract](http://arxiv.org/abs/2212.03967v1) |
 | Uncertainty-Aware Distillation for Semi-Supervised Few-Shot Class-Incremental Learning | abstract | machine_candidate_unreviewed | 9 | [Abstract](http://arxiv.org/abs/2301.09964v1) |
 | Neural Collapse Inspired Feature-Classifier Alignment for Few-Shot Class Incremental Learning | abstract | machine_candidate_unreviewed | 4 | [Abstract](http://arxiv.org/abs/2302.03004v1) |
 | Generalized Few-Shot Continual Learning with Contrastive Mixture of Adapters | abstract | machine_candidate_unreviewed | 4 | [Abstract](http://arxiv.org/abs/2302.05936v1) |
@@ -80,6 +82,7 @@ Distinct cards: 250; focus-topic candidates: 240; intersection candidates: 233; 
 | A Forward and Backward Compatible Framework for Few-shot Class-incremental Pill Recognition | abstract | machine_candidate_unreviewed | 8 | [Abstract](http://arxiv.org/abs/2304.11959v2) |
 | Evolving Dictionary Representation for Few-shot Class-incremental Learning | abstract | machine_candidate_unreviewed | 7 | [Abstract](http://arxiv.org/abs/2305.01885v1) |
 | Causal Interventions-based Few-Shot Named Entity Recognition | abstract | machine_candidate_unreviewed | 9 | [Abstract](http://arxiv.org/abs/2305.01914v1) |
+| Mitigating Catastrophic Forgetting for Few-Shot Spoken Word Classification Through Meta-Learning | abstract | machine_candidate_unreviewed | 6 | [Abstract](http://arxiv.org/abs/2305.13080v1) |
 | MIANet: Aggregating Unbiased Instance and General Information for Few-Shot Semantic Segmentation | abstract | machine_candidate_unreviewed | 2 | [Abstract](http://arxiv.org/abs/2305.13864v1) |
 | Condensed Prototype Replay for Class Incremental Learning | abstract | machine_candidate_unreviewed | 1 | [Abstract](http://arxiv.org/abs/2305.16143v1) |
 | Balanced Supervised Contrastive Learning for Few-Shot Class-Incremental Learning | abstract | machine_candidate_unreviewed | 1 | [Abstract](http://arxiv.org/abs/2305.16687v1) |
@@ -108,6 +111,7 @@ Distinct cards: 250; focus-topic candidates: 240; intersection candidates: 233; 
 | PILoRA: Prototype Guided Incremental LoRA for Federated Class-Incremental Learning | abstract | machine_candidate_unreviewed | 6 | [Abstract](http://arxiv.org/abs/2401.02094v2) |
 | Enhanced Few-Shot Class-Incremental Learning via Ensemble Models | abstract | machine_candidate_unreviewed | 5 | [Abstract](http://arxiv.org/abs/2401.07208v2) |
 | Fine-Grained Prototypes Distillation for Few-Shot Object Detection | abstract | machine_candidate_unreviewed | 5 | [Abstract](http://arxiv.org/abs/2401.07629v2) |
+| Decoupled Prototype Learning for Reliable Test-Time Adaptation | abstract | machine_candidate_unreviewed | 8 | [Abstract](http://arxiv.org/abs/2401.08703v2) |
 | PL-FSCIL: Harnessing the Power of Prompts for Few-Shot Class-Incremental Learning | abstract | machine_candidate_unreviewed | 10 | [Abstract](http://arxiv.org/abs/2401.14807v2) |
 | Bias Mitigating Few-Shot Class-Incremental Learning | abstract | machine_candidate_unreviewed | 2 | [Abstract](http://arxiv.org/abs/2402.00481v1) |
 | Few-Shot Class-Incremental Learning with Prior Knowledge | abstract | machine_candidate_unreviewed | 11 | [Abstract](http://arxiv.org/abs/2402.01201v1) |
@@ -125,6 +129,8 @@ Distinct cards: 250; focus-topic candidates: 240; intersection candidates: 233; 
 | Pre-trained Vision and Language Transformers Are Few-Shot Incremental Learners | abstract | machine_candidate_unreviewed | 2 | [Abstract](http://arxiv.org/abs/2404.02117v1) |
 | Calibrating Higher-Order Statistics for Few-Shot Class-Incremental Learning with Pre-trained Vision Transformers | abstract | machine_candidate_unreviewed | 5 | [Abstract](http://arxiv.org/abs/2404.06622v1) |
 | MCPNet: An Interpretable Classifier via Multi-Level Concept Prototypes | abstract | machine_candidate_unreviewed | 3 | [Abstract](http://arxiv.org/abs/2404.08968v3) |
+| Conditional Prototype Rectification Prompt Learning | abstract | machine_candidate_unreviewed | 10 | [Abstract](http://arxiv.org/abs/2404.09872v2) |
+| Q-Tuning: Queue-based Prompt Tuning for Lifelong Few-shot Language Learning | abstract | machine_candidate_unreviewed | 1 | [Abstract](http://arxiv.org/abs/2404.14607v1) |
 | Few Shot Class Incremental Learning using Vision-Language models | abstract | machine_candidate_unreviewed | 6 | [Abstract](http://arxiv.org/abs/2405.01040v2) |
 | FedProK: Trustworthy Federated Class-Incremental Learning via Prototypical Feature Knowledge Transfer | abstract | machine_candidate_unreviewed | 5 | [Abstract](http://arxiv.org/abs/2405.02685v1) |
 | Delve into Base-Novel Confusion: Redundancy Exploration for Few-Shot Class-Incremental Learning | abstract | machine_candidate_unreviewed | 10 | [Abstract](http://arxiv.org/abs/2405.04918v1) |
@@ -142,12 +148,15 @@ Distinct cards: 250; focus-topic candidates: 240; intersection candidates: 233; 
 | Exemplar-free Continual Representation Learning via Learnable Drift Compensation | abstract | machine_candidate_unreviewed | 4 | [Abstract](http://arxiv.org/abs/2407.08536v1) |
 | Cs2K: Class-specific and Class-shared Knowledge Guidance for Incremental Semantic Segmentation | abstract | machine_candidate_unreviewed | 10 | [Abstract](http://arxiv.org/abs/2407.09047v1) |
 | Continual Learning for Remote Physiological Measurement: Minimize Forgetting and Simplify Inference | abstract | machine_candidate_unreviewed | 4 | [Abstract](http://arxiv.org/abs/2407.13974v1) |
+| A Comprehensive Review of Few-shot Action Recognition | abstract | machine_candidate_unreviewed | 8 | [Abstract](http://arxiv.org/abs/2407.14744v2) |
 | Towards Robust Few-shot Class Incremental Learning in Audio Classification using Contrastive Representation | abstract | machine_candidate_unreviewed | 8 | [Abstract](http://arxiv.org/abs/2407.19265v2) |
 | PIP: Prototypes-Injected Prompt for Federated Class Incremental Learning | abstract | machine_candidate_unreviewed | 10 | [Abstract](http://arxiv.org/abs/2407.20705v1) |
 | Diffusion Model Meets Non-Exemplar Class-Incremental Learning and Beyond | abstract | machine_candidate_unreviewed | 11 | [Abstract](http://arxiv.org/abs/2408.02983v1) |
 | Exploiting Fine-Grained Prototype Distribution for Boosting Unsupervised Class Incremental Learning | abstract | machine_candidate_unreviewed | 6 | [Abstract](http://arxiv.org/abs/2408.10046v1) |
 | Envisioning Class Entity Reasoning by Large Language Models for Few-shot Learning | abstract | machine_candidate_unreviewed | 9 | [Abstract](http://arxiv.org/abs/2408.12469v1) |
+| Continual Gesture Learning without Data via Synthetic Feature Sampling | abstract | machine_candidate_unreviewed | 4 | [Abstract](http://arxiv.org/abs/2408.12629v2) |
 | Localization and Expansion: A Decoupled Framework for Point Cloud Few-shot Semantic Segmentation | abstract | machine_candidate_unreviewed | 5 | [Abstract](http://arxiv.org/abs/2408.13752v1) |
+| Domain-Invariant Representation Learning of Bird Sounds | abstract | machine_candidate_unreviewed | 3 | [Abstract](http://arxiv.org/abs/2409.08589v8) |
 | Few-Shot Class-Incremental Learning with Non-IID Decentralized Data | abstract | machine_candidate_unreviewed | 10 | [Abstract](http://arxiv.org/abs/2409.11657v1) |
 | Knowledge Adaptation Network for Few-Shot Class-Incremental Learning | abstract | machine_candidate_unreviewed | 6 | [Abstract](http://arxiv.org/abs/2409.11770v1) |
 | CLOSER: Towards Better Representation Learning for Few-Shot Class-Incremental Learning | abstract | machine_candidate_unreviewed | 6 | [Abstract](http://arxiv.org/abs/2410.05627v1) |
@@ -160,10 +169,13 @@ Distinct cards: 250; focus-topic candidates: 240; intersection candidates: 233; 
 | Dual Prototypes for Adaptive Pre-Trained Model in Class-Incremental Learning | abstract | machine_candidate_unreviewed | 11 | [Abstract](http://arxiv.org/abs/2411.17766v4) |
 | Enhancing Generalized Few-Shot Semantic Segmentation via Effective Knowledge Transfer | abstract | machine_candidate_unreviewed | 7 | [Abstract](http://arxiv.org/abs/2412.15835v1) |
 | Adapter Merging with Centroid Prototype Mapping for Scalable Class-Incremental Learning | abstract | machine_candidate_unreviewed | 7 | [Abstract](http://arxiv.org/abs/2412.18219v2) |
+| Noise-Tolerant Hybrid Prototypical Learning with Noisy Web Data | abstract | machine_candidate_unreviewed | 2 | [Abstract](http://arxiv.org/abs/2501.02476v1) |
 | Language-Inspired Relation Transfer for Few-shot Class-Incremental Learning | abstract | machine_candidate_unreviewed | 5 | [Abstract](http://arxiv.org/abs/2501.05862v1) |
+| LeapVAD: A Leap in Autonomous Driving via Cognitive Perception and Dual-Process Thinking | abstract | machine_candidate_unreviewed | 5 | [Abstract](http://arxiv.org/abs/2501.08168v1) |
 | Mitigating Domain Shift in Federated Learning via Intra- and Inter-Domain Prototypes | abstract | machine_candidate_unreviewed | 2 | [Abstract](http://arxiv.org/abs/2501.08521v3) |
 | Strategic Base Representation Learning via Feature Augmentations for Few-Shot Class Incremental Learning | abstract | machine_candidate_unreviewed | 5 | [Abstract](http://arxiv.org/abs/2501.09361v1) |
 | Towards Robust Incremental Learning under Ambiguous Supervision | abstract | machine_candidate_unreviewed | 9 | [Abstract](http://arxiv.org/abs/2501.13584v4) |
+| Complementary Subspace Low-Rank Adaptation of Vision-Language Models for Few-Shot Classification | abstract | machine_candidate_unreviewed | 1 | [Abstract](http://arxiv.org/abs/2501.15040v1) |
 | Controllable Forgetting Mechanism for Few-Shot Class-Incremental Learning | abstract | machine_candidate_unreviewed | 4 | [Abstract](http://arxiv.org/abs/2501.15998v1) |
 | Latest Advancements Towards Catastrophic Forgetting under Data Scarcity: A Comprehensive Survey on Few-Shot Class Incremental Learning | abstract | machine_candidate_unreviewed | 6 | [Abstract](http://arxiv.org/abs/2502.08181v1) |
 | Brain-inspired analogical mixture prototypes for few-shot class-incremental learning | abstract | machine_candidate_unreviewed | 7 | [Abstract](http://arxiv.org/abs/2502.18923v1) |
@@ -176,10 +188,12 @@ Distinct cards: 250; focus-topic candidates: 240; intersection candidates: 233; 
 | An experimental approach on Few Shot Class Incremental Learning | abstract | machine_candidate_unreviewed | 9 | [Abstract](http://arxiv.org/abs/2503.11349v1) |
 | ProtoDepth: Unsupervised Continual Depth Completion with Prototypes | abstract | machine_candidate_unreviewed | 3 | [Abstract](http://arxiv.org/abs/2503.12745v1) |
 | Learn by Reasoning: Analogical Weight Generation for Few-Shot Class-Incremental Learning | abstract | machine_candidate_unreviewed | 10 | [Abstract](http://arxiv.org/abs/2503.21258v2) |
+| Unbiased Max-Min Embedding Classification for Transductive Few-Shot Learning: Clustering and Classification Are All You Need | abstract | machine_candidate_unreviewed | 5 | [Abstract](http://arxiv.org/abs/2503.22193v1) |
 | Beyond Synthetic Replays: Turning Diffusion Features into Few-Shot Class-Incremental Learning Knowledge | abstract | machine_candidate_unreviewed | 3 | [Abstract](http://arxiv.org/abs/2503.23402v3) |
 | Deep Positive-Negative Prototypes for Adversarially Robust Discriminative Prototypical Learning | abstract | machine_candidate_unreviewed | 4 | [Abstract](http://arxiv.org/abs/2504.03782v2) |
 | Boosting the Class-Incremental Learning in 3D Point Clouds via Zero-Collection-Cost Basic Shape Pre-Training | abstract | machine_candidate_unreviewed | 2 | [Abstract](http://arxiv.org/abs/2504.08412v1) |
 | Adaptive Decision Boundary for Few-Shot Class-Incremental Learning | abstract | machine_candidate_unreviewed | 7 | [Abstract](http://arxiv.org/abs/2504.10976v2) |
+| Active Few-Shot Learning for Vertex Classification Starting from an Unlabeled Dataset | abstract | machine_candidate_unreviewed | 2 | [Abstract](http://arxiv.org/abs/2504.18696v1) |
 | Partitioned Memory Storage Inspired Few-Shot Class-Incremental learning | abstract | machine_candidate_unreviewed | 7 | [Abstract](http://arxiv.org/abs/2504.20797v1) |
 | Few-Shot Class-Incremental Learning For Efficient SAR Automatic Target Recognition | abstract | machine_candidate_unreviewed | 7 | [Abstract](http://arxiv.org/abs/2505.19565v1) |
 | Data-Free Class-Incremental Gesture Recognition with Prototype-Guided Pseudo Feature Replay | abstract | machine_candidate_unreviewed | 10 | [Abstract](http://arxiv.org/abs/2505.20049v2) |
@@ -187,6 +201,7 @@ Distinct cards: 250; focus-topic candidates: 240; intersection candidates: 233; 
 | Rethinking Continual Learning with Progressive Neural Collapse | abstract | machine_candidate_unreviewed | 3 | [Abstract](http://arxiv.org/abs/2505.24254v2) |
 | Adapt before Continual Learning | abstract | machine_candidate_unreviewed | 9 | [Abstract](http://arxiv.org/abs/2506.03956v4) |
 | Tripartite Weight-Space Ensemble for Few-Shot Class-Incremental Learning | abstract | machine_candidate_unreviewed | 3 | [Abstract](http://arxiv.org/abs/2506.15720v1) |
+| Reliable Few-shot Learning under Dual Noises | abstract | machine_candidate_unreviewed | 3 | [Abstract](http://arxiv.org/abs/2506.16330v1) |
 | Consistency-Driven Calibration and Matching for Few-Shot Class-Incremental Learning | abstract | machine_candidate_unreviewed | 11 | [Abstract](http://arxiv.org/abs/2506.19558v2) |
 | Probabilistic Prototype Calibration of Vision-Language Models for Generalized Few-shot Semantic Segmentation | abstract | machine_candidate_unreviewed | 1 | [Abstract](http://arxiv.org/abs/2506.22979v1) |
 | Self-Reinforcing Prototype Evolution with Dual-Knowledge Cooperation for Semi-Supervised Lifelong Person Re-Identification | abstract | machine_candidate_unreviewed | 10 | [Abstract](http://arxiv.org/abs/2507.01884v2) |
@@ -214,6 +229,8 @@ Distinct cards: 250; focus-topic candidates: 240; intersection candidates: 233; 
 | Breaking Forgetting: Training-Free Few-Shot Class-Incremental Learning via Conditional Diffusion | abstract | machine_candidate_unreviewed | 7 | [Abstract](http://arxiv.org/abs/2511.18516v1) |
 | Automatic Attack Discovery for Few-Shot Class-Incremental Learning via Large Language Models | abstract | machine_candidate_unreviewed | 3 | [Abstract](http://arxiv.org/abs/2512.03882v1) |
 | TRINITY: An Evolved LLM Coordinator | abstract | machine_candidate_unreviewed | 2 | [Abstract](http://arxiv.org/abs/2512.04695v3) |
+| Prototypical Learning Guided Context-Aware Segmentation Network for Few-Shot Anomaly Detection | abstract | machine_candidate_unreviewed | 10 | [Abstract](http://arxiv.org/abs/2512.15319v1) |
+| Key-Value Pair-Free Continual Learner via Task-Specific Prompt-Prototype | abstract | machine_candidate_unreviewed | 9 | [Abstract](http://arxiv.org/abs/2601.04864v2) |
 | Few-shot Class-Incremental Learning via Generative Co-Memory Regularization | abstract | machine_candidate_unreviewed | 10 | [Abstract](http://arxiv.org/abs/2601.07117v1) |
 | Divide and Conquer: Static-Dynamic Collaboration for Few-Shot Class-Incremental Learning | abstract | machine_candidate_unreviewed | 6 | [Abstract](http://arxiv.org/abs/2601.08448v1) |
 | PKI: Prior Knowledge-Infused Neural Network for Few-Shot Class-Incremental Learning | abstract | machine_candidate_unreviewed | 10 | [Abstract](http://arxiv.org/abs/2601.08493v1) |
@@ -229,6 +246,7 @@ Distinct cards: 250; focus-topic candidates: 240; intersection candidates: 233; 
 | Beyond Prompt Degradation: Prototype-guided Dual-pool Prompting for Incremental Object Detection | abstract | machine_candidate_unreviewed | 6 | [Abstract](http://arxiv.org/abs/2603.02286v1) |
 | SPRINT: Semi-supervised Prototypical Representation for Few-Shot Class-Incremental Tabular Learning | abstract | machine_candidate_unreviewed | 1 | [Abstract](http://arxiv.org/abs/2603.04321v1) |
 | Unify the Views: View-Consistent Prototype Learning for Few-Shot Segmentation | abstract | machine_candidate_unreviewed | 1 | [Abstract](http://arxiv.org/abs/2603.05952v1) |
+| Uncertainty-aware Prototype Learning with Variational Inference for Few-shot Point Cloud Segmentation | abstract | machine_candidate_unreviewed | 2 | [Abstract](http://arxiv.org/abs/2603.19757v1) |
 | Can we generate portable representations for clinical time series data using LLMs? | abstract | machine_candidate_unreviewed | 1 | [Abstract](http://arxiv.org/abs/2603.23987v2) |
 | When Sensing Varies with Contexts: Context Probing for Tactile Few-Shot Class-Incremental Learning | abstract | machine_candidate_unreviewed | 10 | [Abstract](http://arxiv.org/abs/2603.25115v2) |
 | An Experimental Comparison of the Most Popular Approaches to Fake News Detection | abstract | machine_candidate_unreviewed | 3 | [Abstract](http://arxiv.org/abs/2603.25501v1) |

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2603.19757",
+  "title": "Uncertainty-aware Prototype Learning with Variational Inference for Few-shot Point Cloud Segmentation",
+  "year": 2026,
+  "venue": "ICASSP",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "bayesian-learning",
+    "few-shot-learning",
+    "prototype-learning",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "1402a17bd5ad591248d667d9",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2603.19757v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2603.19757v1",
+  "source_sha256": "c77cd9652969beb2edbda189d40315de81a26b14a1bde0cfb1dd9a04f8db3f02",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose UPL (Uncertainty-aware Prototype Learning) for few-shot 3D segmentation.",
+    "motivation": "To generate accurate semantic masks for query point clouds"
+  }
+}

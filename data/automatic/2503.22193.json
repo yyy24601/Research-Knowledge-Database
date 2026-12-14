@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2503.22193",
+  "title": "Unbiased Max-Min Embedding Classification for Transductive Few-Shot Learning: Clustering and Classification Are All You Need",
+  "year": 2026,
+  "venue": "Neurocomputing",
+  "ccf": "C",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "0ac41405dc1b73f8585c6b0a",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2503.22193v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2503.22193v1",
+  "source_sha256": "94eba416ad94f0b69b8691e6359daa5cdae5a853d32fbfc36f80f7b6e808a554",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "We propose the Unbiased Max-Min Embedding Classification Method",
+    "motivation": "to overcome the hubness problem",
+    "key_insight": "Unbiased Max-Min Embedding Classification",
+    "contributions": "Unbiased Max-Min Embedding Classification",
+    "methodology": "Unbiased Max-Min Embedding Classification"
+  }
+}

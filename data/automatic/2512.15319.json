@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2512.15319",
+  "title": "Prototypical Learning Guided Context-Aware Segmentation Network for Few-Shot Anomaly Detection",
+  "year": 2025,
+  "venue": "TNNLS",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "ed8987168ffecaaaafb56da8",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2512.15319v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2512.15319v1",
+  "source_sha256": "1e7b946ac3dec8267b5f27700e586f97ae38a0e6cd040a31810a8c7302bc0ff6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A Prototypical Learning Guided Context-Aware Segmentation Network (PCSNet) is proposed to address the domain gap between pre-trained feature representations and target FSAD scenarios.",
+    "research_problem": "Prototypical Learning Guided Context-Aware Segmentation Network",
+    "research_question": "A Prototypical Learning Guided Context-Aware Segmentation Network",
+    "motivation": "A Prototypical Learning Guided Context-Aware Segmentation Network",
+    "conclusion": "A Prototypical Learning Guided Context-Aware Segmentation Network",
+    "research_gap": "A Prototypical Learning Guided Context-Aware Segmentation Network",
+    "key_insight": "Prototypical Learning Guided Context-Aware Segmentation Network",
+    "contributions": "Prototypical Learning Guided Context-Aware Segmentation Network",
+    "methodology": "Prototypical Learning Guided Context-Aware Segmentation Network",
+    "key_findings": "A Prototypical Learning Guided Context-Aware Segmentation Network"
+  }
+}

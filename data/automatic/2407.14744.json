@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2407.14744",
+  "title": "A Comprehensive Review of Few-shot Action Recognition",
+  "year": 2025,
+  "venue": "International Journal of Computer Vision",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "92e9724f1bac4ec6636f0395",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2407.14744v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2407.14744v2",
+  "source_sha256": "228f14d5c6a615f2578589201ce5775626c735a0811d0492ebbe2fda6bdf3abf",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A comprehensive review of recent approaches to few-shot action recognition.",
+    "research_problem": "Few-shot action recognition",
+    "research_question": "Few-shot action recognition",
+    "conclusion": "A comprehensive review of recent methods and a detailed analysis",
+    "key_insight": "Few-shot action recognition",
+    "contributions": "A comprehensive review of recent approaches",
+    "methodology": "Few-shot action recognition",
+    "key_findings": "A comprehensive review of recent approaches to few-shot action recognition"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2305.13080",
+  "title": "Mitigating Catastrophic Forgetting for Few-Shot Spoken Word Classification Through Meta-Learning",
+  "year": 2023,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "CLRD",
+    "few-shot-learning"
+  ],
+  "paper_id": "ed061c8d835a0b79772d09a1",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2305.13080v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2305.13080v1",
+  "source_sha256": "29cd23519eba462ccdd28b6c0da72c22473b89e075f0238f248b9adac47d2733",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Few-shot isolated-word classification",
+    "novelty": "A new extension to model-agnostic meta-learning",
+    "key_insight": "A novel meta-learning method for few-shot isolated-word classification",
+    "contributions": "A novel meta-learning method for few-shot isolated-word classification",
+    "methodology": "A model is incrementally introduced to new word classes",
+    "key_findings": "A model is incrementally introduced to new word classes"
+  }
+}

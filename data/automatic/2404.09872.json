@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2404.09872",
+  "title": "Conditional Prototype Rectification Prompt Learning",
+  "year": 2025,
+  "venue": "IEEE Transactions on Circuits and Systems for Video Technology",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "4278cbb5297b90e50c71a1b8",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2404.09872v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2404.09872v2",
+  "source_sha256": "f38ee1053da0e5af78581f706bb2205ec3383c29220bc087b5c364821b93a0fc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a Conditional Prototype Rectification Prompt Learning (CPR) method to alleviate the bias of base classes and augment limited data.",
+    "research_problem": "Conditional Prototype Rectification Prompt Learning",
+    "research_question": "We propose a Conditional Prototype Rectification Prompt Learning method to correct the bias of base classes and augment limited data in an effective way.",
+    "novelty": "Conditional Prototype Rectification Prompt Learning",
+    "conclusion": "Conditional Prototype Rectification Prompt Learning",
+    "research_gap": "Conditional Prototype Rectification Prompt Learning",
+    "key_insight": "Conditional Prototype Rectification Prompt Learning",
+    "contributions": "Conditional Prototype Rectification Prompt Learning",
+    "methodology": "Conditional Prototype Rectification Prompt Learning",
+    "key_findings": "Conditional Prototype Rectification Prompt Learning"
+  }
+}

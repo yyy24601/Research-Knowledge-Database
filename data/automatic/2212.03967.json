@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2212.03967",
+  "title": "Few-shot Medical Image Segmentation with Cycle-resemblance Attention",
+  "year": 2023,
+  "venue": "WACV",
+  "ccf": null,
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "3a720183b7f18cf3e1ded9d5",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2212.03967v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2212.03967v1",
+  "source_sha256": "3bed7c8eebafc13e427a63f9f880444d21f3734931483e6451f2e796d5d15db1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel self-supervised few-shot medical image segmentation network",
+    "motivation": "to perform few-shot segmentation with limited number of labeled medical images"
+  }
+}

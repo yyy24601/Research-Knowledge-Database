@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2401.08703",
+  "title": "Decoupled Prototype Learning for Reliable Test-Time Adaptation",
+  "year": 2025,
+  "venue": "IEEE Transactions on Multimedia",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "prototype",
+    "prototype-learning"
+  ],
+  "paper_id": "862d26a23c39b90217597616",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2401.08703v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2401.08703v2",
+  "source_sha256": "8c28e003f416c229f10f5005126a6eee5393b3393a79e97e5416bb7211f70b11",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel Decoupled Prototype Learning method that features prototype-centric loss computation.",
+    "research_problem": "Decoupled Prototype Learning (DPL)",
+    "research_question": "We propose a novel Decoupled Prototype Learning method that features prototype-centric loss computation",
+    "motivation": "A novel method for decoupling the optimization of class prototypes",
+    "novelty": "We propose a novel Decoupled Prototype Learning method that features prototype-centric loss computation.",
+    "conclusion": "We propose a novel Decoupled Prototype Learning method that features prototype-centric loss computation.",
+    "research_gap": "A novel Decoupled Prototype Learning method that features prototype-centric loss computation",
+    "key_findings": "We propose a novel Decoupled Prototype Learning method that features prototype-centric loss computation"
+  }
+}

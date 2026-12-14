@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2501.15040",
+  "title": "Complementary Subspace Low-Rank Adaptation of Vision-Language Models for Few-Shot Classification",
+  "year": 2026,
+  "venue": "ICASSP",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "few-shot-learning",
+    "foundation-model",
+    "parameter-efficient"
+  ],
+  "paper_id": "0b5f27dda80be1b17d38595e",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2501.15040v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2501.15040v1",
+  "source_sha256": "025721eb1d978dae7c3df3d3c3acb3b85acc58067715ad23f6132f5e8318ec36",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To optimize the low rank matrix in the complementary subspace"
+  }
+}

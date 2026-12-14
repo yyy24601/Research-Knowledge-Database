@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2501.02476",
+  "title": "Noise-Tolerant Hybrid Prototypical Learning with Noisy Web Data",
+  "year": 2024,
+  "venue": "ACM Transactions on Multimedia Computing, Communications, and Applications",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "d31a3fd93acdf216247360e7",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2501.02476v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2501.02476v1",
+  "source_sha256": "a572ecb6973cdab2e6e2eea290c6f0613b2a80f5f46eb30f58a3f2ebdfe97468",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a noise-tolerant hybrid prototype generation method for classifier generation.",
+    "motivation": "to learn an unbiased classifier"
+  }
+}

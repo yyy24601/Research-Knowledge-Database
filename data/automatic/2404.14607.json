@@ -1,0 +1,27 @@
+{
+  "arxiv_id": "2404.14607",
+  "title": "Q-Tuning: Queue-based Prompt Tuning for Lifelong Few-shot Language Learning",
+  "year": 2024,
+  "venue": "NAACL",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "CLRD",
+    "few-shot-learning",
+    "parameter-efficient"
+  ],
+  "paper_id": "22e92bf9e7312276d46602a8",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2404.14607v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2404.14607v1",
+  "source_sha256": "2a1abd86210f83de489c684b4dfc78ddeaf1c8708028b98b9e85d3ea4c1ac6d6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel approach for continual prompt tuning that enables lifelong learning of a pre-trained language model."
+  }
+}
