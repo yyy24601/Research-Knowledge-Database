@@ -1,10 +1,17 @@
 {
   "requested": "2026-12-14",
-  "campaign": "public-continuous-SPA-first-RKD",
-  "schedule": "every four hours, serialized 235-minute sessions",
+  "campaign": "resilient-multisource-RKD",
+  "schedule": "every four hours, plus independent half-hour watchdog",
   "batch_limit": 80,
   "batch_minutes": 40,
-  "monthly_budget": "uncapped only when live visibility is public; private fallback 1440 minutes",
-  "priority": "SPA intersections first; A*/A/B before lower-ranked within relevance tiers",
-  "purpose": "Automatically resume abstract-level literature extraction, save each batch, measure queue and throughput; respect source and hosting limits"
+  "providers": [
+    "arXiv",
+    "Semantic Scholar",
+    "Crossref",
+    "OpenAlex"
+  ],
+  "recovery": "persist cooldowns, retry within session, defer missing papers, preserve checkpoints, recover idle runs",
+  "priority": "SPA intersections first; A*/A/B within relevance tiers",
+  "monthly_budget": "uncapped only with live public visibility; private fallback 1440 minutes",
+  "purpose": "Quality-first sustained abstract-level extraction; no paid model API"
 }
