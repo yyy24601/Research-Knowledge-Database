@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2510.10116",
+  "doi": null,
+  "title": "Preference-driven Knowledge Distillation for Few-shot Node Classification",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "10f82b413f71577534ccab0c",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2510.10116v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.10116v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.10116",
+  "source_sha256": "f1ae2b81e871eecbf002ce35ae412731d36d12ee3e82395c21aac4c4a95e8c22",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a preference-driven knowledge distillation framework to synergize the complementary strengths of large language models and various GNNs for few-shot learning on text-attributed graphs.",
+    "research_problem": "A preference-driven knowledge distillation framework for few-shot node classification",
+    "research_question": "We propose a preference-driven knowledge distillation framework to synergize the complementary strengths of large language models and various GNNs for few-shot learning on text-attributed graphs",
+    "motivation": "to synergize the complementary strengths of large language models and various GNNs for few-shot learning on text-attributed graphs",
+    "novelty": "We propose a preference-driven knowledge distillation framework to synergize the complementary strengths of large language models and various GNNs for few-shot learning on text-attributed graphs.",
+    "conclusion": "We propose a preference-driven knowledge distillation framework to synergize the complementary strengths of large language models and various GNNs for few-shot learning on text-attributed graphs.",
+    "research_gap": "We propose a preference-driven knowledge distillation framework to synergize the complementary strengths of large language models and various GNNs for few-shot learning on text-attributed graphs.",
+    "key_insight": "A preference-driven knowledge distillation framework",
+    "contributions": "We propose a preference-driven knowledge distillation framework to synergize the complementary strengths of large language models and various GNNs for few-shot learning on text-attributed graphs",
+    "methodology": "GNN-preference-driven node selector",
+    "key_findings": "We propose a preference-driven knowledge distillation framework to synergize the complementary strengths of large language models and various GNNs for few-shot learning on text-attributed graphs."
+  }
+}

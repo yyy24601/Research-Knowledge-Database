@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2510.23013",
+  "doi": null,
+  "title": "MoEMeta: Mixture-of-Experts Meta Learning for Few-Shot Relational Learning",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "meta-learning"
+  ],
+  "paper_id": "1c87887ffb34ef0e9c1e1db9",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2510.23013v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.23013v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.23013",
+  "source_sha256": "d483fa8ca22755cea91e08d5e67be7c6cb1767f4ea2f7e6af41226072f9af871",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve few-shot relational learning",
+    "conclusion": "MoEMeta significantly advances few-shot relational learning",
+    "key_findings": "MoEMeta significantly advances few-shot relational learning"
+  }
+}

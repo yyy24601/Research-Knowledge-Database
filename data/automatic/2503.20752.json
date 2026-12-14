@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2503.20752",
+  "doi": null,
+  "title": "Reason-RFT: Reinforcement Fine-Tuning for Visual Reasoning of Vision Language Models",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "0ee25dd9ec9b37ab19a6e1ee",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2503.20752v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.20752v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.20752",
+  "source_sha256": "8b6240f9061f0f7e9b7f28c53cc3153ea84d2e484685eca9db4c57e93389c826",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Reason-RFT is a two-stage reinforcement fine-tuning framework for visual reasoning.",
+    "motivation": "to overcome overfitting and cognitive rigidity",
+    "research_gap": "limiting the model's generalization ability under domain shifts"
+  }
+}

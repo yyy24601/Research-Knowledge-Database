@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2412.14719",
+  "doi": "10.1609/aaai.v39i5.32509",
+  "title": "Prototypical Calibrating Ambiguous Samples for Micro-Action Recognition",
+  "year": 2025,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "1e4743f08b07d7779c7b11ba",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2412.14719v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2412.14719v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2412.14719",
+  "source_sha256": "de50a472fb8e15700eab26f770475111b55e2f04bad25a79a0d0ce721f3b475b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Prototypical Calibrating Ambiguous Network",
+    "motivation": "to improve the accuracy of micro-action recognition",
+    "novelty": "A novel Prototypical Calibrating Ambiguous Network",
+    "research_gap": "A novel Prototypical Calibrating Ambiguous Network",
+    "key_insight": "Prototypical Calibrating Ambiguous Network",
+    "contributions": "Prototypical Calibrating Ambiguous Network",
+    "methodology": "Prototypical Calibrating Ambiguous Network",
+    "key_findings": "A novel Prototypical Calibrating Ambiguous Network"
+  }
+}

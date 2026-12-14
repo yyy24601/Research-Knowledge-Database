@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2510.21588",
+  "doi": null,
+  "title": "Contribution of task-irrelevant stimuli to drift of neural representations",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "RRL",
+    "online-learning",
+    "representation"
+  ],
+  "paper_id": "2b7ce1a759d81cdb416b0016",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2510.21588v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.21588v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.21588",
+  "source_sha256": "ba1249a7080208070ab5e53b1ef8e16fac8b58e502d347837929de18d56a2a61",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We characterize drift as a function of data distribution and show that learning noise induced by task-irrelevant stimuli can cause long-term drift in the representation of task-relevant stimuli.",
+    "motivation": "to understand lifelong learning",
+    "research_gap": "A systematic study of drift across architectures and learning rules",
+    "key_insight": "A systematic study of drift across architectures and learning rules",
+    "contributions": "We characterize drift as a function of data distribution and the connection to task"
+  }
+}

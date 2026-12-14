@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2505.14511",
+  "doi": null,
+  "title": "ReservoirTTA: Prolonged Test-time Adaptation for Evolving and Recurring Domains",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "2e9a279315a65baf44456f95",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2505.14511v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.14511v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.14511",
+  "source_sha256": "38f3d9908976a5c8011243aa35c8f032a367d004220cac6e01d1a0a82c8d08fc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve adaptation accuracy",
+    "contributions": "ReservoirTTA improves adaptation accuracy and maintains stable performance across prolonged, recurring shifts"
+  }
+}

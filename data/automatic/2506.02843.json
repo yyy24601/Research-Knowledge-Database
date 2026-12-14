@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2506.02843",
+  "doi": null,
+  "title": "Random Registers for Cross-Domain Few-Shot Learning",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "1d232fa0a9ef3853de4631dc",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2506.02843v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.02843v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.02843",
+  "source_sha256": "0a8524a20ccdaa158870132ef4d9c4dc4a656ca4b95ff0fcd1e6273eabae283c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Cross-domain few-shot learning",
+    "motivation": "to improve target-domain transferability",
+    "key_findings": "Random registers can improve attention mapping"
+  }
+}

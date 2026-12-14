@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2505.16441",
+  "doi": null,
+  "title": "Ranked Entropy Minimization for Continual Test-Time Adaptation",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "21c9c22a0ad979f5f539f0f7",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2505.16441v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.16441v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.16441",
+  "source_sha256": "e466ff30ec38494519b2e6451843aeadd13faf453c5ea48d0ebfed43c5498732",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to mitigate the stability problem of the entropy minimization method"
+  }
+}

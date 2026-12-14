@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2506.13095",
+  "doi": null,
+  "title": "Learning Event Completeness for Weakly Supervised Video Anomaly Detection",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "1ad23f83dd66f8c43b28d654",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2506.13095v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.13095v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.13095",
+  "source_sha256": "b9ab30920c3e0c30a6c7676b7c7a845397cbc32c75cca4f8f694df86d13d45b2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Learning Event Completeness for Weakly Supervised Video Anomaly Detection",
+    "motivation": "A novel learning framework for Weakly Supervised Video Anomaly Detection",
+    "conclusion": "Learning Event Completeness for Weakly Supervised Video Anomaly Detection",
+    "contributions": "Learning Event Completeness for Weakly Supervised Video Anomaly Detection",
+    "key_findings": "Learning Event Completeness for Weakly Supervised Video Anomaly Detection"
+  }
+}

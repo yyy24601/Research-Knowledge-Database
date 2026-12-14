@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2407.15390",
+  "doi": null,
+  "title": "ALLaM: Large Language Models for Arabic and English",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "2c5078998a345ce6b11bab61",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2407.15390v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.15390v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.15390",
+  "source_sha256": "5f6f802e9dfdab38696e0230b7f29dc049df25888e183e3aeea1deca13103366",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "ALaM: Arabic Large Language Model",
+    "motivation": "to support the ecosystem of Arabic Language Technologies",
+    "key_insight": "ALaM: Arabic Large Language Model"
+  }
+}

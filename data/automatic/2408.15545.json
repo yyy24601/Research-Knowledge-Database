@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2408.15545",
+  "doi": null,
+  "title": "SciLitLLM: How to Adapt LLMs for Scientific Literature Understanding",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "30d414ba78ecebb9c03d100b",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2408.15545v5",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2408.15545v5",
+  "source_provider": "arxiv",
+  "source_identifier": "2408.15545",
+  "source_sha256": "b5e6f84c595169ad4d42b299f404edfec4f43949b940919c29313e248fe512e9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a hybrid strategy that integrates continual pre-training and supervised fine-tuning to adapt LLMs to scientific literature understanding.",
+    "research_question": "A hybrid strategy that integrates continual pre-training and supervised fine-tuning",
+    "motivation": "to develop a large language model specialized in scientific literature understanding",
+    "novelty": "A hybrid strategy that integrates continual pre-training and supervised fine-tuning",
+    "research_gap": "A hybrid strategy that integrates continual pre-training and supervised fine-tuning",
+    "key_insight": "A hybrid strategy that integrates continual pre-training and supervised fine-tuning",
+    "contributions": "A hybrid strategy that integrates continual pre-training and supervised fine-tuning",
+    "methodology": "A hybrid strategy that integrates continual pre-training and supervised fine-tuning",
+    "key_findings": "A hybrid strategy that integrates continual pre-training and supervised fine-tuning"
+  }
+}

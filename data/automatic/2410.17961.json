@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2410.17961",
+  "doi": null,
+  "title": "Closed-form merging of parameter-efficient modules for Federated Continual Learning",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "continual-learning",
+    "model-merging",
+    "modular",
+    "parameter-efficient"
+  ],
+  "paper_id": "40b15bbb1674eabb9576cce3",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2410.17961v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2410.17961v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2410.17961",
+  "source_sha256": "4a12b6db14938ee3d56564cbb01161146038e309df70da25bbe3fb2280f73bd3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a alternating optimization strategy that trains one LoRA matrix at a time to achieve a unique solution for federated class-incremental learning.",
+    "research_question": "We apply our proposed methodology to Federated Class-Incremental Learning (FCIL)",
+    "conclusion": "We apply our proposed methodology to Federated Class-Incremental Learning (FCIL)",
+    "research_gap": "preserving perfor-mance and scalability"
+  }
+}

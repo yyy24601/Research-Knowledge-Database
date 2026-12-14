@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2507.07100",
+  "doi": null,
+  "title": "Addressing Imbalanced Domain-Incremental Learning through Dual-Balance Collaborative Experts",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "domain-il",
+    "modular"
+  ],
+  "paper_id": "2b39db7b61c8dc07e9e566b6",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2507.07100v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.07100v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.07100",
+  "source_sha256": "3927f632ed669572fb85492e18a47be37c4ca62f2e10ed5beb94a8c39ec0b2f9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a dual-balance collaborative expert group that addresses intra-domain class imbalance and cross-domain class distribution shifts.",
+    "research_question": "Dual-Balance Collaborative Experts",
+    "motivation": "to overcome two critical challenges in the context of imbalanced data",
+    "novelty": "Dual-Balance Collaborative Experts",
+    "conclusion": "Dual-Balance Collaborative Experts",
+    "key_insight": "Dual-Balance Collaborative Experts",
+    "contributions": "Dual-Balance Collaborative Experts",
+    "methodology": "Dual-Balance Collaborative Experts",
+    "key_findings": "Dual-Balance Collaborative Experts"
+  }
+}

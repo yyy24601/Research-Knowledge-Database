@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2502.11609",
+  "doi": null,
+  "title": "Exploiting Task Relationships in Continual Learning via Transferability-Aware Task Embeddings",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "transfer"
+  ],
+  "paper_id": "11fa2c1b39f6624316e00ce9",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2502.11609v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.11609v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.11609",
+  "source_sha256": "c8980ed6f1b17cb2427c68ef67eb6f8f5c8b5cc8a450f5a863bc9ef92cd66074",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A transferability-aware task embedding for continuous learning",
+    "motivation": "to learn task-conditioned model weights for CL tasks"
+  }
+}

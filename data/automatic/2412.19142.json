@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2412.19142",
+  "doi": null,
+  "title": "CLIP-GS: Unifying Vision-Language Representation with 3D Gaussian Splatting",
+  "year": 2025,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "220cd4ef1895043e31c01194",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2412.19142v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2412.19142v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2412.19142",
+  "source_sha256": "e0f9580f3528cabf0c5d3f0011d665b21884d4bf458635aab197fcb1c3e534f2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve 3D multimodal representation learning"
+  }
+}

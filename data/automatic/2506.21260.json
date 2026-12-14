@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2506.21260",
+  "doi": null,
+  "title": "DuET: Dual Incremental Object Detection via Exemplar-Free Task Arithmetic",
+  "year": 2025,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "RRL",
+    "domain-adaptation",
+    "model-merging",
+    "replay"
+  ],
+  "paper_id": "31a5e591db89e1ad998f49fc",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2506.21260v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.21260v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.21260",
+  "source_sha256": "6204a11b2c9c98c4d146788a1277dc5253814f0d8099941523a98bacfe8cd27f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Dual Incremental Object Detection",
+    "research_question": "Dual Incremental Object Detection",
+    "motivation": "to overcome existing methods",
+    "novelty": "DuET is detector-agnostic",
+    "key_insight": "Dual Incremental Object Detection",
+    "contributions": "Dual Incremental Object Detection"
+  }
+}

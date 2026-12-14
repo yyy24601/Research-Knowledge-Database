@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2409.08566",
+  "doi": null,
+  "title": "Hybrid-TTA: Continual Test-time Adaptation via Dynamic Domain Shift Detection",
+  "year": 2025,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "287ac01da2e2c44dc468fd13",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2409.08566v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.08566v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.08566",
+  "source_sha256": "a4f2e00ca058959cc6272d5955ef8ac5b35a2735024bae268d94904b2fcbb6ba",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Continual Test Time Adaptation",
+    "motivation": "to overcome domain shifts"
+  }
+}

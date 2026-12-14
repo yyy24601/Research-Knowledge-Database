@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2503.01580",
+  "doi": null,
+  "title": "A Selective Learning Method for Temporal Graph Continual Learning",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "1c7df56449cf275785034129",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2503.01580v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.01580v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.01580",
+  "source_sha256": "b884566db2575f9118c28ae02f22c9a2230ecb7f144481b6a7fae915310c9ee7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Temporal graph continual learning",
+    "research_question": "We define this novel problem as temporal graph continual learning (TGCL)",
+    "motivation": "To tackle temporal graph continual learning",
+    "key_insight": "Learning Towards the Future",
+    "contributions": "Learning Towards the Future",
+    "methodology": "Learning Towards the Future",
+    "key_findings": "Learning Towards the Future"
+  }
+}

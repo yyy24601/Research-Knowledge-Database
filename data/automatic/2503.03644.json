@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2503.03644",
+  "doi": null,
+  "title": "DongbaMIE: A Multimodal Information Extraction Dataset for Evaluating Semantic Understanding of Dongba Pictograms",
+  "year": 2025,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "34175b9e6ed72619c221c93a",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2503.03644v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.03644v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.03644",
+  "source_sha256": "03ae71dc1c1e932a78f0b5c3da2a39a394285311090fd9e080038583081c2e8b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We constructed textbfDongbaMIE - the first dataset focusing on multimodal information extraction of Dongba pictographs.",
+    "motivation": "to improve the performance"
+  }
+}

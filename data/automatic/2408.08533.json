@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2408.08533",
+  "doi": null,
+  "title": "Adv-SSL: Adversarial Self-Supervised Representation Learning with Theoretical Guarantees",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "3a50e2e3f8b97076b69fa45e",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2408.08533v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2408.08533v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2408.08533",
+  "source_sha256": "53f93f3d58be762b51db532aacb9d209e9b43bddb9f3c0849a75ba979eb50ccf",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel Adversarial underlinebf Self-underlinebf Supervised Representation underlinebf Learning (",
+    "research_problem": "We introduce a novel underlinebf Adversarial underlinebf Sself-underlinebf Supervised Representation underline",
+    "research_question": "We introduce a novel underlinebf Adversarial underlinebf Sself-underlinebf Supervised Representation underline",
+    "motivation": "We introduce a novel underlinebf Adversarial underlinebf Sself-underlinebf Supervised Representation underline",
+    "novelty": "We introduce a novel underlinebf Adversarial underlinebf Sself-underlinebf Supervised Representation underline",
+    "conclusion": "We introduce a novel underlinebf Adversarial underlinebf Sself-underlinebf Supervised Representation underline",
+    "research_gap": "We introduce a novel underlinebf Adversarial underlinebf Sself-underlinebf Supervised Representation underline",
+    "key_findings": "We introduce a novel underlinebf Adversarial underlinebf Sself-underlinebf Supervised Representation underline"
+  }
+}

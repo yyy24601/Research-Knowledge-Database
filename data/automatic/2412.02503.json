@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2412.02503",
+  "doi": null,
+  "title": "VA-MoE: Variables-Adaptive Mixture of Experts for Incremental Weather Forecasting",
+  "year": 2025,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "modular"
+  ],
+  "paper_id": "38131b697e6a87b09c3d5894",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2412.02503v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2412.02503v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2412.02503",
+  "source_sha256": "a2d16a5ce8c36ef224b03655bd5fc9c0e51f4910e52a44ba8bfa6077aaff4a25",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Variables Adaptive Mixture of Experts",
+    "motivation": "A novel framework for incremental weather forecasting",
+    "conclusion": "VAMoE significantly reduces computational overhead while maintaining high forecast accuracy",
+    "key_insight": "Variables Adaptive Mixture of Experts",
+    "contributions": "Variables Adaptive Mixture of Experts",
+    "methodology": "Variables Adaptive Mixture of Experts",
+    "key_findings": "VAMoE significantly reduces computational overhead while maintaining high forecast accuracy"
+  }
+}

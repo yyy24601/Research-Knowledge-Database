@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2510.02296",
+  "doi": null,
+  "title": "Continual Personalization for Diffusion Models",
+  "year": 2025,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "2cf73bf95b8e711a63f2b994",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2510.02296v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.02296v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.02296",
+  "source_sha256": "52465bbdc580ae59040067a9d5a0476b999346fada630edca5f94a16c099b8d2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel learning strategy of Concept Neuron Selection (CNS) is proposed to perform continuous personalization in a continuous learning scheme.",
+    "research_problem": "A novel learning strategy of Concept Neuron Selection",
+    "research_question": "A novel learning strategy of Concept Neuron Selection",
+    "motivation": "A simple yet effective approach to personalization in a continual learning scheme",
+    "novelty": "A novel learning strategy of Concept Neuron Selection",
+    "key_insight": "A novel learning strategy of Concept Neuron Selection",
+    "contributions": "A novel learning strategy of Concept Neuron Selection",
+    "key_findings": "A novel learning strategy of Concept Neuron Selection"
+  }
+}

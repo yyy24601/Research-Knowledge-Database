@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2507.18791",
+  "doi": null,
+  "title": "CodeMixBench: Evaluating Code-Mixing Capabilities of LLMs Across 18 Languages",
+  "year": 2025,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "11c4e6b54e54c6d1dd9fd6f8",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2507.18791v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.18791v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.18791",
+  "source_sha256": "f516d03facd34f205a487081ca2fedbb07c081094aefcece01bb7297ae16b7d8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve code-mixing"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "arxiv_id": "2511.22664",
+  "doi": null,
+  "title": "VaMP: Variational Multi-Modal Prompt Learning for Vision-Language Models",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "bayesian-learning",
+    "domain-generalization",
+    "prototype-learning"
+  ],
+  "paper_id": "201395d2418e9af9ef722450",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2511.22664v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.22664v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.22664",
+  "source_sha256": "986833e4a40aac268541964cb6f566cd960c925ae29594a3e6d76bc66adac59d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Variational Multi-Modal Prompt Learning",
+    "research_question": "Variational Multi-Modal Prompt Learning",
+    "motivation": "to improve multi-modal prompt learning",
+    "novelty": "Variational Multi-Modal Prompt Learning",
+    "conclusion": "Variational Multi-Modal Prompt Learning",
+    "research_gap": "Variational Multi-Modal Prompt Learning",
+    "key_insight": "Variational Multi-Modal Prompt Learning",
+    "contributions": "Variational Multi-Modal Prompt Learning",
+    "methodology": "Variational Multi-Modal Prompt Learning",
+    "key_findings": "Variational Multi-Modal Prompt Learning"
+  }
+}

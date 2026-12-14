@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2501.14315",
+  "doi": null,
+  "title": "Mitigating Forgetting in LLM Fine-Tuning via Low-Perplexity Token Learning",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "1bcd273ac511cc7cf9b8f09c",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2501.14315v7",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.14315v7",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.14315",
+  "source_sha256": "66e4ead173158e39fe468735b9759ed3a6f2879b17d29882b3807a5671c36188",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A systematic analysis of the perplexity reduction of LLM-generated data.",
+    "research_problem": "A systematic analysis of the impact of fine-tuning with LLM-generated data on non-target task performance",
+    "research_question": "A systematic analysis of the impact of fine-tuning with LLM-generated data on non-target task performance",
+    "motivation": "To improve non-target task robustness",
+    "key_insight": "A systematic analysis of the impact of fine-tuning with LLM-generated data on non-target task performance",
+    "contributions": "A systematic analysis of the impact of fine-tuning with LLM-generated data on non-target task performance",
+    "methodology": "A systematic analysis of the impact of fine-tuning with LLM-generated data"
+  }
+}

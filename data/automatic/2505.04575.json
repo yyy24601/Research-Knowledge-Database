@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2505.04575",
+  "doi": null,
+  "title": "Componential Prompt-Knowledge Alignment for Domain Incremental Learning",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "domain-il",
+    "parameter-efficient"
+  ],
+  "paper_id": "318147c197f85eeb1438a1a5",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2505.04575v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.04575v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.04575",
+  "source_sha256": "a9b1153648e21528fa5c240b679a4118594c2cb9df42f556fef0d4d2c208d7e9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Componential Prompt-Knowledge Alignment",
+    "research_question": "Componential Prompt-Knowledge Alignment",
+    "motivation": "to improve both learning and inference capacity of the model",
+    "novelty": "Componential Prompt-Knowledge Alignment",
+    "conclusion": "Componential Prompt-Knowledge Alignment",
+    "research_gap": "Componential Prompt-Knowledge Alignment",
+    "key_insight": "Componential Prompt-Knowledge Alignment",
+    "contributions": "Componential Prompt-Knowledge Alignment",
+    "methodology": "Componential Prompt-Knowledge Alignment",
+    "key_findings": "Componential Prompt-Knowledge Alignment"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2501.16665",
+  "doi": null,
+  "title": "CSPCL: Category Semantic Prior Contrastive Learning for Deformable DETR-Based Prohibited Item Detectors",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "prototype-learning",
+    "self-supervised-learning"
+  ],
+  "paper_id": "2ad3998ed44552655cf0f63c",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2501.16665v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.16665v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.16665",
+  "source_sha256": "89d553e5049194ac82e6e40249a6b08a459b12d9d584d604de6f4105a4991de3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a category semantic prior contrastive learning mechanism that improves the performance of general detectors designed for natural images.",
+    "research_problem": "Category Semantic Prior Contrastive Learning",
+    "research_question": "Category Semantic Prior Contrastive Learning",
+    "motivation": "to improve the performance of various state-of-the-art models",
+    "research_gap": "Category Semantic Prior Contrastive Learning",
+    "key_insight": "Category Semantic Prior Contrastive Learning",
+    "methodology": "Category Semantic Prior Contrastive Learning",
+    "key_findings": "A specific contrastive loss"
+  }
+}

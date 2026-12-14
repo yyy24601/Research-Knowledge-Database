@@ -1,0 +1,41 @@
+{
+  "arxiv_id": "2403.18886",
+  "doi": null,
+  "title": "Self-Expansion of Pre-trained Models with Mixture of Adapters for Continual Learning",
+  "year": 2025,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "foundation-model",
+    "modular",
+    "parameter-efficient"
+  ],
+  "paper_id": "4074723a40f78bbbe621856f",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2403.18886v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.18886v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.18886",
+  "source_sha256": "b8b4a7f92222fd2c60ee255e49d78001a76547c9ced66cddb2af80ee90ad2dba",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Self-Expansion of pre-trained models with Modularized Adaptation",
+    "research_question": "Self-Expansion of pre-trained models with Modularized Adaptation",
+    "motivation": "Self-Expansion of pre-trained models with Modularized Adaptation",
+    "novelty": "Self-Expansion of pre-trained models with Modularized Adaptation",
+    "conclusion": "Self-Expansion of pre-trained models with Modularized Adaptation",
+    "research_gap": "Self-Expansion of pre-trained models with Modularized Adaptation",
+    "key_insight": "Self-Expansion of pre-trained models with Modularized Adaptation",
+    "contributions": "Self-Expansion of pre-trained models with Modularized Adaptation",
+    "methodology": "Self-Expansion of pre-trained models with Modularized Adaptation",
+    "key_findings": "Self-Expansion of pre-trained models with Modularized Adaptation"
+  }
+}

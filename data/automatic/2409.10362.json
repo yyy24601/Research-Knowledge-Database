@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2409.10362",
+  "doi": null,
+  "title": "Frequency-Guided Masking for Enhanced Vision Self-Supervised Learning",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "25e949e6b02773fa4491e384",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2409.10362v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.10362v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.10362",
+  "source_sha256": "47b1f60b58d7952f0a60516b817cd96c92e53b84b648247fa9cead0d9ecdc07f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel frequency-based Self-Supervised Learning approach that significantly enhances its efficacy for pre-training.",
+    "research_problem": "FOurier transform compression with seLf-Knowledge distillation",
+    "research_question": "We propose FOurier transform compression with seLf-Knowledge distillation (FOLK)",
+    "motivation": "to improve its efficacy for pre-training",
+    "novelty": "We propose FOurier transform compression with seLf-Knowledge distillation (FOLK)",
+    "conclusion": "We propose FOurier transform compression with seLf-Knowledge distillation (FOLK) to improve its efficacy for pre-training.",
+    "research_gap": "We propose FOurier transform compression with seLf-Knowledge distillation (FOLK)",
+    "key_insight": "FOurier transform compression with seLf-Knowledge distillation",
+    "contributions": "A novel frequency-based Self-Supervised Learning approach that significantly enhances its efficacy for pre-training",
+    "methodology": "FOurier transform compression with seLf-Knowledge distillation",
+    "key_findings": "We propose FOurier transform compression with seLf-Knowledge distillation (FOLK)"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2508.08867",
+  "doi": null,
+  "title": "GaussianUpdate: Continual 3D Gaussian Splatting Update for Changing Environments",
+  "year": 2025,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "1a7345aa12a9344939d9f950",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2508.08867v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.08867v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.08867",
+  "source_sha256": "434ec0c074af4f3e28b70ada0f788809e94ad082d2e39fc32f0a2adb6987b465",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "GaussianUpdate is a novel approach that combines 3D Gaussian representation with continuous learning to address the challenges of adapting neural models to scene changes."
+  }
+}

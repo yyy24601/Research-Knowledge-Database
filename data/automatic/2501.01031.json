@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2501.01031",
+  "doi": null,
+  "title": "ValuesRAG: Enhancing Cultural Alignment Through Retrieval-Augmented Contextual Learning",
+  "year": 2025,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "20999c2ddc4cb84fbeb1fcfc",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2501.01031v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.01031v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.01031",
+  "source_sha256": "cd93890bc995756f52f6e92f605c7f7fd255f214ba33d85b783b0ffca490829c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "ValuesRAG achieves the best overall performance over previous methods",
+    "conclusion": "ValuesRAG achieves the best overall performance over previous methods",
+    "research_gap": "Validation of cultural and demographic knowledge in large language models"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2504.20468",
+  "doi": null,
+  "title": "Antidote: A Unified Framework for Mitigating LVLM Hallucinations in Counterfactual Presupposition and Object Perception",
+  "year": 2025,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "2afc8d221c2e6f2509ce72d7",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2504.20468v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.20468v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.20468",
+  "source_sha256": "6f29680c0316539f951b75d1327a6cf9b171457f152f946e044afb0ccf32a90b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To improve the performance of large Vision-Language Models"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2503.17677",
+  "doi": null,
+  "title": "Reducing Class-wise Confusion for Incremental Learning with Disentangled Manifolds",
+  "year": 2025,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "246dd94f4ce4dee96d7fc593",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2503.17677v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.17677v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.17677",
+  "source_sha256": "00288a5313c8ba20504ef9ffcc018e1aa0e89abff14bc1a3d18a130238ed2b87",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We develop a Confusion-REduced AuTo-Encoder classifier for class incremental learning.",
+    "research_problem": "We develop a Confusion-REduced AuTo-Encoder classifier for class incremental learning",
+    "research_question": "We develop a Confusion-REduced AuTo-Encoder classifier for class incremental learning",
+    "motivation": "We develop a Confusion-REduced AuTo-Encoder classifier for class incremental learning (CIL)",
+    "novelty": "We develop a Confusion-REduced AuTo-Encoder classifier for class incremental learning (CIL)",
+    "conclusion": "We develop a Confusion-REduced AuTo-Encoder classifier for class incremental learning",
+    "research_gap": "We develop a Confusion-REduced AuTo-Encoder classifier for class incremental learning",
+    "key_insight": "We develop a Confusion-REduced AuTo-Encoder classifier for class incremental learning",
+    "contributions": "Confusion-REduced AuTo-Encoder Classifier",
+    "methodology": "Confusion-REduced AuTo-Encoder classifier",
+    "key_findings": "We develop a Confusion-REduced AuTo-Encoder classifier for class incremental learning"
+  }
+}

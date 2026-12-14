@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2505.19800",
+  "doi": null,
+  "title": "MOLE: Metadata Extraction and Validation in Scientific Papers Using LLMs",
+  "year": 2025,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "3cd6d4df625be631a319c99d",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2505.19800v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.19800v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.19800",
+  "source_sha256": "243e55a0dce979c05550029f240e7c4d467d15c3ee6ba2f6f558ce26434df609",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to automate metadata extraction"
+  }
+}

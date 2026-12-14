@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2507.02503",
+  "doi": null,
+  "title": "Continual Gradient Low-Rank Projection Fine-Tuning for LLMs",
+  "year": 2025,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "1191492d2a62a2c7b28bfaba",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2507.02503v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.02503v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.02503",
+  "source_sha256": "7edec4f2196234954feb8bc9e881d3d890341466f2e64404f8a47e239606fde0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "GORP for Continuous Learning is a novel training strategy that overcomes the trade-off between efficiency and expressiveness."
+  }
+}

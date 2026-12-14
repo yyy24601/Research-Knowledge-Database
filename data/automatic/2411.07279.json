@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2411.07279",
+  "doi": null,
+  "title": "The Surprising Effectiveness of Test-Time Training for Few-Shot Learning",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "11f9080609030d227e2e7d74",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2411.07279v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2411.07279v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2411.07279",
+  "source_sha256": "3c10433703688f6c4d2c8d2dc039fc501ef300f89b3ef2ccb0eaed18b9e594f3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a method for enhancing language model adaptationability by utilizing test-time training.",
+    "research_problem": "A mechanism for improving language model adaptationability",
+    "research_question": "We investigate the effectiveness of test-time training (TTT) as a mechanism for improving language model adaptationability",
+    "motivation": "To improve language model adaptability",
+    "novelty": "A study of the effectiveness of test-time training for language models",
+    "conclusion": "We investigate the effectiveness of test-time training (TTT) as a mechanism for improving language model adaptationability.",
+    "research_gap": "A mechanism for improving language model adaptationability",
+    "key_insight": "A mechanism for improving language model adaptationability",
+    "contributions": "A mechanism for improving language model adaptationability",
+    "key_findings": "A study of the effectiveness of test-time training for language models"
+  }
+}

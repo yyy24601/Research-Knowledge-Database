@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2503.13443",
+  "doi": null,
+  "title": "DPC: Dual-Prompt Collaboration for Tuning Vision-Language Models",
+  "year": 2025,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "foundation-model",
+    "parameter-efficient"
+  ],
+  "paper_id": "18a454f0c65a7ed4b90a6083",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2503.13443v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.13443v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.13443",
+  "source_sha256": "fcc233286099ea25b0bb4f788b996a17452f6b1aa2ce7c537113d2c867cc9e6e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "We propose the plug-and-play Dual-Prompt Collaboration framework",
+    "conclusion": "Weighting-Decoupling of DPC"
+  }
+}

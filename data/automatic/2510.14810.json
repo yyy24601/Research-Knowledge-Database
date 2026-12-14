@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2510.14810",
+  "doi": null,
+  "title": "Rethinking Hebbian Principle: Low-Dimensional Structural Projection for Unsupervised Learning",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "18f6a725fcd123c28c3b08c0",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2510.14810v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.14810v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.14810",
+  "source_sha256": "b6b3a31c9bebcd1e93f28f9c600dc07dac181f9d285bf4fd6360a5acbc65e637",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "The Structural Projection Hebbian Representation (SPHeRe)",
+    "motivation": "to improve the performance of Hebbian learning",
+    "novelty": "SPHeRe achieves SOTA performance among unsupervised synaptic plasticity approaches",
+    "key_insight": "Structural Projection Hebbian Representation"
+  }
+}
