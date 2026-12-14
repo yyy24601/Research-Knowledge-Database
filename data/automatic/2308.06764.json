@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2308.06764",
+  "title": "Few-shot Class-incremental Learning for Classification and Object Detection: A Survey",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning",
+    "survey"
+  ],
+  "paper_id": "100302ee770222ffbd2654df",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2308.06764v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2308.06764v3",
+  "source_sha256": "64956274f062e924c7c3a8e329b62a8a303750b0152a50bdba94d09b7316283b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A systematic review of Few-shot Class-Incremental Learning.",
+    "research_problem": "Few-shot Class-Incremental Learning",
+    "motivation": "A systematic review of Few-shot Class-Incremental Learning",
+    "novelty": "A systematic review of Few-shot Class-Incremental Learning",
+    "conclusion": "A systematic review of Few-shot Class-Incremental Learning",
+    "key_insight": "Few-shot Class-Incremental Learning",
+    "contributions": "A systematic review of Few-shot Class-Incremental Learning",
+    "methodology": "Few-shot Class-Incremental Learning"
+  }
+}

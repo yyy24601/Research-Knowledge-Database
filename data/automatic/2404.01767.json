@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2404.01767",
+  "title": "Class-Incremental Few-Shot Event Detection",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning"
+  ],
+  "paper_id": "c9fd95ce18acb8c96c739a82",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2404.01767v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2404.01767v1",
+  "source_sha256": "5d8e006029827f6d40a49f856e3c6396b3a8664d98b6a87c4eb2e39496661c9f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to solve old knowledge forgetting and new class overfitting",
+    "conclusion": "Prompt-KD is a novel knowledge distillation and prompt learning based method"
+  }
+}

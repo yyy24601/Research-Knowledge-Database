@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2405.05984",
+  "title": "Few-Shot Class Incremental Learning via Robust Transformer Approach",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning"
+  ],
+  "paper_id": "ed6e443dbc8265ce9431a56b",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2405.05984v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2405.05984v1",
+  "source_sha256": "870e8b01ce75161564b4b2f18933b4b23134b8a22789c50737a398919e1eb817",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Robust Transformer Approach is a novel approach to class-incremental learning."
+  }
+}

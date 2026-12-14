@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2507.23237",
+  "title": "Ambiguity-Guided Learnable Distribution Calibration for Semi-Supervised Few-Shot Class-Incremental Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning",
+    "uncertainty"
+  ],
+  "paper_id": "aef4d702651c97ab07a4e709",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2507.23237v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2507.23237v1",
+  "source_sha256": "7f2455c5cc43e525eac2188faddda13c3ac5dea2e286be2ff030853f5766e688",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose an Ambiguity-guided Learnable Distribution Calibration strategy to improve the performance of Semi-supervised Few-Shot Class-Incremental Learning.",
+    "research_problem": "Ambiguity-guided Learnable Distribution Calibration",
+    "research_question": "We propose an Ambiguity-guided Learnable Distribution Calibration strategy",
+    "motivation": "to improve real-world scenarios",
+    "conclusion": "We propose an Ambiguity-guided Learnable Distribution Calibration strategy",
+    "key_insight": "Ambiguity-guided Learnable Distribution Calibration",
+    "contributions": "Ambiguity-guided Learnable Distribution Calibration",
+    "methodology": "Ambiguity-guided Learnable Distribution Calibration",
+    "key_findings": "We propose an Ambiguity-guided Learnable Distribution Calibration strategy"
+  }
+}

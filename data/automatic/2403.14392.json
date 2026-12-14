@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2403.14392",
+  "title": "A Bag of Tricks for Few-Shot Class-Incremental Learning",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning"
+  ],
+  "paper_id": "d09847564e0b1474c60fbfc8",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2403.14392v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2403.14392v2",
+  "source_sha256": "91803637116a983a6be8d5240ed4776688af7de6d96d0ccc3021e2adfbe25e4a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A bag of tricks framework for few-shot class-incremental learning.",
+    "research_problem": "few-shot class-incremental learning",
+    "motivation": "to improve stability and adaptability",
+    "contributions": "Bag of tricks framework for few-shot class-incremental learning",
+    "future_work": "Bag of tricks framework for few-shot class-incremental learning"
+  }
+}

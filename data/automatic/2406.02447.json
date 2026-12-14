@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2406.02447",
+  "title": "Federated Class-Incremental Learning with Hierarchical Generative Prototypes",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "prototype",
+    "prototype-learning"
+  ],
+  "paper_id": "9af0b823d8be495f4fb83e69",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2406.02447v5",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2406.02447v5",
+  "source_sha256": "e2a3a3444795da3f08d716dd29f5c7bcca8ee21be7572c18ef14a144718541b9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a generative model that combines generative and parameter aggregation to achieve a more robust model.",
+    "motivation": "to improve the current state of the art",
+    "contributions": "Improves the current state of the art across six datasets"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2503.10214",
+  "title": "Singular Value Fine-tuning for Few-Shot Class-Incremental Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning"
+  ],
+  "paper_id": "b4dbcf353bf7276a7bbee31e",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2503.10214v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2503.10214v1",
+  "source_sha256": "6dfbec18e1a7ab69f47ef1564e1344e780c1fc4e3e51ab9b1ac6c189192ca760",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Singular Value Fine-tuning for Few-shot CIL",
+    "research_problem": "Singular Value Fine-tuning for FSCIL",
+    "research_question": "Singular Value Fine-tuning for FSCIL",
+    "motivation": "Singular Value Fine-tuning for FSCIL",
+    "novelty": "Singular Value Fine-tuning for FSCIL",
+    "conclusion": "Singular Value Fine-tuning for FSCIL",
+    "research_gap": "Singular Value Fine-tuning for FSCIL",
+    "key_insight": "Singular Value Fine-tuning for FSCIL",
+    "contributions": "Singular Value Fine-tuning for FSCIL",
+    "methodology": "Singular Value Fine-tuning for FSCIL",
+    "key_findings": "Singular Value Fine-tuning for FSCIL"
+  }
+}

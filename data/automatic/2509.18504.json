@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2509.18504",
+  "title": "Hyperbolic Coarse-to-Fine Few-Shot Class-Incremental Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning"
+  ],
+  "paper_id": "5ea1e4ca64a84bbdf6db70d4",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2509.18504v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2509.18504v1",
+  "source_sha256": "18163e38470c2f14f4c54ac0af563bb744e770632031c6c5b2f4b6bb32dc1f83",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a hyperbolic feature extractor for coarse-to-fine few-shot class-incremental learning.",
+    "research_problem": "Coarse-To-Fine Few-Shot Class-Incremental Learning",
+    "research_question": "We propose embedding the feature extractor into hyperbolic space",
+    "motivation": "To improve the Coarse-To-Fine Few-Shot Class-Incremental Learning (C2FSCIL) task",
+    "novelty": "We propose embedding the feature extractor into hyperbolic space",
+    "conclusion": "We propose embedding the feature extractor into hyperbolic space.",
+    "key_insight": "We propose embedding the feature extractor into hyperbolic space",
+    "contributions": "Improves coarse-to-fine few-shot class accuracies",
+    "methodology": "A Poincaré ball model of hyperbolic space",
+    "key_findings": "We propose embedding the feature extractor into hyperbolic space"
+  }
+}

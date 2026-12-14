@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2502.08181",
+  "title": "Latest Advancements Towards Catastrophic Forgetting under Data Scarcity: A Comprehensive Survey on Few-Shot Class Incremental Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning",
+    "survey"
+  ],
+  "paper_id": "a564ad55bf79aabf9052a1b6",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2502.08181v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2502.08181v1",
+  "source_sha256": "137f6a042262bda4c42f7fd011daa2cca76e3e1b0c655084ae32ad29ab43f49b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Abstract: Few-shot class incremental learning (FSCIL) is a method for learning in dynamic environments with very few samples. It is a framework for deep learning in a dynamic environment. It is a framework for deep",
+    "research_problem": "few-shot class incremental learning",
+    "motivation": "to address the continual learning problem",
+    "key_insight": "few-shot class incremental learning",
+    "contributions": "A comprehensive survey on FSCIL",
+    "methodology": "few-shot class incremental learning"
+  }
+}

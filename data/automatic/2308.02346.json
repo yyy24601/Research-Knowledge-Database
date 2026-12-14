@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2308.02346",
+  "title": "Class Incremental Learning with Self-Supervised Pre-Training and Prototype Learning",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "foundation-model",
+    "prototype",
+    "prototype-learning"
+  ],
+  "paper_id": "58d4f9ca4535c8fd930aaf51",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2308.02346v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2308.02346v1",
+  "source_sha256": "f260124d4d091485f952a5fa290d993d833bf41c37fe84e264eb82c67f27884c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the transferability and generality of class incremental learning"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2503.08148",
+  "title": "Few-Shot Class-Incremental Model Attribution Using Learnable Representation From CLIP-ViT Features",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning",
+    "foundation-model",
+    "representation"
+  ],
+  "paper_id": "71a6ac42460c16871f7bdfdb",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2503.08148v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2503.08148v1",
+  "source_sha256": "ba44c2b7649c8d5ee85f1836458bf051400e46fed588ab05d50905816a1192a3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new strategy to deal with persistently emerging generative models.",
+    "research_question": "A new strategy to deal with persistently emerging generative models",
+    "motivation": "to learn a weighted sum of CLIP-ViT block features for each image",
+    "novelty": "Adaptive Integration Module (AIM)",
+    "contributions": "A new strategy to deal with persistently emerging generative models"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2601.16773",
+  "title": "CASP: Few-Shot Class-Incremental Learning with CLS Token Attention Steering Prompts",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning",
+    "parameter-efficient"
+  ],
+  "paper_id": "c461ff949892b0823b843617",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2601.16773v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2601.16773v1",
+  "source_sha256": "002fc70c08cd4e07d5fa758945da3dc19dcf7fe46d1f8ddb4f46551e7f6d4f3d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose the CLS Token Attention Steering Prompts (CASP) to improve the generalization of FSCIL models in both standard and fine-grained settings.",
+    "research_question": "We propose the CLS Token Attention Steering Prompts (CASP)",
+    "motivation": "to improve the ability to transfer and generalize",
+    "conclusion": "We propose the CLS Token Attention Steering Prompts (CASP) to explicitly modulate the self-attention weights.",
+    "key_insight": "CLS Token Attention Steering Prompts",
+    "contributions": "CLS Token Attention Steering Prompts",
+    "key_findings": "We propose the CLS Token Attention Steering Prompts (CASP)"
+  }
+}

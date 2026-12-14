@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2503.07153",
+  "title": "PTMs-TSCIL Pre-Trained Models Based Class-Incremental Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "foundation-model",
+    "prototype-learning"
+  ],
+  "paper_id": "985be2195dd9462438b1fd69",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2503.07153v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2503.07153v1",
+  "source_sha256": "d82e05eca4fd8d3957994c889dc4a976890a9a764d04eb204eaded77669fa2ca",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new paradigm for time series class-incremental learning, utilizing frozen PTM backbones and incrementally tuning the shared adapter.",
+    "research_problem": "Time Series Class-Incremental Learning",
+    "motivation": "to explore the potential of time series class-incremental learning",
+    "novelty": "We propose a new paradigm for time series class-incremental learning",
+    "conclusion": "We propose a new paradigm for time series class-incremental learning",
+    "key_insight": "A new paradigm for time series class-incremental learning",
+    "contributions": "A new paradigm for time series class-incremental learning",
+    "methodology": "A new paradigm for TSCIL",
+    "key_findings": "We propose a new paradigm for time series class-incremental learning"
+  }
+}

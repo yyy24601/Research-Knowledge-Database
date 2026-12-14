@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2504.10976",
+  "title": "Adaptive Decision Boundary for Few-Shot Class-Incremental Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning"
+  ],
+  "paper_id": "c7c42b008e613dfe1b853c70",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2504.10976v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2504.10976v2",
+  "source_sha256": "74c4d3bb52893b5ce9464c67ae9a769f3b44f03f0c9bf98af9a5b41c793041c9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a plug-and-play Adaptive Decision Boundary Strategy (ADBS) that is compatible with most FSCIL methods.",
+    "research_problem": "Adaptive Decision Boundary Strategy",
+    "research_question": "Adaptive Decision Boundary Strategy",
+    "novelty": "Adaptive Decision Boundary Strategy",
+    "key_insight": "Adaptive Decision Boundary Strategy",
+    "contributions": "Adaptive Decision Boundary Strategy",
+    "methodology": "Adaptive Decision Boundary Strategy"
+  }
+}

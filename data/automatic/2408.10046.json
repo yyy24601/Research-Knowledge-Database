@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2408.10046",
+  "title": "Exploiting Fine-Grained Prototype Distribution for Boosting Unsupervised Class Incremental Learning",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "prototype",
+    "prototype-learning"
+  ],
+  "paper_id": "84ec108fbdf79a22084df778",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2408.10046v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2408.10046v1",
+  "source_sha256": "31faddac35f866a14a464c5b01066975cd32666ef06db4e0eea77f1b15963660",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel class incremental learning method based on a granularity alignment technique.",
+    "research_problem": "unsupervised class incremental learning",
+    "research_question": "A more challenging problem of unsupervised class incremental learning",
+    "motivation": "To improve class incremental learning",
+    "novelty": "A granularity alignment technique",
+    "conclusion": "We propose a granularity alignment technique to enhance the unsupervised class discovery."
+  }
+}

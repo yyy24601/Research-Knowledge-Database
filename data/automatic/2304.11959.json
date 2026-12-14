@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2304.11959",
+  "title": "A Forward and Backward Compatible Framework for Few-shot Class-incremental Pill Recognition",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning"
+  ],
+  "paper_id": "6cdee089ad6b942e4d2c572d",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2304.11959v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2304.11959v2",
+  "source_sha256": "c7c5faac4f5ca43e42df6249f8946a5511bd0e90d9afbf17f9b678a62498160c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Discriminative and Bidirectional Compatible Few-Shot Class-Incremental Learning",
+    "motivation": "to improve hospital efficiency",
+    "novelty": "A few-shot class-incremental pill recognition framework",
+    "research_gap": "A few-shot class-incremental pill recognition framework",
+    "key_insight": "Discriminative and Bidirectional Compatible Few-Shot Class-Incremental Learning",
+    "contributions": "Discriminative and Bidirectional Compatible Few-Shot Class-Incremental Learning",
+    "methodology": "Discriminative and Bidirectional Compatible Few-Shot Class-Incremental Learning",
+    "key_findings": "A few-shot class-incremental pill recognition framework"
+  }
+}

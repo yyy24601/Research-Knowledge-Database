@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2207.10856",
+  "title": "Prototype-Guided Continual Adaptation for Class-Incremental Unsupervised Domain Adaptation",
+  "year": 2022,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "prototype",
+    "prototype-learning"
+  ],
+  "paper_id": "5d3d08320ddb0fe3e69af491",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2207.10856v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2207.10856v2",
+  "source_sha256": "de85dca47bbd80ba06b212b09dced83a6222d6605dc6be57334a3f4eb63cdef9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Prototype-guided Continual Adaptation (ProCA) is a novel method for class-incremental unsupervised domain resolving CI-UDA.",
+    "research_problem": "Class-Incremental Unsupervised Domain Adaptation",
+    "research_question": "Prototype-guided Continual Adaptation",
+    "motivation": "to solve a new, practical but challenging problem",
+    "conclusion": "Prototype-guided Continual Adaptation",
+    "research_gap": "Prototype-guided Continual Adaptation",
+    "key_insight": "Prototype-guided Continual Adaptation",
+    "contributions": "Prototype-guided Continual Adaptation",
+    "methodology": "Prototype-guided Continual Adaptation",
+    "key_findings": "Prototype-guided Continual Adaptation"
+  }
+}

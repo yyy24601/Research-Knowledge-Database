@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2303.13862",
+  "title": "Two-level Graph Network for Few-Shot Class-Incremental Learning",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning"
+  ],
+  "paper_id": "0dc909b3ec9e5fac74be842d",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2303.13862v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2303.13862v1",
+  "source_sha256": "733aef597b516ab2a70506453f9ad0ef1d5816a3ae2ce2f36759dfff2e573121",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a two-level graph neural network for few-shot class-incremental learning.",
+    "research_problem": "Few-shot class-incremental learning",
+    "motivation": "A two-level graph neural network for FSCIL",
+    "novelty": "A two-level graph neural network for FSCIL",
+    "research_gap": "A two-level graph neural network for Few-shot class-incremental learning",
+    "key_insight": "A two-level graph neural network for Few-shot class-incremental learning",
+    "contributions": "A two-level graph neural network for FSCIL",
+    "methodology": "A two-level graph neural network for FSCIL"
+  }
+}

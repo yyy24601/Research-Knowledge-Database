@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2503.23402",
+  "title": "Beyond Synthetic Replays: Turning Diffusion Features into Few-Shot Class-Incremental Learning Knowledge",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning",
+    "replay"
+  ],
+  "paper_id": "b52d02e5a79d20fc3f89d093",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2503.23402v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2503.23402v3",
+  "source_sha256": "1f5dfdaf14e80e7091340802d2b2d3c0b8b8f81d2e1c357c09076d8d550ce04c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "Diffusion-FSCIL is a unified backbone for representation learning and replay.",
+    "conclusion": "Diffusion-FSCIL outperforms standard FSCIL benchmarks and on classes rarely seen in pre-training",
+    "key_findings": "Diffusion-FSCIL outperforms standard FSCIL benchmarks and on classes rarely seen in pre-training"
+  }
+}

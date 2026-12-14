@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2307.02641",
+  "title": "Active Class Selection for Few-Shot Class-Incremental Learning",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning"
+  ],
+  "paper_id": "fbee36860f4e42f6a0ce79e3",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2307.02641v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2307.02641v1",
+  "source_sha256": "f2cfb187a1f3120e877890953cba9b28ad5273c37495c464eccd34965dc5a1c0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to continuously learn new objects",
+    "key_findings": "A novel framework for learning new objects"
+  }
+}

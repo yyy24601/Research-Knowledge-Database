@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2507.17687",
+  "title": "Towards Effective Open-set Graph Class-incremental Learning",
+  "year": 2025,
+  "venue": "Proceedings of the 33rd ACM International Conference on Multimedia",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "cdcd84d9b23dfccb65449c2c",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2507.17687v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2507.17687v1",
+  "source_sha256": "8a75c2297dd28993411c7ec9813598d7b9621a31adb096e00ad1b7db37cdb9f8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel OGCIL framework",
+    "research_question": "A novel OGCIL framework",
+    "motivation": "To address catastrophic forgetting and inadequate open-set recognition",
+    "key_insight": "A novel OGCIL framework",
+    "contributions": "A novel OGCIL framework",
+    "methodology": "A novel OGCIL framework"
+  }
+}

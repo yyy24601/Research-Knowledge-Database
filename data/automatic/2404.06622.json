@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2404.06622",
+  "title": "Calibrating Higher-Order Statistics for Few-Shot Class-Incremental Learning with Pre-trained Vision Transformers",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning",
+    "foundation-model",
+    "uncertainty"
+  ],
+  "paper_id": "2a1cb146293666b3a36d7266",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2404.06622v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2404.06622v1",
+  "source_sha256": "06a43445aa8803d2c7ca1b7421520d00183ba772519390868260a4a2c92c70ba",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new approach to class-incremental learning based on the covariance matrix from few-shot data.",
+    "research_problem": "Few-shot class-incremental learning",
+    "motivation": "to improve few-shot continual classification",
+    "contributions": "Improves few-shot continual classification",
+    "methodology": "Few-shot class-incremental learning"
+  }
+}

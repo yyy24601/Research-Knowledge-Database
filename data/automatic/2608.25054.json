@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2608.25054",
+  "title": "SPECTRA: Subspace-Preserving Embedding Calibration, Transport, and Replay for Fully Few-Shot Class-Incremental Audio Classification",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "class-incremental-learning",
+    "continual-learning",
+    "distribution-alignment",
+    "few-shot-learning"
+  ],
+  "paper_id": "eb312632ba823d9716b06323",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2608.25054v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2608.25054v1",
+  "source_sha256": "0f845fdf4c2cae2dbb2d3941970450c4aecc0c1b5df54b0a47c99f4897bbfef8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "SPECTRA improves accuracy and reduces forgetting",
+    "novelty": "SPECTRA improves average accuracy and reduces forgetting",
+    "conclusion": "SPECTRA improves average accuracy and reduces forgetting",
+    "contributions": "SPECTRA improves average accuracy and reduces forgetting",
+    "key_findings": "SPECTRA improves average accuracy and reduces forgetting"
+  }
+}

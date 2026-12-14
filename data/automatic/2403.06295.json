@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2403.06295",
+  "title": "A streamlined Approach to Multimodal Few-Shot Class Incremental Learning for Fine-Grained Datasets",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning"
+  ],
+  "paper_id": "3d22fbdf663079ac12e07aa3",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2403.06295v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2403.06295v1",
+  "source_sha256": "a6b6c9f07c11c39ea58580280ba686d07e794806757afd23dd1c24c03de6cd96",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose two simple modules to improve the separability of image-text embeddings across sessions and expand those from different classes.",
+    "research_problem": "Aiming to improve the separability of image-text embeddings across sessions",
+    "motivation": "to improve the quality of vision-language models",
+    "novelty": "A 10-point increase compared to baselines",
+    "conclusion": "We tackle these challenges with two proposed simple modules.",
+    "key_insight": "A simple module for fine-grained class-incremental learning",
+    "contributions": "Aim to improve the quality of vision-language models",
+    "key_findings": "A 10-point increase compared to baselines"
+  }
+}

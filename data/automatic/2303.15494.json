@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2303.15494",
+  "title": "Semantic-visual Guided Transformer for Few-shot Class-incremental Learning",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning"
+  ],
+  "paper_id": "fc213ddbbc21d01f332f4f9b",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2303.15494v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2303.15494v1",
+  "source_sha256": "784dfd5cf1400e0c5b2506934a43e01c88cb3920e616bbb4f33c7bededceb684",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A semantic-visual guided Transformer",
+    "motivation": "A semantic-visual guided Transformer",
+    "novelty": "A semantic-visual guided Transformer",
+    "key_insight": "A semantic-visual guided Transformer",
+    "contributions": "A semantic-visual guided Transformer",
+    "methodology": "A semantic-visual guided Transformer",
+    "key_findings": "A semantic-visual guided Transformer"
+  }
+}

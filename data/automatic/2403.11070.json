@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2403.11070",
+  "title": "Controllable Relation Disentanglement for Few-Shot Class-Incremental Learning",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning"
+  ],
+  "paper_id": "d881354c48a4ce5ee8c922e4",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2403.11070v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2403.11070v1",
+  "source_sha256": "bf6aec62ba97af16c33b31c27dfb08186aaa398e1799756fd261b6f3737931e9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Few-Shot Class-Incremental Learning",
+    "motivation": "To overcome the poor controllability of Few-Shot Class-Incremental Learning",
+    "methodology": "ConTrollable Relation-disentangled Few-Shot Class-Incremental Learning"
+  }
+}

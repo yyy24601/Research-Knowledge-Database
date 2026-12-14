@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2405.11067",
+  "title": "Bayesian Learning-driven Prototypical Contrastive Loss for Class-Incremental Learning",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "prototype",
+    "prototype-learning"
+  ],
+  "paper_id": "45ef1762515d63cb9a225177",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2405.11067v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2405.11067v3",
+  "source_sha256": "ee8c07c70130a7cd67253ac7af9c374e26fcce47ea17d72096f23e7892397861",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A Bayesian learning-driven contrastive loss that incorporates novel classes into the latent representation.",
+    "novelty": "A prototypical network with a Bayesian learning-driven contrastive loss",
+    "research_gap": "A Bayesian learning-driven contrastive loss",
+    "key_insight": "Bayesian learning-driven contrastive loss",
+    "methodology": "Bayesian learning-driven contrastive loss",
+    "key_findings": "Bayesian learning-driven contrastive loss"
+  }
+}

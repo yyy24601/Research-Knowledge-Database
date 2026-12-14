@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2310.20268",
+  "title": "Constructing Sample-to-Class Graph for Few-Shot Class-Incremental Learning",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning"
+  ],
+  "paper_id": "cc1a2775907df3d860ad5e28",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2310.20268v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2310.20268v1",
+  "source_sha256": "88725794c9ce9b88621e1a733784b73bff2371f5dd75a7a602173a75285f33c0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a sample-to-class graph learning method for few-shot class-incremental learning.",
+    "research_problem": "Few-shot class-incremental learning",
+    "research_question": "We propose a sample-to-class graph learning method for Few-shot class-incremental learning",
+    "motivation": "To promote the idea to the incremental scenario",
+    "novelty": "We propose a sample-to-class graph learning method for FSCIL.",
+    "conclusion": "We propose a sample-to-class graph learning method for Few-shot class-incremental learning.",
+    "research_gap": "We propose a sample-to-class graph learning method for Few-shot class-incremental learning",
+    "key_insight": "We propose a sample-to-class graph learning method for Few-shot class-incremental learning",
+    "contributions": "We propose a sample-to-class graph learning method for FSCIL",
+    "methodology": "A sample-to-class graph learning method",
+    "key_findings": "We propose a sample-to-class graph learning method for Few-shot class-incremental learning"
+  }
+}

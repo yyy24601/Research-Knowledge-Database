@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2401.07208",
+  "title": "Enhanced Few-Shot Class-Incremental Learning via Ensemble Models",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning"
+  ],
+  "paper_id": "7cf6eb4befc6ebb8a2ea864e",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2401.07208v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2401.07208v2",
+  "source_sha256": "da80140aa7b7575f8bd2b7e0dfae8a02e57541f951d15c2d4a4117e2f15907c2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new ensemble model framework that cooperates with data augmentation to improve generalization of the model.",
+    "research_problem": "Overfitting problem in Few-shot class-incremental learning",
+    "research_question": "Overfitting problem in Few-shot class-incremental learning",
+    "motivation": "to tackle overfitting problem",
+    "methodology": "A new ensemble model framework"
+  }
+}

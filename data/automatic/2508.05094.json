@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2508.05094",
+  "title": "Sculpting Margin Penalty: Intra-Task Adapter Merging and Classifier Calibration for Few-Shot Class-Incremental Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning",
+    "parameter-efficient",
+    "uncertainty"
+  ],
+  "paper_id": "d6b5abdba34d65a35f5f5e45",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2508.05094v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2508.05094v1",
+  "source_sha256": "01586cfd1870f6de0bd0b44b603768324e02e9c69bad6f25e4ac76e3cc1083af",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "SMP achieves state-of-the-art performance in Few-Shot Class-Incremental Learning while maintaining a better balance between base and new classes.",
+    "key_findings": "SMP achieves state-of-the-art performance in Few-Shot Class-Incremental Learning while maintaining a better balance between base and new classes"
+  }
+}

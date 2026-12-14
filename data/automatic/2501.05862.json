@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2501.05862",
+  "title": "Language-Inspired Relation Transfer for Few-shot Class-Incremental Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning",
+    "transfer"
+  ],
+  "paper_id": "aaa64c6eddfbf8aa67b25c6f",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2501.05862v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2501.05862v1",
+  "source_sha256": "eb25eef3689482e5df5fa6af57c1b5e1e67f8062256e2ae139d14602d829d911",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Language-inspired Relation Transfer",
+    "motivation": "Motivated by human learning systems",
+    "key_insight": "Language-inspired Relation Transfer",
+    "contributions": "Language-inspired Relation Transfer",
+    "methodology": "Language-inspired Relation Transfer"
+  }
+}

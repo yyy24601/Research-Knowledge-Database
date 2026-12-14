@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2401.14807",
+  "title": "PL-FSCIL: Harnessing the Power of Prompts for Few-Shot Class-Incremental Learning",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning",
+    "parameter-efficient"
+  ],
+  "paper_id": "c9d0f32acdcc3d0ea4ff63da",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2401.14807v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2401.14807v2",
+  "source_sha256": "0d70b584093a8c499422af170d597c4a24792c253674cce14404d0f9881e98df",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Prompt Learning for FSCIL",
+    "research_problem": "Prompt Learning for FSCIL",
+    "research_question": "Prompt Learning for FSCIL",
+    "motivation": "Prompt Learning for FSCIL",
+    "novelty": "Prompt Learning for FSCIL",
+    "conclusion": "Prompt Learning for FSCIL",
+    "key_insight": "Prompt Learning for FSCIL",
+    "contributions": "Prompt Learning for FSCIL",
+    "methodology": "Prompt Learning for FSCIL",
+    "key_findings": "Prompt Learning for FSCIL"
+  }
+}

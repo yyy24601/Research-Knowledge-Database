@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2203.13307",
+  "title": "Tackling Online One-Class Incremental Learning by Removing Negative Contrasts",
+  "year": 2022,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "class-incremental-learning",
+    "continual-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "e3d36a971e5eaee66ce46ab7",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2203.13307v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2203.13307v1",
+  "source_sha256": "ec2ce76d5090ccb3bcc37d533380f82c77c89a23aec6a5844dba4369029a3272",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "supervised online continual learning setting",
+    "research_question": "supervised online continual learning setting",
+    "motivation": "to improve the performance of supervised learning"
+  }
+}

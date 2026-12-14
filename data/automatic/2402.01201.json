@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2402.01201",
+  "title": "Few-Shot Class-Incremental Learning with Prior Knowledge",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning"
+  ],
+  "paper_id": "029f452d3b65f09c6b6c6c2e",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2402.01201v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2402.01201v1",
+  "source_sha256": "5df56fb674b8263505d4168875772760bb88453be53de309523b10da4bf91900",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Learning with Prior Knowledge (LwPK) is a novel approach to improve the generalization ability of the pre-trained model in FSCIL.",
+    "research_problem": "Learning with Prior Knowledge",
+    "research_question": "Learning with Prior Knowledge",
+    "motivation": "to enhance the generalization ability of the pre-trained model",
+    "novelty": "Learning with Prior Knowledge",
+    "conclusion": "Learning with Prior Knowledge enhances the model resilience against catastrophic forgetting",
+    "research_gap": "Learning with Prior Knowledge",
+    "key_insight": "Learning with Prior Knowledge",
+    "contributions": "Learning with Prior Knowledge",
+    "methodology": "Learning with Prior Knowledge",
+    "key_findings": "Learning with Prior Knowledge"
+  }
+}

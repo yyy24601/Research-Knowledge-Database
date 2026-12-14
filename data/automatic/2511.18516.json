@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2511.18516",
+  "title": "Breaking Forgetting: Training-Free Few-Shot Class-Incremental Learning via Conditional Diffusion",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning"
+  ],
+  "paper_id": "d5587279650e75ee1654230d",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2511.18516v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2511.18516v1",
+  "source_sha256": "db4318f2e647b98df2353f769415830af7f84ac8137b205988da5c82e166bc98",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a conditional diffusion-driven FSCIL framework that eliminates gradient optimization while effectively mitigating forgetting.",
+    "research_problem": "Conditional Diffusion-driven FSCIL",
+    "motivation": "To overcome catastrophic forgetting in Few-Shot Class-Incremental Learning",
+    "research_gap": "A training-free FSCIL paradigm that completely eliminates gradient optimization",
+    "key_insight": "Conditional Diffusion-driven FSCIL",
+    "contributions": "A training-free FSCIL paradigm that completely eliminates gradient optimization",
+    "methodology": "Conditional Diffusion-driven FSCIL"
+  }
+}

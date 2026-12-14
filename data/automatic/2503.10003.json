@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2503.10003",
+  "title": "Does Prior Data Matter? Exploring Joint Training in the Context of Few-Shot Class-Incremental Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning"
+  ],
+  "paper_id": "bd4de4d3e6c311491d2f4387",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2503.10003v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2503.10003v2",
+  "source_sha256": "a0259eac43065ef3ca1b13fd7b9095616857cffe5ff44fac3c42de7a94893ab1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Joint training is a common baseline for many real-world FSCIL scenarios. We propose a new imbalance-aware joint training benchmark for FSCIL.",
+    "research_problem": "Joint training in FSCIL",
+    "conclusion": "We propose a new imbalance-aware joint training benchmark for FSCIL."
+  }
+}

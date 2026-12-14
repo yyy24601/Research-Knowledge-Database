@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2407.19265",
+  "title": "Towards Robust Few-shot Class Incremental Learning in Audio Classification using Contrastive Representation",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning",
+    "representation"
+  ],
+  "paper_id": "4c0f7afc3cf247ad99058160",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2407.19265v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2407.19265v2",
+  "source_sha256": "fd5e2b8eba3ff8352f7b444c66b5fa35a506577f4601e295ee86e29a798240c0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a supervised contrastive learning approach to improve the representation space and generalization of incremental classes.",
+    "research_problem": "Few-shot class-incremental learning",
+    "research_question": "incorporating supervised contrastive learning",
+    "motivation": "to improve discriminative power",
+    "novelty": "incorporating supervised contrastive learning to refine the representation space",
+    "key_insight": "incorporating supervised contrastive learning",
+    "contributions": "incorporating supervised contrastive learning",
+    "key_findings": "incorporating supervised contrastive learning to refine the representation space"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2304.05362",
+  "title": "MASIL: Towards Maximum Separable Class Representation for Few Shot Class Incremental Learning",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning",
+    "representation"
+  ],
+  "paper_id": "7b3897e7de9d857cab96f559",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2304.05362v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2304.05362v1",
+  "source_sha256": "896a8f0b2d243921ae4ae9935f0a4a85619806d6bc1bcf76928a0ca517adc418",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "MASIL is a framework for learning the maximal separable classifier.",
+    "motivation": "MASIL is a step towards learning the maximal separable classifier",
+    "conclusion": "MASIL outperforms all the benchmarks",
+    "key_findings": "MASIL outperforms all the benchmarks"
+  }
+}

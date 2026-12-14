@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2105.07637",
+  "title": "Class-Incremental Few-Shot Object Detection",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning"
+  ],
+  "paper_id": "318bdccb5741c9e3a0fe8d4c",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2105.07637v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2105.07637v2",
+  "source_sha256": "bb78a3d4300445b52b6cc6ef1f530bb731a88a98019f246f79205f3760879c81",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the transfer capability for iFSD",
+    "conclusion": "LEAST can largely improve the iFSD performance on various benchmarks"
+  }
+}

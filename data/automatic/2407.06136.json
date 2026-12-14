@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2407.06136",
+  "title": "Mamba-FSCIL: Dynamic Adaptation with Selective State Space Model for Few-Shot Class-Incremental Learning",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning"
+  ],
+  "paper_id": "9ff0ab4c933b00e8706786ec",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2407.06136v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2407.06136v4",
+  "source_sha256": "88b0f6d05cdab7d83e8cbac31e01f32d01f59214fca51639fed8b3bd622b38a6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "We explore the potential of Selective State Space Models (SSMs) for Few-shot class-incremental learning",
+    "motivation": "Mamba-FSCIL achieves state-of-the-art performance",
+    "research_gap": "Mamba-FSCIL achieves state-of-the-art performance"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2501.15998",
+  "title": "Controllable Forgetting Mechanism for Few-Shot Class-Incremental Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning"
+  ],
+  "paper_id": "5fd96ca52e167ddeb7220574",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2501.15998v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2501.15998v1",
+  "source_sha256": "9664039b7341d07240b3fb409e15e7fe7b7e271daceaec8c1ba9e01fa3f0529d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "We propose a simple yet effective mechanism to address the challenge of balancing the trade-off between novel and base class accuracy.",
+    "motivation": "We propose a simple yet effective mechanism to address the challenge of balancing the trade-off between novel and base class accuracy.",
+    "conclusion": "We propose a simple yet effective mechanism to address the challenge of balancing the trade-off between novel and base class accuracy.",
+    "contributions": "We propose a simple yet effective mechanism to address the challenge of balancing the trade-off between novel and base class accuracy."
+  }
+}

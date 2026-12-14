@@ -1,0 +1,41 @@
+{
+  "arxiv_id": "2408.02983",
+  "title": "Diffusion Model Meets Non-Exemplar Class-Incremental Learning and Beyond",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "prototype-learning",
+    "replay"
+  ],
+  "paper_id": "77df3a5dd53213140306f612",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2408.02983v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2408.02983v1",
+  "source_sha256": "4b6483ee0e5de33917adb5df1515d80ec21fd9f5d8b7607b2b3788671e4a12ce",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a simple, yet effective textbfDiffusion-based textbfFeature textbfReplay (textbfD",
+    "research_problem": "Non-exemplar class-incremental learning",
+    "research_question": "textbfDiffusion-based textbfFeature textbfReplay (textbfDiffFR) method for NEC",
+    "motivation": "to resist catastrophic forgetting without saving old class samples",
+    "novelty": "textbfDiffusion-based textbfFeature textbfReplay",
+    "conclusion": "We propose a simple, yet effective textbfDiffusion-based textbfFeature textbfReplay (textbfD",
+    "research_gap": "textbfDiffusion-based textbfFeature textbfReplay",
+    "key_insight": "textbfDiffusion-based textbfFeature textbfReplay",
+    "contributions": "textbfDiffusion-based textbfFeature textbfReplay",
+    "methodology": "textbfDiffusion-based textbfFeature textbfReplay",
+    "key_findings": "We propose a simple, yet effective textbfDiffusion-based textbfFeature textbfReplay (textbfD"
+  }
+}

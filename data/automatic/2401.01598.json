@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2401.01598",
+  "title": "Learning Prompt with Distribution-Based Feature Replay for Few-Shot Class-Incremental Learning",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning",
+    "parameter-efficient",
+    "replay"
+  ],
+  "paper_id": "c6326962843532fa69fda532",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2401.01598v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2401.01598v3",
+  "source_sha256": "cd298b81722865999cb6e21f98396dd7e9d7e585ec3285ff9405958c522aac7f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Few-shot Class-Incremental Learning",
+    "research_question": "Learning Prompt with Distribution-based Feature Replay",
+    "motivation": "Learning Prompt with Distribution-based Feature Replay",
+    "novelty": "Learning Prompt with Distribution-based Feature Replay",
+    "conclusion": "Learning Prompt with Distribution-based Feature Replay",
+    "key_insight": "Learning Prompt with Distribution-based Feature Replay",
+    "contributions": "Learning Prompt with Distribution-based Feature Replay",
+    "methodology": "Learning Prompt with Distribution-based Feature Replay",
+    "key_findings": "Learning Prompt with Distribution-based Feature Replay"
+  }
+}

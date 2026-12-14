@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2405.01040",
+  "title": "Few Shot Class Incremental Learning using Vision-Language models",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning",
+    "foundation-model"
+  ],
+  "paper_id": "9dcc2384887e91072ed11f08",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2405.01040v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2405.01040v2",
+  "source_sha256": "ab1b2e51a8ea4788745f1c89f8a7f68b05962867299d31755d6d624d8641e7bc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a few-shot class incremental learning framework that utilizes language regularizer and subspace regularizer.",
+    "research_problem": "few-shot class incremental learning",
+    "motivation": "to address the exigency of few-shot class incremental learning",
+    "key_insight": "few-shot class incremental learning",
+    "contributions": "Few-shot class incremental learning",
+    "methodology": "A few-shot class incremental learning framework"
+  }
+}

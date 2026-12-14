@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2301.09964",
+  "title": "Uncertainty-Aware Distillation for Semi-Supervised Few-Shot Class-Incremental Learning",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning",
+    "regularization",
+    "uncertainty"
+  ],
+  "paper_id": "6a2673502b66e203cec781d1",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2301.09964v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2301.09964v1",
+  "source_sha256": "00a134e49aeaa09ea88ecb62488a266b6d57e5a3cd67f14abc2239868202bef0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a semi-supervised learning framework that can improve the adaptability of unlabeled data to FSCIL tasks.",
+    "research_problem": "adaptability of semi-supervised learning to the FSCIL task",
+    "motivation": "to improve the adaptability of unlabeled data",
+    "novelty": "We propose a simple yet efficient Semi-FSCIL framework that can boost the adaptability of unlabeled data with semi-supervised learning in FSCIL tasks.",
+    "conclusion": "We propose a simple yet efficient Semi-FSCIL framework that can boost the adaptability of unlabeled data with semi-supervised learning in FSCIL tasks.",
+    "key_insight": "We propose a simple yet efficient Semi-supervised Learning framework called Uncertainty-aware Distillation with Class-Equilibrium (UaD-CE)",
+    "contributions": "A simple yet efficient Semi-FSCIL framework",
+    "methodology": "A simple yet efficient Semi-supervised Learning framework",
+    "key_findings": "We propose a simple yet efficient Semi-FSCIL framework that can boost the adaptability of unlabeled data with semi-supervised learning in FSCIL tasks."
+  }
+}

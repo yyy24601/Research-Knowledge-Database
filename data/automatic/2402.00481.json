@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2402.00481",
+  "title": "Bias Mitigating Few-Shot Class-Incremental Learning",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning"
+  ],
+  "paper_id": "4cf44241808404d8c2e4756c",
+  "source_catalog_revision": "3d5ef6f95b2baceda180b3e4cd1c7c4817e00eec",
+  "source_url": "http://arxiv.org/abs/2402.00481v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "http://arxiv.org/abs/2402.00481v1",
+  "source_sha256": "dd75fc68cb8809fcd0e908fc17148740c0f666a71889df49796e72e6ac0240e2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "We study the causes of such classification accuracy imbalance for Few-shot class-incremental learning",
+    "motivation": "to mitigate model bias"
+  }
+}
