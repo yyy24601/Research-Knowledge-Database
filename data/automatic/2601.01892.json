@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2601.01892",
+  "doi": null,
+  "title": "Forget Less by Learning from Parents Through Hierarchical Relationships",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "71d380d7bcfa6938097a8b8c",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2601.01892v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.01892v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.01892",
+  "source_sha256": "d3a55d5d1de79635b300421c9cdb64d29570f265d0a92667e606e1cc0eb3db01",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Forget Less by Learning from Parents",
+    "research_question": "Forget Less by Learning from Parents",
+    "motivation": "To mitigate catastrophic forgetting",
+    "novelty": "Forget Less by Learning from Parents",
+    "conclusion": "Forget Less by Learning from Parents",
+    "key_insight": "Forget Less by Learning from Parents",
+    "contributions": "Forget Less by Learning from Parents",
+    "methodology": "Forget Less by Learning from Parents",
+    "key_findings": "Forget Less by Learning from Parents"
+  }
+}

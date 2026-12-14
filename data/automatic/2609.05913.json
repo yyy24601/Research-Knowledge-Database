@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2609.05913",
+  "doi": null,
+  "title": "Neuron-Guided Fine-Tuning: Unlocking Efficient Alignment Mechanisms for Large Language Models",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "b743607a96d1d27e7c5ef6b4",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2609.05913v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.05913v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.05913",
+  "source_sha256": "d4e29592362fb8b9438b23ac19836832898c43c78110c95879be15c83ee9f952",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Neuron-Guided Fine-Tuning",
+    "research_question": "Neuron-Guided Fine-Tuning",
+    "motivation": "To address parameter redundancy, inconsistent data quality, and catastrophic forgetting",
+    "conclusion": "We propose Neuron-Guided Fine-Tuning (NGFT) as a universal proxy to unify the fine-tuning lifecycle.",
+    "key_insight": "Neuron-Guided Fine-Tuning",
+    "contributions": "Neuron-Guided Fine-Tuning",
+    "methodology": "Neuron-Guided Fine-Tuning"
+  }
+}

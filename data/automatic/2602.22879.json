@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2602.22879",
+  "doi": null,
+  "title": "Towards LLM-Empowered Knowledge Tracing via LLM-Student Hierarchical Behavior Alignment in Hyperbolic Space",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "0ebbe4d4f6ad66fbac4b937c",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2602.22879v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.22879v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.22879",
+  "source_sha256": "8ac12b2ca6aa54410318f3f17521ef7d02537883fd13032d839795437d5d9f52",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A Large Language Model Hyperbolic Aligned Knowledge Tracing framework for learning state-based knowledge.",
+    "research_problem": "A Large Language Model Hyperbolic Aligned Knowledge Tracing framework",
+    "research_question": "A Large Language Model Hyperbolic Aligned Knowledge Tracing framework",
+    "motivation": "A large language model for knowledge tracing",
+    "novelty": "A Large Language Model Hyperbolic Aligned Knowledge Tracing framework",
+    "conclusion": "A Large Language Model Hyperbolic Aligned Knowledge Tracing framework",
+    "research_gap": "A Large Language Model Hyperbolic Aligned Knowledge Tracing framework",
+    "key_insight": "A Large Language Model Hyperbolic Aligned Knowledge Tracing framework",
+    "contributions": "A Large Language Model Hyperbolic Aligned Knowledge Tracing framework",
+    "methodology": "A Large Language Model Hyperbolic Aligned Knowledge Tracing framework",
+    "key_findings": "A Large Language Model Hyperbolic Aligned Knowledge Tracing framework"
+  }
+}

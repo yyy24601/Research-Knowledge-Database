@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2608.30158",
+  "doi": null,
+  "title": "CPR for LLMs: Critical-Point Routing against Catastrophic Forgetting in Domain Adaptation",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "RRL",
+    "domain-adaptation",
+    "domain-generalization",
+    "modular"
+  ],
+  "paper_id": "34a3ddb5c4f2863698cb83ad",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2608.30158v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.30158v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.30158",
+  "source_sha256": "14265a4a6113bce1d858fd1a0090de949c310bed456e193ca10e790b0be4a4bf",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To improve the general-capability of large language models",
+    "contributions": "CPR achieves state-of-the-art across model-domain configurations"
+  }
+}

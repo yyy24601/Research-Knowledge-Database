@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2602.13783",
+  "doi": null,
+  "title": "MEMTS: Internalizing Domain Knowledge via Parameterized Memory for Retrieval-Free Domain Adaptation of Time Series Foundation Models",
+  "year": 2026,
+  "venue": "KDD",
+  "ccf": null,
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "RRL",
+    "domain-adaptation",
+    "foundation-model"
+  ],
+  "paper_id": "de376d8ba1ee4a6eaa27dd72",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2602.13783v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.13783v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.13783",
+  "source_sha256": "8c4bfbc13a1243c0f92505d1ea4ff3cc9cba4ffd2fed46e3de9503d494e3893f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Memory for Time Series",
+    "research_question": "Memory for Time Series",
+    "motivation": "to break the impasse",
+    "novelty": "Memory for Time Series",
+    "conclusion": "Memory for Time Series",
+    "key_insight": "Memory for Time Series",
+    "contributions": "Memory for Time Series",
+    "methodology": "Memory for Time Series",
+    "key_findings": "Memory for Time Series"
+  }
+}

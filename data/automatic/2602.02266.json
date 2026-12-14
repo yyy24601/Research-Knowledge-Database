@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2602.02266",
+  "doi": null,
+  "title": "OpenSeal: Good, Fast, and Cheap Construction of an Open-Source Southeast Asian LLM via Parallel Data",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "d213a12ddf8529ea9a226b4e",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2602.02266v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.02266v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.02266",
+  "source_sha256": "85558161060be8e6572d13262326f5d3429a73aa71c36cf6ccff730f11f6362e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Parallel data in continual pretraining of LLMs",
+    "research_question": "Parallel data in continual pretraining of LLMs",
+    "research_gap": "not publicly disclose their training data",
+    "key_insight": "Parallel data in continual pretraining of LLMs"
+  }
+}

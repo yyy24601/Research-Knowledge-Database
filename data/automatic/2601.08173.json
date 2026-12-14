@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2601.08173",
+  "doi": null,
+  "title": "The Agent's First Day: Benchmarking Learning, Exploration, and Scheduling in the Workplace Scenarios",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "cc81b3a5a2256227326e3845",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2601.08173v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.08173v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.08173",
+  "source_sha256": "7cd5577d687050db71662b3482da23a90bdb169b26e4d8d8fceed8b055e76f18",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to bridge the gap between static evaluation and real-world deployment"
+  }
+}

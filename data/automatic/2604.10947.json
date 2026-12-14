@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2604.10947",
+  "doi": null,
+  "title": "Multi-Faceted Continual Knowledge Graph Embedding for Semantic-Aware Link Prediction",
+  "year": 2026,
+  "venue": "SIGIR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "60bdc808f86bcb26f63648c4",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2604.10947v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.10947v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.10947",
+  "source_sha256": "0cb23eed4ed28154aa6ab830849e77928caa08b2d12193e2fba70e8f12dcf520",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Multi-Faced CKGE framework for semantic-aware link prediction",
+    "research_problem": "Continual Knowledge Graph Embedding",
+    "motivation": "to improve link prediction accuracy",
+    "novelty": "Multi-Faced CKGE framework",
+    "conclusion": "Multi-Faced CKGE framework",
+    "research_gap": "Multi-Faced CKGE framework",
+    "key_insight": "Multi-Faced CKGE framework",
+    "contributions": "Multi-Faced CKGE framework",
+    "methodology": "Multi-Faced CKGE framework",
+    "key_findings": "Multi-Faced CKGE framework"
+  }
+}

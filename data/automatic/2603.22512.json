@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2603.22512",
+  "doi": null,
+  "title": "Hebbian Attractor Networks for Robot Locomotion",
+  "year": 2026,
+  "venue": "ICRA",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "7e01d546c72b6b2735686396",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2603.22512v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.22512v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.22512",
+  "source_sha256": "facc349a4052433b2b95efbe8f2911ba0cc1ae4f8c61088d591431e7bc87016d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "We introduce Hebbian Attractor Networks (HAN)",
+    "motivation": "To understand how plasticity shapes neural dynamics in embodied systems",
+    "novelty": "We introduce Hebbian Attractor Networks (HAN) in which local weight update normalization induces emergent attractor dynamics",
+    "conclusion": "We introduce Hebbian Attractor Networks (HAN) in which local weight update normalization induces emergent attractor dynamics.",
+    "research_gap": "We introduce Hebbian Attractor Networks (HAN)",
+    "contributions": "We introduce Hebbian Attractor Networks (HAN)"
+  }
+}

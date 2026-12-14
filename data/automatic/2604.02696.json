@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2604.02696",
+  "doi": null,
+  "title": "VBGS-SLAM: Variational Bayesian Gaussian Splatting Simultaneous Localization and Mapping",
+  "year": 2026,
+  "venue": "ICRA",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "bayesian-learning"
+  ],
+  "paper_id": "8eaaffd25fefcb0057fc5d1a",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2604.02696v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.02696v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.02696",
+  "source_sha256": "4a449f3366a5c58ffd39a5ec5ad5fe48f5ca4ad9fb08f6b243ff157be919304f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Variational Bayesian Gaussian Splatting SLAM",
+    "research_question": "Variational Bayesian Gaussian Splatting SLAM",
+    "motivation": "A novel framework for 3D Gaussian Splatting",
+    "novelty": "Variational Bayesian Gaussian Splatting SLAM",
+    "conclusion": "We propose Variational Bayesian Gaussian Splatting SLAM (VBGS-SLAM)",
+    "key_insight": "Variational Bayesian Gaussian Splatting SLAM",
+    "contributions": "Variational Bayesian Gaussian Splatting SLAM",
+    "methodology": "Variational Bayesian Gaussian Splatting SLAM",
+    "key_findings": "Variational Bayesian Gaussian Splatting SLAM"
+  }
+}

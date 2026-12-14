@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2601.11258",
+  "doi": null,
+  "title": "Knowledge is Not Enough: Injecting RL Skills for Continual Adaptation",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "RRL",
+    "reinforcement-learning",
+    "transfer-learning"
+  ],
+  "paper_id": "df570c1bbc2570a9cc155fa6",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2601.11258v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.11258v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.11258",
+  "source_sha256": "47943457b55261be6d0116cc5ace0528c2acbb1bc0fe59b3cf78e72597e022fb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a framework that supports modular skill transfer for efficient knowledge adaptation."
+  }
+}

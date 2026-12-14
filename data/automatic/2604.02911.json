@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2604.02911",
+  "doi": null,
+  "title": "Learning Task-Invariant Properties via Dreamer: Enabling Efficient Policy Transfer for Quadruped Robots",
+  "year": 2026,
+  "venue": "ICRA",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "transfer"
+  ],
+  "paper_id": "16f95a37ddfede4affb1b153",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2604.02911v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.02911v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.02911",
+  "source_sha256": "6762c5bac3a4cb00fb14ef163f7c0ed720dd56ec8eebcdf586965ce1269b38d8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel sim-to-real transfer framework incorporating Task-Invariant Properties learning",
+    "research_problem": "Achieving quadruped robot locomotion across diverse and dynamic terrains",
+    "research_question": "A novel solution for achieving quadruped robot locomotion across diverse and dynamic terrains",
+    "motivation": "A novel solution for achieving robust and transferable robot locomotion across diverse and dynamic terrains",
+    "novelty": "A novel solution for achieving robust and transferable robot locomotion across diverse and dynamic terrains",
+    "conclusion": "A novel solution for achieving robust and transferable robot locomotion across diverse and dynamic terrains",
+    "research_gap": "A novel solution for achieving robust and transferable robot locomotion across diverse and dynamic terrains",
+    "contributions": "DreamTIP improves sim-to-real transfer capabilities",
+    "key_findings": "A novel solution for achieving robust and transferable robot locomotion across diverse and dynamic terrains"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2604.18106",
+  "doi": null,
+  "title": "Efficient Low-Resource Language Adaptation via Multi-Source Dynamic Logit Fusion",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "7e535114bf48535b30c30160",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2604.18106v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.18106v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.18106",
+  "source_sha256": "2956b030e46ad209ff902330188dad8b4dccf8b00e76634f327c6a8f549a226c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A test-time logit fusion framework that dynamically balances the strengths of large language models and the strengths of small models.",
+    "research_problem": "Adapting large language models to low-resource languages",
+    "research_question": "Adapting large language models to low-resource languages",
+    "motivation": "to optimize the learning of large language models",
+    "novelty": "TriMix is data- and compute-efficient",
+    "key_findings": "TriMix consistently outperforms single-model baselines and Proxy Tuning"
+  }
+}

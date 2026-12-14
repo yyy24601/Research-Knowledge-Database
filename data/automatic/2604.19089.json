@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2604.19089",
+  "doi": null,
+  "title": "Towards Scalable Lifelong Knowledge Editing with Selective Knowledge Suppression",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "4a6e8d05bca42c4109bf7455",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2604.19089v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.19089v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.19089",
+  "source_sha256": "323276d7022ebfd1c0c8a908b80aef6774eb1d8ffda1a19f8f61b3555e9adc15",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "LightEdit is a lifelong knowledge editing framework that improves scalability and scalability in large language models.",
+    "novelty": "LightEdit outperforms existing lifelong knowledge editing methods",
+    "conclusion": "LightEdit outperforms existing lifelong knowledge editing methods",
+    "key_findings": "LightEdit outperforms existing lifelong knowledge editing methods"
+  }
+}

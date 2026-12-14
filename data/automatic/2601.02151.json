@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2601.02151",
+  "doi": null,
+  "title": "Entropy-Adaptive Fine-Tuning: Resolving Confident Conflicts to Mitigate Forgetting",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "RRL",
+    "domain-adaptation",
+    "reinforcement-learning"
+  ],
+  "paper_id": "5fd7723a5d5c3d8654e51851",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2601.02151v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.02151v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.02151",
+  "source_sha256": "5bd50c052b68a8f29b41fa37f17c5946d1aa9945ee02de0251b3ce9f74eb1e63",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Entropy-Adaptive Fine-Tuning (EAFT) is a novel gating mechanism for domain adaptation.",
+    "research_problem": "Entropy-Adaptive Fine-Tuning",
+    "motivation": "To address a fundamental distributional gap",
+    "novelty": "Entropy-Adaptive Fine-Tuning",
+    "conclusion": "Entropy-Adaptive Fine-Tuning",
+    "key_insight": "Entropy-Adaptive Fine-Tuning",
+    "contributions": "Entropy-Adaptive Fine-Tuning",
+    "methodology": "Entropy-Adaptive Fine-Tuning",
+    "key_findings": "Entropy-Adaptive Fine-Tuning"
+  }
+}

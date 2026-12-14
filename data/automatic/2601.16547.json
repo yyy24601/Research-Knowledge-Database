@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2601.16547",
+  "doi": null,
+  "title": "CORD: Bridging the Audio-Text Reasoning Gap via Weighted On-policy Cross-modal Distillation",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "regularization"
+  ],
+  "paper_id": "99168a5d5f7ab76e6d2d57d1",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2601.16547v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.16547v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.16547",
+  "source_sha256": "75e3f3a9a8bd19eb215e1fac6e52af07175565c6d63ef89359311f8f0363c2a9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to bridge the acoustic-semantic gap",
+    "novelty": "CORD is a unified alignment framework that performs online cross-modal self-distillation."
+  }
+}

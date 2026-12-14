@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2601.02232",
+  "doi": null,
+  "title": "ELLA: Efficient Lifelong Learning for Adapters in Large Language Models",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "foundation-model",
+    "parameter-efficient"
+  ],
+  "paper_id": "c6da119c747167fd4197d064",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2601.02232v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.02232v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.02232",
+  "source_sha256": "9ca814d7047a167f8f4a0aa37cb0c6fbee281ec3c902e471025d5b80fcaab50c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "key_findings": "ELLA achieves state-of-the-art CL performance on three popular benchmarks"
+  }
+}

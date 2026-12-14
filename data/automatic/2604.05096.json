@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2604.05096",
+  "doi": null,
+  "title": "RAG or Learning? Understanding the Limits of LLM Adaptation under Continuous Knowledge Drift in the Real World",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "c3a412e64bd42261ae09dbb2",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2604.05096v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.05096v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.05096",
+  "source_sha256": "ca7ebb6d218de1fc8a90380861caa78501ffacbc9a3eb4632d3eb4f048b71acf",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A time-aware retrieval baseline for LLM adaptation to continuous knowledge drift.",
+    "research_problem": "A benchmark of real-world dynamic events",
+    "research_question": "A benchmark of real-world dynamic events",
+    "motivation": "to improve model adaptation",
+    "novelty": "A time-aware retrieval baseline, Chronos,",
+    "conclusion": "A time-aware retrieval baseline, Chronos, enables more temporally consistent understanding in LLMs without additional training.",
+    "research_gap": "A time-aware retrieval baseline",
+    "contributions": "A time-aware retrieval baseline",
+    "key_findings": "A time-aware retrieval baseline, Chronos"
+  }
+}

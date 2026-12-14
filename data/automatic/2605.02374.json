@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2605.02374",
+  "doi": null,
+  "title": "Fight Poison with Poison: Enhancing Robustness in Few-shot Machine-Generated Text Detection with Adversarial Training",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "representation-learning"
+  ],
+  "paper_id": "c1c57933be4f2eff2fafa447",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2605.02374v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.02374v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.02374",
+  "source_sha256": "c82baf96998ce7c1534297ae19341d07c67e6c49e4bb10f3fae2b231eaf223d6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel adversarial training framework that improves few-shot detection performance and robustness against attacks.",
+    "research_problem": "React: A Threat-Modeling Perspective",
+    "research_question": "We propose RAG-GuidEd Attacker Strengthens ConTrastive Few-shot Detector (REACT)",
+    "motivation": "To build accurate and robust detectors under limited supervision",
+    "novelty": "We propose RAG-GuidEd Attacker Strengthens ConTrastive Few-shot Detector (REACT) that improves both few-shot detection performance and robustness against attacks.",
+    "conclusion": "We propose RAG-GuidEd Attacker Strengthens ConTrastive Few-shot Detector (REACT) that improves both few-shot detection performance and robustness against attacks.",
+    "research_gap": "We propose RAG-GuidEd Attacker Strengthens ConTrastive Few-shot Detector (REACT)",
+    "key_insight": "RAG-GuidEd Attacker Strengthens ConTrastive Few-shot Detector",
+    "contributions": "Improves few-shot detection performance and robustness against attacks",
+    "key_findings": "We propose RAG-GuidEd Attacker Strengthens ConTrastive Few-shot Detector (REACT)"
+  }
+}

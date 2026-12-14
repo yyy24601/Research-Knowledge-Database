@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2603.12275",
+  "doi": null,
+  "title": "GONE: Structural Knowledge Unlearning via Neighborhood-Expanded Distribution Shaping",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "7f4212a9bf607a301b5cc4cc",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2603.12275v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.12275v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.12275",
+  "source_sha256": "40a71111c313b874dc71be084ab27809a8921dbb3fee9c92879c1225277cbcac",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Graph Oblivion and Node Erasure (GONE) is a benchmark for evaluating knowledge unlearning over structured knowledge graph facts in Large Language Models.",
+    "research_problem": "Graph Oblivion and Node Erasure",
+    "research_question": "Graph Oblivion and Node Erasure",
+    "motivation": "Graph Oblivion and Node Erasure",
+    "novelty": "Graph Oblivion and Node Erasure",
+    "conclusion": "Graph Oblivion and Node Erasure",
+    "research_gap": "Graph Oblivion and Node Erasure",
+    "key_insight": "Graph Oblivion and Node Erasure",
+    "contributions": "Graph Oblivion and Node Erasure",
+    "methodology": "Graph Oblivion and Node Erasure",
+    "key_findings": "Graph Oblivion and Node Erasure"
+  }
+}

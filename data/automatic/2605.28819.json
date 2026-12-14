@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2605.28819",
+  "doi": null,
+  "title": "PEFT-Arena: Understanding Parameter-Efficient Finetuning from a Stability-Plasticity Perspective",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "3ec597e26f40cdbc7b564b6b",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2605.28819v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.28819v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.28819",
+  "source_sha256": "6316eb422ff01da06724627012cb7d01dcb8484b9f474c98b7c1e23d39c7dec1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a benchmark that measures downstream performance and general capability retention.",
+    "research_problem": "Parameter-efficient finetuning should be assessed through the stability-plasticity dilemma",
+    "motivation": "Parameter-efficient finetuning should be evaluated through the stability-plasticity dilemma",
+    "novelty": "We propose a benchmark that jointly measures downstream performance and general capability retention.",
+    "conclusion": "We propose a benchmark that jointly measures downstream performance and general capability retention.",
+    "contributions": "Parameter-efficient finetuning should be assessed through the stability-plasticity dilemma",
+    "key_findings": "We propose a benchmark that jointly measures downstream performance and general capability retention."
+  }
+}

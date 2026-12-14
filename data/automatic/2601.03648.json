@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2601.03648",
+  "doi": null,
+  "title": "ELO: Efficient Layer-Specific Optimization for Continual Pretraining of Multilingual LLMs",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "1e3934fc8686830f1d81e644",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2601.03648v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.03648v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.03648",
+  "source_sha256": "e5460f549169f7a5279de5cf73c086734ce227b53ee13368c581ea4b77d6f9f2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A method to enhance continual pretraining for specific languages in multilingual large language models",
+    "motivation": "A method to enhance continual pretraining for specific languages in multilingual large language models",
+    "research_gap": "A method to enhance continual pretraining for specific languages in multilingual large language models",
+    "key_insight": "A method to enhance continual pretraining for specific languages in multilingual large language models.",
+    "contributions": "Efficient layer-specific optimization"
+  }
+}

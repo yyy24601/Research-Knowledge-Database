@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2609.26185",
+  "doi": null,
+  "title": "Dynamic Deep Prompt Optimization for Defending Against Jailbreak Attacks on LLMs",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "56166a3e9b99222a8c6ea33a",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2609.26185v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.26185v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.26185",
+  "source_sha256": "06e30d03991c443c0bb1adb154de7c2b692416e900df17fe1268092d0a1ee878",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Dynamic Deep Prompt Optimization",
+    "research_question": "Dynamic Deep Prompt Optimization",
+    "motivation": "A jailbreak defense based on deep prompt optimization",
+    "novelty": "Dynamic Deep Prompt Optimization",
+    "conclusion": "Dynamic Deep Prompt Optimization (DDPO)",
+    "research_gap": "Dynamic Deep Prompt Optimization",
+    "key_insight": "Dynamic Deep Prompt Optimization",
+    "contributions": "Dynamic Deep Prompt Optimization",
+    "methodology": "Dynamic Deep Prompt Optimization",
+    "key_findings": "Dynamic Deep Prompt Optimization"
+  }
+}

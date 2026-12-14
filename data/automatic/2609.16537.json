@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2609.16537",
+  "doi": null,
+  "title": "What Does Layer-Importance Reveal About Transformers and State-Space Models?",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "d65ea879ed683e563a4e693d",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2609.16537v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.16537v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.16537",
+  "source_sha256": "ce05cf3f2a6c82ba2f28703e0259d031c3552effc4f6705016136580b416e6b3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We decompose layer importance into two distinct notions: Necessity and Plasticity.",
+    "research_question": "The two dominant families of sequence models",
+    "novelty": "We decompose layer importance into two distinct notions: Necessity and Plasticity",
+    "conclusion": "We decompose layer importance into two distinct notions: Necessity and Plasticity",
+    "research_gap": "We decompose layer importance into two distinct notions: Necessity and Plasticity",
+    "key_insight": "We decompose layer importance into two distinct notions: Necessity and Plasticity",
+    "methodology": "We decompose layer importance into two distinct notions: Necessity and Plasticity",
+    "key_findings": "We decompose layer importance into two distinct notions: Necessity and Plasticity"
+  }
+}

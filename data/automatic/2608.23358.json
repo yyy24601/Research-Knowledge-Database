@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2608.23358",
+  "doi": null,
+  "title": "The Geometry of Low-Resource Language Representations",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "representation"
+  ],
+  "paper_id": "c8e011555c836281d02d407a",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2608.23358v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.23358v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.23358",
+  "source_sha256": "46c92146913da9b827fad6c25f932fc668e718bcac53e05fefcd4f46be22c1fc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We characterise the performance gap between low- and high-resource languages in LLMs by examining the geometric properties of hidden representations.",
+    "research_problem": "The performance gap between low- and high-resource languages in LLMs",
+    "research_question": "The performance gap between low- and high-resource languages in LLMs",
+    "motivation": "To characterise the performance gap between low- and high-resource languages in LLMs",
+    "contributions": "We characterise the performance gap between low- and high-resource languages in LLMs"
+  }
+}

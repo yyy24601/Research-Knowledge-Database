@@ -1,0 +1,41 @@
+{
+  "arxiv_id": "2601.07474",
+  "doi": null,
+  "title": "Task Prototype-Based Knowledge Retrieval for Multi-Task Learning from Partially Annotated Data",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "multi-task-learning",
+    "prototype-learning",
+    "transfer-learning"
+  ],
+  "paper_id": "7eaee5dd05cf991d21652889",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2601.07474v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.07474v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.07474",
+  "source_sha256": "8b27d3c7edf6111e789939badedf20112a46940d71b3b4cca84adcbdc050a69a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A prototype-based knowledge retrieval framework that achieves robust multi-task learning",
+    "research_problem": "Robust multi-task learning",
+    "research_question": "A prototype-based knowledge retrieval framework that achieves robust multi-task learning",
+    "motivation": "A prototype-based knowledge retrieval framework that achieves robust multi-task learning",
+    "novelty": "A prototype-based knowledge retrieval framework that achieves robust multi-task learning",
+    "conclusion": "A prototype-based knowledge retrieval framework that achieves robust multi-task learning",
+    "research_gap": "A prototype-based knowledge retrieval framework that achieves robust multi-task learning",
+    "key_insight": "A prototype-based knowledge retrieval framework that achieves robust multi-task learning",
+    "contributions": "Robust multi-task learning",
+    "methodology": "A prototype-based knowledge retrieval framework",
+    "key_findings": "A prototype-based knowledge retrieval framework that achieves robust multi-task learning"
+  }
+}

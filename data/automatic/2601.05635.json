@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2601.05635",
+  "doi": null,
+  "title": "Continual Pretraining on Encrypted Synthetic Data for Privacy-Preserving LLMs",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "8dd8ff36c67f477b30a2d66f",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2601.05635v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.05635v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.05635",
+  "source_sha256": "dd296868a2f75aa3367fc15332ce6f8f773a82a7510b8de0e78f42811377e89b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To explore the design space of encrypted data pretraining for privacy-preserving LLMs",
+    "novelty": "A weighted entity graph that synthesizes encrypted training data to protect personally identifiable information",
+    "contributions": "Identifying and preserving PII in sensitive data",
+    "methodology": "a weighted entity graph"
+  }
+}
