@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2607.24706",
+  "doi": null,
+  "title": "SADe: Sparse-Atom Support Decontamination for Few-Shot Segmentation with Weak Support Annotations",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "80758a647e855ddb2877fde8",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2607.24706v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.24706v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.24706",
+  "source_sha256": "f51a6403d41951b31ec051c53ca959dc380db2fd124bf103a39343c1761c60c2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "contributions": "SADe, a predictor-agnostic support decontamination layer",
+    "key_findings": "SADe provides a clean support mask without query information"
+  }
+}

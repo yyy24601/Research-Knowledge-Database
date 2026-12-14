@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2602.19355",
+  "doi": null,
+  "title": "Active perception and disentangled representations allow continual, episodic zero and few-shot learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "few-shot-learning",
+    "representation"
+  ],
+  "paper_id": "ba064988ddcce83abf6015c1",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2602.19355v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.19355v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.19355",
+  "source_sha256": "f530191d1845b314c30d16f05300c1fc78d0029a10f2860cdc07d1581b23aaa4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "contributions": "Fast, context-driven reasoning can coexist with slow, structured generalization"
+  }
+}

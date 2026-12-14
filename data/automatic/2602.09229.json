@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2602.09229",
+  "doi": null,
+  "title": "When Does Embedding Magnitude Matter? A Cross-Task Functional-Symmetry Framework",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "c6a3710a3c0c7890370b6ce4",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2602.09229v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.09229v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.09229",
+  "source_sha256": "2b7db163bfc2e9879e8ff75bda8bfc9c67fb1e9e2b8eab1a3fd9e3d694e24c86",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A framework for supervised learning"
+  }
+}

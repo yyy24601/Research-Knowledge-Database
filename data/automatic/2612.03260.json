@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2612.03260",
+  "doi": null,
+  "title": "Route-then-Refine: Decoupling Routing from Adaptation for Few-Shot Continual Learning of Vision-Language Models",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "few-shot-learning",
+    "foundation-model",
+    "modular"
+  ],
+  "paper_id": "b4609c0f608e9d9eefe0a0cc",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2612.03260v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.03260v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.03260",
+  "source_sha256": "7e47b562b5322968706bccf2ca840d2e837d3ff161e411b99982352188d96b0b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "We propose Route-then-Refine (RtR)",
+    "motivation": "A few-shot continual learning method that decouples routing from adaptation"
+  }
+}

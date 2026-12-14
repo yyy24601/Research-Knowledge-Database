@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2606.23069",
+  "doi": null,
+  "title": "Rethinking Prototype-based Similarity Learning for Few-Shot Object Detection",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "eeea21fc2b1560964f0e1b55",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2606.23069v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.23069v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.23069",
+  "source_sha256": "f1b0140af27e4787eaa3c0794a8be19fa37e01253e34f7626cac465fca9071df",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose two complementary components for class-level similarity learning: Text-Anchored Semantic Mask and Stage-Aligned Hierarchical Autoregressive Regression.",
+    "research_problem": "Few-shot object detection",
+    "motivation": "to improve prototype-based similarity learning",
+    "novelty": "Text-Anchored Semantic Mask (TSMa) enlarges inter-class similarity margins and mitigates class confusion",
+    "conclusion": "We propose two complementary components: Text-Anchored Semantic Mask and Stage-Aligned Hierarchical Autoregressive Regression",
+    "key_insight": "Text-Anchored Semantic Mask",
+    "contributions": "Text-Anchored Semantic Mask (TSMa)",
+    "methodology": "Text-Anchored Semantic Mask",
+    "key_findings": "A new state of the art"
+  }
+}

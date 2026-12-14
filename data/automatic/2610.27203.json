@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2610.27203",
+  "doi": null,
+  "title": "LSA-PAST: Layer-Specific Adaptation and Prototype Transport for Compositional Incremental Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "continual-learning",
+    "parameter-efficient-adaptation",
+    "prototype",
+    "prototype-learning"
+  ],
+  "paper_id": "a9fa1063fda082f882da665f",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2610.27203v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.27203v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.27203",
+  "source_sha256": "bf9921cca2def72f89fc33f2537ed71a8560a7c30072652ed99eed917b61d3c8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Parameter-efficient method for compositional learning",
+    "key_insight": "Layer-Specific Adaptation with Prototype-Anchored Adapter-Space Transport",
+    "contributions": "Parameter-efficient method for compositional learning",
+    "methodology": "Layer-Specific Adaptation with Prototype-Anchored Adapter-Space Transport"
+  }
+}

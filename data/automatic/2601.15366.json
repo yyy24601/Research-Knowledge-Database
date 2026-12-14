@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2601.15366",
+  "doi": null,
+  "title": "AI-Based Culvert-Sewer Inspection",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "bd553514c206f7fcb5c84f5a",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2601.15366v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.15366v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.15366",
+  "source_sha256": "7a813e0c577a51dde15de10859386b3f02876429985d1706db141c1619f13731",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose three methods to significantly enhance defect segmentation and handle data scarcity.",
+    "motivation": "Aim to improve automated defect segmentation in culverts and sewer pipes",
+    "conclusion": "We propose three methods to significantly enhance defect segmentation and handle data scarcity."
+  }
+}

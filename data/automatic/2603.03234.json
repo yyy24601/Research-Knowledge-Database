@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2603.03234",
+  "doi": null,
+  "title": "Guiding Sparse Neural Networks with Neurobiological Principles to Elicit Biologically Plausible Representations",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "compression",
+    "few-shot-learning",
+    "representation"
+  ],
+  "paper_id": "d7f0702f2b38dbe98eac4878",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2603.03234v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.03234v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.03234",
+  "source_sha256": "6205b55a977ddbf7bcbda06b7ded0e7c9ffdc03ba2217a9defee420c9c39bc02",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A neurobiologically inspired learning rule that integrates neurobiological principles",
+    "motivation": "to integrate neurobiologically inspired assumptions into neural network design",
+    "conclusion": "The integration of neurobiologically inspired assumptions in neural network design",
+    "key_insight": "incorporating neurobiologically inspired assumptions in neural network design",
+    "contributions": "Integrated neurobiological assumptions in neural network design",
+    "key_findings": "Integrated neurobiological assumptions in neural network design"
+  }
+}

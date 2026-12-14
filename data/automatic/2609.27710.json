@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2609.27710",
+  "doi": null,
+  "title": "FFM-CP: Cross-Backbone Fusion of Vision-Language Foundation Models for Few-Shot Computational Pathology",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "5dc11bcd8d2dc09ee41343e1",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2609.27710v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.27710v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.27710",
+  "source_sha256": "e143057592f989d33707f30a43e672824bfba778a190fced2a222fc8086fcea1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A few-shot fusion framework for histopathological classification.",
+    "research_problem": "A few-shot fusion foundation model for histopathology classification",
+    "research_question": "A few-shot learning framework for histopathological classification",
+    "motivation": "A few-shot learning framework for histopathological classification",
+    "novelty": "A few-shot fusion foundation model of computational pathology",
+    "conclusion": "We propose Few-shot Fusion Foundation Models of Computational Pathology (FFM-CP)",
+    "research_gap": "A few-shot fusion foundation model for histopathology classification",
+    "key_insight": "A few-shot fusion foundation model for histopathology classification",
+    "methodology": "A few-shot learning framework",
+    "key_findings": "A few-shot fusion framework for histopathological classification"
+  }
+}

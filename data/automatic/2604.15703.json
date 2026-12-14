@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2604.15703",
+  "doi": null,
+  "title": "P3T: Prototypical Point-level Prompt Tuning with Enhanced Generalization for 3D Vision-Language Models",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "f787e7597834035f897ee956",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2604.15703v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.15703v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.15703",
+  "source_sha256": "51fc2cae714633f1a9158f645e1458855df069f2bd1c2c6aa6ca3c81f8477cc1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Prototypical Point-level Prompt Tuning",
+    "research_question": "Prototypical Point-level Prompt Tuning",
+    "motivation": "Parameter-efficient prompt tuning",
+    "novelty": "Prototypical Point-level Prompt Tuning",
+    "conclusion": "Prototypical Point-level Prompt Tuning",
+    "research_gap": "Prototypical Point-level Prompt Tuning",
+    "key_insight": "Prototypical Point-level Prompt Tuning",
+    "contributions": "Prototypical Point-level Prompt Tuning",
+    "methodology": "Prototypical Point-level Prompt Tuning",
+    "key_findings": "Prototypical Point-level Prompt Tuning"
+  }
+}

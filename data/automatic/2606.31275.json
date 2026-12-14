@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2606.31275",
+  "doi": null,
+  "title": "CLIMB: Centroid-Based Hierarchical Memory for Online Continual Self-Supervised Learning",
+  "year": 2026,
+  "venue": "CoLLAs",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "RRL",
+    "model-compression",
+    "prototype",
+    "prototype-learning",
+    "self-supervised-learning"
+  ],
+  "paper_id": "bcab81ac6b2aeed1c8fbcf05",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2606.31275v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.31275v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.31275",
+  "source_sha256": "86e91147c8bdf0e767f3ef7917fd54b31a28a3c042adfbfeb43b0092efa9ad83",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "CLIMB outperforms state-of-the-art OCSSL methods",
+    "conclusion": "CLIMB outperforms state-of-the-art OCSSL methods",
+    "key_findings": "CLIMB outperforms state-of-the-art OCSSL methods"
+  }
+}

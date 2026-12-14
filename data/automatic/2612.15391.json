@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2612.15391",
+  "doi": null,
+  "title": "Metric-Based Few-Shot Learning with Stochastic-Lyapunov Regularization",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "53930023c7ddf9f642f0d166",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2612.15391v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.15391v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.15391",
+  "source_sha256": "3022678bf0b11ff7a4ea3601b21776d782084f89e249116c612b238deca52b01",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to explain the behavior of prototypical networks",
+    "novelty": "Regularized recursion admits a Lyapunov function whose expectation is uniformly bounded",
+    "conclusion": "Regularized recursion admits a Lyapunov function whose expectation is uniformly bounded",
+    "contributions": "Regularized prototypes are confined and smooth",
+    "key_findings": "Regularized prototypes are confined and smooth"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2606.30190",
+  "doi": null,
+  "title": "Few-Shot Domain Incremental Learning via Continual Vision-Language Consolidation",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "continual-learning",
+    "few-shot-learning",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "44b5dcd4249fdea2f0e965f2",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2606.30190v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.30190v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.30190",
+  "source_sha256": "d13b774f2d4fba3256eeb79fd81f9181b9bca18fc7079717a4c635994cb58696",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "few-shot domain incremental learning",
+    "research_question": "The problem of extreme data shortages in the realm of domain-incremental learning",
+    "motivation": "to solve the problem of extreme data shortages",
+    "novelty": "Continual Vision-Language Consolidation",
+    "key_insight": "Continual Vision-Language Consolidation",
+    "contributions": "Continual Vision-Language Consolidation",
+    "methodology": "Continual Vision-Language Consolidation",
+    "key_findings": "A novel algorithm, namely Continual Vision-Language Consolidation (CVLC)"
+  }
+}

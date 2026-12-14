@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2506.05736",
+  "doi": null,
+  "title": "Generalized Incremental Learning under Concept Drift across Evolving Data Streams",
+  "year": 2026,
+  "venue": "Proceedings of the ACM Web Conference",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "continual-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "b0faf17c103e6d06ece00b4a",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2506.05736v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.05736v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.05736",
+  "source_sha256": "835277735e08688b1a260ebfebdb90964e8711ff6f4939a072e72ad9e2654433",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Calibrated Source-Free Adaptation",
+    "motivation": "to address the critical co-evolution of label spaces and distributions in open-environment streaming contexts",
+    "novelty": "Calibrated Source-Free Adaptation",
+    "conclusion": "Calibrated Source-Free Adaptation",
+    "key_insight": "Calibrated Source-Free Adaptation",
+    "contributions": "Calibrated Source-Free Adaptation",
+    "methodology": "Calibrated Source-Free Adaptation"
+  }
+}

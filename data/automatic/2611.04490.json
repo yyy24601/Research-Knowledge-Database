@@ -1,0 +1,41 @@
+{
+  "arxiv_id": "2611.04490",
+  "doi": null,
+  "title": "Polarimetric Scattering-Structure Contrastive Learning for Few-Shot HRRP Recognition",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "few-shot-learning",
+    "prototype-learning",
+    "self-supervised-learning"
+  ],
+  "paper_id": "9230ee4785d95947199df7f0",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2611.04490v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.04490v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.04490",
+  "source_sha256": "d64a913b59c450cae295e93f8a0ec025eb18800a95afc7adb039894aaccf4ba7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose polarimetric scattering-structure contrastive learning (PSS-CL) for few-shot high-resolution range profile recognition.",
+    "research_problem": "polarimetric scattering-structure contrastive learning",
+    "research_question": "polarimetric scattering-structure contrastive learning",
+    "motivation": "polarimetric scattering-structure contrastive learning",
+    "novelty": "polarimetric scattering-structure contrastive learning",
+    "research_gap": "polarimetric scattering-structure contrastive learning",
+    "key_insight": "polarimetric scattering-structure contrastive learning",
+    "contributions": "polarimetric scattering-structure contrastive learning",
+    "methodology": "polarimetric scattering-structure contrastive learning",
+    "key_findings": "polarimetric scattering-structure contrastive learning"
+  }
+}

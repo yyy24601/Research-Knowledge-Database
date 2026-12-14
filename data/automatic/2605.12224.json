@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2605.12224",
+  "doi": null,
+  "title": "Intrinsic Vicarious Conditioning for Deep Reinforcement Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "5cdad4178fd757265f274d69",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2605.12224v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.12224v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.12224",
+  "source_sha256": "cc5c62dd7cc9f323e100ce6955d9949fd10be77ba6e17a896c2653dafdb8f7ee",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Vicarious conditioning is an intrinsic reward mechanism for reinforcement learning.",
+    "motivation": "to overcome direct sampling limitation"
+  }
+}

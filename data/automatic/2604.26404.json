@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2604.26404",
+  "doi": null,
+  "title": "Decoupled Prototype Matching with Vision Foundation Models for Few-Shot Industrial Object Detection",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "cdb7336b33e01d44002b225d",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2604.26404v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.26404v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.26404",
+  "source_sha256": "15f841ce86fa725dec6b04ad93d46432f6989629099c2d642aded3664427c026",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A few-shot object detection framework",
+    "research_question": "A few-shot object detection framework",
+    "motivation": "To improve object detection performance",
+    "research_gap": "A few-shot object detection framework",
+    "contributions": "A few-shot object detection framework",
+    "key_findings": "A few-shot object detection framework that leverages vision foundation models"
+  }
+}

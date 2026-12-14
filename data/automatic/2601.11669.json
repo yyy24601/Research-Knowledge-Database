@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2601.11669",
+  "doi": null,
+  "title": "IPEC: Test-Time Incremental Prototype Enhancement Classifier for Few-Shot Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "88786e513cbde04cf601e9a9",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2601.11669v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.11669v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.11669",
+  "source_sha256": "6099a6b8682e24e81911b27afcab069c3ec2a69d19e10d21ca2c8b15a1b3c4cf",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "key_insight": "Incremental Prototype Enhancement Classifier"
+  }
+}

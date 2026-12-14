@@ -1,0 +1,41 @@
+{
+  "arxiv_id": "2609.09737",
+  "doi": null,
+  "title": "Distilling Image Prototypes for Guided Test-Time Adaptation",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "prototype",
+    "prototype-learning",
+    "regularization",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "3998a1b2f761a66670589c83",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2609.09737v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.09737v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.09737",
+  "source_sha256": "c518168855e88c9f6f77a1719dd7d0d5fb49982e9965c7bbbd436757bb25de90",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel framework for guided test-time adaptation.",
+    "research_problem": "Distilling Image Prototype for Guided Test-Time Adaptation",
+    "research_question": "Distilling Image Prototype for Guided Test-Time Adaptation",
+    "motivation": "to improve test-time adaptation",
+    "novelty": "DIPTTA significantly outperforms state-of-the-art methods",
+    "key_insight": "Distilling Image Prototype for Guided Test-Time Adaptation",
+    "contributions": "Distilling Image Prototype for Guided Test-Time Adaptation",
+    "methodology": "Distilling Image Prototype for Guided Test-Time Adaptation",
+    "key_findings": "A novel framework, Distilling Image Prototype for Guided Test-Time Adaptation"
+  }
+}

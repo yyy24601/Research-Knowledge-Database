@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2612.16430",
+  "doi": null,
+  "title": "Towards Robust Continual Learning with Semantic-Gradient Coherence",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "continual-learning",
+    "parameter-efficient-adaptation",
+    "prototype-learning"
+  ],
+  "paper_id": "f37349b3c1765290889a6e4f",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2612.16430v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.16430v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.16430",
+  "source_sha256": "51ee11c57aff28e36bfe765125fb7f25f1eaa4196677111ac61ff0d984f677f8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a dynamically expandable framework that addresses malicious supervision signals and mitigates forgetting within a CLDP paradigm.",
+    "research_problem": "Continual Learning under Data Poisoning",
+    "motivation": "A dynamically expandable framework that tackles malicious supervision signals and mitigates forgetting",
+    "contributions": "A dynamically expandable framework that tackles malicious supervision signals and mitigates forgetting",
+    "methodology": "Continual Learning under Data Poisoning",
+    "key_findings": "Gradient-Coherent Sample Recovery and Optimization"
+  }
+}

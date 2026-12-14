@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2603.06676",
+  "doi": null,
+  "title": "XAI and Few-shot-based Hybrid Classification Model for Plant Leaf Disease Prognosis",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "be1ad88324d20594d779fd97",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2603.06676v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.06676v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.06676",
+  "source_sha256": "f3506474900a0a743e7716e8568650a6e2ce61751270bb2287e9eb71767d7153",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "key_findings": "High accuracy, precision, recall, and F1-scores"
+  }
+}

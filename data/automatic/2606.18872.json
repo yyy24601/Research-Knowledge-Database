@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2606.18872",
+  "doi": null,
+  "title": "Bridging Single Distortion Artifacts and Multifactorial Clinical Quality: Few-shot Biparametric MRI Quality Assessment via Distortion-trained Prototypical Networks",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "66cd246815d9f9c402f9abc9",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2606.18872v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.18872v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.18872",
+  "source_sha256": "2927072237a565cc46d1759b2a2bcd50d3fa0b7c1f7ce64e8b955f74d1da73e6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A few-shot biparametric prototypical network for automated image quality assessment",
+    "research_problem": "A few-shot biparametric prototypical network for automated image quality assessment",
+    "research_question": "A few-shot biparametric prototypical network for automated image quality assessment",
+    "motivation": "to standardize clinical quality control in clinical workflows",
+    "novelty": "A few-shot biparametric prototypical network for automated image quality assessment",
+    "key_insight": "A few-shot biparametric prototypical network for automated image quality assessment",
+    "contributions": "A few-shot biparametric prototypical network for automated image quality assessment",
+    "methodology": "A few-shot biparametric prototypical network for automated image quality assessment",
+    "key_findings": "A few-shot biparametric prototypical network for automated image quality assessment"
+  }
+}

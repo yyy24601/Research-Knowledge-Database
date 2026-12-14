@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2609.06346",
+  "doi": null,
+  "title": "Robust Dynamic Expansion for Continual Learning under Backdoor Attacks via Purification and Selective Recovery",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "continual-learning",
+    "expert-routing",
+    "modular",
+    "prototype-learning"
+  ],
+  "paper_id": "4f0d82da35e4c7976a029e9c",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2609.06346v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.06346v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.06346",
+  "source_sha256": "9ffff0653c9f85ee2278eca0d03f5d37622150819407242a9942f039e33a9bd1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Continual Learning Under Backdoor Attack",
+    "research_question": "A challenging setting termed Continual Learning Under Backdoor Attack (CLUBA)",
+    "motivation": "to address a challenge to the stability, plasticity, and security of continual learners"
+  }
+}

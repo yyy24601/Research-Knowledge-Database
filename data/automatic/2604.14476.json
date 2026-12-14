@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2604.14476",
+  "doi": null,
+  "title": "ProtoAoA: Few-Shot Angle-of-Arrival Estimation using Prototypical Networks",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "27a8f43e144be5d80aab8eb9",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2604.14476v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.14476v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.14476",
+  "source_sha256": "f92d2ac0c8662692af8f8103bd315da3df2d1a4b72aa94f1f1f9c9a8d5fbb659",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Prototypical Networks for Angle-of-arrival Estimation",
+    "research_problem": "Prototypical Networks for Angle-of-arrival Estimation",
+    "motivation": "to improve the accuracy of AoA estimation",
+    "novelty": "Prototypical Networks for Angle-of-arrival Estimation",
+    "conclusion": "Prototypical Networks for Angle-of-arrival Estimation",
+    "contributions": "Prototypical Networks for Angle-of-arrival Estimation",
+    "key_findings": "Prototypical Networks for Angle-of-arrival Classification"
+  }
+}

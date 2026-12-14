@@ -1,0 +1,43 @@
+{
+  "arxiv_id": "2602.23533",
+  "doi": null,
+  "title": "Few-Shot Continual Learning for 3D Brain MRI with Frozen Foundation Models",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "continual-learning",
+    "few-shot-learning",
+    "foundation-model",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "76420723056883513babfdff",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2602.23533v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.23533v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.23533",
+  "source_sha256": "54362cf136f60b4053b23d95cd74011762bc7c1a30a48c0d474266e576da2aea",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Frozen foundation models with task-specific Low-Rank Adaptation modules achieve the best balance between training and memory in a few-shot continual learning environment.",
+    "research_problem": "Few-shot continual learning for 3D brain MRI",
+    "research_question": "Frozen foundation models with task-specific Low-Rank Adaptation modules",
+    "motivation": "to improve the quality of 3D brain MRI",
+    "novelty": "Frozen foundation models with task-specific Low-Rank Adaptation modules achieve the best balanced performance across both tasks",
+    "conclusion": "Frozen foundation models with task-specific Low-Rank Adaptation modules achieve the best balanced performance across both tasks",
+    "research_gap": "Frozen foundation models with task-specific Low-Rank Adaptation modules",
+    "key_insight": "Frozen foundation models with task-specific Low-Rank Adaptation modules",
+    "contributions": "Frozen foundation models with task-specific Low-Rank Adaptation modules achieve the best balanced performance across both tasks",
+    "methodology": "Frozen foundation models with task-specific Low-Rank Adaptation modules",
+    "key_findings": "Frozen foundation models with task-specific Low-Rank Adaptation modules achieve the best balanced performance across both tasks"
+  }
+}

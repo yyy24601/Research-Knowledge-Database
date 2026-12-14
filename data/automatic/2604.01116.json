@@ -1,0 +1,41 @@
+{
+  "arxiv_id": "2604.01116",
+  "doi": null,
+  "title": "ProTPS: Prototype-Guided Text Prompt Selection for Continual Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "parameter-efficient",
+    "prototype",
+    "prototype-learning"
+  ],
+  "paper_id": "759bc4674398fedf7bd614a7",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2604.01116v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.01116v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.01116",
+  "source_sha256": "43f68bf65f5dcff4958e0ec1e799b447e6aaa2bdbce8daac089fd4c26b5246a3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Prototype-guided Text Prompt Selection (ProTPS)'' is a novel approach to learning unique text prompts.",
+    "research_problem": "Prototype-guided Text Prompt Selection",
+    "research_question": "Prototype-guided Text Prompt Selection",
+    "motivation": "to improve the training flexibility",
+    "novelty": "Prototype-guided Text Prompt Selection",
+    "conclusion": "Prototype-guided Text Prompt Selection",
+    "key_insight": "Prototype-guided Text Prompt Selection",
+    "contributions": "Prototype-guided Text Prompt Selection",
+    "methodology": "Prototype-guided Text Prompt Selection",
+    "key_findings": "Prototype-guided Text Prompt Selection"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2610.38577",
+  "doi": null,
+  "title": "Episodic looking - using reinforcement learning to bias perception enhances few-shot and continual learning with protection from forgetting",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "few-shot-learning"
+  ],
+  "paper_id": "705799f63dea6539485b6985",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2610.38577v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.38577v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.38577",
+  "source_sha256": "1249042c0ec658e8ed940aa38aefae39c9f1abc331c6c6516bfa5df0523cbd3a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A Complementary Learning System architecture for a Short-Term Memory",
+    "research_problem": "A solution based on the Complementary Learning System architecture",
+    "research_question": "A solution based on the Complementary Learning System architecture",
+    "motivation": "A solution based on the Complementary Learning System architecture",
+    "research_gap": "A solution based on the Complementary Learning System architecture",
+    "key_insight": "Complementary Learning System architecture",
+    "contributions": "A solution based on the Complementary Learning System architecture",
+    "methodology": "Complementary Learning System architecture",
+    "key_findings": "A Complementary Learning System architecture",
+    "future_work": "A solution based on the Complementary Learning System architecture"
+  }
+}

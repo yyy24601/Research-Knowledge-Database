@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2608.01334",
+  "doi": null,
+  "title": "SphereVideo: Prototype-anchored Hyperspherical Boundary for Continual AI-generated Video Detection",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "prototype",
+    "prototype-learning"
+  ],
+  "paper_id": "3584a4bc1bd0a307f1889bc4",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2608.01334v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.01334v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.01334",
+  "source_sha256": "fc36c32e6b8bbac8a0f4329b56826766481219f181df6a4dc1dae34ceb603203",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "SphereVideo is a novel CL framework for AIGV detection"
+  }
+}

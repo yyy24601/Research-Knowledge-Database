@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2610.18209",
+  "doi": null,
+  "title": "Closing the Estimation Gap: Training-Free Transductive Inference for Cross-Domain Few-Shot Action Recognition",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "693b980e0ceb8cc0d9507498",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2610.18209v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.18209v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.18209",
+  "source_sha256": "a80c96975b25a81449c69763382e2d6b7f075f620954ba335e475d9a13d26f66",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose TRACE, a training-free transductive inference framework that improves test-time estimation without modifying the backbone.",
+    "research_problem": "TRACE improves test-time estimation without modifying the backbone",
+    "research_question": "We propose TRACE, a training-free transductive inference framework that improves test-time estimation without modifying the backbone",
+    "motivation": "to improve test-time estimation",
+    "novelty": "TRACE improves test-time estimation without modifying the backbone",
+    "conclusion": "TRACE improves test-time estimation without modifying the backbone",
+    "research_gap": "TRACE improves test-time estimation without modifying the backbone",
+    "contributions": "TRACE improves test-time estimation without modifying the backbone",
+    "key_findings": "Improves test-time estimation without modifying the backbone"
+  }
+}

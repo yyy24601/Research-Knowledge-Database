@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2606.16325",
+  "doi": null,
+  "title": "Attention-Based Prototype Calibration for Multi-Rater Few-Shot Medical Image Segmentation",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "8638307d88ebde00a13a832a",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2606.16325v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.16325v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.16325",
+  "source_sha256": "63c7a8a211cf8afb53f4275e9bf47bad89e4356130579a48945119915b05591e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Attention-based prototype calibration for few-shot multi-rater segmentation",
+    "research_question": "Attention-based prototype calibration framework for few-shot multi-rater segmentation",
+    "motivation": "Attention-based prototype calibration for few-shot multi-rater segmentation",
+    "research_gap": "Attention-based prototype calibration framework for few-shot multi-rater segmentation",
+    "key_insight": "Attention-based prototype calibration framework for few-shot multi-rater segmentation",
+    "contributions": "Attention-based prototype calibration for few-shot multi-rater segmentation",
+    "methodology": "Attention-based prototype calibration framework",
+    "key_findings": "Attention-based prototype calibration for few-shot multi-rater segmentation"
+  }
+}

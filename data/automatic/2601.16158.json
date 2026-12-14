@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2601.16158",
+  "doi": null,
+  "title": "Domain-Incremental Continual Learning for Robust and Efficient Keyword Spotting in Resource Constrained Systems",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "continual-learning",
+    "domain-il",
+    "prototype-learning"
+  ],
+  "paper_id": "5d4a1d42c15b0a586504b2c9",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2601.16158v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.16158v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.16158",
+  "source_sha256": "7b1e05239c13666255ed59cb78f02e677937696f273e3aad69c4bbdf330b1c41",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A framework for continual learning for keyword spotting systems with small footprint models deployed on edge devices.",
+    "motivation": "A framework for continual learning",
+    "key_insight": "A comprehensive framework for continual learning",
+    "methodology": "A comprehensive framework for continual learning"
+  }
+}

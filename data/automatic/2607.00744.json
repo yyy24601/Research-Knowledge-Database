@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2607.00744",
+  "doi": null,
+  "title": "Prototype Memory-Guided Training-Free Anomaly Classification and Localization in Prenatal Ultrasound",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "6fbb474fc218ff0b0349bb5b",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2607.00744v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.00744v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.00744",
+  "source_sha256": "d98fc2a1f95bc286eb8386bc307161619f3191d0835baf1b555a82579189ae82",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Prenatal anomaly classification and localization",
+    "motivation": "to improve classification and localization of prenatal ultrasound"
+  }
+}

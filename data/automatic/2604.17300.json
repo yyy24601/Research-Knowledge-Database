@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2604.17300",
+  "doi": null,
+  "title": "Chaos-Enhanced Prototypical Networks for Few-Shot Medical Image Classification",
+  "year": 2026,
+  "venue": "International Journal of Computational Intelligence Systems",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "6db5e5aee2e8494b0a495497",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2604.17300v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.17300v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.17300",
+  "source_sha256": "ef20547d547ba3d21c7472a3973c867b472e17a4ed2a602b9360c4e85afb3bfa",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a non-linear logistic chaos module for a non-linear neural model for a neural model for brain tumor classification.",
+    "research_question": "Using a non-linear Logistic Chaos Module",
+    "motivation": "to improve the quality of brain tumor classification",
+    "conclusion": "We propose a non-linear logistic chaos module to improve the performance of few-shot learning",
+    "contributions": "Using Chaos-Enhanced ProtoNet"
+  }
+}

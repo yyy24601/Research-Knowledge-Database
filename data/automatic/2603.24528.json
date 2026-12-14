@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2603.24528",
+  "doi": null,
+  "title": "Project and Mix: Task-Semantic Prototypes for Few-Shot Image Classification",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "bb0f45edaa8c07d0ce7ce997",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2603.24528v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.24528v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.24528",
+  "source_sha256": "42f4983dd919556d5e11c87d731f227413f473b9d728932dcaf03b57e7cea383",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We combine task-semantic mixed prototype classifier and anisotropic image-specific classifier to improve few-shot classification.",
+    "motivation": "To improve few-shot classification",
+    "conclusion": "We combine task-semantic mixed prototype classifier and an anisotropic image-specific classifier to improve few-shot classification.",
+    "key_findings": "We combine task-semantic mixed prototype classifier and an anisotropic image-specific classifier to improve few-shot classification."
+  }
+}

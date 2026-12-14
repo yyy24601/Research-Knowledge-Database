@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2609.05242",
+  "doi": null,
+  "title": "Few-Shot Video Recognition via Hierarchical Metric Learning",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "4961fd5b0a9302a4e453a56c",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2609.05242v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.05242v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.05242",
+  "source_sha256": "e6b0b1e95cc6ffad0b9fea906626d84d072ccf6f22c90d77cbfdc0bed71a844d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel hierarchical metric learning method for few-shot action recognition.",
+    "research_problem": "Hierarchical metric learning for few-shot action recognition",
+    "research_question": "A novel method, hierarchical metric learning for few-shot action recognition",
+    "novelty": "Hierarchical metric learning for Few-shot Action Recognition",
+    "conclusion": "Hierarchical metric learning for few-shot action recognition",
+    "key_insight": "Hierarchical metric learning for few-shot action recognition",
+    "contributions": "Hierarchical metric learning for Few-shot Action Recognition",
+    "methodology": "Hierarchical metric learning for few-shot action recognition",
+    "key_findings": "Hierarchical metric learning for few-shot action recognition"
+  }
+}

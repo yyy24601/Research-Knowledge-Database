@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2608.10464",
+  "doi": null,
+  "title": "Quantum Incremental Learning with Mixed State Prototypes",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "continual-learning",
+    "prototype",
+    "prototype-learning"
+  ],
+  "paper_id": "25d0e45c08437861f060f4e2",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2608.10464v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.10464v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.10464",
+  "source_sha256": "1f2525ed7720b6240b3cbfa55c2d8dabc287969733fa7aa1fe589f5846a15f2c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A new quantum incremental learning framework based on trainable mixed-state prototypes",
+    "contributions": "The use of mixed-state prototypes"
+  }
+}

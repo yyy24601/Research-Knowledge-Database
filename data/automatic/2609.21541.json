@@ -1,0 +1,42 @@
+{
+  "arxiv_id": "2609.21541",
+  "doi": null,
+  "title": "Purification and Regulation: Comorbidity-Aware Multi-Label Few-Shot Learning for Medical Image Classification",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "few-shot-learning",
+    "meta-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "5f4500630d39a0cb83f0ffa7",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2609.21541v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.21541v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.21541",
+  "source_sha256": "1f014ebf41209d18e5d072dbbeddb776cfb22ef473bd707c2aff6a9eedae346c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Prototype Purification and Regulation (PPR) is a novel MLFSL framework for medical image analysis.",
+    "research_problem": "Prototype Purification and Regulation",
+    "research_question": "Prototype Purification and Regulation",
+    "motivation": "Prototype Purification and Regulation",
+    "novelty": "Prototype Purification and Regulation",
+    "conclusion": "Prototype Purification and Regulation (PPR) is a novel MLFSL framework for medical image analysis.",
+    "research_gap": "Prototype Purification and Regulation",
+    "key_insight": "Prototype Purification and Regulation",
+    "contributions": "Prototype Purification and Regulation",
+    "methodology": "Prototype Purification and Regulation",
+    "key_findings": "Prototype Purification and Regulation"
+  }
+}

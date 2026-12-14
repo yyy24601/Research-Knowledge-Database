@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2604.13465",
+  "doi": null,
+  "title": "Adaptive Unknown Fault Detection and Few-Shot Continual Learning for Condition Monitoring in Ultrasonic Metal Welding",
+  "year": 2026,
+  "venue": "Machine Learning: Engineering",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "few-shot-learning"
+  ],
+  "paper_id": "867f0d50ec8114c1d1925c88",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2604.13465v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.13465v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.13465",
+  "source_sha256": "18e67e33fc0f9d30e2ed68060669af284bfb3742761c1b3041e1ca3b62051af3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel adaptive condition monitoring approach for ultrasonic metal welding.",
+    "research_question": "A scalable solution for continuous learning in condition monitoring",
+    "motivation": "To address the challenge of continuous learning for UMW",
+    "novelty": "A scalable solution for continuous learning in UMW",
+    "conclusion": "A scalable solution for continuous learning in UMW",
+    "research_gap": "A scalable solution for continuous learning in UMW",
+    "methodology": "A scalable solution for continuous learning in UMW",
+    "key_findings": "A scalable solution for continuous learning in UMW"
+  }
+}

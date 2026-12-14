@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2605.13075",
+  "doi": null,
+  "title": "Scaling few-shot spoken word classification with generative meta-continual learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "few-shot-learning"
+  ],
+  "paper_id": "e54a3c38343714b38e0d5f89",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2605.13075v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.13075v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.13075",
+  "source_sha256": "2e7ed7e2c590c1b0eb490626eeb1da63b00b6f74844a66495838908de8d755d3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A few-shot spoken word classification model can be trained to distinguish between 1000 classes by a single shot.",
+    "research_problem": "A few-shot spoken word classification",
+    "research_question": "A few-shot spoken word classification",
+    "motivation": "A few-shot spoken word classification",
+    "key_insight": "A Scalable Few-Shot Classification",
+    "contributions": "A Scalable Few-Shot Classification",
+    "methodology": "Generative Meta-Continual Learning",
+    "key_findings": "A few-shot spoken word classification model can be trained to distinguish between 1000 classes"
+  }
+}
