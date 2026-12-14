@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2412.00082",
+  "doi": null,
+  "title": "PL-DCP: A Pairwise Learning framework with Domain and Class Prototypes for EEG emotion recognition under unseen target conditions",
+  "year": 2026,
+  "venue": "Neurocomputing",
+  "ccf": "C",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "9b16c90c6a4bcd471fffb059",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2412.00082v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2412.00082v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2412.00082",
+  "source_sha256": "23cdf8d1cb5969b5564e29a678f9791971094d9c90218f093aa324446edfe2e4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Emotion recognition under unseen target conditions",
+    "research_question": "Emotion recognition under unseen target conditions",
+    "novelty": "The PL-DCP model achieves slightly better performance than the deep transfer learning method",
+    "research_gap": "EEG emotion recognition under unseen target conditions"
+  }
+}

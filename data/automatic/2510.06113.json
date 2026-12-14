@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2510.06113",
+  "doi": null,
+  "title": "Multimodal Feature Prototype Learning for Interpretable and Discriminative Cancer Survival Prediction",
+  "year": 2026,
+  "venue": "IEEE Journal of Biomedical and Health Informatics",
+  "ccf": "C",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "a3425c9fa882abddae8b651d",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2510.06113v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.06113v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.06113",
+  "source_sha256": "c69ba963c0efcd753030d8cb521277f71c9f233ffb08be568287f88b8c741eba",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel multimodal framework for prototyping cancer survival prediction.",
+    "research_question": "A prototype-based multimodal framework",
+    "motivation": "to enhance cancer survival prediction",
+    "research_gap": "A novel prototype-based multimodal framework, FeatProto",
+    "key_findings": "A novel prototype-based multimodal framework"
+  }
+}

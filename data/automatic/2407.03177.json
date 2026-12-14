@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2407.03177",
+  "doi": null,
+  "title": "A Spatial-Spectral and Temporal Dual Prototype Network for Motor Imagery Brain-Computer Interface",
+  "year": 2025,
+  "venue": "Knowledge-Based Systems",
+  "ccf": "C",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "240b661c9eaf1eeb16c795b5",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2407.03177v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.03177v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.03177",
+  "source_sha256": "c58f0a7a59ddd2898da1e7bfc055b38bca52548476efad8c3b1960158d3036eb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "spatial-spectral and temporal dual prototype network",
+    "motivation": "to improve the model's generalization ability",
+    "research_gap": "spatial-spectral and temporal dual prototype network",
+    "key_insight": "spatial-spectral and temporal dual prototype network",
+    "contributions": "spatial-spectral and temporal dual prototype network",
+    "methodology": "spatial-spectral and temporal dual prototype network"
+  }
+}

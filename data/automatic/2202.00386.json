@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2202.00386",
+  "doi": "10.1007/s11042-020-10485-5",
+  "title": "A Comparative Study of Calibration Methods for Imbalanced Class Incremental Learning",
+  "year": 2021,
+  "venue": "Multimedia Tools and Applications",
+  "ccf": "C",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "uncertainty"
+  ],
+  "paper_id": "4faec2ae3e3573cd537edd73",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2202.00386v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2202.00386v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2202.00386",
+  "source_sha256": "dcbb87b2c766c2de8e274489321503f043f8f2ed0e8877c44f0914032762329f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We study the problem of learning incrementally from imbalanced datasets.",
+    "research_problem": "Learning incrementally from imbalanced datasets",
+    "research_question": "The problem of learning incrementally from imbalanced datasets",
+    "motivation": "to learn incrementally from imbalanced datasets",
+    "novelty": "We evaluate a comprehensive set of score calibration methods to reduce the loss function of incremental learning algorithms.",
+    "key_insight": "Learning incrementally from imbalanced datasets",
+    "contributions": "Learning incrementally from imbalanced datasets",
+    "key_findings": "We evaluate a comprehensive set of score calibration methods to reduce the score prediction bias in favor of new classes"
+  }
+}

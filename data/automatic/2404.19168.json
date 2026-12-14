@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2404.19168",
+  "doi": null,
+  "title": "PEVA-Net: Prompt-Enhanced View Aggregation Network for Zero/Few-Shot Multi-View 3D Shape Recognition",
+  "year": 2025,
+  "venue": "Neurocomputing",
+  "ccf": "C",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "ec3e8924bafb3b8407adcc34",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2404.19168v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.19168v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.19168",
+  "source_sha256": "71f75710b4959eaf5368851fa681e1c935262835b77f0f963e1ca3197b519ccf",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To address zero/few-shot 3D shape recognition under zero/few-shot scenarios."
+  }
+}

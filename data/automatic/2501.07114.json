@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2501.07114",
+  "doi": "10.1016/j.neucom.2026.132775",
+  "title": "Semantically Guided Dynamic Visual Prototype Refinement for Compositional Zero-Shot Learning",
+  "year": 2026,
+  "venue": "Neurocomputing",
+  "ccf": "C",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "8c0008550b2eb995d1adeed4",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2501.07114v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.07114v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.07114",
+  "source_sha256": "32413c48e1216f2371c54b2be7fd017d55399c4fc6103054c2af768d4d0bc727",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Duplex is a framework for dynamic local-graph refinement of visual prototypes.",
+    "motivation": "to improve compositional generalization"
+  }
+}

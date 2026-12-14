@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2504.10296",
+  "doi": null,
+  "title": "Siamese Network with Dual Attention for EEG-Driven Social Learning: Bridging the Human-Robot Gap in Long-Tail Autonomous Driving",
+  "year": 2025,
+  "venue": "Expert Systems with Applications",
+  "ccf": "C",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "91c861d007122222d8d5820c",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2504.10296v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.10296v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.10296",
+  "source_sha256": "9b1c8120db316968b18929d3b7552f6e2886637c21b730760aeb4e32484692bc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A brain-computer interface framework that enables classification of Electroencephalogram signals to detect cognitively demanding and safety-critical events",
+    "research_question": "A brain-computer interface framework that enables classification of Electroencephalogram signals to detect cognitively demanding and safety-critical events",
+    "motivation": "A timely and motivating co-robotic engineering application",
+    "novelty": "A brain-computer interface framework that enables classification of Electroencephalogram signals to detect cognitively demanding and safety-critical events",
+    "conclusion": "A brain-computer interface framework that enables classification of Electroencephalogram signals to detect cognitively demanding and safety-critical events",
+    "research_gap": "A brain-computer interface framework that enables classification of Electroencephalogram signals to detect cognitively demanding and safety-critical events",
+    "key_insight": "A brain-computer interface framework that enables classification of Electroencephalogram signals to detect cognitively demanding and safety-critical events",
+    "contributions": "A brain-computer interface framework that enables classification of Electroencephalogram signals to detect cognitively demanding and safety-critical events",
+    "methodology": "A brain-computer interface framework",
+    "key_findings": "A neural-computer interface framework for cognitive robotics"
+  }
+}

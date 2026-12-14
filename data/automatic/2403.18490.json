@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2403.18490",
+  "doi": "10.1016/j.neucom.2025.130791",
+  "title": "I2CKD : Intra- and Inter-Class Knowledge Distillation for Semantic Segmentation",
+  "year": 2025,
+  "venue": "Neurocomputing",
+  "ccf": "C",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "ee319072debfb681e52e61ba",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2403.18490v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.18490v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.18490",
+  "source_sha256": "064e01a38a715a3270c0ba11b396035c7a7252bc934d0a4cb8ffc2306403d3e8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A knowledge distillation method for image semantic segmentation.",
+    "research_problem": "A knowledge distillation method for image semantic segmentation",
+    "research_question": "A knowledge distillation method",
+    "motivation": "A knowledge distillation method for image semantic segmentation",
+    "novelty": "A knowledge distillation method tailored for image semantic segmentation",
+    "conclusion": "A knowledge distillation method for image semantic segmentation",
+    "key_insight": "A knowledge distillation method",
+    "methodology": "A knowledge distillation method",
+    "key_findings": "A knowledge distillation method for image semantic segmentation"
+  }
+}

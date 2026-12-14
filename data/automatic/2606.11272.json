@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2606.11272",
+  "doi": "10.1016/j.neucom.2026.133929",
+  "title": "Federated continual learning: A comprehensive survey on lifelong and privacy-preserving learning over distributed and non-stationary data",
+  "year": 2026,
+  "venue": "Neurocomputing",
+  "ccf": "C",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "continual-learning",
+    "federated-learning",
+    "survey"
+  ],
+  "paper_id": "4bc1ccd0762c74dbab496734",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2606.11272v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.11272v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.11272",
+  "source_sha256": "a8c1521f58e213ca1053dcdbbf09d7245261520a13ae3b606fd95a5b8945578f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A comprehensive and systematic overview of Federated Continual Learning (FCL)",
+    "research_question": "A comprehensive and systematic overview of Federated Continual Learning",
+    "motivation": "A comprehensive and systematic overview of Federated Continual Learning",
+    "novelty": "A comprehensive and systematic overview of Federated Continual Learning",
+    "conclusion": "A comprehensive and systematic overview of Federated Continual Learning",
+    "research_gap": "A comprehensive and systematic overview of Federated Continual Learning",
+    "contributions": "A comprehensive and systematic overview of Federated Continual Learning",
+    "key_findings": "A comprehensive and systematic overview of Federated Continual Learning"
+  }
+}

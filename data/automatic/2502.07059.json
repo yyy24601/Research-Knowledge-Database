@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2502.07059",
+  "doi": "10.1016/j.neucom.2025.130844",
+  "title": "Federated Continual Learning: Concepts, Challenges, and Solutions",
+  "year": 2025,
+  "venue": "Neurocomputing",
+  "ccf": "C",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "continual-learning",
+    "federated-learning"
+  ],
+  "paper_id": "e93406f835c926b1867a4930",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2502.07059v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.07059v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.07059",
+  "source_sha256": "ebd809ecee43a076a9413a1844f316caca6f7ceedd9e753ed5a81a2070e9151b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A comprehensive review of federated continuous learning (FCL) systems.",
+    "research_question": "A comprehensive review of Federated Continual Learning",
+    "motivation": "to provide a comprehensive review of federated continual learning",
+    "novelty": "A comprehensive review of Federated Continual Learning",
+    "conclusion": "This survey provides a comprehensive review of Federated Continual Learning (FCL)",
+    "contributions": "A comprehensive review of Federated Continual Learning",
+    "key_findings": "A comprehensive review of Federated Continual Learning"
+  }
+}

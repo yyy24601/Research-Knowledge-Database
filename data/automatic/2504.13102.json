@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2504.13102",
+  "doi": "10.1016/j.eswa.2026.131597",
+  "title": "A Multi-task Learning Balanced Attention Convolutional Neural Network Model for Few-shot Underwater Acoustic Target Recognition",
+  "year": 2026,
+  "venue": "Expert Systems with Applications",
+  "ccf": "C",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "multi-task-learning"
+  ],
+  "paper_id": "c485a7c08a2d9cabaf176f19",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2504.13102v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.13102v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.13102",
+  "source_sha256": "3f7c0421b9858dbcc3e0374ade658a97b24f716d4ae11172aadea355721c3f44",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A multi-task balanced channel attention convolutional neural network",
+    "motivation": "to improve target classification and feature reconstruction tasks",
+    "novelty": "A multi-task balanced channel attention convolutional neural network",
+    "research_gap": "A multi-task balanced channel attention convolutional neural network",
+    "key_insight": "A multi-task balanced channel attention convolutional neural network",
+    "contributions": "A multi-task balanced channel attention convolutional neural network"
+  }
+}

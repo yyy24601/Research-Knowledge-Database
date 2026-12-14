@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2505.04947",
+  "doi": null,
+  "title": "DFPL: Decentralized Federated Prototype Learning Across Heterogeneous Data Distributions",
+  "year": 2026,
+  "venue": "IEEE Internet of Things Journal",
+  "ccf": "C",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "federated-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "e77856f00749c2a0f0332c9c",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2505.04947v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.04947v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.04947",
+  "source_sha256": "309b49f746b11bf70e0895feaf3d6d6ad164ec17284b2a0f84e0135efc1b228e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A decentralized federated prototype learning framework that significantly improves the performance of Decentralized Federated Learning under heterogeneous data distributions.",
+    "research_question": "A decentralized federated prototype learning framework",
+    "motivation": "to improve the performance of Decentralized Federated Learning",
+    "novelty": "DFPL significantly improves the performance of Decentralized Federated Learning under heterogeneous data distributions",
+    "conclusion": "A decentralized federated prototype learning framework",
+    "contributions": "DFPL significantly improves the performance of Decentralized Federated Learning under heterogeneous data distributions",
+    "key_findings": "A decentralized federated prototype learning framework"
+  }
+}

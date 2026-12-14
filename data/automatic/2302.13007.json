@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2302.13007",
+  "doi": null,
+  "title": "AugGPT: Leveraging ChatGPT for Text Data Augmentation",
+  "year": 2025,
+  "venue": "IEEE Transactions on Big Data",
+  "ccf": "C",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "69f5b1013907c59379599c9b",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2302.13007v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2302.13007v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2302.13007",
+  "source_sha256": "b2abaf5033d223a95089fc1e96ee3f62e4760ba553e5f5b6366c55d16a1b912a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "AugGPT is a text data augmentation approach based on ChatGPT.",
+    "research_question": "A text data augmentation approach based on ChatGPT",
+    "motivation": "to improve the accuracy and distribution of text data augmentation"
+  }
+}

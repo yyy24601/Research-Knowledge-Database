@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2412.04291",
+  "doi": null,
+  "title": "Evolutionary Pre-Prompt Optimization for Mathematical Reasoning",
+  "year": 2026,
+  "venue": "ACM Transactions on Evolutionary Learning and Optimization",
+  "ccf": "C",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "915ca3f705912cd1d94b23a3",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2412.04291v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2412.04291v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2412.04291",
+  "source_sha256": "67e8fd5445c822129d36ba030950d7e560b11de940f3133f4a9f855717a46787",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "optimization of example selection for designing effective CoT pre-prompts",
+    "research_question": "The optimization of example selection for designing effective CoT pre-prompts",
+    "motivation": "to improve effectiveness and feasibility",
+    "novelty": "Evolutionary Pre-Prompt Optimization",
+    "key_insight": "Evolutionary Pre-Prompt Optimization",
+    "contributions": "Evolutionary Pre-Prompt Optimization",
+    "methodology": "Evolutionary Pre-Prompt Optimization",
+    "key_findings": "Evolutionary Pre-Prompt Optimization"
+  }
+}

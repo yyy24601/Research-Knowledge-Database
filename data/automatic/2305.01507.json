@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2305.01507",
+  "doi": "10.1007/s00521-026-11907-5",
+  "title": "A Parameter-free Adaptive Resonance Theory-based Topological Clustering Algorithm Capable of Continual Learning",
+  "year": 2026,
+  "venue": "Neural Computing and Applications",
+  "ccf": "C",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "3c1a5fe66e37430625ad92ed",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2305.01507v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.01507v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.01507",
+  "source_sha256": "a85a20354853ad7f2dad28d0b894d5c5f372e2c402b42b3659f6ee2ed621178f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve clustering performance",
+    "methodology": "ART-based topological clustering algorithm"
+  }
+}

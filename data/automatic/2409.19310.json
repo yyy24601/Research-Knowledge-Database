@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2409.19310",
+  "doi": "10.1016/j.jisa.2026.104517",
+  "title": "Model X-Ray: Detection of Hidden Malware in AI Model Weights using Few Shot Learning",
+  "year": 2026,
+  "venue": "Journal of Information Security and Applications",
+  "ccf": "C",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "19d5a3e02a17fa7027b890ff",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2409.19310v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.19310v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.19310",
+  "source_sha256": "81d05a1b2fed425a01f05cb77150c16657fe5f1bbc53d41f2ca73a6ad4cb22fa",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel image representation for steganographic attacks",
+    "research_problem": "Ensuring the security of AI models",
+    "research_question": "ensuring the security of AI models",
+    "motivation": "To improve the security of AI models",
+    "novelty": "enables us to create practical models",
+    "research_gap": "state-of-the-art detection techniques",
+    "contributions": "Enhanced security of AI models",
+    "key_findings": "Detecting novel spread-spectrum steganography attacks"
+  }
+}

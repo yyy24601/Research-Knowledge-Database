@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2612.01292",
+  "doi": "10.1109/jbhi.2026.3656447",
+  "title": "TKRL: Targeted Knowledge Rectification Learning Against Teacher-Originated Defects in Domain Continual Segmentation",
+  "year": 2026,
+  "venue": "IEEE Journal of Biomedical and Health Informatics",
+  "ccf": "C",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "model-compression"
+  ],
+  "paper_id": "5252cd1f8c82a237b8488d3f",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2612.01292v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.01292v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.01292",
+  "source_sha256": "73f6da8a08a5cc1492de10ee837ea74bd57fc85345d680babd76039537c06901",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Targeted Knowledge Rectification Learning framework",
+    "research_question": "Targeted Knowledge Rectification Learning framework",
+    "motivation": "to address catastrophic forgetting",
+    "novelty": "Targeted Knowledge Rectification Learning framework",
+    "conclusion": "Targeted Knowledge Rectification Learning framework",
+    "research_gap": "Targeted Knowledge Rectification Learning framework",
+    "key_insight": "Targeted Knowledge Rectification Learning framework",
+    "contributions": "Targeted Knowledge Rectification Learning framework",
+    "methodology": "Targeted Knowledge Rectification Learning framework",
+    "key_findings": "Targeted Knowledge Rectification Learning framework"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2506.03461",
+  "doi": null,
+  "title": "RoNFA: Robust Neural Field-based Approach for Few-Shot Image Classification with Noisy Labels",
+  "year": 2025,
+  "venue": "Pattern Recognition Letters",
+  "ccf": "C",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "31ea4c65101f0c3239e73bbd",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2506.03461v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.03461v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.03461",
+  "source_sha256": "85dd5372c8bf3c9b2d042d99398b641de4180adfb6e05437e8fc9fbe90ecbbeb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel neural field-based image approach for few-shot learning with noisy labels.",
+    "research_problem": "A novel neural field-based image approach for few-shot image classification with noisy labels",
+    "research_question": "A novel robust neural field-based image approach for few-shot image classification with noisy labels",
+    "motivation": "A novel neural field-based image approach for few-shot learning with noisy labels",
+    "novelty": "A novel robust neural field-based image approach for few-shot image classification with noisy labels",
+    "conclusion": "A novel robust neural field-based image approach for few-shot image classification with noisy labels",
+    "key_insight": "A novel neural field-based image approach for few-shot image classification with noisy labels",
+    "contributions": "A novel robust neural field-based image approach for few-shot image classification with noisy labels",
+    "methodology": "A novel neural field-based image approach for few-shot image classification with noisy labels",
+    "key_findings": "A novel neural field-based image approach for few-shot image classification with noisy labels"
+  }
+}

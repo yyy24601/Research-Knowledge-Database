@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2509.13084",
+  "doi": "10.1016/j.knosys.2025.114454",
+  "title": "Enhancing Dual Network Based Semi-Supervised Medical Image Segmentation with Uncertainty-Guided Pseudo-Labeling",
+  "year": 2025,
+  "venue": "Knowledge-Based Systems",
+  "ccf": "C",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "e8dd9077bc89da4852e8ae29",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2509.13084v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.13084v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.13084",
+  "source_sha256": "9e29155925a04a5996525b5792210e3cc24bdde19df0bfb7311cf95624731d06",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to alleviate the noise of pseudo-labels and insufficient supervision within the feature space"
+  }
+}

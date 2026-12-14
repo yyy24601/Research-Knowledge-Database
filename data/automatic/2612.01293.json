@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2612.01293",
+  "doi": "10.1109/jbhi.2025.3584068",
+  "title": "Causality-Adjusted Data Augmentation for Domain Continual Medical Image Segmentation",
+  "year": 2026,
+  "venue": "IEEE Journal of Biomedical and Health Informatics",
+  "ccf": "C",
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "300c3bb08899efd52126e8a3",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2612.01293v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.01293v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.01293",
+  "source_sha256": "36cadc66544e6b14961b8344b79b656fd17e275e1718d336d52aab9db06861e4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel causal intervention strategy for domain continuous medical image segmentation.",
+    "research_problem": "Causality-Adjusted Data Augmentation",
+    "motivation": "to address catastrophic forgetting",
+    "conclusion": "CauAug mitigates catastrophic forgetting and surpasses existing methods in domain continual medical image segmentation",
+    "key_insight": "Causality-Adjusted Data Augmentation",
+    "contributions": "CauAug mitigates catastrophic forgetting and surpasses existing methods in domain continual medical image segmentation"
+  }
+}

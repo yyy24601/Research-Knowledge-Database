@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2405.03722",
+  "doi": null,
+  "title": "Class-relevant Patch Embedding Selection for Few-Shot Image Classification",
+  "year": 2026,
+  "venue": "Image and Vision Computing",
+  "ccf": "C",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "96b04e4d055e699c4cb03e92",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2405.03722v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.03722v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.03722",
+  "source_sha256": "88d4e4883481ca26652ba21beba62b991bde74aa01a2012768154825349f3118",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel method for selecting class-relevant patch embeddings.",
+    "research_problem": "A novel method for selecting class-relevant patch embeddings",
+    "research_question": "We propose a novel method for selecting class-relevant patch embeddings",
+    "motivation": "To address the challenge of class-relevant patch embeddings",
+    "novelty": "We propose a novel method for selecting class-relevant patch embeddings.",
+    "conclusion": "We propose a novel method for selecting class-relevant patch embeddings",
+    "research_gap": "We propose a novel method for selecting class-relevant patch embeddings",
+    "key_insight": "A novel method for selecting class-relevant patch embeddings",
+    "contributions": "A novel method for selecting class-relevant patch embeddings",
+    "methodology": "A novel method for selecting class-relevant patch embeddings",
+    "key_findings": "We propose a novel method for selecting class-relevant patch embeddings"
+  }
+}

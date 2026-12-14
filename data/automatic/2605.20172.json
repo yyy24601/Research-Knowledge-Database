@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2605.20172",
+  "doi": null,
+  "title": "Long-term Power Grid Planning via Answer Set Programming",
+  "year": 2026,
+  "venue": "Theory and Practice of Logic Programming",
+  "ccf": "C",
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "851fc745d3eda64d36b5f4da",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2605.20172v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.20172v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.20172",
+  "source_sha256": "39b888169103c75dfc6e9914a117ef00dd14b33cc6b855fad973f34e72829f95",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Long-term power grid planning",
+    "research_question": "Long-term power grid planning",
+    "motivation": "to automate and optimise the long-term power grid planning process",
+    "contributions": "automation and optimise the long-term power grid planning process"
+  }
+}

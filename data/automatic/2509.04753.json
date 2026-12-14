@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2509.04753",
+  "doi": null,
+  "title": "A Study of Large Language Models for Patient Information Extraction: Model Architecture, Fine-Tuning Strategy, and Multi-task Instruction Tuning",
+  "year": 2026,
+  "venue": "Journal of Biomedical Informatics",
+  "ccf": "C",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "6c39ee19ade1fef984da06f4",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2509.04753v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.04753v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.04753",
+  "source_sha256": "4f177dc19434781bd3c4462474c376550b8d1691750a87719132d14c2b0fc989",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "This study focuses on the use of large language models for clinical concept and relation extraction tasks.",
+    "research_problem": "A review of large language models for clinical concept and relation extraction",
+    "motivation": "to explore the use of large language models for clinical concept and relation extraction",
+    "novelty": "A suite of large language models for clinical concept and relation extraction",
+    "key_insight": "A suite of large language models",
+    "contributions": "A review of large language models for clinical concept and relation extraction",
+    "methodology": "A suite of large language models",
+    "key_findings": "A suite of large language models for clinical concept and relation extraction"
+  }
+}

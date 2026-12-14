@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2510.26826",
+  "doi": null,
+  "title": "UP2D: Uncertainty-aware Progressive Pseudo-label Denoising for Source-Free Domain Adaptive Medical Image Segmentation",
+  "year": 2026,
+  "venue": "Neurocomputing",
+  "ccf": "C",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "domain-adaptation",
+    "prototype-learning"
+  ],
+  "paper_id": "2b7195488af125b3330458c0",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2510.26826v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.26826v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.26826",
+  "source_sha256": "ce662c674d933323ed78a3446f77f711485467804b5119b1a104372ed99bf7d6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel Uncertainty-aware Progressive Pseudo-label Denoising framework for source-free domain adaptation.",
+    "research_problem": "A novel Uncertainty-aware Progressive Pseudo-label Denoising framework for source-free domain adaptation",
+    "research_question": "A novel Uncertainty-aware Progressive Pseudo-label Denoising framework for source-free domain adaptation",
+    "motivation": "A novel Uncertainty-aware Progressive Pseudo-label Denoising framework for source-free domain adaptation",
+    "novelty": "A novel Uncertainty-aware Progressive Pseudo-label Denoising framework for source-free domain adaptation",
+    "conclusion": "A novel Uncertainty-aware Progressive Pseudo-label Denoising framework for source-free domain adaptation",
+    "key_insight": "Uncertainty-aware Progressive Pseudo-label Denoising",
+    "contributions": "Uncertainty-aware Progressive Pseudo-label Denoising",
+    "key_findings": "A novel Uncertainty-aware Progressive Pseudo-label Denoising framework for source-free domain adaptation"
+  }
+}

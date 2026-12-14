@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2407.07295",
+  "doi": "10.1016/j.media.2026.103987",
+  "title": "Deformation-Recovery Diffusion Model (DRDM): Instance Deformation for Image Manipulation and Synthesis",
+  "year": 2026,
+  "venue": "Medical Image Analysis",
+  "ccf": "C",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "142e696c063cb56dba98c8ee",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2407.07295v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.07295v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.07295",
+  "source_sha256": "f655db24cdd30a2b757a0bddc0d2336dff37b736da2c3929a6db5eeb0fd99eeb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Deformation-Recovery Diffusion Model (DRDM) is a novel diffusion-based generative model that emphasizes morphological transformation through deformation fields rather than direct image synthesis.",
+    "research_problem": "Deformation-Recovery Diffusion Model",
+    "research_question": "Deformation-Recovery Diffusion Model",
+    "motivation": "to improve image manipulation and generative modelling in medical imaging applications",
+    "novelty": "Deformation-Recovery Diffusion Model",
+    "conclusion": "Deformation-Recovery Diffusion Model",
+    "key_insight": "Deformation-Recovery Diffusion Model",
+    "contributions": "Deformation-Recovery Diffusion Model",
+    "methodology": "Deformation-Recovery Diffusion Model",
+    "key_findings": "Deformation-Recovery Diffusion Model"
+  }
+}

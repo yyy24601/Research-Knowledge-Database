@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2502.05493",
+  "doi": null,
+  "title": "Multi-Site rs-fMRI Domain Alignment for Autism Spectrum Disorder Auxiliary Diagnosis Based on Hyperbolic Space",
+  "year": 2026,
+  "venue": "IEEE Journal of Biomedical and Health Informatics",
+  "ccf": "C",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "domain-adaptation",
+    "prototype-learning"
+  ],
+  "paper_id": "cc9aca8d84cca9033fec5805",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2502.05493v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.05493v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.05493",
+  "source_sha256": "d2b6f76db24996157fba8fe5a17402cf9a0494877da06c725149b5e0e63447c5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a domain-adaptive algorithm based on hyperbolic space embedding.",
+    "motivation": "to improve the accuracy of auxiliary diagnosis for Autism Spectrum Disorder",
+    "novelty": "A domain-adaptive algorithm based on hyperbolic space embedding",
+    "conclusion": "We propose a domain-adaptive algorithm based on hyperbolic space embedding",
+    "research_gap": "A domain-adaptive algorithm based on hyperbolic space embedding",
+    "key_insight": "domain-adaptive algorithm based on hyperbolic space embedding",
+    "contributions": "A domain-adaptive algorithm based on hyperbolic space embedding",
+    "key_findings": "A domain-adaptive algorithm based on hyperbolic space embedding"
+  }
+}

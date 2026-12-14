@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2505.07019",
+  "doi": "10.1016/j.eswa.2025.130084",
+  "title": "A Vision-Language Foundation Model for Leaf Disease Identification",
+  "year": 2026,
+  "venue": "Expert Systems with Applications",
+  "ccf": "C",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "2266902a9f0ec39457a291ba",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2505.07019v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.07019v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.07019",
+  "source_sha256": "fba315146471749b172a66ac93a974c4b9b12ae4761f87ec86bd81fb0092d76b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A context-aware vision-language foundation model for leaf disease identification.",
+    "motivation": "to improve model generalization and robustness on fine-grained classification tasks",
+    "novelty": "SCOLD outperforms existing vision-language models",
+    "key_insight": "Soft-target COntrastive learning for Leaf Disease identification",
+    "key_findings": "SCOLD outperforms existing vision-language models"
+  }
+}

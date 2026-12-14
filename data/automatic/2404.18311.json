@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2404.18311",
+  "doi": null,
+  "title": "Towards Incremental Learning in Large Language Models: A Critical Review",
+  "year": 2025,
+  "venue": "Expert Systems",
+  "ccf": "C",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "foundation-model"
+  ],
+  "paper_id": "1085e39fe503bbe2a457f9a9",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2404.18311v5",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.18311v5",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.18311",
+  "source_sha256": "88abeee9096ad19a2b93de84f5251c23134a5223adb6568b19c3f37c24741462",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A comprehensive analysis of incremental learning in Large Language Models.",
+    "research_problem": "A comprehensive analysis of incremental learning in Large Language Models",
+    "research_question": "A comprehensive analysis of incremental learning in Large Language Models",
+    "motivation": "to provide a comprehensive overview of incremental learning in Large Language Models",
+    "novelty": "A comprehensive analysis of incremental learning in Large Language Models",
+    "conclusion": "A comprehensive analysis of incremental learning in Large Language Models",
+    "key_insight": "A comprehensive analysis of incremental learning in Large Language Models",
+    "contributions": "A comprehensive analysis of incremental learning in Large Language Models",
+    "methodology": "A comprehensive analysis of incremental learning in Large Language Models",
+    "key_findings": "A comprehensive analysis of incremental learning in Large Language Models",
+    "future_work": "A comprehensive analysis of incremental learning in Large Language Models"
+  }
+}

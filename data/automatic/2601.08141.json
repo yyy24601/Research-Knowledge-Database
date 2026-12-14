@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2601.08141",
+  "doi": null,
+  "title": "Qalb: Largest State-of-the-Art Urdu Large Language Model for 230M Speakers with Systematic Continued Pre-training",
+  "year": 2026,
+  "venue": "ACM Transactions on Asian and Low-Resource Language Information Processing",
+  "ccf": "C",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "1b93babe1534c35ad6957349",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2601.08141v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.08141v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.08141",
+  "source_sha256": "f10cc139ea9cb670452efea7546675a3f57f65aef310893a9e74f423fec5f2df",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A language model that adapts to low-resource languages"
+  }
+}
