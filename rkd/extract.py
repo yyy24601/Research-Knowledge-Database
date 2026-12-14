@@ -64,6 +64,11 @@ def main():
         proto=bool(m&{"prototype-learning","prototype"})
         tier=0 if cil and few and proto else 1 if core and few and proto else 2 if cil and (few or proto) else 3 if sum((core,few,proto))>=2 else 4 if (core or few or proto) else 5
         return (tier,min(rank.get(str(r["ccf"]).upper(),4),rank.get(str(r["icore"]).upper(),4)),not cil,-(r["year"] or 0),r["id"])
+    # Count pending distinct arXiv IDs by priority, not topic memberships.
+    all_pending={}
+    for r in sorted(rows,key=priority):all_pending.setdefault(r["arxiv_id"],r)
+    queue_counts=Counter("P"+str(priority(r)[0]) for r in all_pending.values())
+    ranked_counts=Counter("P"+str(priority(r)[0]) for r in all_pending.values() if priority(r)[1]<=2)
     now=time.time()
     rows=[r for r in rows if now-attempts.get(r["arxiv_id"],{}).get("time",0)>7*86400]
     rows.sort(key=priority)
@@ -72,7 +77,7 @@ def main():
         chosen.setdefault(r["arxiv_id"],r)
         if len(chosen)>=max(1,min(a.limit,80)):break
     started=time.monotonic()
-    status={"requested":len(chosen),"source_revision":subprocess.check_output(["git","-C",str(rkd.ROOT),"rev-parse","HEAD"],text=True).strip(),"counts":{}}
+    status={"requested":len(chosen),"pending_arxiv_by_priority":dict(queue_counts),"pending_high_rank_by_priority":dict(ranked_counts),"source_revision":subprocess.check_output(["git","-C",str(rkd.ROOT),"rev-parse","HEAD"],text=True).strip(),"counts":{}}
     counts=Counter();OUT.mkdir(parents=True,exist_ok=True)
     try:
         if not chosen:return
