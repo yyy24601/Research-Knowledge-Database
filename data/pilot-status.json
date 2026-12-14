@@ -18,6 +18,8 @@
   },
   "source_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
   "counts": {
+    "semantic_scholar_requests": 1,
+    "semantic_scholar_http_429": 1,
     "returned": 0
   },
   "provider_state": {
@@ -27,8 +29,8 @@
       "last_result": "429"
     },
     "semantic_scholar": {
-      "failures": 2,
-      "next_allowed": 1797229155.2157896,
+      "failures": 3,
+      "next_allowed": 1797230480.4969034,
       "last_result": "429"
     },
     "crossref": {
@@ -42,5 +44,5 @@
       "last_result": "ok"
     }
   },
-  "elapsed_seconds": 0.0
+  "elapsed_seconds": 0.2
 }
