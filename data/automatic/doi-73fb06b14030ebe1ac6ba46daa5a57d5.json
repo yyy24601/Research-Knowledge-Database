@@ -1,0 +1,31 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/iccv.2019.00067",
+  "title": "IL2M: Class Incremental Learning With Dual Memory",
+  "year": 2019,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "e0ff5cf898b0dcd3ac3a1f8b",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://www.semanticscholar.org/paper/14aafb99da3da4e31875176b2442e8aea7e5ecff",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/14aafb99da3da4e31875176b2442e8aea7e5ecff",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "14aafb99da3da4e31875176b2442e8aea7e5ecff",
+  "source_sha256": "2d6dd150e5e509a69f7438abcdbb68d85e962bde9376f0125b1c6b33aa45a663",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to reduce the negative effect of catastrophic forgetting in image recognition"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2203.03910",
+  "doi": null,
+  "title": "Overcoming Catastrophic Forgetting beyond Continual Learning: Balanced Training for Neural Machine Translation",
+  "year": 2022,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "dc1b6647c4d221e69f681e16",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2203.03910v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2203.03910v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2203.03910",
+  "source_sha256": "814bd8c57bbf6de510d3e39ab4ab8472b9c3947963f5f28d799e992a4bb42822",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a method to alleviate the problem of imbalanced training in neural networks.",
+    "motivation": "to improve the continuous learning of neural networks",
+    "key_insight": "Complementary Online Knowledge Distillation",
+    "contributions": "Complementary Online Knowledge Distillation",
+    "methodology": "Complementary Online Knowledge Distillation"
+  }
+}

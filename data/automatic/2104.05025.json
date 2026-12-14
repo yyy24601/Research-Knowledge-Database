@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2104.05025",
+  "doi": null,
+  "title": "New Insights on Reducing Abrupt Representation Change in Online Continual Learning",
+  "year": 2022,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "representation"
+  ],
+  "paper_id": "e878cf4b00a4db34aab70679",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2104.05025v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2104.05025v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2104.05025",
+  "source_sha256": "17cd52dfeb809931a06c45f5dcb3208f72e08e97f905e07b8afaf1e8932ec084",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new method which mitigates this issue by shielding learned representations from drastic adaptation to accommodate new classes.",
+    "motivation": "to improve the learning of continuous learning",
+    "key_insight": "A new method which mitigates this issue by shielding learned representations from drastic adaptation to accommodate new classes"
+  }
+}

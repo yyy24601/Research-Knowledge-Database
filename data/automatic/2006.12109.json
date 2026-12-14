@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2006.12109",
+  "doi": null,
+  "title": "Continual Learning in Recurrent Neural Networks",
+  "year": 2021,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "0583f7a29c5d3903b722ceaf",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2006.12109v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2006.12109v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2006.12109",
+  "source_sha256": "3a40e28e09951c8c9a4bab436e42fea6fdb613518c2e0b1696dced61c73ea873",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We provide the first comprehensive evaluation of established continual learning methods on a variety of sequential data benchmarks.",
+    "motivation": "to improve the performance of continuous learning methods",
+    "methodology": "A recent regularization approach based on hypernetworks outperforms weight-importance methods"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2111.02073",
+  "doi": null,
+  "title": "Dual Progressive Prototype Network for Generalized Zero-Shot Learning",
+  "year": 2021,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "1a67efa84743c89a34db8b38",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2111.02073v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2111.02073v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2111.02073",
+  "source_sha256": "af0c3a7a0475c3944ced6df39fa88579323c4c5432e3acc948c5fe881e6461c8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a dual progressive prototype network (DPPN) to improve cross-domain transferability and category discriminability of visual representations.",
+    "research_problem": "A novel approach to domain shift problem",
+    "motivation": "DPPN is a collaboratively learned model for GZSL",
+    "novelty": "DPPN effectively alleviates the domain shift problem in GZSL",
+    "key_insight": "Dual Progressive Prototype Network",
+    "contributions": "progressively improve cross-domain transferability and category discriminability of visual representations",
+    "methodology": "Dual Progressive Prototype Network",
+    "key_findings": "DPPN effectively alleviates the domain shift problem in GZSL"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2205.11419",
+  "doi": null,
+  "title": "Enhanced Prototypical Learning for Unsupervised Domain Adaptation in LiDAR Semantic Segmentation",
+  "year": 2022,
+  "venue": "ICRA",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "d962b33ce689e85ad4cc3468",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2205.11419v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2205.11419v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2205.11419",
+  "source_sha256": "25ef79c429196d01776d119b4f8cfd437c650e8d3e392a764342f3228cbadd32",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "unsupervised domain adaptation on LiDAR semantic segmentation",
+    "motivation": "to solve unsupervised domain adaptation on LiDAR segmentation",
+    "key_insight": "A range image-based, effective and efficient method for solving unsupervised domain adaptation on LiDAR segmentation"
+  }
+}

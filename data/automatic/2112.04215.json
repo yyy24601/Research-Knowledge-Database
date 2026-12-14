@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2112.04215",
+  "doi": null,
+  "title": "Self-Supervised Models are Continual Learners",
+  "year": 2022,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "e53ca31f94216045ff9f4375",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2112.04215v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2112.04215v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2112.04215",
+  "source_sha256": "701829bc6a3e0034f68bc564b4b62aca48d61b3031ab9d649dab9b2e15408b07",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a framework for Continual Self-supervised Visual Representation Learning that significantly improves the quality of the learned representations.",
+    "research_problem": "Continual self-supervised visual representation learning",
+    "motivation": "to improve the quality of the learned representations",
+    "key_insight": "A framework for Continual self-supervised visual representation Learning"
+  }
+}

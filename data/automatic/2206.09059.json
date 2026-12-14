@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2206.09059",
+  "doi": null,
+  "title": "CLiMB: A Continual Learning Benchmark for Vision-and-Language Tasks",
+  "year": 2022,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "e32ea261c453b246171ab039",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2206.09059v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2206.09059v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2206.09059",
+  "source_sha256": "fd5b443904cccb62c971332a2c7ceaeeb41e4d8cf1237f574cb3dc062b190ee0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "The challenge of learning multimodal tasks in a CL setting",
+    "conclusion": "We propose a new class of CL algorithms for this challenging multimodal setting."
+  }
+}

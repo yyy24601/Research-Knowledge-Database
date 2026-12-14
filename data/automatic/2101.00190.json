@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2101.00190",
+  "doi": null,
+  "title": "Prefix-Tuning: Optimizing Continuous Prompts for Generation",
+  "year": 2021,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "multi-task-learning"
+  ],
+  "paper_id": "390a81f24fda843716b6a9be",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2101.00190v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2101.00190v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2101.00190",
+  "source_sha256": "c439a42b68ccd1c88d79f42e27fd6b5831885e935d575f42c207df52a9a1bdf7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To improve the performance of natural language generation tasks."
+  }
+}

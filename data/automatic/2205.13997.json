@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2205.13997",
+  "doi": null,
+  "title": "Prototype Based Classification from Hierarchy to Fairness",
+  "year": 2022,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "fcb4ed984b68543f9b0c5c35",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2205.13997v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2205.13997v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2205.13997",
+  "source_sha256": "ad42bc4721c5b185901f6a8b2e41dee8c14115cbe1b65083169f39d57914a085",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A new neural network architecture",
+    "motivation": "to generalize existing specialized classifiers",
+    "key_findings": "A new neural network architecture, the concept subspace network"
+  }
+}

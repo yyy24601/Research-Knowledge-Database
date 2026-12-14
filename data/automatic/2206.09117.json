@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2206.09117",
+  "doi": null,
+  "title": "NISPA: Neuro-Inspired Stability-Plasticity Adaptation for Continual Learning in Sparse Networks",
+  "year": 2022,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "compression",
+    "continual-learning"
+  ],
+  "paper_id": "e7f6c47ad18b9393540fc2d1",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2206.09117v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2206.09117v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2206.09117",
+  "source_sha256": "9ed938c254374c306155dc095e13d8c1efe0356c6be2b07bf7fc6d2bf2c7fbb4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose the Neuro-Inspired Stability-Plasticity Adaptation architecture that addresses the desiderata associated with continual learning.",
+    "research_problem": "Neuro-Inspired Stability-Plasticity Adaptation",
+    "motivation": "to learn different tasks over time",
+    "novelty": "NISPA significantly outperforms representative state-of-the-art continual learning baselines",
+    "key_insight": "Neuro-Inspired Stability-Plasticity Adaptation",
+    "contributions": "Neuro-Inspired Stability-Plasticity Adaptation",
+    "methodology": "neural network with fixed density",
+    "key_findings": "Sparsity is an essential ingredient for continual learning"
+  }
+}

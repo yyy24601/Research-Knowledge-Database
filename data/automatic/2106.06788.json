@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2106.06788",
+  "doi": null,
+  "title": "Learngene: From Open-World to Your Learning Task",
+  "year": 2022,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "df636f0793943c1f45ec7a86",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2106.06788v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2106.06788v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2106.06788",
+  "source_sha256": "718e3e66fbbb2e99465bd2dedbf1f33f0f16bbb2f9dd38676c00c1c078bf3c8d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to learn new skills",
+    "novelty": "The learngene is a novel criterion to discover learngene in the collective model"
+  }
+}

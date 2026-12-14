@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2203.05402",
+  "doi": null,
+  "title": "Representation Compensation Networks for Continual Semantic Segmentation",
+  "year": 2022,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "representation"
+  ],
+  "paper_id": "f57b53bc51f2283ac9ac9a9b",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2203.05402v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2203.05402v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2203.05402",
+  "source_sha256": "7d4bce6b3dec4771c13b7960f998480d72f198ab74a7a82869b6c254bb70a723",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to decouple the representation learning of both old and new knowledge"
+  }
+}

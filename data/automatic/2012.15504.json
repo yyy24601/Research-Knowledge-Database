@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2012.15504",
+  "doi": null,
+  "title": "Continual Learning in Task-Oriented Dialogue Systems",
+  "year": 2021,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "3208c6ae03213905cc4df968",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2012.15504v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2012.15504v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2012.15504",
+  "source_sha256": "b01a675b12281dba7c305277aa02968ae08712c3038cda34902611b1deb35836",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A continuous learning benchmark for task-oriented dialogue systems.",
+    "research_problem": "A continual learning benchmark for task-oriented dialogue systems",
+    "research_question": "A continual learning benchmark for task-oriented dialogue systems",
+    "motivation": "A continual learning benchmark for task-oriented dialogue systems",
+    "novelty": "A simple yet effective architectural method based on residual adapters",
+    "conclusion": "A continual learning benchmark for task-oriented dialogue systems",
+    "research_gap": "A continual learning benchmark for task-oriented dialogue systems",
+    "key_insight": "A continual learning benchmark for task-oriented dialogue systems",
+    "contributions": "A Continuous Learning Benchmark for Task-Oriented Dialogue Systems",
+    "methodology": "A simple yet effective architectural method based on residual adapters",
+    "key_findings": "A Continuous Learning Benchmark for Task-Oriented Dialogue Systems"
+  }
+}

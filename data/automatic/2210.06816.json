@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2210.06816",
+  "doi": null,
+  "title": "ALIFE: Adaptive Logit Regularizer and Feature Replay for Incremental Semantic Segmentation",
+  "year": 2022,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "regularization",
+    "replay"
+  ],
+  "paper_id": "dc78c26eb5295d70ad6ecce3",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2210.06816v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2210.06816v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2210.06816",
+  "source_sha256": "23c27fbe283947dbd4122ae3bd8dbb17961ac96c2e541dcf993fd80afbb5bf7a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel incremental semantic segmentation method",
+    "motivation": "A novel ISS method",
+    "novelty": "A novel incremental semantic segmentation method",
+    "key_insight": "A novel incremental semantic segmentation method",
+    "contributions": "A novel ISS method"
+  }
+}

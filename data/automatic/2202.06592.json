@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2202.06592",
+  "doi": null,
+  "title": "Memory Replay with Data Compression for Continual Learning",
+  "year": 2021,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "compression",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "08de46f646f0da60cb9a6503",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2202.06592v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2202.06592v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2202.06592",
+  "source_sha256": "e12788b61680a22d5c1e9e33ed75f730b43bcb5939e94a46ec52380a54172079",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Memory replay with data compression",
+    "motivation": "to reduce the storage cost of old training samples",
+    "novelty": "A novel method based on determinantal point processes",
+    "research_gap": "memory replay with data compression",
+    "key_insight": "A novel method based on determinantal point processes",
+    "methodology": "Memory replay with data compression",
+    "key_findings": "A novel method based on determinantal point processes"
+  }
+}

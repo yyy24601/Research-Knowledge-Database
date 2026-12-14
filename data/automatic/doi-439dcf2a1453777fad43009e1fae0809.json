@@ -1,0 +1,38 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1609/aaai.v35i7.16752",
+  "title": "A Continual Learning Framework for Uncertainty-Aware Interactive Image Segmentation",
+  "year": 2021,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "uncertainty"
+  ],
+  "paper_id": "03e2612309ae7a15a7e4d836",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://doi.org/10.1609/aaai.v35i7.16752",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1609/aaai.v35i7.16752",
+  "source_provider": "crossref",
+  "source_identifier": "10.1609/aaai.v35i7.16752",
+  "source_sha256": "d6201999de3f81a2bcd4147cac488903d5a4e61d72622721f195300a2e2f0045",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A framework for interactive image segmentation that learns from user annotations.",
+    "research_question": "A framework to effectively learn from user annotations",
+    "motivation": "to improve the segmentation results",
+    "novelty": "A framework to learn from user annotations",
+    "research_gap": "A framework to effectively learn from user annotations",
+    "key_insight": "A framework to effectively learn from user annotations",
+    "contributions": "A framework for interactive image segmentation",
+    "methodology": "A framework to effectively learn from user annotations",
+    "key_findings": "A framework for interactive image segmentation"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2111.11210",
+  "doi": null,
+  "title": "GCR: Gradient Coreset Based Replay Buffer Selection For Continual Learning",
+  "year": 2022,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "f2a6e4642ddfd1ff26e88ac1",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2111.11210v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2111.11210v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2111.11210",
+  "source_sha256": "b4a06b197f71929e7fb67c1d5bd66d5c51625e7dd7fe01bb85f7b279747680e5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "We propose Gradient Coreset Replay (GCR)",
+    "novelty": "We propose Gradient Coreset Replay (GCR)",
+    "conclusion": "We propose Gradient Coreset Replay (GCR)",
+    "research_gap": "We propose Gradient Coreset Replay (GCR)",
+    "key_findings": "We propose Gradient Coreset Replay (GCR)"
+  }
+}

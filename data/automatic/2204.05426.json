@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2204.05426",
+  "doi": null,
+  "title": "ProtoTEx: Explaining Model Decisions with Prototype Tensors",
+  "year": 2022,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "f6eb9da17547238b7c0611ea",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2204.05426v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2204.05426v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2204.05426",
+  "source_sha256": "27e5955845aebd4309983ab4f5bce4b03c4c0288596691d68877301dc405440a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "ProtoTEx is a novel white-box NLP classification architecture based on prototype networks.",
+    "motivation": "A novel white-box NLP classification architecture based on prototype networks",
+    "key_findings": "ProtoTEx faithfully explains model decisions based on prototype tensors"
+  }
+}

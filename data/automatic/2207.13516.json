@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2207.13516",
+  "doi": null,
+  "title": "Online Continual Learning with Contrastive Vision Transformer",
+  "year": 2022,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "f2590e8aba51bd37339f05f0",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2207.13516v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2207.13516v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2207.13516",
+  "source_sha256": "7131db807061bc9884e6e511e60a3e6438bc51c728004fe2c0fc6ff2ba3d3be8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A framework for online continual learning that combines external attention and learnable focuses to achieve a better stability-plasticity trade-off.",
+    "research_problem": "A framework for Contrastive Vision Transformer",
+    "research_question": "A framework Contrastive Vision Transformer (CVT)",
+    "motivation": "A better stability-plasticity trade-off for online continual learning",
+    "novelty": "A framework for Contrastive Vision Transformer",
+    "conclusion": "A framework for Contrastive Vision Transformer (CVT)",
+    "research_gap": "A framework for Contrastive Vision Transformer",
+    "key_insight": "A framework for Contrastive Vision Transformer",
+    "contributions": "A better stability-plasticity trade-off for online continual learning",
+    "methodology": "A framework Contrastive Vision Transformer (CVT)",
+    "key_findings": "A framework for Contrastive Vision Transformer"
+  }
+}

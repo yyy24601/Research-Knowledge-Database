@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2207.09074",
+  "doi": null,
+  "title": "Incremental Task Learning with Incremental Rank Updates",
+  "year": 2022,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "e527c4426cbf3cc448a3e923",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2207.09074v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2207.09074v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2207.09074",
+  "source_sha256": "020c69ae9965080fae1381079dc5dc6ce2e1d3f1e2646a23c8bbb8fe22ddbb5a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to train a single network for multiple tasks"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2108.11005",
+  "doi": null,
+  "title": "Wanderlust: Online Continual Object Detection in the Real World",
+  "year": 2021,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "0082c142afb9bf2d2ee647dc",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2108.11005v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2108.11005v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2108.11005",
+  "source_sha256": "473c4f9684927e64bb840832a25afd751a68a7eb74ddaafdfb09d75e8f75218d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to bridge the gap",
+    "conclusion": "Objects Around Krishna (OAK)"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2209.01501",
+  "doi": null,
+  "title": "Meta-Learning with Less Forgetting on Large-Scale Non-Stationary Task Distributions",
+  "year": 2022,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "fd037bc8fcc535ccd7e70461",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2209.01501v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2209.01501v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2209.01501",
+  "source_sha256": "ecbb40ac0a3d9e0c4bbbdb082973819efdcf00e47b6de271467ccb7e38037558",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Semi-supervised meta-learning with Evolving Task diStributions"
+  }
+}
