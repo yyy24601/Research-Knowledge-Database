@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2508.04153",
+  "doi": null,
+  "title": "ICM-Fusion: In-Context Meta-Optimized LoRA Fusion for Multi-Task Adaptation",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "RRL",
+    "meta-learning",
+    "parameter-efficient"
+  ],
+  "paper_id": "5197aababb3aa1c3e457f61d",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2508.04153v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.04153v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.04153",
+  "source_sha256": "69e2760d3b03a9c6493249ebacc651e72f760adc6cc67bfc53ea26e1b54f6825",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "In-Context Meta LoRA Fusion",
+    "research_question": "In-Context Meta LoRA Fusion",
+    "motivation": "To address the problem of domain forgetting in low-rank Adaptation models",
+    "novelty": "In-Context Meta LoRA Fusion",
+    "conclusion": "We propose In-Context Meta LoRA Fusion (ICM-Fusion)",
+    "research_gap": "In-Context Meta LoRA Fusion",
+    "key_insight": "In-Context Meta LoRA Fusion",
+    "contributions": "In-Context Meta LoRA Fusion",
+    "methodology": "In-Context Meta LoRA Fusion",
+    "key_findings": "In-Context Meta LoRA Fusion"
+  }
+}

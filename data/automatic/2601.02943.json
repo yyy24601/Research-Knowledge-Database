@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2601.02943",
+  "doi": null,
+  "title": "MixTTE: Multi-Level Mixture-of-Experts for Scalable and Adaptive Travel Time Estimation",
+  "year": 2026,
+  "venue": "KDD",
+  "ccf": null,
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "modular"
+  ],
+  "paper_id": "4f9bae5dc87dc465adf1f073",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2601.02943v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.02943v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.02943",
+  "source_sha256": "21d4b63ff7124d0c767cee3cf53980746694f5662aa76ae1733fa32791dfeac2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the accuracy and stability of TTE"
+  }
+}

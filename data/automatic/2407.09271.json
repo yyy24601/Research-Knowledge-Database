@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2407.09271",
+  "doi": null,
+  "title": "iNeMo: Incremental Neural Mesh Models for Robust Class-Incremental Learning",
+  "year": 2024,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "951369ead02e1f9a9fff8d36",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2407.09271v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.09271v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.09271",
+  "source_sha256": "d86030b1bcb44e69bbd130fac6582aefe025c8072cbd5d26552e38ce95b1057e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "incremental neural mesh models",
+    "research_question": "extending these methods to manage out-of-distribution (OOD) scenarios",
+    "motivation": "to leverage this decisive property in a continual learning setting",
+    "key_insight": "incremental neural mesh models",
+    "contributions": "incremental neural mesh models",
+    "methodology": "incremental neural mesh models"
+  }
+}

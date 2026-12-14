@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2602.06625",
+  "doi": null,
+  "title": "FairJudge: An Adaptive, Debiased, and Consistent LLM-as-a-Judge",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "169d60b0e7565647b4b22853",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2602.06625v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.06625v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.06625",
+  "source_sha256": "68558d31e9848ef55cb8eaaee0bd4d1e905c4290ed55c00c44f220c4e526d746",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to address three fundamental limitations",
+    "novelty": "FairJudge model judging behavior itself as a learnable and regularized policy"
+  }
+}

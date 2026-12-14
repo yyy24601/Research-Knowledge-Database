@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2303.12696",
+  "doi": null,
+  "title": "Dense Network Expansion for Class Incremental Learning",
+  "year": 2023,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "modular"
+  ],
+  "paper_id": "035258c481072b9142c6aa2d",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2303.12696v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.12696v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.12696",
+  "source_sha256": "98ca04516da838e6251f5a58aa03b9f8d6d994bd309292172453c4aa2866599c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A new NE method, dense network expansion",
+    "motivation": "A better trade-off between accuracy and model complexity",
+    "novelty": "A better trade-off between accuracy and model complexity",
+    "contributions": "A better trade-off between accuracy and model complexity",
+    "key_findings": "A new NE method, dense network expansion"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2402.04129",
+  "doi": null,
+  "title": "OVOR: OnePrompt with Virtual Outlier Regularization for Rehearsal-Free Class-Incremental Learning",
+  "year": 2024,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "parameter-efficient",
+    "regularization",
+    "replay"
+  ],
+  "paper_id": "f3c71949d0da9477466170c1",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2402.04129v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.04129v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.04129",
+  "source_sha256": "44d7a704c6021374ab88319af0b91bdbe69646b48f2ccb0405ae7216eb03b239",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Regularization of class-incremental learning methods",
+    "research_question": "A regularization method based on virtual outliers",
+    "novelty": "A regularization method based on virtual outliers",
+    "conclusion": "Regularization of task-specific prompts",
+    "key_insight": "Regularization of task-specific prompts",
+    "contributions": "Regularization of task-specific prompts",
+    "key_findings": "Regularization of task-specific prompts"
+  }
+}

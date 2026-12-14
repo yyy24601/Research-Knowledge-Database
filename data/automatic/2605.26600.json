@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2605.26600",
+  "doi": null,
+  "title": "Geometry-Aware Contrastive Learning for Few-Shot Automatic Modulation Recognition",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "self-supervised-learning"
+  ],
+  "paper_id": "164679bea3f1cc52723f4180",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2605.26600v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.26600v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.26600",
+  "source_sha256": "7e705e02f79da39d00ec489ae350e3671d83dfc600444164f62ec02524021710",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Dynamic-Consistency Contrastive Learning",
+    "research_question": "Dynamic-Consistency Contrastive Learning",
+    "motivation": "To address these challenges",
+    "novelty": "Dynamic-Consistency Contrastive Learning",
+    "conclusion": "We propose Dynamic-Consistency Contrastive Learning (DyCo-CL)",
+    "research_gap": "Ineffective isotropic augmentations, spectral instability, and semantic drift",
+    "key_insight": "Dynamic-Consistency Contrastive Learning",
+    "contributions": "Dynamic-Consistency Contrastive Learning",
+    "methodology": "Dynamic-Consistency Contrastive Learning",
+    "key_findings": "Dynamic-Consistency Contrastive Learning"
+  }
+}

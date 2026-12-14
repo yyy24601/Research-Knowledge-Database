@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2603.14276",
+  "doi": null,
+  "title": "All-day Multi-scenes Lifelong Vision-and-Language Navigation with Tucker Adaptation",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "4e574417564a4d9f985c7db4",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2603.14276v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.14276v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.14276",
+  "source_sha256": "c5fb37a093a7c79cba36609250f58022ebc6fff1cf5d9600f044e3525de824d9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose Tucker Adaptation (TuKA) to decouple multi-hierarchical navigation knowledge into shared subspaces and scenario-specific experts.",
+    "research_problem": "all-day multi-scenes lifelong VLN",
+    "motivation": "to improve the lifelong learning of vision-and-language navigation agents",
+    "key_findings": "We propose Tucker Adaptation (TuKA)"
+  }
+}

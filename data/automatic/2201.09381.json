@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2201.09381",
+  "doi": null,
+  "title": "vCLIMB: A Novel Video Class Incremental Learning Benchmark",
+  "year": 2022,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "9b2eacd1cede92f71904b555",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2201.09381v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2201.09381v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2201.09381",
+  "source_sha256": "762827f9aa796183cb092675e260cc3de244f9e05d7762a734369761a9c5dc0e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "vCLIMB is a novel video continual learning benchmark"
+  }
+}

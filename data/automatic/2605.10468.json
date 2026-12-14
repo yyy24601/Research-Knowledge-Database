@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2605.10468",
+  "doi": null,
+  "title": "Can Muon Fine-tune Adam-Pretrained Models?",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "12d42451e9040beefcb97265",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2605.10468v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.10468v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.10468",
+  "source_sha256": "f61e11e8de46cb3ff72e8bf60223318a92de86563e10a029523e2b2ff0d1c8e0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Optimizer mismatch affects fine-tuning and how it can be mitigated.",
+    "research_problem": "Optimizer mismatch affects fine-tuning",
+    "motivation": "to investigate how optimizer mismatch affects fine-tuning",
+    "novelty": "Optimizer mismatch affects fine-tuning",
+    "conclusion": "Optimizer mismatch affects fine-tuning and how it can be mitigated",
+    "key_insight": "Optimizer mismatch affects fine-tuning",
+    "contributions": "Optimizer mismatch affects fine-tuning",
+    "key_findings": "Optimizer mismatch affects fine-tuning"
+  }
+}

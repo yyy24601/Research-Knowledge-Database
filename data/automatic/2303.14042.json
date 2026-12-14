@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2303.14042",
+  "doi": null,
+  "title": "Class-Incremental Exemplar Compression for Class-Incremental Learning",
+  "year": 2023,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "compression",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "52042011e2a4589d839f7b1a",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2303.14042v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.14042v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.14042",
+  "source_sha256": "b88ea19c87131938476ceff1c8af6969500d4df1e3c70881fbd938fdf6a27edd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve CIL accuracy"
+  }
+}

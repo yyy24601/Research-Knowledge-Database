@@ -1,0 +1,41 @@
+{
+  "arxiv_id": "2204.00895",
+  "doi": null,
+  "title": "Class-Incremental Learning by Knowledge Distillation with Adaptive Feature Consolidation",
+  "year": 2022,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "regularization"
+  ],
+  "paper_id": "fa906cf0bf3442d97a584f4c",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2204.00895v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2204.00895v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2204.00895",
+  "source_sha256": "2320fd5ca4d711fb73c774a754d50ab51ea67b1727ae011b6059b1476a4bf88c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel class incremental learning approach based on deep neural networks.",
+    "research_problem": "A novel class incremental learning approach based on deep neural networks",
+    "research_question": "A novel class incremental learning approach based on deep neural networks",
+    "motivation": "A new class incremental learning approach based on deep neural networks",
+    "novelty": "A novel class incremental learning approach based on deep neural networks",
+    "research_gap": "A novel class incremental learning approach based on deep neural networks",
+    "key_insight": "A novel class incremental learning approach based on deep neural networks",
+    "contributions": "A novel class incremental learning approach based on deep neural networks",
+    "methodology": "A novel class incremental learning approach based on deep neural networks",
+    "key_findings": "A novel class incremental learning approach based on deep neural networks"
+  }
+}

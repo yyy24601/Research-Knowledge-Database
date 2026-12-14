@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2401.11323",
+  "doi": null,
+  "title": "Identifying and Analyzing Performance-Critical Tokens in Large Language Models",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "15ee74795f4133570cb46165",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2401.11323v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2401.11323v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2401.11323",
+  "source_sha256": "6562c43ee82f281406b1244c4e2064a3e8d779573ead55aa3ecfd2ee67bb79cb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A new way to learn large language models",
+    "motivation": "To understand how large language models learn to perform tasks from demonstrations.",
+    "conclusion": "We find that the representations of content tokens have less influence on performance than templates and stopword tokens.",
+    "key_insight": "A categorical classification of tokens in an ICL prompt",
+    "contributions": "We identify the tokens whose representations directly influence LLM's performance"
+  }
+}

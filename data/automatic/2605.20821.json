@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2605.20821",
+  "doi": null,
+  "title": "VSCD: Video-based Scene Change Detection in Unaligned Scenes",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "18ccc68a89ba37ad97da51e4",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2605.20821v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.20821v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.20821",
+  "source_sha256": "fb8db6a40ac6cf346307d5a05fcee7fd7af780a86e1534bdba4e88a86df5767e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Video-based Scene Change Detection",
+    "motivation": "A benchmark for detecting changes in an environment",
+    "key_insight": "Video-based Scene Change Detection",
+    "contributions": "Video-based Scene Change Detection",
+    "methodology": "Video-based Scene Change Detection"
+  }
+}

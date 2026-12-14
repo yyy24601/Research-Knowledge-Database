@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2210.00266",
+  "doi": null,
+  "title": "Long-Tailed Class Incremental Learning",
+  "year": 2022,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "19645ed690b49f14a6ff9fc3",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2210.00266v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2210.00266v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2210.00266",
+  "source_sha256": "1d3962fad2f4f00c5673f96f2f134f02e4ff4fdf49077f29cd8fa7cb2d73183e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the performance of conventional class incremental learning",
+    "research_gap": "conventional CIL methods consider a balanced distribution for each new task",
+    "methodology": "Ordered and Shuffled LT-CIL"
+  }
+}

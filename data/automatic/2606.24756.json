@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2606.24756",
+  "doi": null,
+  "title": "Adaptive Hebbian Memory Routing in Vision Transformers for Few-Shot Learning",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "transfer-learning"
+  ],
+  "paper_id": "16c77a99a71f418a48918c0b",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2606.24756v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.24756v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.24756",
+  "source_sha256": "187ec1765745db71d5be8df4c4abbf113949f08185b2b8cf5ea77e6fc3d5fd68",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Adaptive Hebbian Routing for Few-shot Vision Transformers",
+    "research_problem": "Adaptive Hebbian Routing for Few-shot Vision Transformers",
+    "research_question": "Adaptive Hebbian Routing for Few-shot Vision Transformers",
+    "motivation": "Adaptive Hebbian Routing for Few-shot Vision Transformers",
+    "novelty": "Adaptive Hebbian Routing for Few-shot Vision Transformers",
+    "conclusion": "Adaptive Hebbian Routing for Few-shot Vision Transformers",
+    "research_gap": "Adaptive Hebbian Routing for Few-shot Vision Transformers",
+    "key_insight": "Adaptive Hebbian Routing for Few-shot Vision Transformers",
+    "contributions": "Adaptive Hebbian Routing for Few-shot Vision Transformers",
+    "key_findings": "Adaptive Hebbian Routing for Few-shot Vision Transformers"
+  }
+}

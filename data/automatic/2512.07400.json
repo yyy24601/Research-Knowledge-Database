@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2512.07400",
+  "doi": null,
+  "title": "Heads collapse, features stay: Why Replay needs big buffers",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "replay"
+  ],
+  "paper_id": "169308ccf7ee26bf300be073",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2512.07400v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.07400v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.07400",
+  "source_sha256": "c329b4e9c9f65fb2ec1df24b63bd9b0da728042f65988d90c8cb510e6a0d4cd1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new neural architecture that enables asymmetric learning with minimal replay.",
+    "research_problem": "We define the gap between deep and shallow forgetting",
+    "research_question": "We define the gap between deep forgetting and shallow forgetting",
+    "motivation": "To explain the gap between deep and shallow forgetting",
+    "novelty": "We define the gap between deep and shallow forgetting",
+    "conclusion": "We define the gap between deep forgetting and shallow forgetting",
+    "key_insight": "We define the gap between deep and shallow forgetting",
+    "contributions": "We reveal a critical asymmetry in Experience Replay",
+    "key_findings": "We define the gap between deep forgetting and shallow forgetting"
+  }
+}

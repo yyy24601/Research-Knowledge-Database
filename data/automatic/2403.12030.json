@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2403.12030",
+  "doi": null,
+  "title": "Expandable Subspace Ensemble for Pre-Trained Model-Based Class-Incremental Learning",
+  "year": 2024,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "foundation-model"
+  ],
+  "paper_id": "b3a28608a55c5afb76531297",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2403.12030v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.12030v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.12030",
+  "source_sha256": "91dd32aad86bb1ac66d884abaa381c7ad89b98de69384e9298940b58cb52be30",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose ExpAndable Subspace Ensemble for Class-Incremental Learning (CIL) by introducing a lightweight adapter module for each new task.",
+    "research_problem": "Class-Incremental Learning requires a learning system to continually learn new classes without forgetting.",
+    "motivation": "to enable efficient model updating without harming former knowledge",
+    "key_findings": "We propose ExpAndable Subspace Ensemble (EASE) for Class-Incremental Learning (CIL)"
+  }
+}

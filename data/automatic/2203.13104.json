@@ -1,0 +1,42 @@
+{
+  "arxiv_id": "2203.13104",
+  "doi": null,
+  "title": "R-DFCIL: Relation-Guided Representation Learning for Data-Free Class Incremental Learning",
+  "year": 2022,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "representation"
+  ],
+  "paper_id": "4e61d0b37c5262acf25d9ec5",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2203.13104v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2203.13104v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2203.13104",
+  "source_sha256": "ea894d2e404fda0754d70fd93ae9395666ba0678c26fa5b782ce9926a3d65274",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Relation-guided representation learning for Data-Free CIL",
+    "research_problem": "Relation-guided representation learning (RRL) for Data-Free CIL",
+    "research_question": "Relation-guided representation learning (RRL) for DFCIL",
+    "motivation": "to overcome catastrophic forgetting",
+    "novelty": "Relation-guided representation learning",
+    "conclusion": "Relation-guided representation learning for Data-Free CIL",
+    "research_gap": "relation-guided representation learning",
+    "key_insight": "relation-guided representation learning",
+    "contributions": "Relation-guided representation learning",
+    "methodology": "relation-guided representation learning",
+    "key_findings": "Relation-guided representation learning (RRL) for DFCIL"
+  }
+}

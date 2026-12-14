@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2112.07241",
+  "doi": null,
+  "title": "Static-Dynamic Co-Teaching for Class-Incremental 3D Object Detection",
+  "year": 2022,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "9fb361fd2e7ddb9a7edfeefe",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2112.07241v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2112.07241v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2112.07241",
+  "source_sha256": "b90268a5e8c4b6262a35ec66af4eca0e77767844c2623110fb2e13b59521ad10",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new static-dynamic co-teaching method for class-incremental 3D object detection.",
+    "research_problem": "The unexplored yet important class-incremental 3D object detection problem",
+    "research_question": "The unexplored yet important class-incremental 3D object detection problem",
+    "motivation": "To improve the performance of deep learning-based approaches in the 3D object detection task"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2510.14853",
+  "doi": null,
+  "title": "Rewiring Experts on the Fly:Continuous Rerouting for Better Online Adaptation in Mixture-of-Expert models",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "modular"
+  ],
+  "paper_id": "12dbbf110ab979a6539be444",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2510.14853v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.14853v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.14853",
+  "source_sha256": "af89c75f6175b6277e3d5e9f42b191ae6106a6b9065059f22561a1a229b29a88",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to optimize MoE routing decisions on-the-fly"
+  }
+}

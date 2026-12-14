@@ -1,0 +1,43 @@
+{
+  "arxiv_id": "2605.13024",
+  "doi": null,
+  "title": "ReCoG: Relational and Compact Context Graph Learning for Few-shot Molecular Property Prediction",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "few-shot-learning",
+    "graph-learning",
+    "information-theory",
+    "representation-learning"
+  ],
+  "paper_id": "167676de5e23a7cd6bfd356d",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2605.13024v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.13024v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.13024",
+  "source_sha256": "09c67c936c668ce8cd32e7f29bea0c1d14168aaefe9e83951531981c1fb73f3a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel framework for context-aware molecular property prediction, textbfmethod, is proposed to exploit the context graph for expressive molecular property prediction.",
+    "research_problem": "A novel framework by learning on textbfunderlineRelational and textbfunderlineCompact ctextbfunderlineontext",
+    "research_question": "A novel framework by learning on textbfunderlineRelational and textbfunderlineCompact ctextbfunderlineontext",
+    "motivation": "to explore the context graph for expressive molecular property prediction",
+    "novelty": "A novel framework by learning on textbfunderlineRelational and textbfunderlineCompact ctextbfunderlineontext",
+    "conclusion": "A novel framework by learning on textbfunderlineRelational and textbfunderlineCompact ctextbfunderlineontext",
+    "research_gap": "A novel framework by learning on textbfunderlineRelational and textbfunderlineCompact ctextbfunderlineontext",
+    "key_insight": "A novel framework by learning on textbfunderlineRelational and textbfunderlineCompact ctextbfunderlineontext",
+    "contributions": "A novel framework by learning on textbfunderlineRelational and textbfunderlineCompact ctextbfunderlineontext",
+    "methodology": "A novel framework by learning on textbfunderlineRelational and textbfunderlineCompact ctextbfunderlineontext",
+    "key_findings": "A novel framework by learning on textbfunderlineRelational and textbfunderlineCompact ctextbfunderlineontext"
+  }
+}

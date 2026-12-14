@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2603.01524",
+  "doi": null,
+  "title": "Better Matching, Less Forgetting: A Quality-Guided Matcher for Transformer-based Incremental Object Detection",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "0076a4dc5e00b8d30c14da40",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2603.01524v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.01524v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.01524",
+  "source_sha256": "3770943045013ef38be5e5206f36fb71000223e84bd5ccbee67442f18a5c3fe3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a Quality-guided Min-Cost Max-Flow matcher that eliminates harmful supervision from background foregrounding while maximizing foreground learning signals.",
+    "research_problem": "A persistent challenge is catastrophic forgetting",
+    "motivation": "to continuously learn new object classes without forgetting previously learned ones",
+    "novelty": "We propose a Quality-guided Min-Cost Max-Flow matcher that eliminates harmful supervision from background foregrounding while maximizing foreground learning signals.",
+    "conclusion": "We propose a Quality-guided Min-Cost Max-Flow matcher.",
+    "key_insight": "A Quality-guided Min-Cost Max-Flow matcher",
+    "contributions": "Quality-guided Min-Cost Max-Flow matcher",
+    "key_findings": "We propose a Quality-guided Min-Cost Max-Flow matcher."
+  }
+}

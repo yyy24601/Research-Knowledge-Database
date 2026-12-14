@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2304.01663",
+  "doi": null,
+  "title": "On the Stability-Plasticity Dilemma of Class-Incremental Learning",
+  "year": 2023,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "1a23991d281a0e84dc68f2ca",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2304.01663v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2304.01663v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2304.01663",
+  "source_sha256": "59334bdb331e014fe1bc7cc7c34f36d05df69addc067ec47259ad74a0afccedb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a class-incremental learning algorithm that favors stability over plasticity, and propose a new algorithm that addresses the stability-plasticity trade-off.",
+    "research_problem": "A primary goal of class-incremental learning",
+    "research_question": "Whether model-incremental learning algorithms address the stability-plasticity trade-off",
+    "motivation": "to shed light on how effective recent class-incremental learning algorithms address the stability-plasticity trade-off",
+    "conclusion": "We find that the majority of class-incremental learning algorithms favor stability over plasticity.",
+    "contributions": "We shed light on how effective recent class-incremental learning algorithms address the stability-plasticity trade-off",
+    "methodology": "A method or mechanism that emphasizes the importance of feature representation analysis"
+  }
+}

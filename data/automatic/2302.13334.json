@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2302.13334",
+  "doi": null,
+  "title": "Knowledge Restore and Transfer for Multi-label Class-Incremental Learning",
+  "year": 2023,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "transfer"
+  ],
+  "paper_id": "59086c79d147b7fa259cc381",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2302.13334v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2302.13334v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2302.13334",
+  "source_sha256": "775c0c2883f96389d510798c927ee39dcbc7de7d336e290f22fb3f8c55839e72",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a knowledge restore and transfer framework for multi-label class-incremental learning.",
+    "research_problem": "A knowledge restore and transfer framework for multi-label class-incremental learning",
+    "research_question": "We propose a knowledge restore and transfer framework for MLCIL",
+    "motivation": "to improve recognition performance and mitigat forgetting",
+    "key_insight": "A knowledge restore and transfer framework for multi-label class-incremental learning",
+    "contributions": "A knowledge restore and transfer framework for multi-label class-incremental learning",
+    "methodology": "A knowledge restore and transfer framework for multi-label class-incremental learning"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2603.03796",
+  "doi": null,
+  "title": "When and Where to Reset Matters for Long-Term Test-Time Adaptation",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "097bc55fdd37958c4be63ed7",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2603.03796v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.03796v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.03796",
+  "source_sha256": "54b0271a518ae31589a354c9e60200c602494e35f2eced072b574c1d173cc636",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Adaptive and Selective Reset",
+    "research_question": "ASR scheme that dynamically determines when and where to reset",
+    "motivation": "to improve adaptability under challenging domain shifts",
+    "novelty": "ASR scheme that dynamically determines when and where to reset",
+    "key_insight": "Adaptive and Selective Reset",
+    "contributions": "Adaptive and Selective Reset",
+    "methodology": "Adaptive and Selective Reset",
+    "key_findings": "Adaptive and Selective Reset"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2304.04408",
+  "doi": null,
+  "title": "PCR: Proxy-based Contrastive Replay for Online Class-Incremental Continual Learning",
+  "year": 2023,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "f5b3a5338017d4f2165127b0",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2304.04408v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2304.04408v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2304.04408",
+  "source_sha256": "9e1fa3a671216e3628f315a7b7bb8ffd9d2d6941ddd2f318ccd470cf7090dc11",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve continuous learning",
+    "key_insight": "A novel replay-based method called proxy-based contrastive replay",
+    "contributions": "A novel replay-based method",
+    "methodology": "proxy-based contrastive replay",
+    "key_findings": "The novel replay-based method called proxy-based contrastive replay (PCR)"
+  }
+}

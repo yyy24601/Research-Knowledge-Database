@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2402.17323",
+  "doi": null,
+  "title": "SDDGR: Stable Diffusion-based Deep Generative Replay for Class Incremental Object Detection",
+  "year": 2024,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "df7bfa7689c375271ebf8b17",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2402.17323v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.17323v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.17323",
+  "source_sha256": "b216590751e7d9ff4058b88ab784302f4663ad5927a57f15ac536c901390ec24",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel approach to class incremental object detection.",
+    "research_problem": "stable diffusion deep generative replay",
+    "motivation": "to mitigate catastrophic forgetting",
+    "novelty": "stable diffusion deep generative replay",
+    "conclusion": "A novel approach to class incremental object detection",
+    "key_insight": "stable diffusion deep generative replay",
+    "contributions": "stable diffusion deep generative replay",
+    "methodology": "stable diffusion deep generative replay",
+    "key_findings": "stable diffusion deep generative replay"
+  }
+}

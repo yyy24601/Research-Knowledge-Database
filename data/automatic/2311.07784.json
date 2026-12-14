@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2311.07784",
+  "doi": "10.52202/075280-2899",
+  "title": "A Data-Free Approach to Mitigate Catastrophic Forgetting in Federated Class Incremental Learning for Vision Tasks",
+  "year": 2023,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "46b9b8678aa708c5d3e4359c",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2311.07784v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2311.07784v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2311.07784",
+  "source_sha256": "979aa1875daa4bd02ed18cc2e1625cf52bde61b59e657758f106aa4d187c0bf8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "federated class incremental learning",
+    "research_question": "federated class incremental learning",
+    "motivation": "to overcome catastrophic forgetting",
+    "research_gap": "federated class incremental learning",
+    "key_insight": "a framework for $textbffederated class incremental learning$",
+    "contributions": "a framework for incremental learning"
+  }
+}

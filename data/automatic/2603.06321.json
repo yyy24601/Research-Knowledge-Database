@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2603.06321",
+  "doi": null,
+  "title": "P-SLCR: Unsupervised Point Cloud Semantic Segmentation via Prototypes Structure Learning and Consistent Reasoning",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "prototype-learning",
+    "representation-learning"
+  ],
+  "paper_id": "4eb895b5fb27c6b0be945113",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2603.06321v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.06321v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.06321",
+  "source_sha256": "b59ffd4adcad953023657cd3df29ec68ce53203460411cee0ccfc941df94c3ef",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A novel prototype library-driven unsupervised point cloud semantic segmentation strategy"
+  }
+}

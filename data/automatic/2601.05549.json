@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2601.05549",
+  "doi": null,
+  "title": "Efficient Temporal-aware Matryoshka Adaptation for Temporal Information Retrieval",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "representation-learning"
+  ],
+  "paper_id": "4ed1535f12a60c111ccba748",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2601.05549v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.05549v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.05549",
+  "source_sha256": "de89b1fab641851217f3a7e18753bd502f4678189a8e9fd6b99af3e490d99151",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Temporal-aware Matryoshka Representation Learning",
+    "research_question": "We propose Temporal-aware Matryoshka Representation Learning (TMRL)",
+    "motivation": "We propose Temporal-aware Matryoshka Representation Learning (TMRL)",
+    "novelty": "TMRL is an efficient method that equips retrievers with temporal-aware Matryoshka embeddings.",
+    "conclusion": "We propose Temporal-aware Matryoshka Representation Learning (TMRL)",
+    "research_gap": "We propose Temporal-aware Matryoshka Representation Learning (TMRL)",
+    "key_insight": "Temporal-aware Matryoshka Representation Learning",
+    "contributions": "Temporal-aware Matryoshka Representation Learning",
+    "methodology": "Temporal-aware Matryoshka Representation Learning",
+    "key_findings": "We propose Temporal-aware Matryoshka Representation Learning (TMRL)"
+  }
+}

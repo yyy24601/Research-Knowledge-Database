@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2608.18539",
+  "doi": null,
+  "title": "Evaluating and Explaining Prompt Sensitivity of LLMs Using Interactions",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "5177a09ed0e36e26376b97ba",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2608.18539v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.18539v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.18539",
+  "source_sha256": "965d9abda3bcd4e280dbfac0f63fce95bd8c30fd755e265acdd8ceb36f0d8193",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose an Interaction-based Prompt Sensitivity metric to analyze prompt sensitivity of large language models.",
+    "research_problem": "We propose an Interaction-based Prompt Sensitivity (IPS) metric to analyze prompt sensitivity of large language models.",
+    "conclusion": "We propose an Interaction-based Prompt Sensitivity (IPS) metric to analyze prompt sensitivity of large language models.",
+    "key_insight": "Interaction-based Prompt Sensitivity (IPS) metric",
+    "methodology": "Interaction-based Prompt Sensitivity (IPS) metric"
+  }
+}

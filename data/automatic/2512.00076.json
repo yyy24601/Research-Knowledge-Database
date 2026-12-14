@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2512.00076",
+  "doi": null,
+  "title": "Arcadia: Toward a Full-Lifecycle Framework for Embodied Lifelong Learning",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "174ddd6748f21a146b37d41a",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2512.00076v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.00076v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.00076",
+  "source_sha256": "b5024e0007fb8349851dae62fc18ff55494a3ac5c5016e965b7e59b488b42fde",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "embodied learning is fundamentally a lifecycle problem",
+    "contributions": "Arcadia provides a lifelong learning framework that is scalable and enables generalization"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2603.02629",
+  "doi": null,
+  "title": "Towards an Incremental Unified Multimodal Anomaly Detection: Augmenting Multimodal Denoising From an Information Bottleneck Perspective",
+  "year": 2026,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "12a3e7b582a6bffb357fe87e",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2603.02629v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.02629v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.02629",
+  "source_sha256": "9c3f3c83fbe2dd594abc251107fc62d1f3061cb86c034883c0ec9c2339c5eb2f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel denoising framework for incremental unified multimodal anomaly detection.",
+    "motivation": "The quest for incremental unified multimodal anomaly detection",
+    "contributions": "Denoising the catastrophic forgetting dilemma",
+    "methodology": "Mamba decoder and information bottleneck fusion module"
+  }
+}

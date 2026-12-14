@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2607.13452",
+  "doi": null,
+  "title": "Symbiosis-Inspired Knowledge Distillation for Incremental Object Detection",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "model-compression",
+    "regularization"
+  ],
+  "paper_id": "063f21674bf5321dc94686f6",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2607.13452v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.13452v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.13452",
+  "source_sha256": "d1450a9056665181114acd4a0da0b1fc624cad4e11fc817285dca1578da34417",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Symbiosis-Inspired Knowledge Distillation",
+    "research_question": "The effectiveness and superiority of the proposed method",
+    "motivation": "to extend detectors to new categories while retaining previously acquired knowledge",
+    "novelty": "The proposed method explicitly leverages object symbiosis at two complementary levels",
+    "key_insight": "Symbiosis-Inspired Knowledge Distillation",
+    "contributions": "Symbiosis-Inspired Knowledge Distillation",
+    "methodology": "Symbiosis-Inspired Knowledge Distillation",
+    "key_findings": "The proposed method effectively leverages object symbiosis at two complementary levels."
+  }
+}

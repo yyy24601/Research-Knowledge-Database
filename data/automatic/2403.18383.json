@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2403.18383",
+  "doi": null,
+  "title": "Generative Multi-modal Models are Good Class-Incremental Learners",
+  "year": 2024,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "ac747a0b602c8dae0ba6ca80",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2403.18383v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.18383v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.18383",
+  "source_sha256": "6bf64a4d9ef89909d335559965a4fd1cec9ecf079acc1c742526a7f3b833d98b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel generative multi-modal model framework for class-incremental learning.",
+    "research_problem": "generative multi-modal model",
+    "research_question": "We propose a novel generative multi-modal model framework for class-incremental learning",
+    "motivation": "to improve the accuracy of class-incremental learning",
+    "conclusion": "We propose a novel generative multi-modal model framework for class-incremental learning",
+    "research_gap": "generative multi-modal model",
+    "key_insight": "generative multi-modal model",
+    "contributions": "generative multi-modal model",
+    "methodology": "generative multi-modal model",
+    "key_findings": "We propose a novel generative multi-modal model framework for class-incremental learning"
+  }
+}

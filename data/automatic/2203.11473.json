@@ -1,0 +1,43 @@
+{
+  "arxiv_id": "2203.11473",
+  "doi": null,
+  "title": "Federated Class-Incremental Learning",
+  "year": 2022,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "RRL",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "federated-learning"
+  ],
+  "paper_id": "7b9ecde5b7641d6122a1716a",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2203.11473v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2203.11473v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2203.11473",
+  "source_sha256": "fdd555ad5b3fa2e0f9afe3b936a217c715e1950f1a9065798e84e8a37398fb96",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We develop a novel Global-Local Forgetting Compensation model to learn a global class incremental model for alleviating catastrophic forgetting from both local and global perspectives.",
+    "research_problem": "Global-Local Forgetting Compensation",
+    "research_question": "We develop a novel Global-Local Forgetting Compensation model, to learn a global class incremental model for alleviating catastrophic forgetting from both local and global perspectives.",
+    "motivation": "to address catastrophic forgetting",
+    "novelty": "We develop a novel Global-Local Forgetting Compensation model to learn a global class incremental model for alleviating catastrophic forgetting from both local and global perspectives.",
+    "conclusion": "We develop a novel Global-Local Forgetting Compensation model to learn a global class incremental model for alleviating catastrophic forgetting from both local and global perspectives.",
+    "research_gap": "We develop a novel Global-Local Forgetting Compensation model to learn a global class incremental model for alleviating catastrophic forgetting from both local and global perspectives.",
+    "key_insight": "Global-Local Forgetting Compensation",
+    "contributions": "A novel Global-Local Forgetting Compensation model for alleviating catastrophic forgetting",
+    "methodology": "A novel Global-Local Forgetting Compensation model",
+    "key_findings": "We develop a novel Global-Local Forgetting Compensation model to learn a global class incremental model for alleviating catastrophic forgetting from both local and global perspectives."
+  }
+}

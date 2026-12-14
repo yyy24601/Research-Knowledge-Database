@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2606.01379",
+  "doi": null,
+  "title": "Turning Back Without Forgetting: Selective Backward Refinement for Parameter-Efficient Continual Learning",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "parameter-efficient"
+  ],
+  "paper_id": "0f91d24f11dd56dd4adc5f3d",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2606.01379v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.01379v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.01379",
+  "source_sha256": "b56969cd70c01a6545fe7e66917e52c0e6b973a3c1ebd86d58151dbc7445e371",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Selective bAckward refinement for positive Backward knowledge transfER",
+    "research_question": "Selective bAckward refinement for positive Backward knowledge transfER",
+    "motivation": "to improve the learning of prompt-based continuous learning",
+    "novelty": "Selective bAckward refinement for positive Backward knowledge transfER",
+    "conclusion": "Selective bAckward refinement for positive Backward knowledge transfER",
+    "key_insight": "Selective bAckward refinement for positive Backward knowledge transfER",
+    "contributions": "Selective bAckward refinement for positive Backward knowledge transfER",
+    "methodology": "Selective bAckward refinement for positive Backward knowledge transfER",
+    "key_findings": "Selective bAckward refinement for positive Backward knowledge transfER"
+  }
+}

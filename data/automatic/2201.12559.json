@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2201.12559",
+  "doi": null,
+  "title": "Rebalancing Batch Normalization for Exemplar-based Class-Incremental Learning",
+  "year": 2023,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "bffb947380596e643978c79d",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2201.12559v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2201.12559v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2201.12559",
+  "source_sha256": "1dfb482a0c676b256cbba616f2946c03f20894cb12ca7ce8cdeb821e0615974e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new update patch for batch normalization for continuous learning.",
+    "research_problem": "Batch Normalization (BN) and its variants",
+    "research_question": "We develop a new update patch for Batch Normalization, particularly tailored for the exemplar-based class-incremental learning (CIL)",
+    "motivation": "to improve continuous learning",
+    "novelty": "We develop a new update patch for Batch Normalization, particularly tailored for the exemplar-based class-incremental learning (CIL)",
+    "conclusion": "We propose a new update patch for Batch Normalization (BN) for continuous learning.",
+    "research_gap": "A new update patch for Batch Normalization",
+    "contributions": "A new update patch for batch normalization",
+    "key_findings": "A new update patch for Batch Normalization"
+  }
+}

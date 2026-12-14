@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2203.14843",
+  "doi": null,
+  "title": "Doodle It Yourself: Class Incremental Learning by Drawing a Few Sketches",
+  "year": 2022,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "6238176a56d2be647004f50e",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2203.14843v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2203.14843v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2203.14843",
+  "source_sha256": "4b36593515b35d14d218ebc7e8e72e657e180aa6c9cd06c9b8d8b2216182642f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Few-shot class incremental learning",
+    "motivation": "A new modality for class support",
+    "novelty": "Sketches are better class support than text",
+    "conclusion": "Sketches are better class support than text",
+    "contributions": "Sketches are better class support than text",
+    "key_findings": "Sketches are better class support than text"
+  }
+}

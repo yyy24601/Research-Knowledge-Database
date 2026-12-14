@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2602.04542",
+  "doi": null,
+  "title": "Continual Learning through Control Minimization",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "continual-learning",
+    "representation-learning"
+  ],
+  "paper_id": "0042776e63f4a7cecedbff8c",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2602.04542v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.04542v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.04542",
+  "source_sha256": "e602aefbeae63baba713ae40c43f0e2d111c2f765d167aca6fa4add21556ea78",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "A framework for continual learning that recovers true prior-task curvature"
+  }
+}

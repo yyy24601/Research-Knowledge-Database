@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2511.15311",
+  "doi": null,
+  "title": "Adapt-As-You-Walk Through the Clouds: Training-Free Online Test-Time Adaptation of 3D Vision-Language Foundation Models",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "0fd0cf94f9066af040637228",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2511.15311v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.15311v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.15311",
+  "source_sha256": "a1f41c56d37087a3296557e1588c4f05587841cd6e599085004abd8fbbc89a70",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Uni-Adapter is a novel training-free online test-time adaptation strategy for 3D VLFMs based on dynamic prototype learning.",
+    "motivation": "to improve 3D VLFM performance",
+    "novelty": "Uni-Adapter effectively mitigates distribution shifts",
+    "key_findings": "Uni-Adapter effectively mitigates distribution shifts"
+  }
+}

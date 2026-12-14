@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2602.20985",
+  "doi": null,
+  "title": "EW-DETR: Evolving World Object Detection via Incremental Low-Rank DEtection TRansformer",
+  "year": 2026,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "RRL",
+    "domain-adaptation",
+    "parameter-efficient"
+  ],
+  "paper_id": "14fa3b2132aec2eda30dcd3d",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2602.20985v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.20985v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.20985",
+  "source_sha256": "0c9ed4d9f2b37d583515c13152ef454f3c3b1c7938d2658c5e0c789245ed54be",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Evolving World Object Detection",
+    "research_question": "Evolving World Object Detection",
+    "motivation": "Evolving World Object Detection",
+    "novelty": "EW-DETR outperforms other methods",
+    "key_insight": "Evolving World Object Detection",
+    "contributions": "Evolving World Object Detection",
+    "key_findings": "EW-DETR outperforms other methods, improving FOGS by 57.24%"
+  }
+}

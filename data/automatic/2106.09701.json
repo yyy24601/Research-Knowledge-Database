@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2106.09701",
+  "doi": null,
+  "title": "Always Be Dreaming: A New Approach for Data-Free Class-Incremental Learning",
+  "year": 2021,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "94fff4d707b8c03d8123d75f",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2106.09701v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2106.09701v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2106.09701",
+  "source_sha256": "7f6a361518757b1576ce9ab8528a95f8c9058c7157081c677bf254eef2ee979a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel incremental distillation strategy for DFCIL, a high-impact problem for incremental learning.",
+    "research_problem": "Data-Free Class-Incremental Learning",
+    "novelty": "A novel incremental distillation strategy for DFCIL",
+    "research_gap": "A novel incremental distillation strategy for DFCIL",
+    "key_insight": "A novel incremental distillation strategy for DFCIL",
+    "contributions": "A novel incremental distillation strategy for DFCIL",
+    "methodology": "A novel incremental distillation strategy for DFCIL"
+  }
+}

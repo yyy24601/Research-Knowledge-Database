@@ -1,0 +1,43 @@
+{
+  "arxiv_id": "2203.06359",
+  "doi": null,
+  "title": "Self-Sustaining Representation Expansion for Non-Exemplar Class-Incremental Learning",
+  "year": 2022,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "modular",
+    "replay",
+    "representation"
+  ],
+  "paper_id": "c5707410a43d81fa742e8f2b",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2203.06359v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2203.06359v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2203.06359",
+  "source_sha256": "aa21b512f4b1d6940a00d3c263a4276993b384e833cc0d716c390fed8cecaff3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel self-sustaining representation expansion scheme for non-exemplar class-incremental learning",
+    "research_problem": "Non-exemplar class-incremental learning",
+    "research_question": "A novel self-sustaining representation expansion scheme",
+    "motivation": "To address the challenge of non-exemplar class-incremental learning",
+    "novelty": "A novel self-sustaining representation expansion scheme",
+    "conclusion": "We propose a novel self-sustaining representation expansion scheme.",
+    "key_insight": "A novel self-sustaining representation expansion scheme",
+    "contributions": "A novel self-sustaining representation expansion scheme",
+    "methodology": "A novel self-sustaining representation expansion scheme",
+    "key_findings": "A novel self-sustaining representation expansion scheme"
+  }
+}
