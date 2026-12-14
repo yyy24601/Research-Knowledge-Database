@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2108.05851",
+  "doi": null,
+  "title": "Continual Neural Mapping: Learning An Implicit Scene Representation from Sequential Observations",
+  "year": 2021,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "representation"
+  ],
+  "paper_id": "7df3dc48d75003ca049d5bba",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2108.05851v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2108.05851v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2108.05851",
+  "source_sha256": "f3ac031b5bf826548f58f9918d37ffcb22223bcb70a123fd0a291a1ec8344a88",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a continuous neural representation of scene geometry from sequential depth images as a continuous sign distance function.",
+    "research_question": "A single neural network can represent scene geometry over time continuously without catastrophic forgetting",
+    "motivation": "A single neural network can represent scene geometry over time continuously without catastrophic forgetting",
+    "novelty": "A single neural network can represent scene geometry over time continuously without catastrophic forgetting",
+    "conclusion": "A single neural network can represent scene geometry over time continuously without catastrophic forgetting",
+    "methodology": "A single neural network can represent scene geometry over time continuously without catastrophic forgetting",
+    "key_findings": "A single neural network can represent scene geometry over time continuously without catastrophic forgetting"
+  }
+}

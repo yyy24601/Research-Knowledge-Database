@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2104.04670",
+  "doi": null,
+  "title": "Adapting Language Models for Zero-shot Learning by Meta-tuning on Dataset and Prompt Collections",
+  "year": 2021,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "a819239c611f337f81ec8897",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2104.04670v5",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2104.04670v5",
+  "source_provider": "arxiv",
+  "source_identifier": "2104.04670",
+  "source_sha256": "c0fad3083657bd0a40695a23eea0404c4071ceeff3b85270d2c3fcf888846285",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Meta-tuning: a novel approach to zero-shot learning",
+    "conclusion": "Meta-tuning improves zero-shot learning objective"
+  }
+}

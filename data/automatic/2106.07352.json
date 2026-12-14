@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2106.07352",
+  "doi": null,
+  "title": "MOLEMAN: Mention-Only Linking of Entities with a Mention Annotation Network",
+  "year": 2021,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "1de9e9a3df1aee0168327074",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2106.07352v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2106.07352v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2106.07352",
+  "source_sha256": "a5868aaeffc46a4449c4e5ad51bebee4f2be149686b4d843c33e1baf85b06cd3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the accuracy of existing method",
+    "conclusion": "We present an instance-based nearest neighbor approach to entity linking",
+    "methodology": "A contextualized mention-encoder"
+  }
+}

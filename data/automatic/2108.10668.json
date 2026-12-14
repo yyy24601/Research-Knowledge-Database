@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2108.10668",
+  "doi": null,
+  "title": "Temporal Knowledge Consistency for Unsupervised Visual Representation Learning",
+  "year": 2021,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "representation"
+  ],
+  "paper_id": "496443fe68690355973e1aff",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2108.10668v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2108.10668v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2108.10668",
+  "source_sha256": "49fc893e5e1658d0e518e07795d7d265fdd358a9b1d718e571f2d33c645df92b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "integrate instance temporal consistency into current instance discrimination paradigms",
+    "motivation": "to integrate temporal knowledge into current instance discrimination paradigms",
+    "novelty": "Integrated instance temporal consistency into current instance discrimination paradigms"
+  }
+}

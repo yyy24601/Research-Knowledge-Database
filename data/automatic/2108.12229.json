@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2108.12229",
+  "doi": "10.18653/v1/2021.findings-emnlp.138",
+  "title": "ProtoInfoMax: Prototypical Networks with Mutual Information Maximization for Out-of-Domain Detection",
+  "year": 2021,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "110da01e499c470d78c15662",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2108.12229v5",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2108.12229v5",
+  "source_provider": "arxiv",
+  "source_identifier": "2108.12229",
+  "source_sha256": "41fbbc276bac1013ae64238c9ce572f6908ffa296cadead122ebb6fb6ec3dc3f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "ProtoInfoMax is less prone to typical overconfidence errors of Neural Networks"
+  }
+}

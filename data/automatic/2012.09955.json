@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2012.09955",
+  "doi": null,
+  "title": "Learning Compositional Radiance Fields of Dynamic Human Heads",
+  "year": 2021,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "c06106ca813cd7560896321d",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2012.09955v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2012.09955v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2012.09955",
+  "source_sha256": "e07e35c607b57ed9bef1dbaa31b29b0863c3f294c8e23b29443a683c8690e98f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A novel compositional 3D representation",
+    "contributions": "A novel compositional 3D representation",
+    "methodology": "A novel compositional 3D representation"
+  }
+}

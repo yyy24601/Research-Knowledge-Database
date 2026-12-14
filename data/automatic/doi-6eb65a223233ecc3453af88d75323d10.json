@@ -1,0 +1,35 @@
+{
+  "arxiv_id": null,
+  "doi": "10.24963/ijcai.2021/137",
+  "title": "Learning with Selective Forgetting",
+  "year": 2021,
+  "venue": "IJCAI",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "6f3d84f83316f0c35b1a6545",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://doi.org/10.24963/ijcai.2021/137",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.24963/ijcai.2021/137",
+  "source_provider": "crossref",
+  "source_identifier": "10.24963/ijcai.2021/137",
+  "source_sha256": "7044ed07706ba515989af5fd2444ae8b188796fcb0e96f3d8ad142f6e48655e5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new framework for lifelong learning.",
+    "research_problem": "Learning with Selective Forgetting",
+    "motivation": "A new framework for lifelong learning",
+    "conclusion": "Learning with Selective Forgetting",
+    "key_insight": "Learning with Selective Forgetting",
+    "contributions": "Learning with Selective Forgetting",
+    "methodology": "Learning with Selective Forgetting",
+    "key_findings": "Learning with Selective Forgetting"
+  }
+}

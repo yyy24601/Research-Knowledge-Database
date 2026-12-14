@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2103.12462",
+  "doi": null,
+  "title": "Lifelong Person Re-Identification via Adaptive Knowledge Accumulation",
+  "year": 2021,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "bb533125d4322b3ca3fe5465",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2103.12462v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2103.12462v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2103.12462",
+  "source_sha256": "faa28b456714faa7de209766f612dc4c79d568f2e526e05f7395d4e18d65bee4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "AKA framework for lifelong person re-identification",
+    "research_question": "A new and challenging ReID task",
+    "motivation": "to learn continuously across multiple domains and even generalize on new and unseen domains"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2605.06716",
+  "doi": null,
+  "title": "From Storage to Experience: A Survey on the Evolution of LLM Agent Memory Mechanisms",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "survey"
+  ],
+  "paper_id": "fe1ee4ef25da54a62f7ae218",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2605.06716v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.06716v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.06716",
+  "source_sha256": "719c659cb76601864330a4d265a6130d6834103c7f0b58cdf1b3909dda173c25",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new evolutionary framework for LLM agent memory mechanisms.",
+    "research_problem": "A novel evolutionary framework for LLM agent memory mechanisms",
+    "research_question": "The development process into three stages",
+    "motivation": "to bridge the gap between operating system engineering and cognitive science",
+    "novelty": "A novel evolutionary framework for LLM agent memory mechanisms",
+    "contributions": "A novel evolutionary framework for LLM agent memory mechanisms",
+    "key_findings": "A novel evolutionary framework for LLM agent memory mechanisms"
+  }
+}

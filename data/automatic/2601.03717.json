@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2601.03717",
+  "doi": null,
+  "title": "MIND: From Passive Mimicry to Active Reasoning through Capability-Aware Multi-Perspective CoT Distillation",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "RRL",
+    "domain-generalization",
+    "regularization"
+  ],
+  "paper_id": "fabad0c3c1109b90f90c619d",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2601.03717v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.03717v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.03717",
+  "source_sha256": "955752a7443038e235584efc926af80f0248503fd1d9c530063f24851425951c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to bridge the gap between large language models and small language models"
+  }
+}

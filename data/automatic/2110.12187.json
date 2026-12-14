@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2110.12187",
+  "doi": null,
+  "title": "AFEC: Active Forgetting of Negative Transfer in Continual Learning",
+  "year": 2021,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "transfer"
+  ],
+  "paper_id": "5f6c82112776dc01a359bc15",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2110.12187v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2110.12187v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2110.12187",
+  "source_sha256": "d45b792e7588efd1ddc6c4a393c0be688bd312805c789b65d2782e0833a16672",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Active Forgetting with synaptic Expansion-Convergence",
+    "motivation": "to improve continuous learning",
+    "novelty": "Active Forgetting with synaptic Expansion-Convergence",
+    "conclusion": "Active Forgetting with synaptic Expansion-Convergence",
+    "key_insight": "Active Forgetting with synaptic Expansion-Convergence",
+    "contributions": "Active Forgetting with synaptic Expansion-Convergence",
+    "methodology": "Active Forgetting with synaptic Expansion-Convergence",
+    "key_findings": "Active Forgetting with synaptic Expansion-Convergence"
+  }
+}

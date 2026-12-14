@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2012.15283",
+  "doi": null,
+  "title": "ECONET: Effective Continual Pretraining of Language Models for Event Temporal Reasoning",
+  "year": 2021,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "81f292005bfad0b3774cdbfd",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2012.15283v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2012.15283v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2012.15283",
+  "source_sha256": "38bf1784308ce406dfc36a3629c82fd8e1d9f73059f008595a97f24d95c7d7a4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A continual pre-training framework for event temporal reasoning",
+    "motivation": "to improve the PTLMs' fine-tuning performances",
+    "key_insight": "A continual pre-training framework for event temporal reasoning"
+  }
+}

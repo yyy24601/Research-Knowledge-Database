@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2107.05757",
+  "doi": null,
+  "title": "Kernel Continual Learning",
+  "year": 2021,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "9baeb831b8ff2f86396017d4",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2107.05757v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2107.05757v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2107.05757",
+  "source_sha256": "e7ae40af2d68494e034dc225d17f8b521ed876de9be75ceb1edee252be1ae449",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A non-parametric kernel method for continuous learning.",
+    "research_problem": "A simple but effective variant of continual learning",
+    "research_question": "A simple but effective variant of continual learning",
+    "motivation": "to tackle catastrophic forgetting",
+    "key_insight": "A simple but effective variant of continual learning",
+    "contributions": "The non-parametric nature of kernel methods to tackle catastrophic forgetting",
+    "key_findings": "A non-parametric approach to continuous learning"
+  }
+}

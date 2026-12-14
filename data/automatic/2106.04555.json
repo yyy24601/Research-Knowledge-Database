@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2106.04555",
+  "doi": null,
+  "title": "Hierarchical Lovász Embeddings for Proposal-free Panoptic Segmentation",
+  "year": 2021,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "6dd2b3eede4d1622e165c261",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2106.04555v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2106.04555v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2106.04555",
+  "source_sha256": "9ddfab76f3a959432e353063717b37669f1ee361968f32f275a11068fab504e4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Hierarchical Lovász embeddings for semantic and instance-level discriminative information",
+    "motivation": "A method for unifying two different tasks"
+  }
+}

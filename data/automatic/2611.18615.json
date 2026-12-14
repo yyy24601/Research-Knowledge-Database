@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2611.18615",
+  "doi": null,
+  "title": "Self-Evolving Dual-Role Deliberation for Medication Recommendation from Clinical Records",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "e30926109a749537b8d76381",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2611.18615v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.18615v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.18615",
+  "source_sha256": "34bebb094d3bf5ec614e34cf3efd8222d9317978d62b2bf4fed74eb6d6dee336",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "SEMPA improves F1 by 57.7% and reduces DDI by 77.5% over the strongest supervised baseline.",
+    "key_findings": "SEMPA improves F1 by 57.7% and cuts DDI by 77.5% over the strongest supervised baseline"
+  }
+}

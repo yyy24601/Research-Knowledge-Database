@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2110.07735",
+  "doi": null,
+  "title": "Continual Learning on Noisy Data Streams via Self-Purified Replay",
+  "year": 2021,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "513ef1def1fac70d4aed20c8",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2110.07735v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2110.07735v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2110.07735",
+  "source_sha256": "613b4c5de9ff7e443c6d4469101e0a2212426fdf0ef91519e817cc975299b8df",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to overcome many challenges",
+    "conclusion": "Self-Replay and Self-Centered filter maintain a purified replay buffer amidst noisy streamed data."
+  }
+}

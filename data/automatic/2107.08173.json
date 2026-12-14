@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2107.08173",
+  "doi": null,
+  "title": "Continual Learning for Task-oriented Dialogue System with Iterative Network Pruning, Expanding and Masking",
+  "year": 2021,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "compression",
+    "continual-learning"
+  ],
+  "paper_id": "29c5161fdfca24fbe49a0078",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2107.08173v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2107.08173v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2107.08173",
+  "source_sha256": "2c430f9ecadd1ba43e85606aebe42a8c20ec82713a1c8b42c660424dc87af0fe",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "iterative network pruning, expanding and masking",
+    "research_question": "iterative network pruning, expanding and masking",
+    "motivation": "to preserve performance on previously encountered tasks",
+    "novelty": "Iterative network pruning, expanding and masking",
+    "research_gap": "Iterative network pruning, expanding and masking",
+    "key_insight": "iterative network pruning, expanding and masking",
+    "contributions": "Iterative network pruning, expanding and masking",
+    "methodology": "iterative network pruning, expanding and masking",
+    "key_findings": "Iterative network pruning, expanding and masking (TPEM) leads to significantly improved results over the strong competitors"
+  }
+}

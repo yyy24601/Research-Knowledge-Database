@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2108.12081",
+  "doi": null,
+  "title": "Detection and Continual Learning of Novel Face Presentation Attacks",
+  "year": 2021,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "a24b8f853fe1576d2529234f",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2108.12081v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2108.12081v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2108.12081",
+  "source_sha256": "1ccea622cff3c94e50a11e5e7184fe84ef155e961a6f3b8c15052ce67ba5b822",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "Aim to improve face detection",
+    "contributions": "A new type of attack detection"
+  }
+}

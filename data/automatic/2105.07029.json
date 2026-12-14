@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2105.07029",
+  "doi": null,
+  "title": "Learning a Universal Template for Few-shot Dataset Generalization",
+  "year": 2021,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "multi-task-learning"
+  ],
+  "paper_id": "c5507d36151814c34cc01ad4",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2105.07029v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2105.07029v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2105.07029",
+  "source_sha256": "75fa86cc21a12037b53d961a33919a68b82fd264b5d977a76a3e0a65906480a1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a universal template for few-shot classification that can be used to define a wide array of dataset-specific models.",
+    "research_problem": "Few-shot dataset generalization",
+    "research_question": "A few-shot classification problem",
+    "novelty": "parameter-efficient, scalable and adaptable",
+    "conclusion": "We propose a universal template that can define a wide array of dataset-specific models, by plugging in appropriate components.",
+    "contributions": "A universal template for few-shot classification",
+    "key_findings": "A universal template for few-shot classification"
+  }
+}

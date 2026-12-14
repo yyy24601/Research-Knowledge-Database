@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2106.08085",
+  "doi": null,
+  "title": "Natural continual learning: success is a journey, not (just) a destination",
+  "year": 2021,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "b6e4b4b4e3fdae30514bda8d",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2106.08085v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2106.08085v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2106.08085",
+  "source_sha256": "51800c2d5bc0aac63a0d0164362e16ffdfd4cd46e8b570dfc93046a805b25d34",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Natural Continual Learning (NCL) is a new method that unifies weight regularization and projected gradient descent.",
+    "motivation": "to improve biological continual learning",
+    "conclusion": "Natural Continual Learning (NCL)"
+  }
+}

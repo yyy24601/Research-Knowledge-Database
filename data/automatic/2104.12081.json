@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2104.12081",
+  "doi": null,
+  "title": "How Well Does Self-Supervised Pre-Training Perform with Streaming Data?",
+  "year": 2021,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "69bf8d8edbac04a8bc21127c",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2104.12081v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2104.12081v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2104.12081",
+  "source_sha256": "198be161771a579a06917dbcf931548749d705e6fc4e06988919112dc04c285e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Self-supervised pre-training with streaming data",
+    "motivation": "to shed light on the model behavior under this overlooked setup",
+    "novelty": "Sequential self-supervised pre-training is an efficient alternative to joint pre-training",
+    "key_insight": "Sequential self-supervised learning",
+    "contributions": "Sequential self-supervised learning",
+    "methodology": "sequential self-supervised learning",
+    "key_findings": "sequential self-supervised learning"
+  }
+}

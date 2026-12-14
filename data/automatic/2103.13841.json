@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2103.13841",
+  "doi": null,
+  "title": "Universal Representation Learning from Multiple Domains for Few-shot Classification",
+  "year": 2021,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "multi-task-learning"
+  ],
+  "paper_id": "177d89920f0b763d95eb5e25",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2103.13841v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2103.13841v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2103.13841",
+  "source_sha256": "1e973eb072862492bbb2f96118da6efc2f4557c3265f96f0949d79c36caa9b8f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A problem of few-shot classification",
+    "motivation": "to learn a classifier for previously unseen classes and domains",
+    "key_insight": "A universal deep representation",
+    "contributions": "Learning a single set of universal deep representations",
+    "methodology": "A universal deep representation"
+  }
+}

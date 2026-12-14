@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2108.05307",
+  "doi": null,
+  "title": "Video Transformer for Deepfake Detection with Incremental Learning",
+  "year": 2021,
+  "venue": "ACM MM",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "51c6808d4b8fdce5330ea4c6",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2108.05307v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2108.05307v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2108.05307",
+  "source_sha256": "58f9cd60f93d462551cfaa4c86b2d52e833e19001d9e5c76abae33f6cca614fa",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel video transformer with incremental learning for detecting deepfake videos",
+    "research_question": "A novel video transformer with incremental learning for detecting deepfake videos",
+    "motivation": "A novel video transformer with incremental learning for detecting deepfake videos",
+    "novelty": "A novel video transformer with incremental learning for detecting deepfake videos",
+    "key_insight": "A novel video transformer with incremental learning for detecting deepfake videos",
+    "contributions": "A novel video transformer with incremental learning for detecting deepfake videos",
+    "methodology": "A novel video transformer with incremental learning for detecting deepfake videos",
+    "key_findings": "A novel video transformer with incremental learning for detecting deepfake videos"
+  }
+}

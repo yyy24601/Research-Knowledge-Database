@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2104.07540",
+  "doi": null,
+  "title": "Generating Datasets with Pretrained Language Models",
+  "year": 2021,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "ba130878c3ba931c6e45a189",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2104.07540v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2104.07540v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2104.07540",
+  "source_sha256": "20ca3ef055addbe06c688e8f3856aedf0b0c10c15286fd88da944ad4182a558f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To obtain high-quality sentence embeddings from pretrained language models"
+  }
+}

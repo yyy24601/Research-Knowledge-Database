@@ -1,0 +1,37 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1609/aaai.v35i9.16952",
+  "title": "Continual Learning by Using Information of Each Class Holistically",
+  "year": 2021,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "116ff5f171f793dcc341ffa5",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://doi.org/10.1609/aaai.v35i9.16952",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1609/aaai.v35i9.16952",
+  "source_provider": "crossref",
+  "source_identifier": "10.1609/aaai.v35i9.16952",
+  "source_sha256": "82771a9a1a3299e00ed9ffcb267b4ebd92d011c6c17ae60890b3de736841126b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a holistic approach to a catastrophic forgetting problem by incorporating the features of each class holistically.",
+    "research_problem": "A new approach to Continual learning",
+    "research_question": "A new approach to solving the CL problem",
+    "motivation": "To avoid catastrophic forgetting",
+    "novelty": "A new approach to solving the CL problem",
+    "research_gap": "A new approach to Continual Learning",
+    "key_insight": "Per-class Continual Learning",
+    "contributions": "A new approach to solving the CL problem",
+    "methodology": "A one-class learning based technique for CL"
+  }
+}

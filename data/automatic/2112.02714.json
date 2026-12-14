@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2112.02714",
+  "doi": null,
+  "title": "CLASSIC: Continual and Contrastive Learning of Aspect Sentiment Classification Tasks",
+  "year": 2021,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "3d1cc4c975a1a3653ccbd38f",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2112.02714v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2112.02714v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2112.02714",
+  "source_sha256": "12dea1f180382ab6a8da2797ca416953b36180833de4b6fc1b6e81a6af20893f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel model for continual learning of a sequence of aspect sentiment classification tasks in a particular CL setting called domain incremental learning (DIL).",
+    "conclusion": "CLASSIC is a novel model"
+  }
+}

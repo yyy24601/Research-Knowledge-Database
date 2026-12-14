@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2104.08572",
+  "doi": null,
+  "title": "On Learning the Geodesic Path for Incremental Learning",
+  "year": 2021,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "3ea6aa3b6739a2f00c032ac1",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2104.08572v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2104.08572v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2104.08572",
+  "source_sha256": "bb1b4e5f4a701014d31292a70b8c022ed168efee246f9fff336a5452df7f41ff",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel method for distillation of knowledge.",
+    "research_question": "A novel method to the arsenal of distillation techniques",
+    "motivation": "to emulate the process of \"incremental learning\"",
+    "novelty": "A novel method to the arsenal of distillation techniques",
+    "conclusion": "A novel method to the arsenal of distillation techniques",
+    "methodology": "A novel method to the arsenal of distillation techniques",
+    "key_findings": "A novel method to the arsenal of distillation techniques"
+  }
+}

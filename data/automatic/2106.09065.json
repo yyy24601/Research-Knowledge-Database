@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2106.09065",
+  "doi": null,
+  "title": "SPeCiaL: Self-Supervised Pretraining for Continual Learning",
+  "year": 2021,
+  "venue": "IJCAI",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "4c34b4ccccdc517a4a9fee5b",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2106.09065v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2106.09065v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2106.09065",
+  "source_sha256": "ca9903c6f0bbe726e58b732530a66345b50082de100544d71c9ab6306d76bdcd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A meta-learning objective that differentiates through a sequential learning process.",
+    "research_question": "A method for unsupervised pretraining of representations tailored for continual learning",
+    "motivation": "A meta-learning objective that differentiates through a sequential learning process",
+    "novelty": "A meta-learning objective that differentiates through a sequential learning process",
+    "conclusion": "A meta-learning objective that differentiates through a sequential learning process",
+    "key_insight": "A method for unsupervised pretraining of representations tailored for continual learning",
+    "key_findings": "A meta-learning objective that differentiates through a sequential learning process"
+  }
+}
