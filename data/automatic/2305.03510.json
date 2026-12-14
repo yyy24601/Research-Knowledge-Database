@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2305.03510",
+  "doi": null,
+  "title": "Parameter-Efficient Cross-lingual Transfer of Vision and Language Models via Translation-based Alignment",
+  "year": 2023,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "3ae82dfc98376985d59b696a",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2305.03510v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.03510v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.03510",
+  "source_sha256": "923e7cb9d2e9593c13db183867e4b8d35b84fe747246e3ee9aa9065a819614b8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "parameter-efficient cross-lingual transfer learning framework",
+    "research_question": "parameter-efficient cross-lingual transfer learning framework",
+    "motivation": "Parameter-efficient cross-lingual transfer learning",
+    "novelty": "parameter-efficient cross-lingual transfer learning framework",
+    "key_insight": "parameter-efficient cross-lingual transfer learning framework",
+    "contributions": "Parameter-efficient cross-lingual transfer learning framework",
+    "methodology": "parameter-efficient cross-lingual transfer learning framework"
+  }
+}

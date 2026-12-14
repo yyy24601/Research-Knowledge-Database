@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2303.09352",
+  "doi": null,
+  "title": "Hubs and Hyperspheres: Reducing Hubness and Improving Transductive Few-shot Learning with Hyperspherical Embeddings",
+  "year": 2023,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "3e2880c4bfb5188eb042251e",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2303.09352v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.09352v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.09352",
+  "source_sha256": "ba40f1e0f7e33ef6a0aa9e4bf3f2aff7552a2418c1ab9a769176582a4da47b66",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose two new approaches to embed representations on the hypersphere, which optimize a tradeoff between uniformity and local similarity preservation.",
+    "research_question": "Hubness problem in transductive few-shot learning",
+    "motivation": "to solve the hubness problem in FSL",
+    "methodology": "distributing representations uniformly on the hypersphere",
+    "key_findings": "Hubness can be eliminated by distributing representations uniformly on the hypersphere"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2211.11031",
+  "doi": null,
+  "title": "Aging with GRACE: Lifelong Model Editing with Discrete Key-Value Adaptors",
+  "year": 2023,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "4b6371016ce7affb2649b888",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2211.11031v5",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2211.11031v5",
+  "source_provider": "arxiv",
+  "source_identifier": "2211.11031",
+  "source_sha256": "e26735e77a160110d7418474171261a4950420558c4583b57d465b71ad7f07d1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "GRACE is a lifelong model editing method that implements spot-fixes on streaming errors of a deployed model.",
+    "motivation": "to make targeted edits while avoiding expensive retraining"
+  }
+}

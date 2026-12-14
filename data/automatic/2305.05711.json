@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2305.05711",
+  "doi": null,
+  "title": "CodeIE: Large Code Generation Models are Better Few-Shot Information Extractors",
+  "year": 2023,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "2fff83a2724acb7e0633fc96",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2305.05711v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.05711v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.05711",
+  "source_sha256": "ebd3d2c6c1bb74969c45824d5c452bf163b9d374199d99e612f70355dcb4c1a0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To improve the performance of large language models",
+    "methodology": "Using Codex to perform information extraction tasks"
+  }
+}

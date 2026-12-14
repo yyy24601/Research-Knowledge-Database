@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2304.01489",
+  "doi": null,
+  "title": "Improved Visual Fine-tuning with Natural Language Supervision",
+  "year": 2023,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "0f6087a3198263af144cd936",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2304.01489v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2304.01489v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2304.01489",
+  "source_sha256": "befa7716ad8e2db6858ff60892f2497ae15deb397884eacf462f0db85a1ab124",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a method for fine-tuning a visual pre-trained model by introducing a fixed text classifier.",
+    "research_problem": "Text Supervised fine-tuning",
+    "motivation": "To improve the quality of vision training",
+    "novelty": "Text Supervised fine-tuning",
+    "conclusion": "We propose a method for fine-tuning a visual pre-trained model.",
+    "research_gap": "a fixed text classifier",
+    "key_insight": "Text Supervised fine-tuning",
+    "contributions": "Text Supervised fine-tuning",
+    "methodology": "Text Supervised fine-tuning",
+    "key_findings": "We propose a method for fine-tuning a visual pre-trained model by introducing a reference distribution obtained from a fixed text classifier."
+  }
+}

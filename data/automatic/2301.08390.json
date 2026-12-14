@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2301.08390",
+  "doi": null,
+  "title": "Open-Set Likelihood Maximization for Few-Shot Learning",
+  "year": 2023,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "5a5adf8afb4ccc6c4a6d8d3a",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2301.08390v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2301.08390v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2301.08390",
+  "source_sha256": "7b6e18fc69a16305b024e986f07b2ac5ff605f87e65674e20190be257866b1c3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Few-Shot Open-Set Recognition (FSOSR)",
+    "key_insight": "A generalization of the maximum likelihood principle",
+    "methodology": "A generalization of the maximum likelihood principle"
+  }
+}

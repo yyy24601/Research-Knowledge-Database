@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2405.16964",
+  "doi": null,
+  "title": "Exploring the LLM Journey from Cognition to Expression with Linear Representations",
+  "year": 2024,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "fce0bc790401e34d1358bc68",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2405.16964v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.16964v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.16964",
+  "source_sha256": "783d8bf80f85c2e855cbf515bca92ec3522e38fe62c2eb196931a3b9680d507f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A conceptual framework for the development of cognitive and expressive capabilities in large language models.",
+    "research_problem": "The development of cognitive and expressive capabilities in large language models",
+    "novelty": "A sequential development pattern",
+    "conclusion": "The development of cognitive and expressive capabilities in large language models",
+    "key_insight": "A conceptual framework for the development of cognitive and expressive capabilities in large language models",
+    "contributions": "A conceptual framework for the development of large language models",
+    "methodology": "A sequential development pattern",
+    "key_findings": "A sequential development pattern"
+  }
+}

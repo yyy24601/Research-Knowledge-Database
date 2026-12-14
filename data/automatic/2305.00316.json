@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2305.00316",
+  "doi": null,
+  "title": "The Ideal Continual Learner: An Agent That Never Forgets",
+  "year": 2023,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "40de879290f9e8ce71b2bd60",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2305.00316v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.00316v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.00316",
+  "source_sha256": "71083c6334e9b7e019000fa4cfb810f09c6983eaca86dc3ad06f2629a0e6dafb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new continual learning framework called Ideal Continual Learner (ICL) is proposed to bridge the gap between theory and practice.",
+    "motivation": "To bridge the gap between theory and practice",
+    "conclusion": "Ideal Continual Learner (ICL)"
+  }
+}

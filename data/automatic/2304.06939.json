@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2304.06939",
+  "doi": null,
+  "title": "Multimodal C4: An Open, Billion-scale Corpus of Images Interleaved with Text",
+  "year": 2023,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "1446d49aa367956ee5f1ef71",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2304.06939v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2304.06939v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2304.06939",
+  "source_sha256": "49dbdae722f5db70b1331329667bdd7823e22262fc1d087157836354c9da2ee8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "We release Multimodal C4",
+    "motivation": "to improve the quality of the text",
+    "conclusion": "We show outperforms alternatives."
+  }
+}

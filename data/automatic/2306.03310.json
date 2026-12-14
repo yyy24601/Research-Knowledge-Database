@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2306.03310",
+  "doi": null,
+  "title": "LIBERO: Benchmarking Knowledge Transfer for Lifelong Robot Learning",
+  "year": 2023,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "transfer"
+  ],
+  "paper_id": "06aa98b2795ddbe69fe022b9",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2306.03310v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2306.03310v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2306.03310",
+  "source_sha256": "498f166bd81d677449275ccf843bf02d3a68cf5b0c95e0eada2dc61925dfcb54",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "LIBERO is a novel benchmark of lifelong learning for robot manipulation.",
+    "motivation": "to advance research in lifelong learning",
+    "conclusion": "LIBERO is a novel benchmark of lifelong learning for robot manipulation"
+  }
+}

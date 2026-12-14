@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2305.10309",
+  "doi": null,
+  "title": "MetaModulation: Learning Variational Feature Hierarchies for Few-Shot Learning with Fewer Tasks",
+  "year": 2023,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "4ac10cc7fc65c347f22acd6e",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2305.10309v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.10309v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.10309",
+  "source_sha256": "318d119ea32049f6e1b4c4a3d0b9819c4610939302405431d63c3350fdd3f895",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "Meta-learning with fewer tasks",
+    "motivation": "few-shot learning with fewer tasks"
+  }
+}

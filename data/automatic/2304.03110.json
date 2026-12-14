@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2304.03110",
+  "doi": null,
+  "title": "Continual Detection Transformer for Incremental Object Detection",
+  "year": 2023,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "4e8399df3bd62cd8a18700b4",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2304.03110v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2304.03110v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2304.03110",
+  "source_sha256": "5475869b00f8e4ef2b3bc0709696ce23ac0b1581e08e01fa2e2f7cef51509288",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new method for transformer-based object detection which enables effective use of KD and ER in this context.",
+    "motivation": "to improve the accuracy of IOD"
+  }
+}

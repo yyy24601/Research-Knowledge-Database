@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2310.12244",
+  "doi": null,
+  "title": "A Unified Approach to Domain Incremental Learning with Memory: Theory and Algorithm",
+  "year": 2023,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "domain-il"
+  ],
+  "paper_id": "20011ee2d40a6312293a94d8",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2310.12244v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2310.12244v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2310.12244",
+  "source_sha256": "a732c5424cc4da107e1c66acf9444f44d0120eb0c3ec9348a3b9a44c4c3ebe49",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a unified framework for domain incremental learning with memory.",
+    "research_problem": "domain incremental learning with memory",
+    "motivation": "to improve domain incremental learning",
+    "key_insight": "Unified Domain Incremental Learning",
+    "contributions": "Unified Domain Incremental Learning"
+  }
+}

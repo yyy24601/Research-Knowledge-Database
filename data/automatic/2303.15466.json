@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2303.15466",
+  "doi": null,
+  "title": "Supervised Masked Knowledge Distillation for Few-Shot Transformers",
+  "year": 2023,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "180d75792197bb68180f0c08",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2303.15466v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.15466v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.15466",
+  "source_sha256": "3a029614f829bea3c24faa6c57f2543961eb68e41ff174db6edacab8e4bdc9be",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Supervised Masked Knowledge Distillation model for few-shot Transformers",
+    "research_question": "Supervised Masked Knowledge Distillation model",
+    "motivation": "to achieve impressive performance",
+    "novelty": "Supervised Masked Knowledge Distillation model",
+    "research_gap": "Supervised Masked Knowledge Distillation model",
+    "key_insight": "Supervised Masked Knowledge Distillation model",
+    "contributions": "Supervised Masked Knowledge Distillation model",
+    "methodology": "Supervised Masked Knowledge Distillation model",
+    "key_findings": "Supervised Masked Knowledge Distillation model"
+  }
+}

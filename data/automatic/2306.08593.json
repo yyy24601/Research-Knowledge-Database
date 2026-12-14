@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2306.08593",
+  "doi": null,
+  "title": "Heterogeneous Continual Learning",
+  "year": 2023,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "038a5ca92a21baded2639c6d",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2306.08593v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2306.08593v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2306.08593",
+  "source_sha256": "1136981c31c66238810cee188b3f557d48a463c413cd7324dc56d4a4d7a1e32b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A novel framework and a solution to tackle the continual learning problem with changing network architectures",
+    "novelty": "A novel framework and a solution to tackle the continual learning problem with changing network architectures",
+    "conclusion": "We propose a new framework and a solution to tackle the continual learning problem with changing network architectures.",
+    "research_gap": "A novel framework and a solution to tackle the continual learning problem with changing network architectures",
+    "contributions": "A novel framework and a solution to tackle the continual learning problem with changing network architectures",
+    "methodology": "A novel framework and a solution to tackle the continual learning problem with changing network architectures",
+    "key_findings": "A novel framework and a solution to tackle the continual learning problem with changing network architectures"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2308.13324",
+  "doi": null,
+  "title": "ConSlide: Asynchronous Hierarchical Interaction Transformer with Breakup-Reorganize Rehearsal for Continual Whole Slide Image Analysis",
+  "year": 2023,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "replay"
+  ],
+  "paper_id": "377f4f8498d426abca9d65f3",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2308.13324v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2308.13324v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2308.13324",
+  "source_sha256": "60e328360d1a05c3a6aaf8f4d843175ab0766740fff379dacd4f5af5f53aba75",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "ConSlide is a continuous learning framework for whole slide image analysis."
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2303.01081",
+  "doi": null,
+  "title": "Can BERT Refrain from Forgetting on Sequential Tasks? A Probing Study",
+  "year": 2023,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "3aa8537bda123959d2d711f3",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2303.01081v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.01081v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.01081",
+  "source_sha256": "b1481d20bc660bd845c3f42a605af0573f05cde691a28e5a2099dee89c32806c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "BERT can learn sequentially, even without any sparse memory replay",
+    "research_question": "BERT can learn sequentially, even without any sparse memory replay",
+    "motivation": "BERT can learn sequentially, even without any sparse memory replay",
+    "novelty": "BERT can learn sequentially, even without any sparse memory replay.",
+    "research_gap": "BERT can learn sequentially, even without any sparse memory replay.",
+    "key_insight": "BERT can learn sequentially, even without any sparse memory replay.",
+    "contributions": "BERT can learn sequentially, even without any sparse memory replay",
+    "methodology": "BERT can learn sequentially, even without any sparse memory replay",
+    "key_findings": "BERT can learn sequentially, even without any sparse memory replay"
+  }
+}

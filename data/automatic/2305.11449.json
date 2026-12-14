@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2305.11449",
+  "doi": null,
+  "title": "Analyzing and Reducing the Performance Gap in Cross-Lingual Transfer with Fine-tuning Slow and Fast",
+  "year": 2023,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "transfer"
+  ],
+  "paper_id": "558395e4721f5daababc5f6b",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2305.11449v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.11449v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.11449",
+  "source_sha256": "5105b16d762e1df3749cc56619fc64b514609cfa27d25ee7e1fbc2c13a3b5f85",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A method for fine-tuning a multilingual language model with one language is proposed.",
+    "novelty": "The method outperforms baselines by a clear margin",
+    "conclusion": "The proposed method outperforms baselines by a clear margin.",
+    "key_insight": "Fine-tuning slow and fast with four training policies",
+    "contributions": "A method to address the performance gap",
+    "methodology": "Fine-tuning slow and fast with four training policies",
+    "key_findings": "The proposed method outperforms baselines by a clear margin."
+  }
+}

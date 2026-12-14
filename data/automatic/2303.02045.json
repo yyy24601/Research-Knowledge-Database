@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2303.02045",
+  "doi": null,
+  "title": "Uncertainty Estimation by Fisher Information-based Evidential Deep Learning",
+  "year": 2023,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "5a82a0c22b997d4bf0cb9f0f",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2303.02045v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.02045v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.02045",
+  "source_sha256": "e26c8de7c00da6057e01565e01949627a3dea68f1ea97cdb190163f80796e4a0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Fisher Information-based Evidential Deep Learning",
+    "research_question": "Fisher Information-based Evidential Deep Learning",
+    "motivation": "To address the problem of over-penalization of uncertainty estimation",
+    "novelty": "Fisher Information-based Evidential Deep Learning",
+    "conclusion": "We propose a novel method, Fisher Information-based Evidential Deep Learning ($mathcalI$-EDL)",
+    "research_gap": "Fisher Information-based Evidential Deep Learning",
+    "key_insight": "Fisher Information-based Evidential Deep Learning",
+    "contributions": "Fisher Information-based Evidential Deep Learning",
+    "methodology": "Fisher Information-based Evidential Deep Learning",
+    "key_findings": "Fisher Information-based Evidential Deep Learning"
+  }
+}

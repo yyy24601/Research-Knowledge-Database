@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2306.05764",
+  "doi": null,
+  "title": "Fair yet Asymptotically Equal Collaborative Learning",
+  "year": 2023,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "0e347b17bbbde22038e95062",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2306.05764v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2306.05764v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2306.05764",
+  "source_sha256": "1b3248a4719a15ae279d0f74dbff61c9f4b3394b1b2867377693f8b34c1d36ec",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel incentive design for collaborative learning with streaming data.",
+    "research_problem": "A design that guarantees fairness",
+    "research_question": "A design that guarantees fairness",
+    "key_insight": "A design that guarantees fairness"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2303.03363",
+  "doi": null,
+  "title": "Enhancing Activity Prediction Models in Drug Discovery with the Ability to Understand Human Language",
+  "year": 2023,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "3edabb411f3fe8e2a8ceb049",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2303.03363v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.03363v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.03363",
+  "source_sha256": "fcdfa1174c513b62137e37bf67d0e3a5ab1e5e0193e15c65b8b3eba2254278e7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve predictive performance"
+  }
+}

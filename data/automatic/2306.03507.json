@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2306.03507",
+  "doi": null,
+  "title": "\"A Little is Enough\": Few-Shot Quality Estimation based Corpus Filtering improves Machine Translation",
+  "year": 2023,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "transferability-estimation"
+  ],
+  "paper_id": "5f4dc4682b6fcff16570e4ea",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2306.03507v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2306.03507v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2306.03507",
+  "source_sha256": "fa012a53cf84316befebf34c745ccd30d4d2e0bb15b68aa312f064e40f297280",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A novel adaptation of the QE framework to extract quality parallel data from the pseudo-parallel corpus."
+  }
+}

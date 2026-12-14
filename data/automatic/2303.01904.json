@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2303.01904",
+  "doi": null,
+  "title": "EcoTTA: Memory-Efficient Continual Test-time Adaptation via Self-distilled Regularization",
+  "year": 2023,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "regularization"
+  ],
+  "paper_id": "5840f2c7431c2ceb5fecfb0d",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2303.01904v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.01904v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.01904",
+  "source_sha256": "6b22fdc8507ca4a5316a670825514d122b125baf072476abf475772680eb9cb1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A memory-efficient approach to continuous test-time adaptation.",
+    "research_problem": "A simple yet effective approach that improves continual test-time adaptation in a memory-efficient manner",
+    "research_question": "A simple yet effective approach that improves continual test-time adaptation in a memory-efficient manner",
+    "motivation": "A memory-efficient method for continuous test-time adaptation.",
+    "novelty": "A simple yet effective strategy that improves continual test-time adaptation in a memory-efficient manner",
+    "conclusion": "A memory-efficient method for continuous test-time adaptation",
+    "research_gap": "A simple yet effective strategy that improves continual test-time adaptation in a memory-efficient manner",
+    "key_insight": "A simple yet effective approach that improves continual test-time adaptation in a memory-efficient manner",
+    "contributions": "A memory-efficient method for continuous test-time adaptation",
+    "methodology": "A simple yet effective approach that improves continual test-time adaptation in a memory-efficient manner",
+    "key_findings": "A memory-efficient approach to TTA"
+  }
+}

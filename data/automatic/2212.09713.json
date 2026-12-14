@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2212.09713",
+  "doi": null,
+  "title": "A Probabilistic Framework for Lifelong Test-Time Adaptation",
+  "year": 2023,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "59f11e3461427b34c89fd2a0",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2212.09713v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2212.09713v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2212.09713",
+  "source_sha256": "166cb133af59c0b2a270a5f3c288aa3fd97a9e7fcbab8ae840a10f246abc2b43",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "PETAL solves lifelong test-time adaptation using probabilistic approach.",
+    "motivation": "to solve lifelong test-time adaptation",
+    "conclusion": "PETAL solves lifelong TTA using a probabilistic approach"
+  }
+}

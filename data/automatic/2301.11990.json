@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2301.11990",
+  "doi": null,
+  "title": "Alignment with human representations supports robust few-shot learning",
+  "year": 2023,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "2c6558996a841404c38f4712",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2301.11990v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2301.11990v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2301.11990",
+  "source_sha256": "c4f93d3ee5a49d3d61d96bdbe6f210ccc4071c3cb00dcd9971817d3e9d6ff12f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to provide empirical evidence"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2410.07549",
+  "doi": null,
+  "title": "OneNet: A Fine-Tuning Free Framework for Few-Shot Entity Linking via Large Language Model Prompting",
+  "year": 2024,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "fbbd7e12efca158107e264ff",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2410.07549v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2410.07549v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2410.07549",
+  "source_sha256": "50e3ef4d4182615afbfea220c24c27409afbcf27387f76f499d593b147e8ecfe",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To address this challenge"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2302.01398",
+  "doi": null,
+  "title": "The unreasonable effectiveness of few-shot learning for machine translation",
+  "year": 2023,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "10e4f5be2aa8cf4ac8fe3476",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2302.01398v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2302.01398v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2302.01398",
+  "source_sha256": "628839e56a3e08f93bf26d9af1e63b4489d0ce79f8ec9a8fa4d45839f393e99c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Few-shot translation systems",
+    "motivation": "to demonstrate the potential of few-shot translation systems",
+    "key_insight": "Few-shot translation systems",
+    "contributions": "Few-shot translation systems",
+    "methodology": "A transformer decoder-only model trained solely with self-supervised learning"
+  }
+}

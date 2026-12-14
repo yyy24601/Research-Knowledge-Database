@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2304.06914",
+  "doi": null,
+  "title": "SMAE: Few-shot Learning for HDR Deghosting with Saturation-Aware Masked Autoencoders",
+  "year": 2023,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "3e75a511afd3684e5e79eeb4",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2304.06914v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2304.06914v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2304.06914",
+  "source_sha256": "3ebaff323ebc952cc125dff20d8d6662dc9d250fe06ca7c0822242b7567dbd3f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to achieve few-shot HDR imaging",
+    "novelty": "SSHDR outperforms state-of-the-art methods quantitatively and qualitatively",
+    "key_findings": "SSHDR outperforms state-of-the-art methods quantitatively and qualitatively"
+  }
+}

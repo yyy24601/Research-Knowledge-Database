@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2306.07042",
+  "doi": null,
+  "title": "Transformers learn through gradual rank increase",
+  "year": 2023,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "305113edcedb3a171bd55991",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2306.07042v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2306.07042v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2306.07042",
+  "source_sha256": "47f0e59f9520d0a56f86843d17b24648d05a483fb96586137a0c4642d729c84c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "incremental learning dynamics in transformers",
+    "motivation": "to support the theory",
+    "novelty": "progressively increases in rank",
+    "contributions": "We identify incremental learning dynamics in transformers"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2303.10457",
+  "doi": null,
+  "title": "Multi-Modal Continual Test-Time Adaptation for 3D Semantic Segmentation",
+  "year": 2023,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "2498de26cc6e26cf0d1f282a",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2303.10457v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.10457v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.10457",
+  "source_sha256": "06c3c0378d8cbfce916f726beca0da0b8ecd070585d46963761d7343ef56894b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new extension of CTTA for 3D semantic segmentation.",
+    "research_problem": "Multi-Modal Continual Test-Time Adaptation",
+    "motivation": "to achieve state-of-the-art performance on both benchmarks",
+    "key_insight": "Continual Cross-Modal Adaptive Clustering",
+    "methodology": "Continual Cross-Modal Adaptive Clustering",
+    "key_findings": "We propose a Continual Cross-Modal Adaptive Clustering (CoMAC) method that addresses this task from two perspectives."
+  }
+}

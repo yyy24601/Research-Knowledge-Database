@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2309.14338",
+  "doi": null,
+  "title": "3D Indoor Instance Segmentation in an Open-World",
+  "year": 2023,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "44d1d4c2ba8f6ffee0a5f49e",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2309.14338v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2309.14338v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2309.14338",
+  "source_sha256": "3b52ba12045d36744c9ae66fc44d6a0b5dc0071854bba903d49c88c04ed137c3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "3D indoor instance segmentation in an open-world setting",
+    "key_insight": "A closed-world 3D indoor instance segmentation method",
+    "contributions": "Open-world 3D indoor instance segmentation",
+    "methodology": "A closed-world 3D indoor instance segmentation method"
+  }
+}

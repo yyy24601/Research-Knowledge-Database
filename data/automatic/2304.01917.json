@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2304.01917",
+  "doi": null,
+  "title": "Strong Baselines for Parameter Efficient Few-Shot Fine-tuning",
+  "year": 2024,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "f6183e088771f4518c030455",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2304.01917v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2304.01917v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2304.01917",
+  "source_sha256": "77a2c65f4261bb9cea50cc4b031a7e326e282561a0a4d605a5f7261c89039322",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We conduct a large-scale, experimentally consistent, empirical analysis to study parameter efficient fine-tuning methods for few-shot classification.",
+    "motivation": "to design parameter efficient fine-tuning methods",
+    "novelty": "parameter efficient fine-tuning",
+    "research_gap": "parameter efficient fine-tuning",
+    "key_insight": "parameter efficient fine-tuning",
+    "methodology": "parameter efficient fine-tuning"
+  }
+}

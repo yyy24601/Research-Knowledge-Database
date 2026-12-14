@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2305.10120",
+  "doi": null,
+  "title": "Selective Amnesia: A Continual Learning Approach to Forgetting in Deep Generative Models",
+  "year": 2023,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "5b31677c1b1f6bb5fdeff850",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2305.10120v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.10120v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.10120",
+  "source_sha256": "4500b06b714feec3e0fcc7ed992946e64ac2b38e7d92a505f5d18bee99a71c12",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to generate harmful, misleading, and inappropriate content"
+  }
+}
