@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2604.18075",
+  "doi": null,
+  "title": "Enhancing Continual Learning of Vision-Language Models via Dynamic Prefix Weighting",
+  "year": 2026,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "foundation-model"
+  ],
+  "paper_id": "486a66bc2d76ee39a047335c",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2604.18075v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.18075v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.18075",
+  "source_sha256": "919641f2d87db4fd6560d547a8940aa5944e564cf2a420f03e80fa95d51476f2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to address the challenge of parameter-efficient methods"
+  }
+}

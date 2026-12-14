@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2511.18075",
+  "doi": null,
+  "title": "VK-Det: Visual Knowledge Guided Prototype Learning for Open-Vocabulary Aerial Object Detection",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "3e02bc6d00a3a204880fdfe8",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2511.18075v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.18075v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.18075",
+  "source_sha256": "e739d0449b530be23c3c266b39d0f83e10188fd53e8fffbd1dddd8db6c22d787",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel prototype-aware pseudo-labeling strategy for open-vocabulary object detection.",
+    "research_problem": "We propose $textbfVK-Det$, a $textbfV$isual $textbfK$nowledge-guided open-vocabul",
+    "research_question": "We propose $textbfVK-Det$, a $textbfV$isual $textbfK$nowledge-guided open-vocabul",
+    "motivation": "We propose a novel prototype-aware pseudo-labeling strategy",
+    "novelty": "We propose $textbfVK-Det$, a $textbfV$isual $textbfK$nowledge-guided open-vocabul",
+    "conclusion": "We propose $textbfVK-Det$, a $textbfV$isual $textbfK$nowledge-guided open-vocabul",
+    "research_gap": "We propose $textbfVK-Det$, a $textbfV$isual $textbfK$nowledge-guided open-vocabul",
+    "key_insight": "We propose $textbfVK-Det$, a $textbfV$isual $textbfK$nowledge-guided open-vocabul",
+    "contributions": "We propose $textbfVK-Det$, a $textbfV$isual $textbfK$nowledge-guided open-vocabul",
+    "methodology": "We propose $textbfVK-Det$, a $textbfV$isual $textbfK$nowledge-guided open-vocabul",
+    "key_findings": "We propose $textbfVK-Det$, a $textbfV$isual $textbfK$nowledge-guided open-vocabul"
+  }
+}

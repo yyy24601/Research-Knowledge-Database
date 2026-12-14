@@ -1,0 +1,41 @@
+{
+  "arxiv_id": "2512.04524",
+  "doi": null,
+  "title": "Prototype-Based Semantic Consistency Alignment for Domain Adaptive Retrieval",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "domain-adaptation",
+    "prototype-learning"
+  ],
+  "paper_id": "28cc9b015c57044090a783fc",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2512.04524v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.04524v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.04524",
+  "source_sha256": "82d8838bad40b00eb4129e0e9b9d39945b6d56c58db04dfc66577a3339d69569",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Prototype-Based Semantic Consistency Alignment (PSCA) is a two-stage framework for domain adaptive retrieval.",
+    "research_problem": "Prototype-Based Semantic Consistency Alignment",
+    "research_question": "Prototype-Based Semantic Consistency Alignment",
+    "motivation": "A two-stage framework for effective domain adaptive retrieval",
+    "novelty": "Prototype-Based Semantic Consistency Alignment",
+    "conclusion": "Prototype-Based Semantic Consistency Alignment",
+    "research_gap": "Prototype-Based Semantic Consistency Alignment",
+    "key_insight": "Prototype-Based Semantic Consistency Alignment",
+    "contributions": "Prototype-Based Semantic Consistency Alignment",
+    "methodology": "Prototype-Based Semantic Consistency Alignment",
+    "key_findings": "Prototype-Based Semantic Consistency Alignment"
+  }
+}

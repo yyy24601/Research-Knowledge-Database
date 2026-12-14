@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2508.01579",
+  "doi": null,
+  "title": "Harnessing Textual Semantic Priors for Knowledge Transfer and Refinement in CLIP-Driven Continual Learning",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "foundation-model",
+    "transfer"
+  ],
+  "paper_id": "323b1aa3e299aa5a65470d17",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2508.01579v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.01579v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.01579",
+  "source_sha256": "11313886bf674fffe79caed16c0c43a55f19d12965b5fafb5e4642a425cbe304",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A unified framework for semantic-aware knowledge transfer in the backbone of visual classifiers.",
+    "research_problem": "Semantic-Enriched Continual Adaptation",
+    "conclusion": "Semantic-Enriched Continual Adaptation",
+    "key_insight": "Semantic-Enriched Continual Adaptation",
+    "contributions": "Semantic-Enriched Continual Adaptation",
+    "key_findings": "Semantic-Enriched Continual Adaptation"
+  }
+}

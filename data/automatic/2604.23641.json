@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2604.23641",
+  "doi": null,
+  "title": "VDLF-Net: Variational Feature Fusion for Adaptive and Few-Shot Visual Learning",
+  "year": 2026,
+  "venue": "International Journal of Pattern Recognition and Artificial Intelligence",
+  "ccf": "C",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "d88f7953979ddd9d7acf1e0b",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2604.23641v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.23641v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.23641",
+  "source_sha256": "3eb14a5622213b200de89f668a83fabff78faaed3689838c871015877bb2ba3a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel CNN backbone architecture and training strategy.",
+    "motivation": "A novel CNN architecture and training strategy",
+    "conclusion": "VDLF-Net improves performance over classical episodic baselines",
+    "key_findings": "VDLF-Net demonstrates an improved performance over classical episodic baselines"
+  }
+}

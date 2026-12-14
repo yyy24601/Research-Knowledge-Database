@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2605.02920",
+  "doi": null,
+  "title": "Where to Bind Matters: Hebbian Fast Weights in Vision Transformers for Few-Shot Character Recognition",
+  "year": 2026,
+  "venue": "IEEE 18th International Conference on Computational Intelligence and Communication Networks (CICN)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "few-shot-learning",
+    "meta-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "1d2cd483596d04114164b3a8",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2605.02920v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.02920v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.02920",
+  "source_sha256": "34cd866f7d59dda03d5cc90098c44c0ddc91c53427314e65a9695797b17edd2a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A meta-learning framework for fast and slow-weight meta-learning",
+    "methodology": "A single module placement strategy for Swin-Tiny"
+  }
+}

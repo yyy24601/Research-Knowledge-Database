@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2601.13059",
+  "doi": null,
+  "title": "Prototype Learning-Based Few-Shot Segmentation for Low-Light Crack on Concrete Structures",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "few-shot-learning",
+    "prototype-learning",
+    "representation-learning"
+  ],
+  "paper_id": "1b7514ea4f9542f0f2d55dac",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2601.13059v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.13059v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.13059",
+  "source_sha256": "cdc5c353babe38451889729ddab7de316772adca8d7bd65cd651be5616975019",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "low-light crack segmentation",
+    "motivation": "to improve computer vision segmentation accuracy"
+  }
+}

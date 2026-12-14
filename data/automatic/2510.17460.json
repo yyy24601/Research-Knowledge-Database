@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2510.17460",
+  "doi": null,
+  "title": "Evaluating Large Language Models on Urdu Idioms",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "48d26e467ca1a17a591eba94",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2510.17460v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.17460v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.17460",
+  "source_sha256": "104f67ef9fe03ec1951b133aa49add53e39ffdadb2fd304d49a16d1e70f8a465",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A comprehensive benchmark for Urdu to English idiomatic translation.",
+    "research_problem": "A comprehensive benchmark for Urdu to English idiomatic translation",
+    "research_question": "A comprehensive benchmark for Urdu to English idiomatic translation",
+    "motivation": "A comprehensive benchmark for Urdu to English idiomatic translation",
+    "novelty": "A comprehensive benchmark for Urdu to English idiomatic translation",
+    "conclusion": "A comprehensive benchmark for Urdu to English idiomatic translation",
+    "research_gap": "A comprehensive benchmark for Urdu to English idiomatic translation",
+    "key_insight": "A comprehensive benchmark for Urdu to English idiomatic translation",
+    "contributions": "A comprehensive benchmark for Urdu to English idiomatic translation",
+    "methodology": "A comprehensive benchmark for Urdu to English idiomatic translation",
+    "key_findings": "A comprehensive benchmark for Urdu to English idiomatic translation"
+  }
+}

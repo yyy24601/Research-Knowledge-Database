@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2605.14938",
+  "doi": null,
+  "title": "Octopus: History-Free Gradient Orthogonalization for Continual Learning in Multimodal Large Language Models",
+  "year": 2026,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "foundation-model"
+  ],
+  "paper_id": "2202d622d28d6e4e5e2f6761",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2605.14938v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.14938v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.14938",
+  "source_sha256": "7d3430aa1f5a021eec51d6685fa172ccecbeef4a28dda8e7c6033b6436dff3f0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "Continual learning in multimodal large language models",
+    "conclusion": "Octopus establishes state-of-the-art performance"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2101.10423",
+  "doi": null,
+  "title": "Online Continual Learning in Image Classification: An Empirical Survey",
+  "year": 2022,
+  "venue": "Neurocomputing",
+  "ccf": "C",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "continual-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "79e96156b255752bf3057f50",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2101.10423v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2101.10423v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2101.10423",
+  "source_sha256": "451d3ab703f251eb62dd921edebef46947b7c677be23bdcbeffc8ead230a8397",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A survey of state-of-the-art methods and tricks for online continual learning for image classification.",
+    "research_problem": "Online continual learning for image classification",
+    "research_question": "comparing state-of-the-art methods and settings",
+    "novelty": "MIR performs the best in larger-scale datasets",
+    "conclusion": "A survey of state-of-the-art methods and tricks for online continual learning for image classification",
+    "contributions": "A survey of state-of-the-art methods and tricks"
+  }
+}

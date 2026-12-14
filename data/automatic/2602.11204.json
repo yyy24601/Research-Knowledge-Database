@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2602.11204",
+  "doi": null,
+  "title": "Zero-Sacrifice Persistent-Robustness Adversarial Defense for Pre-Trained Encoders",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "RRL",
+    "foundation-model",
+    "self-supervised-learning"
+  ],
+  "paper_id": "3d1a2e7824adb8c7f2f2dfde",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2602.11204v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.11204v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.11204",
+  "source_sha256": "fa9e1a4895c323799f873f228b7bcbfbba3e29d3491fbfaebb26d49b2989719a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Zero-Sacrifice Persistent-Robustness Adversarial Defense",
+    "research_question": "Zero-Sacrifice Persistent-Robustness Adversarial Defense",
+    "motivation": "Zero-Sacrifice Persistent-Robustness Adversarial Defense",
+    "novelty": "Zero-Sacrifice Persistent-Robustness Adversarial Defense",
+    "conclusion": "Zero-Sacrifice Persistent-Robustness Adversarial Defense",
+    "research_gap": "Zero-Sacrifice Persistent-Robustness Adversarial Defense",
+    "key_insight": "Zero-Sacrifice Persistent-Robustness Adversarial Defense",
+    "contributions": "Zero-Sacrifice Persistent-Robustness Adversarial Defense",
+    "methodology": "Zero-Sacrifice Persistent-Robustness Adversarial Defense"
+  }
+}

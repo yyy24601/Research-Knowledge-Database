@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2605.29380",
+  "doi": null,
+  "title": "TRACER: Persistent Regularization for Robust Multimodal Finetuning",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "RRL",
+    "regularization",
+    "self-supervised-learning"
+  ],
+  "paper_id": "2c3cb642aca35f239b794daf",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2605.29380v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.29380v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.29380",
+  "source_sha256": "6a348aa0db58745bd2aeb8f55b3fd5962308113d4a18b2729747fdb8da5b5490",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A theoretical framework for multimodal contrastive finetuning",
+    "research_question": "A theoretical framework for multimodal contrastive finetuning",
+    "motivation": "to improve OOD robustness",
+    "novelty": "A framework for multimodal contrastive finetuning",
+    "research_gap": "A theoretical framework for multimodal contrastive finetuning",
+    "key_insight": "A theoretical framework for multimodal contrastive finetuning",
+    "contributions": "A theoretical framework for multimodal contrastive finetuning",
+    "methodology": "A theoretical framework for multimodal contrastive finetuning"
+  }
+}

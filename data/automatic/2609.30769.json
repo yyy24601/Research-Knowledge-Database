@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2609.30769",
+  "doi": null,
+  "title": "Query-Conditioned Prototype Adaptation for Cross-Domain Few-Shot Learning: Single-Query Inference, Controlled Comparisons, and Failure Modes",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "18bb4b72a36da55f5572195b",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2609.30769v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.30769v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.30769",
+  "source_sha256": "3693138f4e2b3cc4a2fb00aa19d521afe110c688dc853335694b8ea566a1a2a0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To improve cross-domain few-shot learning",
+    "methodology": "Within-Instance Prototypical Transformer"
+  }
+}

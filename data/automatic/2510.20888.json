@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2510.20888",
+  "doi": null,
+  "title": "Video-As-Prompt: Unified Semantic Control for Video Generation",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "4bb145bc8abf92678da640ed",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2510.20888v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.20888v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.20888",
+  "source_sha256": "e5bb390258272e21a4b99d30b4386f50eb0c5c5833887d3325c643c264a5176d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Video-As-Prompt (VAP) is a new paradigm for semantic-controlled video generation."
+  }
+}

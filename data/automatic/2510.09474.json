@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2510.09474",
+  "doi": null,
+  "title": "Multimodal Policy Internalization for Conversational Agents",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "1a8cfb62f9968388a8505976",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2510.09474v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.09474v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.09474",
+  "source_sha256": "a5c7b799a812f29684ee12eb046253a623b3ba6badb3e8fb63b986dc25321536",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to foster future research"
+  }
+}

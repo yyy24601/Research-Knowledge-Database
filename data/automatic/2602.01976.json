@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2602.01976",
+  "doi": null,
+  "title": "FlyPrompt: Brain-Inspired Random-Expanded Routing with Temporal-Ensemble Experts for General Continual Learning",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "continual-learning",
+    "expert-routing",
+    "modular",
+    "parameter-efficient"
+  ],
+  "paper_id": "223df18e52c07bb7802950ba",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2602.01976v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.01976v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.01976",
+  "source_sha256": "50465d13f7ec8fcb68ea2052a649a44fdc86dc1a5918b422c9e5e10ae7fec463",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A brain-inspired framework for continuous parameter-efficient tuning of GCL.",
+    "motivation": "to improve GCL representational capacity"
+  }
+}

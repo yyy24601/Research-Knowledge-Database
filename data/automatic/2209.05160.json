@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2209.05160",
+  "doi": null,
+  "title": "Prototypical few-shot segmentation for cross-institution male pelvic structures with spatial registration",
+  "year": 2023,
+  "venue": "Medical Image Analysis",
+  "ccf": "C",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "90a828886b1e4606be043f89",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2209.05160v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2209.05160v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2209.05160",
+  "source_sha256": "bae621e3cf91a470e3562beb960f0f0db19cb348542b1c53b7f701702374b329",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel spatial registration mechanism is integrated into prototypical few-shot learning, consisting of a segmentation head and a spatial alignment module.",
+    "research_question": "A prototypical few-shot segmentation algorithm",
+    "motivation": "to make few-shot learning desirable in medical image analysis",
+    "conclusion": "A prototypical few-shot learning algorithm for a clinical image analysis",
+    "key_insight": "A fully 3D prototypical few-shot segmentation algorithm",
+    "methodology": "A fully 3D prototypical few-shot segmentation algorithm"
+  }
+}

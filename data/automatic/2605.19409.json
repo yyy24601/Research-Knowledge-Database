@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2605.19409",
+  "doi": null,
+  "title": "Unlocking the Potential of Continual Model Merging: An ODE Perspective",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "45f13b50d9a65349951fb5f2",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2605.19409v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.19409v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.19409",
+  "source_sha256": "0708e56bbd885933364c50c1859afa17969fcd07e140a7a942bafe570b8d1e13",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "We propose ODE-driven Merging (ODE-M)",
+    "motivation": "Motivated by mode connectivity",
+    "conclusion": "We propose ODE-driven Merging (ODE-M)",
+    "key_findings": "A controllable framework for continuous model merging"
+  }
+}

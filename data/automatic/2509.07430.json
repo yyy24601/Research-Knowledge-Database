@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2509.07430",
+  "doi": null,
+  "title": "The Choice of Divergence: A Neglected Key to Mitigating Diversity Collapse in Reinforcement Learning with Verifiable Reward",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "216612f07dd315ceb25a54ef",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2509.07430v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.07430v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.07430",
+  "source_sha256": "31c09a3a4cb4eeed9ec592df80cb4b91430e7928a4f6df6afc47ebbf857e33fd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a fundamental shift in perspective: using the divergence term as the solution.",
+    "research_problem": "A central paradox in fine-tuning Large Language Models with Reinforcement Learning with Verifiable Reward",
+    "key_insight": "Divergence-Preserving Hybrid RL",
+    "contributions": "A fundamental shift in perspective",
+    "methodology": "Divergence-Preserving Hybrid RL"
+  }
+}

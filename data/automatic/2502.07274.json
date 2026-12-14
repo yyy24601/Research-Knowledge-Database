@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2502.07274",
+  "doi": null,
+  "title": "Forget Forgetting: Continual Learning in a World of Abundant Memory",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "4b474a0f72126578e26f9a8b",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2502.07274v5",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.07274v5",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.07274",
+  "source_sha256": "6b2d2434d0063e3dafb371fa32acbefbd210c9ab3099dcfd48be4d4867b37c71",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Weight Space Consolidation is a lightweight method that combines rank-based parameter resets to restore plasticity with weight averaging to enhance stability."
+  }
+}

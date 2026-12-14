@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2602.12587",
+  "doi": null,
+  "title": "Multi-Head Attention as a Source of Catastrophic Forgetting in MoE Transformers",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "3a4013612f88934773669001",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2602.12587v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.12587v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.12587",
+  "source_sha256": "dd9e0342a7e92e768635b260a011668e8b79661bb9e792e6d7d910188bd4249b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel routing architecture for Mixture-of-Experts transformers that mitigates forgetting and reduces BWT on Qwen3-0.6B.",
+    "research_problem": "MH-MoE mitigates forgetting",
+    "motivation": "MH-MoE mitigates forgetting",
+    "contributions": "MH-MoE mitigates forgetting"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2604.11064",
+  "doi": null,
+  "title": "A Faster Path to Continual Learning",
+  "year": 2026,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "2abd3027f99b7d9c1ec20084",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2604.11064v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.11064v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.11064",
+  "source_sha256": "a691094712d339b317ecc22b3eff09880653ad2c4d78941418584d3b2c54e543",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A faster yet stronger optimizer that significantly reduces the training cost",
+    "contributions": "C-Flat Turbo is a faster yet stronger optimizer that significantly reduces the training cost"
+  }
+}

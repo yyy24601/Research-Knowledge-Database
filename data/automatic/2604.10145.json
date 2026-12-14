@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2604.10145",
+  "doi": null,
+  "title": "Mask-Free Privacy Extraction and Rewriting: A Domain-Aware Approach via Prototype Learning",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "prototype-learning",
+    "self-supervised-learning"
+  ],
+  "paper_id": "463d75cb9eb198603686f116",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2604.10145v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.10145v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.10145",
+  "source_sha256": "86e82ba7dcdaf9b4ded13dcfdf15906e2603320f093030eb88a87c47f599ddf3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "DAMPER is a novel domain-aware mask-free privacy extraction and rewriting algorithm that provides a superior privacy-utility trade-off.",
+    "key_findings": "DAMPER significantly outperforms existing baselines"
+  }
+}

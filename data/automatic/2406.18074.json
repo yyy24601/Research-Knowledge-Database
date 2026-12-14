@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2406.18074",
+  "doi": null,
+  "title": "Few-Shot Medical Image Segmentation with High-Fidelity Prototypes",
+  "year": 2025,
+  "venue": "Medical Image Analysis",
+  "ccf": "C",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "a91fd25c7abf05d41f5770ef",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2406.18074v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.18074v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.18074",
+  "source_sha256": "fabfd285f9e475e882a44c3c4031b67666b40ec8d806a7a6f1922286822d83bd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel Detail Self-refined Prototype Network",
+    "research_question": "A novel Detail Self-refined Prototype Network",
+    "motivation": "to adapt a pretrained model to new classes",
+    "contributions": "A novel Detail Self-refined Prototype Network"
+  }
+}

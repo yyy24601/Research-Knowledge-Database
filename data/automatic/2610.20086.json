@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2610.20086",
+  "doi": null,
+  "title": "AFCS: Atomic-Fact-Conditioned Synthesis for Factual Knowledge Pretraining",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "24e0f40e3d00d5679623323e",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2610.20086v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.20086v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.20086",
+  "source_sha256": "280de5d80dcebce244ff96fe06ed4117db55435402bd3e8fc70da015e150546a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "AFCS outperforms WRAP and Nemotron-CC on SimpleQA, SimpleQA Verified, PopQA, HotpotQA"
+  }
+}

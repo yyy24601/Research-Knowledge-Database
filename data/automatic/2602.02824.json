@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2602.02824",
+  "doi": null,
+  "title": "CALIBURN: Self-Calibrated LLM Unlearning Alignment",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "uncertainty"
+  ],
+  "paper_id": "23ef13193faa3535c532c8b8",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2602.02824v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.02824v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.02824",
+  "source_sha256": "c95897bb3242b226a683129978793fd82ccaeea4ec306d92bd4d3b2b2dfcc04e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to remove the influence of undesirable knowledge from pretrained language models"
+  }
+}

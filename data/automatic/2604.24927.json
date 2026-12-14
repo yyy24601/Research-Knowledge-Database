@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2604.24927",
+  "doi": null,
+  "title": "Large Language Models Explore by Latent Distilling",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "foundation-model",
+    "regularization"
+  ],
+  "paper_id": "27f63667a6fb58a656beba20",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2604.24927v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.24927v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.24927",
+  "source_sha256": "3b8b5aa6011d1a383879e03b48af15835f78a392d3ca5f79c3992e3143298816",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Exploratory Sampling (ESamp) is a decoding approach that explicitly encourages semantic diversity during generation."
+  }
+}

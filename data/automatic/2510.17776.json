@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2510.17776",
+  "doi": null,
+  "title": "Mapping Post-Training Forgetting in Language Models at Scale",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "27f1526e4d5e7ca0f90137a0",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2510.17776v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.17776v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.17776",
+  "source_sha256": "e5761c423216e08bc6c7ce1fd394e3e525c598ac0ab5fb6c09717f24be8d703e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Scaled post-training alters pretrained knowledge at scale",
+    "motivation": "A sample-wise paradigm for measuring forgetting and backward transfer",
+    "key_insight": "A sample-wise paradigm for measuring what is forgotten and when backward transfer occurs",
+    "contributions": "Scaled post-training alters pretrained knowledge at scale"
+  }
+}

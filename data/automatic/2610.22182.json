@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2610.22182",
+  "doi": null,
+  "title": "LAMP: Layerwise Adaptive Mixing of Predictors for Training-Free Few-Shot Vision-Language Adaptation",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "137e12a87cced438b872bd03",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2610.22182v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.22182v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.22182",
+  "source_sha256": "d66031d9ee15164fa54cc04c14ded7939991f9a10b38b08e89fe88c66818317f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "LAMP, Layerwise Adaptive Mixing of Predictors",
+    "motivation": "A training-free framework for few-shot adaptation",
+    "novelty": "LAMP-F combines global and regional information from multiple encoder layers",
+    "key_insight": "LAMP, Layerwise Adaptive Mixing of Predictors",
+    "contributions": "LAMP, Layerwise Adaptive Mixing of Predictors"
+  }
+}

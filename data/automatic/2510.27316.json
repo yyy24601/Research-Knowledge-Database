@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2510.27316",
+  "doi": null,
+  "title": "Parameterized Prompt for Incremental Object Detection",
+  "year": 2026,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "3430203d7e7c40b044d0eaf5",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2510.27316v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.27316v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.27316",
+  "source_sha256": "f812e436c43bf6b526658464715ba3c7d40a8df3c47bc3a50467115b53982422",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Parameterized Prompts for Incremental Object Detection",
+    "research_problem": "Parameterized Prompts for Incremental Object Detection",
+    "research_question": "Parameterized Prompts for Incremental Object Detection",
+    "motivation": "Parameterized Prompts for Incremental Object Detection",
+    "novelty": "Parameterized Prompts for Incremental Object Detection",
+    "conclusion": "Parameterized Prompts for Incremental Object Detection",
+    "research_gap": "Parameterized Prompts for Incremental Object Detection",
+    "key_insight": "Parameterized Prompts for Incremental Object Detection",
+    "contributions": "Parameterized Prompts for Incremental Object Detection",
+    "methodology": "Parameterized Prompts for Incremental Object Detection",
+    "key_findings": "Parameterized Prompts for Incremental Object Detection"
+  }
+}

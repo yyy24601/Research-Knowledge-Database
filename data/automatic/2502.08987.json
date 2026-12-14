@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2502.08987",
+  "doi": null,
+  "title": "Neural Force Field: Few-shot Learning of Generalized Physical Reasoning",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "20ea53eb5ffc853d30df8e6e",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2502.08987v6",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.08987v6",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.08987",
+  "source_sha256": "cdab53181c1d1b0efad2cdee119f51193905d684efeb5b9c687d8f9647cc31e2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A framework for learning complex object interactions through force field representations."
+  }
+}

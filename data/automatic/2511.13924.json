@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2511.13924",
+  "doi": null,
+  "title": "Start Small, Think Big: Curriculum-based Relative Policy Optimization for Visual Grounding",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "2080af32fa2ad38de5cb7228",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2511.13924v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.13924v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.13924",
+  "source_sha256": "80023988a5dc84174a2601c20a7e77ef5c22b090ef2f1122c706edace226ba26",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "We propose Curriculum-based Relative Policy Optimization (CuRPO)",
+    "contributions": "Learning a new reinforcement learning-based approach to CoT prompting",
+    "methodology": "RL-based fine-tuned CoT reasoning",
+    "key_findings": "We propose Curriculum-based Relative Policy Optimization (CuRPO)"
+  }
+}

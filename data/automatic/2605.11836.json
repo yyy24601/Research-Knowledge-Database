@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2605.11836",
+  "doi": null,
+  "title": "More Edits, More Stable: Understanding the Lifelong Normalization in Sequential Model Editing",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "34650c8c11d6c5a04e0c5c68",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2605.11836v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.11836v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.11836",
+  "source_sha256": "66bb65411f2219a77f07fd0ef6ba46fae4810789aa5abf27adeebe7bf8165642",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "Theoretical account of Lifelong Normalization",
+    "motivation": "to provide the first theoretical account of LN in the lifelong regime"
+  }
+}

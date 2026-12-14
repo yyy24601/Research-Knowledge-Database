@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2510.10071",
+  "doi": null,
+  "title": "ADEPT: Continual Pretraining via Adaptive Expansion and Dynamic Decoupled Tuning",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "RRL",
+    "domain-adaptation",
+    "modular"
+  ],
+  "paper_id": "3db04048cf66997e78ae337d",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2510.10071v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.10071v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.10071",
+  "source_sha256": "52ff5c1409489bd9dea9f0789f690e7109dd625d39e9de18608a494e326f7d98",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "ADEPT, Adaptive Expansion and Dynamic Decoupled Tuning for Continuous Pretraining, is a two-stage framework for domain-adaptive CPT.",
+    "motivation": "to improve domain-adaptive CPT",
+    "contributions": "ADEPT, Adaptive Expansion and Dynamic Decoupled Tuning for continual pretraining"
+  }
+}

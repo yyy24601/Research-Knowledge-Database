@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2604.09543",
+  "doi": null,
+  "title": "ANTIC: Adaptive Neural Temporal In-situ Compressor",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "compression"
+  ],
+  "paper_id": "29854b9cbb32bd9e4709906b",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2604.09543v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.09543v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.09543",
+  "source_sha256": "6c46da578f2c938553d0ac184656c75f0af76396d08ae270df82dfa30b985329",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "ANTIC (Adaptive Neural Temporal in Situ Compressor)"
+  }
+}

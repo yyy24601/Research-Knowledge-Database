@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2603.26380",
+  "doi": null,
+  "title": "Switch Attention: Towards Dynamic and Fine-grained Hybrid Transformers",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "expert-routing",
+    "transferability-estimation"
+  ],
+  "paper_id": "2de0796c73cbb24b8a72f1f9",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2603.26380v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.26380v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.26380",
+  "source_sha256": "68e87cedde48a238fe46197a47ed2d0b590f51c1879f9e03534a850e962284db",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to take the benefits from both sides by building hybrid models"
+  }
+}

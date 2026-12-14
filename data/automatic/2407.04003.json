@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2407.04003",
+  "doi": null,
+  "title": "Fully Fine-tuned CLIP Models are Efficient Few-Shot Learners",
+  "year": 2025,
+  "venue": "Knowledge-Based Systems",
+  "ccf": "C",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "few-shot-learning",
+    "foundation-model"
+  ],
+  "paper_id": "5d42825d752ac01ed1b90a70",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2407.04003v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.04003v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.04003",
+  "source_sha256": "223225a3803fd6b88b540983bb7331cfd36c36421cae49608ab4680b5fa7550e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the performance on specific tasks under limited supervision",
+    "contributions": "capturing the task-specific information via meticulous refinement of entire VLMs"
+  }
+}

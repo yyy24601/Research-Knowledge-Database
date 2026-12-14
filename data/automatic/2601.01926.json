@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2601.01926",
+  "doi": null,
+  "title": "MacVQA: Adaptive Memory Allocation and Global Noise Filtering for Continual Visual Question Answering",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "3b6e4008af5ce9b6c9eedb44",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2601.01926v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.01926v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.01926",
+  "source_sha256": "62797f274158ac8c812e87ac93d418b6c8ae41a2fc690de342e5a7e311ae6c74",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "MacVQA for Visual Question Answering",
+    "motivation": "To address the challenges of balancing knowledge retention, adaptation, and robust feature representation in visual question answering",
+    "novelty": "MacVQA outperforms existing baselines",
+    "conclusion": "MacVQA outperforms existing baselines",
+    "key_findings": "MacVQA outperforms existing baselines"
+  }
+}

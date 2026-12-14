@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2609.40333",
+  "doi": null,
+  "title": "I Have a Stream: Making Self-Supervised Learning Work on Continuous Video",
+  "year": 2026,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "295f2f35881e6b9a46407037",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2609.40333v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.40333v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.40333",
+  "source_sha256": "dbd7e30e7ab519a2b9e96eaf3728271eee6f35f78b187ee216a7782549eb2126",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Self-supervised learning from continuous video streams",
+    "motivation": "Self-supervised learning draws inspiration from infant visual development"
+  }
+}

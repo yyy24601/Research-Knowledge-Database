@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2505.12299",
+  "doi": null,
+  "title": "MobileIPL: Enhancing Mobile Agents Thinking Process via Iterative Preference Learning",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "1adae0caed700e2c5c0a57f4",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2505.12299v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.12299v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.12299",
+  "source_sha256": "9bc92029e16b5afb4b54837d2ab2304c7b8176548061c9deafdca101754128dc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "key_findings": "Iterative Preference Learning (IPL)"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2509.23542",
+  "doi": null,
+  "title": "On the Shelf Life of Fine-Tuned LLM-Judges: Future-Proofing, Backward-Compatibility, and Question Generalization",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "1aa114012584381ff1d9c4c9",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2509.23542v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.23542v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.23542",
+  "source_sha256": "4c52fdafcd6f037fff8fd2e8083d55ad1127b985804f5aaaf2b0c325760fc436",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We identify three aspects that affect the shelf life of fine-tuned judges: future-proofing and backward-compatibility.",
+    "motivation": "To understand the practical implications of fine-tuning judges",
+    "methodology": "A unified framework with varying train and test distributions"
+  }
+}

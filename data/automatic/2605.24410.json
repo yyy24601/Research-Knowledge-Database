@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2605.24410",
+  "doi": "10.1145/3770855.3817797",
+  "title": "Advancing Graph Few-Shot Learning via In-Context Learning",
+  "year": 2026,
+  "venue": "KDD",
+  "ccf": null,
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "graph-learning",
+    "meta-learning"
+  ],
+  "paper_id": "3bc3d299d0d0b8be59171552",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2605.24410v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.24410v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.24410",
+  "source_sha256": "5d85e51db8a062980902faef187b64a47ec3f3bbe5b4fa88a441c76dc9c71e6d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "VISION for adVancIng graph few-Shot learning via In-cOntext LearNing",
+    "research_problem": "VISION for adVancIng graph few-Shot learning",
+    "research_question": "VISION for adVancIng graph few-Shot learning via In-cOntext LearNing",
+    "motivation": "VISION for adVancIng graph few-Shot learning",
+    "novelty": "VISION for adVancIng graph few-Shot learning via In-cOntext LearNing",
+    "conclusion": "VISION for adVancIng graph few-Shot learning via In-cOntext LearNing",
+    "contributions": "VISION for adVancIng graph few-Shot learning",
+    "key_findings": "VISION for adVancIng graph few-Shot learning via In-cOntext LearNing"
+  }
+}
