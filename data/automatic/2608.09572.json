@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2608.09572",
+  "doi": null,
+  "title": "Hyperbolic Multimodal Continual Learning",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "af6ea48b2b9ef4ae2c40abca",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2608.09572v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.09572v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.09572",
+  "source_sha256": "77655beb50fb444aa414ace31576fafa68c116a23a93cea1e8ac5f0f5bc6e5f1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A geometric perspective on representation preservation in hyperbolic space.",
+    "research_problem": "A geometric perspective on representation preservation in hyperbolic space",
+    "research_question": "Theoretical foundation for representation preservation in hyperbolic space",
+    "motivation": "preservation of both cross-modal relational structure and hierarchical geometry",
+    "novelty": "A principled continual learning framework",
+    "conclusion": "The framework preserves essential geometric structure while allowing effective adaptation to new tasks.",
+    "key_insight": "A principled continual learning framework",
+    "contributions": "preservation of geometric structure",
+    "methodology": "A principled continual learning framework",
+    "key_findings": "A principled continual learning framework"
+  }
+}

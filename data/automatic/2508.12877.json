@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2508.12877",
+  "doi": null,
+  "title": "Preserve and Sculpt: Manifold-Aligned Fine-tuning of Vision-Language Models for Few-Shot Learning",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation",
+    "few-shot-learning"
+  ],
+  "paper_id": "9bc7b7450fbdafb43c2fd5f4",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2508.12877v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.12877v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.12877",
+  "source_sha256": "d7688fea1300c7caa4f60bbf6c06435d9e22644e339d76957e8f7a6c46291a7f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Manifold-Preserving and Sculpting Tuning",
+    "research_question": "The geometric structure of data distribution",
+    "motivation": "to improve model performance",
+    "novelty": "The proposed method effectively constrains the intrinsic geometry of the original manifold while further sculpting it to enhance class separability",
+    "key_insight": "Manifold-Preserving and Sculpting Tuning",
+    "contributions": "Manifold-Preserving and Sculpting Tuning",
+    "methodology": "Manifold-Preserving and Sculpting Tuning"
+  }
+}

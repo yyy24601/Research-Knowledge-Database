@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2207.07773",
+  "doi": null,
+  "title": "Segment-level Metric Learning for Few-shot Bioacoustic Event Detection",
+  "year": 2022,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "cbe7e5e9b069d1102af9b417",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2207.07773v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2207.07773v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2207.07773",
+  "source_sha256": "796d1c56c062b1659de645539993445ba64a8f25a044b8a1fabce00d59db1a86",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Few-shot bioacoustic event detection",
+    "research_question": "A few-shot bioacoustic event detection task",
+    "motivation": "to improve the generalization ability of the model",
+    "methodology": "Few-shot bioacoustic event detection"
+  }
+}

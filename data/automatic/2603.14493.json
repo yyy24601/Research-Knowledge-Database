@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2603.14493",
+  "doi": null,
+  "title": "Fine-tuning MLLMs Without Forgetting Is Easier Than You Think",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "b64bbcfe2bfa7d2b7a08ffc7",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2603.14493v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.14493v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.14493",
+  "source_sha256": "ba59866fe02589e0da3e45aabe97c6705aa022ba78c5f2bc2de4746637ae8382",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A data-hybrid training strategy for multimodal large language models.",
+    "research_problem": "A data-hybrid training strategy that combines datasets and tasks",
+    "novelty": "A data-hybrid training strategy that combines datasets and tasks",
+    "conclusion": "We propose a data-hybrid training strategy that combines datasets and tasks to address a distinct form of forgetting in multimodal large language models.",
+    "key_insight": "A data-hybrid training strategy that combines datasets and tasks",
+    "contributions": "A data-hybrid training strategy that combines datasets and tasks",
+    "methodology": "A data-hybrid training strategy",
+    "key_findings": "A data-hybrid training strategy that combines datasets and tasks"
+  }
+}

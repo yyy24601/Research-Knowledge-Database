@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2602.03355",
+  "doi": null,
+  "title": "PACE: Pretrained Audio Continual Learning",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "continual-learning",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "b7c9e58e86f6e2fb5a7fc824",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2602.03355v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.03355v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.03355",
+  "source_sha256": "2680332e5a3334a6f9ee7d7e79820d996d50ed7c317ee39fd2b2168cfd44046a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new method for enhancing first-session adaptation through adaptive subspace-orthogonal PEFT for improved semantic alignment.",
+    "research_problem": "A systematic benchmark for audio continual learning with pretrained models",
+    "research_question": "A systematic benchmark for audio continual learning with pretrained models",
+    "motivation": "A systematic benchmark for audio continual learning with pretrained models",
+    "novelty": "A systematic benchmark for audio continual learning with pretrained models",
+    "research_gap": "A systematic benchmark for audio continual learning with pretrained models",
+    "key_insight": "A systematic benchmark for audio continual learning with pretrained models",
+    "contributions": "A systematic benchmark for audio continual learning with pretrained models",
+    "key_findings": "A systematic benchmark for audio continual learning with pretrained models"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2106.01423",
+  "doi": null,
+  "title": "One Representation to Rule Them All: Identifying Out-of-Support Examples in Few-shot Learning with Generic Representations",
+  "year": 2021,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "0e74b28d57ed7e8ef1eae87f",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2106.01423v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2106.01423v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2106.01423",
+  "source_sha256": "8575526fdc94cbf3cb818ffc4e529a140de7bcfd272014c3b0698f12f1a95b2c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "key_findings": "A generic representation of a model's feature space"
+  }
+}

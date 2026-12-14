@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2210.00275",
+  "doi": null,
+  "title": "Offline Handwritten Amharic Character Recognition Using Few-shot Learning",
+  "year": 2022,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "e759078ac7d3d3777defaa2c",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2210.00275v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2210.00275v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2210.00275",
+  "source_sha256": "505e4770fe9f389533155b63224aa5c14aa30dfbb80aff3d0b7176e980c080ff",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel method of augmenting training episodes in few-shot learning for Amharic characters.",
+    "research_question": "A novel way of augmenting training episodes in few-shot learning",
+    "motivation": "to learn from only fewer labeled training examples",
+    "novelty": "A novel way of augmenting training episodes in few-shot learning",
+    "conclusion": "A novel way of augmenting training episodes in few-shot learning",
+    "contributions": "few-shot learning for Amharic characters",
+    "key_findings": "A novel way of augmenting training episodes in few-shot learning"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2603.00191",
+  "doi": null,
+  "title": "Task-Driven Subspace Decomposition for Knowledge Sharing and Isolation in LoRA-based Continual Learning",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "continual-learning",
+    "gradient-conflict",
+    "parameter-efficient",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "c2dc89bd2d1d5b8ab21a738a",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2603.00191v5",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.00191v5",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.00191",
+  "source_sha256": "d5cf2fd7e1aef51c0c25d1340d5be5bd845a68a3f0a73d92c7aeb98d1937819e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose Low-rank Decomposition and Adaptation (LoDA) to improve the performance of Continual Learning.",
+    "motivation": "to improve Continual Learning",
+    "conclusion": "We propose Low-rank Decomposition and Adaptation (LoDA)",
+    "key_findings": "Experiments indicate that LoDA outperforms existing CL methods"
+  }
+}

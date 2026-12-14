@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2511.16985",
+  "doi": null,
+  "title": "ARQUSUMM: Argument-aware Quantitative Summarization of Online Conversations",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "b2a4e869d656e03f56bb0a62",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2511.16985v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.16985v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.16985",
+  "source_sha256": "7e0b64c778eddbe127dc3e6e92d43572c04d694c032261231d6a13ecd21b7af2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "ARQUSUMM is a novel framework to address the problem of argument structure in online conversations."
+  }
+}

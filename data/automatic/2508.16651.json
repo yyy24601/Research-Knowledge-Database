@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2508.16651",
+  "doi": null,
+  "title": "HiCL: Hippocampal-Inspired Continual Learning",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "continual-learning",
+    "transferability-estimation"
+  ],
+  "paper_id": "b28c880edc339859d061d5af",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2508.16651v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.16651v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.16651",
+  "source_sha256": "83674c119d04ab3fd2d61a0599f95a1945ab730c8ec17da56894a18b118f46db",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to mitigate catastrophic forgetting"
+  }
+}

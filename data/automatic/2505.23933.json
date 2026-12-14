@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2505.23933",
+  "doi": null,
+  "title": "BIRD: Behavior Induction via Representation-structure Distillation",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "RRL",
+    "regularization",
+    "representation",
+    "transfer-learning"
+  ],
+  "paper_id": "98ff75f87c75cede6cb3837b",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2505.23933v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.23933v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.23933",
+  "source_sha256": "d77db2ed8851936970a0bbade10e3bf3f957e1f170a1f6e931c96bbef9becf4f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "BIRD is a flexible framework for transferring aligned behavior to models trained on different tasks or data distributions.",
+    "conclusion": "BIRD outperforms fine-tuning, transfer learning, and continual learning methods"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "arxiv_id": "2511.13108",
+  "doi": null,
+  "title": "DGS-Net: Distillation-Guided Gradient Surgery for CLIP Fine-Tuning in AI-Generated Image Detection",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "RRL",
+    "domain-generalization",
+    "foundation-model",
+    "gradient-conflict",
+    "regularization"
+  ],
+  "paper_id": "af45b1a079dbc55856ce7046",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2511.13108v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.13108v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.13108",
+  "source_sha256": "e74c60a8b91834751e4709db0896e9db4c7f6d32f170b47940db4297c4d76479",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Distillation-guided Gradient Surgery Network",
+    "research_question": "We propose the Distillation-guided Gradient Surgery Network (DGS-Net)",
+    "motivation": "to improve the detection performance and generalization of generative models",
+    "novelty": "DGS-Net achieves unified optimization of prior preservation and irrelevant suppression",
+    "conclusion": "We propose the Distillation-guided Gradient Surgery Network (DGS-Net)",
+    "research_gap": "Preserves transferable pre-trained priors while suppressing task-irrelevant components",
+    "key_insight": "Distillation-guided Gradient Surgery Network",
+    "contributions": "Distillation-guided Gradient Surgery Network",
+    "methodology": "Distillation-guided Gradient Surgery Network",
+    "key_findings": "We propose the Distillation-guided Gradient Surgery Network (DGS-Net)"
+  }
+}

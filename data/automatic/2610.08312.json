@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2610.08312",
+  "doi": null,
+  "title": "CoDe-LoRA: Mitigating the Orthogonality Dilemma in Continual Learning of LLMs via Knowledge Consolidation and Decoupling",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "continual-learning",
+    "parameter-efficient",
+    "parameter-efficient-adaptation",
+    "regularization"
+  ],
+  "paper_id": "8faafacd49e446ff46a8fa05",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2610.08312v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.08312v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.08312",
+  "source_sha256": "05171c7109f58db65b4e9e01a5e8312dc5d41d1d3b9220c60ade38fe13e056ff",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Consolidation and Decoupling LoRA",
+    "motivation": "To mitigate catastrophic forgetting",
+    "novelty": "Consolidation and Decoupling LoRA",
+    "conclusion": "Consolidation and Decoupling LoRA",
+    "key_insight": "Consolidation and Decoupling LoRA",
+    "contributions": "Consolidation and Decoupling LoRA",
+    "key_findings": "CoDe-LoRA achieves the best average accuracy"
+  }
+}

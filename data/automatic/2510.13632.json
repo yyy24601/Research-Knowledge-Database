@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2510.13632",
+  "doi": null,
+  "title": "Closing the Gap Between Text and Speech Understanding in LLMs",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "9ca0d23c9d1913c5b1e33e8e",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2510.13632v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.13632v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.13632",
+  "source_sha256": "59de91a0925384eecee63458784b2dc17f151d06af64da77e2df34beb1c4ec14",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "SALAD is a data-efficient approach to improve language understanding by combining cross-modal distillation with targeted synthetic data.",
+    "motivation": "A new approach to addressing the text-speech understanding gap"
+  }
+}

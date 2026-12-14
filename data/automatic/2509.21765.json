@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2509.21765",
+  "doi": null,
+  "title": "Lifelong Learning with Behavior Consolidation for Vehicle Routing",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "modular",
+    "regularization"
+  ],
+  "paper_id": "b1d029615791fdbe6fb11280",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2509.21765v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.21765v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.21765",
+  "source_sha256": "c00cda9f2a9d8b7ccd5f5c4c92b5e92642cda0fcfb70725b6adaf4f837549271",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel lifelong learning paradigm for neural VRP solvers.",
+    "research_problem": "Lifelong Learning Router with Behavior Consolidation",
+    "research_question": "A novel lifelong learning paradigm for neural VRP solvers",
+    "motivation": "A novel lifelong learning paradigm for neural VRP solvers",
+    "novelty": "A novel lifelong learning paradigm for neural VRP solvers",
+    "conclusion": "A novel lifelong learning paradigm for neural VRP solvers",
+    "research_gap": "A novel lifelong learning paradigm for neural VRP solvers",
+    "key_insight": "A novel lifelong learning paradigm for neural VRP solvers",
+    "contributions": "Lifelong Learning Router with Behavior Consolidation",
+    "methodology": "Lifelong Learning Router with Behavior Consolidation",
+    "key_findings": "A novel lifelong learning paradigm for neural VRP solvers"
+  }
+}

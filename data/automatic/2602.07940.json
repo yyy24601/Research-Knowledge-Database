@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2602.07940",
+  "doi": null,
+  "title": "MePo: Meta Post-Refinement for Rehearsal-Free General Continual Learning",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "RRL",
+    "continual-learning",
+    "meta-learning",
+    "replay",
+    "representation-learning"
+  ],
+  "paper_id": "b0377fa89e0594295a5f820d",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2602.07940v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.07940v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.07940",
+  "source_sha256": "ba482e1f8518b71e4d257a55860c893f4318a99101208cc464ab4c4bf33bea58",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Meta Post-Refinement for PTMs-based GCL",
+    "research_problem": "meta-plasticity and reconstructive memory in neuroscience",
+    "motivation": "to cope with uncertain changes of the external world"
+  }
+}

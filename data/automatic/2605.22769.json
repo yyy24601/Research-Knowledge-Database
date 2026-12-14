@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2605.22769",
+  "doi": null,
+  "title": "Understanding Data Temporality Impact on Large Language Models Pre-training",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "9d241536d37a1fd603553fe9",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2605.22769v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.22769v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.22769",
+  "source_sha256": "cddf51390196913426223cbd566ae9b29a5cb46d9723eb0a9f3e145caa830b5f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A framework for continual learning for large language models",
+    "motivation": "to improve the acquisition of time-sensitive factual knowledge",
+    "key_insight": "A framework for continuous learning for large language models",
+    "contributions": "A framework for continual learning for large language models",
+    "key_findings": "Temporally ordered pre-training yields improved factual freshness",
+    "future_work": "A framework for continuous learning for large language models"
+  }
+}

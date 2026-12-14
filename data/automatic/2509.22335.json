@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2509.22335",
+  "doi": null,
+  "title": "Spectral Collapse Drives Loss of Plasticity in Deep Continual Learning",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "b17ad6874fcbc18e84460223",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2509.22335v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.22335v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.22335",
+  "source_sha256": "952daebd22e3a9e9cde9fb7176721ea9753d87be612045bf7ac52c1c52dc27aa",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel method for preserving plasticity in continuous learning.",
+    "motivation": "A neural network that learns new tasks without reinitializing parameters",
+    "novelty": "We propose a new generalization of the Hessian Gauss-Newton approximation, which is spectrally equivalent to the Generalized Gauss-Newton approximation.",
+    "conclusion": "We propose a new regularization framework for deep neural networks that preserves plasticity.",
+    "contributions": "We propose a novel regularization framework for continuous learning that preserves plasticity.",
+    "methodology": "A linearized ReLU network"
+  }
+}

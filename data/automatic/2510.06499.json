@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2510.06499",
+  "doi": null,
+  "title": "Webscale-RL: Automated Data Pipeline for Scaling RL Data to Pretraining Levels",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "c0d9598f88c42f00cbac2b80",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2510.06499v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.06499v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.06499",
+  "source_sha256": "36f05d97fdc0348e384b9e1c2e34daf7b4eb998ecca9cdc0b7553a10efe6410d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve language model training"
+  }
+}

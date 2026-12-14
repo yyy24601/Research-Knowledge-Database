@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2602.05380",
+  "doi": null,
+  "title": "SAIL: Self-Amplified Iterative Learning for Diffusion Model Alignment with Minimal Human Feedback",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "b164a1ee05620cb96417b791",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2602.05380v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.05380v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.05380",
+  "source_sha256": "8eff49c8d5cabb1d685953f9727586d7329fb6a98f5e0ef8ddf35be21ea2c71b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose textbfSAIL (textbfSself-textbfAmplified textbfIterative textbfL",
+    "research_problem": "Aligning diffusion models with human preferences remains challenging",
+    "research_question": "We propose textbfSAIL (textbfSself-textbfAmplified textbfIterative textbfL",
+    "motivation": "To improve diffusion models' self-improvement",
+    "conclusion": "We propose textbfSAIL (textbfSself-textbfAmplified textbfIterative textbfL",
+    "key_findings": "We propose textbfSAIL (textbfSself-textbfAmplified textbfIterative textbfL"
+  }
+}

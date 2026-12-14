@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2210.07845",
+  "doi": null,
+  "title": "Flame-state monitoring based on very low number of visible or infrared images via few-shot learning",
+  "year": 2022,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "d06170c45694b10f7e7dc9c2",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2210.07845v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2210.07845v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2210.07845",
+  "source_sha256": "fc9828aeacb05faf243812263c3ec32b1d7f65624160b5292008e5c29e6981d2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A few-shot learning approach for combustion monitoring and classification.",
+    "research_problem": "Few-shot learning for combustion monitoring and classification",
+    "research_question": "A few-shot learning algorithm for combustion monitoring and classification",
+    "motivation": "To address the conflict between massive data and machine learning",
+    "novelty": "SN-kNN and Prototypical Network perform better with IR images",
+    "research_gap": "SN-kNN and Prototypical Network",
+    "methodology": "A few-shot learning"
+  }
+}

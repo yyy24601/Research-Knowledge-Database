@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2211.09855",
+  "doi": null,
+  "title": "ProtSi: Prototypical Siamese Network with Data Augmentation for Few-Shot Subjective Answer Evaluation",
+  "year": 2022,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "bcd319591500dc3f9e622cc0",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2211.09855v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2211.09855v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2211.09855",
+  "source_sha256": "6dc98ef5e592089da0777e88db73c64510afea9275900ccad1802c90a442f027",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To solve the time-consuming and tedious task of subjective answer evaluation."
+  }
+}

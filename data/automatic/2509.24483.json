@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2509.24483",
+  "doi": null,
+  "title": "One-Prompt Strikes Back: Sparse Mixture of Experts for Prompt-based Continual Learning",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "compression",
+    "continual-learning",
+    "modular",
+    "parameter-efficient"
+  ],
+  "paper_id": "ba13bc6be9e33c5135334945",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2509.24483v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.24483v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.24483",
+  "source_sha256": "a570a41b937cbdae69af244008c6351ff8f60f08a5df77d95c6d24a2a667dedc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "SMoPE is a novel framework that integrates the benefits of task-specific prompt methods and shared prompt strategies.",
+    "conclusion": "SMoPE integrates the benefits of task-specific and shared prompt strategies"
+  }
+}

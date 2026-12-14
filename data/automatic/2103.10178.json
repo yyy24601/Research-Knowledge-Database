@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2103.10178",
+  "doi": null,
+  "title": "A Location-Sensitive Local Prototype Network for Few-Shot Medical Image Segmentation",
+  "year": 2021,
+  "venue": "IEEE 18th International Symposium on Biomedical Imaging (ISBI)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "10e4731e655274fa4f76bd18",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2103.10178v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2103.10178v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2103.10178",
+  "source_sha256": "8bd0cd1704c573a19c5366e371a16f6196fcfebb76d3787d0226c7660f6681fe",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a prototype-based method that leverages spatial priors to perform few-shot segmentation.",
+    "research_question": "A prototype-based method that leverages spatial priors to perform few-shot medical image segmentation",
+    "motivation": "to improve image segmentation",
+    "conclusion": "We propose a prototype-based method that leverages spatial priors to perform few-shot medical image segmentation.",
+    "key_insight": "A prototype-based method",
+    "contributions": "A prototype-based method that leverages spatial priors to perform few-shot medical image segmentation",
+    "methodology": "Location-sensitive local prototype network",
+    "key_findings": "A prototype-based method that leverages spatial priors to perform few-shot medical image segmentation"
+  }
+}

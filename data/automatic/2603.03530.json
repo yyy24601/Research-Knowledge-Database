@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2603.03530",
+  "doi": null,
+  "title": "Directional Neural Collapse Explains Few-Shot Transfer in Self-Supervised Learning",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "few-shot-learning",
+    "representation-learning",
+    "self-supervised-learning"
+  ],
+  "paper_id": "b8899e4ef141c937efd6c8e1",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2603.03530v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.03530v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.03530",
+  "source_sha256": "84280e07533766d6611484fe966af8093cf7dc380bfe89dfcdb8840792f90c51",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a non-asymptotic generalization bound for downstream classification whose leading term is the directional CDNV.",
+    "conclusion": "We link decision-axe collapse to multitask geometry",
+    "key_findings": "directional CDNV collapses during pretraining"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2605.20538",
+  "doi": null,
+  "title": "Continual Segmentation under Joint Nonstationarity",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "a15081c47ff5be1641c11316",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2605.20538v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.20538v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.20538",
+  "source_sha256": "9917ae8b5fcfedf3c60b1e32771848aee8ead6bef7eee58249c45412280b0136",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Continuous segmentation under few-shot supervision",
+    "research_question": "Learning in heterogeneous dense prediction environments",
+    "motivation": "Continuous learning under dynamically evolving data streams",
+    "novelty": "Continuous segmentation under joint nonstationarity",
+    "research_gap": "Continuous segmentation under coupled class, domain, and label shifts",
+    "contributions": "Learning under joint nonstationarity in continual segmentation",
+    "key_findings": "Continuous segmentation under class-incremental, domain-incremental, and few-shot regimes"
+  }
+}

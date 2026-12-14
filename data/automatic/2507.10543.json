@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2507.10543",
+  "doi": null,
+  "title": "MP1: MeanFlow Tames Policy Learning in 1-step for Robotic Manipulation",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "a73929d31747e8dad93c57a7",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2507.10543v5",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.10543v5",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.10543",
+  "source_sha256": "897d3ace1c813a7723f52259568f553e98b1ad7306d281b9b372e1110dedd1c5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "MP1 is a generative model that uses point-cloud inputs to generate action trajectories in one network function evaluation.",
+    "key_findings": "MP1 achieves superior average task success rates"
+  }
+}

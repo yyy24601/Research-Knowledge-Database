@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2601.07064",
+  "doi": null,
+  "title": "Bridging Attribution and Open-Set Detection using Graph-Augmented Instance Learning in Synthetic Speech",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "graph-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "b39fc4efe82e892012f86493",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2601.07064v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.07064v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.07064",
+  "source_sha256": "46770a996eb7dd4714b8f47804a052645d11b45236c00ad0583b304ea75243d8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A hybrid framework for tracing synthetic speech back to its origin",
+    "novelty": "A hybrid framework that combines speech foundation models with graph-based modeling and open-set-aware inference",
+    "contributions": "A hybrid framework for tracing synthetic speech back to its origin"
+  }
+}

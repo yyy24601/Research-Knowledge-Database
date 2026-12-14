@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2502.14644",
+  "doi": null,
+  "title": "LIFT: A Novel Framework for Enhancing Long-Context Understanding of LLMs via Long Input Fine-Tuning",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "9912761098b9dd5ed0ba9e73",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2502.14644v6",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.14644v6",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.14644",
+  "source_sha256": "410828035513e560dcd2e174834aa32d791b18e295386ae23d7935da53b88326",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Long Input Fine-Tuning",
+    "research_question": "Long Input Fine-Tuning",
+    "motivation": "Long Input Fine-Tuning",
+    "novelty": "Long Input Fine-Tuning",
+    "conclusion": "Long Input Fine-Tuning",
+    "research_gap": "Long Input Fine-Tuning",
+    "key_insight": "Long Input Fine-Tuning",
+    "contributions": "Long Input Fine-Tuning",
+    "methodology": "Long Input Fine-Tuning",
+    "key_findings": "Long Input Fine-Tuning",
+    "future_work": "Long Input Fine-Tuning"
+  }
+}

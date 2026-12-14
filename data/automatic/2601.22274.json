@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2601.22274",
+  "doi": null,
+  "title": "Server-Proximal Aggregation for Federated Domain-Incremental Learning under Partial Participation: Task-Uniform Convergence and Backward Transfer",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "domain-il",
+    "transfer"
+  ],
+  "paper_id": "ba21b8dad8370d4546cd93a2",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2601.22274v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.22274v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.22274",
+  "source_sha256": "b2ab9c74ef91993a743e357841a7ee72a6dad92761e0c3c73c394742a4b7e36d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "SPECIAL (Server-Proximal Efficient Continual Aggregation for Learning)",
+    "key_findings": "SPECIAL (Server-Proximal Efficient Continual Aggregation for Learning)"
+  }
+}

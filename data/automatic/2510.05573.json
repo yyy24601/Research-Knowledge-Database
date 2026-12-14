@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2510.05573",
+  "doi": null,
+  "title": "On the Theory of Continual Learning with Gradient Descent for Neural Networks",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "8fb4c33d10d5d1c54437347f",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2510.05573v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.05573v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.05573",
+  "source_sha256": "46c1d35ec11acfbea6fd0ea91356cdc908c05d26bc7e8533b82845344753f9a0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We analyze the training loss of a neural network and the generalization gap in the training loss to provide the first closed-form guarantees for forgetting in continuous learning.",
+    "research_problem": "Continuous learning with neural networks",
+    "research_question": "The limitations of continual learning in a tractable yet representative setting",
+    "motivation": "to better understand its underlying mechanisms",
+    "key_findings": "We propose a closed-form guarantees for forgetting in continual learning with neural networks."
+  }
+}

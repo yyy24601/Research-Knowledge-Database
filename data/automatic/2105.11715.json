@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2105.11715",
+  "doi": null,
+  "title": "Improving Few-shot Learning with Weakly-supervised Object Localization",
+  "year": 2021,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "3b02ab8ccb0bd78524575ea2",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2105.11715v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2105.11715v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2105.11715",
+  "source_sha256": "ec96f39aa5284785f1d0f4164e4268fd1f37d7035585865bc5ee776ae02e12f9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A novel framework for class representations",
+    "contributions": "A novel framework for class representations"
+  }
+}

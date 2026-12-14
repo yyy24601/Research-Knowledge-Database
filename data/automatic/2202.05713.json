@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2202.05713",
+  "doi": null,
+  "title": "Cross Domain Few-Shot Learning via Meta Adversarial Training",
+  "year": 2022,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "bce577d1295deb49accc12e5",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2202.05713v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2202.05713v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2202.05713",
+  "source_sha256": "8ccbe8d4eedcaaf3573098b4bff8b873d947652a9e06b5240fabb4841fbd72ad",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel model that takes into account the afore-mentioned cross-domain situation.",
+    "research_problem": "Few-shot relation classification",
+    "motivation": "to improve machine learning",
+    "key_insight": "A novel model that takes into account the afore-mentioned cross-domain situation",
+    "contributions": "A novel model that takes into account the afore-mentioned cross-domain situation",
+    "methodology": "A novel model that takes into account the afore-mentioned cross-domain situation",
+    "key_findings": "The proposed model is effective"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2606.14284",
+  "doi": null,
+  "title": "Hierarchical ODE: Learning Continuous-Time Physical Prototypes for Early Link Failure Detection",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "b14eb105bbb6112cf5d73db9",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2606.14284v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.14284v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.14284",
+  "source_sha256": "0bcd803b2683148a3a5176c48da52235414a513ff50b281ec0a835f1b94f26a8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A hierarchical ordinary differential equation clustering network that leverages neural ordinary differential equations to model latent state evolution as a continuous integral curve.",
+    "research_problem": "time series prototype learning",
+    "research_question": "A hierarchical ordinary differential equation clustering network",
+    "motivation": "to address observational ambiguity",
+    "novelty": "A hierarchical ordinary differential equation clustering network",
+    "conclusion": "A hierarchical ordinary differential equation clustering network",
+    "key_insight": "Hierarchical ordinary differential equation clustering network",
+    "contributions": "Hierarchical ordinary differential equation clustering network",
+    "methodology": "Hierarchical ordinary differential equation clustering network",
+    "key_findings": "Hierarchical ordinary differential equation clustering network"
+  }
+}

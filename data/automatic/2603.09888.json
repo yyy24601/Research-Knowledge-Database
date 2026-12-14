@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2603.09888",
+  "doi": null,
+  "title": "LCA: Local Classifier Alignment for Continual Learning",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "continual-learning",
+    "model-merging"
+  ],
+  "paper_id": "b420433def30e44e4174c015",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2603.09888v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.09888v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.09888",
+  "source_sha256": "cafb446b46ea706d9105c5fe39265b28116cf9d6a22fdc7ede66794508a06590",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel textitLocal Classifier Alignment loss to better align the classifier with the backbone.",
+    "research_problem": "textitmismatch between task-specific classifiers and the adapted backbone",
+    "research_question": "We propose a novel textitLocal Classifier Alignment (LCA) loss to better align the classifier with backbone",
+    "novelty": "We propose a novel textitLocal Classifier Alignment loss to better align the classifier with backbone",
+    "conclusion": "We propose a novel textitLocal Classifier Alignment loss to better align the classifier with backbone.",
+    "contributions": "We propose a novel textitLocal Classifier Alignment loss to better align the classifier with backbone",
+    "key_findings": "We propose a novel textitLocal Classifier Alignment loss to better align the classifier with backbone"
+  }
+}

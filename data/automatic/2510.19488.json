@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2510.19488",
+  "doi": null,
+  "title": "VideoAgentTrek: Computer Use Pretraining from Unlabeled Videos",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "98cfa420bfd7a94c333706bc",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2510.19488v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.19488v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.19488",
+  "source_sha256": "ebb064e1a9c3e2255677d9b4cd9ce33d2a97dd26a379c321721d576e7c5d6399",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To train computer-use agents"
+  }
+}

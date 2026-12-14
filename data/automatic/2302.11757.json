@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2302.11757",
+  "doi": null,
+  "title": "Open-World Object Detection via Discriminative Class Prototype Learning",
+  "year": 2022,
+  "venue": "IEEE International Conference on Image Processing (ICIP)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "prototype",
+    "prototype-learning"
+  ],
+  "paper_id": "d1f1c95605eb52a3cc064055",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2302.11757v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2302.11757v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2302.11757",
+  "source_sha256": "1ecc8e7f97d18d308ccaba6967ff018335be66fd2826d79dac1263714dbe6409",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel and efficient OWOD solution from a prototype perspective.",
+    "research_problem": "Open-world object detection"
+  }
+}

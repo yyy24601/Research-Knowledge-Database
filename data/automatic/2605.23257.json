@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2605.23257",
+  "doi": null,
+  "title": "Turning Adaptation into Assets: Cross-Domain Bridging for Online Vision-Language Navigation",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "RRL",
+    "foundation-model",
+    "transfer-learning"
+  ],
+  "paper_id": "979044a1d861368516540436",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2605.23257v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.23257v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.23257",
+  "source_sha256": "283abcc86a194f92d568963443d58664539a258e262bd106d70164236955e32e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Inter-Domain BridgE with Historical Assets",
+    "research_question": "Inter-Domain BridgE with Historical Assets",
+    "motivation": "To overcome catastrophic forgetting and negative transfer",
+    "novelty": "Inter-Domain BridgE with Historical Assets",
+    "conclusion": "Inter-Domain BridgE with Historical Assets",
+    "key_insight": "Inter-Domain BridgE with Historical Assets",
+    "contributions": "Inter-Domain BridgE with Historical Assets",
+    "methodology": "Inter-Domain BridgE with Historical Assets",
+    "key_findings": "Inter-Domain BridgE with Historical Assets"
+  }
+}

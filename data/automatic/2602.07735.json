@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2602.07735",
+  "doi": null,
+  "title": "TerraBind: Fast and Accurate Binding Affinity Prediction through Coarse Structural Representations",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "representation",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "917c8527a40442de0a6cdb9e",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2602.07735v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.07735v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.07735",
+  "source_sha256": "734fdf1330bb168e0434a92da667e24e4fa2b8db13a98428354415496495e291",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A foundation model for protein-ligand structure and binding affinity prediction",
+    "research_question": "A foundation model for protein-ligand structure and binding affinity prediction",
+    "motivation": "to improve affinity prediction accuracy",
+    "research_gap": "A foundation model for protein-ligand structure and binding affinity prediction",
+    "contributions": "TerraBind improves affinity prediction accuracy by $sim$20%"
+  }
+}

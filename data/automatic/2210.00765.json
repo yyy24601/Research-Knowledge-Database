@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2210.00765",
+  "doi": null,
+  "title": "Few-Shot Segmentation via Rich Prototype Generation and Recurrent Prediction Enhancement",
+  "year": 2022,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "d588a5009febd3a400184df0",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2210.00765v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2210.00765v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2210.00765",
+  "source_sha256": "ad1f7243621719b091400fc04d1274b8544ddbbfd83d9b8aa248fc4f65f94cab",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A rich prototype generation module and a recurrent prediction enhancement module for few-shot segmentation",
+    "motivation": "A unified memory-augmented decoder for few-shot segmentation",
+    "novelty": "A rich prototype generation module and a recurrent prediction enhancement module",
+    "research_gap": "A rich prototype generation module and a recurrent prediction enhancement module",
+    "key_insight": "A rich prototype generation module and a recurrent prediction enhancement module",
+    "contributions": "A rich prototype generation module and a recurrent prediction enhancement module",
+    "key_findings": "A rich prototype generation module and a recurrent prediction enhancement module"
+  }
+}

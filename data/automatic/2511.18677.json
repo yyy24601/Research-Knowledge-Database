@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2511.18677",
+  "doi": null,
+  "title": "A Theory-Inspired Framework for Few-Shot Cross-Modal Sketch Person Re-Identification",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "meta-learning"
+  ],
+  "paper_id": "9db45d3a1ecd09ff9b74841a",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2511.18677v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.18677v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.18677",
+  "source_sha256": "84c6568b4587a1e2f4552cc63767e59b5d915ba70281bb61f3303926cafef7d3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a theoretically grounded framework for few-shot cross-modal generalization.",
+    "research_problem": "A framework for few-shot cross-modal generalization",
+    "research_question": "A theoretically grounded framework for few-shot cross-modal generalization",
+    "motivation": "Motivated by generalization theory",
+    "novelty": "A theoretically grounded framework for few-shot cross-modal generalization",
+    "conclusion": "We propose two components: Alignment Augmentation (AA) and Knowledge Transfer Catalyst (KTC)",
+    "research_gap": "A theoretically grounded framework for few-shot cross-modal generalization",
+    "key_findings": "A theoretically grounded framework for few-shot cross-modal generalization"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2207.07911",
+  "doi": null,
+  "title": "Few-shot bioacoustic event detection at the DCASE 2022 challenge",
+  "year": 2022,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "ea1365e78e6630ab7f5704bf",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2207.07911v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2207.07911v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2207.07911",
+  "source_sha256": "5d26e32d1a802b5be46ae63592831699d05bf407a314f2e3608275014c9a2557",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Few-shot sound event detection",
+    "key_insight": "Abstract: Few-shot sound event detection task included in the DCASE 2022 challenge"
+  }
+}

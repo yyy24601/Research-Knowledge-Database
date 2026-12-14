@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2605.13162",
+  "doi": null,
+  "title": "Continual Fine-Tuning of Large Language Models via Program Memory",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "foundation-model",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "a204de6f7ba9cc97d8547423",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2605.13162v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.13162v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.13162",
+  "source_sha256": "a4cc18cb123dc320d06b33a20957da686d177813d646e0296a4ef82f9b5a314d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a continual LoRA framework with textbfProCL, inspired by textbfComplementary textbfLearning Systems in neuroscience",
+    "research_problem": "We propose a continual LoRA framework with textbfProCL, inspired by textbfComplementary textbfLearning Systems in neuroscience",
+    "research_question": "We propose a continual LoRA framework with textbfProCL, inspired by textbfComplementary textbfLearning Systems in neuroscience",
+    "motivation": "A continual LoRA framework with textbfProCL",
+    "novelty": "We propose a continual LoRA framework with textbfProCL, inspired by textbfComplementary textbfLearning Systems in neuroscience",
+    "conclusion": "We propose a continual LoRA framework with textbfProCL, inspired by textbfComplementary textbfLearning Systems in neuroscience",
+    "research_gap": "We propose a continual LoRA framework with textbfProCL, inspired by textbfComplementary textbfLearning Systems in neuroscience",
+    "key_insight": "A continual LoRA framework with textbfProCL",
+    "contributions": "A continual LoRA framework with textbfProCL",
+    "key_findings": "We propose a continual LoRA framework with textbfProCL, inspired by textbfComplementary textbfLearning Systems in neuroscience"
+  }
+}

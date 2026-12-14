@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2210.12348",
+  "doi": null,
+  "title": "A Task-aware Dual Similarity Network for Fine-grained Few-shot Learning",
+  "year": 2022,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "8b23efacd3d824f9ae45a356",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2210.12348v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2210.12348v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2210.12348",
+  "source_sha256": "10e78ac4f15c264c923b61f926508449337e77d5f5a5ec1692e695a6057b8d0c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A Task-aware Dual Similarity Network",
+    "research_question": "A Task-aware Dual Similarity Network",
+    "motivation": "to achieve better performance",
+    "novelty": "A Task-aware Dual Similarity Network",
+    "research_gap": "A Task-aware Dual Similarity Network",
+    "key_insight": "A Task-aware Dual Similarity Network",
+    "contributions": "A Task-aware Dual Similarity Network",
+    "methodology": "A Task-aware Dual Similarity Network",
+    "key_findings": "A Task-aware Dual Similarity Network"
+  }
+}

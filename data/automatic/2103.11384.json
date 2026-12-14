@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2103.11384",
+  "doi": null,
+  "title": "Hierarchical Representation based Query-Specific Prototypical Network for Few-Shot Image Classification",
+  "year": 2021,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "26bcdef90b50fa88fb728b29",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2103.11384v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2103.11384v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2103.11384",
+  "source_sha256": "3ffec09d5066caa83689c5eaa282e2e85be23410dbf312e62d8bd89b7e430732",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A hierarchical representation-based query-specific prototypical network is proposed to address the limitations of traditional metric-based frameworks.",
+    "research_problem": "A Hierarchical Representation based Query-Specific Prototypical Network (QPN)",
+    "research_question": "A hierarchical representation based query-specific prototypical network",
+    "motivation": "to achieve high-quality metric",
+    "novelty": "A hierarchical representation based Query-Specific Prototypical Network (QPN)",
+    "conclusion": "A hierarchical representation based query-specific prototypical network",
+    "key_insight": "Hierarchical Representation based Query-Specific Prototypical Network",
+    "contributions": "A Hierarchical Representation based Query-Specific Prototypical Network",
+    "methodology": "Hierarchical Representation based Query-Specific Prototypical Network",
+    "key_findings": "A hierarchical representation-based query-specific prototypical network"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2607.07209",
+  "doi": null,
+  "title": "Continual Learning With Participation Privacy: An Auditable Buffering-Aggregation Recipe",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "966ce6d0170e5f1ca5ce93f9",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2607.07209v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.07209v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.07209",
+  "source_sha256": "d8f8d8105ebe4d65ec5084ffa5f4f9f3868fbd0780a37d3303893bffb12dbf89",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a modular recipe for single-edit neighboring user streams with explicit privacy--latency link via U$.",
+    "research_problem": "Single-edit neighboring user streams",
+    "research_question": "Single-edit neighboring user streams",
+    "novelty": "We propose a modular recipe for single-edit streams using standard primitives, with an explicit privacy--latency link via $U$.",
+    "key_insight": "We propose a modular recipe for single-edit neighboring user streams",
+    "contributions": "We propose a modular recipe for single-edit neighboring user streams",
+    "key_findings": "We propose a modular recipe for single-edit neighboring user streams"
+  }
+}

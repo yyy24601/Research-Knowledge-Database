@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2510.18874",
+  "doi": null,
+  "title": "Retaining by Doing: The Role of On-Policy Data in Mitigating Forgetting",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "bf6a320a869f885881eec1c4",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2510.18874v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.18874v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.18874",
+  "source_sha256": "2bd20a50879f2950cfab7316c0d3e8fbaea07c5862ff12024832859db3673736",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To identify guidelines for mitigating catastrophic forgetting",
+    "contributions": "We identify the mechanism for minimizing catastrophic forgetting in language models."
+  }
+}
