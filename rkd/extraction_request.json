@@ -1,10 +1,10 @@
 {
   "requested": "2026-12-14",
-  "campaign": "continuous-SPA-first-RKD",
-  "schedule": "every four hours with serialized five-hour sessions",
+  "campaign": "public-continuous-SPA-first-RKD",
+  "schedule": "every four hours, serialized 235-minute sessions",
   "batch_limit": 80,
   "batch_minutes": 40,
-  "default_hosted_monthly_reservation_minutes": 1440,
+  "monthly_budget": "uncapped only when live visibility is public; private fallback 1440 minutes",
   "priority": "SPA intersections first; A*/A/B before lower-ranked within relevance tiers",
-  "purpose": "Automatically resume extraction and save each batch; no paid model API; respect provider and local compute ceilings"
+  "purpose": "Automatically resume abstract-level literature extraction, save each batch, measure queue and throughput; respect source and hosting limits"
 }
