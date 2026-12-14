@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2403.14306",
+  "doi": "10.1109/tcomm.2024.3381726",
+  "title": "Learning-to-Learn the Wave Angle Estimation",
+  "year": 2024,
+  "venue": "IEEE Transactions on Communications",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "meta-learning"
+  ],
+  "paper_id": "d55939a9fc2d5413f35b40dc",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2403.14306v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.14306v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.14306",
+  "source_sha256": "df6c04e270f6652d493515e3977188445e272c84201783ba84c72a6dd5452b21",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A precise incident wave angle estimation in aerial communication",
+    "research_question": "A precise incident wave angle estimation in aerial communication",
+    "motivation": "A key enabler in sixth-generation wireless communication network",
+    "novelty": "85% training accuracy and 75.4% evaluation accuracy",
+    "contributions": "A precise incident wave angle estimation in aerial communication",
+    "methodology": "A generic 3-dimensional (3D) channel model",
+    "key_findings": "85% training accuracy and 75.4% evaluation accuracy"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/icassp49660.2025.10889357",
+  "title": "Freeze and Learn: Continual Learning with Selective Freezing for Speech Deepfake Detection",
+  "year": 2025,
+  "venue": "ICASSP",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "e8553cbba641b11061133b05",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://www.semanticscholar.org/paper/30c9f2cac7dd6888b6f024e9cd2095ceb1be8e57",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/30c9f2cac7dd6888b6f024e9cd2095ceb1be8e57",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "30c9f2cac7dd6888b6f024e9cd2095ceb1be8e57",
+  "source_sha256": "852aad4b4ad098cb1781fe8d70793704b475896cb99236d1234b3cbfcc712e0c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a continuous learning approach for speech deepfake detection.",
+    "motivation": "to improve the accuracy of speech deepfake detection"
+  }
+}

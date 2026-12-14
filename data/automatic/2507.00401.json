@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2507.00401",
+  "doi": "10.1007/s10994-026-07146-3",
+  "title": "Few-shot Classification as Multi-instance Verification: Effective Backbone-agnostic Transfer across Domains",
+  "year": 2025,
+  "venue": "Machine Learning",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "domain-adaptation",
+    "few-shot-learning"
+  ],
+  "paper_id": "823d62540a925bd5a3dcd5a6",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2507.00401v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.00401v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.00401",
+  "source_sha256": "9257b0734c17db2079c4d8670d60ebd584d0775b5c05b160a6cdc19d7ca50dd5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new approach to cross-domain few-shot classification under the constraint that fine-tuning of backbones is impossible or infeasible.",
+    "motivation": "to improve the performance of few-shot classification",
+    "key_findings": "We propose a new approach to few-shot domain adaptation"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2409.09593",
+  "doi": null,
+  "title": "One-Shot Learning for Pose-Guided Person Image Synthesis in the Wild",
+  "year": 2025,
+  "venue": "ICASSP",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "8df1e6bf9feb85fe042daf5e",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2409.09593v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.09593v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.09593",
+  "source_sha256": "0d0566a57d58fc71cd238ef963ed614249b7ecd975afd41f3c711e5ee1cddd48",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new approach to enhancing the performance of Pose-Guided Person Image Synthesis",
+    "research_problem": "A Visual Consistency Module",
+    "research_question": "A Visual Consistency Module",
+    "motivation": "to enhance model generalizability",
+    "key_findings": "A Visual Consistency Module"
+  }
+}

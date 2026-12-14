@@ -1,0 +1,35 @@
+{
+  "arxiv_id": null,
+  "doi": "10.21437/interspeech.2023-1867",
+  "title": "Towards continually learning new languages",
+  "year": 2023,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "c58eb84e1fe37e72ddbd213a",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://www.semanticscholar.org/paper/6e287fd9f695a7f460726e17f2fbf0cc2864fea4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/6e287fd9f695a7f460726e17f2fbf0cc2864fea4",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "6e287fd9f695a7f460726e17f2fbf0cc2864fea4",
+  "source_sha256": "d7e48bdfde2ac8ffe0518ed57a83de1ac302d1e0f2f618ef830bd498d0c40801",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We combine the qualities of weight factorization and elastic weight consolidation to counter catastrophic forgetting and facilitate learning new languages quickly.",
+    "research_problem": "Combined weight factorization and weight consolidation",
+    "research_question": "combining the qualities of weight factorization and elastic weight consolidation",
+    "motivation": "to overcome catastrophic forgetting",
+    "novelty": "weight factorization and elastic weight consolidation",
+    "key_insight": "weight factorization and elastic weight consolidation",
+    "contributions": "weight factorization and elastic weight consolidation",
+    "methodology": "weight factorization and elastic weight consolidation"
+  }
+}

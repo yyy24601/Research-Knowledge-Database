@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2402.00905",
+  "doi": null,
+  "title": "Fine-Tuning and Prompt Engineering for Large Language Models-based Code Review Automation",
+  "year": 2024,
+  "venue": "Information and Software Technology",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "e8a68b8aaa0d18bbbcf08cde",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2402.00905v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.00905v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.00905",
+  "source_sha256": "b7fa10a09c38d23a580b8a10bf3823abc97d158eed1e4b795d55814b7b087d89",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new approach to leveraging Large Language Models for code review automation."
+  }
+}

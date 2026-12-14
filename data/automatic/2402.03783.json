@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2402.03783",
+  "doi": null,
+  "title": "Exploring Low-Resource Medical Image Classification with Weakly Supervised Prompt Learning",
+  "year": 2024,
+  "venue": "Pattern Recognition",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "023f468c775dde035083aa53",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2402.03783v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.03783v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.03783",
+  "source_sha256": "35147493cd713394f86f7d95f9058595e2a7a9afce25add6f9efa7da680e6962",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A weakly supervised prompt learning method for medical image recognition.",
+    "motivation": "to alleviate the low-resource situation in the medical field",
+    "novelty": "The proposed model is lightweight and therefore can be embedded into any network architecture.",
+    "research_gap": "A weakly supervised prompt learning method",
+    "contributions": "A weakly supervised prompt learning method"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2401.02991",
+  "doi": null,
+  "title": "GLIDE-RL: Grounded Language Instruction through DEmonstration in RL",
+  "year": 2024,
+  "venue": "International Joint Conference on Autonomous Agents and Multiagent Systems",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "1f0bdee51bfefbc7748a60ec",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2401.02991v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2401.02991v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2401.02991",
+  "source_sha256": "3c1d0f9d1b3cefbeb24ba2c870076483c87e7622627aeb7df6757ebf57661f2e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel algorithm for training RL agents grounded in natural language.",
+    "research_problem": "Grounded Language Instruction through DEmonstration in RL",
+    "motivation": "to train RL agents grounded in natural language",
+    "key_insight": "Grounded Language Instruction through DEmonstration in RL",
+    "contributions": "Grounded Language Instruction through DEmonstration in RL",
+    "methodology": "Grounded Language Instruction through DEmonstration in RL"
+  }
+}

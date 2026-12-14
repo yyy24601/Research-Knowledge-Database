@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2407.01397",
+  "doi": null,
+  "title": "Mask and Compress: Efficient Skeleton-based Action Recognition in Continual Learning",
+  "year": 2024,
+  "venue": "ICPR",
+  "ccf": "C",
+  "icore": "B",
+  "topics": [
+    "CLRD",
+    "compression",
+    "continual-learning"
+  ],
+  "paper_id": "d4c39d760ebe6e230b668add",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2407.01397v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.01397v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.01397",
+  "source_sha256": "b9e972f94937975cf2f74ece9dc0a9345a850945cfdf9dfe46015a7726d2554d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "CHARON (Continual Human Action Recognition On SkeletoNs) is a Continual Learning framework for skeleton-based action recognition.",
+    "novelty": "CHARON sets a new benchmark in this domain",
+    "conclusion": "CHARON sets a new benchmark in this domain",
+    "contributions": "CHARON sets a new benchmark in this domain",
+    "key_findings": "CHARON sets a new benchmark in this domain"
+  }
+}

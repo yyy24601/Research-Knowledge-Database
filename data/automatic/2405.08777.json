@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2405.08777",
+  "doi": "10.1016/j.neunet.2025.107216",
+  "title": "Daydreaming Hopfield Networks and their surprising effectiveness on correlated data",
+  "year": 2025,
+  "venue": "Neural Networks",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "6ec6d2eae8daf93e24560e06",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2405.08777v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.08777v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.08777",
+  "source_sha256": "c30edca886e4af4e99f6ff33b87265a0493c8b7e952146b9eaab0c4d43e30d76",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "improve the storage capacity of the Hopfield model",
+    "novelty": "Daydreaming is not destructive",
+    "conclusion": "Daydreaming is not destructive",
+    "key_findings": "Daydreaming is not destructive"
+  }
+}

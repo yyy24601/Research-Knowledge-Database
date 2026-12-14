@@ -1,0 +1,37 @@
+{
+  "arxiv_id": null,
+  "doi": "10.21437/interspeech.2025-1344",
+  "title": "Parameter-Efficient Fine-Tuning for Low-Resource Text-to-Speech via Cross-Lingual Continual Learning",
+  "year": 2025,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "parameter-efficient"
+  ],
+  "paper_id": "a003e68e285332fac8471a1c",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://www.semanticscholar.org/paper/21b70eb15f8a6d4626d317ae4cb11bc08a0f3bd6",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/21b70eb15f8a6d4626d317ae4cb11bc08a0f3bd6",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "21b70eb15f8a6d4626d317ae4cb11bc08a0f3bd6",
+  "source_sha256": "ec7273b1f4644dec4eb4eadcd67535f77d1d2efb8626e444f6790858a995060b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Parameter-efficient fine-tuning for low-resource text-to-speech",
+    "research_question": "Parameter-efficient fine-tuning",
+    "motivation": "Parameter-efficient fine-tuning",
+    "novelty": "Parameter-efficient fine-tuning",
+    "key_insight": "Parameter-efficient fine-tuning",
+    "contributions": "Parameter-efficient fine-tuning",
+    "methodology": "Parameter-efficient fine-tuning",
+    "key_findings": "Parameter-efficient fine-tuning"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2307.04596",
+  "doi": "10.1109/tmi.2024.3355645",
+  "title": "Distill-SODA: Distilling Self-Supervised Vision Transformer for Source-Free Open-Set Domain Adaptation in Computational Pathology",
+  "year": 2024,
+  "venue": "IEEE Transactions on Medical Imaging",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "154b20dfaff8dc0fe809db27",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2307.04596v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2307.04596v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2307.04596",
+  "source_sha256": "43ded71ab5e636db37472ee8e29cd7f2fb7022756e45bdd7ae19a0a2a8a6d21b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a method for self-training a vision transformer model to an unlabeled target dataset.",
+    "research_problem": "A method for self-training a vision transformer model for colorectal cancer assessment",
+    "motivation": "A method for self-training a vision transformer model",
+    "research_gap": "A novel style-based adversarial data augmentation",
+    "key_insight": "A method for self-training a vision transformer model",
+    "contributions": "A method for self-training a vision transformer model for colorectal cancer assessment",
+    "methodology": "A self-supervised vision transformer"
+  }
+}

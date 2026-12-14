@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2403.13761",
+  "doi": "10.1016/j.patcog.2024.110963",
+  "title": "HierCode: A Lightweight Hierarchical Codebook for Zero-shot Chinese Text Recognition",
+  "year": 2025,
+  "venue": "Pattern Recognition",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "ea59c926a75d8d7b5b03e211",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2403.13761v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.13761v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.13761",
+  "source_sha256": "9f8eace97f482f61cea560349a52ad27a70684fa3b92e98233708a92c90f41d8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to address unique challenges"
+  }
+}

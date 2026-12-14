@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2501.04217",
+  "doi": null,
+  "title": "Continual Self-supervised Learning Considering Medical Domain Knowledge in Chest CT Images",
+  "year": 2025,
+  "venue": "ICASSP",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "96e92166015f3c01715f16c1",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2501.04217v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.04217v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.04217",
+  "source_sha256": "147d4009f0e1768f684fd8c3b0b9f817fa03de79115e0a879dc79f92eb8ad281",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel continual self-supervised learning method for chest CT images.",
+    "research_problem": "A novel continual self-supervised learning method",
+    "research_question": "A novel continual self-supervised learning method",
+    "motivation": "A novel continual self-supervised learning method",
+    "novelty": "A novel continual self-supervised learning method",
+    "research_gap": "A novel continual self-supervised learning method",
+    "key_insight": "A novel continual self-supervised learning method",
+    "contributions": "A novel continual self-supervised learning method",
+    "methodology": "A novel continual self-supervised learning method",
+    "key_findings": "A novel continual self-supervised learning method"
+  }
+}

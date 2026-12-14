@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2302.10454",
+  "doi": null,
+  "title": "KG-ECO: Knowledge Graph Enhanced Entity Correction for Query Rewriting",
+  "year": 2023,
+  "venue": "ICASSP",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "02640418ab93164e2a598b9f",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2302.10454v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2302.10454v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2302.10454",
+  "source_sha256": "43cf1e5a72dc8708e75310ea99a406d14fe245d2f7d8b6b9e875236aa478a727",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "KG-ECO: Knowledge Graph enhanced Entity COrrection for query rewriting",
+    "motivation": "KG-ECO: Knowledge Graph enhanced Entity COrrection for query rewriting",
+    "conclusion": "KG-ECO: Knowledge Graph enhanced Entity COrrection for query rewriting",
+    "key_findings": "KG-ECO: Knowledge Graph enhanced Entity COrrection for query rewriting"
+  }
+}

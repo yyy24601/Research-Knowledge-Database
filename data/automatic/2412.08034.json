@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2412.08034",
+  "doi": null,
+  "title": "Static-Dynamic Class-level Perception Consistency in Video Semantic Segmentation",
+  "year": 2025,
+  "venue": "Neural Networks",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "e1caefdb608db4c2118c6b13",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2412.08034v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2412.08034v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2412.08034",
+  "source_sha256": "39cec3afb2fb7126f18765e7e8fea78e6437f5eafc1926479eb19c8b052b70ed",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel static-dynamic class-level perceptual consistency framework for video semantic segmentation.",
+    "research_problem": "A novel static-dynamic class-level perceptual consistency framework",
+    "research_question": "A novel static-dynamic class-level perceptual consistency framework",
+    "motivation": "A novel static-dynamic class-level perceptual consistency framework",
+    "novelty": "A novel static-dynamic class-level perceptual consistency framework",
+    "conclusion": "A novel static-dynamic class-level perceptual consistency framework",
+    "research_gap": "A novel static-dynamic class-level perceptual consistency framework",
+    "key_insight": "A novel static-dynamic class-level perceptual consistency framework",
+    "contributions": "A novel static-dynamic class-level perceptual consistency framework",
+    "methodology": "A novel static-dynamic class-level perceptual consistency framework",
+    "key_findings": "A novel static-dynamic class-level perceptual consistency framework"
+  }
+}

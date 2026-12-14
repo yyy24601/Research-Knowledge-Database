@@ -1,0 +1,37 @@
+{
+  "arxiv_id": null,
+  "doi": "10.21437/interspeech.2024-959",
+  "title": "Lifelong Learning MOS Prediction for Synthetic Speech Quality Evaluation",
+  "year": 2024,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "52ed4b52f97ccb2a9ad73db9",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://www.semanticscholar.org/paper/d968f217cfc9c9906388e2f2600f39e6f560f8c1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/d968f217cfc9c9906388e2f2600f39e6f560f8c1",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "d968f217cfc9c9906388e2f2600f39e6f560f8c1",
+  "source_sha256": "1f6c59305e0980323193537353efa71d76ce6a75a6f6dd38edd19c6201eea75e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A lifelong learning model for neural MOS predictors",
+    "research_problem": "lifelong learning for MOS predictors",
+    "research_question": "A lifelong learning for MOS predictors",
+    "motivation": "A lifelong learning model for speech synthesis",
+    "novelty": "Lifelong learning for MOS predictors",
+    "conclusion": "A lifelong learning model for speech synthesis predictors",
+    "research_gap": "A lifelong learning model for speech synthesis predictors",
+    "key_insight": "Lifelong learning for MOS predictors",
+    "contributions": "Lifelong learning for MOS predictors",
+    "key_findings": "Lifelong learning for MOS predictors"
+  }
+}

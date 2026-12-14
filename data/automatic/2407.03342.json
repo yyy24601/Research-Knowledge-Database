@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2407.03342",
+  "doi": null,
+  "title": "Prototype Analysis in Hopfield Networks with Hebbian Learning",
+  "year": 2024,
+  "venue": "Neural Computation",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "f17799f058ebf38ddb4f6140",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2407.03342v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.03342v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.03342",
+  "source_sha256": "ba4518e56902d0573c7d69f8306a7ceacebed03b121644f305693dd765dc3c2b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We analyze prototype formation in a Hopfield network using a Hebbian learning model.",
+    "research_problem": "A theoretical framework for prototype formation in the Hopfield network",
+    "research_question": "We discuss prototype formation in the Hopfield network.",
+    "motivation": "A theoretical perspective on prototype formation",
+    "key_insight": "A theoretical framework for prototype formation in the Hopfield network",
+    "contributions": "A theoretical perspective on prototype formation",
+    "methodology": "A Hopfield network with standard Hebbian learning",
+    "key_findings": "We find that the Hopfield network is capable of stabilizing multiple prototypes concurrently."
+  }
+}

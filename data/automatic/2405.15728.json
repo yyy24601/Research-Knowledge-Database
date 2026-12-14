@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2405.15728",
+  "doi": null,
+  "title": "Disease-informed Adaptation of Vision-Language Models",
+  "year": 2025,
+  "venue": "IEEE Transactions on Medical Imaging",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "6f122d926ec3a51e710c7549",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2405.15728v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.15728v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.15728",
+  "source_sha256": "f8af2aaf24f178918db32d06d00a392570c65384c3deef51f79fcb109d292b59",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel disease prototype learning framework for pre-trained vision-language models.",
+    "research_problem": "A novel disease prototype learning framework",
+    "motivation": "to develop a novel disease prototype learning framework",
+    "novelty": "A novel disease prototype learning framework",
+    "conclusion": "A novel disease prototype learning framework",
+    "key_insight": "A novel disease prototype learning framework",
+    "contributions": "A novel disease prototype learning framework",
+    "methodology": "A novel disease prototype learning framework",
+    "key_findings": "A novel disease prototype learning framework"
+  }
+}

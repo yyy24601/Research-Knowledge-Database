@@ -1,0 +1,34 @@
+{
+  "arxiv_id": null,
+  "doi": "10.21437/interspeech.2023-503",
+  "title": "CLRL-Tuning: A Novel Continual Learning Approach for Automatic Speech Recognition",
+  "year": 2023,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "aa3879e4757458c25d2435b7",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://www.semanticscholar.org/paper/b6e2b95f5026a079a22d663592376aa9b8d4ab71",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/b6e2b95f5026a079a22d663592376aa9b8d4ab71",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "b6e2b95f5026a079a22d663592376aa9b8d4ab71",
+  "source_sha256": "527863fc0616e734e357f4d90a154c6e42f11ff4556df4013e1e37dcd9b8cc1f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel C ontinual L earning approach",
+    "motivation": "A novel C ontinual L earning approach",
+    "research_gap": "A novel C ontinual L earning approach",
+    "key_insight": "A novel C ontinual L earning approach",
+    "contributions": "A novel C ontinual L earning approach",
+    "methodology": "A novel C ontinual L earning approach"
+  }
+}

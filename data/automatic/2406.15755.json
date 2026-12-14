@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2406.15755",
+  "doi": null,
+  "title": "Fine-grained Background Representation for Weakly Supervised Semantic Segmentation",
+  "year": 2024,
+  "venue": "IEEE Transactions on Circuits and Systems for Video Technology",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "321d2f80c9c4d39884c221ff",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2406.15755v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.15755v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.15755",
+  "source_sha256": "9a1e90e621dcfaf71f41b1c38de7aad3bf5e82c595a398c526785da6e1c2c6fc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A simple fine-grained background representation method for weakly supervised semantic segmentation",
+    "research_question": "A simple fine-grained background representation method",
+    "motivation": "A simple, fine-grained background representation method",
+    "key_insight": "A simple fine-grained background representation method",
+    "methodology": "A simple fine-grained background representation method"
+  }
+}

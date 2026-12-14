@@ -1,0 +1,41 @@
+{
+  "arxiv_id": "2405.07142",
+  "doi": null,
+  "title": "Cross-Domain Continual Learning via CLAMP",
+  "year": 2024,
+  "venue": "Information Sciences",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "continual-learning",
+    "meta-learning"
+  ],
+  "paper_id": "872f51960a7f1390f6625bd1",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2405.07142v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.07142v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.07142",
+  "source_sha256": "af0a41ff271d497a2ea5b037e8d8b02116a0f240505767cc5eec6d83a788e702",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A cross-domain approach to a catastrophic forgetting problem.",
+    "research_problem": "Continuous learning approach for many processes",
+    "research_question": "A cross-domain CL approach",
+    "motivation": "to overcome the catastrophic forgetting problem",
+    "novelty": "A cross-domain CL approach",
+    "conclusion": "A cross-domain CL approach",
+    "research_gap": "A cross-domain CL approach",
+    "key_insight": "Continuous learning approach for many processes",
+    "contributions": "A cross-domain CL approach",
+    "methodology": "Continuous learning approach for many processes",
+    "key_findings": "A cross-domain CL approach"
+  }
+}

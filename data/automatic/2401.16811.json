@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2401.16811",
+  "doi": null,
+  "title": "Reviving Undersampling for Long-Tailed Learning",
+  "year": 2025,
+  "venue": "Pattern Recognition",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "aef1fc457a4361ea28c7203f",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2401.16811v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2401.16811v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2401.16811",
+  "source_sha256": "22839d3635c8c8a7d602723999709475d5e214eb4652e15f20771242aa9df7c9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a balanced undersampling approach to evaluate the model's performance.",
+    "motivation": "to improve the accuracy of the worst-performing categories",
+    "research_gap": "We revive the balanced undersampling idea to achieve this goal",
+    "contributions": "We revive the balanced undersampling idea to achieve this goal",
+    "key_findings": "We propose a balanced undersampling approach to evaluate the model's performance."
+  }
+}

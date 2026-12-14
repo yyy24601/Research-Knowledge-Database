@@ -1,0 +1,31 @@
+{
+  "arxiv_id": null,
+  "doi": "10.21437/interspeech.2024-476",
+  "title": "What happens in continued pre-training? Analysis of self-supervised speech models with continued pre-training for colloquial Finnish ASR",
+  "year": 2024,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "b07b7bc89c466ffc6766704a",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://www.semanticscholar.org/paper/e425b3dfef7b75705b0385ceb58ffa8a1adc1277",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/e425b3dfef7b75705b0385ceb58ffa8a1adc1277",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "e425b3dfef7b75705b0385ceb58ffa8a1adc1277",
+  "source_sha256": "e65e2b23c037c4ddf0ff7ca434f03c657ffe64194c963422c319c12a30562bf4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to develop multilingual models",
+    "contributions": "Achieved latent codeword groups",
+    "key_findings": "Achieving multilingual model learning"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "arxiv_id": null,
+  "doi": "10.21437/interspeech.2023-613",
+  "title": "Dual-Memory Multi-Modal Learning for Continual Spoken Keyword Spotting with Confidence Selection and Diversity Enhancement",
+  "year": 2023,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "CLRD",
+    "uncertainty"
+  ],
+  "paper_id": "051b669c55864aeebcd78707",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://www.semanticscholar.org/paper/c718a9c97bf63104aeebf33feb2dfc69a58e25c9",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/c718a9c97bf63104aeebf33feb2dfc69a58e25c9",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "c718a9c97bf63104aeebf33feb2dfc69a58e25c9",
+  "source_sha256": "d306220546da4b7330f8db807cd347c2c1d0a7e83bec924bb3a7a4b4d92cd44b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel framework for replay-based CL in KWS",
+    "research_question": "A novel framework for replay-based CL in KWS",
+    "motivation": "A novel framework for continual learning in KWS",
+    "novelty": "A novel framework for replay-based CL in KWS",
+    "research_gap": "A novel framework for replay-based CL in KWS",
+    "key_insight": "A novel framework for replay-based CL in KWS",
+    "contributions": "A novel framework for replay-based CL in KWS",
+    "methodology": "A novel framework for replay-based CL in KWS",
+    "key_findings": "A novel framework for replay-based CL in KWS"
+  }
+}

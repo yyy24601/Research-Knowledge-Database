@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2411.04607",
+  "doi": "10.1109/tmi.2025.3541830",
+  "title": "Cross- and Intra-image Prototypical Learning for Multi-label Disease Diagnosis and Interpretation",
+  "year": 2025,
+  "venue": "IEEE Transactions on Medical Imaging",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "6d429accafb36a256c4281ed",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2411.04607v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2411.04607v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2411.04607",
+  "source_sha256": "2e8ac1641c71069d31a65b4fa8f8444ba6f8a65bd486b776e9b9b487e4de48b6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel Cross- and Intra-image Prototypical Learning framework for accurate multi-label disease diagnosis and interpretation",
+    "research_question": "A novel Cross- and Intra-image Prototypical Learning framework for accurate multi-label disease diagnosis and interpretation",
+    "motivation": "A novel Cross- and Intra-image Prototypical Learning framework for accurate multi-label disease diagnosis and interpretation",
+    "novelty": "A novel Cross- and Intra-image Prototypical Learning framework for accurate multi-label disease diagnosis and interpretation",
+    "research_gap": "A novel Cross- and Intra-image Prototypical Learning framework for accurate multi-label disease diagnosis and interpretation",
+    "contributions": "A novel Cross- and Intra-image Prototypical Learning framework for accurate multi-label disease diagnosis and interpretation",
+    "methodology": "Cross- and Intra-image Prototypical Learning"
+  }
+}

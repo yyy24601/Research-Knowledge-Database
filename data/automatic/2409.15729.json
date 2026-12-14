@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2409.15729",
+  "doi": null,
+  "title": "Sequential Learning in the Dense Associative Memory",
+  "year": 2025,
+  "venue": "Neural Computation",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "38c7b5b578c706ea944cd9af",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2409.15729v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.15729v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.15729",
+  "source_sha256": "c7fa8162fa4280cf93188b3d27ab7193761bfcc1fd187564f2dd2fff0268873d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A review of the sequential learning space",
+    "contributions": "A review of the sequential learning space"
+  }
+}

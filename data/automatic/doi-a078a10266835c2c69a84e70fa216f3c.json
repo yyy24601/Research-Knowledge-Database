@@ -1,0 +1,37 @@
+{
+  "arxiv_id": null,
+  "doi": "10.21437/interspeech.2023-198",
+  "title": "An Investigation of the Combination of Rehearsal and Knowledge Distillation in Continual Learning for Spoken Language Understanding",
+  "year": 2023,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "regularization",
+    "replay"
+  ],
+  "paper_id": "b8538bf3704cdfe8c731a750",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://www.semanticscholar.org/paper/2802090f23e01cc1341a767daf825c6256341a0f",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/2802090f23e01cc1341a767daf825c6256341a0f",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "2802090f23e01cc1341a767daf825c6256341a0f",
+  "source_sha256": "22719a9af88970208b34ceeb4620715ec5204d67e210dcbfa5fc8c270010f23f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a joint use of rehearsal and knowledge distillation approaches for spoken language understanding under a class-incremental learning scenario.",
+    "motivation": "to attenuate catastrophic forgetting",
+    "novelty": "Combined knowledge distillation and rehearsal approaches lead to the best results",
+    "key_insight": "A common use of rehearsal and knowledge distillation approaches for spoken language understanding",
+    "contributions": "Joint use of rehearsal and knowledge distillation approaches for spoken language understanding",
+    "methodology": "Joint use of rehearsal and knowledge distillation approaches for spoken language understanding",
+    "key_findings": "A common use of rehearsal and knowledge distillation approaches for spoken language understanding"
+  }
+}

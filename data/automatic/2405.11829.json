@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2405.11829",
+  "doi": null,
+  "title": "Adversarially Diversified Rehearsal Memory (ADRM): Mitigating Memory Overfitting Challenge in Continual Learning",
+  "year": 2024,
+  "venue": "IJCNN",
+  "ccf": "C",
+  "icore": "B",
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "continual-learning",
+    "replay",
+    "representation-similarity"
+  ],
+  "paper_id": "14c69320fda9c8466f763fbe",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2405.11829v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.11829v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.11829",
+  "source_sha256": "059fd860faa3dc00612e26b0dc0871071bb3159fb69621a3d288657861e6752e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Adversarially Diversified Rehearsal Memory (ADRM) addresses memory overfitting and significantly improves the robustness of CL models",
+    "research_question": "Adversarially Diversified Rehearsal Memory",
+    "motivation": "to improve memory diversity and bolster resistance against natural and adversarial noise disruptions",
+    "conclusion": "Adversarily Diversified Rehearsal Memory mitigates memory overfitting and significantly improves the robustness of CL models",
+    "key_insight": "Adversarially Diversified Rehearsal Memory",
+    "contributions": "Adversarially Diversified Rehearsal Memory",
+    "methodology": "Adversarially Diversified Rehearsal Memory",
+    "key_findings": "Adversarially Diversified Rehearsal Memory"
+  }
+}

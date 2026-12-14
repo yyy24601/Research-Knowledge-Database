@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2501.03839",
+  "doi": null,
+  "title": "MedFocusCLIP : Improving few shot classification in medical datasets using pixel wise attention",
+  "year": 2025,
+  "venue": "ICASSP",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "aa795dafa4cab3a006436399",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2501.03839v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.03839v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.03839",
+  "source_sha256": "01902ad21a6ffe06fd9e24dab0ccadf1761169712bd44e5902576e5118bf9cb3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A visual prompting cue for visual encoder in the CLIP",
+    "motivation": "to finetune a pretrained vision foundational model",
+    "novelty": "A visual prompting cue for visual encoder in the CLIP",
+    "research_gap": "A visual prompting cue for visual encoder in the CLIP",
+    "key_insight": "A visual prompting cue for visual encoder in the CLIP",
+    "methodology": "Segment Anything Model 2 (SAM2)",
+    "key_findings": "A visual prompting cue for visual encoder in the CLIP"
+  }
+}

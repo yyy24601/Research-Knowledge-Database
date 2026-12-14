@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2406.06644",
+  "doi": "10.1109/twc.2025.3535714",
+  "title": "Latent Diffusion Model-Enabled Low-Latency Semantic Communication in the Presence of Semantic Ambiguities and Wireless Channel Noises",
+  "year": 2025,
+  "venue": "IEEE Transactions on Wireless Communications",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "c4d20f2798d13133252252bf",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2406.06644v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.06644v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.06644",
+  "source_sha256": "00cf8be5b45b4df80f110f3e57062f78b0b2cb1cae265c355c3ff5e6101f4588",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A latent diffusion model-enabled Semantic Communications system",
+    "research_question": "A latent diffusion model-enabled SemCom system",
+    "motivation": "A latent diffusion model-enabled SemCom system",
+    "novelty": "A latent diffusion model-enabled SemCom system with three key contributions",
+    "conclusion": "A latent diffusion model-enabled SemCom system with three key contributions",
+    "research_gap": "A latent diffusion model-enabled SemCom system with three key contributions",
+    "key_insight": "A latent diffusion model-enabled Semantic Communications system",
+    "contributions": "A latent diffusion model-enabled SemCom system",
+    "methodology": "A latent diffusion model-enabled SemCom system",
+    "key_findings": "A latent diffusion model-enabled SemCom system with three key contributions"
+  }
+}

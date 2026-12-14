@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2409.14306",
+  "doi": null,
+  "title": "LLMs are One-Shot URL Classifiers and Explainers",
+  "year": 2025,
+  "venue": "Computer Networks",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "c7235b393e74f79a63f1be1a",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2409.14306v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.14306v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.14306",
+  "source_sha256": "9f3adfc1d22e64411a5a597511267f1e034e804da3e09943fd3f581858c84c83",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a large language model-based one-shot learning framework that uses Chain-of-Thought reasoning to predict whether a given URL is benign or phishing.",
+    "research_problem": "We propose a large language model-based one-shot learning framework that uses Chain-of-Thought reasoning to predict whether a given URL is benign or phishing.",
+    "motivation": "We propose a large language model-based one-shot learning framework that uses Chain-of-Thought reasoning to predict whether a given URL is benign or phishing.",
+    "novelty": "We propose a large language model-based one-shot learning framework that uses Chain-of-Thought reasoning to predict whether a given URL is benign or phishing.",
+    "conclusion": "We propose a large language model-based one-shot learning framework that uses Chain-of-Thought reasoning to predict whether a given URL is benign or phishing.",
+    "research_gap": "We propose a large language model-based one-shot learning framework that uses Chain-of-Thought reasoning to predict whether a given URL is benign or phishing.",
+    "key_insight": "We propose a large language model-based one-shot learning framework that uses Chain-of-Thought reasoning to predict whether a given URL is benign or phishing.",
+    "contributions": "We propose a large language model-based one-shot learning framework that uses Chain-of-Thought reasoning to predict whether a given URL is benign or phishing.",
+    "methodology": "We propose a large language model-based one-shot learning framework that uses Chain-of-Thought reasoning to predict whether a given URL is benign or phishing.",
+    "key_findings": "We propose a large language model-based one-shot learning framework that uses Chain-of-Thought reasoning to predict whether a given URL is benign or phishing."
+  }
+}

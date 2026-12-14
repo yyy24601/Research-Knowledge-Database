@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2508.04022",
+  "doi": null,
+  "title": "Prototype-Driven Structure Synergy Network for Remote Sensing Images Segmentation",
+  "year": 2025,
+  "venue": "IEEE Transactions on Geoscience and Remote Sensing",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "8f20911a4937d7aed307b171",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2508.04022v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.04022v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.04022",
+  "source_sha256": "6381fe4ac2d7adf06ff62af80ed77e5628bcc76f05792b9e666728b5b2fb675c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A Prototype-Driven Structure Synergy Network (PDSSNet) is proposed to improve the semantic segmentation of remote sensing images.",
+    "research_problem": "Prototype-Driven Structure Synergy Network",
+    "research_question": "A Prototype-Driven Structure Synergy Network",
+    "motivation": "A Prototype-Driven Structure Synergy Network",
+    "novelty": "Prototype-Driven Structure Synergy Network",
+    "conclusion": "A Prototype-Driven Structure Synergy Network",
+    "research_gap": "A Prototype-Driven Structure Synergy Network",
+    "key_insight": "Prototype-Driven Structure Synergy Network",
+    "contributions": "Prototype-Driven Structure Synergy Network",
+    "methodology": "Prototype-Driven Structure Synergy Network",
+    "key_findings": "Prototype-Driven Structure Synergy Network"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/tmc.2022.3223944",
+  "title": "Cross-FCL: Toward a Cross-Edge Federated Continual Learning Framework in Mobile Edge Computing Systems",
+  "year": 2024,
+  "venue": "IEEE Transactions on Mobile Computing",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "f7b543c0d0edc9f1fac8177d",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://www.semanticscholar.org/paper/5ca9acf7dd4cf5bd6e2d149fd26eae30956030b7",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/5ca9acf7dd4cf5bd6e2d149fd26eae30956030b7",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "5ca9acf7dd4cf5bd6e2d149fd26eae30956030b7",
+  "source_sha256": "d2205a965c5ef7d792d1f49fc1bfac4e02aa8d772131b352cf1f421a4def1838",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Cross-FCL is a Cross-edge Federated Continual Learning framework.",
+    "research_problem": "Cross-edge Federated Continual Learning",
+    "motivation": "Cross-edge Federated Continual Learning",
+    "contributions": "Cross-edge Federated Continual Learning"
+  }
+}
