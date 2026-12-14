@@ -5,7 +5,7 @@ on:
     paths: ['rkd/extraction_request.json']
   workflow_dispatch:
   schedule:
-    - cron: '23 3 * * *'
+    - cron: '17 */4 * * *'
 permissions:
   contents: read
 concurrency:
@@ -14,44 +14,89 @@ concurrency:
 jobs:
   extract:
     runs-on: ubuntu-latest
-    timeout-minutes: 55
+    timeout-minutes: 315
     permissions:
       contents: write
     env:
       RKD_SOURCE_ROOT: ${{ github.workspace }}/source
       HF_HUB_DISABLE_TELEMETRY: "1"
+      RKD_HOSTED_MONTHLY_MINUTES: ${{ vars.RKD_HOSTED_MONTHLY_MINUTES }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Reserve bounded compute budget
+        id: budget
+        shell: bash
+        run: |
+          set -euo pipefail
+          date +%s > "$RUNNER_TEMP/rkd-session-start"
+          python rkd/reserve_budget.py
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          if [ -f data/hosted-budget.json ]; then
+            git add data/hosted-budget.json
+            if ! git diff --cached --quiet; then
+              git commit -m 'Reserve RKD hosted compute session'
+              git fetch origin main
+              git rebase FETCH_HEAD
+              git push origin HEAD:main
+            fi
+          fi
       - uses: actions/checkout@v4
+        if: steps.budget.outputs.minutes != '0'
         with:
           repository: yyy24601/awesome-continual-learning
           ref: clrd-automation
           path: source
           persist-credentials: false
       - name: Import current bibliographic snapshot
+        if: steps.budget.outputs.minutes != '0'
         run: |
+          set -euo pipefail
           python -m py_compile rkd/*.py
           python rkd/rkd.py --db "$RUNNER_TEMP/rkd.sqlite" build | tee "$RUNNER_TEMP/import-summary.json"
       - name: Install CPU inference dependencies
+        if: steps.budget.outputs.minutes != '0'
         run: |
           python -m pip install --disable-pip-version-check torch --index-url https://download.pytorch.org/whl/cpu
           python -m pip install --disable-pip-version-check 'transformers>=4.48,<5' sentencepiece safetensors
-      - name: Extract prioritized papers within bounded daily budget
-        run: python rkd/extract.py --db "$RUNNER_TEMP/rkd.sqlite" --limit 80 --minutes 40
-      - name: Persist results and searchable index
-        if: always()
+      - name: Continuously extract prioritized papers and persist each batch
+        if: steps.budget.outputs.minutes != '0'
+        shell: bash
+        env:
+          SESSION_MINUTES: ${{ steps.budget.outputs.minutes }}
         run: |
-          python rkd/search_cards.py --index
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add data KNOWLEDGE_INDEX.md
-          if [ -f "$RUNNER_TEMP/import-summary.json" ]; then
-            cp "$RUNNER_TEMP/import-summary.json" data/import-summary.json
-            git add data/import-summary.json
-          fi
-          if ! git diff --cached --quiet; then
-            git commit -m 'Save private RKD knowledge extraction checkpoint'
-            git fetch origin main
-            git rebase FETCH_HEAD
-            git push origin HEAD:main
-          fi
+          set -euo pipefail
+          end=$(( $(cat "$RUNNER_TEMP/rkd-session-start") + SESSION_MINUTES * 60 ))
+          batch=0
+          mkdir -p data
+          cp "$RUNNER_TEMP/import-summary.json" data/import-summary.json
+          persist() {
+            python rkd/search_cards.py --index
+            git add data KNOWLEDGE_INDEX.md
+            if ! git diff --cached --quiet; then
+              git commit -m "RKD continuous extraction checkpoint $batch"
+              git fetch origin main
+              git rebase FETCH_HEAD
+              git push origin HEAD:main
+            fi
+          }
+          while true; do
+            remaining=$(( (end - $(date +%s)) / 60 - 8 ))
+            if [ "$remaining" -lt 5 ]; then break; fi
+            minutes=$(( remaining < 40 ? remaining : 40 ))
+            batch=$((batch+1))
+            echo "Continuous extraction batch $batch; budget $minutes minutes"
+            rc=0
+            python rkd/extract.py --db "$RUNNER_TEMP/rkd.sqlite" --limit 80 --minutes "$minutes" || rc=$?
+            persist
+            if [ "$rc" -ne 0 ]; then exit "$rc"; fi
+            if python -c 'import json,sys; s=json.load(open("data/pilot-status.json")); c=s.get("counts",{}); sys.exit(0 if not s.get("requested") or s.get("provider_error") or not c.get("returned") else 1)'; then
+              echo "Provider unavailable or queue exhausted; stop until the next scheduled session."
+              break
+            fi
+          done
+      - name: Clean temporary source database
+        if: always()
+        run: rm -f "$RUNNER_TEMP/rkd.sqlite"
