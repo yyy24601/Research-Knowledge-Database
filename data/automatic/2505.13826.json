@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2505.13826",
+  "doi": null,
+  "title": "Pushing the Frontiers of Self-Distillation Prototypes Network with Dimension Regularization and Score Normalization",
+  "year": 2025,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "ded71b6bcc58af0727649fb4",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2505.13826v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.13826v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.13826",
+  "source_sha256": "344dc1e7189b3b828101c35d66466d85f84901ae010e2f47e5c60a64297c64be",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_gap": "A novel self-supervised framework for speaker verification",
+    "key_insight": "A self-supervised framework for speaker verification",
+    "methodology": "Self-Distillation Prototypes Network"
+  }
+}

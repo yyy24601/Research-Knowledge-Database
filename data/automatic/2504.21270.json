@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2504.21270",
+  "doi": "10.1109/tkde.2024.3354796",
+  "title": "A Framework for Elastic Adaptation of User Multiple Intents in Sequential Recommendation",
+  "year": 2024,
+  "venue": "IEEE Transactions on Knowledge and Data Engineering",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "aa06d5c5378b6769e6241097",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2504.21270v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.21270v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.21270",
+  "source_sha256": "fb301a6669c3b118a51c16530919f89bab5c96a12adecd4467bb9d1526d56013",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Incremental multi-intent sequential recommendation",
+    "motivation": "to improve sequential recommendation",
+    "key_insight": "Incremental multi-intent sequential recommendation",
+    "contributions": "Incremental multi-intent sequential recommendation"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2403.01966",
+  "doi": null,
+  "title": "Enhancing Information Maximization with Distance-Aware Contrastive Learning for Source-Free Cross-Domain Few-Shot Learning",
+  "year": 2024,
+  "venue": "IEEE Transactions on Image Processing",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "c0210673c348e42bd087fac8",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2403.01966v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.01966v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.01966",
+  "source_sha256": "0cf509dc87fbdba507b835e647dd3a2c05caeba9bd0fb7f03275751d5668fdea",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "This paper proposes a novel method for enhancing information maximization with distance-aware comparative learning (IM-DCL) without accessing source domain data.",
+    "research_problem": "Enhanced Information Maximization with Distance-Aware Contrastive Learning",
+    "motivation": "Enhanced Information Maximization with Distance-Aware Contrastive Learning",
+    "novelty": "Enhanced Information Maximization with Distance-Aware Contrastive Learning",
+    "conclusion": "Enhanced Information Maximization with Distance-Aware Contrastive Learning",
+    "research_gap": "Enhanced Information Maximization with Distance-Aware Contrastive Learning",
+    "key_insight": "Enhanced Information Maximization with Distance-Aware Contrastive Learning",
+    "contributions": "Enhanced Information Maximization with Distance-Aware Contrastive Learning",
+    "methodology": "Enhanced Information Maximization with Distance-Aware Contrastive Learning",
+    "key_findings": "Enhanced Information Maximization with Distance-Aware Contrastive Learning"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2408.10680",
+  "doi": "10.21437/interspeech.2024-1953",
+  "title": "Towards Rehearsal-Free Multilingual ASR: A LoRA-based Case Study on Whisper",
+  "year": 2024,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "CLRD",
+    "parameter-efficient",
+    "replay"
+  ],
+  "paper_id": "977f9d6562d307274e4b601b",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2408.10680v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2408.10680v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2408.10680",
+  "source_sha256": "c64d7e11601ebc7b99372047a26ce5ad05451d222551001a0cab0edf82668411",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new approach to improve multilingual speech foundation models on new languages.",
+    "research_problem": "adapting these models to new languages",
+    "research_question": "adapting these models to new languages",
+    "motivation": "to improve the model on new languages",
+    "key_insight": "a learnable rank coefficient"
+  }
+}

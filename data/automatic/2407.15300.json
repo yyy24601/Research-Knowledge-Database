@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2407.15300",
+  "doi": null,
+  "title": "SELM: Enhancing Speech Emotion Recognition for Out-of-Domain Scenarios",
+  "year": 2024,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "38c5837f43ad94c8b909d127",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2407.15300v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.15300v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.15300",
+  "source_sha256": "dd0f980c79a3dfd828dd114f226a96b3428b5bb39ce486743070c21093f26090",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a speech-conditioned language model for speech emotion recognition that predicts different emotion views.",
+    "motivation": "A speech-emotion recognition task",
+    "novelty": "SELM is an audio-conditioned language model for speech emotion recognition that predicts different emotion views.",
+    "conclusion": "SELM improves speech emotion recognition performance",
+    "key_findings": "SELM improves speech emotion recognition performance"
+  }
+}

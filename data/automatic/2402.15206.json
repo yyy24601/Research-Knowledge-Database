@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2402.15206",
+  "doi": null,
+  "title": "Source-Guided Similarity Preservation for Online Person Re-Identification",
+  "year": 2024,
+  "venue": "WACV",
+  "ccf": null,
+  "icore": "A",
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "dc9de057ae0aae2133e51d30",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2402.15206v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.15206v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.15206",
+  "source_sha256": "9e9eff65036b5782a333da729a17e0c44dfe2c8440c9383f7f3e7a2c6406ddbe",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new source-guided similarity preservation framework for online unsupervised domain adversity.",
+    "research_problem": "A new Source-guided Similarity Preservation framework",
+    "research_question": "A new source-guided similarity preservation framework",
+    "motivation": "to overcome catastrophic forgetting and domain shift",
+    "novelty": "A new source-guided similarity preservation framework",
+    "conclusion": "We propose a new Source-guided Similarity Preservation framework to alleviate catastrophic forgetting and domain shift.",
+    "key_insight": "A new source-guided similarity preservation framework",
+    "contributions": "A new source-guided similarity preservation framework",
+    "methodology": "A new Source-guided Similarity Preservation framework",
+    "key_findings": "A new source-guided similarity preservation framework"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2506.16574",
+  "doi": "10.21437/interspeech.2025-1701",
+  "title": "Weight Factorization and Centralization for Continual Learning in Speech Recognition",
+  "year": 2025,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "f9e02f53fc803d7d59f66606",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2506.16574v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.16574v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.16574",
+  "source_sha256": "506143b1c575853c3c766d80b242064416c53e3bf4ee28cbb8abdd8801581d0f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to learn and consolidate knowledge",
+    "novelty": "A continual learning approach with two distinct phases: factorization and centralization",
+    "key_insight": "A continual learning approach with two distinct phases: factorization and centralization",
+    "contributions": "A continual learning approach with two distinct phases: factorization and centralization",
+    "methodology": "A continual learning approach with two distinct phases: factorization and centralization",
+    "key_findings": "A continuous learning approach with two distinct phases: factorization and centralization"
+  }
+}

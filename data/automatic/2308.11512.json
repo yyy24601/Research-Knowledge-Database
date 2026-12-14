@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2308.11512",
+  "doi": null,
+  "title": "L^2R: Lifelong Learning for First-stage Retrieval with Backward-Compatible Representations",
+  "year": 2023,
+  "venue": "CIKM",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "CLRD",
+    "representation"
+  ],
+  "paper_id": "23aa016cd59d86a08cf4ae61",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2308.11512v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2308.11512v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2308.11512",
+  "source_sha256": "c1cf246a86a5b690ab4123597e3facc69cc0c29e4e6a97aecba1b6e5fe32a371",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel Lifelong Learning method for first-stage retrieval, L2R.",
+    "research_problem": "A novel Lifelong Learning method for first-stage retrieval",
+    "research_question": "We propose a novel Lifelong Learning method for first-stage retrieval, namely L2R.",
+    "motivation": "To improve first-stage retrieval",
+    "novelty": "We propose a novel Lifelong Learning method for first-stage retrieval, namely L2R.",
+    "conclusion": "We propose a novel Lifelong Learning method for first-stage retrieval, namely L2R.",
+    "key_insight": "A novel Lifelong Learning method for first-stage retrieval",
+    "contributions": "Lifelong Learning for First-Sequence Retrieval",
+    "key_findings": "We propose a novel Lifelong Learning method for first-stage retrieval, namely L2R."
+  }
+}

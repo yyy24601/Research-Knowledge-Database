@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2407.02486",
+  "doi": null,
+  "title": "Neurocache: Efficient Vector Retrieval for Long-range Language Modeling",
+  "year": 2024,
+  "venue": "NAACL",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "4404f669cb3f6ce73f73d9a2",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2407.02486v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.02486v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.02486",
+  "source_sha256": "bc34879812465e487d34fe31e45c0d6121bfb66ae130970efa08b98e1396b16d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Neurocache is an efficient k-nearest-neighbor algorithm that retrieves relevant past states and incorporates them into the attention process.",
+    "motivation": "to extend the effective context size of large language models",
+    "conclusion": "Neurocache improves both language modeling and downstream task accuracy.",
+    "key_findings": "Neurocache improves both language modeling and downstream task accuracy"
+  }
+}

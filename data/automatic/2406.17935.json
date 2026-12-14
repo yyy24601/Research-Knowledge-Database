@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2406.17935",
+  "doi": "10.21437/interspeech.2024-2027",
+  "title": "Sequential Editing for Lifelong Training of Speech Recognition Models",
+  "year": 2024,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "290fe0347065eb203b506331",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2406.17935v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.17935v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.17935",
+  "source_sha256": "bfd47f5e7790453b72e6b5ec35f7f9646e6f276d83e44d0d39ba4bd15e863857",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Sequential Model Editing is a novel method to continuously learn new domains in automatic speech recognition systems.",
+    "motivation": "to continuously learn new domains in ASR systems"
+  }
+}

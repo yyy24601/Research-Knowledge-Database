@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2503.08030",
+  "doi": null,
+  "title": "Learning to Search Effective Example Sequences for In-Context Learning",
+  "year": 2025,
+  "venue": "NAACL",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "b84e3fd0d1c25ff15c29d4ab",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2503.08030v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.08030v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.08030",
+  "source_sha256": "00a99e14b777644aabcb34cc54f889dace89f754e11bd7139d62a0be77ea01f9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel method for learning to construct optimal example sequences.",
+    "research_problem": "Beam Search-based Example Sequence Constructor",
+    "research_question": "Beam Search-based Example Sequence Constructor",
+    "motivation": "To improve the performance of large language models",
+    "novelty": "Beam Search-based Example Sequence Constructor",
+    "conclusion": "Beam Search-based Example Sequence Constructor",
+    "key_insight": "Beam Search-based Example Sequence Constructor",
+    "contributions": "Beam Search-based Example Sequence Constructor",
+    "methodology": "Beam Search-based Example Sequence Constructor",
+    "key_findings": "Beam Search-based Example Sequence Constructor"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2406.12503",
+  "doi": "10.21437/interspeech.2024-136",
+  "title": "Unsupervised Online Continual Learning for Automatic Speech Recognition",
+  "year": 2024,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "337239f09a105de537c8b7e5",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2406.12503v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.12503v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.12503",
+  "source_sha256": "25612f10356c6978069e174f0364aa506b6ecc959c2eeb0975847f5956da957b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Adapting Automatic Speech Recognition models to new domains leads to Catastrophic Forgetting of previously learned information",
+    "motivation": "To extend OCL for ASR to the unsupervised realm"
+  }
+}

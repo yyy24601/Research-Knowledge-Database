@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2309.04430",
+  "doi": null,
+  "title": "Create Your World: Lifelong Text-to-Image Diffusion",
+  "year": 2024,
+  "venue": "TPAMI",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "5d4d711ff686d9061a8ff4d9",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2309.04430v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2309.04430v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2309.04430",
+  "source_sha256": "f81c8517a08f5ee76353f60c4ca30e5d5f645ba350d18fbf6a4e4d8dc8d172df",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Abstract: A Lifelong text-to-image Diffusion Model (L2DM)",
+    "novelty": "LIFELONG text-to-image Diffusion Model",
+    "conclusion": "LIFELONG text-to-image Diffusion Model",
+    "research_gap": "LIFELONG text-to-image Diffusion Model",
+    "key_insight": "LIFELONG text-to-image Diffusion Model",
+    "contributions": "LIFELONG text-to-image Diffusion Model",
+    "methodology": "LIFELONG text-to-image Diffusion Model",
+    "key_findings": "A Lifelong Text-to-Image Diffusion Model (L2DM)"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2406.16145",
+  "doi": null,
+  "title": "Predefined Prototypes for Intra-Class Separation and Disentanglement",
+  "year": 2024,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "bddfa1e432c3d8930288d421",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2406.16145v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.16145v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.16145",
+  "source_sha256": "19299eead11fcfb6ab1b8523c605cc3217cda44ecd1632759f8b2968d9d6ffa8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to simplify the training pipeline"
+  }
+}

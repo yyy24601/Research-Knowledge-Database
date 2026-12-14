@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2302.06527",
+  "doi": null,
+  "title": "An Empirical Evaluation of Using Large Language Models for Automated Unit Test Generation",
+  "year": 2024,
+  "venue": "IEEE Transactions on Software Engineering",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "34739b9f4f543f4149a0ff51",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2302.06527v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2302.06527v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2302.06527",
+  "source_sha256": "64105c68ab55aa9cbaeeeed93baef76cc667df98eb245c6c2925765e7e967f45",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We evaluate the effectiveness of large language models for automated unit test generation without additional training or manual effort.",
+    "research_problem": "A large-scale empirical evaluation on the effectiveness of Large Language Models for automated unit test generation without additional training or manual effort",
+    "research_question": "We evaluate the effectiveness of Large Language Models for automated unit test generation without additional training or manual effort",
+    "motivation": "A large-scale empirical evaluation on the effectiveness of Large Language Models for automated unit test generation without additional training or manual effort",
+    "novelty": "A large-scale empirical evaluation of the effectiveness of large language models for automated unit test generation without additional training or manual effort.",
+    "conclusion": "We evaluate the effectiveness of Large Language Models for automated unit test generation without additional training or manual effort.",
+    "research_gap": "A large-scale empirical evaluation on the effectiveness of Large Language Models for automated unit test generation without additional training or manual effort",
+    "key_insight": "A large-scale empirical evaluation on the effectiveness of Large Language Models for automated unit test generation without additional training or manual effort",
+    "contributions": "A large-scale empirical evaluation of the effectiveness of large language models for automated unit test generation",
+    "methodology": "A large-scale empirical evaluation on the effectiveness of Large Language Models for automated unit test generation without additional training or manual effort",
+    "key_findings": "A large-scale empirical evaluation on the effectiveness of Large Language Models for automated unit test generation without additional training or manual effort"
+  }
+}

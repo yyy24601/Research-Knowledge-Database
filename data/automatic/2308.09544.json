@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2308.09544",
+  "doi": null,
+  "title": "Adapt Your Teacher: Improving Knowledge Distillation for Exemplar-free Continual Learning",
+  "year": 2024,
+  "venue": "WACV",
+  "ccf": null,
+  "icore": "A",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "regularization",
+    "replay"
+  ],
+  "paper_id": "4978635abe5c304732933826",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2308.09544v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2308.09544v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2308.09544",
+  "source_sha256": "870393f4ad6f33bcd4fb9bcca4ecf6886d4a6c65ff85d5b6a67948e05e22ed35",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a method that simultaneously updates the teacher and the main models during incremental training.",
+    "conclusion": "We introduce Teacher Adaptation (TA)"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2309.14531",
+  "doi": null,
+  "title": "Pixel-Grounded Prototypical Part Networks",
+  "year": 2024,
+  "venue": "WACV",
+  "ccf": null,
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "6d288eda6ab0deeb7483f819",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2309.14531v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2309.14531v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2309.14531",
+  "source_sha256": "cb86dc5b8869aeceb48c20aa1ba268616f5b3653f9fddbe369df54e35d76b973",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new architecture for prototypical part neural networks that is receptive to object parts and improves interpretability.",
+    "conclusion": "We propose additional architectural improvements, including a simplified classification head, to evaluate generalization during training.",
+    "research_gap": "Localization to prototypical object parts",
+    "methodology": "Prototypical part neural networks",
+    "key_findings": "We propose additional architectural improvements to PROTOPNET and its derivatives, such as a simplified classification head, to evaluate generalization during training."
+  }
+}

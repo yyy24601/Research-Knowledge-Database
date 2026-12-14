@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2402.16767",
+  "doi": null,
+  "title": "CorpusBrain++: A Continual Generative Pre-Training Framework for Knowledge-Intensive Language Tasks",
+  "year": 2025,
+  "venue": "TOIS",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "92784ca8215e1e438ff8eaea",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2402.16767v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.16767v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.16767",
+  "source_sha256": "c7a04d58666e7dcd8e85e745c3c97de71beab6a6bc5e4edcbfe9d0cf703adbf3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose CorpusBrain++, a continual generative pre-training framework for knowledge-intensive language tasks.",
+    "motivation": "to address the gap in knowledge-intensive language tasks",
+    "conclusion": "We propose CorpusBrain++, a continual generative pre-training framework.",
+    "research_gap": "prone to catastrophic forgetting",
+    "contributions": "a continual generative pre-training framework"
+  }
+}

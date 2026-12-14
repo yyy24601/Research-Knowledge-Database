@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2505.17496",
+  "doi": "10.21437/interspeech.2025-409",
+  "title": "Analyzing Mitigation Strategies for Catastrophic Forgetting in End-to-End Training of Spoken Language Models",
+  "year": 2025,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "b6ec1cf4795c6e437611e5b2",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2505.17496v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.17496v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.17496",
+  "source_sha256": "85e545ed6aff7bf5f6655363d90a69aaeeab4972ca2885e82c5da63fece224a7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel mitigation strategy for catastrophic forgetting of spoken language models.",
+    "motivation": "To balance knowledge retention with new learning",
+    "novelty": "A study of catastrophic forgetting in large language models.",
+    "conclusion": "A study of catastrophic forgetting in large language models.",
+    "key_insight": "A study of catastrophic forgetting",
+    "methodology": "A mitigation strategy for catastrophic forgetting"
+  }
+}

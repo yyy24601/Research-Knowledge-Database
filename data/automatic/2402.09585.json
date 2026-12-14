@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2402.09585",
+  "doi": null,
+  "title": "Domain Adaptation for Contrastive Audio-Language Models",
+  "year": 2024,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "ba13ca82cab2a13fa9c7dc5d",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2402.09585v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.09585v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.09585",
+  "source_sha256": "2e2f7b898e9795270ad77ce68c14ae5b9f4f7e09f854733f2b28f06ab6a687be",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a test-time domain adaptation method for audio-language models that does not require access to annotations.",
+    "research_problem": "A domain adaptation method for audio-language models",
+    "key_insight": "A domain adaptation method for audio-language models",
+    "contributions": "A domain adaptation method for audio-language models",
+    "methodology": "A domain adaptation method for ALMs"
+  }
+}

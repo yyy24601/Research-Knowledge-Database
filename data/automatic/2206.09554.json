@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2206.09554",
+  "doi": "10.1109/tmm.2022.3157481",
+  "title": "Saliency Guided Inter- and Intra-Class Relation Constraints for Weakly Supervised Semantic Segmentation",
+  "year": 2023,
+  "venue": "IEEE Transactions on Multimedia",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "1c645bccc000bd5f510ee759",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2206.09554v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2206.09554v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2206.09554",
+  "source_sha256": "253b9dd14970bc0b22f8e8fe7c8806637af990030f5ac69f688a81a4dc0e331d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to reduce annotation costs for the segmentation task",
+    "key_insight": "A saliency guided inter- and intra-class relationship constrained framework",
+    "methodology": "saliency guided inter- and intra-class relationship constrained framework"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2304.07459",
+  "doi": "10.1109/tip.2023.3267621",
+  "title": "Instance-level Few-shot Learning with Class Hierarchy Mining",
+  "year": 2023,
+  "venue": "IEEE Transactions on Image Processing",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "5645594f77744df33562bbb8",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2304.07459v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2304.07459v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2304.07459",
+  "source_sha256": "93bc8531dcd701f626027be8c81d80565523bdbd0733c1e9095de41c4484c49a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to tackle the problem of scarce training data in novel classes"
+  }
+}

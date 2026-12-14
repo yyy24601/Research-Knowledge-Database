@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2207.08547",
+  "doi": null,
+  "title": "Few-shot Fine-grained Image Classification via Multi-Frequency Neighborhood and Double-cross Modulation",
+  "year": 2024,
+  "venue": "IEEE Transactions on Multimedia",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "05ca67ad3dad5dc4ffd84ffb",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2207.08547v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2207.08547v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2207.08547",
+  "source_sha256": "95b0692ba2421d9e9601b7e39a7773674b6fc1a6c40a5f949a767eef79c261a1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A novel few-shot fine-grained image classification network",
+    "motivation": "to solve the problem of distinguishing subtle differences among fine-grained categories"
+  }
+}

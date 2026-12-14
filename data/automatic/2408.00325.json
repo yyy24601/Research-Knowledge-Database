@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2408.00325",
+  "doi": null,
+  "title": "Iterative Prototype Refinement for Ambiguous Speech Emotion Recognition",
+  "year": 2024,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "ac57783a6fb108dad5adfdb7",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2408.00325v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2408.00325v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2408.00325",
+  "source_sha256": "4c6f81ee1980ec976b47281794fad9e3355a7490d13c0548bba068a0216a09fd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose an iterative prototype refinement framework for ambiguous speech emotion recognition.",
+    "research_problem": "A prototype refinement framework for ambiguous speech emotion recognition",
+    "research_question": "A prototype refinement framework for ambiguous speech emotion recognition",
+    "motivation": "A novel iterative prototype refinement framework for ambiguous speech emotion recognition",
+    "novelty": "A novel iterative prototype refinement framework for ambiguous speech emotion recognition",
+    "conclusion": "We propose an iterative prototype refinement framework (IPR) for ambiguous speech emotion recognition.",
+    "key_insight": "A prototype refinement framework for ambiguous speech emotion recognition",
+    "contributions": "A novel iterative prototype refinement framework for ambiguous speech emotion recognition",
+    "methodology": "A iterative prototype refinement framework for ambiguous speech emotion recognition",
+    "key_findings": "A novel iterative prototype refinement framework for ambiguous speech emotion recognition"
+  }
+}

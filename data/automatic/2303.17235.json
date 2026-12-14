@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2303.17235",
+  "doi": null,
+  "title": "Kaizen: Practical Self-supervised Continual Learning with Continual Fine-tuning",
+  "year": 2024,
+  "venue": "WACV",
+  "ccf": null,
+  "icore": "A",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "0ea0d5368a3b98b290464438",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2303.17235v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.17235v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.17235",
+  "source_sha256": "f721ffe10e205694c6105be572e65f2c1e83b39263294e30fbcf93dfc2a019b9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the performance of self-supervised continual learning"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2208.04441",
+  "doi": "10.1109/tip.2023.3323799",
+  "title": "Txt2Img-MHN: Remote Sensing Image Generation from Text Using Modern Hopfield Networks",
+  "year": 2023,
+  "venue": "IEEE Transactions on Image Processing",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "93c243067c3ecd7f0554b6ce",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2208.04441v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2208.04441v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2208.04441",
+  "source_sha256": "eecba7ef5d2d52ab0b6b5ba8783539e295c92bc4f78cf5858cf828fdec9ec433",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel text-to-image modern Hopfield network (Txt2Img-MHN) is proposed to generate realistic remote sensing images from text descriptions.",
+    "research_problem": "generating realistic remote sensing images from text descriptions",
+    "research_question": "generating realistic remote sensing images from text descriptions",
+    "motivation": "To address the challenge of generating realistic remote sensing images from text descriptions",
+    "key_findings": "A novel text-to-image modern Hopfield network"
+  }
+}

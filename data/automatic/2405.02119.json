@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2405.02119",
+  "doi": null,
+  "title": "EnvId: A Metric Learning Approach for Forensic Few-Shot Identification of Unseen Environments",
+  "year": 2025,
+  "venue": "IEEE Transactions on Information Forensics and Security",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "ad270fbbe7a73c10e4c705fa",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2405.02119v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.02119v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.02119",
+  "source_sha256": "8e58c79051f4bc3820a5179c24504f2557222c7664b824c23513fd8412f44388",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "a few-shot classification problem",
+    "key_findings": "a few-shot classification problem"
+  }
+}

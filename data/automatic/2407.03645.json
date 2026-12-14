@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2407.03645",
+  "doi": "10.21437/interspeech.2024-205",
+  "title": "Continual Learning Optimizations for Auto-regressive Decoder of Multilingual ASR systems",
+  "year": 2024,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "continual-learning",
+    "gradient-conflict"
+  ],
+  "paper_id": "2fbde13a13842c35ed23d66e",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2407.03645v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.03645v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.03645",
+  "source_sha256": "0cb7f4d389bce1556319f81c8508b77ffe9d6e333c5b050b71698fab233810a1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose four optimizations on the decoder to improve the accuracy of multilingual ASR models.",
+    "research_question": "We propose four optimizations on the decoder",
+    "motivation": "to improve multilingual ASR capabilities"
+  }
+}
