@@ -52,6 +52,13 @@ def catalog():
             if label=="CLRD":memberships.add("CLRD")
             memberships.update(row.get("libraries") or [])
             memberships.update(row.get("topics") or [])
+            for tag in row.get("tags") or []:
+                if isinstance(tag,str):memberships.add(tag)
+            t=row.get("title","").lower()
+            if re.search(r"\b(?:class[ -]incremental|class[ -]il|few[ -]shot[ -]incremental|fscil)\b",t):memberships.add("class-incremental-learning")
+            if re.search(r"\b(?:few[ -]shot|fscil)\b",t):memberships.add("few-shot-learning")
+            if re.search(r"\b(?:prototyp\w*|centroid\w*|nearest[ -]class[ -]mean)\b",t):memberships.add("prototype-learning")
+            if re.search(r"\b(?:continual learning|incremental learning|class[ -]incremental|fscil)\b",t):memberships.add("continual-learning")
             links.append(dict(catalog=label,row=i,record_id=row.get("record_id"),title=row.get("title"),arxiv_id=aid,doi=doi))
         ident=hashlib.sha256(json.dumps(key,ensure_ascii=False).encode()).hexdigest()[:24]
         yield dict(id=ident,title=r["title"],year=r.get("verified_year") or r.get("year"),venue=r.get("venue_normalized"),ccf=r.get("ccf_rank"),icore=r.get("icore_rank"),arxiv_id=norm_id(r.get("arxiv_id"),"arxiv_id"),doi=norm_id(r.get("doi"),"doi"),url=r.get("formal_paper_url") or (r.get("paper_urls") or [None])[0],identity_conflict=any(x[5] for x in items),memberships=sorted(memberships),links=links)
