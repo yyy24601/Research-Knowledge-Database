@@ -2,7 +2,7 @@
 
 Machine candidates are not reviewed. Missing fields are unknown.
 
-Distinct cards: 342; focus-topic candidates: 332; intersection candidates: 325; minimum screening fields: 69.
+Distinct cards: 343; focus-topic candidates: 333; intersection candidates: 326; minimum screening fields: 70.
 
 [Detailed progress and field coverage](data/progress.json)
 
@@ -320,6 +320,7 @@ Distinct cards: 342; focus-topic candidates: 332; intersection candidates: 325; 
 | Network Intrusion Detection Adaptability under Spurious Labels: A Noise-Aware Few-Shot Class-Incremental Learning Framework | abstract | machine_candidate_unreviewed | 1 | [Abstract](http://arxiv.org/abs/2611.21473v1) |
 | Teaching Students to Stand on Their Own: Distilling Vision Foundation Models for Fine-Grained Few-Shot Class-Incremental Learning | abstract | machine_candidate_unreviewed | 3 | [Abstract](http://arxiv.org/abs/2611.33749v1) |
 | FPGL: A Meta-Learned Implicit Neural Representation Framework for Medical Image Segmentation | abstract | machine_candidate_unreviewed | 4 | [Abstract](http://arxiv.org/abs/2612.14041v2) |
+| Adaptive Network Intrusion Detection Systems: A Survey of Deep Learning, Continual Learning, and Emerging Threats | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://doi.org/10.21203/rs.3.rs-11763568/v1) |
 | NAPP: Noise-Adaptive Prototype Perturbation for Few-Shot Learning | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://openalex.org/W7160276526) |
 | Semantics-Driven Generative Replay for Few-Shot Class Incremental Learning | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://openalex.org/W4304086130) |
 | Developing an Indonesian Fake News Detection System Using IndoBERT and ProtoNet for Few-Shot Learning | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://openalex.org/W7225062744) |

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": null,
+  "doi": "10.21203/rs.3.rs-11763568/v1",
+  "title": "Adaptive Network Intrusion Detection Systems: A Survey of Deep Learning, Continual Learning, and Emerging Threats",
+  "year": 2026,
+  "venue": "Research Square",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "continual-learning",
+    "few-shot-learning"
+  ],
+  "paper_id": "d30eff77a6d4ab5da1c54368",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://doi.org/10.21203/rs.3.rs-11763568/v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.21203/rs.3.rs-11763568/v1",
+  "source_provider": "crossref",
+  "source_identifier": "10.21203/rs.3.rs-11763568/v1",
+  "source_sha256": "84d03b4c3ad964ea86f22e4315f6a88ef8bdd4b3cb16e9754d9a5255b1a5e340",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A review of the research in network intrusion detection systems.",
+    "research_problem": "Network Intrusion Detection Systems",
+    "motivation": "to provide a systematic and critical review of NIDS research",
+    "research_gap": "A structured and critical review of NIDS research",
+    "methodology": "A review of NIDS research",
+    "key_findings": "A critical review of NIDS research"
+  }
+}
