@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "1609.07088",
+  "doi": null,
+  "title": "Learning Modular Neural Network Policies for Multi-Task and Multi-Robot Transfer",
+  "year": 2016,
+  "venue": "ICRA",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "RRL",
+    "modular",
+    "multi-task-learning",
+    "transfer"
+  ],
+  "paper_id": "75df57850b21d6ce2cfaaaee",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/1609.07088v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1609.07088v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1609.07088",
+  "source_sha256": "0bdb580618dd3a223c95a341a7555ecb53a91908264632048d868ea94df6413d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to train general purpose neural network policies"
+  }
+}

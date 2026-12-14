@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "1809.02058",
+  "doi": null,
+  "title": "Memory Replay GANs: learning to generate images from new categories without forgetting",
+  "year": 2018,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "replay"
+  ],
+  "paper_id": "d87afacdd82094ed8d7c83d2",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/1809.02058v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1809.02058v3",
+  "source_provider": "arxiv",
+  "source_identifier": "1809.02058",
+  "source_sha256": "753c73913d744a7b932f30bd06898dac03641cdd2382bd698eddf1b78d176ba0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To address the problem of forgetting in discriminative models",
+    "research_gap": "A conditional GAN framework that integrates a memory replay generator",
+    "key_insight": "A conditional GAN framework that integrates a memory replay generator."
+  }
+}

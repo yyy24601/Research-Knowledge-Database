@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2305.13899",
+  "doi": "10.21437/interspeech.2023-242",
+  "title": "Sequence-Level Knowledge Distillation for Class-Incremental End-to-End Spoken Language Understanding",
+  "year": 2023,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "regularization"
+  ],
+  "paper_id": "af9c9a0a4fb44faf8553e159",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2305.13899v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.13899v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.13899",
+  "source_sha256": "d32e67dac480aa428437a36f4ba67eb12814554fcc25dd445be1e8fd26ab2099",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose three knowledge distillation approaches to mitigate forgetting for a sequence-to-sequence transformer model.",
+    "research_problem": "A class-incremental scenario for the SLURP dataset",
+    "novelty": "A class-incremental scenario for the SLURP dataset",
+    "conclusion": "We propose three knowledge distillation approaches to mitigate forgetting for a sequence-to-sequence transformer model.",
+    "key_insight": "A class-incremental scenario for the SLURP dataset",
+    "key_findings": "A class-incremental scenario for the SLURP dataset"
+  }
+}

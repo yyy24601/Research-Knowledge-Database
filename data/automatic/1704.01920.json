@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "1704.01920",
+  "doi": "10.1109/iccv.2017.148",
+  "title": "Encoder Based Lifelong Learning",
+  "year": 2017,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "eda2c9f062d7f620d2d3fa66",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/1704.01920v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1704.01920v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1704.01920",
+  "source_sha256": "dac042b2e2b4b8f5c3c342b33093086057a27b3a3a7a6aee32db015347d78637",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A lifelong learning solution for image classification.",
+    "motivation": "to preserve the knowledge of the previous tasks while learning a new one",
+    "contributions": "A lifelong learning solution",
+    "key_findings": "A reduction of forgetting over the state-of-the-art"
+  }
+}

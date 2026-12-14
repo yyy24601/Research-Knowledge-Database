@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2608.15277",
+  "doi": null,
+  "title": "Memory-Bounded Continuation of Greedy Sampling for Continual Anomaly Detection",
+  "year": 2026,
+  "venue": "BMVC",
+  "ccf": "C",
+  "icore": "A",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "081760d53b3800766cc12dc3",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2608.15277v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.15277v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.15277",
+  "source_sha256": "9b2d96e715ae66eb4f3c2693693a5ac94e1204eae452a1a429fe067d4c86a453",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a greedy-continued coreset that approximates the oracle coreset within a bounded gap.",
+    "motivation": "to extend greedy sampling",
+    "novelty": "ContCore maintains fixed memory with theoretical guarantees",
+    "conclusion": "Greedy sampling preserves representativeness under strict memory limits",
+    "contributions": "Greedy sampling preserves representativeness under strict memory limits",
+    "key_findings": "Greedy sampling effectively preserves representativeness under strict memory limits"
+  }
+}

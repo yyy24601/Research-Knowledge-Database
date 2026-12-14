@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "1711.05769",
+  "doi": null,
+  "title": "PackNet: Adding Multiple Tasks to a Single Network by Iterative Pruning",
+  "year": 2018,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "RRL",
+    "compression",
+    "multi-task-learning"
+  ],
+  "paper_id": "90abb8d73aebd19562521732",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/1711.05769v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1711.05769v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1711.05769",
+  "source_sha256": "aaaffa2d9ba431d493afa97e205029e9ac53d65217691e690c063189f87f50ec",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve robustness against catastrophic forgetting",
+    "novelty": "We always optimize for the task at hand.",
+    "methodology": "Iterative pruning and network re-training",
+    "key_findings": "We observe much better robustness against catastrophic forgetting than prior work"
+  }
+}

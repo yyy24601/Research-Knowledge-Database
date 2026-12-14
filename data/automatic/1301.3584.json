@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "1301.3584",
+  "doi": null,
+  "title": "Revisiting Natural Gradient for Deep Networks",
+  "year": 2013,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "1605a81a6c724ee9ae40c9d1",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/1301.3584v7",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1301.3584v7",
+  "source_provider": "arxiv",
+  "source_identifier": "1301.3584",
+  "source_sha256": "dcdffe8440e4227e5c078f055a1ca5ff4d37f67abd7352024be42db9dd5cee59",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A deep learning algorithm",
+    "motivation": "to evaluate natural gradient",
+    "novelty": "A new algorithm for deep learning",
+    "key_insight": "A new algorithm for learning deep models",
+    "contributions": "A benchmark of the new algorithm",
+    "key_findings": "A benchmark of the new algorithm"
+  }
+}

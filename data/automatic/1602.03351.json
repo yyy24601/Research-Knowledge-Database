@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "1602.03351",
+  "doi": null,
+  "title": "Adaptive Skills, Adaptive Partitions (ASAP)",
+  "year": 2016,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "bb94b524da7780cc0cc5256e",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/1602.03351v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1602.03351v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1602.03351",
+  "source_sha256": "b9f0da065b6d0dd0b4785c3767358f113ee1fc0da66b68ed00981e289f0ca338",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Adaptive Skills, Adaptive Partitions",
+    "research_question": "Adaptive Skills, Adaptive Partitions (ASAP) framework",
+    "motivation": "to scale up to lifelong learning agents",
+    "novelty": "Adaptive Skills, Adaptive Partitions (ASAP) framework",
+    "conclusion": "Adaptive Skills, Adaptive Partitions (ASAP) framework",
+    "research_gap": "Adaptive Skills, Adaptive Partitions",
+    "key_insight": "Adaptive Skills, Adaptive Partitions",
+    "contributions": "Adaptive Skills, Adaptive Partitions",
+    "methodology": "Adaptive Skills, Adaptive Partitions",
+    "key_findings": "Adaptive Skills, Adaptive Partitions (ASAP) framework"
+  }
+}

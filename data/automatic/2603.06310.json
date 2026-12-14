@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2603.06310",
+  "doi": null,
+  "title": "Continual Adaptation for Pacific Indigenous Speech Recognition",
+  "year": 2026,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "23f286ea03a93296e9db0eeb",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2603.06310v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.06310v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.06310",
+  "source_sha256": "2a2970aef03866122cc227ad15f98b994e771299a2851bfd5bc5ef60d894334d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We present an empirical study adapting models to real-world Pacific Indigenous languages.",
+    "research_problem": "adapting models to real-world Pacific Indigenous languages",
+    "motivation": "to address data scarcity",
+    "novelty": "The authors propose a robust adaptation strategy for speech foundation models for Pacific Indigenous languages.",
+    "conclusion": "The need for robust adaptation strategies tailored to underrepresented languages",
+    "key_insight": "adapting models to real-world Pacific Indigenous languages",
+    "contributions": "Empirical study adapting models to real-world Pacific Indigenous languages",
+    "methodology": "adapting models to real-world Pacific Indigenous languages",
+    "key_findings": "adaptation strategies and representational drift"
+  }
+}

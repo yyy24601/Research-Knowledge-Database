@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "1808.08750",
+  "doi": null,
+  "title": "Generalisation in humans and deep neural networks",
+  "year": 2018,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "63663392870662880e92ef53",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/1808.08750v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1808.08750v3",
+  "source_provider": "arxiv",
+  "source_identifier": "1808.08750",
+  "source_sha256": "3ff1e3802eaac23ed2bec1f4f26189adebfd4c24e55bfbffb6c481288952b2c9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new dataset of 83K carefully measured human psychophysical trials provides a useful reference for lifelong machine learning.",
+    "research_problem": "A lifelong neural network approach to object recognition",
+    "research_question": "The human visual system",
+    "motivation": "to provide a useful reference for lifelong machine learning",
+    "novelty": "The human visual system is more robust to nearly all of the tested image manipulations",
+    "conclusion": "A useful reference for lifelong machine learning",
+    "key_insight": "A lifelong machine learning approach",
+    "contributions": "Robustness against image degradations set by the human visual system",
+    "methodology": "A lifelong machine learning approach",
+    "key_findings": "A new dataset consisting of 83K carefully measured human psychophysical trials"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "1903.08385",
+  "doi": null,
+  "title": "Convolution with even-sized kernels and symmetric padding",
+  "year": 2019,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "f7543b7c162de4aefb567bce",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/1903.08385v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1903.08385v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1903.08385",
+  "source_sha256": "a2c346c6ed7dab2c0cfec8c2a0a7ffebd20f027a1184aa1baa7760613a89e715",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose symmetric padding on four sides of the feature maps to eliminate the transfer problem in even-sized kernel convolutions.",
+    "research_problem": "symmetric padding on four sides of the feature maps",
+    "motivation": "to eliminate the transfer problem",
+    "novelty": "symmetric padding on four sides of the feature maps",
+    "research_gap": "3x3 kernels dominate the spatial representation in these models",
+    "key_findings": "symmetric padding on four sides of the feature maps"
+  }
+}

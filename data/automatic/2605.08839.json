@@ -1,0 +1,41 @@
+{
+  "arxiv_id": "2605.08839",
+  "doi": null,
+  "title": "Cross-Sample Relational Fusion: Unifying Domain Generalization and Class-Incremental Learning",
+  "year": 2026,
+  "venue": "IEEE Transactions on Multimedia",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "domain-generalization"
+  ],
+  "paper_id": "9c7c82d4d199b5f0a59fc793",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2605.08839v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.08839v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.08839",
+  "source_sha256": "1d85ef78303cf6f0d4183df0675138b05eca416980140b5213b02268a4fec5e1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a unified framework to address domain shift and catastrophic forgetting simultaneously.",
+    "research_question": "We propose CrOss-sample Relational Fusion (CORF)",
+    "motivation": "to overcome catastrophic forgetting",
+    "novelty": "A unified framework to address domain shift and catastrophic forgetting simultaneously",
+    "conclusion": "We propose CrOss-sample Relational Fusion (CORF) to address domain shift and catastrophic forgetting simultaneously.",
+    "research_gap": "A unified framework to address domain shift and catastrophic forgetting simultaneously",
+    "key_insight": "CrOss-sample Relational Fusion",
+    "methodology": "A unified framework to address domain shift and catastrophic forgetting simultaneously",
+    "key_findings": "We propose CrOss-sample Relational Fusion (CORF)"
+  }
+}

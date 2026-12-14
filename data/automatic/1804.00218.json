@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "1804.00218",
+  "doi": null,
+  "title": "HOUDINI: Lifelong Learning as Program Synthesis",
+  "year": 2018,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "6193c0ff39845b9b89f345c6",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/1804.00218v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1804.00218v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1804.00218",
+  "source_sha256": "d5e55d0a6a004a7b1253e3c58a92e77bb7b19c96d8ce49c6c9e4cced636ed052",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "HOUDINI is a neurosymbolic framework for lifelong learning of algorithmic tasks that mix perception and procedural reasoning.",
+    "key_findings": "HOUDINI is a neurosymbolic framework for lifelong learning of algorithmic tasks that mix perception and procedural reasoning."
+  }
+}

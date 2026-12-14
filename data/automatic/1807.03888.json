@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "1807.03888",
+  "doi": null,
+  "title": "A Simple Unified Framework for Detecting Out-of-Distribution Samples and Adversarial Attacks",
+  "year": 2018,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "09564dfd07c871853ee5c459",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/1807.03888v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1807.03888v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1807.03888",
+  "source_sha256": "7893488a0a3a0253e29c9dd206b952cbb9b1d4d88ab61b8f703ba1a9d682fbcc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A simple yet effective method for detecting any abnormal samples",
+    "methodology": "A simple yet effective method for detecting any abnormal samples"
+  }
+}

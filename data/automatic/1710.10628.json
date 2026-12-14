@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "1710.10628",
+  "doi": null,
+  "title": "Variational Continual Learning",
+  "year": 2018,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "646caf7c0bd8eb7ff9a64b4f",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/1710.10628v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1710.10628v3",
+  "source_provider": "arxiv",
+  "source_identifier": "1710.10628",
+  "source_sha256": "18102da230c980269453d2ed388984e30bb0575cdaa2328c9861d7f27f871fed",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A framework for continual learning that combines online variational inference and Monte Carlo VI for neural networks.",
+    "research_question": "A simple but general framework for continual learning",
+    "motivation": "A simple but general framework for continual learning",
+    "novelty": "VCL outperforms state-of-the-art continual learning methods",
+    "key_findings": "VCL outperforms state-of-the-art continual learning methods"
+  }
+}

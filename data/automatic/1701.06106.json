@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "1701.06106",
+  "doi": null,
+  "title": "Neurogenesis-Inspired Dictionary Learning: Online Model Adaption in a Changing World",
+  "year": 2017,
+  "venue": "IJCAI",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "9d63857c46379bfbf3e1e560",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/1701.06106v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1701.06106v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1701.06106",
+  "source_sha256": "32d184f4731c5d35369e0860a4ab21c42f5181058e97f92e42d37dbbec2d0255",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel online dictionary-learning framework",
+    "motivation": "A novel online dictionary-learning framework",
+    "key_insight": "A novel online dictionary-learning framework",
+    "contributions": "A novel online dictionary-learning framework",
+    "methodology": "A novel online dictionary-learning framework"
+  }
+}

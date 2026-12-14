@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2604.07386",
+  "doi": null,
+  "title": "Label Leakage Attacks in Machine Unlearning: A Parameter and Inversion-Based Approach",
+  "year": 2026,
+  "venue": "IEEE Transactions on Dependable and Secure Computing",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "1aada2b1f047e23f5868cbd9",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2604.07386v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.07386v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.07386",
+  "source_sha256": "945daf6ba80ccd87bdf2bfa5cbc00bbcd4c312ff336c3819ecddea7f2db60b95",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose four attack methods based on adversarial knowledge backgrounds to infer the forgotten classes of unlearned data.",
+    "research_problem": "A novel attack method for category unlearning",
+    "research_question": "A novel attack method for category unlearning",
+    "motivation": "A novel attack method for category unlearning",
+    "novelty": "A novel attack method for category unlearning",
+    "conclusion": "A novel attack method for category unlearning",
+    "research_gap": "A novel attack method for category unlearning",
+    "key_insight": "A novel attack method for category unlearning",
+    "contributions": "A novel attack method for category unlearning",
+    "methodology": "A novel attack method for category unlearning",
+    "key_findings": "A novel attack method for category unlearning"
+  }
+}

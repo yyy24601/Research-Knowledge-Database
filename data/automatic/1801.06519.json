@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "1801.06519",
+  "doi": "10.1007/978-3-030-01225-0_5",
+  "title": "Piggyback: Adapting a Single Network to Multiple Tasks by Learning to Mask Weights",
+  "year": 2018,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "3d81d58d8c67e1e89b730ca3",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/1801.06519v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1801.06519v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1801.06519",
+  "source_sha256": "17913bda57d0130ae9aa5929aab093b517c55fd72bdb3fcbcbdb92603be8a78f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_gap": "fixed deep neural network"
+  }
+}

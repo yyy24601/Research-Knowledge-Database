@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "1910.06562",
+  "doi": null,
+  "title": "Compacting, Picking and Growing for Unforgetting Continual Learning",
+  "year": 2019,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "f46c03635bca4919de5c5abd",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/1910.06562v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1910.06562v3",
+  "source_provider": "arxiv",
+  "source_identifier": "1910.06562",
+  "source_sha256": "4b6253e69acef6fd7dc9ff6b12fc6bbf62298fd10c78fa9e52b4f39f0a743d1f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A simple but effective approach to continual deep learning",
+    "research_question": "We propose a simple but effective approach to continual deep learning.",
+    "motivation": "A simple but effective approach to continual deep learning",
+    "novelty": "We propose a simple but effective approach to continual deep learning.",
+    "conclusion": "We propose a simple but effective approach to continual deep learning.",
+    "research_gap": "A simple but effective approach to continual deep learning",
+    "key_insight": "A simple but effective approach to continual deep learning",
+    "contributions": "A simple but effective approach to continual deep learning",
+    "methodology": "A simple but effective approach to continual deep learning",
+    "key_findings": "We propose a simple but effective approach to continual deep learning."
+  }
+}

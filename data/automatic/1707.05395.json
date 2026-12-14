@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "1707.05395",
+  "doi": null,
+  "title": "Incremental Boosting Convolutional Neural Network for Facial Action Unit Recognition",
+  "year": 2016,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "b821a4ec5e3e75c310da370d",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/1707.05395v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1707.05395v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1707.05395",
+  "source_sha256": "96f19a6750ee29fd16cbe4b3047605e2dcafa3414365355b44f28c71db6dbe37",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Recognizing facial action units from spontaneous facial expressions is still a challenging problem",
+    "research_question": "A novel Incremental Boosting CNN",
+    "motivation": "A novel Incremental Boosting CNN",
+    "novelty": "A novel Incremental Boosting CNN",
+    "research_gap": "A novel Incremental Boosting CNN"
+  }
+}

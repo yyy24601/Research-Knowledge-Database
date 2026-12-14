@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "1611.06194",
+  "doi": null,
+  "title": "Expert Gate: Lifelong Learning with a Network of Experts",
+  "year": 2017,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "modular"
+  ],
+  "paper_id": "c1a88ef4dc9c43b6108ceabc",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/1611.06194v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1611.06194v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1611.06194",
+  "source_sha256": "38374bd69222b08f8f204333d5c293cf4339112eda6f76b2a7e0c2e8297b65eb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A lifelong learning model based on a Network of Experts.",
+    "research_problem": "A lifelong learning model based on a Network of Experts",
+    "research_question": "A lifelong learning model based on a Network of Experts",
+    "motivation": "A lifelong learning model",
+    "novelty": "A lifelong learning model based on a Network of Experts",
+    "key_insight": "A lifelong learning model based on a Network of Experts",
+    "contributions": "A lifelong learning model based on a Network of Experts",
+    "methodology": "A lifelong learning model based on a Network of Experts",
+    "key_findings": "A lifelong learning model based on a Network of Experts"
+  }
+}

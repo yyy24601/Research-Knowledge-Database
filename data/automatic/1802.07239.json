@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "1802.07239",
+  "doi": null,
+  "title": "Continual Reinforcement Learning with Complex Synapses",
+  "year": 2018,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "f1f09f8eae658240057cb8bd",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/1802.07239v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1802.07239v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1802.07239",
+  "source_sha256": "1dc1515328052053f8d1384f3eaae33ba3991c322cf00cecc7fcabe1e9f7aa2c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a synaptic model that incorporates biological complexity to overcome catastrophic forgetting in neural networks.",
+    "research_question": "a phenomenon known as catastrophic forgetting",
+    "motivation": "To overcome catastrophic forgetting",
+    "novelty": "Using a synaptic model that incorporates biological complexity",
+    "key_insight": "a synaptic model that incorporates this biological complexity",
+    "key_findings": "a synaptic model that incorporates this biological complexity"
+  }
+}

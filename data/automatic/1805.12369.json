@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "1805.12369",
+  "doi": null,
+  "title": "Reinforced Continual Learning",
+  "year": 2018,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "6cd0a5df29c707d0dae68637",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/1805.12369v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1805.12369v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1805.12369",
+  "source_sha256": "9001ecf444d98d715935eee7345137f2cabb85e550c3ca93dbafb8863cf21a9d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel approach for continual learning is proposed.",
+    "motivation": "to solve new tasks faster, without forgetting previously acquired knowledge"
+  }
+}

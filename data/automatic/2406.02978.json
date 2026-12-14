@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2406.02978",
+  "doi": null,
+  "title": "Self-Supervised Skeleton-Based Action Representation Learning: A Benchmark and Beyond",
+  "year": 2026,
+  "venue": "International Journal of Computer Vision",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "0db65f2e154bf7248dd62cdb",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2406.02978v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.02978v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.02978",
+  "source_sha256": "900c7ada34b993a7a02b8d9708fcdb27110f9b3e4145a49942a60ec84ea382a1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We conduct a comprehensive review of self-supervised skeleton-based action representation learning.",
+    "research_problem": "A systematic and thorough review of self-supervised skeleton-based action representation learning",
+    "research_question": "A systematic and thorough review of existing works on self-supervised skeleton-based action representation learning",
+    "motivation": "to provide a systematic and thorough review of existing work",
+    "novelty": "A novel and effective self-supervised skeleton-based action representation learning method for skeleton",
+    "research_gap": "A systematic and thorough review of existing works",
+    "key_insight": "A novel and effective SSL method for skeleton is further proposed.",
+    "contributions": "A comprehensive review of self-supervised skeleton-based action representation learning",
+    "methodology": "A novel and effective SSL method for skeleton-based action representation learning",
+    "key_findings": "A novel and effective skeleton-based action representation learning method for skeleton"
+  }
+}

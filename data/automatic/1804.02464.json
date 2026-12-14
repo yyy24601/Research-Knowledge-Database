@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "1804.02464",
+  "doi": null,
+  "title": "Differentiable plasticity: training plastic neural networks with backpropagation",
+  "year": 2018,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "8b32f06d1a4797b522d73b97",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/1804.02464v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1804.02464v3",
+  "source_provider": "arxiv",
+  "source_identifier": "1804.02464",
+  "source_sha256": "350463d221e8f194cf7cd6049a964ac952165fc9c56966a6f20446a7d56262be",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a gradient descent approach to the learning-to-learn problem.",
+    "research_question": "The main mechanism of learning in biological brains: synaptic plasticity"
+  }
+}

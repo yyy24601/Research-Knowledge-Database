@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2505.16138",
+  "doi": null,
+  "title": "Multimodal Online Federated Learning with Modality Missing in Internet of Things",
+  "year": 2026,
+  "venue": "IEEE Transactions on Mobile Computing",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "federated-learning",
+    "online-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "1cd9f96f4724d4dad08a55ed",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2505.16138v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.16138v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.16138",
+  "source_sha256": "822dbdc4cf21b62e59533e8ba346a20ae58e6e563826d90e3e9566a8e5a1e360",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel multimodal learning framework for the Internet of Things (IoT) ecosystem.",
+    "research_problem": "Multimodal Online Federated Learning",
+    "research_question": "We propose the Prototypical Modality Mitigation algorithm, which leverages prototype learning to effectively compensate for missing modalities.",
+    "motivation": "to address the inherent instability of edge devices",
+    "novelty": "The Prototypical Modality Mitigation algorithm leverages prototype learning to effectively compensate for missing modalities",
+    "conclusion": "We propose Prototypical Modality Mitigation (PMM) algorithm to mitigate the impact of modality missing",
+    "key_insight": "Multimodal Online Federated Learning",
+    "key_findings": "The Prototypical Modality Mitigation algorithm"
+  }
+}

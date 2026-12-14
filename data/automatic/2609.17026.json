@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2609.17026",
+  "doi": null,
+  "title": "CLARE: Scalable Class-Incremental Continual Learning via a Sparsity-Based Framework",
+  "year": 2026,
+  "venue": "BMVC",
+  "ccf": "C",
+  "icore": "A",
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "compression",
+    "continual-learning"
+  ],
+  "paper_id": "2c05a923e0cebc75dafc6c85",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2609.17026v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.17026v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.17026",
+  "source_sha256": "13396d4e504a7b636ea40773f65c0e0a4b1402128a33a2acb78e82e9ce891b16",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel sparse-driven continual learning framework.",
+    "research_question": "A novel sparse-driven continual learning framework",
+    "conclusion": "CLARE achieves performance comparable to full fine-tuning",
+    "research_gap": "A novel sparse-driven continual learning framework"
+  }
+}

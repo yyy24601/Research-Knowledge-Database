@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "1705.08690",
+  "doi": null,
+  "title": "Continual Learning with Deep Generative Replay",
+  "year": 2017,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "65ebfb73f4c9a14deb1a9034",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/1705.08690v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1705.08690v3",
+  "source_provider": "arxiv",
+  "source_identifier": "1705.08690",
+  "source_sha256": "de73007bc8442856c49ea6feadb94845335de14b3aec1877483fb8986d2b2b24",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel framework for generative learning with a cooperative dual model architecture."
+  }
+}
