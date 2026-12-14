@@ -1,0 +1,66 @@
+name: RKD recovery watchdog
+on:
+  schedule:
+    - cron: '29,59 * * * *'
+  workflow_dispatch:
+permissions:
+  actions: write
+  contents: read
+concurrency:
+  group: rkd-watchdog
+  cancel-in-progress: false
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Check real extraction state and restart if idle
+        shell: bash
+        run: |
+          python - <<'PY'
+          import os,json,datetime as dt
+          from urllib.request import Request,urlopen
+          from urllib.error import HTTPError
+          root=os.environ["GITHUB_API_URL"]+"/repos/"+os.environ["GITHUB_REPOSITORY"]
+          headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github+json","User-Agent":"RKD recovery watchdog"}
+          def api(path,payload=None):
+              req=Request(root+path,headers=headers,data=None if payload is None else json.dumps(payload).encode())
+              with urlopen(req,timeout=25) as r:
+                  raw=r.read()
+                  return json.loads(raw) if raw else {}
+          info=api("")
+          if info.get("visibility")!="public":
+              print("Private or unconfirmed repository: retain normal budget-protected schedule.")
+              raise SystemExit(0)
+          workflow="/actions/workflows/extract.yml"
+          metadata=api(workflow)
+          if metadata.get("state")!="active":
+              print("::warning::Extraction workflow disabled; respect administrative settings.")
+              raise SystemExit(0)
+          runs=api(workflow+"/runs?branch=main&per_page=30").get("workflow_runs",[])
+          if any(r.get("status") in {"queued","in_progress","pending","waiting","requested"} for r in runs):
+              print("Extraction active or queued; no duplicate dispatch.")
+              raise SystemExit(0)
+          now=dt.datetime.now(dt.timezone.utc)
+          if runs:
+              last=dt.datetime.fromisoformat(runs[0]["updated_at"].replace("Z","+00:00"))
+              age=(now-last).total_seconds()
+              # Allow normal setup failures and provider cooldown to settle.
+              if age<1200:
+                  print("Recent run; allow recovery interval.")
+                  raise SystemExit(0)
+              # A fully exhausted queue should still refresh, but not spin every half hour.
+              try:
+                  import base64
+                  rec=api("/contents/data/pilot-status.json?ref=main")
+                  status=json.loads(base64.b64decode(rec["content"]))
+                  if not status.get("requested") and age<14400:
+                      print("Queue exhausted; wait for regular refresh.")
+                      raise SystemExit(0)
+              except (HTTPError,KeyError,ValueError):
+                  pass
+          api(workflow+"/dispatches",{"ref":"main"})
+          print("Dispatched recovery extraction on main.")
+          PY
