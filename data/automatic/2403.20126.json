@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2403.20126",
+  "doi": null,
+  "title": "ECLIPSE: Efficient Continual Learning in Panoptic Segmentation with Visual Prompt Tuning",
+  "year": 2024,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "parameter-efficient"
+  ],
+  "paper_id": "e99715f07aa4471d1d42ecd0",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2403.20126v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.20126v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.20126",
+  "source_sha256": "5df65ded3fb40e2ab88441ce2907737370bcf064a289380d6398ead7bcb0861b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve continuous learning"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2404.08958",
+  "doi": null,
+  "title": "AMU-Tuning: Effective Logit Bias for CLIP-based Few-shot Learning",
+  "year": 2024,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "ba7f3b3d4c7d92a2153d44ea",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2404.08958v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.08958v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.08958",
+  "source_sha256": "5a85f94829e1748e7c30727365c2437e101f4c419ba08c3262a2e7c63be22422",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel AMU-Tuning method to learn logit bias for CLIP-based few-shot classification."
+  }
+}

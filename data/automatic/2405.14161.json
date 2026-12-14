@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2405.14161",
+  "doi": null,
+  "title": "Self-Taught Recognizer: Toward Unsupervised Adaptation for Speech Foundation Models",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "d43f905dc948a8983c741a5c",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2405.14161v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.14161v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.14161",
+  "source_sha256": "607cad8b55cb2093d22b5db1454b1676f095999996d05b63c26832090e9c671a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to enhance the robustness of automatic speech recognition systems"
+  }
+}

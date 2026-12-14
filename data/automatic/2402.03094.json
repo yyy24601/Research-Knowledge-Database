@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2402.03094",
+  "doi": null,
+  "title": "Cross-Domain Few-Shot Object Detection via Enhanced Open-Set Object Detector",
+  "year": 2024,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "e63c2f423e590f0b8821b847",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2402.03094v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.03094v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.03094",
+  "source_sha256": "c7ebe311777967de92eec9ef488b966bf40c5eb5a4b3f7eef0b124b5f6aaaee2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new benchmark for cross-domain few-shot object detection.",
+    "research_problem": "Cross-domain few-shot object detection (CD-FSOD)",
+    "novelty": "The Cross-Domain Vision Transformer for CD-FSOD (CD-ViTO) significantly improves upon the base DE-ViT",
+    "conclusion": "We propose several novel modules to address these issues.",
+    "key_insight": "A new benchmark named CD-FSOD",
+    "contributions": "A new benchmark named CD-FSOD",
+    "methodology": "A new benchmark named CD-FSOD"
+  }
+}

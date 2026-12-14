@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2403.09207",
+  "doi": "10.18653/v1/2024.acl-long.127",
+  "title": "TaxoLLaMA: WordNet-based Model for Solving Multiple Lexical Semantic Tasks",
+  "year": 2024,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "d4ff2506f4c464e49039ef77",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2403.09207v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.09207v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.09207",
+  "source_sha256": "09915c42686d5bdfb7d217049af652fea655e99bbb66064b1c34f6899bc68030",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "LLaMA-2-7b model",
+    "research_question": "LLaMA-2-7b model",
+    "key_findings": "LLaMA-2-7b model"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2409.03662",
+  "doi": null,
+  "title": "The representation landscape of few-shot learning and fine-tuning in large language models",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "f001d4de22152fdaa60c7a2d",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2409.03662v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.03662v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.03662",
+  "source_sha256": "fd0bec3c4ac8564ba373791a3633c19ae3cff3b0f6bbd75438c8ad6f8345a28c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We analyze the probabilities of hidden representations inside large language models to identify the different computational strategies used to improve the performance of modern large language models.",
+    "research_problem": "We analyze the probability landscape of their hidden representations in the two cases.",
+    "research_question": "We analyze the probability landscape of their hidden representations in the two cases.",
+    "motivation": "To improve the performance of modern large language models",
+    "novelty": "We analyze the probability landscape of their hidden representations in the two cases.",
+    "conclusion": "We analyze the probability landscape of their hidden representations in the two cases.",
+    "research_gap": "We analyze the probability landscape of their hidden representations in the two cases.",
+    "key_insight": "We analyze the probability landscape of their hidden representations in the two cases.",
+    "contributions": "We analyze the probabilities of their hidden representations in the two cases.",
+    "key_findings": "We analyze the probability landscape of their hidden representations in the two cases."
+  }
+}

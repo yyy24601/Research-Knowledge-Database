@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2402.10002",
+  "doi": null,
+  "title": "MM-Point: Multi-View Information-Enhanced Multi-Modal Self-Supervised 3D Point Cloud Understanding",
+  "year": 2024,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "d95f8509ec42c5f1fd0f80ed",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2402.10002v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.10002v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.10002",
+  "source_sha256": "1dca5f97c404663e6f0ac6d29a38bca82f7c72b2d3384d750d08d6695b427882",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "MM-Point is a self-supervised point cloud representation learning method",
+    "novelty": "MM-Point is a self-supervised point cloud representation learning method"
+  }
+}

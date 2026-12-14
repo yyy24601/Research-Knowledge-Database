@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2402.11142",
+  "doi": null,
+  "title": "Grasping the Essentials: Tailoring Large Language Models for Zero-Shot Relation Extraction",
+  "year": 2024,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "b9e829ead916e089296a68a5",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2402.11142v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.11142v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.11142",
+  "source_sha256": "2f079a75e7ad75e29e6a8166bc282e8652b84496e82f16de1b45e6a8aa7c90db",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We introduce REPaL, a zero-shot RE setting where only relation definitions expresses natural language.",
+    "motivation": "To describe relation semantics while minimizing annotation demands"
+  }
+}

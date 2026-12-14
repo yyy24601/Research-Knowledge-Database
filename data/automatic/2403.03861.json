@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2403.03861",
+  "doi": null,
+  "title": "Designing Informative Metrics for Few-Shot Example Selection",
+  "year": 2024,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "c43837681605dfd3c1f259aa",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2403.03861v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.03861v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.03861",
+  "source_sha256": "2d9b6f0163c9a9560bdd415bbdd1da47ffd89690b342bab31e7da736d8003921",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A complexity-based prompt selection approach for sequence tagging tasks.",
+    "research_problem": "A complexity-based prompt selection approach for sequence tagging tasks",
+    "research_question": "A complexity-based prompt selection approach for sequence tagging tasks",
+    "motivation": "A complexity-based prompt selection approach for sequence tagging tasks",
+    "novelty": "A complexity-based prompt selection approach for sequence tagging tasks",
+    "research_gap": "A complexity-based prompt selection approach for sequence tagging tasks",
+    "key_insight": "A complexity-based prompt selection approach for sequence tagging tasks",
+    "contributions": "A complexity-based prompt selection approach for sequence tagging tasks",
+    "methodology": "A complexity-based prompt selection approach for sequence tagging tasks",
+    "key_findings": "A complexity-based prompt selection approach for sequence tagging tasks"
+  }
+}

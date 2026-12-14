@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2403.06102",
+  "doi": null,
+  "title": "Coherent Temporal Synthesis for Incremental Action Segmentation",
+  "year": 2024,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "b440d2f4624de715b05f77ce",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2403.06102v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.06102v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.06102",
+  "source_sha256": "af63cf7f28f847109802ae0d53bf910f1bde13d115f1681725a0911fefa1cb67",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A Temporally Coherent Action (TCA) model for incremental action segmentation.",
+    "research_problem": "A Temporally Coherent Action (TCA) model for incremental action segmentation",
+    "motivation": "Aim to improve incremental learning",
+    "novelty": "A Temporally Coherent Action (TCA) model",
+    "conclusion": "A Temporally Coherent Action (TCA) model for incremental action segmentation",
+    "research_gap": "A Temporally Coherent Action (TCA) model",
+    "key_insight": "A Temporally Coherent Action (TCA) model",
+    "contributions": "A Temporally Coherent Action Model for Incremental Action Segmentation",
+    "methodology": "A Temporally Coherent Action (TCA) model",
+    "key_findings": "A temporally coherent action segmentation model"
+  }
+}

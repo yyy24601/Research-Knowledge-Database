@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2311.13321",
+  "doi": null,
+  "title": "Revisiting Supervision for Continual Representation Learning",
+  "year": 2024,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "representation"
+  ],
+  "paper_id": "dfc24a455219b9b93737311e",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2311.13321v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2311.13321v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2311.13321",
+  "source_sha256": "60271e424cb59c18a0260652d3e29eb3ea31fea654aaf9ca3105b6229800590e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a multi-layer perceptron projector for continuous representation learning.",
+    "research_question": "The role of supervision in continual representation learning",
+    "motivation": "to improve transferability of supervised models",
+    "novelty": "a multi-layer perceptron projector",
+    "key_insight": "multi-layer perceptron projector",
+    "contributions": "a multi-layer perceptron projector",
+    "methodology": "multi-layer perceptron projector",
+    "key_findings": "a multi-layer perceptron projector"
+  }
+}

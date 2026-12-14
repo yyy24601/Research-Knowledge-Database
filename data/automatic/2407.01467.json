@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2407.01467",
+  "doi": null,
+  "title": "The Balanced-Pairwise-Affinities Feature Transform",
+  "year": 2024,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "d043673e857cdb60321fb7c5",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2407.01467v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.01467v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.01467",
+  "source_sha256": "aef31a845a7911e6504a19c738cf1161c6e452aac7a5b7a650e7db73f628d43b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new feature transform for a set of input items that can be used to improve downstream matching or grouping related tasks.",
+    "research_problem": "Balanced-Pairwise-Affinities (BPA) feature transform",
+    "research_question": "The BPA feature transform",
+    "motivation": "to improve the features of a set of input items",
+    "contributions": "The BPA feature transform"
+  }
+}

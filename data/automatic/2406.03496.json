@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2406.03496",
+  "doi": null,
+  "title": "Wings: Learning Multimodal LLMs without Text-only Forgetting",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "db42159364917bdf711b83ab",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2406.03496v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.03496v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.03496",
+  "source_sha256": "8a32d30d6845b718bdb87c06ec92b2632ce5f4af8b45dbea6871328a526f3d4e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We present Wings, a novel multimodal large language model that excels in both text-only dialogues and multimodal comprehension.",
+    "research_problem": "Wings, a novel multimodal large language model, excels in both text-only dialogues and multimodal comprehension.",
+    "motivation": "To improve multimodal comprehension",
+    "conclusion": "Wings outperforms equally-scaled MLLMs in both text-only and multimodal comprehension.",
+    "key_insight": "Wings, a novel multimodal large language model that excels in both text-only dialogues and multimodal comprehension",
+    "key_findings": "Wings is a novel multimodal large language model that excels in both text-only dialogues and multimodal comprehension."
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2404.04050",
+  "doi": null,
+  "title": "No Time to Train: Empowering Non-Parametric Networks for Few-shot 3D Scene Segmentation",
+  "year": 2024,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "de1bb3ee33133eea447338df",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2404.04050v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.04050v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.04050",
+  "source_sha256": "ed7ef44db7f533e4520c7003537e8966bee00c400e47b434dfc9021b7431311e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Seg-NN and its Parametric variant, Seg-PN",
+    "motivation": "To reduce the reliance on large-scale datasets",
+    "research_gap": "Non-parametric Network for Few-Shot 3D Segmentation",
+    "key_insight": "Non-parametric Network for Few-Shot 3D Segmentation",
+    "contributions": "Non-parametric Network for Few-Shot 3D Segmentation"
+  }
+}

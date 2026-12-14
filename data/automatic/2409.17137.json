@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2409.17137",
+  "doi": null,
+  "title": "PACE: Marrying generalization in PArameter-efficient fine-tuning with Consistency rEgularization",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "ecf22f709ac6cd355a9f3267",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2409.17137v5",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.17137v5",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.17137",
+  "source_sha256": "39eb1d9f34b3b6df1c7e2b57b85f429184b44e757fd26f6312b5427de2f2e0c4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "PACE is a novel method for parameter-efficient fine-tuning that enables the optimization of tasks performance.",
+    "research_problem": "parameter-efficient fine-tuning",
+    "motivation": "to improve model generalization"
+  }
+}

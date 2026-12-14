@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2407.04543",
+  "doi": null,
+  "title": "Strengthening Structural Inductive Biases by Pre-training to Perform Syntactic Transformations",
+  "year": 2024,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "e99b88e171e42e81138f67e8",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2407.04543v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.04543v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.04543",
+  "source_sha256": "d6a2a18bdd74021c2a1d62f5e3d03e4b8336d981bbb680f04e626d00bca803b5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A transformer with a structural inductive bias",
+    "motivation": "to improve structural inductive biases",
+    "key_insight": "A transformer with a structural inductive bias",
+    "contributions": "Improves structural generalization for semantic parsing"
+  }
+}

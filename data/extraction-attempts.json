@@ -8103,5 +8103,405 @@
     "time": 1797238509.1485314,
     "state": "candidate_saved",
     "quality_retries": 0
+  },
+  "2401.13034": {
+    "time": 1797238580.5389538,
+    "state": "candidate_saved",
+    "quality_retries": 0
+  },
+  "2409.07808": {
+    "time": 1797238587.6838093,
+    "state": "candidate_saved",
+    "quality_retries": 0
+  },
+  "2403.01680": {
+    "time": 1797238593.892394,
+    "state": "candidate_saved",
+    "quality_retries": 0
+  },
+  "2411.01432": {
+    "time": 1797238599.0494409,
+    "state": "candidate_saved",
+    "quality_retries": 0
+  },
+  "2410.23698": {
+    "time": 1797238606.477836,
+    "state": "candidate_saved",
+    "quality_retries": 0
+  },
+  "2407.12188": {
+    "time": 1797238613.0943089,
+    "state": "candidate_saved",
+    "quality_retries": 0
+  },
+  "2309.02870": {
+    "time": 1797238619.0957222,
+    "state": "candidate_saved",
+    "quality_retries": 0
+  },
+  "2309.01289": {
+    "time": 1797238626.2697597,
+    "state": "candidate_saved",
+    "quality_retries": 0
+  },
+  "2401.06799": {
+    "time": 1797238630.3243127,
+    "state": "candidate_saved",
+    "quality_retries": 0
+  },
+  "2403.06102": {
+    "time": 1797238633.955477,
+    "state": "candidate_saved",
+    "quality_retries": 0
+  },
+  "2407.06322": {
+    "time": 1797238637.7202907,
+    "state": "candidate_saved",
+    "quality_retries": 0
+  },
+  "2403.13179": {
+    "time": 1797238643.5579417,
+    "state": "candidate_saved",
+    "quality_retries": 0
+  },
+  "2404.08958": {
+    "time": 1797238649.8780138,
+    "state": "candidate_saved",
+    "quality_retries": 0
+  },
+  "2410.08292": {
+    "time": 1797238655.5626605,
+    "state": "candidate_saved",
+    "quality_retries": 0
+  },
+  "2410.02512": {
+    "time": 1797238661.9492342,
+    "state": "candidate_saved",
+    "quality_retries": 0
+  },
+  "2402.11142": {
+    "time": 1797238669.6569068,
+    "state": "candidate_saved",
+    "quality_retries": 0
+  },
+  "2402.04087": {
+    "time": 1797238674.6502743,
+    "state": "candidate_saved",
+    "quality_retries": 0
+  },
+  "2401.17186": {
+    "time": 1797238682.3183513,
+    "state": "candidate_saved",
+    "quality_retries": 0
+  },
+  "2405.02235": {
+    "time": 1797238687.2888238,
+    "state": "candidate_saved",
+    "quality_retries": 0
+  },
+  "2406.11234": {
+    "time": 1797238692.2185888,
+    "state": "candidate_saved",
+    "quality_retries": 0
+  },
+  "2401.10191": {
+    "time": 1797238695.9336412,
+    "state": "candidate_saved",
+    "quality_retries": 0
+  },
+  "2405.19266": {
+    "time": 1797238701.0690882,
+    "state": "candidate_saved",
+    "quality_retries": 0
+  },
+  "2312.08977": {
+    "time": 1797238706.4393015,
+    "state": "candidate_saved",
+    "quality_retries": 0
+  },
+  "2407.01467": {
+    "time": 1797238711.54015,
+    "state": "candidate_saved",
+    "quality_retries": 0
+  },
+  "2403.03861": {
+    "time": 1797238714.8526194,
+    "state": "candidate_saved",
+    "quality_retries": 0
+  },
+  "2402.16801": {
+    "time": 1797238720.0936139,
+    "state": "candidate_saved",
+    "quality_retries": 0
+  },
+  "2501.18824": {
+    "time": 1797238728.1991665,
+    "state": "no_accepted_fields",
+    "quality_retries": 0
+  },
+  "2402.16189": {
+    "time": 1797238734.7126834,
+    "state": "candidate_saved",
+    "quality_retries": 0
+  },
+  "2403.13249": {
+    "time": 1797238740.4587998,
+    "state": "candidate_saved",
+    "quality_retries": 0
+  },
+  "2407.03748": {
+    "time": 1797238747.1344604,
+    "state": "candidate_saved",
+    "quality_retries": 0
+  },
+  "2406.01976": {
+    "time": 1797238753.0090213,
+    "state": "candidate_saved",
+    "quality_retries": 0
+  },
+  "2406.17818": {
+    "time": 1797238759.6633995,
+    "state": "candidate_saved",
+    "quality_retries": 0
+  },
+  "2410.06535": {
+    "time": 1797238766.5241544,
+    "state": "candidate_saved",
+    "quality_retries": 0
+  },
+  "2403.09207": {
+    "time": 1797238771.915208,
+    "state": "candidate_saved",
+    "quality_retries": 0
+  },
+  "2405.00662": {
+    "time": 1797238779.7355368,
+    "state": "candidate_saved",
+    "quality_retries": 0
+  },
+  "2406.05223": {
+    "time": 1797238787.8804126,
+    "state": "no_accepted_fields",
+    "quality_retries": 0
+  },
+  "2405.14161": {
+    "time": 1797238794.2184942,
+    "state": "candidate_saved",
+    "quality_retries": 0
+  },
+  "2402.09542": {
+    "time": 1797238800.2760592,
+    "state": "candidate_saved",
+    "quality_retries": 0
+  },
+  "2402.03921": {
+    "time": 1797238806.2537577,
+    "state": "no_accepted_fields",
+    "quality_retries": 0
+  },
+  "2311.12048": {
+    "time": 1797238810.2977934,
+    "state": "candidate_saved",
+    "quality_retries": 0
+  },
+  "2402.10002": {
+    "time": 1797238816.8448422,
+    "state": "candidate_saved",
+    "quality_retries": 0
+  },
+  "2308.08746": {
+    "time": 1797238823.4832437,
+    "state": "no_accepted_fields",
+    "quality_retries": 0
+  },
+  "2407.00113": {
+    "time": 1797238830.6681902,
+    "state": "candidate_saved",
+    "quality_retries": 0
+  },
+  "2311.18363": {
+    "time": 1797238837.2304287,
+    "state": "candidate_saved",
+    "quality_retries": 0
+  },
+  "2406.03363": {
+    "time": 1797238843.6328158,
+    "state": "candidate_saved",
+    "quality_retries": 0
+  },
+  "2407.19584": {
+    "time": 1797238848.6115425,
+    "state": "candidate_saved",
+    "quality_retries": 0
+  },
+  "2405.01022": {
+    "time": 1797238852.2466514,
+    "state": "candidate_saved",
+    "quality_retries": 0
+  },
+  "2402.18862": {
+    "time": 1797238857.65908,
+    "state": "candidate_saved",
+    "quality_retries": 0
+  },
+  "2309.10105": {
+    "time": 1797238862.271129,
+    "state": "candidate_saved",
+    "quality_retries": 0
+  },
+  "2406.03496": {
+    "time": 1797238867.9378624,
+    "state": "candidate_saved",
+    "quality_retries": 0
+  },
+  "2311.13321": {
+    "time": 1797238872.0677178,
+    "state": "candidate_saved",
+    "quality_retries": 0
+  },
+  "2404.04050": {
+    "time": 1797238879.3925626,
+    "state": "candidate_saved",
+    "quality_retries": 0
+  },
+  "2404.07470": {
+    "time": 1797238885.8939908,
+    "state": "candidate_saved",
+    "quality_retries": 0
+  },
+  "2406.11432": {
+    "time": 1797238888.2554564,
+    "state": "candidate_saved",
+    "quality_retries": 0
+  },
+  "2403.09613": {
+    "time": 1797238893.6558363,
+    "state": "candidate_saved",
+    "quality_retries": 0
+  },
+  "2406.11064": {
+    "time": 1797238900.6512587,
+    "state": "no_accepted_fields",
+    "quality_retries": 0
+  },
+  "2311.08545": {
+    "time": 1797238904.3781328,
+    "state": "candidate_saved",
+    "quality_retries": 0
+  },
+  "2307.15567": {
+    "time": 1797238908.773691,
+    "state": "candidate_saved",
+    "quality_retries": 0
+  },
+  "2403.00567": {
+    "time": 1797238914.3934798,
+    "state": "candidate_saved",
+    "quality_retries": 0
+  },
+  "2402.08823": {
+    "time": 1797238919.5426843,
+    "state": "candidate_saved",
+    "quality_retries": 0
+  },
+  "2407.20956": {
+    "time": 1797238926.103956,
+    "state": "candidate_saved",
+    "quality_retries": 0
+  },
+  "2504.18059": {
+    "time": 1797238931.630193,
+    "state": "candidate_saved",
+    "quality_retries": 0
+  },
+  "2305.09846": {
+    "time": 1797238936.9526985,
+    "state": "candidate_saved",
+    "quality_retries": 0
+  },
+  "2403.07548": {
+    "time": 1797238942.1927419,
+    "state": "candidate_saved",
+    "quality_retries": 0
+  },
+  "2403.09296": {
+    "time": 1797238948.409493,
+    "state": "candidate_saved",
+    "quality_retries": 0
+  },
+  "2407.04543": {
+    "time": 1797238954.6899273,
+    "state": "candidate_saved",
+    "quality_retries": 0
+  },
+  "2402.03094": {
+    "time": 1797238960.5634909,
+    "state": "candidate_saved",
+    "quality_retries": 0
+  },
+  "2406.05658": {
+    "time": 1797238965.8215418,
+    "state": "candidate_saved",
+    "quality_retries": 0
+  },
+  "2409.03662": {
+    "time": 1797238970.281195,
+    "state": "candidate_saved",
+    "quality_retries": 0
+  },
+  "2312.04828": {
+    "time": 1797238978.0255277,
+    "state": "candidate_saved",
+    "quality_retries": 0
+  },
+  "2402.02444": {
+    "time": 1797238986.2339227,
+    "state": "candidate_saved",
+    "quality_retries": 0
+  },
+  "2403.20126": {
+    "time": 1797238990.568198,
+    "state": "candidate_saved",
+    "quality_retries": 0
+  },
+  "2404.00986": {
+    "time": 1797238995.8639624,
+    "state": "no_accepted_fields",
+    "quality_retries": 0
+  },
+  "2410.20745": {
+    "time": 1797239000.1548684,
+    "state": "candidate_saved",
+    "quality_retries": 0
+  },
+  "2312.15923": {
+    "time": 1797239005.5284383,
+    "state": "candidate_saved",
+    "quality_retries": 0
+  },
+  "2409.02882": {
+    "time": 1797239010.7067063,
+    "state": "candidate_saved",
+    "quality_retries": 0
+  },
+  "2212.10950": {
+    "time": 1797239015.8444202,
+    "state": "candidate_saved",
+    "quality_retries": 0
+  },
+  "2306.11825": {
+    "time": 1797239023.4480429,
+    "state": "candidate_saved",
+    "quality_retries": 0
+  },
+  "2409.16570": {
+    "time": 1797239027.8399339,
+    "state": "candidate_saved",
+    "quality_retries": 0
+  },
+  "2409.17137": {
+    "time": 1797239034.7045496,
+    "state": "candidate_saved",
+    "quality_retries": 0
   }
 }

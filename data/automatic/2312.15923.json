@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2312.15923",
+  "doi": null,
+  "title": "Revealing the Proximate Long-Tail Distribution in Compositional Zero-Shot Learning",
+  "year": 2024,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "f483fbee1435e79cbed38ea9",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2312.15923v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2312.15923v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2312.15923",
+  "source_sha256": "267b1a84119bc431c2518af7d9ca20350cbf0656a4a6237144aa1d9b564c563b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We transform CZSL into a proximate class imbalance problem.",
+    "research_problem": "Compositional Zero-Shot Learning",
+    "research_question": "We transform CZSL into a proximate class imbalance problem",
+    "motivation": "To improve the performance of CZSL",
+    "conclusion": "We transform CZSL into a proximate class imbalance problem.",
+    "key_insight": "Compositional Zero-Shot Learning",
+    "contributions": "We transform CZSL into a proximate class imbalance problem",
+    "methodology": "proximate class imbalance problem",
+    "key_findings": "We transform CZSL into a proximate class imbalance problem"
+  }
+}

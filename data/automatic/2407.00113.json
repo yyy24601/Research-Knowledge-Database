@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2407.00113",
+  "doi": "10.1145/3637528.3671948",
+  "title": "Personalized Federated Continual Learning via Multi-granularity Prompt",
+  "year": 2024,
+  "venue": "KDD",
+  "ccf": null,
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "RRL",
+    "continual-learning",
+    "federated-learning",
+    "parameter-efficient"
+  ],
+  "paper_id": "ddbe613879e785f8c020f689",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2407.00113v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.00113v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.00113",
+  "source_sha256": "290817a678e256b86c1cca5312f7da265b32e690d8b092219e784c708b93f3f2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Personalized Federated Continual Learning",
+    "research_question": "Personalized Federated Continual Learning",
+    "motivation": "to overcome Spatial-Temporal Catastrophic Forgetting",
+    "methodology": "selective prompt fusion mechanism",
+    "key_findings": "The proposed method is effective in addressing STCF as well as improving personalized performance."
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2409.16570",
+  "doi": null,
+  "title": "Disentangling Questions from Query Generation for Task-Adaptive Retrieval",
+  "year": 2024,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "f4b6077760073d52b1296edb",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2409.16570v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.16570v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.16570",
+  "source_sha256": "7847a9437645806c7a285c0be3c3a1e14d4eb41d30f1ae7d19e07e48b2773538",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to adapt to unseen tasks",
+    "contributions": "A query generator that better adapts to wide search intents"
+  }
+}

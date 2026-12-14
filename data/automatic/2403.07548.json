@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2403.07548",
+  "doi": null,
+  "title": "Online Continual Learning For Interactive Instruction Following Agents",
+  "year": 2024,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "e5ce6b00223ce48376b88b64",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2403.07548v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.07548v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.07548",
+  "source_sha256": "ad3e6124ab2eedc0a0c6b0469b64ebcdeeb2dfad85ba291a305228aae16fbcd4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel continuous learning scenario for embodied agents.",
+    "research_problem": "Learning an embodied agent executing daily tasks via language directives",
+    "research_question": "A more realistic embodied agent learning scenario",
+    "novelty": "Confidence-Aware Moving Average",
+    "key_insight": "Confidence-Aware Moving Average",
+    "contributions": "Confidence-Aware Moving Average",
+    "key_findings": "Confidence-Aware Moving Average"
+  }
+}

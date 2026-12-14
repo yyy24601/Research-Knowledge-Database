@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2411.01432",
+  "doi": null,
+  "title": "Meta-Exploiting Frequency Prior for Cross-Domain Few-Shot Learning",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "b80331a3effda7a71e741b13",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2411.01432v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2411.01432v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2411.01432",
+  "source_sha256": "4915412f51f8fd557585077a9f9a4570b370f78cec21c48171e4becd591c9b94",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Meta-Exploiting Frequency Prior for Cross-Domain Few-Shot Learning",
+    "research_question": "Meta-Exploiting Frequency Prior for Cross-Domain Few-Shot Learning",
+    "novelty": "Meta-Exploiting Frequency Prior for Cross-Domain Few-Shot Learning",
+    "conclusion": "Meta-Exploiting Frequency Prior for Cross-Domain Few-Shot Learning",
+    "research_gap": "Meta-learning based method is susceptible to over-fitting",
+    "key_insight": "Meta-Exploiting Frequency Prior for Cross-Domain Few-Shot Learning",
+    "key_findings": "Meta-Exploiting Frequency Prior for Cross-Domain Few-Shot Learning"
+  }
+}

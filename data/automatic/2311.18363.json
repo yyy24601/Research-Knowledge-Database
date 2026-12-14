@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2311.18363",
+  "doi": null,
+  "title": "Each Test Image Deserves A Specific Prompt: Continual Test-Time Adaptation for 2D Medical Image Segmentation",
+  "year": 2024,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "d7f9ae3cb79107c8d46eebce",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2311.18363v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2311.18363v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2311.18363",
+  "source_sha256": "9300911f40b1f5d7e6514b08a30c52616ea753f35755f8419cb8cbf9a8be4864",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Visual Prompt-based Test-Time Adaptation",
+    "motivation": "to overcome the cross-domain distribution shift",
+    "novelty": "Visual Prompt-based Test-Time Adaptation",
+    "research_gap": "Visual Prompt-based Test-Time Adaptation",
+    "key_insight": "Visual Prompt-based Test-Time Adaptation",
+    "contributions": "Visual Prompt-based Test-Time Adaptation",
+    "methodology": "Visual Prompt-based Test-Time Adaptation",
+    "key_findings": "Visual Prompt-based Test-Time Adaptation"
+  }
+}

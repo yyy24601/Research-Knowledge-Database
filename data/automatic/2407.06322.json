@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2407.06322",
+  "doi": null,
+  "title": "MagMax: Leveraging Model Merging for Seamless Continual Learning",
+  "year": 2024,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "continual-learning",
+    "model-merging"
+  ],
+  "paper_id": "ba456b12143a4c1300004151",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2407.06322v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.06322v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.06322",
+  "source_sha256": "820124f1ce62b5ff52b0faff16062b132b19851b1cc8d6c6c30b5edaa973c472",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to reduce forgetting during task training"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2406.17818",
+  "doi": "10.1145/3637528.3671790",
+  "title": "Temporal Prototype-Aware Learning for Active Voltage Control on Power Distribution Networks",
+  "year": 2024,
+  "venue": "KDD",
+  "ccf": null,
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "prototype-learning",
+    "transferability-estimation"
+  ],
+  "paper_id": "d18bda77ac43922204bb83b0",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2406.17818v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.17818v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.17818",
+  "source_sha256": "6733ee0f3222e6431612280d06125b055467d09116a32a08a7e0055e32c081b7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel temporal prototype-aware learning method for active voltage control on the Power Distribution Networks",
+    "research_problem": "Temporal prototype-aware learning method",
+    "research_question": "A novel temporal prototype-aware learning method",
+    "motivation": "to learn time-adaptive AVC under short-term training trajectories",
+    "research_gap": "A novel temporal prototype-aware learning method",
+    "key_insight": "Temporal prototype-aware learning",
+    "key_findings": "A novel temporal prototype-aware learning method"
+  }
+}

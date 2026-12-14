@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2405.01022",
+  "doi": null,
+  "title": "UniGen: Universal Domain Generalization for Sentiment Classification via Zero-shot Dataset Generation",
+  "year": 2024,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "d9d561d4a3fdbb6d5a342eaf",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2405.01022v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.01022v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.01022",
+  "source_sha256": "6ad58c5b1d705b6d9b173bbff4d0219a60966ec25eacfdfee6151f690fabaec8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel approach to universal domain generalization",
+    "research_question": "A novel approach to universal domain generalization",
+    "motivation": "to generate a dataset",
+    "key_insight": "A novel approach to universal domain generalization",
+    "contributions": "A novel approach to universal domain generalization",
+    "methodology": "A novel approach to universal domain generalization",
+    "key_findings": "A novel approach to universal domain generalization"
+  }
+}

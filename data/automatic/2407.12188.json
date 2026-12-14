@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2407.12188",
+  "doi": null,
+  "title": "CroMo-Mixup: Augmenting Cross-Model Representations for Continual Self-Supervised Learning",
+  "year": 2024,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "representation"
+  ],
+  "paper_id": "b0cdd8befdf794280399ab61",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2407.12188v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.12188v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.12188",
+  "source_sha256": "6d2d787f25c7805d0749c1e55fc32b4c63eab61b8ec61a1976626c73932d228d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a cross-model feature mixup framework that addresses the task confusion problem in continuous self-supervised learning.",
+    "research_problem": "Cross-Model feature Mixup",
+    "motivation": "Motivated by this challenge",
+    "novelty": "A novel cross-model feature Mixup framework that addresses the task confusion problem",
+    "research_gap": "A novel cross-model feature Mixup framework",
+    "key_insight": "A novel cross-model feature mixup framework that addresses the task confusion problem",
+    "contributions": "A novel cross-model feature Mixup framework",
+    "methodology": "Cross-Model feature Mixup"
+  }
+}

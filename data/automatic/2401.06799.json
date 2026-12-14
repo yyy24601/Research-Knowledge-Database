@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2401.06799",
+  "doi": null,
+  "title": "Make Prompts Adaptable: Bayesian Modeling for Vision-Language Prompt Learning with Data-Dependent Prior",
+  "year": 2024,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "meta-learning"
+  ],
+  "paper_id": "ba41bc848cfefd88dd1fc838",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2401.06799v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2401.06799v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2401.06799",
+  "source_sha256": "940df252b6e9139e474302c810dd12428666fb83db51593e997a2ef7f09e2a2c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A Bayesian framework for prompt learning that alleviates overfitting issues on few-shot learning applications.",
+    "research_problem": "Bayesian-based framework of prompt learning",
+    "research_question": "A Bayesian-based framework of prompt learning",
+    "motivation": "to improve the pre-trained VLP model",
+    "novelty": "Bayesian-based framework of prompt learning",
+    "conclusion": "Bayesian-based framework of prompt learning",
+    "research_gap": "Bayesian-based framework of prompt learning",
+    "key_insight": "Bayesian-based framework of prompt learning",
+    "contributions": "Bayesian-based framework of prompt learning",
+    "methodology": "Bayesian-based framework of prompt learning",
+    "key_findings": "Bayesian-based framework of prompt learning"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2306.11825",
+  "doi": null,
+  "title": "DiNADO: Norm-Disentangled Neurally-Decomposed Oracles for Controlling Language Models",
+  "year": 2024,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "ed0ee084d46a3508ad3b56ee",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2306.11825v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2306.11825v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2306.11825",
+  "source_sha256": "f7dd029da17cf52ec89073e4f7ed098af91dc2787e8dc064b54067d825135460",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the NADO algorithm"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2406.11234",
+  "doi": null,
+  "title": "MiniConGTS: A Near Ultimate Minimalist Contrastive Grid Tagging Scheme for Aspect Sentiment Triplet Extraction",
+  "year": 2024,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "b9104259b73e75c8257ae3e5",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2406.11234v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.11234v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.11234",
+  "source_sha256": "c8fd7121a3ebdf2e287853be8235a89a187021d33e77aab5687232c46d2b9a23",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Aspect Sentiment Triplet Extraction",
+    "motivation": "to improve and utilize pretrained representations",
+    "novelty": "Aspect Sentiment Triplet Extraction",
+    "research_gap": "Aspect Sentiment Triplet Extraction",
+    "key_insight": "Aspect Sentiment Triplet Extraction",
+    "contributions": "Aspect Sentiment Triplet Extraction",
+    "methodology": "Aspect Sentiment Triplet Extraction",
+    "key_findings": "Aspect Sentiment Triplet Extraction"
+  }
+}

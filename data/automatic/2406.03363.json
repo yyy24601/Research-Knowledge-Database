@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2406.03363",
+  "doi": null,
+  "title": "LLM-based Rewriting of Inappropriate Argumentation using Reinforcement Learning from Machine Feedback",
+  "year": 2024,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "e1fe0a18e7e9608d7676eeb2",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2406.03363v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.03363v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.03363",
+  "source_sha256": "3793239b87fc7e308ce73bf1aa0e788a27f45061e5f8520e92fed7ffeab840c5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A promising alternative to post-hoc moderation",
+    "contributions": "Reinforcement Learning-based rewriting",
+    "methodology": "Reinforcement learning-based rewriting"
+  }
+}

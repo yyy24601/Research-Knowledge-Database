@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2407.03748",
+  "doi": null,
+  "title": "Argument Mining in Data Scarce Settings: Cross-lingual Transfer and Few-shot Techniques",
+  "year": 2024,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "few-shot-learning",
+    "transferability-estimation"
+  ],
+  "paper_id": "ceebe961f2596d335a6920b7",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2407.03748v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.03748v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.03748",
+  "source_sha256": "32ed24a7e9d3905eb9abfc56181c376048fbabf3be7b53f745d119a533e2b5d5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "The domain of the dataset used for data-transfer"
+  }
+}

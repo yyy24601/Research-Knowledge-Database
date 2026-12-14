@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2402.04087",
+  "doi": null,
+  "title": "A Hard-to-Beat Baseline for Training-free CLIP-based Adaptation",
+  "year": 2024,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "bfc3b00305f798a0dd6bc12a",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2402.04087v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.04087v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.04087",
+  "source_sha256": "1e9857eb9ac1bf0bd07e29fdc17285b1621253a74679d55765406cf731a5450f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We revisit a classical algorithm, Gaussian Discriminant Analysis, and apply it to the downstream classification of CLIP.",
+    "motivation": "to improve CLIP's performance in downstream tasks"
+  }
+}

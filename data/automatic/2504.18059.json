@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2504.18059",
+  "doi": null,
+  "title": "POET: Prompt Offset Tuning for Continual Human Action Adaptation",
+  "year": 2024,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "e32c98f34d4f257960f3a3a1",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2504.18059v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.18059v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.18059",
+  "source_sha256": "fca32c4256d733dbd784f38ab9cb0e6998c5334c557531e254c6977dfe9d0025",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A spatio-temporal learnable prompt offset tuning approach for continuous action recognition.",
+    "research_problem": "POET: Prompt-Offset Tuning",
+    "research_question": "A privacy-aware few-shot continual action recognition",
+    "motivation": "to personalize user experience",
+    "novelty": "POET: Prompt-Offset Tuning",
+    "key_insight": "POET: Prompt-Offset Tuning",
+    "contributions": "POET: Prompt-Offset Tuning",
+    "key_findings": "POET consistently outperforms comprehensive benchmarks"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2311.12048",
+  "doi": null,
+  "title": "One Size Fits All for Semantic Shifts: Adaptive Prompt Tuning for Continual Learning",
+  "year": 2024,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "parameter-efficient"
+  ],
+  "paper_id": "c82a9fc2efe3a4f995a0a1a2",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2311.12048v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2311.12048v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2311.12048",
+  "source_sha256": "91b2e053c2d4a7210eeb0c15f8c27846de8ceee9f3b66b8a499f42c2084da068",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to address the challenge of fixed prompt management strategies",
+    "novelty": "AdaPromptCL outperforms existing prompting methods by up to 21.3%",
+    "conclusion": "AdaPromptCL outperforms existing prompting methods by up to 21.3%",
+    "key_findings": "AdaPromptCL outperforms existing prompting methods by up to 21.3%"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2312.04828",
+  "doi": null,
+  "title": "HuRef: HUman-REadable Fingerprint for Large Language Models",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "ea30d37389f0c2135225366c",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2312.04828v5",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2312.04828v5",
+  "source_provider": "arxiv",
+  "source_identifier": "2312.04828",
+  "source_sha256": "50b47714393f771a91afcf77e01b20db702b9c5299ee73a505a00161f1237813",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "identifying the original base model of an LLM",
+    "research_question": "identifying the base model of an LLM",
+    "motivation": "to protect the copyright of large language models",
+    "research_gap": "a human-readable fingerprint for LLMs"
+  }
+}

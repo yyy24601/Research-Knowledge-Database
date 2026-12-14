@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2311.08545",
+  "doi": "10.18653/v1/2024.findings-acl.606",
+  "title": "Efficient Continual Pre-training for Building Domain Specific Large Language Models",
+  "year": 2024,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "d7689a08609b39836b285863",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2311.08545v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2311.08545v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2311.08545",
+  "source_sha256": "be64f9d5147c8d9a0a72149f3684969cfeef2d26f193bbdb0781f4d088ea11d9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new approach to building domain-specific language models.",
+    "motivation": "to develop domain-specific LLMs",
+    "conclusion": "We propose an alternative solution to building domain-specific LLMs cost-effectively."
+  }
+}

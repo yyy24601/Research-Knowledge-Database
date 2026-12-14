@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2402.18862",
+  "doi": null,
+  "title": "Towards Backward-Compatible Continual Learning of Image Compression",
+  "year": 2024,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "compression",
+    "continual-learning"
+  ],
+  "paper_id": "d7388281f8efc6c51d93eaa4",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2402.18862v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.18862v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.18862",
+  "source_sha256": "df0098e3fe9d9985f92ce64c5b8b0f4a5f6ee0d9382fa622d3d9fc6a95ecead4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new model architecture that enables more effective continual learning of image compression.",
+    "research_problem": "Continuous learning of image compression",
+    "motivation": "to extend the capability of pre-trained neural image compressors",
+    "conclusion": "Continuous learning of image compression",
+    "key_insight": "Continuous learning of image compression",
+    "contributions": "Continuous learning of image compression",
+    "key_findings": "Continuous learning of image compression"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "arxiv_id": "2401.13034",
+  "doi": null,
+  "title": "Locality Sensitive Sparse Encoding for Learning World Models Online",
+  "year": 2024,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "RRL",
+    "compression",
+    "online-learning"
+  ],
+  "paper_id": "b6c652ee9dab89efdd9ba1f2",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2401.13034v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2401.13034v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2401.13034",
+  "source_sha256": "f33a07ccf392307bb807adb8209ed3d22d1e0824865718fab7330bc4047adaa5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a linear regression model that can achieve incremental updates even with very high dimensional nonlinear features.",
+    "research_problem": "We revisit models that can achieve FTL with incremental updates",
+    "research_question": "We revisit models that can achieve FTL with incremental updates",
+    "motivation": "We revisit models that can achieve FTL with incremental updates",
+    "novelty": "We propose a linear regression model that can achieve incremental updates even with very high dimensional nonlinear features.",
+    "conclusion": "We propose a linear regression model that can achieve incremental updates even with very high dimensional nonlinear features.",
+    "research_gap": "We revisit models that can achieve FTL with incremental updates",
+    "key_insight": "We propose a linear regression model that can achieve incremental updates",
+    "contributions": "We revisit models that can achieve FTL with incremental updates",
+    "methodology": "We revisit models that can achieve FTL with incremental updates",
+    "key_findings": "We propose a new model that can achieve incremental updates to achieve FTL"
+  }
+}

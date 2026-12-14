@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2402.08823",
+  "doi": null,
+  "title": "Random Representations Outperform Online Continually Learned Representations",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "representation"
+  ],
+  "paper_id": "df70f25ee8e5d998aba53bcf",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2402.08823v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.08823v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.08823",
+  "source_sha256": "6d656e23ae722c5fcc8ecce9cb970365d99bf4cd8671935ff3df772cf7d040f8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a method for continuously learning representations without storing any exemplars.",
+    "motivation": "to demonstrate the effectiveness of continually learned representations",
+    "key_findings": "a linear classifier on top of pretrained representations"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2403.13249",
+  "doi": null,
+  "title": "A Unified and General Framework for Continual Learning",
+  "year": 2024,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "c926dc7f7aba5037b17f2583",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2403.13249v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.13249v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.13249",
+  "source_sha256": "c19c0edbb8a643e6edc3b2e0be9238771069dc0ae70ca0dc650843327c1645a6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A comprehensive and overarching framework for Continual Learning.",
+    "motivation": "to bridge the gap",
+    "conclusion": "The proposed framework is a comprehensive and overarching framework that encompasses and reconciles existing methodologies.",
+    "research_gap": "a unified and general optimization objective",
+    "key_findings": "Despite their diverse origins, these methods share common mathematical structures"
+  }
+}

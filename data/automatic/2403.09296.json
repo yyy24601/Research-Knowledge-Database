@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2403.09296",
+  "doi": null,
+  "title": "Select and Distill: Selective Dual-Teacher Knowledge Transfer for Continual Learning on Vision-Language Models",
+  "year": 2024,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "foundation-model",
+    "regularization",
+    "transfer"
+  ],
+  "paper_id": "e5a4e69a1dad52f69cf0d46c",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2403.09296v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.09296v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.09296",
+  "source_sha256": "2952b309c1a613645855502552533811018cafbb883a5c7098d3f27e65f7ca74",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Selective Dual-Teacher Knowledge Transfer framework",
+    "research_question": "selective dual-teacher knowledge distillation",
+    "motivation": "to mitigate catastrophic forgetting and zero-shot degradation",
+    "research_gap": "selective dual-teacher knowledge distillation",
+    "key_insight": "Selective Dual-Teacher Knowledge Transfer framework",
+    "methodology": "selective dual-teacher knowledge distillation"
+  }
+}

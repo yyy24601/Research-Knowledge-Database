@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2409.07808",
+  "doi": null,
+  "title": "FedHide: Federated Learning by Hiding in the Neighbors",
+  "year": 2024,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "ba6fbef76b561a16ae8e3ee3",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2409.07808v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.07808v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.07808",
+  "source_sha256": "5b117095327f75df2ca7869dde12352184c18346575003f9b94c68dd687b0668",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A prototype-based federated learning method",
+    "key_insight": "A prototype-based federated learning method"
+  }
+}

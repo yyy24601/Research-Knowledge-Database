@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2402.16801",
+  "doi": null,
+  "title": "Craftax: A Lightning-Fast Benchmark for Open-Ended Reinforcement Learning",
+  "year": 2024,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "c9c8241ec908c2d9c7940036",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2402.16801v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.16801v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.16801",
+  "source_sha256": "64bd2a61f3f29c1cde3396e32a68ef52d7ccb1693fec2a147ded31a1193181e9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to provide a more compelling challenge"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2305.09846",
+  "doi": null,
+  "title": "CPL-NoViD: Context-Aware Prompt-based Learning for Norm Violation Detection in Online Communities",
+  "year": 2024,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "f114cf1969e163c045f53bf1",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2305.09846v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.09846v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.09846",
+  "source_sha256": "6840294c01638b23289a477ca84f5220018237eb392ab74051ae0d645c3b7fda",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Context-aware Prompt-based Learning for Norm Violation Detection",
+    "research_problem": "Context-aware Prompt-based Learning for Norm Violation Detection",
+    "motivation": "A novel method for norm violation detection",
+    "key_insight": "Context-aware Prompt-based Learning for Norm Violation Detection",
+    "contributions": "Context-aware Prompt-based Learning for Norm Violation Detection",
+    "methodology": "Context-aware Prompt-based Learning for Norm Violation Detection",
+    "key_findings": "Context-aware Prompt-based Learning for Norm Violation Detection"
+  }
+}

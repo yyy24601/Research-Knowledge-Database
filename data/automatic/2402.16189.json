@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2402.16189",
+  "doi": null,
+  "title": "One-stage Prompt-based Continual Learning",
+  "year": 2024,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "parameter-efficient"
+  ],
+  "paper_id": "c608d05e139564ea484bc051",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2402.16189v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.16189v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.16189",
+  "source_sha256": "669942968aeaab890c92124aad80434dd94d199210098b2a6fcf5c184add129a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Prompt-based Continual Learning"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2307.15567",
+  "doi": null,
+  "title": "Panoptic Scene Graph Generation with Semantics-Prototype Learning",
+  "year": 2024,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "dbbed1b9318ceb1d4425f0d4",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2307.15567v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2307.15567v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2307.15567",
+  "source_sha256": "3aaf1a97ae6a058af1ce598cb10561193d8871fcf36754fbbb759924f4282dfc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to address intrinsic bias"
+  }
+}

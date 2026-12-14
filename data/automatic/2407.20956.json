@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2407.20956",
+  "doi": null,
+  "title": "An Effective Dynamic Gradient Calibration Method for Continual Learning",
+  "year": 2024,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "uncertainty"
+  ],
+  "paper_id": "ea8f9008e7ffa5046764834b",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2407.20956v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.20956v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.20956",
+  "source_sha256": "9786bb83750529c52969a89a17e2349308192ecec70d865800b565052e6a48f1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "A gradient-based gradient-decoding algorithm",
+    "research_gap": "A gradient-based gradient-decoding algorithm",
+    "contributions": "A gradient-based gradient-based algorithm for continuous learning",
+    "key_findings": "A gradient-based gradient-determination algorithm"
+  }
+}

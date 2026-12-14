@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2410.06535",
+  "doi": null,
+  "title": "Happy: A Debiased Learning Framework for Continual Generalized Category Discovery",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "c8081296ccf8250875193efb",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2410.06535v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2410.06535v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2410.06535",
+  "source_sha256": "4d5d460c6f57da0a9d0db0c4978c242f7e7fd4dc478cc603d32a509d5ded7c09",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a debiased learning framework for Continual Generalized Category Discovery (C-GCD) that addresses the underexplored task of Continual Generalized Category Discovery.",
+    "research_problem": "Continual Generalized Category Discovery (C-GCD)",
+    "research_question": "A debiased learning framework",
+    "motivation": "to discover new classes",
+    "novelty": "A debiased learning framework",
+    "research_gap": "A debiased learning framework",
+    "key_insight": "Continual Generalized Category Discovery",
+    "contributions": "A debiased learning framework",
+    "key_findings": "A debiased learning framework"
+  }
+}

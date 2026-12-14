@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2406.01976",
+  "doi": null,
+  "title": "Conditional Language Learning with Context",
+  "year": 2024,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "c1d4570f0f8025aa2a756d29",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2406.01976v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.01976v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.01976",
+  "source_sha256": "121677cfd08ab811872021a0529c5a0d9eac4036d2fc34547dc77615786bbbe4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A simple modification to causal language modeling"
+  }
+}

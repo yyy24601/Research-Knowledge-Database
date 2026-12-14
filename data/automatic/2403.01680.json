@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2403.01680",
+  "doi": null,
+  "title": "Zero-shot Generalizable Incremental Learning for Vision-Language Object Detection",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "foundation-model"
+  ],
+  "paper_id": "b83907dfa661e7ced10e8a7a",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2403.01680v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.01680v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.01680",
+  "source_sha256": "47290a60d057f7fed1eec147e2af5b4f482d9bac899d8c4e279bfb226b24321b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Incremental Vision-Language Object Detection (IVLOD)",
+    "motivation": "to address Incremental Vision-Language Object Detection (IVLOD)",
+    "conclusion": "Zero-interference Reparameterizable Adaptation",
+    "research_gap": "Zero-interference Reparameterizable Adaptation",
+    "key_insight": "Zero-interference Reparameterizable Adaptation",
+    "contributions": "Zero-interference Reparameterizable Adaptation",
+    "methodology": "Zero-interference Reparameterizable Adaptation",
+    "key_findings": "Zero-interference Reparameterizable Adaptation"
+  }
+}
