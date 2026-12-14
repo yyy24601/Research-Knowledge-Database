@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2312.01280",
+  "doi": null,
+  "title": "Brain Decodes Deep Nets",
+  "year": 2024,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "9c118188de5908e6c55b6dc7",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2312.01280v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2312.01280v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2312.01280",
+  "source_sha256": "0699dfc80671aff62006aa33bfa357b4d04cac5a2e3ef976c43b6a0e4da0802b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To visualize and analyze large pre-trained vision models by mapping them onto the brain",
+    "conclusion": "We report two findings."
+  }
+}

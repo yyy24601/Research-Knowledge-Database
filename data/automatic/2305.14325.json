@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2305.14325",
+  "doi": null,
+  "title": "Improving Factuality and Reasoning in Language Models through Multiagent Debate",
+  "year": 2024,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "803e624c415c6b1c038575ed",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2305.14325v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.14325v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.14325",
+  "source_sha256": "297c58d2a4ad1af7b95985541bf1b6a33b0f476910e807b4fb709ac6f29df5e2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A \"society of minds\" approach to improve language responses.",
+    "research_problem": "A complementary approach to improve language responses",
+    "research_question": "A complementary approach to improve language responses",
+    "motivation": "to improve language responses",
+    "novelty": "A \"society of minds\" approach to improve language responses",
+    "research_gap": "A complementary approach to improve language responses",
+    "key_insight": "A \"society of minds\" approach to improve language responses",
+    "methodology": "A \"society of minds\" approach to improve language responses",
+    "key_findings": "A \"society of minds\" approach to improve language responses"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2405.10992",
+  "doi": null,
+  "title": "Overcoming Catastrophic Forgetting by Exemplar Selection in Task-oriented Dialogue System",
+  "year": 2024,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "replay"
+  ],
+  "paper_id": "95feae06a3df431ccf758b34",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2405.10992v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.10992v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.10992",
+  "source_sha256": "c116408db9ad49cbbb68f6256067cf4f149b66f65b8616d7d544b471d6401e66",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A method for overcoming catastrophic forgetting in task-oriented dialogue systems.",
+    "research_problem": "Hyper-gradient-based exemplar strategy",
+    "research_question": "A method for overcoming catastrophic forgetting in task-oriented dialogue systems",
+    "motivation": "To overcome the forgetting problem in ToDs",
+    "novelty": "HESIT with hyper-gradient-based exemplar strategy",
+    "conclusion": "A method for overcoming catastrophic forgetting in task-oriented dialogue systems",
+    "research_gap": "A method for overcoming catastrophic forgetting in task-oriented dialogue systems",
+    "key_insight": "A method for overcoming catastrophic forgetting in task-oriented dialogue systems",
+    "contributions": "A method for overcoming catastrophic forgetting in task-oriented dialogue systems",
+    "key_findings": "A method for overcoming catastrophic forgetting in task-oriented dialogue systems"
+  }
+}

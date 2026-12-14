@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2406.16231",
+  "doi": null,
+  "title": "Gradual Divergence for Seamless Adaptation: A Novel Domain Incremental Learning Method",
+  "year": 2024,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "domain-il"
+  ],
+  "paper_id": "76481c50689f203c2d8b7c3c",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2406.16231v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.16231v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.16231",
+  "source_sha256": "597e84d6047501c7121f960100cc571dcd28ab7df0a8315d456fb6db59e7a11b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A novel method for domain incremental learning",
+    "novelty": "A novel DIL method named DARE",
+    "research_gap": "A novel DIL method named DARE",
+    "key_insight": "A novel DIL method named DARE"
+  }
+}

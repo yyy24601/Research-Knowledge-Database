@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2402.10171",
+  "doi": null,
+  "title": "Data Engineering for Scaling Language Models to 128K Context",
+  "year": 2024,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "9fe66dee275875f4760633f2",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2402.10171v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.10171v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.10171",
+  "source_sha256": "10eac4288985c7eb27b73e9352aa658ddfbea7d5a6ce3bd3f24686015e6a2637",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to scale context lengths to 128K"
+  }
+}

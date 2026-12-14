@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2404.11981",
+  "doi": null,
+  "title": "Tendency-driven Mutual Exclusivity for Weakly Supervised Incremental Semantic Segmentation",
+  "year": 2024,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "a8d2b00cd8073ef7c80a12a9",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2404.11981v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.11981v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.11981",
+  "source_sha256": "96c2d3340148c6d3a403a7febea575b49033a426aff50d6114737a080d036205",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Weakly Incremental Learning for Semantic Segmentation",
+    "motivation": "to overcome the conflicting prediction issue",
+    "key_insight": "A tendency-driven relationship of mutual exclusivity",
+    "methodology": "A tendency-driven mutual exclusivity relationship"
+  }
+}

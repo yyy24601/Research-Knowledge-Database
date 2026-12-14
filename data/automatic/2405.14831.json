@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2405.14831",
+  "doi": null,
+  "title": "HippoRAG: Neurobiologically Inspired Long-Term Memory for Large Language Models",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "afc57eaedfcc5561b2fc0d83",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2405.14831v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.14831v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.14831",
+  "source_sha256": "37d7746e12f1c4202612029336303a5b6248d167f31eca541d20e8290aa4ccb1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve knowledge integration",
+    "conclusion": "HippoRAG outperforms existing RAG methods remarkably, by up to 20%"
+  }
+}

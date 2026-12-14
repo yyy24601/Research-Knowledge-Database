@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2304.10592",
+  "doi": null,
+  "title": "MiniGPT-4: Enhancing Vision-Language Understanding with Advanced Large Language Models",
+  "year": 2024,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "7218013870dd8211dd69f647",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2304.10592v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2304.10592v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2304.10592",
+  "source_sha256": "5744c10e70e8c60e9c18228445748f09466aa36b31ff42d141926e5b9722aa0f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "The use of sophisticated large language models",
+    "motivation": "to explore the multi-modal capabilities of GPT-4",
+    "novelty": "The model is trained on short image caption pairs"
+  }
+}

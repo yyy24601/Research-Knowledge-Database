@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2404.01828",
+  "doi": null,
+  "title": "Defense without Forgetting: Continual Adversarial Defense with Anisotropic & Isotropic Pseudo Replay",
+  "year": 2024,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "replay"
+  ],
+  "paper_id": "ab8bff2b4655c42f1cd302e6",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2404.01828v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.01828v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.01828",
+  "source_sha256": "1b7da81d13ab5170c5d9736f0500ddb4904fda5f4b792a5ba2c145647bba4f74",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a lifelong defense baseline called Anisotropic & Isotropic Replay (AIR) that provides three advantages: (1) it provides a consistent output preference between old and new tasks; (2) it provides",
+    "research_problem": "A lifelong defense baseline",
+    "research_question": "A lifelong defense baseline",
+    "motivation": "To provide a lifelong defense baseline",
+    "novelty": "A lifelong defense baseline called Anisotropic & Isotropic Replay (AIR)",
+    "conclusion": "A lifelong defense baseline called Anisotropic & Isotropic Replay (AIR)",
+    "key_insight": "A lifelong defense baseline called Anisotropic & Isotropic Replay (AIR)",
+    "contributions": "A lifelong defense baseline",
+    "methodology": "A lifelong defense baseline"
+  }
+}

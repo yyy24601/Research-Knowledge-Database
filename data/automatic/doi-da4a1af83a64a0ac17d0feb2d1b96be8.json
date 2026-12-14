@@ -1,0 +1,36 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1609/aaai.v38i17.29929",
+  "title": "What to Remember: Self-Adaptive Continual Learning for Audio Deepfake Detection",
+  "year": 2024,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "a6d74c290f2e5f101e54c8c1",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://doi.org/10.1609/aaai.v38i17.29929",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1609/aaai.v38i17.29929",
+  "source_provider": "crossref",
+  "source_identifier": "10.1609/aaai.v38i17.29929",
+  "source_sha256": "e8fd64f70d8688f8648835b459df1129d6d41add34b5987478232f43fd5df7b9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A continual learning approach called Radian Weight Modification",
+    "research_question": "A continual learning approach called Radian Weight Modification",
+    "motivation": "A continuous learning approach for audio deepfake detection",
+    "novelty": "A continual learning approach called Radian Weight Modification",
+    "research_gap": "A continual learning approach called Radian Weight Modification",
+    "contributions": "A continual learning approach",
+    "methodology": "A continual learning approach called Radian Weight Modification",
+    "key_findings": "A continual learning approach called Radian Weight Modification"
+  }
+}

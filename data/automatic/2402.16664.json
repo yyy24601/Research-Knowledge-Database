@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2402.16664",
+  "doi": null,
+  "title": "LLM-Assisted Multi-Teacher Continual Learning for Visual Question Answering in Robotic Surgery",
+  "year": 2024,
+  "venue": "ICRA",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "a605db36aba1c29934a1e193",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2402.16664v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.16664v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.16664",
+  "source_sha256": "de965fd19a19621688b1e1a21904be136c633b4b554314b63176ab016d61819a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new multi-teacher CL framework that leverages a multimodal large language model as the additional teacher.",
+    "research_problem": "A new multi-teacher CL framework that leverages a multimodal large language model as the additional teacher",
+    "research_question": "A new multi-teacher CL framework that leverages a multimodal large language model as the additional teacher",
+    "motivation": "To improve visual question answering",
+    "novelty": "A new multi-teacher CL framework that leverages a multimodal large language model as the additional teacher",
+    "conclusion": "We propose a multimodal large language model and an adaptive weight assignment methodology to address the two vital problems in the surgical domain: large domain shifts and data imbalances.",
+    "research_gap": "A new multi-teacher CL framework that leverages a multimodal large language model as the additional teacher",
+    "key_insight": "A new multi-teacher CL framework that leverages a multimodal large language model as the additional teacher",
+    "contributions": "A new multi-teacher CL framework that leverages a multimodal large language model as the additional teacher",
+    "methodology": "A multimodal large language model and adaptive weight assignment methodology",
+    "key_findings": "A new multi-teacher CL framework that leverages a multimodal large language model as the additional teacher",
+    "future_work": "A new multi-teacher CL framework that leverages a multimodal large language model as the additional teacher"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2410.00064",
+  "doi": null,
+  "title": "M2Distill: Multi-Modal Distillation for Lifelong Imitation Learning",
+  "year": 2024,
+  "venue": "ICRA",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "regularization"
+  ],
+  "paper_id": "9e468eaf83d638c9e884705d",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2410.00064v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2410.00064v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2410.00064",
+  "source_sha256": "feb71d31e0c31df6fa66e0d2fe6ec4ec0a15e0425e4cd48123f5f3e79a2575a2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A multi-modal distillation-based method for lifelong imitation learning"
+  }
+}

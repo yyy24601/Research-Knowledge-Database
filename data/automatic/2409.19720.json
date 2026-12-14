@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2409.19720",
+  "doi": null,
+  "title": "FAST: A Dual-tier Few-Shot Learning Paradigm for Whole Slide Image Classification",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "84fdd7692152fb3c42c514b4",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2409.19720v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.19720v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.19720",
+  "source_sha256": "e5dba1c1664b53e125b837fdc3bd16f10660f842ba277881aae461e63ed9de24",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to address the expensive fine-grained annotation and data scarcity"
+  }
+}

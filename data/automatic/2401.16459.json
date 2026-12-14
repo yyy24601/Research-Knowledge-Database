@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2401.16459",
+  "doi": null,
+  "title": "Bridging Generative and Discriminative Models for Unified Visual Perception with Diffusion Priors",
+  "year": 2024,
+  "venue": "IJCAI",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "70c1c7c314c40033478a16a5",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2401.16459v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2401.16459v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2401.16459",
+  "source_sha256": "ddad798f737e8f29f6c504e883be9d46825f45dfaa884fa2683b00aebb0c4bbb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Vermouth is a simple yet effective framework for unified visual perception tasks.",
+    "motivation": "To establish a unified visual perception framework"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2407.16154",
+  "doi": null,
+  "title": "DDK: Distilling Domain Knowledge for Efficient Large Language Models",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "foundation-model",
+    "regularization"
+  ],
+  "paper_id": "a7359c05aa8c547519d2b0d1",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2407.16154v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.16154v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.16154",
+  "source_sha256": "c7aefcc6671c54cb9beeb6a698d804a73c0ca7d0717a466be8f4afae687c9b30",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A new LLM distillation framework called DDK",
+    "motivation": "to improve the performance of a smaller LLM",
+    "novelty": "DDK significantly improves the performance of student models",
+    "key_findings": "DDK significantly improves the performance of student models"
+  }
+}

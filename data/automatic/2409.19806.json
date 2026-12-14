@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2409.19806",
+  "doi": null,
+  "title": "PALM: Few-Shot Prompt Learning for Audio Language Models",
+  "year": 2024,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "990af40e0c56db8678b0a1a3",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2409.19806v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.19806v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.19806",
+  "source_sha256": "2c95fc2f4abae1fe942b59fed0c42f9e8a61cf464dc0ae502cbf064d39c25814",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Prompt Learning in Audio Language Models (PALM) optimizes the feature space of the text encoder branch.",
+    "research_problem": "Prompt Learning in Audio Language Models",
+    "research_question": "Prompt Learning in Audio Language Models",
+    "motivation": "to improve the accuracy of speech recognition",
+    "novelty": "Prompt Learning in Audio Language Models",
+    "conclusion": "Prompt Learning in Audio Language Models",
+    "research_gap": "Prompt Learning in Audio Language Models",
+    "key_insight": "Prompt Learning in Audio Language Models",
+    "contributions": "Prompt Learning in Audio Language Models",
+    "methodology": "Prompt Learning in Audio Language Models",
+    "key_findings": "Prompt Learning in Audio Language Models"
+  }
+}

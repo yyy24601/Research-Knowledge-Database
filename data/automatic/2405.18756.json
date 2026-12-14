@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2405.18756",
+  "doi": null,
+  "title": "Provable Contrastive Continual Learning",
+  "year": 2024,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "RRL",
+    "continual-learning",
+    "meta-learning"
+  ],
+  "paper_id": "a12d333280c191eb1f05b48d",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2405.18756v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.18756v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.18756",
+  "source_sha256": "a5e03f237b5a15590c6c1444e993a39bf0f3653831a9377e4212e6144ad53482",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve on standard benchmarks"
+  }
+}

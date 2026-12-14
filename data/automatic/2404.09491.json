@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2404.09491",
+  "doi": null,
+  "title": "Large Language Models Can Automatically Engineer Features for Few-Shot Tabular Learning",
+  "year": 2024,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "6f8522501c04e30750f38208",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2404.09491v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.09491v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.09491",
+  "source_sha256": "2778d2bc307995260a1e5d358edbdb6e18aae7a986bc139fcdcb66e2c74fbe63",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel in-context learning framework for tabular prediction",
+    "motivation": "A novel in-context learning framework",
+    "research_gap": "A novel in-context learning framework for tabular prediction",
+    "key_insight": "A novel in-context learning framework, FeatLLM",
+    "contributions": "A novel in-context learning framework",
+    "methodology": "A novel in-context learning framework, FeatLLM"
+  }
+}

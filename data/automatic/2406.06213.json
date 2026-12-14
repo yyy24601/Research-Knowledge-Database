@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2406.06213",
+  "doi": null,
+  "title": "A Statistical Theory of Regularization-Based Continual Learning",
+  "year": 2024,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "regularization"
+  ],
+  "paper_id": "ad52fe9692a561cd56530e7a",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2406.06213v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.06213v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.06213",
+  "source_sha256": "f93e753e9aa2defa591d35425694a5308a64b1f9ebb1069a0ac7725108675158",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Regularization-based continual learning",
+    "motivation": "A statistical analysis of regularization-based continual learning",
+    "key_insight": "Regularization-based continual learning",
+    "methodology": "A statistical analysis of regularization-based continual learning",
+    "key_findings": "We derive the estimation error of the optimal algorithm"
+  }
+}

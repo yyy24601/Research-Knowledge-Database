@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2403.01165",
+  "doi": null,
+  "title": "STAR: Constraint LoRA with Dynamic Active Learning for Data-Efficient Fine-Tuning of Large Language Models",
+  "year": 2024,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "a4735f122a0d7cf519827c7b",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2403.01165v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.01165v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.01165",
+  "source_sha256": "219b112173cfd201fd4a17d0f8c98d3c20bbf28d3d3415a7a9f1604352cf8486",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel approach to integrate uncertainty-based active learning and LoRA.",
+    "research_problem": "A novel approach to integrate uncertainty-based active learning and LoRA",
+    "research_question": "A novel approach to integrate uncertainty-based active learning and LoRA",
+    "motivation": "to integrate uncertainty-based active learning and LoRA",
+    "novelty": "A novel approach to integrate uncertainty-based active learning and LoRA",
+    "key_insight": "A novel approach to integrate uncertainty-based active learning and LoRA",
+    "contributions": "A novel approach to integrate uncertainty-based active learning and LoRA",
+    "methodology": "Parameter-Efficient Fine-Tuning",
+    "key_findings": "A novel approach to integrate uncertainty-based active learning and LoRA"
+  }
+}

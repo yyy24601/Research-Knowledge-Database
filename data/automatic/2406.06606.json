@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2406.06606",
+  "doi": null,
+  "title": "Prototypical Reward Network for Data-Efficient RLHF",
+  "year": 2024,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "9d3f1a867a123540fab22406",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2406.06606v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.06606v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.06606",
+  "source_sha256": "f8f8dd96aaca696a1bfacb51a0595978b9ddd7f34a32ab4fdb3dd203f60eb52c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve reward models and optimize the fine-tuning of language models under limited feedback conditions"
+  }
+}

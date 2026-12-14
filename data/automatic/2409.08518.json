@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2409.08518",
+  "doi": null,
+  "title": "Anytime Continual Learning for Open Vocabulary Classification",
+  "year": 2024,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "88d4b81d5b4cad48a401ba1c",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2409.08518v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.08518v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.08518",
+  "source_sha256": "f8441a28ca6fcf2dcf32711383c61d3d3441a62103fddb702cef0126e7437cd8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to break away from batch training and rigid models"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2403.08477",
+  "doi": null,
+  "title": "Unleashing the Power of Meta-tuning for Few-shot Generalization Through Sparse Interpolated Experts",
+  "year": 2024,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "meta-learning"
+  ],
+  "paper_id": "82591a6ae3a8380cd3684978",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2403.08477v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.08477v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.08477",
+  "source_sha256": "b9d36da940ac39df6ee46318a24576c5c1c62580f051b93ef499a4e7d5c54174",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Sparse MetA-Tuning (SMAT) is a sparse mixture-of-experts approach to meta-tuning of foundation models.",
+    "motivation": "to improve transfer abilities of vision foundation models beyond parameter-efficient fine-tuning"
+  }
+}

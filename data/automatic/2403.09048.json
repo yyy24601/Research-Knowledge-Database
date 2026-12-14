@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2403.09048",
+  "doi": null,
+  "title": "Taming Cross-Domain Representation Variance in Federated Prototype Learning with Heterogeneous Data Domains",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "9e5b6057f209089f10ccc52c",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2403.09048v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.09048v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.09048",
+  "source_sha256": "9b4050272989a815dd9adef9944474fa363290e6007a147af103c6d91690e6f3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel dual-level prototypes clustering strategy to mitigate cross-domain feature representation variance.",
+    "research_question": "A novel $$-sparsity prototype loss",
+    "motivation": "to mitigate cross-domain feature representation variance",
+    "contributions": "A novel $$-sparsity prototype loss",
+    "key_findings": "A novel $$-sparsity prototype loss"
+  }
+}

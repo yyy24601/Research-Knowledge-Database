@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2403.14797",
+  "doi": null,
+  "title": "Preventing Catastrophic Forgetting through Memory Networks in Continuous Detection",
+  "year": 2024,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "a651dcbdb35887ba1db062cd",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2403.14797v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.14797v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.14797",
+  "source_sha256": "ffa4de8b98fb09814320e57106bdbf9cff309b18bffc7b4c2365ad102c6f0d4f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A memory-based detection transformer architecture",
+    "key_insight": "A memory-based detection transformer architecture",
+    "contributions": "A memory-based detection transformer architecture",
+    "methodology": "A memory-based detection transformer architecture"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2306.04344",
+  "doi": null,
+  "title": "ViDA: Homeostatic Visual Domain Adapter for Continual Test Time Adaptation",
+  "year": 2024,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "6f63dcdcd41e8a75187fc456",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2306.04344v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2306.04344v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2306.04344",
+  "source_sha256": "9e3c2077ab8989898ce0f03b15ef3ad05c0b58699e63fd92cd1c5bd82ada1782",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Continual Test-Time Adaptation (CTTA) task",
+    "research_question": "Continual Test-Time Adaptation",
+    "motivation": "to improve model plasticity"
+  }
+}

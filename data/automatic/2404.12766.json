@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2404.12766",
+  "doi": null,
+  "title": "Continual Learning on a Diet: Learning from Sparsely Labeled Streams Under Constrained Computation",
+  "year": 2024,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "compression",
+    "continual-learning"
+  ],
+  "paper_id": "6ee4447a22ae53e095042068",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2404.12766v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.12766v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.12766",
+  "source_sha256": "279a440e67d79c8d185e6e24b49854512b0ce2cebad4a2fac9ad7eb77d441a7c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A realistic Continual Learning setting",
+    "motivation": "to improve Continual Learning",
+    "contributions": "DietCL is a highly effective baseline for Continual Learning"
+  }
+}

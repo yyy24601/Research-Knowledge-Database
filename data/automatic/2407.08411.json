@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2407.08411",
+  "doi": null,
+  "title": "CLEO: Continual Learning of Evolving Ontologies",
+  "year": 2024,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "770f7e593a700ce9d27759b2",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2407.08411v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.08411v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.08411",
+  "source_sha256": "c77bc1820ba7ec822e6915f77328155ae23146e087f7f7d1acdee04e87de2771",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Continual learning of evolving ontologies",
+    "research_question": "Continual Learning of Evolving Ontologies",
+    "motivation": "to tackle evolving classes",
+    "novelty": "Continual Learning of Evolving Ontologies",
+    "key_findings": "A new incremental learning setting under CL to tackle evolving classes"
+  }
+}

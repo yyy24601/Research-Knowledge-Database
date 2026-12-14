@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2401.03955",
+  "doi": null,
+  "title": "Tiny Time Mixers (TTMs): Fast Pre-trained Models for Enhanced Zero/Few-Shot Forecasting of Multivariate Time Series",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "af0f2725fe213acdddc5d7e8",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2401.03955v8",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2401.03955v8",
+  "source_provider": "arxiv",
+  "source_identifier": "2401.03955",
+  "source_sha256": "f8a54feed418c22e3d52dc50d2f9757374f8f252e5bab283fccc227e02c75b6d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve prediction accuracy"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2405.19153",
+  "doi": null,
+  "title": "A Study of Plasticity Loss in On-Policy Deep Reinforcement Learning",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "8ea516d16ccb84758cae14c9",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2405.19153v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.19153v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.19153",
+  "source_sha256": "226c76151a8974410d1c80705b5baf68141f1c00bad7729092b364956446fecc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a class of regenerative methods that can mitigate plasticity loss in on-policy deep RL.",
+    "motivation": "to investigate plasticity loss in on-policy deep RL",
+    "novelty": "plasticity loss is pervasive under domain shift in on-policy deep RL",
+    "conclusion": "We demonstrate that plasticity loss is pervasive under domain shift in on-policy deep RL",
+    "key_findings": "plasticity loss is pervasive under domain shift in on-policy deep RL"
+  }
+}

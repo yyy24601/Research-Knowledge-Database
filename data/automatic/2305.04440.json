@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2305.04440",
+  "doi": null,
+  "title": "Vision Transformer Off-the-Shelf: A Surprising Baseline for Few-Shot Class-Agnostic Counting",
+  "year": 2024,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "representation-similarity"
+  ],
+  "paper_id": "7e46c6d6dbe818b4b854c803",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2305.04440v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.04440v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.04440",
+  "source_sha256": "47ddbf19709d7bf0c768e4f7826cdf2dffd9b624d5f999e03dcb859e6fa68648",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a vision transformer for class-agnostic counting.",
+    "research_question": "CAC can be simplified in an extract-and-match manner",
+    "motivation": "to simplify class-agnostic counting",
+    "contributions": "CAC can be simplified in an extract-and-match manner"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2407.05364",
+  "doi": null,
+  "title": "PTaRL: Prototype-based Tabular Representation Learning via Space Calibration",
+  "year": 2024,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "96d6bcb58562dfbcd14b7afc",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2407.05364v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.05364v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.05364",
+  "source_sha256": "6efedf1aa335a7ca314338e4e8c500b14195bc224bc1287b66642d31d1783490",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to overcome the representation entanglement and localization"
+  }
+}

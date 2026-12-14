@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2405.14768",
+  "doi": null,
+  "title": "WISE: Rethinking the Knowledge Memory for Lifelong Model Editing of Large Language Models",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "a06897d28ef1f8823261ed24",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2405.14768v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.14768v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.14768",
+  "source_sha256": "2059781728706daf179e97755475c50c9a13841cbb25b52a8f70e80ace317f1c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose WISE to bridge the gap between memories.",
+    "motivation": "to bridge the gap between memories",
+    "conclusion": "WISE overcomes the impossible triangle under lifelong model editing"
+  }
+}

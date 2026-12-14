@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2404.00417",
+  "doi": null,
+  "title": "Orchestrate Latent Expertise: Advancing Online Continual Learning with Multi-Level Supervision and Reverse Self-Distillation",
+  "year": 2024,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "modular",
+    "regularization"
+  ],
+  "paper_id": "94454bcbc3f3be21088bb644",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2404.00417v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.00417v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.00417",
+  "source_sha256": "2ee89e35557d96c85f481bfbb1b608dde17521cfc4b2d959b2da58d0553d9084",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Multi-level Online Sequential Experts (MOSE) is a novel approach to multi-level supervision and reverse self-distillation that improves the performance of OCL over state-of-the-art baselines",
+    "research_problem": "Multi-level Online Sequential Experts",
+    "research_question": "Multi-level Online Sequential Experts",
+    "motivation": "To accommodate real-world dynamics",
+    "novelty": "Multi-level Online Sequential Experts",
+    "key_insight": "Multi-level Online Sequential Experts",
+    "contributions": "Multi-level Online Sequential Experts",
+    "methodology": "Multi-level Online Sequential Experts",
+    "key_findings": "Multi-level Online Sequential Experts"
+  }
+}

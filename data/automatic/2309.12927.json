@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2309.12927",
+  "doi": null,
+  "title": "Emergent mechanisms for long timescales depend on training curriculum and affect performance in memory tasks",
+  "year": 2024,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "a78b47be4d7d28579a9fded6",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2309.12927v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2309.12927v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2309.12927",
+  "source_sha256": "a962b58a0b3083b9a551e00444fcf8904cf17c6cd6150d6044b5a7fb565286d5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to train RNNs to solve memory-dependent tasks"
+  }
+}

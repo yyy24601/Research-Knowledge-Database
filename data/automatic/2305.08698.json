@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2305.08698",
+  "doi": null,
+  "title": "Continual Multimodal Knowledge Graph Construction",
+  "year": 2024,
+  "venue": "IJCAI",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "7c8c620c8a42f981677cfd4f",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2305.08698v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.08698v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.08698",
+  "source_sha256": "1181dbcb0c9669b383daa58f0dbf5b6a5072d5b049f6e4599bc86b646a4bd8b9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A framework for continuous MKGC architectures.",
+    "motivation": "to foster the development of the continual MKGC domain"
+  }
+}
