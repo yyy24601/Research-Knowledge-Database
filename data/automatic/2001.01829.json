@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2001.01829",
+  "doi": null,
+  "title": "Frosting Weights for Better Continual Training",
+  "year": 2019,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "4fb1ea6686fc38f5a291f2b2",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2001.01829v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2001.01829v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2001.01829",
+  "source_sha256": "573ae87a9598d8b86cd95cd38cf4f4202156a98974c9aceafff7d452f9a417b8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the continuous learning of neural networks",
+    "key_insight": "A generic ensemble model",
+    "contributions": "A novel additive nature of ensemble models",
+    "methodology": "GRADE Boosting and Meta-Learning"
+  }
+}

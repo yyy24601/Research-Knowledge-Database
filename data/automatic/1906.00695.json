@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "1906.00695",
+  "doi": null,
+  "title": "Continual learning with hypernetworks",
+  "year": 2019,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "370449debc4cbdfc8dba9224",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/1906.00695v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1906.00695v4",
+  "source_provider": "arxiv",
+  "source_identifier": "1906.00695",
+  "source_sha256": "dde492a259a1293474517b6a9f0a3f8fd3e96f881bad172fc954caa7230c4386",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A novel approach based on task-conditioned hypernetworks",
+    "motivation": "to overcome catastrophic forgetting",
+    "novelty": "A novel approach based on task-conditioned hypernetworks",
+    "research_gap": "A novel approach based on task-conditioned hypernetworks",
+    "key_findings": "A novel approach based on task-conditioned hypernetworks"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "1812.06080",
+  "doi": null,
+  "title": "Reconciling meta-learning and continual learning with online mixtures of tasks",
+  "year": 2019,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "8f4683a6258fa42e5beec130",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/1812.06080v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1812.06080v3",
+  "source_provider": "arxiv",
+  "source_identifier": "1812.06080",
+  "source_sha256": "a2298292123aca3cfac18dcbb776deb0820cb53ab2785c007a87384293945107",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A Hierarchical Bayesian Learning Method for Learning-to-Learn",
+    "research_question": "A Hierarchical Bayesian Model for Learning-to-Learn",
+    "motivation": "to improve learning efficiency",
+    "novelty": "A Hierarchical Process Mixture of Hierarchical Bayesian Models",
+    "contributions": "A Hierarchical Process Mixture of Hierarchical Bayesian Models"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "arxiv_id": null,
+  "doi": "10.18653/v1/d19-1126",
+  "title": "A Progressive Model to Enable Continual Learning for Semantic Slot Filling",
+  "year": 2019,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "1b3f3669cc36a912f6f6aab3",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://www.semanticscholar.org/paper/1236ed56fbc5e8d0d9905627a15a3406d50a4d54",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/1236ed56fbc5e8d0d9905627a15a3406d50a4d54",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "1236ed56fbc5e8d0d9905627a15a3406d50a4d54",
+  "source_sha256": "1934caed81272668f1c59e535d7d34a3feaeb3a2ed9370c630d9caf5e76769c0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We introduce a novel progressive slot filling model, ProgModel, which learns new knowledge by only using new data at each time and preserves the previously learned expressions.",
+    "motivation": "ProgModel is a novel progressive slot filling model",
+    "novelty": "ProgModel is a novel progressive slot filling model that learns new knowledge by only using new data at each time and preserves the previously learned expressions.",
+    "research_gap": "A novel progressive slot filling model"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2012.01866",
+  "doi": null,
+  "title": "Make One-Shot Video Object Segmentation Efficient Again",
+  "year": 2020,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "a46a95420b04d64b5ee562b0",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2012.01866v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2012.01866v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2012.01866",
+  "source_sha256": "8e4fbbdfcf025d279bd974e736e0ba4f30dfbd40e000fc502a52bff0e6c842f9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose efficient One-Shot Video Object Segmentation (e-OSVOS) for video object segmentation.",
+    "research_problem": "One-Shot Video Object Segmentation",
+    "motivation": "To mitigate the inefficiencies of previous fine-tuning approaches",
+    "conclusion": "We present efficient One-Shot Video Object Segmentation (e-OSVOS)",
+    "research_gap": "Inefficient one-shot fine-tuning methods",
+    "key_insight": "One-Shot Video Object Segmentation",
+    "contributions": "One-Shot Video Object Segmentation",
+    "methodology": "One-Shot Video Object Segmentation",
+    "key_findings": "We present efficient One-Shot Video Object Segmentation (e-OSVOS)"
+  }
+}

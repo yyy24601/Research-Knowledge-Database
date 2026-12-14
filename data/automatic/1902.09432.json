@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "1902.09432",
+  "doi": null,
+  "title": "Scalable and Order-robust Continual Learning with Additive Parameter Decomposition",
+  "year": 2020,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "d96c53c6b36c05d78418c795",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/1902.09432v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1902.09432v3",
+  "source_provider": "arxiv",
+  "source_identifier": "1902.09432",
+  "source_sha256": "e5253940c04e871c0c34e95bb68fe0392dd331b12cd59f1c8c0310461e0e1063",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A continual learning method that is scalable as well as order-robust",
+    "motivation": "to tackle the catastrophic problem on toy-sized datasets",
+    "contributions": "A novel continual learning method that is scalable and order-robust",
+    "methodology": "A continual learning method that is scalable and order-robust"
+  }
+}

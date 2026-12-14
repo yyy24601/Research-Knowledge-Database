@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "1905.08101",
+  "doi": null,
+  "title": "A comprehensive, application-oriented study of catastrophic forgetting in DNNs",
+  "year": 2019,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "1268104930b0457234b32735",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/1905.08101v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1905.08101v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1905.08101",
+  "source_sha256": "035b36f8a7c255fc067e1cbc7a190d7237fb8b1646447f2093a3892072f429dd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to investigate catastrophic forgetting",
+    "novelty": "No model that avoids catastrophic forgetting",
+    "research_gap": "No model that avoids catastrophic forgetting",
+    "methodology": "A new experimental protocol"
+  }
+}

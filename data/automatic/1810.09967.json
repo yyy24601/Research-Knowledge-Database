@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "1810.09967",
+  "doi": null,
+  "title": "Reconciling $λ$-Returns with Experience Replay",
+  "year": 2019,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "replay"
+  ],
+  "paper_id": "47e0c68301f6045d7ea50fc0",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/1810.09967v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1810.09967v3",
+  "source_provider": "arxiv",
+  "source_identifier": "1810.09967",
+  "source_sha256": "015f224f4a7f43c7ac720c3a62c5624a4da9c107f6538de532d7e663c9f0d3ba",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to achieve new state-of-the-art performance"
+  }
+}

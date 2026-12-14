@@ -1,0 +1,34 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1609/aaai.v34i04.6060",
+  "title": "Bi-Objective Continual Learning: Learning 'New' While Consolidating 'Known'",
+  "year": 2020,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "db9431928722b4863e71e08d",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://www.semanticscholar.org/paper/83498965ed5e1b042678950086d14298719ca095",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/83498965ed5e1b042678950086d14298719ca095",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "83498965ed5e1b042678950086d14298719ca095",
+  "source_sha256": "af039aeea6b7a4a4596ed4670362b1b1c66aa2bac079f250a1c9fc5383b86405",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel single-task continual learning framework.",
+    "research_question": "aims at both consolidating historical knowledge and learning from new data",
+    "motivation": "to consolidate historical knowledge and learn from new data",
+    "novelty": "aims at both consolidating historical knowledge and learning from new data",
+    "key_insight": "Bi-Objective Continual Learning",
+    "contributions": "a novel single-task continual learning framework"
+  }
+}

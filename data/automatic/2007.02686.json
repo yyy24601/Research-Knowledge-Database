@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2007.02686",
+  "doi": null,
+  "title": "Meta-Learning through Hebbian Plasticity in Random Networks",
+  "year": 2020,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "d51c1d9b5d0aec3d621f6f6d",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2007.02686v5",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2007.02686v5",
+  "source_provider": "arxiv",
+  "source_identifier": "2007.02686",
+  "source_sha256": "08ee062b864140055b4309b629cc33bcff6ede1459a7159b4f85b0810c61809e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to learn and adapt"
+  }
+}

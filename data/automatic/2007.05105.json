@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2007.05105",
+  "doi": null,
+  "title": "AdaScale SGD: A User-Friendly Algorithm for Distributed Training",
+  "year": 2020,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "e2caa35e2b54974ae72a2f92",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2007.05105v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2007.05105v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2007.05105",
+  "source_sha256": "eb04dceee268be15c9b78137f7f1e4a7c4fad9d26f7a0e832124ab20dc5f5e27",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "AdaScale SGD is a large-batch training algorithm that reliably adapts learning rates to large batch sizes.",
+    "conclusion": "AdaScale SGD is an algorithm that reliably adapts learning rates to large-batch training"
+  }
+}

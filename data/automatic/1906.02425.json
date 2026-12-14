@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "1906.02425",
+  "doi": null,
+  "title": "Uncertainty-guided Continual Learning with Bayesian Neural Networks",
+  "year": 2020,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "uncertainty"
+  ],
+  "paper_id": "fc70ef21aa32cf843b478a28",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/1906.02425v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1906.02425v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1906.02425",
+  "source_sha256": "818308fa174defd67fef774829388d5d3b70d7b2c8aeb14e6c1e929d16ec4217",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose Uncertainty-guided Continual Bayesian Neural Networks (UCB) that use uncertainty to identify what to remember and what to change as we continually learn.",
+    "research_problem": "Uncertainty-guided Continual Bayesian Neural Networks",
+    "research_question": "Uncertainty-guided Continual Bayesian Neural Networks",
+    "motivation": "Uncertainty-guided Continual Bayesian Neural Networks",
+    "novelty": "Uncertainty-guided Continual Bayesian Neural Networks",
+    "conclusion": "Uncertainty-guided Continual Bayesian Neural Networks",
+    "research_gap": "Uncertainty-guided Continual Bayesian Neural Networks",
+    "key_insight": "Uncertainty-guided Continual Bayesian Neural Networks",
+    "contributions": "Uncertainty-guided Continual Bayesian Neural Networks",
+    "methodology": "Uncertainty-guided Continual Bayesian Neural Networks",
+    "key_findings": "Uncertainty-guided Continual Bayesian Neural Networks"
+  }
+}

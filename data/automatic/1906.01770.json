@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "1906.01770",
+  "doi": null,
+  "title": "Lifelong Learning with a Changing Action Set",
+  "year": 2019,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "5d88fef55dd4b11783096ffd",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/1906.01770v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1906.01770v3",
+  "source_provider": "arxiv",
+  "source_identifier": "1906.01770",
+  "source_sha256": "e808feae2f9e66463a9fde792d9c9515dd6ed5e01775bdc652f365ff1cef5d9b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to solve a problem",
+    "contributions": "A self-adjustable algorithm for lifelong learning"
+  }
+}

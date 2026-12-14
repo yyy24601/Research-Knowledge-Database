@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "1809.05922",
+  "doi": null,
+  "title": "Memory Efficient Experience Replay for Streaming Learning",
+  "year": 2019,
+  "venue": "ICRA",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "replay"
+  ],
+  "paper_id": "e3bafea92cf2d171def70642",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/1809.05922v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1809.05922v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1809.05922",
+  "source_sha256": "fe3b5a52055165350c9b33e3d97e9b8aed0e7a740bc6c51eeddc35eafce3417e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a memory efficient rehearsal algorithm for streaming learning.",
+    "research_question": "ExStream algorithm for memory efficient rehearsal",
+    "motivation": "to improve the performance of DNNs",
+    "novelty": "ExStream performs well using far less memory and computation",
+    "conclusion": "ExStream can eliminate catastrophic forgetting in a variety of streaming learning settings",
+    "key_insight": "ExStream algorithm for memory efficient rehearsal",
+    "contributions": "ExStream algorithm for memory efficient rehearsal",
+    "key_findings": "ExStream performs well using far less memory and computation"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "1912.13503",
+  "doi": null,
+  "title": "Side-Tuning: A Baseline for Network Adaptation via Additive Side Networks",
+  "year": 2020,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "af25515c0aae37dd1a0badff",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/1912.13503v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1912.13503v4",
+  "source_provider": "arxiv",
+  "source_identifier": "1912.13503",
+  "source_sha256": "1513bd15a76d40afb771821f2557916a7d7dbbd667c1c04c2350df3f62adff0b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a simple alternative to fine-tuning and propose a new approach to adapting a pre-trained network.",
+    "motivation": "to adapt a pre-trained network"
+  }
+}

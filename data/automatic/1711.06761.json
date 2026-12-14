@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "1711.06761",
+  "doi": null,
+  "title": "Scalable Recollections for Continual Lifelong Learning",
+  "year": 2019,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "ca22c3061353808898188112",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/1711.06761v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1711.06761v4",
+  "source_provider": "arxiv",
+  "source_identifier": "1711.06761",
+  "source_sha256": "d0afa8f7b92085410f0e5421ae50ed4abad8e9912d230e3e2ddd3c35d7a13c6d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel architecture and training algorithm for continuous lifelong learning.",
+    "research_question": "A novel scalable architecture and training algorithm in this challenging domain",
+    "motivation": "to improve continuous lifelong learning",
+    "novelty": "A novel scalable architecture and training algorithm in this challenging domain",
+    "conclusion": "A novel scalable architecture and training algorithm in this challenging domain",
+    "key_insight": "A novel scalable architecture and training algorithm in this challenging domain",
+    "contributions": "A novel scalable architecture and training algorithm in this challenging domain",
+    "methodology": "A novel scalable architecture and training algorithm in this challenging domain",
+    "key_findings": "A novel scalable architecture and training algorithm in this challenging domain"
+  }
+}

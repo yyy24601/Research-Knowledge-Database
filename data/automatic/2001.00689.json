@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2001.00689",
+  "doi": null,
+  "title": "A Neural Dirichlet Process Mixture Model for Task-Free Continual Learning",
+  "year": 2020,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "e3b082c00a2cfe0f972beeca",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2001.00689v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2001.00689v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2001.00689",
+  "source_sha256": "8128b3a9fd8ff4d6718a2965d7a842712aa6aca942dc8259cac6735152c16372",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose an expansion-based approach for task-free continual learning.",
+    "research_problem": "A task-free continual learning model",
+    "research_question": "We propose an expansion-based approach for task-free continual learning",
+    "motivation": "To develop an algorithm that learns as humans do",
+    "novelty": "We propose an expansion-based approach for task-free continual learning.",
+    "conclusion": "We propose an expansion-based approach for task-free continual learning.",
+    "key_insight": "A task-free continual learning model",
+    "contributions": "A task-free continual learning model",
+    "methodology": "Continual Neural Dirichlet Process Mixture",
+    "key_findings": "We propose an expansion-based approach for task-free continual learning."
+  }
+}

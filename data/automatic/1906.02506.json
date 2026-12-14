@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "1906.02506",
+  "doi": null,
+  "title": "Practical Deep Learning with Bayesian Principles",
+  "year": 2019,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "600314bf65d66571ca4bcac3",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/1906.02506v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1906.02506v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1906.02506",
+  "source_sha256": "5f22d2404b29486550b39fbc5acf8cdbc989df65506f408dab9bd8fed660b2fa",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve deep learning"
+  }
+}

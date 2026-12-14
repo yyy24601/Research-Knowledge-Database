@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2008.01510",
+  "doi": null,
+  "title": "Online Continual Learning under Extreme Memory Constraints",
+  "year": 2020,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "e0924e9ba81dd17831aa5401",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2008.01510v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2008.01510v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2008.01510",
+  "source_sha256": "6055adc89e79ef58eecb0561b5d67a2bf7d3ac68a65786fdd99e1f0903d5bce9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new method for preserving knowledge from data streams is proposed.",
+    "conclusion": "We propose an algorithmic solution to MC-OCL"
+  }
+}

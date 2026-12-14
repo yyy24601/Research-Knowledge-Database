@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "1903.11329",
+  "doi": null,
+  "title": "Generalized Off-Policy Actor-Critic",
+  "year": 2019,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "350da6fc80000b61a690f779",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/1903.11329v8",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1903.11329v8",
+  "source_provider": "arxiv",
+  "source_identifier": "1903.11329",
+  "source_sha256": "d73a3b79d937e3279a59fc7687389f28587a5c317cf6a1d54c4b8457a61a28c4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A new objective, the counterfactual objective",
+    "motivation": "to unify existing objectives for off-policy policy gradient algorithms",
+    "key_insight": "Generalized Off-Policy Policy Gradient Theorem",
+    "methodology": "Generalized Off-Policy Policy Gradient Theorem",
+    "key_findings": "The Generalized Off-Policy Policy Gradient Theorem"
+  }
+}

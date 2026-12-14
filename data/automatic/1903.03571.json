@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "1903.03571",
+  "doi": null,
+  "title": "Rates of Convergence for Sparse Variational Gaussian Process Regression",
+  "year": 2019,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "compression"
+  ],
+  "paper_id": "a8bfcb8f5c14d110b854d955",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/1903.03571v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1903.03571v3",
+  "source_provider": "arxiv",
+  "source_identifier": "1903.03571",
+  "source_sha256": "e7bedfa65f88d751f7d565067675a3108d3ce54680ecdda9e256b0d0a2672e50",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a method for estimating the KL divergence to Gaussian process posteriors using a Gaussian process posterior.",
+    "research_problem": "Gaussian process posteriors can truly be approximated cheaply",
+    "motivation": "to improve the computational complexity of Gaussian process posteriors",
+    "key_insight": "Gaussian process posteriors can truly be approximated cheaply"
+  }
+}

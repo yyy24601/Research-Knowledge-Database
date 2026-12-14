@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "1908.02831",
+  "doi": null,
+  "title": "Visualizing the PHATE of Neural Networks",
+  "year": 2019,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "6120455e27fe1763cfb6f4a2",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/1908.02831v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1908.02831v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1908.02831",
+  "source_sha256": "c9f36d380f672bba0a4a1fe5d28f3edf0adfd2dd73ed96327aa057d2d5299603",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "Understanding why and how certain neural networks outperform others",
+    "motivation": "to understand why and how certain neural networks outperform others",
+    "conclusion": "We demonstrate M-PHATE with two vignettes: continual learning and generalization",
+    "research_gap": "a novel visualization algorithm that reveals the internal geometry of neural networks"
+  }
+}
