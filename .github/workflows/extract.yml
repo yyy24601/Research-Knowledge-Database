@@ -1,4 +1,4 @@
-name: RKD private knowledge extraction
+name: RKD continuous knowledge extraction
 on:
   push:
     branches: [main]
@@ -14,7 +14,7 @@ concurrency:
 jobs:
   extract:
     runs-on: ubuntu-latest
-    timeout-minutes: 315
+    timeout-minutes: 245
     permissions:
       contents: write
     env:
@@ -25,8 +25,10 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
-      - name: Reserve bounded compute budget
+      - name: Verify visibility and reserve session
         id: budget
+        env:
+          RKD_REPO_TOKEN: ${{ github.token }}
         shell: bash
         run: |
           set -euo pipefail
