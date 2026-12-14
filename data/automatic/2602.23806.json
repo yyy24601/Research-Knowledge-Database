@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2602.23806",
+  "doi": null,
+  "title": "See, Act, Adapt: Active Perception for Unsupervised Cross-Domain Visual Adaptation via Personalized VLM-Guided Agent",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "de7bfa7e98552c66a0dcec98",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2602.23806v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.23806v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.23806",
+  "source_sha256": "14b3c57c336304c77a55f7b4397c33a43b3b296f3a20da1b91dd52b2d295331c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Sea$2$ (See, Act, Adapt)",
+    "research_question": "A paradigm shift through Sea$2$ (See, Act, Adapt)",
+    "motivation": "A paradigm shift through Sea$2$",
+    "novelty": "Sea$2$ (See, Act, Adapt)",
+    "research_gap": "A paradigm shift through Sea$2$ (See, Act, Adapt)",
+    "key_insight": "Sea$2$ (See, Act, Adapt)",
+    "contributions": "Sea$2$ (See, Act, Adapt)"
+  }
+}

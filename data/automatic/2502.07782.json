@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2502.07782",
+  "doi": null,
+  "title": "A Flag Decomposition for Hierarchical Datasets",
+  "year": 2025,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "06ec97f1593bd545a503cc62",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2502.07782v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.07782v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.07782",
+  "source_sha256": "a3ab5d9272ac30aa128ca58c78377fb6796460e62238a9a3e93d3a6583cf549b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A general algorithm to factorize and work with hierarchical datasets",
+    "motivation": "to factorize and work with hierarchical datasets",
+    "key_insight": "A general algorithm to factorize and work with hierarchical datasets",
+    "contributions": "A general algorithm to factorize and work with hierarchical datasets",
+    "key_findings": "A general algorithm to factorize and work with hierarchical datasets"
+  }
+}

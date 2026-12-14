@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2505.23744",
+  "doi": null,
+  "title": "Boosting Domain Incremental Learning: Selecting the Optimal Parameters is All You Need",
+  "year": 2025,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "domain-il"
+  ],
+  "paper_id": "088ac805f4e2839d156fd16e",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2505.23744v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.23744v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.23744",
+  "source_sha256": "debfd5fec7befb9ac00ad0f7a679e30e7b766ee7f6cf4ca14854e7550a44d7a8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "SOYO is a lightweight framework that improves domain selection in PIDIL.",
+    "motivation": "to improve parameter selection accuracy",
+    "conclusion": "SOYO improves domain selection in PIDIL"
+  }
+}

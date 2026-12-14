@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2605.04712",
+  "doi": null,
+  "title": "SPHERE: Mitigating the Loss of Spectral Plasticity in Mixture-of-Experts for Deep Reinforcement Learning",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "expert-routing",
+    "modular"
+  ],
+  "paper_id": "de537fc21324e7e4a4b9c481",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2605.04712v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.04712v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.04712",
+  "source_sha256": "4bc183fed2834aacd9b4f29ce465c743bb88e930a7135381c76f7bd2f0553782",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We formalize the plasticity loss in Mixture-of-Experts policies as a loss of spectral plasticity. We propose a practical Parseval penalty for MoE policies that alleviates the loss of",
+    "research_problem": "plasticity loss in Mixture-of-Experts policies",
+    "motivation": "to improve the performance of Mixture-of-Experts policies"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2602.16093",
+  "doi": null,
+  "title": "Updating Parametric Knowledge with Context Distillation Retains Post-Training Capabilities",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "regularization"
+  ],
+  "paper_id": "ed59dd4959defa83b068802a",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2602.16093v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.16093v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.16093",
+  "source_sha256": "f71d4eab8d4526022c1b215cd031a8dd88a8ab386224db68749791b71ae25c87",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose Distillation via Split Contexts (DiSC) for continual knowledge adaptation.",
+    "research_problem": "Distillation via Split Contexts",
+    "motivation": "to address the need for continual adaptation",
+    "novelty": "Distillation via Split Contexts",
+    "conclusion": "Distillation via Split Contexts",
+    "key_insight": "Distillation via Split Contexts",
+    "contributions": "Distillation via Split Contexts",
+    "methodology": "Distillation via Split Contexts",
+    "key_findings": "Distillation via Split Contexts"
+  }
+}

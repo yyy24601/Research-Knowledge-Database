@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2506.22375",
+  "doi": null,
+  "title": "Exploiting Vision Language Model for Training-Free 3D Point Cloud OOD Detection via Graph Score Propagation",
+  "year": 2025,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "093b8528d746c64e1161e0de",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2506.22375v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.22375v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.22375",
+  "source_sha256": "1ada67dcd963b794eca52540de45481ce04cc99b8e075e4cb0c65e5c3a161907",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A training-free framework for 3D point cloud OOD detection.",
+    "research_problem": "A training-free framework that leverages Vision-Language Models for effective OOD detection in 3D point clouds",
+    "research_question": "A training-free framework that leverages Vision-Language Models for effective OOD detection in 3D point clouds",
+    "motivation": "A training-free framework for 3D point cloud OOD detection",
+    "novelty": "A training-free framework that leverages Vision-Language Models for effective OOD detection in 3D point clouds.",
+    "research_gap": "A training-free framework that leverages Vision-Language Models for effective OOD detection in 3D point clouds",
+    "key_insight": "A training-free framework that leverages Vision-Language Models for effective OOD detection in 3D point clouds",
+    "contributions": "A training-free framework that leverages Vision-Language Models for effective OOD detection in 3D point clouds",
+    "key_findings": "A training-free framework that leverages Vision-Language Models for effective OOD detection in 3D point clouds"
+  }
+}

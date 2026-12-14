@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2602.17559",
+  "doi": null,
+  "title": "Revisiting Weight Regularization for Low-Rank Continual Learning",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "continual-learning",
+    "parameter-efficient",
+    "parameter-efficient-adaptation",
+    "regularization"
+  ],
+  "paper_id": "f2dd90765e319b71f3ec8f0b",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2602.17559v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.17559v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.17559",
+  "source_sha256": "1e4f7456f24ac765170e8c7f32bb6782201ee6f5b636a990be7642ac4ff907dc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We revisit weight regularization in low-rank continuous learning as a new perspective for mitigating task interference in PECL.",
+    "research_problem": "weight regularization in parameter-efficient continual learning",
+    "motivation": "to mitigate task interference in parameter-efficient continual learning",
+    "novelty": "weight regularization in low-rank continuous learning",
+    "contributions": "weight regularization in parameter-efficient continual learning",
+    "key_findings": "Weight regularization remains an effective mechanism for mitigating task interference in parameter-efficient continual learning"
+  }
+}

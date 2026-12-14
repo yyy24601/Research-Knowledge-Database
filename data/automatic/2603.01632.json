@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2603.01632",
+  "doi": null,
+  "title": "DeLo: Dual Decomposed Low-Rank Experts Collaboration for Continual Missing Modality Learning",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "modular",
+    "parameter-efficient",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "c9cde4bdfa7b3c4991f57298",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2603.01632v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.01632v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.01632",
+  "source_sha256": "eb846fe61e474f739097b70ab31c6dd497d4972173c3c04d651ef04fbb286d9c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Continual Missing Modality Learning",
+    "research_question": "A novel dual-decomposed low-rank expert architecture for CMML",
+    "motivation": "To improve CMML learning",
+    "novelty": "A novel dual-decomposed low-rank expert architecture for CMML",
+    "key_insight": "A novel dual-decomposed low-rank expert architecture for CMML"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2509.22562",
+  "doi": null,
+  "title": "Activation Function Design Sustains Plasticity in Continual Learning",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "RRL",
+    "continual-learning",
+    "domain-generalization"
+  ],
+  "paper_id": "d51e623d00dd95ebdd5ef5a3",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2509.22562v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.22562v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.22562",
+  "source_sha256": "e82e941c09cecaffb962767d776e0d912f3f86339456bed5cfed9d25fdecab46",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a nonlinearity-based architecture-agnostic design for a nonlinearity-based architecture-agnostic design for continuous learning.",
+    "motivation": "to improve the design of continuous learning",
+    "contributions": "The role of the non-linearity in continual learning"
+  }
+}

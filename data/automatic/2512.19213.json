@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2512.19213",
+  "doi": null,
+  "title": "InvCoSS: Inversion-driven Continual Self-supervised Learning in Medical Multi-modal Image Pre-training",
+  "year": 2026,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "f7f8e416608ef5ab8e11b055",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2512.19213v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.19213v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.19213",
+  "source_sha256": "4cdff6154aa4528c30dce2eaefacc443db4dc09fdf4bf9a2de0f844c72ba620b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "InvCoSS is a continuous self-supervised learning framework for medical multi-modal image pre-training."
+  }
+}

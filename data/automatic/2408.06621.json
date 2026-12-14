@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2408.06621",
+  "doi": null,
+  "title": "Towards Robust and Parameter-Efficient Knowledge Unlearning for LLMs",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "090d25e7a711267ac9a53eb4",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2408.06621v5",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2408.06621v5",
+  "source_provider": "arxiv",
+  "source_identifier": "2408.06621",
+  "source_sha256": "ae93523cc4bdf348853ef0747942dc7570c7894ac6197dc76f5ca8b2c1845c11",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Low-rank Knowledge Unlearning",
+    "research_question": "We propose Low-rank Knowledge Unlearning (LoKU)",
+    "motivation": "to remove sensitive information without retraining from scratch",
+    "novelty": "Low-rank Knowledge Unlearning",
+    "conclusion": "Low-rank Knowledge Unlearning",
+    "research_gap": "Low-rank Knowledge Unlearning",
+    "key_insight": "Low-rank Knowledge Unlearning",
+    "contributions": "Low-rank Knowledge Unlearning",
+    "methodology": "Low-rank Knowledge Unlearning",
+    "key_findings": "Low-rank Knowledge Unlearning"
+  }
+}

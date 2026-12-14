@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2605.16967",
+  "doi": null,
+  "title": "Expandable, Compressible, Mineable: Open-World Thermal Image Restoration",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "compression"
+  ],
+  "paper_id": "d0c32fb3c49f7ff511215ad1",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2605.16967v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.16967v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.16967",
+  "source_sha256": "f906c5a43185020b8e3bfa1e64216dc9fc0fbd0a667fc86082913f8d998a2a82",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "ECMRNet is an Expandable, Compressible, and Mineable Restoration Network for Open-World Thermal Infrared Image Degradation.",
+    "conclusion": "ECMRNet achieves superior overall performance across diverse single and compound degradations",
+    "key_findings": "ECMRNet achieves superior overall performance across diverse single and compound degradations"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2512.08606",
+  "doi": null,
+  "title": "Decoupling Template Bias in CLIP: Harnessing Empty Prompts for Enhanced Few-Shot Learning",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "d25f4920c32f745c287a57f3",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2512.08606v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.08606v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.08606",
+  "source_sha256": "8956e0834a48cd3ad0b1a23e50f605fd35cd78ed7f73cb47e7e80ff97e7b4f5c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A framework for decoupling template-sample similarity in CLIP encoders.",
+    "research_question": "A framework that uses empty prompts",
+    "motivation": "To improve CLIP's accuracy and robustness",
+    "novelty": "A template correction method that significantly reduces performance fluctuations caused by TSS",
+    "key_insight": "A framework that uses empty prompts",
+    "contributions": "A framework that uses empty prompts",
+    "key_findings": "A template correction method that reduces template-sample similarity"
+  }
+}

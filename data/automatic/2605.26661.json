@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2605.26661",
+  "doi": null,
+  "title": "Respecting Modality Gap in Post-hoc Out-of-distribution Detection with Pre-trained Vision-Language Models",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "online-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "d1eff03a22485f189451e5bc",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2605.26661v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.26661v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.26661",
+  "source_sha256": "5159ae130fbda8a4f8491d2b9d9cb96141efd4beac3033221283528f426d514c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A new state of the art in out-of-distribution detection",
+    "research_question": "A new state of the art in out-of-distribution detection",
+    "motivation": "A new state of the art in out-of-distribution detection",
+    "novelty": "A new state of the art in out-of-distribution detection",
+    "research_gap": "A new state of the art in out-of-distribution detection",
+    "contributions": "A new state of the art in out-of-distribution detection",
+    "methodology": "Online pseudo-supervised framework",
+    "key_findings": "A new state of the art"
+  }
+}

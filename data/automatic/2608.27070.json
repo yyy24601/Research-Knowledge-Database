@@ -1,0 +1,41 @@
+{
+  "arxiv_id": "2608.27070",
+  "doi": null,
+  "title": "Unifying Detection and Adaptation in Task-Free Continual Learning",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "continual-learning",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "fc20848d0d19e46881f6ec31",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2608.27070v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.27070v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.27070",
+  "source_sha256": "b8aca8d883e7778b13ab895deb3057708e2e6a64eb8c601387076d46edb227ee",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a textbfFisher-guided textbfunified framework for batch-level task detection and parameter-efficient continual adaptation.",
+    "research_problem": "A framework for batch-level task detection and parameter-efficient continual adaptation.",
+    "research_question": "We propose a textbfFisher-guided textbfunified (textbfFiUni) framework for batch-level task detection and parameter",
+    "motivation": "A framework for batch-level task detection and parameter-efficient continual adaptation.",
+    "novelty": "We propose a textbfFisher-guided textbfunified framework for batch-level task detection and parameter-efficient continual adaptation.",
+    "conclusion": "We propose a textbfFisher-guided textbfunified framework for batch-level task detection and parameter-efficient continual adaptation.",
+    "research_gap": "A framework for batch-level task detection and parameter-efficient continual adaptation.",
+    "key_insight": "A framework for batch-level task detection and parameter-efficient continual adaptation.",
+    "contributions": "A framework for batch-level task detection and parameter-efficient continual adaptation",
+    "methodology": "textbfFisher-guided textbfunified (textbfFiUni) framework for batch-level task detection and parameter-efficient continual",
+    "key_findings": "We propose a textbfFisher-guided textbfunified framework for batch-level task detection and parameter-efficient continual adaptation."
+  }
+}

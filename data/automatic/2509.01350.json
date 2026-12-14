@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2509.01350",
+  "doi": null,
+  "title": "Error Notebook-Guided, Training-Free Part Retrieval in 3D CAD Assemblies via Vision-Language Models",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "c83c69e1eccd47b59072f8be",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2509.01350v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.01350v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.01350",
+  "source_sha256": "0f71c46f95c8962e1021a6e604545680975cf66aff859ba0cb896e8ac4ecfd1e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A 2-stage framework with inference-time adaptation"
+  }
+}

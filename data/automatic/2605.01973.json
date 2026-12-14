@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2605.01973",
+  "doi": null,
+  "title": "Learn-To-Learn on Arbitrary Textual Conditioning: A Hypernetwork-Driven Meta-Gated LLM",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "fc8a8e16c8c5f4d8c37fe990",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2605.01973v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.01973v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.01973",
+  "source_sha256": "d310bcec5b2bcca395ab18c28d6f73b48703ab79e6432e22e872b22cb031ca3f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "meta-gating mechanism that adaptively adjusts the nonlinearity of FFN",
+    "key_findings": "meta-gating mechanism that adaptively adjusts the nonlinearity of FFN"
+  }
+}

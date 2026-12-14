@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2610.11167",
+  "doi": null,
+  "title": "PIVOT: Perplexity-Informed KD-to-RL Transition Scheduling for Vertical-Domain Few-Shot Distillation",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "c8172e83abff8c1b11380b7d",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2610.11167v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.11167v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.11167",
+  "source_sha256": "864db97b9e67300d774364c36e6ba51a0f3e7862a2c920e476e6df3f5aadaf97",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "PIVOT is a dynamic transition framework that enables a dynamic learning environment to achieve higher downstream performance and a more stable training dynamics.",
+    "conclusion": "PIVOT is a dynamic transition framework that moves samples between OPD and GRPO according to teacher-evaluated sequence perplexity."
+  }
+}

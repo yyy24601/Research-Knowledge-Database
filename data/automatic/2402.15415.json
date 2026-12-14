@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2402.15415",
+  "doi": null,
+  "title": "Understanding Catastrophic Forgetting In LoRA via Mean-Field Attention Dynamics",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "ee0a9fc5aac6352e40e47d11",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2402.15415v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.15415v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.15415",
+  "source_sha256": "5bfdc85db48e09355222ae8b6319f309b53d51373feda378f34d4d8c79da9abb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To study forgetting through a tractable _mean-field self-attention_ toy model",
+    "methodology": "a low-rank perturbation"
+  }
+}

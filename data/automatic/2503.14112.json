@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2503.14112",
+  "doi": null,
+  "title": "Condensing Action Segmentation Datasets via Generative Network Inversion",
+  "year": 2025,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "0ceb526474aca84995e3ea6c",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2503.14112v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.14112v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.14112",
+  "source_sha256": "f33f525f3b64c9c83bf2eac03593f775f9bd61544cabc93f100acd1c91f7b94f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A condensing framework for temporal action segmentation.",
+    "research_problem": "A condensation framework for procedural video datasets",
+    "research_question": "A condensation framework for procedural video datasets",
+    "motivation": "A condensing approach for temporal action segmentation",
+    "novelty": "A condensing framework for procedural video datasets",
+    "conclusion": "A condensing framework for procedural video datasets",
+    "key_insight": "A condensation framework for procedural video datasets",
+    "methodology": "A condensation framework for procedural video datasets",
+    "key_findings": "A condensing framework for temporal action segmentation"
+  }
+}

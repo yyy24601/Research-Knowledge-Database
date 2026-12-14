@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2512.08333",
+  "doi": null,
+  "title": "Robust Finetuning of Vision-Language-Action Robot Policies via Parameter Merging",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "foundation-model",
+    "model-merging"
+  ],
+  "paper_id": "d8bb8eaae9d8aa7b82540415",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2512.08333v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.08333v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.08333",
+  "source_sha256": "4a229beaa2c0e8846598c4f3eed2766cbd3ae5a5d58a7a39f31b6c2814a35cee",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the generalist robot policy"
+  }
+}

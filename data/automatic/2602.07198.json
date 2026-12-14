@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2602.07198",
+  "doi": null,
+  "title": "Condition Matters in Full-head 3D GANs",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "ea8ea1e22427d6aefa659402",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2602.07198v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.07198v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.07198",
+  "source_sha256": "0ddc674c5129549936b5cd14322d3973bf57a5ff294d03ea5dfbe80e6ceaa0ac",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new synthetic frontal face dataset to decouple the generative capability of 3D heads from the viewing direction.",
+    "motivation": "To improve the global coherence of 3D GANs",
+    "methodology": "A novel synthetic head image dataset"
+  }
+}

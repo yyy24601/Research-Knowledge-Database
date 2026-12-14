@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2506.23508",
+  "doi": null,
+  "title": "Why Reinforcement Fine-Tuning Enables MLLMs Preserve Prior Knowledge Better: A Data Perspective",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "d74660fdf1a696a2ffc2e68e",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2506.23508v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.23508v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.23508",
+  "source_sha256": "a1b29046bd1c25d1d8b56c088ad9dde8e8e7255394f974bcddfb5a73510ec166",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We study the effects of jigsaw puzzles on prior knowledge and learn a new approach to preserving prior knowledge.",
+    "research_problem": "We study the behavior of Supervised Fine-Tuning and Reinforcement Fine-Tuning on the open-source Qwen2.5-VL series.",
+    "research_question": "We study the behavior of Supervised Fine-Tuning and Reinforcement Fine-Tuning on the open-source Qwen2.5-VL series.",
+    "motivation": "To improve the learning dynamics of jigsaw puzzles",
+    "novelty": "We study the behavior of Supervised Fine-Tuning and Reinforcement Fine-Tuning on the open-source Qwen2.5-VL series.",
+    "conclusion": "We study the behavior of Supervised Fine-Tuning and Reinforcement Fine-Tuning on the open-source Qwen2.5-VL series.",
+    "research_gap": "We study the behavior of Supervised Fine-Tuning and Reinforcement Fine-Tuning on the open-source Qwen2.5-VL series.",
+    "key_insight": "We study the behavior of Supervised Fine-Tuning and Reinforcement Fine-Tuning on the open-source Qwen2.5-VL series.",
+    "contributions": "We study the behavior of Supervised Fine-Tuning and Reinforcement Fine-Tuning on the open-source Qwen2.5-VL series.",
+    "methodology": "We study the behavior of Supervised Fine-Tuning and Reinforcement Fine-Tuning on the open-source Qwen2.5-VL series.",
+    "key_findings": "We study the behavior of Supervised Fine-Tuning and Reinforcement Fine-Tuning on the open-source Qwen2.5-VL series."
+  }
+}

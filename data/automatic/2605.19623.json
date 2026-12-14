@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2605.19623",
+  "doi": null,
+  "title": "PrAda: Few-Shot Visual Adaptation for Text-Prompted Segmentation",
+  "year": 2026,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "e4bc49e13548ebbcba4844af",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2605.19623v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.19623v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.19623",
+  "source_sha256": "6b452d0152806d176a4245d0d0751665d5658f9dea5788ebcdb7edf8c41758b3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Prototype Adaptation for Text-prompted Segmentation",
+    "research_problem": "Prototype Adaptation for text-prompted Segmentation",
+    "motivation": "to learn class-specific prototypes"
+  }
+}

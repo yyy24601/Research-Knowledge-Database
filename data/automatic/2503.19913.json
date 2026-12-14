@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2503.19913",
+  "doi": null,
+  "title": "PartRM: Modeling Part-Level Dynamics with Large Cross-State Reconstruction Model",
+  "year": 2025,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "07b27a91aa9823691b737733",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2503.19913v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.19913v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.19913",
+  "source_sha256": "f220c92c1f7e7a2bce388da0260d0940f2fc47ec00c40e8710b3a4e58b943a05",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to overcome data scarcity"
+  }
+}

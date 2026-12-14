@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2604.04857",
+  "doi": null,
+  "title": "The Blind Spot of Adaptation: Quantifying and Mitigating Forgetting in Fine-tuned Driving Models",
+  "year": 2026,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "df9f2223de33e85aa405089e",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2604.04857v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.04857v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.04857",
+  "source_sha256": "19401297ceeb4877fd54243e3e7b9a148c6f215c22dc8e6c24cf34b03b41f826",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel framework that circumvents knowledge degradation by shifting adaptation from weight to prompt space.",
+    "motivation": "to quantify catastrophic forgetting in autonomous driving",
+    "conclusion": "We propose the Drive Expert Adapter (DEA)",
+    "contributions": "The first systematic investigation into catastrophic forgetting in autonomous driving"
+  }
+}

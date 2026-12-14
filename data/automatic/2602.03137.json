@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2602.03137",
+  "doi": null,
+  "title": "FSOD-VFM: Few-Shot Object Detection with Vision Foundation Models and Graph Diffusion",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "eed6e88af812bcf07a3f7415",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2602.03137v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.03137v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.03137",
+  "source_sha256": "3e93224d1ea4f30d9bf085e32afa0d07af7e52a6c2636f0d598e52f4aa3c3473",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "FSOD-VFM: Few-Shot Object Detectors with Vision Foundation Models",
+    "research_problem": "FSOD-VFM: Few-Shot Object Detectors with Vision Foundation Models",
+    "motivation": "to tackle the challenge of few-shot object detection",
+    "novelty": "FSOD-VFM: Few-Shot Object Detectors with Vision Foundation Models",
+    "conclusion": "FSOD-VFM: Few-Shot Object Detectors with Vision Foundation Models",
+    "contributions": "FSOD-VFM: Few-Shot Object Detectors with Vision Foundation Models",
+    "key_findings": "FSOD-VFM: Few-Shot Object Detectors with Vision Foundation Models"
+  }
+}

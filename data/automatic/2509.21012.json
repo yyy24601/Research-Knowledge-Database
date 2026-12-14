@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2509.21012",
+  "doi": null,
+  "title": "Mechanism of Task-oriented Information Removal in In-context Learning",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "e4a4bc9b794eced3a5f092c5",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2509.21012v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.21012v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.21012",
+  "source_sha256": "5e9e301d89967ed7fae190b33b13733ac69335491f8d93af539ad0741b71d7ec",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel perspective of information removal in in-context learning.",
+    "research_problem": "We investigate the mechanism through a novel perspective of information removal.",
+    "research_question": "The inner mechanism of In-context Learning",
+    "motivation": "To explore the mechanism of information removal in In-context Learning.",
+    "novelty": "We propose a novel perspective of information removal in In-context Learning.",
+    "conclusion": "We propose a novel perspective of information removal in In-context Learning.",
+    "key_insight": "We propose a novel perspective of information removal in In-context Learning.",
+    "contributions": "We propose a novel perspective of information removal in In-context Learning.",
+    "methodology": "A novel perspective of information removal"
+  }
+}

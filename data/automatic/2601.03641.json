@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2601.03641",
+  "doi": null,
+  "title": "Agent-Dice: Disentangling Knowledge Updates via Geometric Consensus for Agent Continual Learning",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "dbbef21c97cc253b026afd84",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2601.03641v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.03641v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.03641",
+  "source_sha256": "1f0592eb3fbfbf8cd2842a6f873ebac8773bf86f66f12dd1376a894f749606df",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to address the stability-plasticity dilemma"
+  }
+}

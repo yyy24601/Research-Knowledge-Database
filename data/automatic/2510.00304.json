@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2510.00304",
+  "doi": null,
+  "title": "Barriers for Learning in an Evolving World: Mathematical Understanding of Loss of Plasticity",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "d886961bac99b2fb35daa8f3",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2510.00304v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.00304v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.00304",
+  "source_sha256": "0ab6dc509ef0e5e4bbf982f26b204634767c267e55419a0f6f462c6d42c8945a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A first-principles investigation of loss of plasticity in gradient-based learning.",
+    "research_question": "A first-principles investigation of loss of plasticity in gradient-based learning",
+    "motivation": "To investigate loss of plasticity in gradient-based learning",
+    "novelty": "A first-principles investigation of loss of plasticity in gradient-based learning",
+    "contributions": "First-principles investigation of loss of plasticity in gradient-based learning",
+    "methodology": "A first-principles investigation of loss of plasticity in gradient-based learning"
+  }
+}

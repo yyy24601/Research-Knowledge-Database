@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2510.14543",
+  "doi": null,
+  "title": "Exploring Cross-Modal Flows for Few-Shot Learning",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "fd44e958a22fb2fd869f1029",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2510.14543v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.14543v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.14543",
+  "source_sha256": "80b2ee75f8867a9abbefa57b713e2559f927e44145a44f957719864068b1d976",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a multi-step adjustment approach by learning a cross-modal velocity field.",
+    "motivation": "to learn a cross-modal velocity field"
+  }
+}

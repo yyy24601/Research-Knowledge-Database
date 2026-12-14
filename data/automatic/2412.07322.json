@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2412.07322",
+  "doi": null,
+  "title": "ConceptSearch: Towards Efficient Program Search Using LLMs for Abstraction and Reasoning Corpus (ARC)",
+  "year": 2025,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "07c98a7878333364ee7ad9bc",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2412.07322v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2412.07322v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2412.07322",
+  "source_sha256": "0ad097157b966d3e8773f59a0f5934ecf5969348a8b0f36c40c17ebf9a786150",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "key_findings": "ConceptSearch achieves a significant performance improvement over direct prompting with GPT-4"
+  }
+}

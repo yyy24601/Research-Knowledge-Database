@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2511.09515",
+  "doi": null,
+  "title": "WMPO: World Model-based Policy Optimization for Vision-Language-Action Models",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "eb5b70662a2e560d3871cc3e",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2511.09515v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.09515v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.09515",
+  "source_sha256": "65f54ab3820a3027acb2e92c04d89cae1bb7aaf05f6153d9f21a03575976c768",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "World-Model-based Policy Optimization",
+    "research_question": "World-Model-based Policy Optimization",
+    "motivation": "to improve the quality of learning",
+    "novelty": "World-Model-based Policy Optimization",
+    "conclusion": "We introduce World-Model-based Policy Optimization (WMPO)",
+    "research_gap": "relying on expert demonstrations",
+    "key_insight": "World-Model-based Policy Optimization",
+    "contributions": "World-Model-based Policy Optimization",
+    "methodology": "World-Model-based Policy Optimization",
+    "key_findings": "robust generalization and lifelong learning capabilities"
+  }
+}

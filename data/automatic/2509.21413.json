@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2509.21413",
+  "doi": null,
+  "title": "Null-Space Filtering for Data-Free Continual Model Merging: Preserving Stability, Promoting Plasticity",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "e9b4435840e251812bf26a15",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2509.21413v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.21413v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.21413",
+  "source_sha256": "de040a339f7f98fbd95c1323ef244c913881e02c3dbb3e6b9e73a4ee9464e56f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to bridge data-level desiderata with parameter-space optimization"
+  }
+}

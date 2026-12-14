@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2604.08617",
+  "doi": null,
+  "title": "From Selection to Scheduling: Federated Geometry-Aware Correction Makes Exemplar Replay Work Better under Continual Dynamic Heterogeneity",
+  "year": 2026,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "model-compression",
+    "replay"
+  ],
+  "paper_id": "ed322b255e5205a5451f8a19",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2604.08617v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.08617v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.08617",
+  "source_sha256": "225f585f97e4097bd639dba5ffb7b9292eede257b9783aa90e5a3b41e4ea259c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A Federated gEometry-Aware correcTion method for preserving representative samples from past tasks.",
+    "motivation": "A Federated gEometry-Aware correcTion method"
+  }
+}

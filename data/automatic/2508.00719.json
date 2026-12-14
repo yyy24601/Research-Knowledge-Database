@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2508.00719",
+  "doi": null,
+  "title": "DAMR: Efficient and Adaptive Context-Aware Knowledge Graph Question Answering with LLM-Guided MCTS",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "e4173cd2f66ac62b896ba752",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2508.00719v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.00719v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.00719",
+  "source_sha256": "cdb24f7afad9b3fc6ea4d627c3174620b01777aa7d2e791eae6ea3a1e05cfbb3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel framework for a contextually adaptive grammatical reasoning framework that integrates LLM-guided Monte Carlo Tree Search with adaptive path evaluation.",
+    "research_problem": "A novel framework that integrates LLM-guided Monte Carlo Tree Search with adaptive path evaluation",
+    "research_question": "A novel framework that integrates LLM-guided Monte Carlo Tree Search with adaptive path evaluation",
+    "motivation": "A novel framework that integrates LLM-guided Monte Carlo Tree Search with adaptive path evaluation",
+    "novelty": "A novel framework that integrates LLM-guided Monte Carlo Tree Search with adaptive path evaluation",
+    "conclusion": "A novel framework that integrates LLM-guided Monte Carlo Tree Search with adaptive path evaluation",
+    "research_gap": "A novel framework that integrates LLM-guided Monte Carlo Tree Search with adaptive path evaluation",
+    "key_insight": "A novel framework that integrates LLM-guided Monte Carlo Tree Search with adaptive path evaluation",
+    "contributions": "Dynamically Adaptive MCTS-based Reasoning",
+    "key_findings": "A novel framework that integrates LLM-guided Monte Carlo Tree Search with adaptive path evaluation"
+  }
+}

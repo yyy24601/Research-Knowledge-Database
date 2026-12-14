@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2411.14743",
+  "doi": null,
+  "title": "FOCUS: Knowledge-enhanced Adaptive Visual Compression for Few-shot Whole Slide Image Classification",
+  "year": 2025,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "06fb0e31c6c05186b4c72c76",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2411.14743v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2411.14743v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2411.14743",
+  "source_sha256": "e69053fb6ad2b62161c264f4e3c2003244f4c2c4b7dbd1467ea49941f2bd056b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve cancer diagnosis",
+    "conclusion": "FOCUS is a knowledge-enhanced adaptive visual compression framework"
+  }
+}

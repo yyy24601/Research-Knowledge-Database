@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2507.05386",
+  "doi": null,
+  "title": "Reinforcement Fine-Tuning Naturally Mitigates Forgetting in Continual Post-Training",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "cf46942b9a7163a14d1d983d",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2507.05386v6",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.05386v6",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.05386",
+  "source_sha256": "78ed7eec2f331b65d5cd62f84f96d0e9b0fd0c77aa91a3f18a1ad35764dba090",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A comparative analysis of two core post-training paradigms",
+    "conclusion": "Reinforcement fine-tuning improves knowledge retention during continuous post-training",
+    "key_findings": "Reinforcement fine-tuning (RFT) improves knowledge retention during continuous post-training"
+  }
+}

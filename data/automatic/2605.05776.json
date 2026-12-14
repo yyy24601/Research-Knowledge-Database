@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2605.05776",
+  "doi": null,
+  "title": "HEDP: A Hybrid Energy-Distance Prompt-based Framework for Domain Incremental Learning",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "domain-il",
+    "parameter-efficient"
+  ],
+  "paper_id": "c7a6ea1cb8703a07390dbc70",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2605.05776v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.05776v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.05776",
+  "source_sha256": "75a1cbb6def4402242565f9cfa18bb317e4f315a40bf9510e1ce16d3d901cb41",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Hybrid Energy-Distance Prompt is a domain-incremental framework inspired by Helmholtz free energy.",
+    "motivation": "to improve domain-incremental learning",
+    "novelty": "Hybrid Energy-Distance Prompt",
+    "conclusion": "Hybrid Energy-Distance Prompt achieves superior performance on unseen domains",
+    "key_insight": "Hybrid Energy-Distance Prompt",
+    "contributions": "Hybrid Energy-Distance Prompt",
+    "methodology": "Hybrid Energy-Distance Prompt",
+    "key_findings": "Hybrid Energy-Distance Prompt"
+  }
+}
