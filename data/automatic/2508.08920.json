@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2508.08920",
+  "doi": null,
+  "title": "Exploring Cross-Stage Adversarial Transferability in Class-Incremental Continual Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "transfer"
+  ],
+  "paper_id": "56de57f995ea2627d86115a4",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2508.08920v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.08920v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.08920",
+  "source_sha256": "bf130c5a53535b179e4ef6ef26fbb94f30c9f1414a5b852f526fd3f0ddefde3a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A security issue in continuous learning.",
+    "research_problem": "a vulnerability to stage-transferred attacks",
+    "research_question": "a vulnerability to stage-transferred attacks",
+    "motivation": "to explore vulnerability to stage-transferred attacks",
+    "novelty": "Identify the vulnerability of continual learning methods to stage-transferred attacks",
+    "conclusion": "Identify the vulnerability to stage-transferred attacks",
+    "research_gap": "a vulnerability to stage-transferred attacks",
+    "key_insight": "a vulnerability to stage-transferred attacks",
+    "key_findings": "a stage-transferred attack"
+  }
+}

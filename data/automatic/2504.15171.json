@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2504.15171",
+  "doi": null,
+  "title": "Audio-Visual Class-Incremental Learning for Fish Feeding intensity Assessment in Aquaculture",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "56d84b113117887096693e22",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2504.15171v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.15171v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.15171",
+  "source_sha256": "41b96f372044702977ee217349594e1c067cde3dbe7d815b1d5f373deb0bc5ed",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We introduce AV-CIL-FFIA, a novel audio-visual class incremental learning framework that significantly outperforms single-modality methods.",
+    "motivation": "to improve fish feeding intensity assessment",
+    "novelty": "HAIL-FFIA is superior to SOTA methods on AV-CIL-FFIA",
+    "key_findings": "A novel audio-visual class incremental learning framework that significantly outperforms single-modality methods"
+  }
+}

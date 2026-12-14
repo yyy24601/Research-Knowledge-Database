@@ -1,0 +1,41 @@
+{
+  "arxiv_id": "2503.00515",
+  "doi": null,
+  "title": "Class-Independent Increment: An Efficient Approach for Multi-label Class-Incremental Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "80b515c0650e7580038d2916",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2503.00515v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.00515v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.00515",
+  "source_sha256": "cff47121f041cf74e8019eb433ff005e43232ae8ea6e7a322b5fa702eb8af3a2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a class-independent incremental network to learn multiple class-level embeddings for multi-label classification tasks.",
+    "research_problem": "A novel MLCIL approach called class-independent increment",
+    "research_question": "A novel MLCIL approach called class-independent increment",
+    "motivation": "to improve recognition performance and mitigate forgetting",
+    "novelty": "A novel class-independent incremental network",
+    "conclusion": "We propose a novel MLCIL approach called class-independent increment (CLIN)",
+    "research_gap": "A novel MLCIL approach called class-independent increment",
+    "key_insight": "A novel MLCIL approach called class-independent increment",
+    "contributions": "A novel MLCIL approach called class-independent increment",
+    "methodology": "A class-independent incremental network",
+    "key_findings": "A novel class-independent incremental network"
+  }
+}

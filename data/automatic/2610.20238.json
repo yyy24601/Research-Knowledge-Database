@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2610.20238",
+  "doi": null,
+  "title": "MAEM: Mitigating Recency Bias via a Replay-Free, Capacity-Controlled Dynamic Mixture of Experts for Class-Incremental Graph Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "graph-learning",
+    "modular",
+    "replay"
+  ],
+  "paper_id": "b7377657b5d0bb410c257949",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2610.20238v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.20238v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.20238",
+  "source_sha256": "d770a30ff5134dc30e4d5d193b10df0392bb3b2ef260bb668465ca3b32fa2eb8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "MAEM is a dynamic mixture-of-experts framework for class-incremental graph learning."
+  }
+}

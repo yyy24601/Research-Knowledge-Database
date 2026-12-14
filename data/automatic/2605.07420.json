@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2605.07420",
+  "doi": null,
+  "title": "SR$^2$-LoRA: Self-Rectifying Inter-layer Relations in Low-Rank Adaptation for Class-Incremental Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "parameter-efficient",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "d99739e396eff5f20bfa7a80",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2605.07420v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.07420v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.07420",
+  "source_sha256": "05701e0733efa249e56d2291791c527b54417cfbb69eeb37f7ecb9911c8cea65",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel approach to catastrophic forgetting by constraining inter-layer relation drift.",
+    "motivation": "to address catastrophic forgetting",
+    "novelty": "We propose a novel approach to mitigate catastrophic forgetting by constraining inter-layer relation drift.",
+    "conclusion": "We propose a novel approach to mitigate catastrophic forgetting by constraining inter-layer relation drift.",
+    "research_gap": "We propose a novel approach to mitigate catastrophic forgetting by constraining inter-layer relation drift.",
+    "key_insight": "We propose a novel approach to catastrophic forgetting by constraining inter-layer relation drift.",
+    "key_findings": "We propose a novel approach to mitigate catastrophic forgetting by constraining inter-layer relation drift."
+  }
+}

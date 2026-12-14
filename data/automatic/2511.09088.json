@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2511.09088",
+  "doi": null,
+  "title": "Improving Sustainability of Adversarial Examples in Class-Incremental Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "a984c6c8b087fb498d6becd4",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2511.09088v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.09088v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.09088",
+  "source_sha256": "385fb117aa6d6ca716717b8c0726c2765cd3af1b85b6ebbd59bb30c11a6d6c16",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a Semantic Correction Module to improve the robustness of current adversarial examples against CIL.",
+    "research_problem": "SAE to enhance the sustainability of current adversarial examples against CIL",
+    "research_question": "We propose SAE to enhance the sustainability of AEs against CIL",
+    "motivation": "To improve the sustainability of current adversarial examples against CIL",
+    "novelty": "We propose a Semantic Correction Module to improve the robustness of AE semantics against CIL.",
+    "conclusion": "We propose a Semantic Correction Module to enhance the sustainability of current adversarial examples against CIL.",
+    "research_gap": "We propose SAE to enhance the sustainability of AEs against CIL",
+    "methodology": "A Semantic Correction Module",
+    "key_findings": "We propose a Semantic Correction Module"
+  }
+}

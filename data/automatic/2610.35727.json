@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2610.35727",
+  "doi": null,
+  "title": "TRACE: Memory-Efficient Time Series Class-Incremental Learning via Temporal-Spectral Reconstruction",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "bfcfe4e728d759974dd850a4",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2610.35727v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.35727v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.35727",
+  "source_sha256": "c8ac8036be37040e629dd7ecfb31f46e52784017fc1a98e0674a8994315e6133",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To address the memory-efficient, replay-free, time series Class-Incremental Learning (TSCIL) limitations"
+  }
+}

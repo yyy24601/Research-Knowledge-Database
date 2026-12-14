@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2510.12107",
+  "doi": null,
+  "title": "DRL: Discriminative Representation Learning with Parallel Adapters for Class Incremental Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "parameter-efficient",
+    "representation"
+  ],
+  "paper_id": "b4ec9a641401dad77536d5b2",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2510.12107v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.12107v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.12107",
+  "source_sha256": "3532fa4bfc497c91e6e46f9273f757ce4b618301cc050b86839748de4ae29075",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose the Discriminative Representation Learning framework to address the challenges of incremental learning and improve performance in both training and inference.",
+    "research_question": "We propose the Discriminative Representation Learning framework to specifically address these challenges",
+    "motivation": "We propose the Discriminative Representation Learning framework to specifically address these challenges",
+    "novelty": "We propose the Discriminative Representation Learning framework to specifically address these challenges",
+    "conclusion": "We propose the Discriminative Representation Learning framework to specifically address these challenges.",
+    "research_gap": "We propose the Discriminative Representation Learning framework to specifically address these challenges",
+    "key_findings": "We propose the Discriminative Representation Learning framework to specifically address these challenges"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2509.06219",
+  "doi": null,
+  "title": "MCIGLE: Multimodal Exemplar-Free Class-Incremental Graph Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "c6d2b0580674e36ca71d5ded",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2509.06219v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.06219v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.06219",
+  "source_sha256": "d711047915ad77ab37e020f10b48d682bae43c1fef9df0370c6decc6162020d4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "MCIGLE is a novel framework for multimodal graph-structured learning.",
+    "conclusion": "MCIGLE balances accuracy and memory preservation"
+  }
+}

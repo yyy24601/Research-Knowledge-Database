@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2506.11038",
+  "doi": null,
+  "title": "MoTE: Mixture of Task-specific Experts for Pre-Trained ModelBased Class-incremental Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "foundation-model",
+    "modular"
+  ],
+  "paper_id": "cfaaf752a8e645935c574c88",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2506.11038v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.11038v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.11038",
+  "source_sha256": "03b268380227db4bdfd006da65cde561a95ac72055e6ce525977a42660698f6e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to address dimensional inconsistency"
+  }
+}

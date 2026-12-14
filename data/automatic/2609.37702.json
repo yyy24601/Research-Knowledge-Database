@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2609.37702",
+  "doi": null,
+  "title": "Width Expansion as a Method for Class Incremental Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "model-compression",
+    "modular"
+  ],
+  "paper_id": "be3186fd679dcc69826eaa1e",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2609.37702v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.37702v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.37702",
+  "source_sha256": "388959e7115f296139753c856dee89a0fae2f0b953636dc7110de494c6744401",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A dynamic width expansion method for Class Incremental Learning",
+    "research_problem": "Dynamic width expansion for Class Incremental Learning",
+    "motivation": "A dynamic width expansion method for Class Incremental Learning",
+    "conclusion": "Dynamic width expansion provides an effective and flexible strategy for Class Incremental Learning",
+    "contributions": "Dynamic width expansion for Class Incremental Learning",
+    "key_findings": "Dynamic width expansion provides an effective and flexible strategy for Class Incremental Learning"
+  }
+}

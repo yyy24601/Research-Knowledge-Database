@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2505.08528",
+  "doi": null,
+  "title": "GradMix: Gradient-based Selective Mixup for Robust Data Augmentation in Class-Incremental Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "a68516702e048f8bdbda4f7c",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2505.08528v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.08528v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.08528",
+  "source_sha256": "a13c18ef72ae4742a2c207333b8d3c90ec2c2d546b464abc80dfc6886557d9b5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the model performance"
+  }
+}

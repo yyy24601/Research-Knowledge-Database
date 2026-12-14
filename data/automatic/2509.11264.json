@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2509.11264",
+  "doi": null,
+  "title": "Cross-Domain Attribute Alignment with CLIP: A Rehearsal-Free Approach for Class-Incremental Unsupervised Domain Adaptation",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "domain-adaptation",
+    "foundation-model",
+    "replay"
+  ],
+  "paper_id": "55cd7755549e78d51068198d",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2509.11264v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.11264v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.11264",
+  "source_sha256": "aadd1e555e56d49626cb53cabd647a36da54514735c9ed47c5a9f64aed888c0a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Class-Incremental Unsupervised Domain Adaptation",
+    "motivation": "to mine and preserve domain-invariant and class-agnostic knowledge",
+    "methodology": "A method for CI-UDA"
+  }
+}

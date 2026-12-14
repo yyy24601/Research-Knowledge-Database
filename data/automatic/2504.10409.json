@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2504.10409",
+  "doi": null,
+  "title": "GPS: Distilling Compact Memories via Grid-based Patch Sampling for Efficient Online Class-Incremental Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "regularization"
+  ],
+  "paper_id": "861e4cbf6fda785ab324127d",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2504.10409v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.10409v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.10409",
+  "source_sha256": "59ef1b1b73be9db62f7d69b204b63c46d3731663998a8d26ed48b114e11dd73b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Grid-based Patch Sampling",
+    "research_question": "Grid-based Patch Sampling",
+    "motivation": "Grid-based Patch Sampling (GPS)",
+    "novelty": "Grid-based Patch Sampling",
+    "research_gap": "Grid-based Patch Sampling",
+    "key_insight": "Grid-based Patch Sampling",
+    "contributions": "Grid-based Patch Sampling",
+    "methodology": "Grid-based Patch Sampling",
+    "key_findings": "Grid-based Patch Sampling (GPS) can be seamlessly integrated into existing replay frameworks"
+  }
+}

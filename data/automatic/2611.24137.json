@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2611.24137",
+  "doi": null,
+  "title": "PatchAdaNet: Unsupervised class incremental learning using local patches and global adapters",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "parameter-efficient"
+  ],
+  "paper_id": "b5aee063e485712d34f1ba3f",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2611.24137v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.24137v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.24137",
+  "source_sha256": "ba80bb17ea9bddb93d68794f3f009e537cd250ee852dc1a92def0f9f852477ec",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve image classification",
+    "conclusion": "PatchAdaNet is an unsupervised class-incremental learning method for image classification"
+  }
+}

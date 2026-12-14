@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2611.17944",
+  "doi": null,
+  "title": "Differentially Private Federated Class-Incremental Learning for EEG Mental State Classification",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "federated-learning"
+  ],
+  "paper_id": "d7d102a2817148801d0c0d6c",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2611.17944v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.17944v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.17944",
+  "source_sha256": "56fa56e81858407e7f77264abc3b8eaa7a82eb097bef0e9954ddb2c81f2ab8fd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose differentially private federated class-incremental learning under differential privacy in a small-cohort regime.",
+    "research_problem": "differentially private federated class-incremental learning",
+    "motivation": "A federated class-incremental learning regime with a lagged adaptive FedProx term"
+  }
+}

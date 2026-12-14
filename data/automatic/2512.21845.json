@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2512.21845",
+  "doi": null,
+  "title": "Scalable Class-Incremental Learning Based on Parametric Neural Collapse",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "b86f34f5ff9010a49f90ade7",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2512.21845v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.21845v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.21845",
+  "source_sha256": "ed81e5b0b585a5d1a71ef1dc3f2b00021234f7b135bafefd8db5a0cf92abb779",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to address the need for structural efficiency",
+    "novelty": "Scalable class-incremental learning based on parametric neural collapse",
+    "research_gap": "Using neural collapse to extend an expanded model",
+    "key_insight": "Learning based on parametric neural collapse",
+    "contributions": "Scalable class-incremental learning based on parametric neural collapse",
+    "methodology": "Learning based on parametric neural collapse",
+    "key_findings": "Learning with neural collapse"
+  }
+}

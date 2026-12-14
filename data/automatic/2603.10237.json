@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2603.10237",
+  "doi": null,
+  "title": "One Adapter for All: Towards Unified Representation in Step-Imbalanced Class-Incremental Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "parameter-efficient",
+    "representation"
+  ],
+  "paper_id": "be6725d90af681f6c3551d08",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2603.10237v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.10237v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.10237",
+  "source_sha256": "50aee264f3b254bf7482325a5fbb3839035a22c1e26e1664b619e01e4cf05d11",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To address step imbalance",
+    "novelty": "One-A achieves competitive accuracy with significantly low inference overhead",
+    "conclusion": "One-A achieves competitive accuracy with significantly low inference overhead",
+    "key_findings": "One-A achieves competitive accuracy with significantly low inference overhead"
+  }
+}

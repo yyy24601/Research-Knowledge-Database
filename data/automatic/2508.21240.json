@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2508.21240",
+  "doi": null,
+  "title": "Class Incremental Continual Learning with Self-Organizing Maps and Synthetic Replay",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "0f403190356dfd39ce5a8ca7",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2508.21240v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.21240v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.21240",
+  "source_sha256": "b116603737c5697d024ce02beb6549ad7ff8d3599630089ba795de181fd38c3d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel generative continual learning framework based on self-organizing maps",
+    "research_question": "A novel generative continual learning framework based on self-organizing maps",
+    "motivation": "A generative continual learning framework based on self-organizing maps",
+    "key_insight": "A novel generative continual learning framework based on self-organizing maps",
+    "contributions": "generative continual learning framework",
+    "key_findings": "A novel generative continual learning framework based on self-organizing maps"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2501.15454",
+  "doi": null,
+  "title": "On the Discrimination and Consistency for Exemplar-Free Class Incremental Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "94e1a3a8235a02ea31945de2",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2501.15454v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.15454v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.15454",
+  "source_sha256": "c5d5a9ff11d2918087bd2678754b6be51460af6f61b4a985c09b582c9361a022",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel method for task-id prediction is proposed.",
+    "research_question": "A novel method termed DCNet",
+    "motivation": "to train task-specific models for a shared network",
+    "novelty": "The DCNet is a novel method for exemplar-free class incremental learning.",
+    "conclusion": "We propose a novel method termed DCNet.",
+    "key_findings": "The DCNet is a novel method for exemplar-free class incremental learning"
+  }
+}

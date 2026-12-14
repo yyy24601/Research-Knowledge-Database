@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2506.01545",
+  "doi": null,
+  "title": "Class Incremental Learning for Algorithm Selection",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "67978fb60c93c9c3e73f492a",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2506.01545v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.01545v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.01545",
+  "source_sha256": "e0e8d457230e2aaf6ac702077f3c8cae763ad665a8667818e5ed44b3e5da7fc0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Continuous Learning in streaming optimisation",
+    "novelty": "A viable approach to continual learning in streaming optimisation scenarios",
+    "conclusion": "We find that rehearsal-based methods significantly outperform other CIL methods.",
+    "contributions": "Continuous Learning in Optimisation",
+    "key_findings": "We find that rehearsal-based methods significantly outperform other CIL methods"
+  }
+}

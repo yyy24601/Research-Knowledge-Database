@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2504.18437",
+  "doi": null,
+  "title": "Enhancing Pre-Trained Model-Based Class-Incremental Learning through Neural Collapse",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "foundation-model"
+  ],
+  "paper_id": "5a29760f7832c78824ab7c35",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2504.18437v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.18437v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.18437",
+  "source_sha256": "84d88aca01729618dc09c5d53b080a2bc208e289697140a5b43cb142252fa899",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel approach to modeling feature evolution in pre-trained models through the lens of neural collapse (NC).",
+    "research_problem": "We propose a novel approach to modeling feature evolution in pre-trained models through the lens of neural collapse (NC)",
+    "motivation": "A novel approach to modeling feature evolution in pre-trained models",
+    "conclusion": "We propose a novel approach to modeling feature evolution in pre-trained models through the lens of neural collapse (NC)",
+    "research_gap": "We propose a novel approach to modeling feature evolution in pre-trained models through the lens of neural collapse (NC)",
+    "key_insight": "We propose a novel approach to modeling feature evolution in pre-trained models through the lens of neural collapse (NC)",
+    "contributions": "We propose a novel approach to modeling feature evolution in pre-trained models through the lens of neural collapse (NC)",
+    "methodology": "A novel approach to modeling feature evolution in pre-trained models",
+    "key_findings": "We propose a novel approach to modeling feature evolution in pre-trained models through the lens of neural collapse (NC)"
+  }
+}

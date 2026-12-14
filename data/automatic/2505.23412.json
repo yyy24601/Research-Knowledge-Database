@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2505.23412",
+  "doi": null,
+  "title": "Buffer-free Class-Incremental Learning with Out-of-Distribution Detection",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "1aa6cccb8cb8e0d0b6a2a951",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2505.23412v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.23412v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.23412",
+  "source_sha256": "6916476d68da50e8955b1a9de7198498831729840951ec47281f9f1aa1532872",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new class-incremental learning method that eliminates the need for a memory buffer.",
+    "research_question": "A memory buffer-free approach to class-incremental learning",
+    "motivation": "to eliminate the need for a memory buffer",
+    "novelty": "A memory buffer-free approach to class-incremental learning",
+    "conclusion": "We propose a post-hoc OOD detection method that eliminates the need for a memory buffer.",
+    "research_gap": "A memory buffer-free approach to class-incremental learning",
+    "key_insight": "A memory buffer-free approach to class-incremental learning",
+    "contributions": "A memory buffer-free approach to class-incremental learning",
+    "methodology": "Post-hoc OOD detection methods",
+    "key_findings": "We propose a new class-incremental learning method that eliminates the need for a memory buffer."
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2506.08562",
+  "doi": null,
+  "title": "Hierarchical Neural Collapse Detection Transformer for Class Incremental Object Detection",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "97d00a5ef22d059e607b3d0b",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2506.08562v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.08562v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.08562",
+  "source_sha256": "c133d1cf9195a5e8ebff28c1ffd79c96a72bd6684a840b0ef4b2d8cf6220c9b4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Hier-DETR: Hierarchical Neural Collapse Detection Transformer is a novel framework for Incremental Object Detection.",
+    "motivation": "to improve the performance of object detection models",
+    "novelty": "Hier-DETR: Hierarchical Neural Collapse Detection Transformer",
+    "conclusion": "Hier-DETR: Hierarchical Neural Collapse Detection Transformer",
+    "contributions": "Hier-DETR: Hierarchical Neural Collapse Detection Transformer",
+    "key_findings": "Hier-DETR: Hierarchical Neural Collapse Detection Transformer"
+  }
+}

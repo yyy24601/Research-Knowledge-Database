@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2509.21898",
+  "doi": null,
+  "title": "Closing the Oracle Gap: Increment Vector Transformation for Class Incremental Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "c66d838f3c3b827d0636dda2",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2509.21898v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.21898v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.21898",
+  "source_sha256": "f32edc39feede5e62a6bb0bd0fcb2a7906da7ce21740056d6e9d4867bbce658c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose Increment Vector Transformation (IVT) to mitigate catastrophic forgetting during training.",
+    "motivation": "to mitigate catastrophic forgetting during training",
+    "novelty": "Theoretical properties of oracle solutions in CIL",
+    "conclusion": "We propose Increment Vector Transformation (IVT)",
+    "key_findings": "We propose Increment Vector Transformation (IVT)"
+  }
+}

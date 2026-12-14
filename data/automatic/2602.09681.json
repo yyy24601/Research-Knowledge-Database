@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2602.09681",
+  "doi": null,
+  "title": "Resilient Class-Incremental Learning: on the Interplay of Drifting, Unlabelled and Imbalanced Data Streams",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "d11b25bb69b8df3818b63dab",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2602.09681v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.09681v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.09681",
+  "source_sha256": "28ecec507db2159a51766a63d12b11ad976bbd2f7ea794fc0930ebc5836124e5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A framework for streaming class-incremental learning",
+    "research_problem": "Streaming Class-Incremental Learning",
+    "research_question": "Streaming Class-Incremental Learning",
+    "motivation": "to address the challenges of class imbalance, label scarcity, and new class emergence",
+    "novelty": "SCIL outperforms strong baselines and state-of-the-art methods",
+    "conclusion": "Streaming Class-Incremental Learning",
+    "key_findings": "Streaming Class-Incremental Learning"
+  }
+}

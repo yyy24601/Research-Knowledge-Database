@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2504.16763",
+  "doi": null,
+  "title": "Noise-Tolerant Coreset-Based Class Incremental Continual Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "b6270037312d24feb30091ea",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2504.16763v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.16763v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.16763",
+  "source_sha256": "35e60ec3c1fb87e8ea35c926ef755351a29163a820fc7595c45e943857f0f9ac",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A new bound for the robustness of a continual learning method to uncorrelated instance noise",
+    "motivation": "To understand the sensitivity of continual learning methods to uncorrelated instance noise",
+    "key_insight": "A new bound for the robustness of a continual learning method to uncorrelated instance noise",
+    "methodology": "A new bound for the robustness of a continual learning method to uncorrelated instance noise"
+  }
+}

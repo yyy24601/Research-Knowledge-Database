@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2611.36249",
+  "doi": null,
+  "title": "Partition-Invariant Federated Class-Incremental Learning via Closed-Form Aggregation of Sufficient Statistics",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "federated-learning"
+  ],
+  "paper_id": "fbce4dff74ddeaa40d227562",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2611.36249v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.36249v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.36249",
+  "source_sha256": "bc4c78e851e7fe7d976398547781f4d5d1cfe9e365d1ebbbe9b8c30814ab76eb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel class learning algorithm for a fixed visual representation.",
+    "motivation": "to improve the accuracy of a classifier",
+    "conclusion": "We show that it does not.",
+    "contributions": "We show that it does not."
+  }
+}

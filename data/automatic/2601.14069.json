@@ -1,0 +1,41 @@
+{
+  "arxiv_id": "2601.14069",
+  "doi": null,
+  "title": "Unsupervised Video Class-Incremental Learning via Deep Embedded Clustering Management",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "dd064813e3b5a7aca2517e49",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2601.14069v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.14069v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.14069",
+  "source_sha256": "279e6fe5520929c4223391ce1bc19fb39560b2d3bfea82f1bf249322eeece52c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a simple yet effective approach to address the unsupervised video class incremental learning (uVCIL) by systematically building a series of deep clusters from the extracted features.",
+    "research_problem": "A simple yet effective approach to address the unsupervised video class incremental learning",
+    "research_question": "We propose a simple yet effective approach to address the unsupervised video class incremental learning (uVCIL)",
+    "motivation": "A simple yet effective approach to address the unsupervised video class incremental learning",
+    "novelty": "We propose a simple yet effective approach to address the uVCIL.",
+    "conclusion": "We propose a simple yet effective approach to address the unsupervised video class incremental learning (uVCIL)",
+    "research_gap": "A simple yet effective approach to address the unsupervised video class incremental learning",
+    "key_insight": "A simple yet effective approach to address the unsupervised video class incremental learning",
+    "contributions": "A simple yet effective approach to address the unsupervised video class incremental learning",
+    "methodology": "A deep feature extractor network",
+    "key_findings": "We propose a simple yet effective approach to address the unsupervised video class incremental learning (uVCIL)"
+  }
+}

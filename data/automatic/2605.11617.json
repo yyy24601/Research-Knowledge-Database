@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2605.11617",
+  "doi": null,
+  "title": "MIST: Reliable Streaming Decision Trees for Online Class-Incremental Learning via McDiarmid Bound",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "bc8609f883d139e9dce42e08",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2605.11617v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.11617v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.11617",
+  "source_sha256": "b1c71f5dd0f0050aa17f470047613f8ebd06e31f770540c031eb744d352ad64b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "MIST solves the two failures of the split criterion in continuous learning.",
+    "motivation": "to solve the two failures",
+    "conclusion": "MIST solves both failures"
+  }
+}

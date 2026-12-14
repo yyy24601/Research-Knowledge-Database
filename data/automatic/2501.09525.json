@@ -1,0 +1,42 @@
+{
+  "arxiv_id": "2501.09525",
+  "doi": null,
+  "title": "Class Incremental Fault Diagnosis under Limited Fault Data via Supervised Contrastive Knowledge Distillation",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "regularization"
+  ],
+  "paper_id": "5887f771f5404d6b5665346a",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2501.09525v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.09525v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.09525",
+  "source_sha256": "55d5f7502a9844732e61cfa08debff4baed04dfd9fad3fb555ec90205c5679f7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a supervised contrastive knowledge distillation framework for class Incremental Fault Diagnosis.",
+    "research_problem": "Supervised Contrastive knowledge distiLlation for class Incremental Fault Diagnosis",
+    "research_question": "Supervised Contrastive knowledge distiLlation for class Incremental Fault Diagnosis",
+    "motivation": "to improve representation learning capability and less forgetting",
+    "novelty": "superiority of SCLIFD over existing approaches",
+    "conclusion": "Supervised Contrastive knowledge distiLlation for class Incremental Fault Diagnosis",
+    "research_gap": "supervised contrastive knowledge distillation for class Incremental Fault Diagnosis",
+    "key_insight": "Supervised Contrastive knowledge distiLlation for class Incremental Fault Diagnosis",
+    "contributions": "Supervised Contrastive knowledge distiLlation for class Incremental Fault Diagnosis",
+    "methodology": "Supervised Contrastive knowledge distiLlation for class Incremental Fault Diagnosis",
+    "key_findings": "Supervised Contrastive knowledge distiLlation for class Incremental Fault Diagnosis"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2503.10333",
+  "doi": null,
+  "title": "Generative Binary Memory: Pseudo-Replay Class-Incremental Learning on Binarized Embeddings",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "0855a321f1ba5153c90f069e",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2503.10333v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.10333v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.10333",
+  "source_sha256": "d107e22ce19751fd9ced477f75908de623ff2618d0b05e869c370af1a2adef66",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel pseudo-replay approach for class-incremental learning.",
+    "motivation": "A novel CIL pseudo-replay approach"
+  }
+}
