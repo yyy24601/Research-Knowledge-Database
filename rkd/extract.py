@@ -51,7 +51,12 @@ def main():
     a=p.parse_args();db=rkd.connect(a.db)
     deadline=time.monotonic()+a.minutes*60
     attempts=json.loads(ATTEMPTS.read_text()) if ATTEMPTS.exists() else {}
-    done={x["arxiv_id"] for x in read_records() if x.get("arxiv_id") and x.get("fields")}
+    existing={x["arxiv_id"]:x for x in read_records() if x.get("arxiv_id") and x.get("fields")}
+    def sufficiently_complete(x):
+        keys=set(x.get("fields",{}))
+        return len(keys)>=4 and bool(keys&{"research_problem","research_question"}) and "research_gap" in keys and bool(keys&{"key_insight","methodology","core_mechanism","contributions","novelty"})
+    # Incomplete machine cards remain eligible for one revised extraction after a cooldown.
+    done={aid for aid,x in existing.items() if x.get("status")!="machine_candidate_unreviewed" or sufficiently_complete(x) or attempts.get(aid,{}).get("quality_retries",0)>=1}
     rows=[json.loads(x[0]) for x in db.execute("SELECT metadata FROM papers WHERE active=1")]
     rows=[r for r in rows if r["arxiv_id"] and not r["identity_conflict"] and r["arxiv_id"] not in done]
     # Topic labels are retrieval hints, not reviewed relevance. Overlap precedes venue tier.
@@ -71,7 +76,7 @@ def main():
     ranked_counts=Counter("P"+str(priority(r)[0]) for r in all_pending.values() if priority(r)[1]<=2)
     now=time.time()
     rows=[r for r in rows if now-attempts.get(r["arxiv_id"],{}).get("time",0)>7*86400]
-    rows.sort(key=priority)
+    rows.sort(key=lambda r:(priority(r)[:2],r["arxiv_id"] in existing,priority(r)[2:]))
     chosen={}
     for r in rows:
         chosen.setdefault(r["arxiv_id"],r)
@@ -115,6 +120,10 @@ def main():
         prompts={
             "abstract_summary":"Summarize the central research problem and approach.",
             "research_problem":"What research problem is explicitly addressed?",
+            "research_question":"What specific question is explicitly investigated?",
+            "motivation":"What motivation for this work is explicitly stated?",
+            "novelty":"What difference from prior methods is explicitly claimed?",
+            "conclusion":"What conclusion is explicitly stated?",
             "research_gap":"What specific deficiency of prior work is explicitly stated?",
             "key_insight":"What central technical idea is explicitly proposed?",
             "contributions":"What main contribution do the authors explicitly claim?",
@@ -151,11 +160,18 @@ def main():
                 for (field,_),value in zip(part,tokenizer.batch_decode(result,skip_special_tokens=True)):
                     value=normalize(value)
                     if acceptable(value,abstract):fields[field]=value
-            if not fields:counts["no_accepted_fields"]+=1;attempts[aid]={"time":time.time(),"state":"no_accepted_fields"};continue
+            if not fields:
+                counts["no_accepted_fields"]+=1
+                attempts[aid]={"time":time.time(),"state":"no_accepted_fields","quality_retries":int(aid in existing)}
+                continue
             card={"arxiv_id":aid,"title":title,"year":r["year"],"venue":r["venue"],"ccf":r["ccf"],"icore":r["icore"],"topics":r["memberships"],"paper_id":r["id"],"source_catalog_revision":status["source_revision"],"source_url":uri,"locator":"Abstract","scope":"abstract","source_version":uri,"source_sha256":hashlib.sha256(abstract.encode()).hexdigest(),"extractor":MODEL,"model_revision":model_revision,"status":"machine_candidate_unreviewed","claim_type":"candidate_author_reported","fields":fields}
-            atomic(OUT/(aid.replace("/","_")+".json"),card)
-            counts["papers_extracted"]+=1;counts["fields_extracted"]+=len(fields)
-            attempts[aid]={"time":time.time(),"state":"candidate_saved"}
+            previous=existing.get(aid)
+            if previous and (len(fields)<len(previous.get("fields",{})) or (sufficiently_complete(previous) and not sufficiently_complete(card))):
+                counts["retained_previous"]+=1
+            else:
+                atomic(OUT/(aid.replace("/","_")+".json"),card)
+                counts["papers_extracted"]+=1;counts["fields_extracted"]+=len(fields)
+            attempts[aid]={"time":time.time(),"state":"candidate_saved","quality_retries":int(aid in existing)}
             atomic(ATTEMPTS,attempts)
     except Exception as e:
         status["pipeline_error"]=type(e).__name__+": "+str(e)[:250]
