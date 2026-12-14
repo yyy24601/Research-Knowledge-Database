@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "1612.03770",
+  "doi": null,
+  "title": "Neurogenesis Deep Learning",
+  "year": 2017,
+  "venue": "IJCNN",
+  "ccf": "C",
+  "icore": "B",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "eda380b4e4e9ac56050d16d9",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/1612.03770v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1612.03770v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1612.03770",
+  "source_sha256": "412dc5d92c5891ff6e90b281cdd856f0d944e774064b19d2874773358081c842",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a neural network architecture that can be used to learn new information while preserving previously trained data representations.",
+    "motivation": "to enhance the learning capacity of deep neural networks",
+    "novelty": "The ability to incorporate new information in an already trained network"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "1910.10986",
+  "doi": "10.1162/neco_a_01232",
+  "title": "Adversarial Feature Alignment: Avoid Catastrophic Forgetting in Incremental Task Lifelong Learning",
+  "year": 2019,
+  "venue": "Neural Computation",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "32540f35297dd67425036df4",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/1910.10986v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1910.10986v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1910.10986",
+  "source_sha256": "ba45bd8eb38209d882e9bb89bcf0357036798b66f135d4e028247710cf23278c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose an adversarial feature alignment method to avoid catastrophic forgetting.",
+    "research_problem": "A adversarial feature alignment method to avoid catastrophic forgetting",
+    "research_question": "We propose an adversarial feature alignment method to avoid catastrophic forgetting",
+    "motivation": "to improve the performance of neural networks",
+    "novelty": "We propose an adversarial feature alignment method to avoid catastrophic forgetting",
+    "conclusion": "We propose an adversarial feature alignment method to avoid catastrophic forgetting",
+    "research_gap": "A novel adversarial feature alignment method to avoid catastrophic forgetting",
+    "key_insight": "A adversarial feature alignment method to avoid catastrophic forgetting",
+    "contributions": "A novel adversarial feature alignment method to avoid catastrophic forgetting",
+    "methodology": "A adversarial feature alignment method",
+    "key_findings": "We propose an adversarial feature alignment method to avoid catastrophic forgetting"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2112.02995",
+  "doi": null,
+  "title": "TaskDrop: A Competitive Baseline for Continual Learning of Sentiment Classification",
+  "year": 2022,
+  "venue": "Neural Networks",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "continual-learning",
+    "transferability-estimation"
+  ],
+  "paper_id": "86121e3682428e8116ebfa89",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2112.02995v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2112.02995v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2112.02995",
+  "source_sha256": "b490a231764e49f85a85bfdcd2cdaa8d4060c8d808d8ea66b677d38131d139d9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A method for continuous sentiment classification.",
+    "research_problem": "A method for continuous sentiment classification",
+    "research_question": "A method for continuous sentiment classification",
+    "motivation": "A method for continuous sentiment classification",
+    "novelty": "Task-aware Dropout (TaskDrop) achieves competitive performances for continual sentiment classification",
+    "conclusion": "A method for continuous sentiment classification",
+    "research_gap": "A method for continuous sentiment classification",
+    "contributions": "Task-aware Dropout (TaskDrop) achieves competitive performances for continual sentiment classification",
+    "key_findings": "Task-aware Dropout achieves competitive performances for all the three datasets"
+  }
+}

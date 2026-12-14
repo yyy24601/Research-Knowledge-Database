@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "1812.09111",
+  "doi": null,
+  "title": "Generative Models from the perspective of Continual Learning",
+  "year": 2018,
+  "venue": "IJCNN",
+  "ccf": "C",
+  "icore": "B",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "af8839ff7acb45e8dd898302",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/1812.09111v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1812.09111v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1812.09111",
+  "source_sha256": "ab735fd55bf2dc21818c8b508bf23c7e177687e079267a51f3e7047c24c02158",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We evaluate and compare generative models on disjoint sequential image generation tasks.",
+    "research_problem": "generative replay outperforms all other methods",
+    "research_question": "generative replay outperforms all other methods",
+    "novelty": "generative replay outperforms all other methods",
+    "conclusion": "generative replay outperforms all other methods",
+    "research_gap": "generative replay outperforms all other methods",
+    "key_insight": "generative replay outperforms all other methods",
+    "contributions": "generative replay outperforms all other methods",
+    "methodology": "generative replay outperforms all other methods",
+    "key_findings": "generative replay outperforms all other methods"
+  }
+}

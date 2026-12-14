@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2301.07799",
+  "doi": "10.1016/j.neunet.2023.01.007",
+  "title": "A Domain-Agnostic Approach for Characterization of Lifelong Learning Systems",
+  "year": 2023,
+  "venue": "Neural Networks",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "e336972f49445799585a9e75",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2301.07799v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2301.07799v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2301.07799",
+  "source_sha256": "ac228d4f9d57814d5a0933cb616ca9035d43f35ce260023951c8715d5139b5e5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A holistic approach to assessing Lifelong Learning systems.",
+    "research_question": "A holistic approach to evaluate Lifelong Learning systems",
+    "motivation": "to improve lifelong learning systems",
+    "contributions": "A holistic approach to evaluate Lifelong Learning systems",
+    "methodology": "A suite of metrics and an evaluation framework",
+    "key_findings": "A holistic approach to evaluate Lifelong Learning systems"
+  }
+}

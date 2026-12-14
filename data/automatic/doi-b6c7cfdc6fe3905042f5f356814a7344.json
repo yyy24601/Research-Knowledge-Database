@@ -1,0 +1,33 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1007/s10994-023-06330-z",
+  "title": "Ensemble and continual federated learning for classification tasks",
+  "year": 2023,
+  "venue": "Machine Learning",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "cee08a583ae21e01a191546c",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://doi.org/10.1007/s10994-023-06330-z",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1007/s10994-023-06330-z",
+  "source_provider": "crossref",
+  "source_identifier": "10.1007/s10994-023-06330-z",
+  "source_sha256": "0c1445771de051c6dfa527b52f193dc65adafa0f823544b25fedf2af9f289239",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Ensemble and Continual Federated Learning",
+    "novelty": "Ensemble and Continual Federated Learning",
+    "key_insight": "Ensemble and Continual Federated Learning",
+    "contributions": "Ensemble and Continual Federated Learning",
+    "methodology": "Ensemble and Continual Federated Learning",
+    "key_findings": "Ensemble and Continual Federated Learning"
+  }
+}

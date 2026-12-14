@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2110.07055",
+  "doi": "10.1109/icassp43922.2022.9746260",
+  "title": "Continual learning using lattice-free MMI for speech recognition",
+  "year": 2022,
+  "venue": "ICASSP",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "af1fca213c55b3d67e1df38e",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2110.07055v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2110.07055v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2110.07055",
+  "source_sha256": "71a60ec0b7e10e5272f352e9cff5b705d9643397d57b43e9689a14e0a0f39d7d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "We investigate two well-known CL techniques, elastic weight consolidation and learning without forgetting.",
+    "key_insight": "Regularization-based CL for neural network acoustic models",
+    "contributions": "Regularization-based CL for neural network acoustic models"
+  }
+}

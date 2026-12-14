@@ -1,0 +1,37 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1145/3821635",
+  "title": "COA-Tuning: Collaborative Adapter Tuning with Prompt Enhancement for Class-Incremental Medical Image Learning",
+  "year": 2026,
+  "venue": "ACM Transactions on Computing for Healthcare",
+  "ccf": "C",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "class-incremental-learning",
+    "continual-learning",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "c4ce13d16c239c94b13f874f",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://doi.org/10.1145/3821635",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1145/3821635",
+  "source_provider": "crossref",
+  "source_identifier": "10.1145/3821635",
+  "source_sha256": "9512403bef450f493fe848e9a6f48c52d4383345abd301e3e27e30c63349ad0b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A continuous learning framework for medical imaging that improves training and inference in class-incremental settings.",
+    "research_problem": "Continual learning for medical imaging",
+    "research_question": "A continual learning framework for medical imaging",
+    "motivation": "to improve training and inference in class-incremental settings",
+    "novelty": "A continual learning framework tailored for medical imaging",
+    "contributions": "A Continuous Learning Framework for Medical Imaging",
+    "key_findings": "A continuous learning framework for medical imaging"
+  }
+}

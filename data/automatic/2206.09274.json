@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2206.09274",
+  "doi": null,
+  "title": "Scalable Classifier-Agnostic Channel Selection for Multivariate Time Series Classification",
+  "year": 2023,
+  "venue": "Data Mining and Knowledge Discovery",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "748a6c3ad81467cb10bb33da",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2206.09274v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2206.09274v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2206.09274",
+  "source_sha256": "9b70dd6bbc539937047aea6611a1cda0226fcc15c5451f7965a2608b1dcd2ff3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose and evaluate two methods for channel selection for multivariate time series classification.",
+    "research_problem": "We propose and evaluate two methods for channel selection",
+    "research_question": "We propose and evaluate two methods for channel selection.",
+    "conclusion": "We propose and evaluate two methods for channel selection.",
+    "contributions": "A method for channel selection",
+    "methodology": "A method for channel selection",
+    "key_findings": "We propose and evaluate two methods for channel selection."
+  }
+}

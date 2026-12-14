@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2109.03478",
+  "doi": "10.1109/tmi.2021.3104474",
+  "title": "Cross-Site Severity Assessment of COVID-19 from CT Images via Domain Adaptation",
+  "year": 2022,
+  "venue": "IEEE Transactions on Medical Imaging",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "78ae838f1d3529327933af0a",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2109.03478v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2109.03478v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2109.03478",
+  "source_sha256": "6b4bb1f5d77dc9dadd96de43ab437a1d8ae62b255ae083175d6efacb18debeaf",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel domain adaptation method with two components to address the imbalanced learning problem and improve the classification performance on poorly-predicted classes.",
+    "research_problem": "A novel domain adaptation method with two components",
+    "research_question": "A novel domain adaptation method with two components",
+    "motivation": "A novel domain adaptation method",
+    "novelty": "A novel domain adaptation method with two components",
+    "conclusion": "We propose a novel domain adaptation method with two components to address the imbalanced learning problem and improve the classification performance on poorly-predicted classes.",
+    "research_gap": "A novel domain adaptation method with two components",
+    "key_insight": "A novel domain adaptation method with two components",
+    "contributions": "A novel domain adaptation method with two components",
+    "methodology": "A novel domain adaptation method with two components",
+    "key_findings": "A novel domain adaptation method with two components"
+  }
+}

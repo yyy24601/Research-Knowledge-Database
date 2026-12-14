@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2110.03536",
+  "doi": null,
+  "title": "Prototype Learning for Interpretable Respiratory Sound Analysis",
+  "year": 2022,
+  "venue": "ICASSP",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "bf48072dd988c9891224de6a",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2110.03536v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2110.03536v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2110.03536",
+  "source_sha256": "17541dc67308c23cd87768769049ecdae48443fe31602cce5eeae90a6bf3c5c7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A prototype learning framework for respiratory sound classification.",
+    "research_question": "The respiratory sound classification task",
+    "motivation": "to provide understandable reasons for physicians and patients",
+    "novelty": "A prototype learning framework",
+    "key_insight": "A prototype learning framework",
+    "contributions": "A prototype learning framework",
+    "methodology": "A prototype learning framework",
+    "key_findings": "A prototype learning framework"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2301.09878",
+  "doi": "10.1109/icpr56361.2022.9956542",
+  "title": "ODOR: The ICPR2022 ODeuropa Challenge on Olfactory Object Recognition",
+  "year": 2022,
+  "venue": "ICPR",
+  "ccf": "C",
+  "icore": "B",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "7e5b17bd33b1e1bd94593860",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2301.09878v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2301.09878v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2301.09878",
+  "source_sha256": "c59f8bef62ba5a20d35a7ae3f3d7099a2109ed169ff899273df38fadc21020ad",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A dataset of 2647 artworks and 15 480 annotations is used for the Odeuropa Challenge.",
+    "research_problem": "Object detection in historical artworks",
+    "research_question": "Object detection in historical artworks"
+  }
+}

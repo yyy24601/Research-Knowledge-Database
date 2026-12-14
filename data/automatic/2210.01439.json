@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2210.01439",
+  "doi": "10.1109/tcsvt.2023.3236636",
+  "title": "Boosting Few-shot Fine-grained Recognition with Background Suppression and Foreground Alignment",
+  "year": 2023,
+  "venue": "IEEE Transactions on Circuits and Systems for Video Technology",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "4e824fc0f73dc901f66e9508",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2210.01439v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2210.01439v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2210.01439",
+  "source_sha256": "27725c3e181e5d5e04bdf150e7b01e711fbdc37f18eaf233d8c5523c26876456",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a two-stage background suppression and foreground alignment framework to overcome the main challenges of few-shot learning and fine-grained recognition.",
+    "research_problem": "Few-shot fine-grained recognition",
+    "research_question": "A two-stage background suppression and foreground alignment framework",
+    "motivation": "to capture subtle differences in confused samples",
+    "novelty": "Local-to-local similarity metric",
+    "key_insight": "background suppression and foreground alignment",
+    "contributions": "Local-to-local similarity",
+    "methodology": "background suppression and foreground alignment",
+    "key_findings": "Local-to-local similarity of feature maps"
+  }
+}

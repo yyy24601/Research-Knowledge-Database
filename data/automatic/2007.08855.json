@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2007.08855",
+  "doi": null,
+  "title": "A Biologically Plausible Audio-Visual Integration Model for Continual Learning",
+  "year": 2021,
+  "venue": "IJCNN",
+  "ccf": "C",
+  "icore": "B",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "a4d56a4d0f0507152bfd19ba",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2007.08855v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2007.08855v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2007.08855",
+  "source_sha256": "f29e247bbb909f21ef3c94cfc37feaa0d30888966a8ead2c5da71dddf073a2c2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "The problem of catastrophic forgetting",
+    "research_question": "A novel biologically plausible audio-visual integration model",
+    "motivation": "to provide solutions to the problem of catastrophic forgetting",
+    "novelty": "A novel biologically plausible audio-visual integration model",
+    "key_insight": "A novel biologically plausible audio-visual integration model",
+    "contributions": "A novel biologically plausible audio-visual integration model",
+    "methodology": "A novel biologically plausible audio-visual integration model",
+    "key_findings": "A novel biologically plausible audio-visual integration model"
+  }
+}

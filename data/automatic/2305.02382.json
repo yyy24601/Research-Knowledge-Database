@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2305.02382",
+  "doi": null,
+  "title": "Learning to Detect Novel and Fine-Grained Acoustic Sequences Using Pretrained Audio Representations",
+  "year": 2023,
+  "venue": "ICASSP",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "6dc6c128d50f5449222b4ed5",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2305.02382v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.02382v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.02382",
+  "source_sha256": "01ac5f00a80f437969ea9a2884bcb4bc455487366b6b1f54be36953d5d825631",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel few shot method for sound event detection.",
+    "motivation": "to develop a few shot framework",
+    "contributions": "A few shot Sound Event Detection"
+  }
+}

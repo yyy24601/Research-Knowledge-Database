@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2006.13772",
+  "doi": null,
+  "title": "OvA-INN: Continual Learning with Invertible Neural Networks",
+  "year": 2020,
+  "venue": "IJCNN",
+  "ccf": "C",
+  "icore": "B",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "754619f9ae0ea90292a27dcb",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2006.13772v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2006.13772v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2006.13772",
+  "source_sha256": "a74294b8335446b9c42bffbd33b929d1eef4676c5986c99eab3cff5174035f30",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A new method, OvA-INN",
+    "contributions": "A new method, OvA-INN",
+    "methodology": "A new method, OvA-INN"
+  }
+}

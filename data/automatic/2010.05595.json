@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2010.05595",
+  "doi": null,
+  "title": "Rethinking Experience Replay: a Bag of Tricks for Continual Learning",
+  "year": 2020,
+  "venue": "ICPR",
+  "ccf": "C",
+  "icore": "B",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "21ae8eec2ffd8fbf72da6897",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2010.05595v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2010.05595v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2010.05595",
+  "source_sha256": "6b245a575dd2041049760b75a9c55d71a9d62d783002b3958fc7a5f3c9aa8dab",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel approach to naive rehearsal to improve Continual Learning.",
+    "novelty": "naive rehearsal can be patched to achieve similar performance",
+    "conclusion": "We propose five tricks to mitigate shortcomings that restrain Experience Replay",
+    "key_findings": "Experience Replay (ER) improves performance"
+  }
+}

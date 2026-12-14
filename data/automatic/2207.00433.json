@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2207.00433",
+  "doi": null,
+  "title": "PROTOtypical Logic Tensor Networks (PROTO-LTN) for Zero Shot Learning",
+  "year": 2022,
+  "venue": "ICPR",
+  "ccf": "C",
+  "icore": "B",
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "49e6d5ad55ae3f9a6cda4254",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2207.00433v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2207.00433v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2207.00433",
+  "source_sha256": "60c3180b9e13dcaa15a49837526c98b5a5c3a1e7e837f348a1ca40b83acf51ac",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a common textttisOfClass predicate that can be trained in the few and zero-shot learning scenarios.",
+    "research_problem": "A novel formalism for logical tensor networks",
+    "research_question": "A novel formalism for logical tensor networks",
+    "motivation": "A competitive alternative to traditional embedding-based approaches",
+    "research_gap": "A novel formalism for logical tensor networks",
+    "contributions": "A competitive alternative to traditional embedding-based approaches",
+    "key_findings": "A novel formalism for Logic Tensor Networks"
+  }
+}

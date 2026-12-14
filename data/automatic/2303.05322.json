@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2303.05322",
+  "doi": null,
+  "title": "Improving Few-Shot Learning for Talking Face System with TTS Data Augmentation",
+  "year": 2023,
+  "venue": "ICASSP",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "1d61fda01b066a74c768ef72",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2303.05322v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.05322v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.05322",
+  "source_sha256": "ccc721560a73b2fa1e2c8e07667c52eb0f7c29561fdb8e734588caee6d7150b7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "The lack of data resource results in poor synthesis effect",
+    "research_question": "The lack of data resource results in poor synthesis effect",
+    "motivation": "to improve few-shot ability of the talking face system",
+    "contributions": "The effectiveness of improving few-shot ability of the talking face system with TTS augmentation"
+  }
+}

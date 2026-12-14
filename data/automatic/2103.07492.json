@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2103.07492",
+  "doi": null,
+  "title": "Continual Learning for Recurrent Neural Networks: an Empirical Evaluation",
+  "year": 2021,
+  "venue": "Neural Networks",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "0b27747ec2c5d1d593f219c1",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2103.07492v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2103.07492v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2103.07492",
+  "source_sha256": "6701546267d16a87fc60698e9580fe2d684c95037ac884b26522730595759fd0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We present a new benchmark for Continual Learning with sequential data processing, based on existing datasets.",
+    "research_problem": "Continual Learning with recurrent neural networks",
+    "research_question": "A review of the literature on Continual Learning with recurrent neural networks",
+    "motivation": "A review of the literature on Continual Learning with recurrent neural networks for sequential data processing",
+    "novelty": "A review of the literature on Continual Learning with recurrent neural networks for sequential data processing",
+    "conclusion": "We provide a categorization of the contributions and a review of the benchmarks.",
+    "research_gap": "A review of the literature on Continual Learning with recurrent neural networks for sequential data processing",
+    "key_insight": "Continual Learning with recurrent neural networks",
+    "contributions": "A review of the literature on Continual Learning with recurrent neural networks",
+    "methodology": "A review of the literature on Continual Learning with recurrent neural networks for sequential data processing",
+    "key_findings": "A review of the literature on Continual Learning with recurrent neural networks in class-incremental scenario"
+  }
+}

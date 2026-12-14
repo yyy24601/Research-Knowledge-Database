@@ -1,0 +1,35 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1162/neco_a_01246",
+  "title": "Toward Training Recurrent Neural Networks for Lifelong Learning",
+  "year": 2020,
+  "venue": "Neural Computation",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "238e14b13f0583d476cf41b9",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://doi.org/10.1162/neco_a_01246",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1162/neco_a_01246",
+  "source_provider": "crossref",
+  "source_identifier": "10.1162/neco_a_01246",
+  "source_sha256": "bafbca98a4efa54ebf8f3920e2cee51f2282bd8235c8eed047b969eb31dd0f99",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Catastrophic forgetting and capacity saturation",
+    "research_question": "Catastrophic forgetting and capacity saturation",
+    "motivation": "to evaluate the models in the lifelong learning setting",
+    "novelty": "A curriculum-based, simple, and intuitive benchmark",
+    "key_insight": "A curriculum-based, simple, and intuitive benchmark",
+    "contributions": "A curriculum-based, simple, and intuitive benchmark",
+    "methodology": "A curriculum-based, simple, and intuitive benchmark",
+    "key_findings": "A curriculum-based, simple, and intuitive benchmark"
+  }
+}

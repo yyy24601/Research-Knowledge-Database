@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2011.00678",
+  "doi": null,
+  "title": "Investigating Catastrophic Forgetting During Continual Training for Neural Machine Translation",
+  "year": 2020,
+  "venue": "COLING",
+  "ccf": "B",
+  "icore": "B",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "091bcd21c2045d300bfc5a06",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2011.00678v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2011.00678v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2011.00678",
+  "source_sha256": "d9949cd95ea8dede10c30240795714fab3063c658f49ef4f42e804beb3cae864",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We investigate the cause of catastrophic forgetting in neural machine translation models.",
+    "research_question": "The cause of catastrophic forgetting",
+    "motivation": "to investigate the cause of catastrophic forgetting",
+    "contributions": "The cause of catastrophic forgetting"
+  }
+}
