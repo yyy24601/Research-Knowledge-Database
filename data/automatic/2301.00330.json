@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2301.00330",
+  "doi": null,
+  "title": "Efficient On-device Training via Gradient Filtering",
+  "year": 2023,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "74599d325a21a16d23ce5592",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2301.00330v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2301.00330v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2301.00330",
+  "source_sha256": "51d7d233e9a187c7d848902c1644eebc7e5f9bcdb57dff783e906ee3eb61787a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a gradient filtering approach which enables on-device CNN model training.",
+    "research_question": "A gradient filtering approach which enables on-device CNN model training",
+    "motivation": "to improve CNN training"
+  }
+}

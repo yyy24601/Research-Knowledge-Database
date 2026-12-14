@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2212.05946",
+  "doi": null,
+  "title": "Evaluation and Improvement of Interpretability for Self-Explainable Part-Prototype Networks",
+  "year": 2023,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "70e19c827ce7df91e269ba04",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2212.05946v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2212.05946v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2212.05946",
+  "source_sha256": "0de39036600c5250ce7c7dc4e0e65c107d5c028fbc23e59fc93b5d362576cdda",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Interpretability of part-prototype networks",
+    "research_question": "The interpretability of part-prototype networks",
+    "motivation": "to improve the interpretability of prototype networks",
+    "novelty": "The performance of the part-prototype network is significantly superior to the state of the art",
+    "research_gap": "Interpretability of prototype networks",
+    "key_insight": "A part-prototype network with a shallow-deep feature alignment module and a score aggregation module",
+    "key_findings": "Interpretability of prototype networks is fragile"
+  }
+}

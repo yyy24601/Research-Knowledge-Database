@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2403.17853",
+  "doi": null,
+  "title": "Using Domain Knowledge to Guide Dialog Structure Induction via Neural Probabilistic Soft Logic",
+  "year": 2023,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "ae10f496b66247e1091df19b",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2403.17853v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.17853v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.17853",
+  "source_sha256": "b966df843bdc84440318bbee0e05783ce46550144edb0a2ea3d313185361d492",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We introduce a neural-symbolic approach to dialog structure induction.",
+    "research_question": "A neural-symbolic approach",
+    "motivation": "A neural-symbolic approach to dialog structure induction",
+    "key_insight": "Neural Probabilistic Soft Logic Dialogue Structure Induction",
+    "contributions": "A neural-symbolic approach to dialog structure induction"
+  }
+}

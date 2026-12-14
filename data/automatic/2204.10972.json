@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2204.10972",
+  "doi": null,
+  "title": "GRM: Gradient Rectification Module for Visual Place Retrieval",
+  "year": 2023,
+  "venue": "ICRA",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "ae642771d64771fd5b514225",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2204.10972v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2204.10972v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2204.10972",
+  "source_sha256": "701a9d83c7adb3cc792a0560026c7ff57e973e537aeed7dc0bbce97c249189fd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose Gradient Rectification Module(GRM) to alleviate this phenomenon.",
+    "research_question": "The cause of this phenomenon",
+    "conclusion": "We propose Gradient Rectification Module(GRM) to alleviate this phenomenon",
+    "key_findings": "Gradient Rectification Module(GRM)"
+  }
+}

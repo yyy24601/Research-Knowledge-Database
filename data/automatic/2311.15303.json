@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2311.15303",
+  "doi": null,
+  "title": "Concept Distillation: Leveraging Human-Centered Explanations for Model Improvement",
+  "year": 2023,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "6094eff99652b94ec15cd4e7",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2311.15303v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2311.15303v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2311.15303",
+  "source_sha256": "0035806d06c0347aed33cf0b10b29d21e828785730b6c554e3071dab44112deb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve model interpretability"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2310.16753",
+  "doi": null,
+  "title": "PROMINET: Prototype-based Multi-View Network for Interpretable Email Response Prediction",
+  "year": 2023,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "60b6edd188470a3fb50e989b",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2310.16753v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2310.16753v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2310.16753",
+  "source_sha256": "132b5d0eafdf21dd62b2e467c14348204b970fcf5bbe27855a8077c47969b259",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A Prototype-based Multi-view Network that incorporates semantic and structural information from email data.",
+    "motivation": "A Prototype-based Multi-view Network",
+    "novelty": "A Prototype-based Multi-view Network",
+    "conclusion": "A Prototype-based Multi-view Network",
+    "research_gap": "A Prototype-based Multi-view Network",
+    "key_insight": "A Prototype-based Multi-view Network",
+    "contributions": "A Prototype-based Multi-view Network",
+    "methodology": "Prototype-based Multi-view Network",
+    "key_findings": "A Prototype-based Multi-view Network"
+  }
+}

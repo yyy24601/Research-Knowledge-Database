@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2305.12281",
+  "doi": null,
+  "title": "Lifelong Language Pretraining with Distribution-Specialized Experts",
+  "year": 2023,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "modular"
+  ],
+  "paper_id": "7214923f6473f16266545b1c",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2305.12281v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.12281v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.12281",
+  "source_sha256": "923a6f980fa525b4c7a347b19d8454a23932559fc3bbb887b0a00945752cdd0b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To improve the lifelong learning model"
+  }
+}

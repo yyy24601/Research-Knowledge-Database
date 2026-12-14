@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2306.14884",
+  "doi": null,
+  "title": "Learning to Modulate pre-trained Models in RL",
+  "year": 2023,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "RRL",
+    "foundation-model",
+    "multi-task-learning"
+  ],
+  "paper_id": "80e3c185959eddbe13d0fcce",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2306.14884v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2306.14884v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2306.14884",
+  "source_sha256": "30985cd1dd4924a72ea4ea6c4e330873ee358efec6f2839d0ff41001cc897032",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to investigate the catastrophic forgetting phenomenon"
+  }
+}

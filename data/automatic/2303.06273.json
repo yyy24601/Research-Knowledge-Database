@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2303.06273",
+  "doi": null,
+  "title": "Consistency Analysis of ChatGPT",
+  "year": 2023,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "a80f50ba1f7a0a400a91d806",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2303.06273v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.06273v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.06273",
+  "source_sha256": "4399a2cd12ab8be58ea1fc1bc3d069382ea3df65a9eb7a1fa631ebc455018d24",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A study of the reliability and trustworthiness of ChatGPT and GPT-4.",
+    "motivation": "to investigate the reliability and trustworthiness of ChatGPT and GPT-4"
+  }
+}

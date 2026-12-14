@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2303.06571",
+  "doi": null,
+  "title": "Gradient-Regulated Meta-Prompt Learning for Generalizable Vision-Language Models",
+  "year": 2023,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "872a4610c9799fccfc58243b",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2303.06571v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.06571v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.06571",
+  "source_sha256": "24e4ac1d5995ad565adaa762e3871ec63a3eb4bf67dcb55be56078f8c5071aa7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the generalizability of pre-training models"
+  }
+}

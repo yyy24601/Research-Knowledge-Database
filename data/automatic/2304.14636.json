@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2304.14636",
+  "doi": null,
+  "title": "PreNAS: Preferred One-Shot Learning Towards Efficient Neural Architecture Search",
+  "year": 2023,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "be421fdb82e452eda26dd20c",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2304.14636v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2304.14636v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2304.14636",
+  "source_sha256": "d94377d866658991a6a4168d7677610844b35bd246c9604eea7c57e8650bf992",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To optimize target models in one-shot training",
+    "novelty": "PreNAS accentuates target models in one-shot training",
+    "conclusion": "PreNAS accentuates target models in one-shot training"
+  }
+}

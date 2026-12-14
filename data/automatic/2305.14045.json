@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2305.14045",
+  "doi": null,
+  "title": "The CoT Collection: Improving Zero-shot and Few-shot Learning of Language Models via Chain-of-Thought Fine-Tuning",
+  "year": 2023,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "6d78181698538b0cd16b727f",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2305.14045v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.14045v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.14045",
+  "source_sha256": "cdf0a01cbfa38115ee7a3a0e2a4ff8733acb707f88f9a54bebe1c8e28f5ac9e1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "CoT reasoning capability for language models",
+    "methodology": "CoT fine-tuning Flan-T5 (3B & 11B) with CoT Collection"
+  }
+}

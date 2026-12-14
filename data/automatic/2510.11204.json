@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2510.11204",
+  "doi": null,
+  "title": "Class Prototypes based Contrastive Learning for Classifying Multi-Label and Fine-Grained Educational Videos",
+  "year": 2023,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "7215c0b99c70d8f3b1228919",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2510.11204v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.11204v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.11204",
+  "source_sha256": "3c5a9964c9ff8f70f60f2e1dbf35afa6cb8de957c27e84ad5f5a78a86932eac2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Detecting educational content in online videos",
+    "motivation": "to detect educational content in online videos",
+    "contributions": "Learning to detect educational content in online videos"
+  }
+}

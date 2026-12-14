@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2303.09483",
+  "doi": null,
+  "title": "Achieving a Better Stability-Plasticity Trade-off via Auxiliary Networks in Continual Learning",
+  "year": 2023,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "98283b77b0fa660bd05a98b2",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2303.09483v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.09483v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.09483",
+  "source_sha256": "5ce9842f5566deebb46b24ebd9cb3a02fd3183297eb909307dc99dbf423ae061",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Auxiliary Network Continual Learning",
+    "research_question": "Auxiliary Network Continual Learning",
+    "motivation": "Auxiliary Network Continual Learning",
+    "novelty": "Auxiliary Network Continual Learning",
+    "conclusion": "Auxiliary Network Continual Learning",
+    "key_insight": "Auxiliary Network Continual Learning",
+    "contributions": "Auxiliary Network Continual Learning",
+    "methodology": "Auxiliary Network Continual Learning",
+    "key_findings": "Auxiliary Network Continual Learning"
+  }
+}

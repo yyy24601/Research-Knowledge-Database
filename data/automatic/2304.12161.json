@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2304.12161",
+  "doi": null,
+  "title": "Meta-tuning Loss Functions and Data Augmentation for Few-shot Object Detection",
+  "year": 2023,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "a539b89f1ffd320f86075354",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2304.12161v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2304.12161v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2304.12161",
+  "source_sha256": "b6f9ba796f4d5171628d4773b2e88ae125f22822de7b63b4ab0e934adc339293",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "few-shot object detection",
+    "motivation": "to improve few-shot detection",
+    "conclusion": "We propose a meta-learning-based approach to few-shot detection, and propose to tune their dynamics through meta-learning principles."
+  }
+}

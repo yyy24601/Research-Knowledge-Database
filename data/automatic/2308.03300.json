@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2308.03300",
+  "doi": null,
+  "title": "Do You Remember? Overcoming Catastrophic Forgetting for Fake Audio Detection",
+  "year": 2023,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "bd16711a8c9567cb12b8d9ab",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2308.03300v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2308.03300v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2308.03300",
+  "source_sha256": "df3445a359a67fe21a237e9f0c9f18419d89e55a4973b1a4a002c4fa710df71f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a continuous learning algorithm for fake audio detection to overcome catastrophic forgetting.",
+    "research_problem": "Regularized Adaptive Weight Modification",
+    "motivation": "To overcome catastrophic forgetting",
+    "novelty": "Regularized Adaptive Weight Modification",
+    "key_insight": "Regularized Adaptive Weight Modification",
+    "contributions": "Regularized Adaptive Weight Modification",
+    "methodology": "Regularized Adaptive Weight Modification",
+    "key_findings": "Regularized Adaptive Weight Modification"
+  }
+}

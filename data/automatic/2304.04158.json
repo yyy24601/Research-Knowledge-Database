@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2304.04158",
+  "doi": null,
+  "title": "Does Continual Learning Equally Forget All Parameters?",
+  "year": 2023,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "92787adf30e0b6a03323f75e",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2304.04158v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2304.04158v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2304.04158",
+  "source_sha256": "041f918d26bf1d6a532a03f42aa97cc6eda13b3f2129f4f6a09e75392cc88810",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To improve continuous learning methods"
+  }
+}

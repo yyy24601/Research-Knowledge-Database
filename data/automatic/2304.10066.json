@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2304.10066",
+  "doi": null,
+  "title": "Recognizability Embedding Enhancement for Very Low-Resolution Face Recognition and Quality Estimation",
+  "year": 2023,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "9a17244964ce181d0c046daa",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2304.10066v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2304.10066v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2304.10066",
+  "source_sha256": "40df80618650ba4e88e5c96ba351fbad35a2071928ca4977f19283015d6e0ad7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A robust learning-based face recognizability measure",
+    "research_question": "A robust learning-based face recognizability measure",
+    "motivation": "A robust learning-based face recognizability measure",
+    "novelty": "A robust learning-based face recognizability measure",
+    "research_gap": "A robust learning-based face recognizability measure",
+    "key_insight": "A robust learning-based face recognizability measure",
+    "contributions": "A robust learning-based face recognizability measure",
+    "methodology": "A robust learning-based face recognizability measure",
+    "key_findings": "A robust learning-based face recognizability measure"
+  }
+}

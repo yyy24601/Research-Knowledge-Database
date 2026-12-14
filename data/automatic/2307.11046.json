@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2307.11046",
+  "doi": null,
+  "title": "A Definition of Continual Reinforcement Learning",
+  "year": 2023,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "a61bf586c3f362ef7ffb0da1",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2307.11046v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2307.11046v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2307.11046",
+  "source_sha256": "0a49e2f81a66a071ff9c36c35ac0e881e4af6faca5be25e3d89eec29868e86ec",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We define the continual reinforcement learning problem through a new mathematical language for analyzing and cataloging agents.",
+    "research_question": "The continual reinforcement learning problem",
+    "motivation": "to define the continual reinforcement learning problem",
+    "novelty": "The concept of continual reinforcement learning",
+    "contributions": "The concept of continual reinforcement learning",
+    "methodology": "A mathematical language for analyzing and cataloging agents"
+  }
+}

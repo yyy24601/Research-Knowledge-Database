@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2303.09914",
+  "doi": null,
+  "title": "Rehearsal-Free Domain Continual Face Anti-Spoofing: Generalize More and Forget Less",
+  "year": 2023,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "replay"
+  ],
+  "paper_id": "b10195686d4a20f6db8c1a81",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2303.09914v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.09914v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.09914",
+  "source_sha256": "12da49972656e0960eaa4834ede07f016af2e971b6a7546cf178dcf29075c7b7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a rehearsal-free method for Domain Continual Learning of FAS, which addresses catastrophic forgetting and unseen domain generalization problems simultaneously.",
+    "research_problem": "A method for domain continual learning of FAS",
+    "motivation": "to improve the generalization performance in unseen domains",
+    "novelty": "A rehearsal-free method for Domain Continual Learning of FAS",
+    "key_insight": "A rehearsal-free method for Domain Continual Learning of FAS",
+    "contributions": "A rehearsal-free method for Domain Continual Learning of FAS",
+    "methodology": "A rehearsal-free method for Domain Continual Learning"
+  }
+}

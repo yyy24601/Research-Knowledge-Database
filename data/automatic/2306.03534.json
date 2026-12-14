@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2306.03534",
+  "doi": null,
+  "title": "Continual Learning in Linear Classification on Separable Data",
+  "year": 2023,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "ab94f124c96dc47e0e7cc867",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2306.03534v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2306.03534v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2306.03534",
+  "source_sha256": "a4e5e65107aa625853020d403190316ea4317afaf1326425406ddce27043182c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to analyze continuous learning",
+    "key_insight": "a sequence of separable linear classification tasks with binary labels",
+    "methodology": "A continual learning setting"
+  }
+}

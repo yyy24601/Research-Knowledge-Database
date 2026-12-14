@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2304.03609",
+  "doi": null,
+  "title": "Revisiting Automated Prompting: Are We Actually Doing Better?",
+  "year": 2023,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "683bbfeb6366379dbf5eb925",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2304.03609v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2304.03609v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2304.03609",
+  "source_sha256": "a64eab38592e153d33b0c930ba3a8f60a63d6bc67e5ee62542fe444e7eda15e7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Automated prompting does not consistently outperform manual prompts.",
+    "research_problem": "Automated prompting does not consistently outperform simple manual prompts",
+    "research_question": "Automated prompting does not consistently outperform simple manual prompts",
+    "motivation": "to improve the learning of large language models",
+    "novelty": "Automated prompting does not consistently outperform simple manual prompts",
+    "conclusion": "Automated prompting does not consistently outperform simple manual prompts",
+    "contributions": "Automated prompting does not consistently outperform simple manual prompts",
+    "key_findings": "Automated prompting does not consistently outperform simple manual prompts"
+  }
+}

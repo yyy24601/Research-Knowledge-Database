@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2302.00491",
+  "doi": null,
+  "title": "Learning Prototype Classifiers for Long-Tailed Recognition",
+  "year": 2023,
+  "venue": "IJCAI",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "7f131579b304f2bc4a9bb750",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2302.00491v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2302.00491v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2302.00491",
+  "source_sha256": "fea65a55841f6832a9e221712a87950cec930bfe3967f81bd98450287ef326ff",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Learning prototype classifiers addresses the biased softmax problem in LTR.",
+    "research_problem": "Learning prototype classifiers addresses the biased softmax problem in LTR",
+    "research_question": "Learning prototype classifiers addresses the biased softmax problem in LTR",
+    "motivation": "Learning prototype classifiers addresses the biased softmax problem in LTR",
+    "novelty": "Learning prototype classifiers addresses the biased softmax problem in LTR",
+    "conclusion": "Learning prototype classifiers addresses the biased softmax problem in LTR",
+    "key_insight": "Learning prototype classifiers addresses the biased softmax problem in LTR",
+    "contributions": "Learning prototype classifiers addresses the biased softmax problem in LTR",
+    "key_findings": "Learning prototype classifiers addresses the biased softmax problem in LTR"
+  }
+}

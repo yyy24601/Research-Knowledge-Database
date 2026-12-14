@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2305.15700",
+  "doi": null,
+  "title": "Fairness Continual Learning Approach to Semantic Scene Understanding in Open-World Environments",
+  "year": 2023,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "a7bac0e73de21bb39c688373",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2305.15700v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.15700v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.15700",
+  "source_sha256": "0b6ae2a03940387b50f4a33c4c194b7de2a2719d602dca2e277f8912a56d68da",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel Fairness Continual Learning approach to the semantic segmentation problem.",
+    "research_problem": "A novel Fairness Continual Learning approach to the semantic segmentation problem",
+    "research_question": "A novel Fairness Continual Learning approach to the semantic segmentation problem",
+    "novelty": "A novel Fairness Continual Learning approach to the semantic segmentation problem",
+    "conclusion": "A novel Fairness Continual Learning approach to the semantic segmentation problem",
+    "research_gap": "A novel Fairness Continual Learning approach to the semantic segmentation problem",
+    "key_insight": "A novel Fairness Continual Learning approach to the semantic segmentation problem",
+    "methodology": "A novel Fairness Continual Learning framework",
+    "key_findings": "A novel Fairness Continual Learning approach to the semantic segmentation problem"
+  }
+}

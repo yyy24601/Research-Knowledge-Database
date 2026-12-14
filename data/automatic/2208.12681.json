@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2208.12681",
+  "doi": null,
+  "title": "Disentangle and Remerge: Interventional Knowledge Distillation for Few-Shot Object Detection from A Conditional Causal Perspective",
+  "year": 2023,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "9947a2749d21d7d2e158f648",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2208.12681v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2208.12681v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2208.12681",
+  "source_sha256": "513a74a06bce0654b466bf84604be1a895cf3fe37d3a127e6d874a2892086f97",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "few-shot object detection"
+  }
+}

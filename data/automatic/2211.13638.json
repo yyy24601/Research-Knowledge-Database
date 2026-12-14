@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2211.13638",
+  "doi": null,
+  "title": "Prototypical Fine-tuning: Towards Robust Performance Under Varying Data Sizes",
+  "year": 2023,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "67846292f505075136489a8f",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2211.13638v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2211.13638v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2211.13638",
+  "source_sha256": "a705759e0fffea4bb2756e0c457aae42901cead9638cab83089fa4836d978f37",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve predictive performance"
+  }
+}

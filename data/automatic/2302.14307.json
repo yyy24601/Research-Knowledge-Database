@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2302.14307",
+  "doi": null,
+  "title": "GradMA: A Gradient-Memory-based Accelerated Federated Learning with Alleviated Catastrophic Forgetting",
+  "year": 2023,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "99bfe6568a2e65c42566eaea",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2302.14307v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2302.14307v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2302.14307",
+  "source_sha256": "e834a28320b68e560c503b68cae9e260c05933e26c4d3a2ae9aaa04cccb49602",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "We propose a new FL approach (namely GradMA)",
+    "motivation": "to tackle the problems"
+  }
+}

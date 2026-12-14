@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2306.12026",
+  "doi": null,
+  "title": "Continual Learners are Incremental Model Generalizers",
+  "year": 2023,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "972b131b2aefddbd3c300d11",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2306.12026v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2306.12026v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2306.12026",
+  "source_sha256": "ec854580e991024fe7daa805e4611f8a52e9627762daff68b2896228c5eb534b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Continual Learning (CL) models as pre-trainers",
+    "research_question": "The impact of Continual Learning models as pre-trainers",
+    "novelty": "A new unsupervised CL framework with masked modeling"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2302.08362",
+  "doi": null,
+  "title": "Conversation Style Transfer using Few-Shot Learning",
+  "year": 2023,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "8cba4e22f4d0fc51dbe6d80e",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2302.08362v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2302.08362v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2302.08362",
+  "source_sha256": "02b75a7760e6c863cfa63ace3289da0d32edc45dbc109de00fc9e39353fe851e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A few-shot learning approach to transfer style in task-oriented dialogues.",
+    "research_problem": "A few-shot learning problem with context-free dialogues.",
+    "motivation": "A few-shot learning problem",
+    "novelty": "A few-shot learning approach to transfer style-free dialogues.",
+    "conclusion": "A few-shot learning approach to solve task-oriented dialogues.",
+    "research_gap": "A few-shot learning approach to task-oriented dialogues.",
+    "contributions": "A few-shot learning approach to a task-oriented dialogue.",
+    "methodology": "A few-shot learning approach to solve task-oriented dialogues.",
+    "key_findings": "A few-shot learning approach to a task-oriented dialogue."
+  }
+}

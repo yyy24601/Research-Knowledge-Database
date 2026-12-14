@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2310.04801",
+  "doi": null,
+  "title": "Parameterizing Context: Unleashing the Power of Parameter-Efficient Fine-Tuning and In-Context Tuning for Continual Table Semantic Parsing",
+  "year": 2023,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "af8795c70bb0e25f46267032",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2310.04801v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2310.04801v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2310.04801",
+  "source_sha256": "0baa0dd4d3933825cd4d2e2b730ae497069c67b6412b452b304ca45af7c76ab7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel task-adaptive PEFT framework for continuous table semantic parsing.",
+    "research_problem": "Continual table semantic parsing",
+    "research_question": "A method for training a continual table semantic parser",
+    "motivation": "A method for training a continual table semantic parser",
+    "novelty": "A task-adaptive PEFT framework capable of fully circumventing catastrophic forgetting",
+    "conclusion": "A task-adaptive PEFT framework capable of fully circumventing catastrophic forgetting",
+    "research_gap": "A task-adaptive PEFT framework capable of fully circumventing catastrophic forgetting",
+    "key_insight": "A novel method integrating textitparameter-efficient fine-tuning and textitin-context tuning",
+    "contributions": "A novel method integrating textitparameter-efficient fine-tuning and textitin-context tuning",
+    "methodology": "A task-adaptive PEFT framework capable of fully circumventing catastrophic forgetting",
+    "key_findings": "A task-adaptive PEFT framework capable of fully circumventing catastrophic forgetting"
+  }
+}

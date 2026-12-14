@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2303.14595",
+  "doi": null,
+  "title": "Preserving Linear Separability in Continual Learning by Backward Feature Projection",
+  "year": 2023,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "7b7a53c22d6203aa4ab9afec",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2303.14595v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.14595v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.14595",
+  "source_sha256": "7a3bf686fd6434d20a08a9d1c16d4b11af7f3630b8a05240b2edc897e1eb2770",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to achieve a better stability-plasticity trade-off"
+  }
+}

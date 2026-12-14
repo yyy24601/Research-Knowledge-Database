@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2301.01970",
+  "doi": null,
+  "title": "CAT: LoCalization and IdentificAtion Cascade Detection Transformer for Open-World Object Detection",
+  "year": 2023,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "b0fba103058d12aaef2a8135",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2301.01970v6",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2301.01970v6",
+  "source_provider": "arxiv",
+  "source_identifier": "2301.01970",
+  "source_sha256": "c31fcc930812aecdd7512697bb2bdebb47e4b72608c2ce5dccde7185653488d2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "CAT: LoCalization and IdentificAtion Cascade Detection Transformer",
+    "key_insight": "CAT: LoCalization and IdentificAtion Cascade Detection Transformer",
+    "contributions": "CAT: LoCalization and IdentificAtion Cascade Detection Transformer",
+    "methodology": "CAT: LoCalization and IdentificAtion Cascade Detection Transformer"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2306.03566",
+  "doi": null,
+  "title": "Memory-Based Dual Gaussian Processes for Sequential Learning",
+  "year": 2023,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "bb214d5ab711dc916bcab130",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2306.03566v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2306.03566v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2306.03566",
+  "source_sha256": "652aa5962ae21cf0eba820d3eafe0f4f87d648cd53c8b5e4463cda994de6edbe",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "Dual sparse variational GP",
+    "methodology": "dual sparse variational GP"
+  }
+}

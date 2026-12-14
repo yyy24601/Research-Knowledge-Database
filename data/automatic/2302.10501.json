@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2302.10501",
+  "doi": null,
+  "title": "Few-Shot Point Cloud Semantic Segmentation via Contrastive Self-Supervision and Multi-Resolution Attention",
+  "year": 2023,
+  "venue": "ICRA",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "9cc3869f12198c18c1f9744f",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2302.10501v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2302.10501v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2302.10501",
+  "source_sha256": "245d43f675c0609407383f2500c67f7e988ac93b317a0c96511c1977a46cb9e8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel contrastive learning approach for few-shot point cloud segmentation for real-world applications.",
+    "research_problem": "Few-shot point cloud semantic segmentation",
+    "motivation": "A few-shot point cloud semantic segmentation approach for real-world applications",
+    "conclusion": "A novel contrastive self-supervision framework for few-shot point cloud semantic segmentation",
+    "key_insight": "A few-shot point cloud semantic segmentation approach for real-world applications",
+    "contributions": "A few-shot point cloud semantic segmentation approach for real-world applications",
+    "methodology": "A few-shot point cloud semantic segmentation approach for real-world applications"
+  }
+}

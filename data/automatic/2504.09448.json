@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2504.09448",
+  "doi": null,
+  "title": "Bayesian Cross-Modal Alignment Learning for Few-Shot Out-of-Distribution Generalization",
+  "year": 2023,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization",
+    "few-shot-learning"
+  ],
+  "paper_id": "a99fd51736364c47d8a5d686",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2504.09448v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.09448v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.09448",
+  "source_sha256": "698cb482934e176dade8696695e1c43efa81450c68e5f7f391bff16210ca55ed",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Bayesian Image-Text Alignment Learning Method (Bayes-CAL)",
+    "research_problem": "Bayesian cross-modal image-text alignment learning method",
+    "research_question": "Bayesian cross-modal image-text alignment learning method",
+    "motivation": "to improve OoD generalization performance",
+    "novelty": "Bayesian cross-modal image-text alignment learning method",
+    "conclusion": "Bayesian cross-modal image-text alignment learning method",
+    "research_gap": "Bayesian cross-modal image-text alignment learning method",
+    "key_insight": "Bayesian cross-modal image-text alignment learning method",
+    "contributions": "Bayesian cross-modal image-text alignment learning method",
+    "methodology": "Bayesian cross-modal image-text alignment learning method",
+    "key_findings": "Bayesian cross-modal image-text alignment learning method"
+  }
+}

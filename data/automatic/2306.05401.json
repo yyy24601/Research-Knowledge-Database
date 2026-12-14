@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2306.05401",
+  "doi": null,
+  "title": "RDumb: A simple approach that questions our progress in continual test-time adaptation",
+  "year": 2023,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "b7022d59966fc9196c24724d",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2306.05401v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2306.05401v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2306.05401",
+  "source_sha256": "911cc75ffa76b1686f8018b81b95ff3798a3dbcee991deaa55e301f84b5e210c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a Continually Changing Corruptions benchmark to measure asymptotic performance of TTA techniques.",
+    "research_question": "A simple baseline, \"RDumb\"",
+    "motivation": "to evaluate progress in the field"
+  }
+}

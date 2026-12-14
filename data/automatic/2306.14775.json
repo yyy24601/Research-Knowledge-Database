@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2306.14775",
+  "doi": null,
+  "title": "Parameter-Level Soft-Masking for Continual Learning",
+  "year": 2023,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "a29ed7ab63197a55c4030cda",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2306.14775v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2306.14775v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2306.14775",
+  "source_sha256": "6d1d84bec91c2579fad740d9e4fcbd36c18f1427e6594bf2725a06de40f05cfc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to overcome catastrophic forgetting",
+    "key_findings": "The effectiveness of SPG in achieving all three objectives"
+  }
+}

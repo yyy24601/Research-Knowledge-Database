@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2308.15827",
+  "doi": null,
+  "title": "Introducing Language Guidance in Prompt-based Continual Learning",
+  "year": 2023,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "parameter-efficient"
+  ],
+  "paper_id": "7da53c728487144badd35f50",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2308.15827v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2308.15827v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2308.15827",
+  "source_sha256": "984baaa46204285ff11a826f26e05516b523ba210874a42a0c80072fda3520f2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "Language Guidance for Prompt-based Continual Learning",
+    "novelty": "Language Guidance for Prompt-based Continual Learning",
+    "key_insight": "Language Guidance for Prompt-based Continual Learning",
+    "contributions": "Language Guidance for Prompt-based Continual Learning",
+    "methodology": "Language Guidance for Prompt-based Continual Learning",
+    "key_findings": "Language Guidance for Prompt-based Continual Learning"
+  }
+}
