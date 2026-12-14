@@ -1,16 +1,10 @@
 {
   "requested": "2026-12-14",
-  "campaign": "SPA-priority-autonomous-RKD",
-  "limit": 80,
-  "minutes": 40,
-  "priority": [
-    "Class-IL ∩ Few-shot ∩ Prototype",
-    "Continual Learning ∩ Few-shot ∩ Prototype",
-    "Class-IL ∩ Few-shot or Prototype",
-    "other intersections",
-    "individual core domains",
-    "remaining libraries"
-  ],
-  "rank_policy": "Within each topic tier: ICORE A* / A or CCF A, then B, then C/unranked; retain all venues",
-  "purpose": "Incremental abstract-level candidates, no paid model API; daily schedule enabled"
+  "campaign": "continuous-SPA-first-RKD",
+  "schedule": "every four hours with serialized five-hour sessions",
+  "batch_limit": 80,
+  "batch_minutes": 40,
+  "default_hosted_monthly_reservation_minutes": 1440,
+  "priority": "SPA intersections first; A*/A/B before lower-ranked within relevance tiers",
+  "purpose": "Automatically resume extraction and save each batch; no paid model API; respect provider and local compute ceilings"
 }
