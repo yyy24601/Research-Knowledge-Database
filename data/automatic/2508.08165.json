@@ -1,0 +1,42 @@
+{
+  "arxiv_id": "2508.08165",
+  "doi": null,
+  "title": "Integrating Task-Specific and Universal Adapters for Pre-Trained Model-Based Class-Incremental Learning",
+  "year": 2025,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "foundation-model",
+    "model-merging",
+    "parameter-efficient"
+  ],
+  "paper_id": "e7d2c0f4290b9cae4dd67999",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://www.semanticscholar.org/paper/3393558cc5f4978f103436dfd672029e19754155",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/3393558cc5f4978f103436dfd672029e19754155",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "3393558cc5f4978f103436dfd672029e19754155",
+  "source_sha256": "1480ff81ba7802abad6e73c2a0139bd288b7c4810ec544ce10bcd06496264e3c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Task-Specific and Universal Adapters",
+    "research_question": "Task-Specific and Universal Adapters",
+    "motivation": "to train task-specific and universal adapters",
+    "novelty": "Task-Specific and Universal Adapters",
+    "research_gap": "Task-Specific and Universal Adapters",
+    "key_insight": "Integrated Task-Specific and Universal Adapters",
+    "contributions": "Integrated Task-Specific and Universal Adapters",
+    "methodology": "Task-Specific and Universal Adapters"
+  }
+}

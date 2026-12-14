@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2102.08074",
+  "doi": null,
+  "title": "Semi Supervised Learning For Few-shot Audio Classification By Episodic Triplet Mining",
+  "year": 2021,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "d1fe9d15aaa1bcc62d218c5a",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2102.08074v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2102.08074v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2102.08074",
+  "source_sha256": "47b2d7df9ac3a6ca81c768cb87fac1df42c8582501de8ef848122e3c821177bb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose to replace the prototypical loss function with an Episodic Triplet Mining technique.",
+    "motivation": "to generalize unseen classes",
+    "methodology": "A novel episodic loss function"
+  }
+}

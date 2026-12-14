@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2004.11967",
+  "doi": null,
+  "title": "Defining Benchmarks for Continual Few-Shot Learning",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "few-shot-learning"
+  ],
+  "paper_id": "f80fc797ae9b66b6e1ff5cb2",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2004.11967v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2004.11967v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2004.11967",
+  "source_sha256": "04bef9933a61d9cbfe186015ad6fe8b74e98ba6701cf4708936ba0ee85eca246",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Continuous few-shot learning",
+    "research_question": "Continual few-shot learning",
+    "motivation": "to explore the problem from multiple perspectives",
+    "novelty": "A framework for continual few-shot learning",
+    "key_insight": "A framework for continual few-shot learning",
+    "contributions": "A suite of benchmarks for continual few-shot learning",
+    "methodology": "A suite of flexible benchmarks"
+  }
+}

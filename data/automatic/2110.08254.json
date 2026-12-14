@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2110.08254",
+  "doi": null,
+  "title": "Inconsistent Few-Shot Relation Classification via Cross-Attentional Prototype Networks with Contrastive Learning",
+  "year": 2021,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "a51612f56d9f9d1196693745",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2110.08254v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2110.08254v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2110.08254",
+  "source_sha256": "6946ee027c74812161f26a5708c778ab0e11403ac473036ca69ccd27c38ff5d7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "Inconsistent few-shot relation classification",
+    "novelty": "A novel Prototype Network-based cross-attention contrastive learning model for few-shot relation classification",
+    "research_gap": "A novel task for few-shot relation classification",
+    "contributions": "ProtoCACL can outperform the state-of-the-art baseline model under inconsistent N$ and N$ settings"
+  }
+}

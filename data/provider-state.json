@@ -2,13 +2,13 @@
   "providers": {
     "arxiv": {
       "failures": 1,
-      "next_allowed": 1797232332.2018392,
+      "next_allowed": 1797232737.558507,
       "last_result": "429"
     },
     "semantic_scholar": {
-      "failures": 1,
-      "next_allowed": 1797232332.3073165,
-      "last_result": "429"
+      "failures": 0,
+      "next_allowed": 1797232442.7518144,
+      "last_result": "ok"
     },
     "crossref": {
       "failures": 0,

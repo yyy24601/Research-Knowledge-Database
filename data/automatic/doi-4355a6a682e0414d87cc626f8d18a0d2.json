@@ -1,0 +1,41 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/icmlt65785.2025.11193246",
+  "title": "Federated Class-Incremental Learning: A Survey",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "survey"
+  ],
+  "paper_id": "661a6c71aff0872c4389bf42",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://www.semanticscholar.org/paper/11cc71112e2da89f01a0e6e70cb28fafb8ecd19d",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/11cc71112e2da89f01a0e6e70cb28fafb8ecd19d",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "11cc71112e2da89f01a0e6e70cb28fafb8ecd19d",
+  "source_sha256": "38269112d3b4a40bda8f9a8bf88993dc6cee598f2e0a7d7a7179b4955eddce7f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A comprehensive review and analysis of federated class-incremental learning.",
+    "research_problem": "federated class-incremental learning",
+    "research_question": "federated class-incremental learning",
+    "motivation": "federated class-incremental learning",
+    "novelty": "federated class-incremental learning",
+    "conclusion": "federated class-incremental learning",
+    "key_insight": "federated class-incremental learning",
+    "contributions": "federated class-incremental learning",
+    "key_findings": "federated class-incremental learning",
+    "future_work": "federated class-incremental learning"
+  }
+}

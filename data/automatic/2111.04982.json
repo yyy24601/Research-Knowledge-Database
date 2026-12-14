@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2111.04982",
+  "doi": null,
+  "title": "Dual Prototypical Contrastive Learning for Few-shot Semantic Segmentation",
+  "year": 2021,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "8f1ff79bdcc7db9e8ff5adda",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2111.04982v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2111.04982v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2111.04982",
+  "source_sha256": "616f22fe7988a7b51ddde1893b22f1530f2c2f9efbb6e5f601a08450fe8abb94",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a dual prototypical contrastive learning approach to segment few-shot semantic segments.",
+    "research_problem": "few-shot semantic segmentation",
+    "research_question": "The problem of few-shot semantic segmentation",
+    "motivation": "to capture the representative semanticfeatures effectively",
+    "novelty": "A dual prototypical contrastive learning approach to capture the representative semantic features effectively",
+    "research_gap": "A dual prototypical contrastive learning approach",
+    "key_insight": "dual prototypical contrastive learning approach",
+    "contributions": "A dual prototypical contrastive learning approach to capture the representative semantic features",
+    "key_findings": "We propose a dual prototypical contrastive learning approach to capture the representative semanticfeatures effectively."
+  }
+}

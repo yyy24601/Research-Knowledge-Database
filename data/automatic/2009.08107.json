@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2009.08107",
+  "doi": null,
+  "title": "Few-Shot Unsupervised Continual Learning through Meta-Examples",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "few-shot-learning"
+  ],
+  "paper_id": "7db49d298e1ef5ae40d274c6",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2009.08107v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2009.08107v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2009.08107",
+  "source_sha256": "8d329b7c3966339ce78c786e42b19f28884b6df7bb6e7ec8ea06dc71dc2ea708",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a meta-continual learning scheme that alleviates catastrophic forgetting and favors the generalization to new tasks.",
+    "research_problem": "meta-continual learning with unbalanced tasks",
+    "motivation": "to improve deep learning",
+    "key_insight": "meta-continual learning with unbalanced tasks",
+    "contributions": "meta-continual learning with unbalanced tasks"
+  }
+}

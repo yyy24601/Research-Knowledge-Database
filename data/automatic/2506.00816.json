@@ -1,0 +1,41 @@
+{
+  "arxiv_id": "2506.00816",
+  "doi": null,
+  "title": "L3A: Label-Augmented Analytic Adaptation for Multi-Label Class Incremental Learning",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "be60602cd39b16180fa0cc14",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://www.semanticscholar.org/paper/c700cfe86ff2b6a734791ccf21e6cd3a2013aee7",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/c700cfe86ff2b6a734791ccf21e6cd3a2013aee7",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "c700cfe86ff2b6a734791ccf21e6cd3a2013aee7",
+  "source_sha256": "4c32a4fe89b0d04e351ebcb4f4a89a99181b1b9172d2c80eac30fc1b4cbaed55",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose Label-Augmented Analytic Adaptation (L3A) for multi-label classification.",
+    "research_problem": "Label-Augmented Analytic Adaptation",
+    "research_question": "Label-Augmented Analytic Adaptation",
+    "motivation": "to address label absence and class imbalance",
+    "novelty": "Label-Augmented Analytic Adaptation",
+    "conclusion": "Label-Augmented Analytic Adaptation",
+    "research_gap": "Label-Augmented Analytic Adaptation",
+    "key_insight": "Label-Augmented Analytic Adaptation",
+    "contributions": "Label-Augmented Analytic Adaptation",
+    "methodology": "Label-Augmented Analytic Adaptation",
+    "key_findings": "Label-Augmented Analytic Adaptation"
+  }
+}

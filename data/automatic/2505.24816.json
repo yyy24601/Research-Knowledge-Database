@@ -1,0 +1,42 @@
+{
+  "arxiv_id": "2505.24816",
+  "doi": null,
+  "title": "CL-LoRA: Continual Low-Rank Adaptation for Rehearsal-Free Class-Incremental Learning",
+  "year": 2025,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "parameter-efficient",
+    "replay"
+  ],
+  "paper_id": "bfe48bf5f0295b0cdafbe14f",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://www.semanticscholar.org/paper/ebec1faf19f194767b3ef226ee3b7c978bebda44",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/ebec1faf19f194767b3ef226ee3b7c978bebda44",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "ebec1faf19f194767b3ef226ee3b7c978bebda44",
+  "source_sha256": "d1e29d63ca402f041be976100aefa98583fda4e12ecda9c42278515f13418058",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "ContinuaL Low-Rank Adaptation",
+    "research_question": "ContinuaL Low-Rank Adaptation",
+    "motivation": "ContinuaL Low-Rank Adaptation",
+    "novelty": "ContinuaL Low-Rank Adaptation",
+    "conclusion": "We propose ContinuaL Low-Rank Adaptation (CL-LoRA)",
+    "research_gap": "ContinuaL Low-Rank Adaptation",
+    "key_insight": "ContinuaL Low-Rank Adaptation",
+    "contributions": "ContinuaL Low-Rank Adaptation",
+    "methodology": "ContinuaL Low-Rank Adaptation",
+    "key_findings": "ContinuaL Low-Rank Adaptation"
+  }
+}

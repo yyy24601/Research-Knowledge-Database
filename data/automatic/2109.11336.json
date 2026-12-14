@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2109.11336",
+  "doi": null,
+  "title": "Towards Generalized and Incremental Few-Shot Object Detection",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "few-shot-learning"
+  ],
+  "paper_id": "b29bedaf4fa97ab572dc67ba",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2109.11336v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2109.11336v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2109.11336",
+  "source_sha256": "85ec1cfd2f774d2a59682a859b81f32238bcc0b9aada795d2b8e02e8416c594b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel Incremental Few-Shot Object Detection method is proposed to address the incremental few-shot learning issues.",
+    "research_question": "A novel Incremental Few-Shot Object Detection (iFSOD) method",
+    "motivation": "to address the above incremental few-shot learning issues",
+    "contributions": "A novel Incremental Few-Shot Object Detection method",
+    "methodology": "A novel Incremental Few-Shot Object Detection (iFSOD) method"
+  }
+}

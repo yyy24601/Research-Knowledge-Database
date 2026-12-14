@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2402.18528",
+  "doi": null,
+  "title": "Gradient Reweighting: Towards Imbalanced Class-Incremental Learning",
+  "year": 2024,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "51e2e4e6418eba125b6bbaea",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://www.semanticscholar.org/paper/7aa032eddeee9f9c656ef6e225f312a687457e1d",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/7aa032eddeee9f9c656ef6e225f312a687457e1d",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "7aa032eddeee9f9c656ef6e225f312a687457e1d",
+  "source_sha256": "b338a2c67a76e1951c50d43748e19c9739a5e037d0459aa081ec77df577074c5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a distribution-aware knowledge distillation loss to mitigate forgetting in class-incremental learning.",
+    "research_problem": "Class-Incremental Learning (CIL)",
+    "research_question": "We propose a distribution-aware knowledge distillation loss to mitigate forgetting in Class-Incremental Learning.",
+    "motivation": "to improve CIL performance",
+    "novelty": "We propose a distribution-aware knowledge distillation loss to mitigate forgetting in class-incremental learning.",
+    "conclusion": "We propose a distribution-aware knowledge distillation loss to mitigate forgetting in class-incremental learning.",
+    "research_gap": "We propose a distribution-aware knowledge distillation loss to mitigate forgetting in Class-Incremental Learning",
+    "contributions": "We propose a distribution-aware knowledge distillation loss to mitigate forgetting in Class-Incremental Learning",
+    "methodology": "A distribution-aware knowledge distillation loss",
+    "key_findings": "We propose a distribution-aware knowledge distillation loss to mitigate forgetting in Class-Incremental Learning"
+  }
+}

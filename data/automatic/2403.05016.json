@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2403.05016",
+  "doi": null,
+  "title": "DiffClass: Diffusion-Based Class Incremental Learning",
+  "year": 2024,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "839fbdc1b5971c7eec7699ee",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://www.semanticscholar.org/paper/8ea909471792790a0fa5d4165f7b80023cc69c2a",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/8ea909471792790a0fa5d4165f7b80023cc69c2a",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "8ea909471792790a0fa5d4165f7b80023cc69c2a",
+  "source_sha256": "b8c346facc8cdf124bdfbd67a108f5fb693af4e4aba9a72f418a9b5e282957db",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel exemplar-free CIL method.",
+    "research_problem": "Class Incremental Learning (CIL) is challenging due to catastrophic forgetting",
+    "research_question": "A novel exemplar-free CIL method",
+    "motivation": "to overcome catastrophic forgetting",
+    "novelty": "A novel exemplar-free CIL method",
+    "conclusion": "We propose a novel exemplar-free CIL method.",
+    "key_insight": "A novel exemplar-free CIL method",
+    "key_findings": "We propose a novel exemplar-free CIL method"
+  }
+}

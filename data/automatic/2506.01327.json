@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2506.01327",
+  "doi": null,
+  "title": "Enhancing Federated Class-Incremental Learning via Spatial-Temporal Statistics Aggregation",
+  "year": 2025,
+  "venue": "WWW",
+  "ccf": null,
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "019475d8e3753adc2167241c",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2506.01327v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.01327v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.01327",
+  "source_sha256": "3cb026ca357132db0902e899f7777c638de8f4caf14e7e4d44ef94ffa6bf4d3c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Spatial-Temporal Statistics Aggregation",
+    "research_question": "Spatial-Temporal Statistics Aggregation",
+    "motivation": "to address the challenges simultaneously",
+    "novelty": "Spatial-Temporal Statistics Aggregation",
+    "research_gap": "Spatial-Temporal Statistics Aggregation",
+    "key_insight": "Spatial-Temporal Statistics Aggregation",
+    "contributions": "Spatial-Temporal Statistics Aggregation",
+    "methodology": "Spatial-Temporal Statistics Aggregation",
+    "key_findings": "Spatial-Temporal Statistics Aggregation"
+  }
+}

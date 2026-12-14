@@ -1,0 +1,42 @@
+{
+  "arxiv_id": "2605.28809",
+  "doi": null,
+  "title": "AREA: Attribute Extraction and Aggregation for CLIP-Based Class-Incremental Learning",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "distribution-alignment",
+    "foundation-model",
+    "information-theory"
+  ],
+  "paper_id": "9dc6c231f9ef0aa919e5e5ac",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2605.28809v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.28809v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.28809",
+  "source_sha256": "e121969f9f25f7738fd256c5e421ac616725196510698d6445112e6d9f3ac4e6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "AREA is a class-incremental learning model that optimizes the extraction and aggregation of class-level visual and textual embeddings.",
+    "research_problem": "AREA for attribute extraction and aggregation in CLIP-based CIL",
+    "research_question": "AREA for attribute extraction and aggregation in CLIP-based CIL",
+    "motivation": "AREA for attribute extraction and aggregation in CLIP-based CIL",
+    "novelty": "AREA consistently outperforms SOTA methods",
+    "conclusion": "AREA consistently outperforms SOTA methods",
+    "contributions": "AREA for attribute extraction and aggregation in CLIP-based CIL",
+    "key_findings": "AREA consistently outperforms SOTA methods"
+  }
+}

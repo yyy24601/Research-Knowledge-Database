@@ -1,0 +1,43 @@
+{
+  "arxiv_id": "2505.13997",
+  "doi": null,
+  "title": "StPR: Spatiotemporal Preservation and Routing for Exemplar-Free Video Class-Incremental Learning",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "modular",
+    "replay"
+  ],
+  "paper_id": "b36db5c775aa5a8b9d30f620",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2505.13997v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.13997v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.13997",
+  "source_sha256": "16f847750f9aefb2a95e7e450900e09510a3da2234a1ff30cc2c39358e0be1a6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A unified, exemplar-free VCIL framework that explicitly disentangles and preserves spatiotemporal information.",
+    "research_problem": "Spatiotemporal Preservation and Routing",
+    "research_question": "Spatiotemporal Preservation and Routing",
+    "motivation": "Spatiotemporal Preservation and Routing",
+    "novelty": "Spatiotemporal Preservation and Routing",
+    "conclusion": "Spatiotemporal Preservation and Routing",
+    "research_gap": "Spatiotemporal Preservation and Routing",
+    "key_insight": "Spatiotemporal Preservation and Routing",
+    "contributions": "Spatiotemporal Preservation and Routing",
+    "methodology": "Spatiotemporal Preservation and Routing",
+    "key_findings": "Spatiotemporal Preservation and Routing"
+  }
+}

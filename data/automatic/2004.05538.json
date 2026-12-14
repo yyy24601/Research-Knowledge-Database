@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2004.05538",
+  "doi": null,
+  "title": "Self-Supervised Tuning for Few-Shot Segmentation",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "few-shot-learning"
+  ],
+  "paper_id": "c2695b3403de5d859eb64352",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2004.05538v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2004.05538v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2004.05538",
+  "source_sha256": "93b6e2c9b978431eaab522f4ae4e079c3bd8a2a33ff2c534f99d3ea3277f55f8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A self-supervised inner-loop is proposed to augment category-specific descriptors for label prediction.",
+    "research_problem": "A novel self-supervised inner-loop to extract the semantic features from the support image",
+    "research_question": "A novel self-supervised inner-loop to extract the underlying semantic features from the support image",
+    "motivation": "A self-supervised inner-loop for segmentation",
+    "key_insight": "A self-supervised inner-loop"
+  }
+}

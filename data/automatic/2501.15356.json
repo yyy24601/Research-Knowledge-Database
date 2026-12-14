@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2501.15356",
+  "doi": null,
+  "title": "Federated Class-Incremental Learning: A Hybrid Approach Using Latent Exemplars and Data-Free Techniques to Address Local and Global Forgetting",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "ab9d2fc77754df981f6d1828",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://www.semanticscholar.org/paper/ac64c0de0332d208845abd0f3d31575d2819acc8",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/ac64c0de0332d208845abd0f3d31575d2819acc8",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "ac64c0de0332d208845abd0f3d31575d2819acc8",
+  "source_sha256": "91af2c08ba127e60dff606b99c8a1be988e25ec53623881fae3b6b688de4b87e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a mathematical framework for Federated Class-Incremental Learning (FCIL) that formulates local and global forgetting.",
+    "research_question": "We develop a mathematical framework for Federated Class-Incremental Learning (FCIL) that formulates local and global forgetting, respectively.",
+    "motivation": "to address local and global forgetting",
+    "conclusion": "We propose a mathematical framework for Federated Class-Incremental Learning (FCIL) that formulates local and global forgetting, respectively."
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2503.18403",
+  "doi": null,
+  "title": "Knowledge Graph Enhanced Generative Multi-modal Models for Class-Incremental Learning",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "3ca6066115b93e70c107ff49",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2503.18403v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.18403v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.18403",
+  "source_sha256": "adf2d48d98a2c2ccb90e99cc6f8621a993c372ea18d165893582f3ccd01b7723",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Knowledge Graph Enhanced Generative Multi-modal Model",
+    "research_question": "A novel Knowledge Graph Enhanced Generative Multi-modal model",
+    "motivation": "to improve model differentiation",
+    "research_gap": "Knowledge Graph Enhanced Generative Multi-modal Model",
+    "key_insight": "Knowledge Graph Enhanced Generative Multi-modal Model",
+    "contributions": "Knowledge Graph Augmented Inference",
+    "methodology": "Knowledge Graph Augmented Inference",
+    "key_findings": "A novel Knowledge Graph Enhanced Generative Multi-modal model"
+  }
+}

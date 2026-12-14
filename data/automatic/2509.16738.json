@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2509.16738",
+  "doi": null,
+  "title": "Mixture of Noise for Pre-Trained Model-Based Class-Incremental Learning",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "foundation-model"
+  ],
+  "paper_id": "defdbb07290f44e1718d723a",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://www.semanticscholar.org/paper/cfebce36fe4ca7a27d2efab6f7642dd718022f34",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/cfebce36fe4ca7a27d2efab6f7642dd718022f34",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "cfebce36fe4ca7a27d2efab6f7642dd718022f34",
+  "source_sha256": "43231343124b0f744326c4bb58b2cd413f81b01fdf9309388f6b4bd3a6d23b99",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Learning beneficial noise for Class Incremental Learning",
+    "motivation": "to mitigate the degradation of backbone generalization from adapting new tasks",
+    "novelty": "Learning beneficial noise for CIL",
+    "contributions": "Learning beneficial noise for Class Incremental Learning",
+    "key_findings": "Learning beneficial noise for Class Incremental Learning"
+  }
+}

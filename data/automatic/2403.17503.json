@@ -1,0 +1,42 @@
+{
+  "arxiv_id": "2403.17503",
+  "doi": null,
+  "title": "DS-AL: A Dual-Stream Analytic Learning for Exemplar-Free Class-Incremental Learning",
+  "year": 2024,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "34f661f99016f01c0a2cb2fd",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://www.semanticscholar.org/paper/30c0e8ffff82ae1df080c7b675fca434a964129b",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/30c0e8ffff82ae1df080c7b675fca434a964129b",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "30c0e8ffff82ae1df080c7b675fca434a964129b",
+  "source_sha256": "a3d1b6c48047416222786967e56d21ad3cec7e4e5700a158d2fdbac5adc701e6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Dual-Stream Analytic Learning (DS-AL) is a novel exemplar-free method for class-incremental learning.",
+    "research_problem": "Dual-Stream Analytic Learning",
+    "research_question": "Dual-Stream Analytic Learning",
+    "motivation": "exemplar-free class-incremental learning",
+    "novelty": "Dual-Stream Analytic Learning",
+    "conclusion": "Dual-Stream Analytic Learning",
+    "research_gap": "Dual-Stream Analytic Learning",
+    "key_insight": "Dual-Stream Analytic Learning",
+    "contributions": "Dual-Stream Analytic Learning",
+    "methodology": "Dual-Stream Analytic Learning",
+    "key_findings": "Dual-Stream Analytic Learning"
+  }
+}

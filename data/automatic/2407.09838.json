@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2407.09838",
+  "doi": null,
+  "title": "Background Adaptation with Residual Modeling for Exemplar-Free Class-Incremental Semantic Segmentation",
+  "year": 2024,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "44649b6d22ed3521d4f98f22",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://www.semanticscholar.org/paper/ebb1899b75737144ac95054396bc8864affda21d",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/ebb1899b75737144ac95054396bc8864affda21d",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "ebb1899b75737144ac95054396bc8864affda21d",
+  "source_sha256": "096b91b96a95fb5847a6d0941ddfb819536422b286ad742be945855ca2cc1d9b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel background adaptation mechanism for class segmentation.",
+    "research_question": "The background adaptation mechanism",
+    "motivation": "to improve the accuracy of new classes while mitigating catastrophic forgetting",
+    "novelty": "Pseudo Background Binary Cross-Entropy loss and Background Adaptation losses",
+    "key_insight": "A novel background adaptation mechanism",
+    "contributions": "Enhanced the accuracy of new classes while mitigating catastrophic forgetting",
+    "methodology": "Pseudo Background Binary Cross-Entropy loss and Background Adaptation losses",
+    "key_findings": "A novel background adaptation mechanism"
+  }
+}

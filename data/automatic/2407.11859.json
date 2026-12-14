@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2407.11859",
+  "doi": null,
+  "title": "Mitigating Background Shift in Class-Incremental Semantic Segmentation",
+  "year": 2024,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "042c678c017cfdceb9fcc1fd",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://www.semanticscholar.org/paper/6121c88805da0375df4490575f35d0e7057c75a7",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/6121c88805da0375df4490575f35d0e7057c75a7",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "6121c88805da0375df4490575f35d0e7057c75a7",
+  "source_sha256": "5a5e55c434e704fe224b21497a06c49b0c54a916244233d92183de1ed0a422c9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A background-class separation framework for Class-Incremental Semantic Segmentation.",
+    "research_problem": "Class-Incremental Semantic Segmentation",
+    "research_question": "The background-class separation framework for Class-Incremental Semantic Segmentation",
+    "motivation": "to learn new classes without forgetting the old ones",
+    "conclusion": "We propose a background-class separation framework for CISS.",
+    "key_insight": "A background-class separation framework for Class-Incremental Semantic Segmentation",
+    "contributions": "The effectiveness of these proposed methods",
+    "methodology": "A background-class separation framework for Class-Incremental Semantic Segmentation"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2105.14174",
+  "doi": null,
+  "title": "Multi-Label Few-Shot Learning for Aspect Category Detection",
+  "year": 2021,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "9f38c4f666dc8d04939318fd",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2105.14174v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2105.14174v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2105.14174",
+  "source_sha256": "b7f83fd8945a332cbefe0d432d6c15cf01c0bb4a995774766c8179b34d9c9c68",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Aspect category detection in sentiment analysis",
+    "novelty": "Aspect category detection in sentiment analysis",
+    "research_gap": "Aspect category detection in sentiment analysis",
+    "key_insight": "Aspect category detection in sentiment analysis",
+    "contributions": "Aspect category detection in sentiment analysis",
+    "key_findings": "Aspect category detection in sentiment analysis"
+  }
+}

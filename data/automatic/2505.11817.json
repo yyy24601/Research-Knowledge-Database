@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2505.11817",
+  "doi": "10.18653/v1/2025.findings-acl.728",
+  "title": "AnalyticKWS: Towards Exemplar-Free Analytic Class Incremental Learning for Small-footprint Keyword Spotting",
+  "year": 2025,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "74e39aad285009a251558f85",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2505.11817v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.11817v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.11817",
+  "source_sha256": "d0d0b5b4b5f0bd98e4b895c3bbca054cc19e4ef335061af2bac4e52e724572e8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Analytic Continuous Learning (AnalyticKWS) is a novel continuous learning method that improves the performance of existing continuous learning methods.",
+    "key_findings": "AnalyticKWS consistently outperforms existing continual learning methods"
+  }
+}

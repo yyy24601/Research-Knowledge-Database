@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2501.13198",
+  "doi": null,
+  "title": "SD-LoRA: Scalable Decoupled Low-Rank Adaptation for Class Incremental Learning",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "parameter-efficient"
+  ],
+  "paper_id": "9690457b4df0c392d8f86cff",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2501.13198v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.13198v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.13198",
+  "source_sha256": "d4a69d6a53e80b7513f572fd393eb8f615975837ac2f97ab6c9ebe07c686ee0c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Scalable Decoupled LoRA for class incremental learning",
+    "conclusion": "Scalable Decoupled LoRA for class incremental learning"
+  }
+}

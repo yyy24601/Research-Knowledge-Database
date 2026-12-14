@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2312.12722",
+  "doi": null,
+  "title": "Fine-Grained Knowledge Selection and Restoration for Non-Exemplar Class Incremental Learning",
+  "year": 2024,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "5d934cba8f8fcf977959b314",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://www.semanticscholar.org/paper/9c4fcc7a1ae2f9d552551146a6d423296be9a717",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/9c4fcc7a1ae2f9d552551146a6d423296be9a717",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "9c4fcc7a1ae2f9d552551146a6d423296be9a717",
+  "source_sha256": "ba63a6d9ac2e7c684bc7db2021f2816fb894a29e504f93f8f44b8dc4767e9061",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Non-exemplar class incremental learning",
+    "research_question": "A novel framework of fine-grained knowledge selection and restoration",
+    "motivation": "to alleviate catastrophic forgetting",
+    "novelty": "A novel framework of fine-grained knowledge selection and restoration",
+    "research_gap": "A novel framework of fine-grained knowledge selection and restoration",
+    "key_insight": "A novel framework of fine-grained knowledge selection and restoration",
+    "contributions": "A novel framework of fine-grained knowledge selection and restoration",
+    "methodology": "A novel knowledge distillation-based method",
+    "key_findings": "A novel knowledge distillation framework"
+  }
+}

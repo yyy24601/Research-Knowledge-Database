@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2007.04546",
+  "doi": null,
+  "title": "Wandering Within a World: Online Contextualized Few-Shot Learning",
+  "year": 2020,
+  "venue": "ICML Workshop",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "few-shot-learning"
+  ],
+  "paper_id": "6d683f07c4ca15b8a84242bf",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2007.04546v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2007.04546v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2007.04546",
+  "source_sha256": "63d5ebd6e5db68f3f5f18a058940d999f0a744d7ebd4215bcfb558b403b7f222",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to bridge the gap between human and machine-learning environments"
+  }
+}

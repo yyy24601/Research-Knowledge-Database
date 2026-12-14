@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2607.22994",
+  "doi": null,
+  "title": "Breaking the Synthetic-Real Domain Shortcut for Training-Free Generative Replay-based Class Incremental Learning",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "909ac2f0069be2695c8750f8",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2607.22994v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.22994v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.22994",
+  "source_sha256": "7f0182dbc5fe8cd1244218d6c59a29419e6b8cb81675f58e5ddeaeb2cfcb3d4a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "DREAM: Synthesize old-class data using a training-free generator",
+    "key_findings": "DREAM outperforms existing exemplar-free CIL methods"
+  }
+}

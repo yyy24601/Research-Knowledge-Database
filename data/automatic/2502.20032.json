@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2502.20032",
+  "doi": null,
+  "title": "Order-Robust Class Incremental Learning: Graph-Driven Dynamic Similarity Grouping",
+  "year": 2025,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "15f35871f5f1f1aafce9b542",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2502.20032v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.20032v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.20032",
+  "source_sha256": "7ec77dbb66ca8d6f2b624de67bc7ed6f26a5526649686851afe73c681f9bbef6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose Graph-Driven Dynamic Similarity Grouping (GDDSG) to address the critical challenge of class order sensitivity.",
+    "research_problem": "Class Incremental Learning (CIL)",
+    "motivation": "to address the critical yet understudied challenge of class order sensitivity",
+    "key_insight": "Graph-Driven Dynamic Similarity Grouping",
+    "methodology": "Graph-Driven Dynamic Similarity Grouping"
+  }
+}

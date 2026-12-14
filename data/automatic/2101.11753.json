@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2101.11753",
+  "doi": null,
+  "title": "ProtoDA: Efficient Transfer Learning for Few-Shot Intent Classification",
+  "year": 2021,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "692a5882d119d162c62a9387",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2101.11753v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2101.11753v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2101.11753",
+  "source_sha256": "a74366bbc43d37fe295f289d23c384a4a4aab2e4c97744a1d46108089362c2e9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a meta-learning approach to transfer learning on a ensemble of related tasks using prototypical networks.",
+    "research_problem": "Meta-learning and data augmentation to reduce sampling bias",
+    "motivation": "to improve classification performance",
+    "novelty": "We use meta-learning to improve intent classification performance.",
+    "conclusion": "We apply meta-learning with data augmentation to reduce sampling bias.",
+    "key_insight": "Meta-learning and data augmentation",
+    "contributions": "Meta-learning and data augmentation to reduce sampling bias",
+    "key_findings": "We use meta-learning to improve intent classification performance."
+  }
+}

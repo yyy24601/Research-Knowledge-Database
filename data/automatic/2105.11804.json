@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2105.11804",
+  "doi": null,
+  "title": "Bridging Few-Shot Learning and Adaptation: New Challenges of Support-Query Shift",
+  "year": 2021,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "9ac991a5ff32efdfebad7f04",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2105.11804v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2105.11804v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2105.11804",
+  "source_sha256": "d1550732bb612e54b2eb49603256fbd2e84a62bca6baa11848cbe32b371a9765",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Few-Shot Learning under Support/Query Shift",
+    "research_question": "A new method that efficiently combines Batch-Normalization and Optimal Transport",
+    "novelty": "A new method that efficiently combines Batch-Normalization and Optimal Transport",
+    "conclusion": "We provide a testbed and strong baselines",
+    "key_insight": "A new method that efficiently combines Batch-Normalization and Optimal Transport",
+    "contributions": "A testbed for FSQS",
+    "methodology": "A testbed for FSQS",
+    "key_findings": "A new method that efficiently combines Batch-Normalization and Optimal Transport",
+    "limitations": "A testbed for FSQS"
+  }
+}

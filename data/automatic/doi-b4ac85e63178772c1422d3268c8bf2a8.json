@@ -1,0 +1,31 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/cvpr52734.2025.02853",
+  "title": "pFedMxF: Personalized Federated Class-incremental Learning with Mixture of Frequency Aggregation",
+  "year": 2025,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "746c5488feb8bfa6ec465362",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://www.semanticscholar.org/paper/814b6704db591e921278158eb6cec203907c3979",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/814b6704db591e921278158eb6cec203907c3979",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "814b6704db591e921278158eb6cec203907c3979",
+  "source_sha256": "11d7bad40140c599d8000bd9c200d102f2ea5d84c1c275fda9e13302d9d67976",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel federated class-incremental parameter efficient fine-tuning framework with Mixture of Frequency aggregation (pFedMxF) that simultaneously addresses all three heterogen"
+  }
+}

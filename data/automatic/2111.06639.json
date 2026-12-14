@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2111.06639",
+  "doi": null,
+  "title": "Attention Guided Cosine Margin For Overcoming Class-Imbalance in Few-Shot Road Object Detection",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "few-shot-learning"
+  ],
+  "paper_id": "be17f8589b315d187c434388",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2111.06639v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2111.06639v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2111.06639",
+  "source_sha256": "ab5f96c2d89bc666ed14dea76752234d90419394b27bff9a43d0075d3cf26d0f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Attention Guided Cosine Margin",
+    "research_question": "We conduct our experiments on the challenging India Driving Dataset (IDD)",
+    "motivation": "to overcome catastrophic forgetting and class confusion",
+    "research_gap": "Attention Guided Cosine Margin",
+    "key_insight": "Attention Guided Cosine Margin",
+    "contributions": "Attention Guided Cosine Margin",
+    "methodology": "Attention Guided Cosine Margin"
+  }
+}

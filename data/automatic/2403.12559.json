@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2403.12559",
+  "doi": null,
+  "title": "Confidence Self-Calibration for Multi-Label Class-Incremental Learning",
+  "year": 2024,
+  "venue": "ECCV",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "uncertainty"
+  ],
+  "paper_id": "58ab52556acb5d31d35ca7cc",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://www.semanticscholar.org/paper/581d1455f6c03a3a6e6cba033f04dde383173f7c",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/581d1455f6c03a3a6e6cba033f04dde383173f7c",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "581d1455f6c03a3a6e6cba033f04dde383173f7c",
+  "source_sha256": "f61a13005b80022749b2345c8cb4a3053edb621df1582c286476f9e57b0255bd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a Confidence Self-Calibration approach for multi-label confidence calibration in MLCIL.",
+    "research_problem": "We propose a Confidence Self-Calibration (CSC) approach to improve multi-label confidence calibration in MLCIL.",
+    "motivation": "Achieve confidence self-calibration",
+    "novelty": "We propose a Confidence Self-Calibration (CSC) approach to improve multi-label confidence calibration in MLCIL.",
+    "conclusion": "We propose a Confidence Self-Calibration (CSC) approach to improve multi-label confidence calibration in MLCIL.",
+    "research_gap": "We propose a Confidence Self-Calibration (CSC) approach to improve multi-label confidence calibration in MLCIL.",
+    "methodology": "A Confidence Self-Calibration approach",
+    "key_findings": "We propose a Confidence Self-Calibration (CSC) approach to improve multi-label confidence calibration in MLCIL."
+  }
+}

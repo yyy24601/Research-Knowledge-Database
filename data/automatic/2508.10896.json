@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2508.10896",
+  "doi": null,
+  "title": "ESSENTIAL: Episodic and Semantic Memory Integration for Video Class-Incremental Learning",
+  "year": 2025,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "858e82230e88bc484a29856e",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2508.10896v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.10896v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.10896",
+  "source_sha256": "d52515bfbdf663356b72876dd4b6dfed85b0b383ff77b9b9f530c602cdbc14f0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To address memory-efficiency and performance",
+    "methodology": "EpiSodic and SEmaNTIc memory integrAtion for video class-incremental Learning"
+  }
+}

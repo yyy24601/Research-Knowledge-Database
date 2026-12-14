@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2101.09499",
+  "doi": null,
+  "title": "Contrastive Prototype Learning with Augmented Embeddings for Few-Shot Learning",
+  "year": 2021,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "87b1fb921f303501afad0f5d",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2101.09499v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2101.09499v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2101.09499",
+  "source_sha256": "d8441c2b5d208f81b8bd88cb5a1f6a136e5f89ce26a1b5825e2af6399e243d23",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel contrastive prototype learning with augmented embeddings model is proposed to overcome the lack of training data in the support set.",
+    "research_problem": "A novel contrastive prototype learning with augmented embeddings model",
+    "research_question": "A novel contrastive prototype learning with augmented embeddings model",
+    "motivation": "A novel contrastive prototype learning with augmented embeddings model",
+    "novelty": "A novel contrastive prototype learning with augmented embeddings model is proposed to overcome this limitation.",
+    "conclusion": "A novel contrastive prototype learning with augmented embeddings model is proposed to overcome this limitation.",
+    "research_gap": "A novel contrastive prototype learning with augmented embeddings model is proposed to overcome this limitation.",
+    "key_insight": "A novel contrastive prototype learning with augmented embeddings model",
+    "contributions": "A novel contrastive prototype learning with augmented embeddings model",
+    "methodology": "A novel contrastive prototype learning with augmented embeddings model is proposed to overcome this limitation.",
+    "key_findings": "A novel contrastive prototype learning with augmented embeddings model is proposed to overcome this limitation."
+  }
+}

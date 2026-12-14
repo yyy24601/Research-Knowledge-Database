@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2105.10644",
+  "doi": null,
+  "title": "Semi-Supervised Few-Shot Classification with Deep Invertible Hybrid Models",
+  "year": 2021,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "be5e406f2ba5a45d03444a75",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2105.10644v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2105.10644v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2105.10644",
+  "source_sha256": "6d0888f0910a1029ba43d72a69e0ccac8552e8889ab8dc19dc4cc3704dde15f2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A deep invertible hybrid model for semi-supervised few-shot classification",
+    "methodology": "A deep invertible hybrid model"
+  }
+}

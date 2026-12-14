@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2509.00527",
+  "doi": null,
+  "title": "Learning Yourself: Class-Incremental Semantic Segmentation with Language-Inspired Bootstrapped Disentanglement",
+  "year": 2025,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "1b2d23448ce6e1ed0d9d27a1",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2509.00527v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.00527v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.00527",
+  "source_sha256": "fab82c0c6b327ec7d1c1dd90aeaf87e4ffb0fa5e9b2e37f4258db40e836aa77e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a language-inspired Bootstrapped Disentanglement framework for class-incremental semantic segmentation.",
+    "research_problem": "a more fundamental challenge termed catastrophic semantic entanglement",
+    "research_question": "A Language-inspired Bootstrapped Disentanglement framework",
+    "motivation": "to address the problem of catastrophic semantic entanglement",
+    "conclusion": "We introduce a Language-inspired Bootstrapped Disentanglement framework (LBD)",
+    "contributions": "Language-inspired Bootstrapped Disentanglement",
+    "key_findings": "We introduce a Language-inspired Bootstrapped Disentanglement framework (LBD)"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "arxiv_id": "2604.11112",
+  "doi": null,
+  "title": "Quantum-Gated Task-interaction Knowledge Distillation for Pre-trained Model-based Class-Incremental Learning",
+  "year": 2026,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "foundation-model",
+    "model-compression",
+    "regularization"
+  ],
+  "paper_id": "5444d8e35eb364c8c661170e",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2604.11112v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.11112v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.11112",
+  "source_sha256": "e825d7e54c3338d3bda82b976809a53d5010c59dbe20dacee569ee9e50404634",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Quantum-Gated Task-interaction Knowledge Distillation",
+    "research_question": "We propose a novel Quantum-Gated Task-interaction Knowledge Distillation framework that leverages quantum gating to guide inter-task knowledge transfer",
+    "motivation": "to overcome catastrophic forgetting",
+    "novelty": "We propose a novel Quantum-Gated Task-interaction Knowledge Distillation framework that leverages quantum gating to guide inter-task knowledge transfer.",
+    "conclusion": "We propose a novel Quantum-Gated Task-interaction Knowledge Distillation framework that leverages quantum gating to guide inter-task knowledge transfer.",
+    "key_insight": "Quantum-Gated Task-interaction Knowledge Distillation",
+    "contributions": "Quantum-Gated Task-interaction Knowledge Distillation",
+    "methodology": "Quantum-Gated Task-interaction Knowledge Distillation",
+    "key_findings": "Quantum-Gated Task-interaction Knowledge Distillation"
+  }
+}

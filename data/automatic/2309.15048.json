@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2309.15048",
+  "doi": null,
+  "title": "Class Incremental Learning via Likelihood Ratio Based Task Prediction",
+  "year": 2024,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "8e441d35882316f4d9dfccc1",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://www.semanticscholar.org/paper/44f549034b950aecd78da08ea2137aba7096f817",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/44f549034b950aecd78da08ea2137aba7096f817",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "44f549034b950aecd78da08ea2137aba7096f817",
+  "source_sha256": "950d93b1f7fa78a581ca3e1b14cf443dc2d970e5c6d4df260cbb424edf10f14d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new method for task-id prediction based on Likelihood Ratio.",
+    "research_question": "Task-id Prediction based on Likelihood Ratio",
+    "novelty": "TPL markedly outperforms strong CIL baselines and has negligible catastrophic forgetting",
+    "conclusion": "TPL (Task-id Prediction based on Likelihood Ratio)",
+    "key_findings": "TPL (Task-id Prediction based on Likelihood Ratio)"
+  }
+}

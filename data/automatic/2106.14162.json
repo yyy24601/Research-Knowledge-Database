@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2106.14162",
+  "doi": null,
+  "title": "Few-Shot Domain Expansion for Face Anti-Spoofing",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "few-shot-learning",
+    "modular"
+  ],
+  "paper_id": "a5b5548d7c2965ee3a06ffaa",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://arxiv.org/abs/2106.14162v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2106.14162v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2106.14162",
+  "source_sha256": "e3226773de94e0c44e2b4a91248b79d382255f12ee69f8caaa8f3b7d6d6cf615",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A style transfer-based Augmentation for Semantic Alignment framework for face anti-spoofing.",
+    "research_problem": "A Few-Shot Domain Expansion for Face Anti-Spoofing",
+    "research_question": "A problem: Few-Shot Domain Expansion for Face Anti-Spoofing",
+    "motivation": "Aim to improve the accuracy of face anti-spoofing systems",
+    "novelty": "A style transfer-based Augmentation for Semantic Alignment",
+    "conclusion": "We propose a Style transfer-based Augmentation for Semantic Alignment framework",
+    "key_insight": "Augmentation for Semantic Alignment",
+    "contributions": "A style transfer-based Augmentation for Semantic Alignment",
+    "key_findings": "A style transfer-based Augmentation for Semantic Alignment framework"
+  }
+}

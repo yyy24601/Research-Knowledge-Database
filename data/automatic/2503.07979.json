@@ -1,0 +1,42 @@
+{
+  "arxiv_id": "2503.07979",
+  "doi": null,
+  "title": "Achieving More with Less: Additive Prompt Tuning for Rehearsal-Free Class-Incremental Learning",
+  "year": 2025,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "parameter-efficient",
+    "replay"
+  ],
+  "paper_id": "b27a97e3eaec281b9c835e22",
+  "source_catalog_revision": "87b9be8d21e9142d373a97f498a02bb96d5143b2",
+  "source_url": "https://www.semanticscholar.org/paper/02ef3e8ad6e355423ac98e1ace376f4a4e557a94",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/02ef3e8ad6e355423ac98e1ace376f4a4e557a94",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "02ef3e8ad6e355423ac98e1ace376f4a4e557a94",
+  "source_sha256": "4ef8143818049a962be96b00e5b3c4713a8c7837df8f62361b8e5b9197afe0a4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new prompt-based approach to class-incremental learning",
+    "research_problem": "A new prompt-based CIL paradigm",
+    "research_question": "A new prompt-based CIL paradigm",
+    "motivation": "A new prompt-based CIL paradigm",
+    "conclusion": "We present a novel prompt-based approach that addresses this limitation.",
+    "research_gap": "A new prompt-based approach to class-incremental learning",
+    "key_insight": "A new prompt-based approach to class-incremental learning",
+    "contributions": "A new prompt-based CIL paradigm",
+    "methodology": "A prompt-based approach to class-incremental learning",
+    "key_findings": "A new prompt-based CIL paradigm"
+  }
+}
