@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2404.00257",
+  "doi": null,
+  "title": "YOLOOC: YOLO-based Open-Class Incremental Object Detection with Novel Class Discovery",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "e18335d0760e3a99e6376792",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2404.00257v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.00257v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.00257",
+  "source_sha256": "88b36c748d392af466075bb5757eb0167e08d8f92ca7a0de1342907412a057c6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel OWOD detector YOLOOC based on the Open-Class architecture.",
+    "research_problem": "novel classes are only encountered at the inference stage",
+    "motivation": "to improve open-world object detection",
+    "novelty": "novel classes are only encountered at the inference stage",
+    "contributions": "novel classes are only encountered at the inference stage",
+    "key_findings": "novel classes are only encountered at the inference stage"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "arxiv_id": "2403.05346",
+  "doi": null,
+  "title": "VLM-PL: Advanced Pseudo Labeling Approach for Class Incremental Object Detection via Vision-Language Model",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "foundation-model"
+  ],
+  "paper_id": "cd65412775b737b2ab8259ff",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2403.05346v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.05346v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.05346",
+  "source_sha256": "8a1b0ddaf67169376cd5c86e0487341983c307be7a28fc4e629bad0300fea36c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new approach to multi-scenario incremental learning.",
+    "research_problem": "Vision-Language Model assisted Pseudo-Labeling",
+    "motivation": "to overcome multi-scenario incremental learning",
+    "novelty": "Visual Language Model assisted Pseudo-Labeling",
+    "conclusion": "VLM-PL is a new approach to multi-scenario incremental learning",
+    "research_gap": "Vision-Language Model assisted Pseudo-Labeling",
+    "key_insight": "Vision-Language Model assisted Pseudo-Labeling",
+    "contributions": "Vision-Language Model assisted Pseudo-Labeling",
+    "methodology": "Vision-Language Model assisted Pseudo-Labeling",
+    "key_findings": "Vision-Language Model assisted Pseudo-Labeling"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2403.06288",
+  "doi": null,
+  "title": "Probing Image Compression For Class-Incremental Learning",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "compression",
+    "continual-learning"
+  ],
+  "paper_id": "49aed2ce540124a7e9b1f7c7",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2403.06288v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.06288v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.06288",
+  "source_sha256": "5b6fc27af2b2d29aa26cc52d59aca7e4effe410de436aa79215ba572cdb10b3e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new framework to incorporate image compression for continual ML.",
+    "research_problem": "Image compression for continual machine learning",
+    "motivation": "to improve image classification accuracy",
+    "novelty": "A new framework to incorporate image compression for continual ML",
+    "research_gap": "A new framework to incorporate image compression for continual ML",
+    "contributions": "Image compression enhances memory capacity",
+    "key_findings": "We propose a new framework to incorporate image compression for continual ML"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "arxiv_id": "2406.09052",
+  "doi": null,
+  "title": "Data-Free Generative Replay for Class-Incremental Learning on Imbalanced Data",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "09a21a41c86580f943f9d808",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2406.09052v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.09052v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.09052",
+  "source_sha256": "196c980e4bd9d777d24aa83192d76b6990d26531798a5dbf7872a4aa4e576f07",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Data-Free Generative Replay for Class Incremental Learning",
+    "research_problem": "Data-Free Generative Replay",
+    "research_question": "Data-Free Generative Replay",
+    "motivation": "to address dataset imbalance",
+    "novelty": "Data-Free Generative Replay",
+    "conclusion": "Data-Free Generative Replay",
+    "research_gap": "Data-Free Generative Replay",
+    "key_insight": "Data-Free Generative Replay",
+    "contributions": "Data-Free Generative Replay",
+    "methodology": "Data-Free Generative Replay",
+    "key_findings": "Data-Free Generative Replay"
+  }
+}

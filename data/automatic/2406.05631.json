@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2406.05631",
+  "doi": null,
+  "title": "CCSI: Continual Class-Specific Impression for Data-free Class Incremental Learning",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "e22fe3d84d01dc53e4d0ab58",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2406.05631v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.05631v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.05631",
+  "source_sha256": "ba63e20b275eb44f7078a438e8ddf9cf6477860dfddf25a44705411084e7da2a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel data-free class incremental learning framework that utilizes synthetic data for updating networks when introducing new classes.",
+    "motivation": "to improve the performance of previously trained classes",
+    "research_gap": "Continual Class-Specific Impression (CCSI)"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2401.00622",
+  "doi": null,
+  "title": "Federated Class-Incremental Learning with New-Class Augmented Self-Distillation",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "regularization"
+  ],
+  "paper_id": "f8a704fb5188f491ec384995",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2401.00622v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2401.00622v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2401.00622",
+  "source_sha256": "022e938fa4f1291528b183508b8f4520c9305e50ed2b11df6c8d15c13d03ea1e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel Federated Class-Incremental Learning method, underlineFederated underlineClass-Incremental underlineLearning with New-",
+    "motivation": "to improve the accuracy of FL methods"
+  }
+}

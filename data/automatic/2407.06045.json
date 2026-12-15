@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2407.06045",
+  "doi": null,
+  "title": "OpenCIL: Benchmarking Out-of-Distribution Detection in Class-Incremental Learning",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "1827880d96b8f4eabb598555",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2407.06045v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.06045v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.06045",
+  "source_sha256": "c2884506fdbc4affcd20f7115fc5b68f417064982f72449b90ccdd9ce1723c36",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a comprehensive empirical study to establish a benchmark for class incremental learning and OOD detection in CIL.",
+    "novelty": "Bi-directional Energy Regularization",
+    "key_insight": "Bi-directional Energy Regularization"
+  }
+}

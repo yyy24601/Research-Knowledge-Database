@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2402.01262",
+  "doi": null,
+  "title": "Class incremental learning with probability dampening and cascaded gated classifier",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "6b8720439ed3404ca0710eb5",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2402.01262v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.01262v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.01262",
+  "source_sha256": "6dc21b9194dcb21d9ad4263bf5ea0a9a8be87845ea9f80814557b3079e0b2024",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Margin Dampening and Cascaded Scaling Classifier",
+    "research_question": "A novel regularisation approach and a novel incremental classifier",
+    "motivation": "A novel regularisation approach and a novel incremental classifier",
+    "novelty": "Margin Dampening and Cascaded Scaling Classifier",
+    "key_insight": "Margin Dampening and Cascaded Scaling Classifier",
+    "contributions": "Margin Dampening and Cascaded Scaling Classifier",
+    "methodology": "Margin Dampening and Cascaded Scaling Classifier",
+    "key_findings": "Margin Dampening and Cascaded Scaling Classifier"
+  }
+}

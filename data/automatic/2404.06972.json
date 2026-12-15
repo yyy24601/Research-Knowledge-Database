@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2404.06972",
+  "doi": null,
+  "title": "Toward industrial use of continual learning : new metrics proposal for class incremental learning",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "e1195c0937d2febc796fabc7",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2404.06972v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.06972v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.06972",
+  "source_sha256": "201b5b28318fc218ee35411012b71ac0f1046b97215af1442dfebb77a13a84b5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A simple metric for continuous learning performance",
+    "research_question": "A simple metric, Minimal Incremental Class Accuracy",
+    "novelty": "A simple metric, Minimal Incremental Class Accuracy (MICA)",
+    "research_gap": "A simple metric, Minimal Incremental Class Accuracy (MICA)",
+    "key_insight": "A simple metric, Minimal Incremental Class Accuracy",
+    "contributions": "A simple metric for continuous learning performance",
+    "methodology": "A simple metric, Minimal Incremental Class Accuracy (MICA)"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "arxiv_id": "2403.15517",
+  "doi": null,
+  "title": "Improving Forward Compatibility in Class Incremental Learning by Increasing Representation Rank and Feature Richness",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "representation"
+  ],
+  "paper_id": "7f30a23003eec9e6105e014f",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2403.15517v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.15517v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.15517",
+  "source_sha256": "97f189c3065904710cff393d3846daafa443138aadd520330f7a60f6e56fc4dc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We introduce an effective-Rank based Feature Richness enhancement method for improving forward compatibility.",
+    "research_problem": "A method for improving forward compatibility",
+    "research_question": "A method for improving forward compatibility",
+    "motivation": "to improve forward compatibility",
+    "novelty": "A method for improving forward compatibility",
+    "conclusion": "We introduce an effective-Rank based Feature Richness enhancement method, designed for improving forward compatibility.",
+    "research_gap": "A method for improving forward compatibility",
+    "key_insight": "A method for improving forward compatibility",
+    "contributions": "Effective rank based Feature Richness enhancement",
+    "methodology": "A forward compatible method",
+    "key_findings": "We introduce an effective-Rank based Feature Richness enhancement method, designed for improving forward compatibility."
+  }
+}

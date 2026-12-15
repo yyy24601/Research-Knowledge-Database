@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2405.15633",
+  "doi": null,
+  "title": "Less is more: Summarizing Patch Tokens for efficient Multi-Label Class-Incremental Learning",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "8db08f42459b986cbad8065d",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2405.15633v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.15633v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.15633",
+  "source_sha256": "b2707ea7c0b4192360016d6273da0dd3a46249975697823a8a07def4912573f0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Multi-Label class incremental learning via summarising pAtch tokeN Embeddings",
+    "research_question": "Multi-Label class incremental learning via summarising pAtch tokeN Embeddings",
+    "motivation": "to circumvent this issue",
+    "key_insight": "Multi-Label class incremental learning via summarising pAtch tokeN Embeddings",
+    "contributions": "Multi-Label class incremental learning via summarising pAtch tokeN Embeddings"
+  }
+}

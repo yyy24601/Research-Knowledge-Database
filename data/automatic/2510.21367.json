@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2510.21367",
+  "doi": null,
+  "title": "Randomized Neural Network with Adaptive Forward Regularization for Online Task-free Class Incremental Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "regularization"
+  ],
+  "paper_id": "d00ae84b51b00e777bbb110d",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2510.21367v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.21367v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.21367",
+  "source_sha256": "1f5ab0b7ef1f0822e74aa7a08f040eda280fea748f394e3dc56fbb99f3d45c2a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a randomized neural network with forward regularization to resist forgetting and enhance learning performance.",
+    "research_question": "We propose a randomized neural network with forward regularization to resist forgetting and enhance learning performance.",
+    "motivation": "to improve learning performance",
+    "novelty": "We propose a randomized neural network with forward regularization to resist forgetting and enhance learning performance.",
+    "conclusion": "We propose a randomized neural network with forward regularization to resist forgetting and enhance learning performance.",
+    "key_insight": "A randomized neural network with forward regularization",
+    "contributions": "We propose a randomized neural network with forward regularization to resist forgetting and enhance learning performance.",
+    "methodology": "A randomized neural network with forward regularization",
+    "key_findings": "We propose a randomized neural network with forward regularization to resist forgetting and enhance learning performance."
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2503.17017",
+  "doi": null,
+  "title": "Specifying What You Know or Not for Multi-Label Class-Incremental Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "e711f17fdd57cd0c07080da3",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2503.17017v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.17017v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.17017",
+  "source_sha256": "51f9bb736687a6050bce1f5bb06b7d108d1eb8dce8dc778d1f1fe010e50a9fd1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "We propose a novel framework termed HCP to clarify known classes and propose a novel framework termed as HCP.",
+    "motivation": "to overcome the inherent contradiction of learning objectives for samples with incomplete labels",
+    "novelty": "We propose a novel framework termed HCP.",
+    "research_gap": "We propose a novel framework termed HCP.",
+    "key_insight": "We propose a novel framework termed HCP.",
+    "contributions": "We propose a novel framework termed HCP to clarify known classes and propose a novel framework termed as HCP.",
+    "methodology": "A novel framework termed HCP",
+    "key_findings": "We propose a novel framework termed HCP."
+  }
+}

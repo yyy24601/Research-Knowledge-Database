@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2407.18526",
+  "doi": null,
+  "title": "Constructing Enhanced Mutual Information for Online Class-Incremental Learning",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "4e90a667e27a03c6db8dabbc",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2407.18526v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.18526v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.18526",
+  "source_sha256": "3e7c8b2a3d1a0ccaa6365974c5edba88ef637f7ccb15eb420dc551043dab1a37",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose an Enhanced Mutual Information (EMI) method based on knwoledge decoupling.",
+    "research_problem": "Enhanced Mutual Information (EMI)",
+    "conclusion": "Enhanced Mutual Information (EMI)"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2409.08516",
+  "doi": null,
+  "title": "AWF: Adaptive Weight Fusion for Enhanced Class Incremental Semantic Segmentation",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "0da72b001db434564e69a527",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2409.08516v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.08516v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.08516",
+  "source_sha256": "5f3da10e93fa1cddf5cdc0bf97e3e1a373316314256d2d8d860a159f633cd3ee",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new approach to class incremental segmentation."
+  }
+}

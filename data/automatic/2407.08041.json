@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2407.08041",
+  "doi": null,
+  "title": "TACLE: Task and Class-aware Exemplar-free Semi-supervised Class Incremental Learning",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "4fbdf0b8d2ea0b88deb406f3",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2407.08041v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.08041v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.08041",
+  "source_sha256": "f8d38b99066bf05967cd56c02c29cb429818c59fcdcd7b0f158d0c81704127f4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel TACLE framework for semi-supervised class incremental learning.",
+    "research_problem": "TACLE (TAsk and CLass-awarE) framework",
+    "novelty": "TACLE (TAsk and CLass-awarE) framework",
+    "contributions": "TACLE (TAsk and CLass-awarE) framework"
+  }
+}

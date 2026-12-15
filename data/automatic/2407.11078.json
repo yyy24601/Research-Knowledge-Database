@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2407.11078",
+  "doi": null,
+  "title": "Overcoming Catastrophic Forgetting in Federated Class-Incremental Learning via Federated Global Twin Generator",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "19d6e604bcf0bed874c6e5d0",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2407.11078v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.11078v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.11078",
+  "source_sha256": "65fb91e3488b72f1154a2cdb9860a9e1e8c07618e2ad58529a3aeefa5ddb32bc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A framework for generative-model training on the global side without accessing client data.",
+    "research_problem": "Federated Global Twin Generator",
+    "motivation": "To overcome the problem of catastrophic forgetting",
+    "conclusion": "The framework is robust and can be used to train global models without accessing client data.",
+    "key_insight": "Federated Global Twin Generator",
+    "contributions": "Improves accuracy and forgetting measures of Federated Class-Incremental Learning",
+    "methodology": "Federated Global Twin Generator",
+    "key_findings": "Improves accuracy and forgetting measures of FedGTG"
+  }
+}

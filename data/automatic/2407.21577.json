@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2407.21577",
+  "doi": null,
+  "title": "Multi-Site Class-Incremental Learning with Weighted Experts in Echocardiography",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "modular"
+  ],
+  "paper_id": "25b2c37c0cc514a5b7b4aeed",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2407.21577v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.21577v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.21577",
+  "source_sha256": "033b52b93f1af4c5ccfdcc428aab15d2d9cbfc9db4e048f13014a65e33fe838b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A class-incremental learning method for echocardiography view classification",
+    "research_problem": "A class-incremental learning method for echocardiography view classification",
+    "motivation": "to improve echocardiography view classification performance",
+    "key_insight": "Class-incremental learning method",
+    "contributions": "A class-incremental learning method"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "arxiv_id": "2407.13911",
+  "doi": null,
+  "title": "Continual Distillation Learning for Rehearsal-Free Class-Incremental Learning via Decoupled Prompting",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "parameter-efficient",
+    "regularization",
+    "replay"
+  ],
+  "paper_id": "33043387eaf9902ee6ff1a0a",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2407.13911v7",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.13911v7",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.13911",
+  "source_sha256": "1a31a1aec84c8bfc48a087366927d29a9556ebcf12d33dbbca7c618123091ceb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Decoupled Continual Distillation Learning",
+    "research_question": "Decoupled Continual Distillation Learning",
+    "motivation": "Decoupled Continual Distillation Learning",
+    "novelty": "Decoupled Continual Distillation Learning",
+    "research_gap": "Decoupled Continual Distillation Learning",
+    "key_insight": "Decoupled Continual Distillation Learning",
+    "contributions": "Decoupled Continual Distillation Learning",
+    "methodology": "Decoupled Continual Distillation Learning",
+    "key_findings": "Decoupled Continual Distillation Learning"
+  }
+}

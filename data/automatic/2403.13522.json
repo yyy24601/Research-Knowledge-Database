@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2403.13522",
+  "doi": null,
+  "title": "REAL: Representation Enhanced Analytic Learning for Exemplar-free Class-incremental Learning",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "replay",
+    "representation"
+  ],
+  "paper_id": "8e9f219af7c3c2bdaa95aec0",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2403.13522v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.13522v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.13522",
+  "source_sha256": "996082afd85503e56feb521de79a2467a31129b6fcd794b07cd9fb6e8293c5d9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a representation-enhanced analytic learning (REAL) to address catastrophic forgetting in class-incremental learning.",
+    "research_problem": "A representation-enhanced analytic learning (REAL)",
+    "motivation": "A new EFCIL branch named Analytic Continual Learning",
+    "novelty": "A representation-enhanced analytic learning",
+    "key_insight": "A representation-enhanced analytic learning",
+    "contributions": "A representation-enhanced analytic learning",
+    "methodology": "A representation-enhanced analytic learning"
+  }
+}

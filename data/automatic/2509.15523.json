@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2509.15523",
+  "doi": null,
+  "title": "AFT: An Exemplar-Free Class Incremental Learning Method for Environmental Sound Classification",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "dd4894cb1dbb6def40a47bc8",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2509.15523v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.15523v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.15523",
+  "source_sha256": "973939cf45b398ce9547f0dfdc19340b6b90ca6f0804e6e5bb70bc8dff9761d3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new technique that mitigates catastrophic forgetting of old knowledge.",
+    "research_problem": "Accuracy gains of 3.7% to 3.9%",
+    "motivation": "to overcome catastrophic forgetting",
+    "novelty": "AFT mitigates catastrophic forgetting",
+    "conclusion": "AFT mitigates catastrophic forgetting",
+    "key_findings": "AFT mitigates catastrophic forgetting"
+  }
+}

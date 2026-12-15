@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2402.10063",
+  "doi": null,
+  "title": "Balancing the Causal Effects in Class-Incremental Learning",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "33f832f0b4dd3f175cef85bd",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2402.10063v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.10063v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.10063",
+  "source_sha256": "0c74887ef0f7342bfa45aacb798a3ea23642b1e1e71ee8aaa9ac0d00221ee5f7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose balancing the causal effects between new and old data to alleviate the catastrophic forgetting of PTMs.",
+    "research_problem": "Balancing the Causal Effects in Class-Incremental Learning",
+    "research_question": "Balancing the Causal Effects in Class-Incremental Learning",
+    "motivation": "To alleviate the catastrophic forgetting of PTMs",
+    "novelty": "Balancing the Causal Effects",
+    "conclusion": "Balancing the Causal Effects in Class-Incremental Learning",
+    "key_insight": "Balancing the Causal Effects",
+    "contributions": "Balancing the Causal Effects in Class-Incremental Learning",
+    "methodology": "Balancing the Causal Effects",
+    "key_findings": "Balancing the Causal Effects in Class-Incremental Learning"
+  }
+}

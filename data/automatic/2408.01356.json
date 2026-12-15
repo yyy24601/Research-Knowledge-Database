@@ -1,0 +1,42 @@
+{
+  "arxiv_id": "2408.01356",
+  "doi": null,
+  "title": "Balanced Residual Distillation Learning for 3D Point Cloud Class-Incremental Semantic Segmentation",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "regularization"
+  ],
+  "paper_id": "3f1b81b079f6383d58f2c786",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2408.01356v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2408.01356v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2408.01356",
+  "source_sha256": "da992c4a5df2c549fde23b8950d0b6c23dea66e70b4faeeaf24b7f1bfa3964f5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A balanced residual distillation learning framework to address class-biased learning.",
+    "research_problem": "A balanced residual distillation learning framework",
+    "research_question": "A balanced residual distillation learning framework",
+    "motivation": "to improve CIL performance",
+    "novelty": "A balanced residual distillation learning framework",
+    "conclusion": "A balanced residual distillation learning framework",
+    "research_gap": "A balanced residual distillation learning framework",
+    "key_insight": "A balanced residual distillation learning framework",
+    "contributions": "A balanced residual distillation learning framework",
+    "methodology": "A balanced residual distillation learning framework",
+    "key_findings": "A balanced residual distillation learning framework"
+  }
+}

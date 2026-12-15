@@ -1,0 +1,38 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1145/3664647.3681607",
+  "title": "MMAL: Multi-Modal Analytic Learning for Exemplar-Free Audio-Visual Class Incremental Tasks",
+  "year": 2024,
+  "venue": "Proceedings of the 32nd ACM International Conference on Multimedia",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "c3c894dc01f7dad8862f5bcc",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://openalex.org/W4403792310",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W4403792310",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W4403792310",
+  "source_sha256": "762794a64bd8c8f101e95bc7236f854c36b3e925fc9aa77d63f5b935bab4e919",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Multi-Modal Analytic Learning",
+    "research_question": "Multi-Modal Analytic Learning",
+    "motivation": "to bridge the gap",
+    "key_insight": "Multi-Modal Analytic Learning",
+    "contributions": "Multi-Modal Analytic Learning",
+    "methodology": "Multi-Modal Analytic Learning",
+    "key_findings": "AVCIL requires a closed-form, linear approach"
+  }
+}

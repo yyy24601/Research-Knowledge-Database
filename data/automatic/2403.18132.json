@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2403.18132",
+  "doi": null,
+  "title": "Recommendation of data-free class-incremental learning algorithms by simulating future data",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "0bd1f05ad782ff2753328a56",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2403.18132v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.18132v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.18132",
+  "source_sha256": "159f352d5f15974ceb812912d569d3d875527522d07b000b0efe6e68e3ffd52f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose an algorithm recommendation method that simulates the future data stream.",
+    "research_question": "A method for recommending algorithms for class-incremental learning",
+    "motivation": "to facilitate the practical deployment of incremental learning",
+    "novelty": "A method that simulates the future data stream",
+    "contributions": "A method for recommending algorithms for class-incremental learning",
+    "key_findings": "A method for recommending algorithms for class-incremental learning"
+  }
+}

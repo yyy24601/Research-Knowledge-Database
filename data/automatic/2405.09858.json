@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2405.09858",
+  "doi": null,
+  "title": "Towards Realistic Incremental Scenario in Class Incremental Semantic Segmentation",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "13c5ab42015d820665e7e84e",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2405.09858v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.09858v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.09858",
+  "source_sha256": "128842002bc6244a5df5cc3db9d81ecb4b752d9000f04f71b70cb15aa9856e1b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A practical scenario called partitioned is proposed to mitigate the unrealistic aspect of the commonly adopted CISS scenario.",
+    "research_problem": "A practical scenario called partitioned",
+    "research_question": "A practical scenario called partitioned",
+    "motivation": "A practical scenario for incremental learning",
+    "novelty": "A practical scenario called partitioned",
+    "conclusion": "A practical scenario called partitioned is proposed.",
+    "key_insight": "A practical scenario called partitioned",
+    "contributions": "A practical scenario called partitioned",
+    "methodology": "A simple yet competitive memory-based baseline, MiB-AugM",
+    "key_findings": "A practical scenario called partitioned"
+  }
+}
