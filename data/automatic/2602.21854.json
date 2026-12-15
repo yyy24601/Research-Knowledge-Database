@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2602.21854",
+  "doi": null,
+  "title": "FewMMBench: A Benchmark for Multimodal Few-Shot Learning",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "28e66b0e419f8d375a04ff5f",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2602.21854v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.21854v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.21854",
+  "source_sha256": "090daeacfd2d70b9cd9575e8926391b056a0720286ed01a1722a2f9e53b22ab4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "FewMMBench is a comprehensive benchmark designed to evaluate multimodal large language models under few-shot conditions.",
+    "motivation": "FewMMBench is a comprehensive benchmark designed to evaluate multimodal large language models under few-shot conditions"
+  }
+}

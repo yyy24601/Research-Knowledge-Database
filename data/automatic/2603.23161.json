@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2603.23161",
+  "doi": "10.1109/tgrs.2023.3260121",
+  "title": "Dual Contrastive Network for Few-Shot Remote Sensing Image Scene Classification",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "self-supervised-learning"
+  ],
+  "paper_id": "29aae4d344e6cfe6b7c45abe",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2603.23161v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.23161v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.23161",
+  "source_sha256": "5454e98ca546bc9caa7f68c49207564bd75f2ea0697f8f72a1cbc60f1ba692f2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A transfer-based Dual Contrastive Network with two auxiliary supervised contrastive learning branches.",
+    "motivation": "to classify remote sensing images with only a few labeled samples",
+    "novelty": "The DCN incorporates two auxiliary supervised contrastive learning branches during the training process.",
+    "conclusion": "We propose a transfer-based Dual Contrastive Network (DCN)",
+    "methodology": "Transfer-based Dual Contrastive Network",
+    "key_findings": "The transfer-based Dual Contrastive Network (DCN) is a transfer-based transfer-based contrastive learning branch"
+  }
+}

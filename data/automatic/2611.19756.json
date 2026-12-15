@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2611.19756",
+  "doi": null,
+  "title": "Drift-Conditioned Structural Replay for Continual Cardiac Ultrasound Segmentation",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "replay"
+  ],
+  "paper_id": "27a7f37bc6ce2467481ffec7",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2611.19756v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.19756v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.19756",
+  "source_sha256": "1395cf1a4b6b7dcf7f14f28494b448136f98a2a73713f58d4e6934409739b6cd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Drift-Conditioned Structural Replay Loss",
+    "research_question": "Drift-Conditioned Structural Replay Loss",
+    "motivation": "Drift-Conditioned Structural Replay Loss",
+    "novelty": "Drift-Conditioned Structural Replay Loss",
+    "conclusion": "Drift-Conditioned Structural Replay Loss",
+    "research_gap": "Drift-Conditioned Structural Replay Loss",
+    "key_insight": "Drift-Conditioned Structural Replay Loss",
+    "contributions": "Drift-Conditioned Structural Replay Loss",
+    "methodology": "Drift-Conditioned Structural Replay Loss",
+    "key_findings": "Drift-Conditioned Structural Replay Loss"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2603.08499",
+  "doi": null,
+  "title": "Improving Continual Learning for Gaussian Splatting based Environments Reconstruction on Commercial Off-the-Shelf Edge Devices",
+  "year": 2026,
+  "venue": "IEEE International Conference on Omni Layer Intelligent Systems (COINS)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "2be130ec973585221ea21000",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2603.08499v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.08499v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.08499",
+  "source_sha256": "92e00fa7fe9ef3c4f5ab76124cf0353ed53c98d23da8c086154d772aa10f7983",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Precision-adaptive optimization framework for novel view synthesis",
+    "key_insight": "Precision-adaptive optimization framework",
+    "contributions": "Precision-adaptive optimization framework",
+    "methodology": "Precision-adaptive optimization framework",
+    "key_findings": "Precision-adaptive optimization framework"
+  }
+}

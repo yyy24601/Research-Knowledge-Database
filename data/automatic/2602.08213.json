@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2602.08213",
+  "doi": null,
+  "title": "DrugR: Optimizing Molecular Drugs through LLM-based Explicit Reasoning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "2a8e01c96c1f71ea5b93609d",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2602.08213v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.08213v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.08213",
+  "source_sha256": "1eac92b0f7a1fb761e400c03230193ea422340b5ada0b99266997d7a93bc6dfb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel approach to pharmacological reasoning in the optimization process.",
+    "research_problem": "Molecule generation and optimization",
+    "motivation": "to bridge the complexity of the implicit relationship between molecular structure and pharmacological properties",
+    "conclusion": "DrugR provides clear, interpretable rationales for each optimization step"
+  }
+}

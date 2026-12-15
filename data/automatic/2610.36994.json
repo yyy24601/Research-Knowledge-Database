@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2610.36994",
+  "doi": null,
+  "title": "CaLLM: Continual Adaptation of LLMs via Non-Parametric Adapter Routing",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "meta-learning",
+    "modular",
+    "parameter-efficient"
+  ],
+  "paper_id": "26a2b618b509dd132353424b",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2610.36994v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.36994v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.36994",
+  "source_sha256": "2fa54c3dc8a8c71276e6a609af584888a23bde7abdd142b289654bda897d2304",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We introduce CaLLM, a framework that combines metric-based meta-learning with modular parameter isolation via lightweight adapters.",
+    "research_problem": "Continual adaptation of large language models",
+    "motivation": "Continual adaptation of large language models",
+    "novelty": "CaLLM provides controllable cross-task interference by design, constant computational complexity regardless of task count, seamless integration of novel distributions through prototype expansion, and regime agnosticism",
+    "key_findings": "CaLLM provides a unified approach to lifelong adaptation of large language models"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2603.11768",
+  "doi": null,
+  "title": "Governing Evolving Memory in LLM Agents: Risks, Mechanisms, and the Stability and Safety Governed Memory (SSGM) Framework",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "262d02f15d48cf7126730b27",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2603.11768v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.11768v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.11768",
+  "source_sha256": "06b81a4ce0bec9feef0f4afb5fe11906928badd19c9583b10e6e63e28aecea06",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a conceptual governance architecture for memory governance that mitigates semantic drift and semantic drift in highly dynamic environments.",
+    "research_problem": "Stability and Safety-Governed Memory",
+    "research_question": "The Stability and Safety-Governed Memory framework",
+    "motivation": "To address critical concerns regarding memory governance, semantic drift, and privacy vulnerabilities",
+    "novelty": "Stability and Safety-Governed Memory",
+    "conclusion": "Stability and Safety-Governed Memory",
+    "key_insight": "Stability and Safety-Governed Memory",
+    "contributions": "Stability and Safety-Governed Memory",
+    "methodology": "Stability and Safety-Governed Memory",
+    "key_findings": "Stability and Safety-Governed Memory"
+  }
+}

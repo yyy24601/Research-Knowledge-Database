@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2609.14730",
+  "doi": null,
+  "title": "Parameter isolation with domain-specific experts for incremental audio classification",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "modular"
+  ],
+  "paper_id": "296fb83da4511047c5702a55",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2609.14730v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.14730v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.14730",
+  "source_sha256": "de8d98f36b8693a508fa9669d413e132dcdc9f2c19d55ff9f22b6dfc5845975f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "methodology": "A domain-specific parameter-isolation architecture"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2611.36453",
+  "doi": null,
+  "title": "Mind the Domain Gap: Post-Training Robustness Is Geometrically Selective",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "2633add45d865ada03a8f879",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2611.36453v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.36453v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.36453",
+  "source_sha256": "c9066f1c97c7a74986aff12f31be7762814f50b34b59e582119911515dc37683",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Retarding learning can preserve learned capabilities without erasing old ones",
+    "research_question": "We introduce RETENTION PROBE, a controlled framework for studying this interaction",
+    "motivation": "A controlled framework for studying the interaction between reinforcement learning and learning",
+    "novelty": "Retention difference between GRPO and SFT",
+    "research_gap": "GRPO and SFT retain similar fractions of their learned ability",
+    "key_findings": "Retaining Learning can preserve learned capabilities better than supervised fine-tuning"
+  }
+}

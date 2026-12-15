@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2610.30422",
+  "doi": null,
+  "title": "Memory-Augmented Online Test-Time Adaptation for EEG Motor Imagery via Perturbation Consistency and Confidence Calibration",
+  "year": 2026,
+  "venue": "IEEE Transactions on Instrumentation and Measurement",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "uncertainty"
+  ],
+  "paper_id": "27dca214690cbbb2fa484a18",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2610.30422v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.30422v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.30422",
+  "source_sha256": "ce3b3453b5d022778e5a3f21a11451c292c3fcf0165ea781587d91cde56598be",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A memory-augmented online test-time adaptation with perturbation consistency and confidence calibration",
+    "research_problem": "Memory-augmented online test-time adaptation with perturbation consistency and confidence calibration",
+    "research_question": "A source-free framework for real-time EEG decoding",
+    "motivation": "to improve the accuracy and usability of practical BCI measurement instruments",
+    "conclusion": "A source-free framework for real-time EEG decoding",
+    "key_insight": "Memory-augmented online test-time adaptation with perturbation consistency and confidence calibration",
+    "contributions": "Memory-augmented online test-time adaptation with perturbation consistency and confidence calibration",
+    "methodology": "Memory-augmented online test-time adaptation",
+    "key_findings": "A source-free framework for real-time EEG decoding"
+  }
+}

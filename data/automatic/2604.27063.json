@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2604.27063",
+  "doi": null,
+  "title": "Learning to Forget: Continual Learning with Adaptive Weight Decay",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "2bd9a15e3a9fe0a3512f5c10",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2604.27063v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.27063v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.27063",
+  "source_sha256": "60bf9557be5d4e79b9ddaf3d7ede31402d0e50f87e557e85ab6fb718da817b01",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Forgetting through Adaptive Decay (FADE) is a neural network adaptation tool that automatically learns different weight decay rates for different parameters.",
+    "research_problem": "Forgetting through Adaptive Decay",
+    "research_question": "Forgetting through Adaptive Decay",
+    "motivation": "Forgetting through Adaptive Decay",
+    "novelty": "Forgetting through Adaptive Decay",
+    "conclusion": "Forgetting through Adaptive Decay",
+    "research_gap": "Forgetting through Adaptive Decay",
+    "key_insight": "Forgetting through Adaptive Decay",
+    "contributions": "Forgetting through Adaptive Decay",
+    "methodology": "Forgetting through Adaptive Decay",
+    "key_findings": "Forgetting through Adaptive Decay"
+  }
+}

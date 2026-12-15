@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2611.02839",
+  "doi": null,
+  "title": "CARE: Grounded Recursive Self-Improvement for Production Customer-Service Agents",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "2bbf0903e42ec295755a6beb",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2611.02839v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.02839v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.02839",
+  "source_sha256": "c38fe63e6cf8d3d135a777ba023f9e61c7fef195446369dbed0c467b254f34a4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "CARE is a framework for recursive self-improvement in customer service."
+  }
+}

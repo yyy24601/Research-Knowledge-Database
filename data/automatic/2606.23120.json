@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2606.23120",
+  "doi": null,
+  "title": "Does Source-Free Time-Series Adaptation Really Require Updating the Encoder?",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "domain-adaptation",
+    "prototype-learning"
+  ],
+  "paper_id": "26cfa28a1081e39765e3a7e2",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2606.23120v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.23120v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.23120",
+  "source_sha256": "e8588678ce6cd9929ecd1ed7a8d896f154174796e49077c502ee6457c9073e7e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to learn a spectral input transformation",
+    "conclusion": "Spectral input adaptation is an effective approach to reusing source-trained predictors across sensing systems.",
+    "key_insight": "Source Free Frequency-Prototype Alignment",
+    "methodology": "Source Free Frequency-Prototype Alignment",
+    "key_findings": "Spectral input adaptation is an effective approach to reusing source-trained predictors across sensing systems"
+  }
+}

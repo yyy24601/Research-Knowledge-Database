@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2605.27379",
+  "doi": null,
+  "title": "Soro: A Lightweight Foundation Model and Chatbot for Tajik",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "2a3595a0afd2c80a1b111f39",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2605.27379v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.27379v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.27379",
+  "source_sha256": "ecbfa5c29012346b4cd2f756b9a8be68d22f3436842ac561d3e0d0932ac90f43",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A family of Tajik-specific conversational large language models",
+    "motivation": "To scale out Tajik-language learning in Tajikistan",
+    "novelty": "A family of Tajik-specific conversational large language models",
+    "key_insight": "A family of Tajik-specific conversational large language models",
+    "methodology": "A family of Tajik-specific conversational large language models",
+    "key_findings": "A family of Tajik-specific conversational large language models"
+  }
+}

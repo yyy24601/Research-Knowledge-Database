@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2610.16043",
+  "doi": null,
+  "title": "Beyond the greenwash: do LLMs' ecologically sound decisions hold up under pressure?",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "26c5915f7d3e41c4c2c6ba26",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2610.16043v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.16043v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.16043",
+  "source_sha256": "29f38688d563c8c6eb31060af6022281a3c5c2cb5238d5ff52963105f07264b1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A known-dose calibration ladder for closed-weight evaluation of large language models.",
+    "research_question": "We constructed a known-dose calibration ladder",
+    "motivation": "to measure biases towards biosystems",
+    "novelty": "The incumbent behavioral metric is therefore behaviorally strong but dose-blind",
+    "conclusion": "The behavioral score itself is veneer-robust",
+    "key_insight": "A known-dose calibration ladder",
+    "contributions": "Evaluation of bioalignment biases",
+    "methodology": "A known-dose calibration ladder",
+    "key_findings": "The baseline model defects on 64-77% of tail scenarios"
+  }
+}

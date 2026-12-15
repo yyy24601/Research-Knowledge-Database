@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2602.21212",
+  "doi": null,
+  "title": "Disaster Question Answering with LoRA Efficiency and Accurate End Position",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "281f0bddc78645df47226012",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2602.21212v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.21212v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.21212",
+  "source_sha256": "d316446c66e4190a033636b2296dd5d9fd4e1be71b282c502bef59f966bce339",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "Disaster-focused question answering system"
+  }
+}

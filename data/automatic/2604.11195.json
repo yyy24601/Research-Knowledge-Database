@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2604.11195",
+  "doi": null,
+  "title": "Towards Adaptive Open-Set Object Detection via Category-Level Collaboration Knowledge Mining",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "27f7dd160a46617042928d55",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2604.11195v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.11195v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.11195",
+  "source_sha256": "2665144874ca7998a1ac3b04408d459743ed9ffd48f53301dada369afbaff5e6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Adaptive open-set object detection",
+    "motivation": "to improve category-level knowledge representation"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2604.11274",
+  "doi": null,
+  "title": "Mycelium-Index: A Streaming Approximate Nearest Neighbor Index with Myelial Edge Decay, Traffic-Driven Reinforcement, and Adaptive Living Hierarchy",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "28ca0358409de893c9d3bc28",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2604.11274v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.11274v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.11274",
+  "source_sha256": "0969b65010eefea70c912962a2e532fb557a29bff7dc836c839fffb4ee453639",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the quality of the graph",
+    "key_findings": "Topological repair invariance of high-dimensional ANN graphs"
+  }
+}

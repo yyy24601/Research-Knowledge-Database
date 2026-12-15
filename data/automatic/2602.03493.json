@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2602.03493",
+  "doi": null,
+  "title": "Least but not Last: Fine-tuning Intermediate Principal Components for Better Performance-Forgetting Trade-Offs",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "28927f0a199fe26647ee8ae0",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2602.03493v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.03493v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.03493",
+  "source_sha256": "d0c19f33189ab65c1911c3e9af075f916c37fd1b27ee9f1d240297ed7f35bacd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to provide practical guidelines for initialization of low-rank adaptation methods",
+    "key_findings": "A comprehensive empirical study on a variety of computer vision and NLP tasks"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2609.02924",
+  "doi": null,
+  "title": "Towards Semantic Internet of Everything in the Age of Agentic AI",
+  "year": 2026,
+  "venue": "IEEE Internet of Things Magazine",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "2906ba0ca548623029bb0878",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2609.02924v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.02924v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.02924",
+  "source_sha256": "f4280ae32240daedd8cc28cd42757cb0800211c7bbecbc6f05a74088ae4d06e1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A semantic service architecture that represents heterogeneous communication and AI functions as capability-profiled services.",
+    "research_problem": "Semantic Internet of Everything",
+    "motivation": "to improve task effectiveness",
+    "novelty": "Semantic Internet of Everything",
+    "conclusion": "We propose the Semantic Internet of Everything (SIoE)",
+    "key_insight": "Semantic Internet of Everything",
+    "contributions": "Semantic Internet of Everything",
+    "methodology": "Semantic Internet of Everything",
+    "key_findings": "A lightweight vehicle-to-everything case study"
+  }
+}

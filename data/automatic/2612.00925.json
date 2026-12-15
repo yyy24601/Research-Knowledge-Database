@@ -1,0 +1,42 @@
+{
+  "arxiv_id": "2612.00925",
+  "doi": null,
+  "title": "Beyond Routing: Calibrated Class Evidence from Frozen Features for Rehearsal-Free Domain-Incremental Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "domain-il",
+    "modular",
+    "replay",
+    "uncertainty"
+  ],
+  "paper_id": "29c25fa26029e092bcb5d152",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2612.00925v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.00925v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.00925",
+  "source_sha256": "8a2792ed7d562f5e28e33f2db52d229d170ef81bf50870070deac6553de3743b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a modular method for domain-incremental learning that uses a query encoder to learn domain-conditioned prompt modules.",
+    "research_problem": "We propose CaRe and its lightweight variant, CaRe-L.",
+    "research_question": "We propose CaRe and its lightweight variant, CaRe-L.",
+    "motivation": "A method for rehearsal-free domain-incremental learning",
+    "novelty": "We propose CaRe and its lightweight variant, CaRe-L.",
+    "conclusion": "We propose CaRe and its lightweight variant, CaRe-L.",
+    "key_insight": "We propose CaRe and its lightweight variant, CaRe-L.",
+    "contributions": "We propose CaRe and its lightweight variant, CaRe-L.",
+    "methodology": "A module-based method for rehearsal-free domain-incremental learning",
+    "key_findings": "We propose CaRe and its lightweight variant, CaRe-L."
+  }
+}

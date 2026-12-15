@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2606.00180",
+  "doi": null,
+  "title": "Beyond Augmentation: Score-Guided Pathological Prior for EEG-based Depression Detection",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "2a2b80ff3f2a0a8de3c5fcd7",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2606.00180v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.00180v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.00180",
+  "source_sha256": "b18e359accdaba2b3b0a2f66f3d715d9e392444e6ce1c089cfdafcd9019ce830",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Electroencephalography (EEG) is a novel framework for depression detection using electroencephalography.",
+    "research_problem": "Electroencephalography (EEG), Depression Detection, Anomaly Score, Diffusion Models, Few-Shot Learning",
+    "research_question": "Anomaly Score, Diffusion Models, Cross-Channel Spatial Adaptation",
+    "motivation": "to challenge the traditional \"data quantity first\" convention",
+    "novelty": "SGC does not synthesize pseudo-samples",
+    "conclusion": "We propose a novel framework \"Beyond Augmentation\": Score-Guided Classification (SGC).",
+    "key_insight": "Electroencephalography (EEG), Depression Detection, Anomaly Score, Diffusion Models, Few-Shot Learning",
+    "contributions": "Electroencephalography (EEG), Depression Detection, Anomaly Score, Diffusion Models, Few-Shot Learning",
+    "key_findings": "Anomaly Score, Diffusion Models, Cross-Channel Spatial Adaptation"
+  }
+}

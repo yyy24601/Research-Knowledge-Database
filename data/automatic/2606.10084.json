@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2606.10084",
+  "doi": null,
+  "title": "Divide-and-Conquer Modeling for the CTF-4-Science Lorenz Benchmark",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "27a8d26fa5626041ad0a0ac8",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2606.10084v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.10084v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.10084",
+  "source_sha256": "15d25b90013c9ff87be68e38d770ca02ff647ea9b0d0b37753a56505eb9546f3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A model-based approach to evaluating chaotic-system prediction.",
+    "motivation": "Achieving the CTF-4-Science Lorenz Chaotic Systems Challenge",
+    "novelty": "bounded, scenario-specific updates can outperform broad model replacement",
+    "key_insight": "bounded, scenario-specific updates can outperform broad model replacement",
+    "methodology": "bounded, scenario-specific updates"
+  }
+}

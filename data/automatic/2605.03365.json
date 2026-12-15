@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2605.03365",
+  "doi": null,
+  "title": "Dual-Foundation Models for Unsupervised Domain Adaptation",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "domain-adaptation",
+    "prototype-learning",
+    "representation-learning",
+    "self-supervised-learning"
+  ],
+  "paper_id": "26dc51f7b55aef7a8b2db609",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2605.03365v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.03365v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.03365",
+  "source_sha256": "dcec3c3c571170f3df3eaefff91dc24abeb447cb8babd7892f90e849bbb277aa",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A dual-foundation UDA framework",
+    "motivation": "to bridge the domain gap",
+    "novelty": "A dual-foundation UDA framework that leverages two complementary foundation models",
+    "methodology": "A dual-foundation UDA framework",
+    "key_findings": "A dual-foundation UDA framework that leverages two complementary foundation models"
+  }
+}

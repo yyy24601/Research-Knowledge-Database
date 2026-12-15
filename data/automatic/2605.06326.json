@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2605.06326",
+  "doi": null,
+  "title": "Teaching Thinking Models to Reason with Tools: A Full-Pipeline Recipe for Tool-Integrated Reasoning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "2a86df4502cebf61f8034aa8",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2605.06326v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.06326v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.06326",
+  "source_sha256": "972049b6054c61aaa893c2f72a417cfcd62a6ed960aafc3535e674409a10ab41",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a recipe for tool-integrated reasoning that can be applied to strong thinking models at 4B and 30B scales.",
+    "research_problem": "A recipe for tool-integrated reasoning",
+    "motivation": "To extend thinking models beyond the limits of text-only reasoning",
+    "novelty": "A comprehensive recipe for tool-integrated reasoning",
+    "conclusion": "We propose a recipe for tool-integrated reasoning that can be applied to strong thinking models at 4B and 30B scales.",
+    "research_gap": "A comprehensive recipe for tool-integrated reasoning",
+    "key_insight": "A comprehensive recipe for tool-integrated reasoning",
+    "contributions": "A recipe for tool-integrated reasoning",
+    "methodology": "A recipe for tool-integrated reasoning",
+    "key_findings": "A recipe for tool-integrated reasoning"
+  }
+}

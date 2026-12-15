@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2610.27847",
+  "doi": null,
+  "title": "SAPD: Learning from Agent Experience without Environment Interaction",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "26460fd467a76193c0a8f0bd",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2610.27847v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.27847v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.27847",
+  "source_sha256": "af944db05bd9ff35eb33f663b6c2ea4f45cad92cf0746bb4dfaa6231306774a3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Step-Advantage Policy Distillation (SAPD) is a method for learning from offline trajectories using relative step advantages.",
+    "research_problem": "Step-Advantage Policy Distillation",
+    "research_question": "Step-Advantage Policy Distillation",
+    "motivation": "Scaling the training of Large Language Model agents",
+    "novelty": "Step-Advantage Policy Distillation",
+    "conclusion": "Step-Advantage Policy Distillation",
+    "research_gap": "Step-Advantage Policy Distillation",
+    "key_insight": "Step-Advantage Policy Distillation",
+    "contributions": "Step-Advantage Policy Distillation",
+    "methodology": "Step-Advantage Policy Distillation",
+    "key_findings": "Step-Advantage Policy Distillation"
+  }
+}

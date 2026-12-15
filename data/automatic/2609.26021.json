@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2609.26021",
+  "doi": null,
+  "title": "BOBA: Dynamic Bayesian Optimization through Bayesian Active Inference",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "26b8aeaa19b39377db308d13",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2609.26021v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.26021v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.26021",
+  "source_sha256": "6629d1c9c09063cd52467461be36593c3757bcd04be9c12b7949014096c5b350",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new acquisition function for dynamic black-box optimization that explicitly minimizes predictive uncertainty about future states in dynamic environments.",
+    "motivation": "to improve exploration-exploitation balance",
+    "novelty": "BOBA effectively minimizes predictive uncertainty about future states in dynamic environments",
+    "conclusion": "BOBA is a novel acquisition function for dynamic black-box optimization"
+  }
+}

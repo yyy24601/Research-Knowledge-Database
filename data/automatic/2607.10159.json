@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2607.10159",
+  "doi": null,
+  "title": "UNIT: Unleash Large Language Models Potential for Graph Continual Learning",
+  "year": 2026,
+  "venue": "Proceedings of the 34th ACM International Conference on Multimedia",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "foundation-model"
+  ],
+  "paper_id": "26b24c03475d45ba011d06c5",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2607.10159v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.10159v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.10159",
+  "source_sha256": "78bb04932f273fd4b80f2a2b6d0dc1c33bb3395b6ed3d59f92623dc8972d77a7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel framework, textbfUNleash Large Language Models PotentIal for Graph ConTinual Learning (UNIT)', which bridges the distributional gap between the",
+    "research_problem": "A novel framework for graph continual learning",
+    "research_question": "We propose a novel framework, textbfUNleash Large Language Models PotentIal for Graph ConTinual Learning (UNIT)",
+    "novelty": "We propose a novel framework, textbfUNleash Large Language Models PotentIal for Graph ConTinual Learning (UNIT)",
+    "conclusion": "We propose a novel framework, textbfUNleash Large Language Models PotentIal for Graph ConTinual Learning (UNIT)",
+    "research_gap": "We propose a novel framework, textbfUNleash Large Language Models PotentIal for Graph ConTinual Learning (UNIT)",
+    "key_insight": "A novel framework, textbfUNleash Large Language Models PotentIal for Graph ConTinual Learning (UNIT)",
+    "contributions": "A novel framework for graph continual learning",
+    "methodology": "textbfUNleash Large Language Models PotentIal for Graph ConTinual Learning (UNIT)",
+    "key_findings": "We propose a novel framework, textbfUNleash Large Language Models PotentIal for Graph ConTinual Learning (UNIT)"
+  }
+}

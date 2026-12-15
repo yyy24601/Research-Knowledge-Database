@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2604.06435",
+  "doi": null,
+  "title": "Continual Visual Anomaly Detection on the Edge: Benchmark and Efficient Solutions",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "28a96167b9bb8fedf1620cee",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2604.06435v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.06435v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.06435",
+  "source_sha256": "4f7633daea33f3a9f75b1d7e5f44148add983dfe03f10a16be71ec3edd570e46",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve VAD on the edge",
+    "novelty": "A benchmark for VAD on the edge in the continual learning scenario",
+    "contributions": "Benchmarking VAD on the edge in the continual learning scenario",
+    "key_findings": "Benchmarking VAD on the edge in the continual learning scenario"
+  }
+}

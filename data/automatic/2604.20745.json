@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2604.20745",
+  "doi": null,
+  "title": "Lifecycle-Aware Federated Continual Learning in Mobile Autonomous Systems",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "2b793340f84671adee0e5834",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2604.20745v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.20745v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.20745",
+  "source_sha256": "071ae085dd1f9442e78a1a9e61818ff7cb27ae81e3a7cc124d33cdfd2e0d2f17",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A lifecycle-aware dual-timescale FCL framework",
+    "research_question": "A lifecycle-aware dual-timescale FCL framework",
+    "motivation": "A lifecycle-aware dual-timescale FCL framework",
+    "novelty": "A lifecycle-aware dual-timescale FCL framework that incorporates training-time prevention and (post-forgetting) recovery",
+    "research_gap": "A lifecycle-aware dual-timescale FCL framework that incorporates training-time prevention and (post-forgetting) recovery",
+    "key_insight": "A lifecycle-aware dual-timescale FCL framework that incorporates training-time prevention and (post-forgetting) recovery",
+    "contributions": "A lifecycle-aware dual-timescale FCL framework that incorporates training-time prevention and (post-forgetting) recovery",
+    "methodology": "A lifecycle-aware dual-timescale FCL framework",
+    "key_findings": "A lifecycle-aware dual-timescale FCL framework that incorporates training-time prevention and (post-forgetting) recovery"
+  }
+}

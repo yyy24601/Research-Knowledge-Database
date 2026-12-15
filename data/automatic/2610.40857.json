@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2610.40857",
+  "doi": null,
+  "title": "Frozen in Time: How a Physics Foundation Model Forgets Under Sim-to-Real Adaptation",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "foundation-model",
+    "representation-similarity"
+  ],
+  "paper_id": "2aab72974cb64985529dd4bb",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2610.40857v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.40857v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.40857",
+  "source_sha256": "3b56f8bc08f2027654d779f5c4072bbfecc3156635fdedabaa9de2567c01f2ef",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To study catastrophic forgetting in a scientific foundation model",
+    "methodology": "Replaying as little as 1% simulated data during real-data finetuning",
+    "key_findings": "catastrophic forgetting in Walrus-1.3B"
+  }
+}

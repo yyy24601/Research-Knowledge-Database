@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2608.21388",
+  "doi": null,
+  "title": "Gimbal-Based Human Tracking for Companion Robots Using Continual Learning",
+  "year": 2026,
+  "venue": "IEEE/ASME International Conference on Advanced Intelligent Mechatronics (AIM)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "29f3fc77d1baa2889b605196",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2608.21388v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.21388v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.21388",
+  "source_sha256": "369437b99791c118d2cc07c3f31ed3296937494889b8436e0fd0cb247e6f2481",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A gimbal-mounted camera integrated into a mobile robot",
+    "research_question": "A gimbal-mounted camera integrated into a mobile robot",
+    "motivation": "A gimbal-mounted camera integrated into a mobile robot",
+    "novelty": "A gimbal-mounted camera integrated into a mobile robot",
+    "research_gap": "A gimbal-mounted camera integrated into a mobile robot",
+    "key_insight": "A gimbal-mounted camera integrated into a mobile robot",
+    "contributions": "A gimbal-mounted camera integrated into a mobile robot",
+    "key_findings": "A gimbal-mounted camera integrated into a mobile robot"
+  }
+}
