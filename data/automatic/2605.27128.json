@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2605.27128",
+  "doi": null,
+  "title": "PILOT: A Data-Free Continual Learning Approach for Real-Time Semantic Segmentation via Boundary Guidance",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "0d17f1ff72d2a92bf7329ad7",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2605.27128v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.27128v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.27128",
+  "source_sha256": "eeffb057c065fd2dc1ac1a3976e3e960a800737d792ba1d6386017166a2090d2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel continuous learning framework for real-time semantic segmentation models.",
+    "research_problem": "PILOT(Parallel Incremental Learning Over Time)",
+    "research_question": "PILOT(Parallel Incremental Learning Over Time)",
+    "motivation": "A novel continual learning framework for real-time semantic segmentation models",
+    "novelty": "PILOT(Parallel Incremental Learning Over Time)",
+    "research_gap": "PILOT(Parallel Incremental Learning Over Time)",
+    "key_insight": "PILOT(Parallel Incremental Learning Over Time)",
+    "contributions": "PILOT(Parallel Incremental Learning Over Time)",
+    "methodology": "PILOT(Parallel Incremental Learning Over Time)",
+    "key_findings": "PILOT(Parallel Incremental Learning Over Time)"
+  }
+}

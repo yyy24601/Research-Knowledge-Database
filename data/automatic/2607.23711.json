@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2607.23711",
+  "doi": null,
+  "title": "The Intruder Threshold: A Spectral Law for LoRA Fine-Tuning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "expert-routing",
+    "parameter-efficient"
+  ],
+  "paper_id": "09a70e1b8f1007a904e99fbf",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2607.23711v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.23711v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.23711",
+  "source_sha256": "7cfac77172f6f1da0b53c449d9b6942b0a3c02c7d0e14f03adf0522dba6331d5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to predict catastrophic forgetting",
+    "contributions": "Resolves the asymmetry between LoRA and full fine-tuning"
+  }
+}

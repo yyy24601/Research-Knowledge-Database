@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2610.28567",
+  "doi": null,
+  "title": "Continual Concept Personalization in Diffusion Models via Residual-Space Adaptation",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "0a9626b9550d706d46e5e6c5",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2610.28567v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.28567v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.28567",
+  "source_sha256": "033227b1f99d03011d722bed77cc397734acf1ed30ab5c21fad9c6ab4e844ba0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A continual concept personalization setting",
+    "contributions": "Residual-space adaptation can identify the layers that contribute most to continual concept personalization"
+  }
+}

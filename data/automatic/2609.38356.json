@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2609.38356",
+  "doi": null,
+  "title": "Continual Learning of Dynamical Systems in Recurrent Neural Networks through Recyclable Unit Gating",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "0cf699660dcd622260a1195b",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2609.38356v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.38356v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.38356",
+  "source_sha256": "69a04617af44fe66065ec54fd268cc6448963867f65c89869bddf7dc133f140b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a continuous learning method for continuous DSR that conserves capacity through compact allocation and forward transfer.",
+    "research_problem": "Continually-Recyclable Unit-Gating",
+    "research_question": "Continually-Recyclable Unit-Gating",
+    "motivation": "Continually-Recyclable Unit-Gating",
+    "novelty": "Continually-Recyclable Unit-Gating",
+    "research_gap": "Continually-Recyclable Unit-Gating",
+    "key_insight": "Continually-Recyclable Unit-Gating",
+    "contributions": "Continually-Recyclable Unit-Gating",
+    "methodology": "Continually-Recyclable Unit-Gating",
+    "key_findings": "Continually-Recyclable Unit-Gating"
+  }
+}

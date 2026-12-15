@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2610.41652",
+  "doi": null,
+  "title": "Enhancing Medical Lesion Segmentation via Several Simple Modules",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "modular"
+  ],
+  "paper_id": "10484d70bd72c15f60e14fc8",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2610.41652v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.41652v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.41652",
+  "source_sha256": "f11df0f18974e73c5d6422874be831ebd258d49987b40c5c094838526e6bf879",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A lightweight enhancement module for medical lesion segmentation.",
+    "research_problem": "A lightweight enhancement module for medical lesion segmentation",
+    "research_question": "A lightweight enhancement module for medical lesion segmentation",
+    "motivation": "to improve clinical applicability",
+    "novelty": "The three lightweight enhancement modules for medical lesion segmentation improve clinical applicability, particularly under data-scarce and computationally constrained environments.",
+    "conclusion": "The three lightweight enhancement modules for medical lesion segmentation improve clinical applicability, particularly under data-scarce and computationally constrained environments.",
+    "key_insight": "DT-Morph Combined Loss",
+    "methodology": "DT-Morph Combined Loss",
+    "key_findings": "The use of DT-Morph Combined Loss and 3D Group Prompt to optimize differentiable topological structures and boundary continuity"
+  }
+}

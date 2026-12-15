@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2602.05349",
+  "doi": null,
+  "title": "Learning with Adaptive Prototype Manifolds for Out-of-Distribution Detection",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning",
+    "representation-learning"
+  ],
+  "paper_id": "08485aee2c6c643ac19f1985",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2602.05349v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.05349v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.05349",
+  "source_sha256": "89dbae42a929e8dd03dcae90d6b958a2a8ab422f2e109a5d21c362109e46aeb1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "APEX (Adaptive Prototype for eXtensive OOD Detection)",
+    "novelty": "APEX achieves new state-of-the-art performance",
+    "conclusion": "APEX achieves new state-of-the-art performance",
+    "key_findings": "APEX (Adaptive Prototype for eXtensive OOD Detection)"
+  }
+}

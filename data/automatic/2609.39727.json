@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2609.39727",
+  "doi": null,
+  "title": "OverForge: Reasoning Through Strategies and Tactics Helps Cooperative Lifelong Adaptation",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "0d4caac1395184670959e119",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2609.39727v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.39727v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.39727",
+  "source_sha256": "178cf2d55b4cd317f6ea75bcd35f7ef7323d09a42b7aa146851dd6d93c3d108b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A training-free hierarchical architecture that separates persistent coordination strategies from tactical reasoning over actions.",
+    "research_question": "We introduce OverForge, a training-free hierarchical architecture that separates persistent coordination strategies from their tactical execution",
+    "motivation": "To train a hierarchical architecture that separates persistent coordination strategies from tactical reasoning",
+    "novelty": "A training-free hierarchical architecture that separates persistent coordination strategies from their tactical execution",
+    "conclusion": "We introduce OverForge, a training-free hierarchical architecture that separates persistent coordination strategies from their tactical execution.",
+    "key_findings": "A training-free hierarchical architecture that separates persistent coordination strategies from their tactical execution"
+  }
+}

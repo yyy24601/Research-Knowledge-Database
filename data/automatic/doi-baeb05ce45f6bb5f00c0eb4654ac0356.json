@@ -1,0 +1,37 @@
+{
+  "arxiv_id": null,
+  "doi": "10.26636/jtit.2026.4.2837",
+  "title": "Lightweight Automatic Modulation Classification by Combining Characteristic Function Distances and Trigonometric Reconstruction in a Generating-element Space",
+  "year": 2026,
+  "venue": "Journal of Telecommunications and Information Technology",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "0eddff924ba5cfd61b972a6a",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://doi.org/10.26636/jtit.2026.4.2837",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.26636/jtit.2026.4.2837",
+  "source_provider": "crossref",
+  "source_identifier": "10.26636/jtit.2026.4.2837",
+  "source_sha256": "d27bce6b5e069ea1be279022d6e6dc4d83038b832b68af01fb54b0539a1c0ac0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A lightweight feature representation combining three blocks",
+    "research_question": "A lightweight feature representation combining three blocks",
+    "motivation": "A lightweight feature representation",
+    "novelty": "A lightweight feature representation combining three blocks",
+    "conclusion": "A lightweight feature representation combining three blocks",
+    "key_insight": "A lightweight feature representation combining three blocks",
+    "contributions": "A lightweight feature representation",
+    "methodology": "A lightweight feature representation combining three blocks",
+    "key_findings": "A lightweight feature representation combining three blocks"
+  }
+}

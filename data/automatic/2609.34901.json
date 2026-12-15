@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2609.34901",
+  "doi": null,
+  "title": "Domain-Incremental Learning for Generative Speech Enhancement",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "continual-learning",
+    "domain-il",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "0adeb4e7e629accbbed3da6b",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2609.34901v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.34901v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.34901",
+  "source_sha256": "3b0ffd06aa8d988eb81f59e09021d33d0453abe259264b8ce8814dff6400bbee",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Domain-incremental learning framework for generative speech enhancement",
+    "motivation": "A domain-incremental learning framework for generative speech enhancement",
+    "key_insight": "Domain-incremental learning framework for generative speech enhancement",
+    "contributions": "Domain-incremental learning framework for generative speech enhancement",
+    "methodology": "Domain-incremental learning framework"
+  }
+}

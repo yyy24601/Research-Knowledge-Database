@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2605.23061",
+  "doi": null,
+  "title": "Anytime Training with Schedule-Free Spectral Optimization",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "0a262277a913c579c685d423",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2605.23061v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.23061v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.23061",
+  "source_sha256": "556a7509c25a61af999bce7ce648d416b7dad6f5561663d5903368a1b0c02b13",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose SF-NorMuon, a schedule-free spectral optimizer that closes the gap between anytime and scheduled spectral optimizers.",
+    "research_problem": "Schedule-Free (SF) methods",
+    "conclusion": "We propose SF-NorMuon, a schedule-free spectral optimizer that closes the gap between anytime and scheduled spectral optimizers.",
+    "key_insight": "Schedule-Free (SF) methods",
+    "contributions": "SF-NorMuon makes horizon-free optimization more practical"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2609.17523",
+  "doi": null,
+  "title": "ScienceBuddy: Recursive-in-Recursive Self-Improvement for Interactive Scientific Agents",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "0de54df7cfe6821a06218cfb",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2609.17523v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.17523v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.17523",
+  "source_sha256": "b2ac6f213843c6f17fe1937c8ae5ff0ab2a0c63b00032349c8b2b1baaea61a33",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to make scienceBuddy available to the scientific community",
+    "conclusion": "ScienceBuddy is a research product"
+  }
+}

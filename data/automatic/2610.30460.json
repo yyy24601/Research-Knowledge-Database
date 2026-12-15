@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2610.30460",
+  "doi": null,
+  "title": "Equivariant Experience Replay for Continual Learning in Imaging Inverse Problems",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "07b76cb86271ecc35dd0a178",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2610.30460v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.30460v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.30460",
+  "source_sha256": "e97f3ff7ce138e738b769c97c0cb060bd6fb69ee8fbe5cfb8d983668f52efa0b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new paradigm for continuous learning of deep networks for solving ill-posed imaging inverse problems.",
+    "research_problem": "ill-posed imaging inverse problems",
+    "research_question": "ill-posed imaging inverse problems"
+  }
+}

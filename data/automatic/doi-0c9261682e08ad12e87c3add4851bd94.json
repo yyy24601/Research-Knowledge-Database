@@ -1,0 +1,30 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1093/ckj/sfag412",
+  "title": "Kidney involvement in catastrophic antiphospholipid syndrome: the importance of phenotyping and its implications for clinical management",
+  "year": 2026,
+  "venue": "Clinical Kidney Journal",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "0da0119a343f8f17908fff16",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://doi.org/10.1093/ckj/sfag412",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1093/ckj/sfag412",
+  "source_provider": "crossref",
+  "source_identifier": "10.1093/ckj/sfag412",
+  "source_sha256": "120cc9198db2270b5009099a87cac6c80b264fb1df05cd047732e1d4efcd9da6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A review of clinical and pathological phenotyping of patients with acute thrombotic microangiopathy.",
+    "motivation": "to identify clinically meaningful subgroups with distinct diagnostic, prognostic, and therapeutic implications",
+    "key_findings": "Kidney involvement is associated with mortality and substantial long-term kidney morbidity among survivors"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2610.07659",
+  "doi": null,
+  "title": "DLoop: Looped Speculative Decoding",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "103cf8265d49b0890a2086eb",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2610.07659v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.07659v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.07659",
+  "source_sha256": "8241f74edda2ea87677bf4f22e12583e021980350d0966e8ea57713fa498fe7f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Speculative decoding accelerates autoregressive generation in large language models",
+    "motivation": "Speculative decoding accelerates autoregressive generation"
+  }
+}

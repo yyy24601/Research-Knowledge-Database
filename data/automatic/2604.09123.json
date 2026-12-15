@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2604.09123",
+  "doi": null,
+  "title": "Prototype-Regularized Federated Learning for Cross-Domain Aspect Sentiment Triplet Extraction",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "federated-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "0ddde540446162042e5e472f",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2604.09123v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.09123v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.09123",
+  "source_sha256": "98a348685ced428af16a645fd19f0c734605babd3addce098354e12308ccaba0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A prototype-based cross-domain knowledge transfer framework.",
+    "research_problem": "Aspect Sentiment Triplet Extraction",
+    "research_question": "Aspect Sentiment Triplet Extraction",
+    "motivation": "Aspect Sentiment Triplet Extraction",
+    "novelty": "Prototype-based Cross-Domain Span Prototype extraction",
+    "conclusion": "We propose Prototype-based Cross-Domain Span Prototype extraction (PCD-SpanProto)",
+    "research_gap": "Prototype-based Cross-Domain Span Prototype extraction",
+    "key_insight": "Prototype-based Cross-Domain Span Prototype extraction",
+    "contributions": "Prototype-based Cross-Domain Span Prototype extraction",
+    "methodology": "Prototype-based Cross-Domain Span Prototype extraction",
+    "key_findings": "A prototype-based cross-domain knowledge transfer framework"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2607.20064",
+  "doi": null,
+  "title": "PRO-LONG: Programmatic Memory Enables Long-Horizon Reasoning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "0efe37cf86df69dcba4e3abd",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2607.20064v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.20064v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.20064",
+  "source_sha256": "664004d0e93848071ef7028c785b243406ce0e5f5b577e212df0ba34b1e9c143",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve LLM agents' performance"
+  }
+}

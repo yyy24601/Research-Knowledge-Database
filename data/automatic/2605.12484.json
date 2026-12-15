@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2605.12484",
+  "doi": null,
+  "title": "Learning, Fast and Slow: Towards LLMs That Adapt Continually",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "0c77b280e3c83d195d0aaacd",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2605.12484v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.12484v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.12484",
+  "source_sha256": "34241837b7c2a28f213f661a00de294a0da834af1affe569158bf23d74f99678",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Fast-Slow Training for Large Language Models",
+    "research_question": "Fast-Slow Training for Large Language Models",
+    "conclusion": "Fast-Slow Training is up to 3x more sample-efficient than only slow learning",
+    "key_findings": "Fast-Slow Training is up to 3x more sample-efficient than only slow learning"
+  }
+}

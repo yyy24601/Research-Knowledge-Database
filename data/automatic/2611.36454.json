@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2611.36454",
+  "doi": null,
+  "title": "CREST: Exemplar-Free Continual Adaptation of Vision-Language Models via Shared Subspace Flow Routing",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model",
+    "modular",
+    "replay"
+  ],
+  "paper_id": "09a0ec8c9ecd9dd8da7fa731",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2611.36454v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.36454v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.36454",
+  "source_sha256": "3201e3fb9ce1b97dc169102d9c8394bcf7a7049b30f46b4ae13190bf01cc52fc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "CREST (Continual REctifiedflow with Shared Transport)"
+  }
+}

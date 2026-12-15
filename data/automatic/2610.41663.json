@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2610.41663",
+  "doi": null,
+  "title": "ResMerge: Residual Policy Learning and Merging for Continual Adaptation of Pre-trained Robot Policies",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "0e26c3ddd7aaf2e8a1f1b597",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2610.41663v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.41663v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.41663",
+  "source_sha256": "b1e69ce39ca184856d0d3fce225822661256c855ee5fe2d9dc2e327c311aba1b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to learn a new policy",
+    "conclusion": "ResMerge improves continual learning performance over strong PECFT baselines",
+    "key_findings": "ResMerge improves continual learning performance over strong PECFT baselines"
+  }
+}

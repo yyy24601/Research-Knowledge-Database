@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2605.06477",
+  "doi": null,
+  "title": "GeoStack: A Framework for Quasi-Abelian Knowledge Composition in VLMs",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "0c795c9caf8ae3b815196d16",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2605.06477v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.06477v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.06477",
+  "source_sha256": "50fd47be6320a45dd03edb9ef0892c00324824b20f5b682ac7c65cb70f696afa",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "GeoStack is a modular framework that allows independent domain experts to be composed into a unified model.",
+    "motivation": "to address the challenge of knowledge composition in Vision-Language Models"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2608.29929",
+  "doi": "10.1109/sibgrapi72550.2026.11799090",
+  "title": "Evaluating 2D and 3D-Aware Vision Foundation Models for Vehicle Attribute Recognition",
+  "year": 2026,
+  "venue": "39th SIBGRAPI Conference on Graphics, Patterns and Images (SIBGRAPI)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "094d00cacd46271229149002",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2608.29929v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.29929v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.29929",
+  "source_sha256": "56591f2d5587ecf323816157849c40ff13a1d8804816a8822e084f4186b7057a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A benchmark of state-of-the-art vision foundation models.",
+    "research_problem": "A benchmark of state-of-the-art vision foundation models",
+    "motivation": "to evaluate state-of-the-art vision foundation models",
+    "conclusion": "We demonstrate that state-of-the-art vision foundation models are superior to standard 2D models in fine-grained tasks.",
+    "key_insight": "A benchmark of state-of-the-art vision foundation models"
+  }
+}

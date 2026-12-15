@@ -1,0 +1,31 @@
+{
+  "arxiv_id": null,
+  "doi": "10.3390/jimaging12120638",
+  "title": "Few Can Be More: Few-Shot Learning for 3D Point Cloud Recognition Based on Adaptive Constraint Reduction in Feature Structure",
+  "year": 2026,
+  "venue": "Journal of Imaging",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "0d44163926224b78da157d8f",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://doi.org/10.3390/jimaging12120638",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.3390/jimaging12120638",
+  "source_provider": "crossref",
+  "source_identifier": "10.3390/jimaging12120638",
+  "source_sha256": "bc6f03dd40b10af8eff3198f277049efe49293f5153f2d67eb4e1aed8055ce01",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Few-Shot 3D point cloud recognition",
+    "key_insight": "Adaptive Constraint Reduction-based Few-Shot 3D point cloud Learning method",
+    "contributions": "Adaptive Constraint Reduction-based Few-Shot 3D point cloud Learning method"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2602.07891",
+  "doi": null,
+  "title": "Scalable Adaptation of 3D Geometric Foundation Models via Weak Supervision from Internet Video",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "0a868e02b841023901bb7a98",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2602.07891v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.07891v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.07891",
+  "source_sha256": "ccce17dff06573ed8fde6dcbaebebbb3b458e65b808ee2eef642e4554f9efe11",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "Scalable adaptation of geometric foundation models"
+  }
+}

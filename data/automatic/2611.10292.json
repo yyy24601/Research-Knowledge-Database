@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2611.10292",
+  "doi": null,
+  "title": "Continual Instruction Tuning for LLM-based Management of Continuum Resources",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "0931b0a26a791e5b282daf26",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2611.10292v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.10292v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.10292",
+  "source_sha256": "693a177ec4399ee6f88acaa1ff9ba4a42aa66074d227d62fb18b41cb284f83bf",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Continuous instruction-tuned intent compiler",
+    "research_question": "a continual instruction-tuned intent compiler",
+    "motivation": "to improve resource management",
+    "research_gap": "naive sequential tuning forgets earlier intents in the executed objective of the underlying controller",
+    "key_insight": "Continuous instruction-tuned intent compiler",
+    "contributions": "Continuous instruction-tuned intent compiler",
+    "methodology": "Continuous instruction-tuned intent compiler",
+    "key_findings": "Continuous instruction-tuned intent compiler"
+  }
+}

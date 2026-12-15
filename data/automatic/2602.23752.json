@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2602.23752",
+  "doi": null,
+  "title": "Unsupervised Causal Prototypical Networks for De-biased Interpretable Dermoscopy Diagnosis",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "information-theory",
+    "prototype-learning"
+  ],
+  "paper_id": "0d2f0a5fb9bc6957ffc99199",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2602.23752v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.23752v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.23752",
+  "source_sha256": "7dc25edd7d83b1f6c946939908c7766b0375dfe81abf156676af818945d38457",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to mitigate the confounding effects of clinical trust"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2609.36680",
+  "doi": null,
+  "title": "Reprogramming Vision-Language Models via Structured Prompt Reparameterization",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "0d282f92e223930013a02ebe",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2609.36680v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.36680v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.36680",
+  "source_sha256": "17b924fc8f6e74cd186ec59c4aa3b85b7cf41a0cf74627edc674b33ee1510820",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Reparameterized Inter-Class Visual Reprogramming",
+    "research_question": "Reparameterized Inter-Class Visual Reprogramming",
+    "motivation": "Reparameterized Inter-Class Visual Reprogramming",
+    "novelty": "Reparameterized Inter-Class Visual Reprogramming",
+    "conclusion": "Reparameterized Inter-Class Visual Reprogramming",
+    "research_gap": "Reparameterized Inter-Class Visual Reprogramming",
+    "key_insight": "Reparameterized Inter-Class Visual Reprogramming",
+    "contributions": "Reparameterized Inter-Class Visual Reprogramming",
+    "methodology": "Reparameterized Inter-Class Visual Reprogramming",
+    "key_findings": "Reparameterized Inter-Class Visual Reprogramming"
+  }
+}

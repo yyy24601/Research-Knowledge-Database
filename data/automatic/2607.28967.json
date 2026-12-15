@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2607.28967",
+  "doi": null,
+  "title": "Visual Distribution Anchoring for Efficient Prompt Tuning",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "0d99d4bd631808b3b0157291",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2607.28967v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.28967v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.28967",
+  "source_sha256": "805c7dd08038acfc7ecc1601db46cf1acc66650e9bbca60a2a79675c2fa98532",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "VDA (Visual Distribution Anchoring)",
+    "research_gap": "VDA (Visual Distribution Anchoring)"
+  }
+}

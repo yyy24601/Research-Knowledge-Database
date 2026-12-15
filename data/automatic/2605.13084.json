@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2605.13084",
+  "doi": null,
+  "title": "Does language matter for spoken word classification? A multilingual generative meta-learning approach",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "0f44f16f026a912ece7cb7d5",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2605.13084v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.13084v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.13084",
+  "source_sha256": "d772a20432fd17611f7118bf8bddf496abcf5a5c134722723bbdc484aca8e58e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A meta-learning algorithm for multilingual spoken word classification",
+    "research_question": "A meta-learning algorithm for multilingual spoken word classification",
+    "motivation": "A meta-learning approach",
+    "novelty": "A meta-learning algorithm for multilingual spoken word classification",
+    "research_gap": "A meta-learning algorithm for multilingual spoken word classification",
+    "key_insight": "A meta-learning algorithm for multilingual spoken word classification",
+    "contributions": "A meta-learning approach for multilingual spoken word classification",
+    "methodology": "A meta-learning algorithm for multilingual spoken word classification",
+    "key_findings": "The differences between model performance are unexpectedly low."
+  }
+}

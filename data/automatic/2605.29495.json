@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2605.29495",
+  "doi": null,
+  "title": "On-Policy Replay for Continual Supervised Fine-Tuning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "replay"
+  ],
+  "paper_id": "0faddae3a30b6013de98c514",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2605.29495v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.29495v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.29495",
+  "source_sha256": "92167c5fb988cac9466a74bff27a05e2ecfd6c1d3f5e2991c9b94e8cb555445b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "On-policy Replay is a strong baseline",
+    "contributions": "On-policy Replay reduces forgetting",
+    "key_findings": "On-policy Replay (OPR) consistently reduces forgetting"
+  }
+}

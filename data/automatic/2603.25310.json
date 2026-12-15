@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2603.25310",
+  "doi": "10.1109/ccnc65079.2026.11366381",
+  "title": "On the Vulnerability of Deep Automatic Modulation Classifiers to Explainable Backdoor Threats",
+  "year": 2026,
+  "venue": "IEEE 23rd Consumer Communications &amp;amp; Networking Conference (CCNC)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "0c1d9829a2a7278f362ea2be",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2603.25310v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.25310v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.25310",
+  "source_sha256": "9a5b77b801d3d363e251efd78ffa97532c080cc52bc1596bee8462f0f86b579f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A physical backdoor attack targeting the wireless signal before transmission",
+    "research_question": "A physical backdoor attack targeting the wireless signal before transmission",
+    "motivation": "A physical backdoor attack targeting the wireless signal",
+    "research_gap": "A physical backdoor attack targeting the wireless signal before transmission",
+    "key_insight": "A physical backdoor attack targeting the wireless signal before transmission",
+    "contributions": "A physical backdoor attack targeting the wireless signal",
+    "methodology": "A physical backdoor attack targeting the wireless signal before transmission"
+  }
+}

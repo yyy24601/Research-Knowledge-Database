@@ -1,0 +1,42 @@
+{
+  "arxiv_id": "2607.24720",
+  "doi": null,
+  "title": "The Physics of Multi-Turn Long-Horizon Planning: From Pre-training to Post-training via Single- and Multi-Teacher On-Policy Agentic Distillation",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "foundation-model",
+    "model-compression",
+    "regularization"
+  ],
+  "paper_id": "0fe32644908f898f9f04a346",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2607.24720v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.24720v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.24720",
+  "source_sha256": "c94a1a2780ae2ffe6acce3b8388ed55c45e454200a91fab6975da076716969a9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a unified multi-turn environment that enables precise control of long-horizon planning.",
+    "research_problem": "Multi-turn long-horizon planning",
+    "research_question": "Identify how planning ability is acquired, shaped, and integrated",
+    "motivation": "to improve long-horizon planning",
+    "novelty": "A unified and controlled multi-turn environment that enables precise control",
+    "conclusion": "We propose a unified multi-turn environment that enables precise control of long-horizon planning.",
+    "research_gap": "Atomic skills alone are insufficient for compositional generalization",
+    "key_insight": "A unified and controlled multi-turn environment that enables precise control",
+    "contributions": "A unified and controlled multi-turn environment that enables precise control",
+    "methodology": "A unified and controlled multi-turn environment",
+    "key_findings": "A unified multi-turn environment that enables precise control"
+  }
+}

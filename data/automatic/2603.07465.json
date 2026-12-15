@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2603.07465",
+  "doi": null,
+  "title": "Classifying Novel 3D-Printed Objects without Retraining: Towards Post-Production Automation in Additive Manufacturing",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "0cff098bed2cc848373b93d5",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2603.07465v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.07465v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.07465",
+  "source_sha256": "18ab71dccbae876c5e7b1d0ff44d2ec1adb1e9aec26f9a214889049b63d28f20",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve operational efficiency"
+  }
+}

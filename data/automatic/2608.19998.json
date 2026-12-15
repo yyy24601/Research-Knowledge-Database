@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2608.19998",
+  "doi": null,
+  "title": "SCoRD: Semantic-Assisted Continual Retriever-Reranker Distillation for LLM-Based Recommendation",
+  "year": 2026,
+  "venue": "Proceedings of the 35th ACM International Conference on Information and Knowledge Management",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "model-compression",
+    "regularization"
+  ],
+  "paper_id": "0bcd16a872ea64c0190c037e",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2608.19998v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.19998v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.19998",
+  "source_sha256": "59cde78301d28759a1886fb963a567bf7ebc096cd9c902aedba3bed9ad831f88",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve retrieval quality",
+    "novelty": "SCoRD enables effective and efficient retrieval",
+    "key_findings": "SCoRD enables effective and efficient retriever-reranker co-adaptation"
+  }
+}

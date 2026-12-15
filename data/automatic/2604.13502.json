@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2604.13502",
+  "doi": null,
+  "title": "Using reasoning LLMs to extract SDOH events from clinical notes",
+  "year": 2026,
+  "venue": "IEEE 14th International Conference on Healthcare Informatics (ICHI)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "0d57cc66a290380c9a49d2f4",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2604.13502v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.13502v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.13502",
+  "source_sha256": "05d4aa11c95300e52c3fc51eb3b9c291310c16441d2f3c242028810cc10bb349",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel approach to extracting structured social determinants of health using LLMs with reasoning capabilities.",
+    "research_problem": "Extracting structured social determinants of health using LLMs with advanced reasoning capabilities",
+    "research_question": "Extracting structured SDOH events using LLMs with advanced reasoning capabilities",
+    "motivation": "to extract structured social determinants of health",
+    "novelty": "A competitive performance compared to the leading models",
+    "conclusion": "We developed a novel approach to extracting structured social determinants of health using LLMs with advanced reasoning capabilities.",
+    "key_insight": "A novel approach to extracting structured social determinants of health using LLMs with reasoning capabilities",
+    "contributions": "A novel approach to extracting structured social determinants of health",
+    "methodology": "A Self-Consistency Mechanism",
+    "key_findings": "A novel approach to extracting structured social determinants of health using LLMs with reasoning capabilities"
+  }
+}

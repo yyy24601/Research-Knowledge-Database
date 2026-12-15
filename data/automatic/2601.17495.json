@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2601.17495",
+  "doi": null,
+  "title": "PEARL: Prototype-Enhanced Alignment for Label-Efficient Representation Learning with Deployment-Driven Insights from Digital Governance Communication Systems",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning",
+    "representation-learning"
+  ],
+  "paper_id": "09fc751cd9d331612d6208d9",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2601.17495v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.17495v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.17495",
+  "source_sha256": "b495240db5ad1b2abaedd9e07d3f2ade442d9d7aa8f6f322aae6e2a3fd08f9f0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A label-efficient approach to local neighborhood geometry",
+    "novelty": "PEARL improves local neighborhood quality",
+    "conclusion": "PEARL improves local neighborhood quality",
+    "key_findings": "PEARL significantly improves local neighborhood quality"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2611.01098",
+  "doi": null,
+  "title": "Mitigating Catastrophic Forgetting in Task-Free Federated Continual Forecasting via Two-Tier Replay under Concept Drift",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "replay"
+  ],
+  "paper_id": "0e3085ee0d7cde1ac12e98ec",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2611.01098v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.01098v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.01098",
+  "source_sha256": "99640ca445ae7f1e5a3b762889af0875a73ef741c853a8058eb8bd75a8f8fed7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a drift-aware continual-learning protocol that mitigates catastrophic forgetting in task-free federated forecasting under concept drift.",
+    "research_problem": "A practical and effective mechanism for task-free federated continual forecasting under concept drift",
+    "research_question": "A practical and effective mechanism for task-free federated continual forecasting under concept drift",
+    "motivation": "To mitigate catastrophic forgetting in task-free federated continual forecasting under concept drift",
+    "novelty": "A drift-aware continual-learning protocol that mitigates catastrophic forgetting",
+    "research_gap": "A practical and effective mechanism for task-free federated continual forecasting under concept drift",
+    "contributions": "A practical and effective mechanism for task-free federated continual forecasting"
+  }
+}

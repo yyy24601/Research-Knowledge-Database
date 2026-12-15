@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2607.19351",
+  "doi": null,
+  "title": "OpenEvoShield: Dual Non-Stationary Continual Defense for Open-World Multi-Agent System Attacks",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "0de48de8358047a24e19d8dd",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2607.19351v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.19351v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.19351",
+  "source_sha256": "d467fd62625da64d5e7070d073ce761c7951cfb836c24ac92a728ef5aae9ed7a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To improve the effectiveness of LLM-MAS defenses"
+  }
+}
