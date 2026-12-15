@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2105.06381",
+  "doi": null,
+  "title": "Class-Incremental Learning for Wireless Device Identification in IoT",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "ebe8f1b10c92484b78a39a1e",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2105.06381v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2105.06381v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2105.06381",
+  "source_sha256": "eb2a045e73114d4f5476d6ad62b0d67f0e1ee9ab12effbd1e3d5b8ff5cf0c307",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new channel separation enabled incremental learning scheme without using historical data, and propose a new CSIL scheme without using historical data.",
+    "motivation": "to address the IL problem in NDI",
+    "conclusion": "We propose a new Channel Separation Enabled Incremental Learning scheme without using historical data.",
+    "contributions": "We propose a new channel separation enabled Incremental Learning scheme without using historical data",
+    "methodology": "Channel Separation Enabled Incremental Learning",
+    "key_findings": "We propose a new Channel Separation Enabled Incremental Learning scheme without using historical data"
+  }
+}

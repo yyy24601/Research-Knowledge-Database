@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2308.01746",
+  "doi": null,
+  "title": "Neural Collapse Terminus: A Unified Solution for Class Incremental Learning and Its Variants",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "ce2e615abc8a320620ffda04",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2308.01746v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2308.01746v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2308.01746",
+  "source_sha256": "ea6a1f28fa09251aee1cb257abbb8d14bd26e3b71a1692264183d35e9e71d925",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A unified solution to the misalignment dilemma in class incremental learning",
+    "conclusion": "We propose a unified solution to the misalignment dilemma in the three tasks.",
+    "research_gap": "A unified solution to the misalignment dilemma in class incremental learning",
+    "key_insight": "A unified solution to the misalignment dilemma in class incremental learning",
+    "contributions": "We propose a unified solution to the misalignment dilemma in the three tasks."
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2602.13244",
+  "doi": null,
+  "title": "Responsible AI in Business",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "RRL",
+    "domain-adaptation",
+    "model-compression"
+  ],
+  "paper_id": "00796e48662293fefb397af3",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2602.13244v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.13244v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.13244",
+  "source_sha256": "f4c175bb694d21fd1792ed545d706063ff2e6703586fbebd837567544f88e7ac",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "The concept of Responsible AI for organizational practice",
+    "key_findings": "A Framework for Responsible AI"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2306.09675",
+  "doi": null,
+  "title": "Multi-View Class Incremental Learning",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "fefa0b242975a92583f9c8bb",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2306.09675v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2306.09675v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2306.09675",
+  "source_sha256": "6835429defd578acbdb5ac9819919333eb77348e55ff0f735a2aaad75817b6d1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel multi-view class incremental learning paradigm.",
+    "research_question": "A novel paradigm called multi-view class incremental learning",
+    "motivation": "to make multi-view learning methods more practical in an open-ended environment",
+    "novelty": "A novel paradigm for multi-view class incremental learning",
+    "conclusion": "We propose a novel paradigm for multi-view class incremental learning",
+    "research_gap": "A novel paradigm for multi-view class incremental learning",
+    "key_insight": "A novel paradigm for multi-view class incremental learning",
+    "contributions": "A novel paradigm for multi-view class incremental learning",
+    "methodology": "A novel paradigm called multi-view class incremental learning",
+    "key_findings": "A novel paradigm for multi-view class incremental learning"
+  }
+}

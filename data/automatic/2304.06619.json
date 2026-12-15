@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2304.06619",
+  "doi": null,
+  "title": "Class-Incremental Learning of Plant and Disease Detection: Growing Branches with Knowledge Distillation",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "regularization"
+  ],
+  "paper_id": "ca7757ae07ed3961d52c0c21",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2304.06619v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2304.06619v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2304.06619",
+  "source_sha256": "01259c7b5a5ac161671e2a47cad15b735799920453c6abea7513a58e08b78893",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A class-incremental learning approach for agricultural applications.",
+    "research_problem": "Class-incremental object detection for agricultural applications",
+    "research_question": "The problem of class-incremental object detection for agricultural applications",
+    "motivation": "to encourage future work",
+    "conclusion": "Achieving class-incremental object detection for agricultural applications"
+  }
+}

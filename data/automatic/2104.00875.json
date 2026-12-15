@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2104.00875",
+  "doi": null,
+  "title": "Half-Real Half-Fake Distillation for Class-Incremental Semantic Segmentation",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "regularization"
+  ],
+  "paper_id": "cb8be0077fd1242726d5126d",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2104.00875v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2104.00875v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2104.00875",
+  "source_sha256": "e2b9db02a3c39468db83322c6d49481be463fe9af61ac05f1834174372175f1f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new method for incremental learning of convolutional neural networks.",
+    "research_problem": "ill-equipped for incremental learning",
+    "motivation": "to improve the performance of convolutional neural networks",
+    "novelty": "A new segmentation model which retains the information about previously learned classes",
+    "research_gap": "ill-equipped for incremental learning",
+    "contributions": "Synthesize images using image-level labels"
+  }
+}

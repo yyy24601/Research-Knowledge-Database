@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2104.11861",
+  "doi": null,
+  "title": "Class-Incremental Experience Replay for Continual Learning under Concept Drift",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "521254464763ee46be6fd346",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2104.11861v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2104.11861v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2104.11861",
+  "source_sha256": "d77f9b9adabe714454a733cbb4a96aa5b3a70a2dc42a58b8f952ab42ca6d1ed4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A novel continual learning approach that can handle both tasks",
+    "motivation": "A framework for continual learning under concept drift",
+    "novelty": "A novel continual learning approach that can handle both tasks",
+    "key_insight": "A novel continual learning approach",
+    "contributions": "A novel continual learning approach that can handle both tasks",
+    "methodology": "A novel continual learning approach",
+    "key_findings": "A novel continual learning approach that can handle both tasks"
+  }
+}

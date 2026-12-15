@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2106.09835",
+  "doi": null,
+  "title": "Dual-Teacher Class-Incremental Learning With Data-Free Generative Replay",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "d1acbe0103ccb48acc74a475",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2106.09835v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2106.09835v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2106.09835",
+  "source_sha256": "2df3df37f287f1711e10950268c200f5128e187384d52dce3fa695e45eb2da4e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose data-free generative replay (DF-GR) and dual-teacher information distillation (DT-ID) for class-incremental learning.",
+    "research_problem": "A novel knowledge transfer technique for class-incremental learning",
+    "motivation": "To mitigate catastrophic forgetting in class-incremental learning",
+    "conclusion": "We propose two novel knowledge transfer techniques for class-incremental learning",
+    "key_insight": "A novel knowledge transfer technique for class-incremental learning",
+    "contributions": "Knowledge transfer techniques for class-incremental learning",
+    "methodology": "A data-free generative replay"
+  }
+}

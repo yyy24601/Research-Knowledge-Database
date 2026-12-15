@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "1909.06686",
+  "doi": null,
+  "title": "Neural Architecture Search for Class-incremental Learning",
+  "year": 2019,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "11be0e08d1e4cdcf72489a9f",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/1909.06686v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1909.06686v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1909.06686",
+  "source_sha256": "914c33566940657936d3030a9bd72ef8e4c3d9b11668580d074d920414054a17",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Continual Neural Architecture Search",
+    "research_question": "Continual Neural Architecture Search",
+    "motivation": "to expand a continual learner",
+    "research_gap": "Continual Neural Architecture Search",
+    "key_insight": "Continual Neural Architecture Search",
+    "contributions": "Continual Neural Architecture Search",
+    "methodology": "Continual Neural Architecture Search",
+    "key_findings": "Continual Neural Architecture Search (CNAS)"
+  }
+}

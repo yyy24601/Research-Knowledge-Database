@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2104.01577",
+  "doi": null,
+  "title": "Class-incremental Learning using a Sequence of Partial Implicitly Regularized Classifiers",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "regularization"
+  ],
+  "paper_id": "1c0b69c5b203e27c062cbd0a",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2104.01577v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2104.01577v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2104.01577",
+  "source_sha256": "b4679415957b151b2536055a4356c6696c22cbe42e231eb3d1073d61c8c179eb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A method for a class-incremental learning task.",
+    "research_problem": "a problem known as catastrophic forgetting",
+    "motivation": "to improve the performance over SOTA",
+    "contributions": "Improves the performance over SOTA"
+  }
+}

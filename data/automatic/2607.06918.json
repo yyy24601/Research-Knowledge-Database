@@ -1,0 +1,43 @@
+{
+  "arxiv_id": "2607.06918",
+  "doi": null,
+  "title": "LoCA: Spatially-Aware Low-Rank Convolutional Adaptation of Vision Foundation Models",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "RRL",
+    "domain-generalization",
+    "foundation-model",
+    "parameter-efficient",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "01183ada7fdb6ec60558f8c8",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2607.06918v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.06918v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.06918",
+  "source_sha256": "4a75dd197aa7f6872b27d9e10f2168632e67917483156a55416b57f3eab4d437",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Low-Rank Convolutional Adaptation",
+    "research_question": "We propose Low-Rank Convolutional Adaptation (LoCA)",
+    "motivation": "To address spatial-channel entanglement by decoupling channel and spatial adaptation",
+    "novelty": "Low-Rank Convolutional Adaptation",
+    "conclusion": "We propose Low-Rank Convolutional Adaptation (LoCA)",
+    "research_gap": "We propose Low-Rank Convolutional Adaptation (LoCA)",
+    "key_insight": "Low-Rank Convolutional Adaptation",
+    "contributions": "Low-Rank Convolutional Adaptation",
+    "methodology": "Low-Rank Convolutional Adaptation",
+    "key_findings": "Low-Rank Convolutional Adaptation"
+  }
+}

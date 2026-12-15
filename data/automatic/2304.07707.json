@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2304.07707",
+  "doi": null,
+  "title": "Non-exemplar Class-incremental Learning by Random Auxiliary Classes Augmentation and Mixed Features",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "c42666c7fe38d1b9fdbe6938",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2304.07707v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2304.07707v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2304.07707",
+  "source_sha256": "dc3bb017dfb4172da2cdf4f5331021356aa70ea6294990827f00fca79fd5a105",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Non-exemplar class-incremental learning",
+    "motivation": "A non-exemplar method",
+    "key_insight": "A novel non-exemplar method",
+    "contributions": "A non-exemplar method",
+    "methodology": "A novel random auxiliary classes augmentation method"
+  }
+}

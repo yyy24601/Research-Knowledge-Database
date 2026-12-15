@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2008.05557",
+  "doi": null,
+  "title": "Continual Class Incremental Learning for CT Thoracic Segmentation",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "8cdb45f76fad4754a20b1404",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2008.05557v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2008.05557v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2008.05557",
+  "source_sha256": "039f5e9b9d23fcebef6ffa0756127dcc365eb721934e1b824db9062563052d4d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose an adversarial continual learning segmentation approach to improve the performance of multi-organ segmentation.",
+    "research_question": "We propose an adversarial continual learning segmentation approach (ACLSeg)",
+    "motivation": "A common form of sequential training",
+    "novelty": "A adversarial continual learning segmentation approach",
+    "research_gap": "A common form of sequential training",
+    "methodology": "A adversarial continual learning segmentation approach"
+  }
+}

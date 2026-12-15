@@ -1,0 +1,41 @@
+{
+  "arxiv_id": "2302.11730",
+  "doi": null,
+  "title": "Detachedly Learn a Classifier for Class-Incremental Learning",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "e451b7a8255aee6b9c2814af",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2302.11730v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2302.11730v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2302.11730",
+  "source_sha256": "36c0ad474c26c655ccc4cec06651c60349cc76766b0c0de1a9a3b4cbefc8a6df",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel task-aware experience replay strategy.",
+    "research_problem": "A novel replay strategy task-aware experience replay",
+    "research_question": "A novel replay strategy task-aware experience replay",
+    "motivation": "A novel replay strategy",
+    "novelty": "A novel replay strategy task-aware experience replay",
+    "conclusion": "A novel replay strategy task-aware experience replay",
+    "research_gap": "A novel replay strategy task-aware experience replay",
+    "key_insight": "A novel replay strategy task-aware experience replay",
+    "contributions": "A novel replay strategy task-aware experience replay",
+    "methodology": "A novel replay strategy task-aware experience replay",
+    "key_findings": "A novel replay strategy task-aware experience replay"
+  }
+}

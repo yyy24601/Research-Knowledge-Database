@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2104.04450",
+  "doi": null,
+  "title": "Unsupervised Class-Incremental Learning Through Confusion",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "de506bc1de19e21146df0764",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2104.04450v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2104.04450v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2104.04450",
+  "source_sha256": "a2b7c4bc77e57cc2c5febcf0f548fc372c619fe6a20fbb90095109838e22822f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the performance of a model",
+    "novelty": "incorporating a class-imbalance during this detection method substantially enhances performance",
+    "conclusion": "incorporating a class-imbalance during this detection method substantially enhances performance",
+    "contributions": "a novel detection method",
+    "key_findings": "incorporating a class-imbalance during this detection method substantially enhances performance"
+  }
+}

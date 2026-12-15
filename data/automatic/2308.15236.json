@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2308.15236",
+  "doi": null,
+  "title": "Rotation Augmented Distillation for Exemplar-Free Class Incremental Learning with Detailed Analysis",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "regularization",
+    "replay"
+  ],
+  "paper_id": "bf41f3f3fd3eefbddadc9706",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2308.15236v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2308.15236v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2308.15236",
+  "source_sha256": "7dca01b66f7a00f50777d498cd089a719e8b73051020205f7d8e836ad5f106ea",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A simple Exemplar-Free CIL method with no old class sample.",
+    "research_question": "a simple CIL method, Rotation Augmented Distillation",
+    "motivation": "to evaluate the performance of class incremental learning",
+    "novelty": "A simple CIL method, Rotation Augmented Distillation (RAD).",
+    "key_insight": "A simple CIL method, Rotation Augmented Distillation",
+    "contributions": "A simple Exemplar-Free CIL method"
+  }
+}

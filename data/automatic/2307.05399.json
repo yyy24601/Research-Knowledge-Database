@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2307.05399",
+  "doi": null,
+  "title": "Domain-Agnostic Neural Architecture for Class Incremental Continual Learning in Document Processing Platform",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "fd1cf30b47963997f2754d04",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2307.05399v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2307.05399v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2307.05399",
+  "source_sha256": "b1275fa028a0439a0758fbccb7b5d0ed66cf6e41f23dc2707ac58c9eeb50bb8a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A fully differentiable architecture based on the Mixture of Experts model",
+    "research_question": "A fully differentiable architecture based on the Mixture of Experts model",
+    "motivation": "to be highly efficient and usable against multiple tasks",
+    "novelty": "A fully differentiable architecture based on the Mixture of Experts model",
+    "contributions": "A fully differentiable architecture based on the Mixture of Experts model",
+    "key_findings": "A fully differentiable architecture based on the Mixture of Experts model"
+  }
+}
