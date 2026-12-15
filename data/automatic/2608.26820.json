@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2608.26820",
+  "doi": null,
+  "title": "LLaVAFlow: Preserving Latent Alignment Flow for Parameter-Efficient Multimodal Fine-Tuning",
+  "year": 2026,
+  "venue": "Proceedings of the 34th ACM International Conference on Multimedia",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "20b278a4d2f8995c11fae7b2",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2608.26820v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.26820v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.26820",
+  "source_sha256": "6a4d02cfa1c5acaef667723ed0cc058acbceba3bab3f54c6878cece332adb09a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose LLaVAFlow, an information-theoretic distillation framework that preserves cross-modal alignment in multimodal large language models.",
+    "research_problem": "Cross-modal alignment is implicitly captured in the information-compression trajectory",
+    "motivation": "to preserve cross-modal alignment"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2608.17034",
+  "doi": null,
+  "title": "Agents unlock new capabilities through Switching LoRA Adapters as a Tool (SLAaaT)",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "23186ac463f47f6212872c5b",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2608.17034v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.17034v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.17034",
+  "source_sha256": "642795162011e88bf69d9b6d50361c5f466c3e587fdf11cd375c083d5288eb19",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a method for modifying a specialized LoRA adapter to achieve a more efficient and efficient coding task."
+  }
+}

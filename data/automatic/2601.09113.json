@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2601.09113",
+  "doi": null,
+  "title": "The AI Hippocampus: How Far are We From Human Memory?",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "20995603dd6212ef710c1257",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2601.09113v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.09113v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.09113",
+  "source_sha256": "70a1e4170ffe969416ba0895be0b94d399b39466771df48a3755de91bf30d896",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A comprehensive and structured synthesis of memory in LLMs and MLLMs.",
+    "research_problem": "A comprehensive and structured synthesis of memory in LLMs and MLLMs",
+    "research_question": "The integration of memory within multi-modal settings",
+    "motivation": "A comprehensive and structured synthesis of memory in LLMs and MLLMs",
+    "novelty": "Abstract: Memory in Large Language Models and Multi-Modal LLMs",
+    "conclusion": "The integration of memory in multi-modal settings",
+    "key_insight": "A comprehensive and structured synthesis of memory in LLMs and MLLMs",
+    "contributions": "A comprehensive and structured synthesis of memory in LLMs and MLLMs",
+    "methodology": "A comprehensive and structured synthesis of memory in LLMs and MLLMs",
+    "key_findings": "A comprehensive and structured synthesis of memory in LLMs and MLLMs"
+  }
+}

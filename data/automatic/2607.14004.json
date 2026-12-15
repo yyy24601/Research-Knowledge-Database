@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2607.14004",
+  "doi": null,
+  "title": "Do Agent Optimizers Compound? A Continual-Learning Evaluation on Terminal-Bench 2.0",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "206acc5901f10412398eeeae",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2607.14004v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.14004v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.14004",
+  "source_sha256": "389b703decea77d5058bdc5745a397d7203c16182f272e0f4809ec9c5299591d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We study the effect of optimization on agent-harness optimization on new tasks.",
+    "novelty": "The results show that agent-optimization gains compound when regression control is built into the optimization loop.",
+    "key_insight": "Agent-optimization methods compound",
+    "methodology": "GEPA, Meta Harness, and RELAI-VCL"
+  }
+}

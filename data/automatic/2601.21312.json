@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2601.21312",
+  "doi": null,
+  "title": "Few-Shot Learning for Dynamic Operations of Automated Electric Taxi Fleets under Evolving Charging Infrastructure: A Meta-Deep Reinforcement Learning Approach",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "reinforcement-learning"
+  ],
+  "paper_id": "215b59fbac7d4b359de66886",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2601.21312v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.21312v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.21312",
+  "source_sha256": "aee2ca25cd8ca0cb07ead34b993ba979a2919027927b6f2af4bd6a5888c922d3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "key_findings": "GAT-PEARL significantly outperforms conventional reinforcement learning baselines"
+  }
+}

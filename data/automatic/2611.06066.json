@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2611.06066",
+  "doi": null,
+  "title": "PRISM-AMC: Replay-Free Continual Learning for Automatic Modulation Classification",
+  "year": 2026,
+  "venue": "2nd International Conference on Federated Learning and Intelligent Computing Systems (FLICS)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "23a38135d5d8a5ea0c73088a",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2611.06066v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.06066v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.06066",
+  "source_sha256": "788a25cbf12a428753f70de97166aebf4a2f64def941cf867240962fd2b6cfa1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "contributions": "PRISM-AMC mitigates catastrophic forgetting"
+  }
+}

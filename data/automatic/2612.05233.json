@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2612.05233",
+  "doi": null,
+  "title": "Compatible Multimodal Continual Learning Across Model Upgrades",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "25a213b7ba337f041db5f653",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2612.05233v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.05233v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.05233",
+  "source_sha256": "8805e40d57be4e1b57e12f153b6404b5caf2668456be17d3204599a05362f9af",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the Continual Learning (CL) model"
+  }
+}

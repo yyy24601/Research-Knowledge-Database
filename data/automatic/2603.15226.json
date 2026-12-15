@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2603.15226",
+  "doi": null,
+  "title": "SCAN: Sparse Circuit Anchor Interpretable Neuron for Lifelong Knowledge Editing",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "compression"
+  ],
+  "paper_id": "23109f109cc87565890de38a",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2603.15226v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.15226v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.15226",
+  "source_sha256": "518fb4d4c0083ebc7804589cd76d156d4af760dc0d85c12052a0f08e2e98e7d0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "SCAN is a sparse editing framework based on Sparse Circuit Anchored Neuron.",
+    "novelty": "SCAN achieves a superior performance"
+  }
+}

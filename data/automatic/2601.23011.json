@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2601.23011",
+  "doi": null,
+  "title": "Leveraging Convolutional Sparse Autoencoders for Robust Movement Classification from Low-Density sEMG",
+  "year": 2026,
+  "venue": "Scientific Reports",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "compression"
+  ],
+  "paper_id": "2539290bc1ac129879a92e62",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2601.23011v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.23011v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.23011",
+  "source_sha256": "57d005cad802c0c27ef81179cc1c4fbb5b78f37eccf13064ead9c53908227146",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A deep learning framework for accurate gesture recognition",
+    "contributions": "A deep learning framework for accurate gesture recognition"
+  }
+}

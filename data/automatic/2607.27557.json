@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2607.27557",
+  "doi": null,
+  "title": "Skill Training with Corruption and Reconstruction Loop",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "25c8111ba5b3d889172c4daa",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2607.27557v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.27557v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.27557",
+  "source_sha256": "2acd676ff33bfb5dbcb423b9a8ca4d321275bd38e16e542981420b44bee249a2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Self-supervised approach for agent self-evolution",
+    "research_question": "self-supervised approach for agent self-evolution",
+    "novelty": "Self-supervised approach for agent self-evolution",
+    "conclusion": "Self-supervised self-evolution for agent self-evolution",
+    "research_gap": "Self-supervised approach for agent self-evolution",
+    "key_insight": "Self-supervised approach for agent self-evolution",
+    "contributions": "Self-supervised approach for agent self-evolution",
+    "methodology": "self-supervised approach for agent self-evolution",
+    "key_findings": "Self-supervised self-evolution of large language models"
+  }
+}

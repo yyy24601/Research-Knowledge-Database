@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2609.04128",
+  "doi": null,
+  "title": "Environment Evolution for Terminal Agents",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "25e5a6402f05da4b6811ddb2",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2609.04128v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.04128v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.04128",
+  "source_sha256": "c511a961bf305a30a6ef3bd66b6a6c420170908df3cc1e76ffda180c0cf1e08f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to provide continuous learning signals",
+    "key_findings": "environment evolution produces more difficult environments"
+  }
+}

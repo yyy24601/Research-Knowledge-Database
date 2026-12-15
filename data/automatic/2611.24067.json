@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2611.24067",
+  "doi": null,
+  "title": "Adaptive Guidance for 3GPP Ambient IoT Contention-Based Random Access",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "23f4e494cf992b5b2435e84d",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2611.24067v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.24067v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.24067",
+  "source_sha256": "2512d35e43ab966c3ae87088d8ddc5c83c2a400dbc6ce1446878fd68a6d30f1d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve report delivery and timeliness under congested conditions",
+    "methodology": "Compact extensions to the current 3GPP Release-19 signaling framework"
+  }
+}

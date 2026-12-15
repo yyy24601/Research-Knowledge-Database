@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2601.07858",
+  "doi": null,
+  "title": "Affect and Effect: Limitations of regularisation-based continual learning in EEG-based emotion classification",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "21df8935ad6f03e521aae73c",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2601.07858v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.07858v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.07858",
+  "source_sha256": "cb1599fd124b535fced0eb712886e430fd0be942b188bb09dcf5bc31311b2eb9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Regularisation-based continual learning methods show limited performance for EEG-based emotion classification",
+    "research_question": "The use of regularisation-based continual learning approaches for EEG-based emotion classification",
+    "motivation": "Regularisation-based continual learning methods show limited performance for EEG-based emotion classification",
+    "novelty": "Regularisation-based continual learning methods show limited performance for EEG-based emotion classification",
+    "conclusion": "Regularisation-based continual learning methods show limited performance for EEG-based emotion classification",
+    "research_gap": "Regularisation-based continual learning approaches show limited performance for EEG-based emotion classification",
+    "key_insight": "Regularisation-based continual learning approaches show limited performance for EEG-based emotion classification",
+    "contributions": "Regularisation-based continual learning methods show limited performance for EEG-based emotion classification",
+    "methodology": "Regularisation-based continual learning approaches",
+    "key_findings": "Regularisation-based continual learning methods show limited performance for EEG-based emotion classification"
+  }
+}

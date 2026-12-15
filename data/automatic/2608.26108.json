@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2608.26108",
+  "doi": null,
+  "title": "Agentic AI Containment Architecture for Security Hardening",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "2434f8c67641edf9639e2ed8",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2608.26108v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.26108v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.26108",
+  "source_sha256": "4eb5a779d8f3a94d456633035805c697f1244a8013411ff5956ffb0acfb781ef",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A novel security and governance approach"
+  }
+}

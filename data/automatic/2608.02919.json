@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2608.02919",
+  "doi": null,
+  "title": "FLARE: Few-shot Learning-based Adaptive Reflective Engine",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "243c98a519026a9c92efac03",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2608.02919v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.02919v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.02919",
+  "source_sha256": "90b7fe461b99bcf6d3006c32c9eb908131c9350af2639c569340627c3e974481",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to optimize large language models",
+    "novelty": "FLARE consistently outperforms GEPA",
+    "key_findings": "FLARE consistently outperforms GEPA"
+  }
+}

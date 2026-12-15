@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2605.22349",
+  "doi": "10.1145/3803437.3805581",
+  "title": "At What Cost? Software Developers' Well-Being in the Age of GenAI",
+  "year": 2026,
+  "venue": "Proceedings of the 34th ACM International Conference on the Foundations of Software Engineering",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "23c23dff1d31f0e892d055b4",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2605.22349v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.22349v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.22349",
+  "source_sha256": "7e1f7822fd9fdc5de5c3234c994670486a1e8aae1f2bc5b688681489f6543363",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A theoretical framework for reorienting the GenAI research agenda in software development.",
+    "motivation": "to reorient the GenAI research agenda",
+    "contributions": "reorientation of the GenAI research agenda in software development"
+  }
+}

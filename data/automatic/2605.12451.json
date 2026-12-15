@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2605.12451",
+  "doi": null,
+  "title": "FuTCR: Future-Targeted Contrast and Repulsion for Continual Panoptic Segmentation",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "20c146c260551316ffe95b99",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2605.12451v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.12451v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.12451",
+  "source_sha256": "8ff14fb0e9aa9f441e08195ababab1976d6d48c7de43aab058a037dbd69c7565",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Future-Targeted Contrastive and Repulsive",
+    "research_question": "Future-Targeted Contrastive and Repulsive",
+    "motivation": "Future-Targeted Contrastive and Repulsive",
+    "novelty": "Future-Targeted Contrastive and Repulsive",
+    "conclusion": "Future-Targeted Contrastive and Repulsive",
+    "research_gap": "Future-Targeted Contrastive and Repulsive",
+    "key_insight": "Future-Targeted Contrastive and Repulsive",
+    "contributions": "Future-Targeted Contrastive and Repulsive",
+    "methodology": "Future-Targeted Contrastive and Repulsive",
+    "key_findings": "Future-Targeted Contrastive and Repulsive"
+  }
+}

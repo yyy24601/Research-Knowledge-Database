@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2602.04516",
+  "doi": null,
+  "title": "TACO: Temporal Consensus Optimization for Continual Neural Mapping",
+  "year": 2026,
+  "venue": "Robotics: Science and Systems XXII",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "22744469845d0ebc379020eb",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2602.04516v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.04516v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.04516",
+  "source_sha256": "bcb2cfd0c93f92f06aa6bd2b62f106bf131fd5491ada73172bc3e3c3642721cb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "TACO is a replay-free framework for continual neural mapping.",
+    "motivation": "to address the challenges of continuous neural mapping",
+    "conclusion": "TACO robustly adapts to scene changes",
+    "key_findings": "TACO robustly adapts to scene changes"
+  }
+}

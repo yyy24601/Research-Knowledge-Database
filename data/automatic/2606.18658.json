@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2606.18658",
+  "doi": null,
+  "title": "Deep Image Prototype Learning with Geometric Heat-Kernel Priors",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "22a51e9982ce27e970c4a5cb",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2606.18658v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.18658v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.18658",
+  "source_sha256": "a6ac126f349bdaf1224f9fa50dd468be38f107cdcfa3f0e902f5b9fd932c9479",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A geometry-aware expectation-maximization algorithm for deep latent-variable learning with heat-kernel-weighted latent graphs.",
+    "research_problem": "A geometry-aware expectation-maximization algorithm",
+    "research_question": "A geometry-aware expectation-maximization algorithm",
+    "motivation": "A geometry-aware expectation-maximization algorithm",
+    "novelty": "A geometry-aware expectation-maximization algorithm",
+    "research_gap": "A geometry-aware Expectation-Maximization algorithm",
+    "key_insight": "A geometry-aware Expectation-Maximization algorithm",
+    "contributions": "A geometry-aware expectation-maximization algorithm",
+    "methodology": "A geometry-aware Expectation-Maximization algorithm",
+    "key_findings": "A geometry-aware expectation-maximization algorithm"
+  }
+}

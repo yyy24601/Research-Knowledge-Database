@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2601.17933",
+  "doi": null,
+  "title": "Dissipative Learning: A Framework for Viable Adaptive Systems",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "24cbaefcf7c606c0a04a57ea",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2601.17933v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.17933v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.17933",
+  "source_sha256": "b36a4460ae869b7fd1779771b43d3ef427cf66e952368cffc0ca9d07b22fb0b5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Learning is an intrinsically dissipative process",
+    "motivation": "Learning is an intrinsically dissipative process",
+    "key_findings": "Learning is an intrinsically dissipative process"
+  }
+}

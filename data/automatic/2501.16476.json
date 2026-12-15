@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2501.16476",
+  "doi": null,
+  "title": "Closed-Form Feedback-Free Learning with Forward Projection",
+  "year": 2026,
+  "venue": "Nature Communications",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "1fada8f6b421501da29e1e54",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2501.16476v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.16476v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.16476",
+  "source_sha256": "f467cef40b969683a5a63ccdddd6442e200908af5332f92bb70b846e2c55c150",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A randomised closed-form training method for pre-synaptic weight optimisation"
+  }
+}

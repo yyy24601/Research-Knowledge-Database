@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2608.26095",
+  "doi": null,
+  "title": "A Visual Dependence-Aware Framework for Multimodal Unsupervised Continual Post-Training",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "distribution-alignment"
+  ],
+  "paper_id": "20c1e2ad60192255086bb438",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2608.26095v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.26095v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.26095",
+  "source_sha256": "d183f55e01e048c7c6e11b7aec1f809cda5396aa8dccdc8ed7c4ff8363c99200",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a Visual Dependence-Aware framework for Multimodal Unsupervised Continual Post-Training (MU-CPT).",
+    "research_problem": "A novel task of Multimodal Unsupervised Continual Post-Training",
+    "research_question": "We propose a Visual Dependence-Aware framework with two main components.",
+    "motivation": "To improve the performance of Multimodal Unsupervised Continual Post-Training.",
+    "novelty": "We propose a Visual Dependence-Aware framework to mitigate cross-modal catastrophic forgetting.",
+    "conclusion": "We propose a Visual Dependence-Aware framework to mitigate cross-modal catastrophic forgetting.",
+    "research_gap": "A Visual Dependence-Aware framework for Multimodal Unsupervised Continual Post-Training",
+    "key_insight": "A Visual Dependence-Aware framework",
+    "methodology": "A Visual Dependence-Aware framework",
+    "key_findings": "We propose a Visual Dependence-Aware framework to mitigate cross-modal catastrophic forgetting."
+  }
+}

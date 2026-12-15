@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2601.18255",
+  "doi": null,
+  "title": "Beyond Retention: Orchestrating Structural Safety and Plasticity in Continual Learning for LLMs",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "continual-learning",
+    "transfer-learning"
+  ],
+  "paper_id": "22722fb091e66438fb55debb",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2601.18255v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.18255v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.18255",
+  "source_sha256": "317b33f0b27a160f3600e666f92f56bad3975195a578a1b97bcc420126da1fef",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel \"safety guarantee\" for existing knowledge structures in LLM continual learning.",
+    "research_problem": "Continual learning in Large Language Models",
+    "research_question": "Continual learning in Large Language Models",
+    "motivation": "to address the critical challenge of balancing stability and plasticity",
+    "conclusion": "We propose textbfOrthogonal Subspace Wake-up (OSW).",
+    "key_insight": "textbfOrthogonal Subspace Wake-up (OSW)",
+    "contributions": "Continual learning in Large Language Models"
+  }
+}

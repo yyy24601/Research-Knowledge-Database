@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2605.05285",
+  "doi": null,
+  "title": "Attribution-Guided Continual Learning for Large Language Models",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "continual-learning",
+    "foundation-model",
+    "meta-learning"
+  ],
+  "paper_id": "210d62d0332306d55fa049bb",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2605.05285v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.05285v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.05285",
+  "source_sha256": "9e93a49a5072a758194580d25a9a523551faccdd76c0b09af9c0ec7c9672e753",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "attribution-guided continual fine-tuning of large language models",
+    "motivation": "to improve the performance of LLMs",
+    "key_insight": "attribution-guided continual fine-tuning framework",
+    "contributions": "The value of mechanistic attribution for continual fine-tuning of large language models",
+    "methodology": "attribution-guided continual fine-tuning framework"
+  }
+}

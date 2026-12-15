@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2609.31325",
+  "doi": null,
+  "title": "More Sensors Only One Field: Rethinking Continual Spatio-Temporal Forecasting",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "24b09bfa9f5d38047d55f1d8",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2609.31325v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.31325v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.31325",
+  "source_sha256": "5336372ab82b9bcb99b10bcb2220d1edaaa7c3b28d86dfd6d693b866945fdcec",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "parameterizes forecasting knowledge as a shared field-evolution operator",
+    "motivation": "to parameterize forecasting knowledge",
+    "novelty": "parameterizes forecasting knowledge as a shared field-evolution operator"
+  }
+}

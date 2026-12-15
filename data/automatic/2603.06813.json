@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2603.06813",
+  "doi": null,
+  "title": "Reinforcing the World's Edge: A Continual Learning Problem in the Multi-Agent-World Boundary",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "continual-learning",
+    "reinforcement-learning"
+  ],
+  "paper_id": "20f40af49be5b9f621d8e6af",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2603.06813v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.06813v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.06813",
+  "source_sha256": "367b378782355a15325de8c4ca6a1d868b8b91cfcffea4717e29f0f8413a4138",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A continuous learning problem",
+    "novelty": "A sharp conditioning bound limits coverage loss to $fracvarepsilonp_0$",
+    "key_insight": "A neural model for reinforcement learning",
+    "contributions": "A reusable structure with a strong coverage margin and a strong coverage margin",
+    "methodology": "A decentralized multi-agent reinforcement learning system",
+    "key_findings": "A robust coverage--failure link under peer learning"
+  }
+}

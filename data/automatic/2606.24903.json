@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2606.24903",
+  "doi": null,
+  "title": "The Geometry of Saturation: Effective Rank Predicts When Labels Stop Helping in Few-Shot Classification",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "25d36776ed4bfeaf14a0dbb6",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2606.24903v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.24903v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.24903",
+  "source_sha256": "f908e50703e432649143b6d0d71017f2cd9ac31a3517a05248d860d0cda123c8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "The spectral saturation index",
+    "research_gap": "Few-shot label acquisition lacks a label-free signal",
+    "key_findings": "S(K)$ carries spectral information beyond shared $K$-dependence"
+  }
+}

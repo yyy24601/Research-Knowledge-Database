@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2507.08050",
+  "doi": null,
+  "title": "An Enhanced Privacy-preserving Federated Few-shot Learning Framework for Respiratory Disease Diagnosis",
+  "year": 2026,
+  "venue": "Applied Soft Computing",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "23932ddd1ba5633372e049ce",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2507.08050v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.08050v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.08050",
+  "source_sha256": "97a5f4251cfb29cabe48ff70adf3e8837ab4a8d51462c3016c03f838f3f339cd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A meta-stochastic gradient descent algorithm for neural network training",
+    "motivation": "A few-shot learning framework with privacy-preserving mechanisms",
+    "novelty": "A meta-stochastic gradient descent algorithm",
+    "research_gap": "A meta-stochastic gradient descent algorithm",
+    "key_insight": "meta-stochastic gradient descent algorithm",
+    "methodology": "meta-stochastic gradient descent algorithm"
+  }
+}

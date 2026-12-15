@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2601.03423",
+  "doi": null,
+  "title": "Training-Free Adaptation of New-Generation LLMs using Legacy Clinical Models",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "2069a749887261bae9615bd2",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2601.03423v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.03423v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.03423",
+  "source_sha256": "b7513d797a742dd45b0b17b7be4893835c26de9114f914f7eba0d5fdcc238392",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Cross-Architecture Proxy Tuning",
+    "research_question": "We propose Cross-Architecture Proxy Tuning (CAPT)",
+    "novelty": "Cross-Architecture Proxy Tuning",
+    "conclusion": "We propose Cross-Architecture Proxy Tuning (CAPT)",
+    "key_insight": "Cross-Architecture Proxy Tuning",
+    "contributions": "Cross-Architecture Proxy Tuning",
+    "methodology": "Cross-Architecture Proxy Tuning",
+    "key_findings": "We propose Cross-Architecture Proxy Tuning (CAPT)"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "arxiv_id": null,
+  "doi": "10.3390/f17111339",
+  "title": "Interpretable Prototype-Based Classification of Bark Symptoms of Charcoal Canker and Bleeding Canker in Cork Oak (Quercus suber L.)",
+  "year": 2026,
+  "venue": "Forests",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "237ef5fe72588a550aa93698",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://doi.org/10.3390/f17111339",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.3390/f17111339",
+  "source_provider": "crossref",
+  "source_identifier": "10.3390/f17111339",
+  "source_sha256": "36178f9264eb369eea28dd8e66d4b7f0675b4b6e1702ba42094417183bd677d2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A small set of real, representative bark images can be used to classify bark symptoms.",
+    "research_problem": "k-nearest neighbors classification",
+    "research_question": "k-nearest neighbors classification",
+    "motivation": "k-nearest neighbors classification is a field-oriented aid for classification bark symptoms.",
+    "novelty": "accuracies were not statistically significant.",
+    "conclusion": "k-nearest neighbors classification is not a reliable field-oriented aid for classification bark symptoms.",
+    "key_insight": "augmented copies of some training photographs were not statistically significant.",
+    "contributions": "augmented copies of some training photographs also showed no statistically significant differences among the three KNN variants.",
+    "methodology": "augmented copies of bleeding-canker photographs were used as references for k-nearest neighbors classification.",
+    "key_findings": "k-nearest neighbors classification accuracy was a good measure of accuracy."
+  }
+}

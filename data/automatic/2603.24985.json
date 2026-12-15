@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2603.24985",
+  "doi": null,
+  "title": "Few-Shot Left Atrial Wall Segmentation in 3D LGE MRI via Meta-Learning",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "meta-learning"
+  ],
+  "paper_id": "224646a2bea180388988f335",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2603.24985v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.24985v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.24985",
+  "source_sha256": "b3009be6d9fde813cd8adb85b1cba0a4ec0754de1cc8a31492c186698d6a384a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A model-agnostic meta-learning framework for K-shot segmentation of the left atrial wall.",
+    "research_problem": "Meta-learning for K-shot segmentation of the left atrial wall",
+    "research_question": "A model-agnostic meta-learning framework for K-shot segmentation of the left atrial wall",
+    "motivation": "meta-learning for LA wall segmentation",
+    "novelty": "We propose a model-agnostic meta-learning framework with a 3D residual U-Net backbone for K-shot segmentation of the left atrial wall.",
+    "conclusion": "We propose a model-agnostic meta-learning framework with a 3D residual U-Net backbone for K-shot segmentation of the left atrial wall.",
+    "research_gap": "A model-agnostic meta-learning framework with a 3D residual U-Net backbone for K-shot segmentation",
+    "key_insight": "A model-agnostic meta-learning framework with a 3D residual U-Net backbone for K-shot segmentation",
+    "contributions": "Meta-learning improves thin-wall delineation in low-shot adaptation",
+    "key_findings": "We propose a model-agnostic meta-learning framework with a 3D residual U-Net backbone for K-shot segmentation of the left atrial wall."
+  }
+}

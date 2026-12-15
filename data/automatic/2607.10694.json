@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2607.10694",
+  "doi": null,
+  "title": "Learning to Fine-tune Foundation Models under Resource Limitations",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "24e561d4b8955457d62d61bb",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2607.10694v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.10694v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.10694",
+  "source_sha256": "570755dc9e2742c554a8db35a5fdc65c9b488e0870ff05ef4dd60ddfe058e5a4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A constrained Markov Decision Process",
+    "contributions": "A reinforcement learning-based method for continuous fine-tuning for a pre-trained Foundation Model"
+  }
+}

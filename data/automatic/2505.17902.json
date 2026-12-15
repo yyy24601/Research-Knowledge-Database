@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2505.17902",
+  "doi": null,
+  "title": "Evolving Machine Learning in Non-Stationary Environments: A Unified Survey of Drift, Forgetting, and Adaptation",
+  "year": 2026,
+  "venue": "Applied Artificial Intelligence",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "meta-learning",
+    "survey"
+  ],
+  "paper_id": "22c468595b047c621ab7a320",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2505.17902v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.17902v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.17902",
+  "source_sha256": "51e1fab6777bc197c2735804cc0ab47a3b131224c39994b0a9403aca937c4e66",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A comprehensive overview of Evolving Machine Learning",
+    "motivation": "to provide a comprehensive overview of EML",
+    "novelty": "A comprehensive overview of EML",
+    "conclusion": "A comprehensive overview of EML",
+    "research_gap": "A comprehensive overview of EML",
+    "contributions": "A comprehensive overview of Evolving Machine Learning",
+    "methodology": "A comprehensive overview of EML",
+    "key_findings": "A comprehensive overview of EML"
+  }
+}

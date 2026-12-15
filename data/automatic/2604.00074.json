@@ -1,0 +1,41 @@
+{
+  "arxiv_id": "2604.00074",
+  "doi": null,
+  "title": "PASM: Population Adaptive Symbolic Mixture-of-Experts Model for Cross-location Hurricane Evacuation Decision Prediction",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "expert-routing",
+    "meta-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "2508363f0f76514b3b080377",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2604.00074v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.00074v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.00074",
+  "source_sha256": "8e4dd3b9894c2c2ad61d22fcf870f5665efddd042c2b2712980b17c0f262d690",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Population-Adaptive Symbolic Mixture-of-Experts",
+    "research_question": "Population-Adaptive Symbolic Mixture-of-Experts",
+    "motivation": "A combination of large language model guided symbolic regression and a mixture-of-experts architecture",
+    "novelty": "Population-Adaptive Symbolic Mixture-of-Experts",
+    "conclusion": "Population-Adaptive Symbolic Mixture-of-Experts",
+    "research_gap": "Population-Adaptive Symbolic Mixture-of-Experts",
+    "key_insight": "Population-Adaptive Symbolic Mixture-of-Experts",
+    "contributions": "Population-Adaptive Symbolic Mixture-of-Experts",
+    "methodology": "Population-Adaptive Symbolic Mixture-of-Experts",
+    "key_findings": "Population-Adaptive Symbolic Mixture-of-Experts"
+  }
+}

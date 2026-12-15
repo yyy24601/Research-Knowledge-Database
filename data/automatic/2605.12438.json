@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2605.12438",
+  "doi": null,
+  "title": "A Causal Language Modeling Detour Improves Encoder Continued Pretraining",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "259aef2d1b0bcaea0d3fface",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2605.12438v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.12438v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.12438",
+  "source_sha256": "826a66b7d9534c00f552a2cf49c216473677f17e9dbb557f2b9b1b3fdf8dfe02",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We show that a short MLM decay improves downstream performance on biomedical tasks with ModernBERT.",
+    "research_problem": "We show that temporarily switching to Causal Language Modeling followed by a short MLM decay improves downstream performance",
+    "motivation": "to improve downstream performance",
+    "novelty": "We show that temporarily switching to Causal Language Modeling followed by a short MLM decay improves downstream performance",
+    "conclusion": "We show that switching to Causal Language Modeling followed by a short MLM decay improves downstream performance",
+    "key_insight": "A short MLM decay improves downstream performance",
+    "contributions": "We show that temporarily switching to Causal Language Modeling followed by a short MLM decay improves downstream performance",
+    "methodology": "A short MLM decay improves downstream performance",
+    "key_findings": "We show that temporarily switching to Causal Language Modeling followed by a short MLM decay improves downstream performance"
+  }
+}

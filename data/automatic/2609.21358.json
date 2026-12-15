@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2609.21358",
+  "doi": null,
+  "title": "FAN: Foresight Action Normalization for Continual Adaptation of Vision-Language-Action Models",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "22b882e586e8fd927bb9c608",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2609.21358v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.21358v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.21358",
+  "source_sha256": "ebafbfbbe0c7efb6ba0a337280d6f0ccad80ecb1c12dd39832dbc680e88ffc66",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We evaluate five foresight action normalization strategies across four real-world tasks covering single-arm and bimanual manipulation.",
+    "motivation": "to bridge the gap between continuous learning and continuous adaptation",
+    "novelty": "Foresight action normalization achieves the highest performance and demonstrates consistent robustness",
+    "conclusion": "We propose foresight action normalization (FAN) as a baseline for continuous VLA adaptation."
+  }
+}

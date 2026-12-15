@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2608.19914",
+  "doi": null,
+  "title": "Few-Shot Graph Topology Inference for IoT Deployments via Wasserstein Barycentric Robust Learning",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "graph-learning"
+  ],
+  "paper_id": "20533edbccfa029a07e1c954",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2608.19914v5",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.19914v5",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.19914",
+  "source_sha256": "5653ed9f75b7626197b739d60a2974daba3d17c37067bb2b503af6beb4e076d8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A multi-source distributionally robust graph learning framework",
+    "novelty": "MS-WDRO improves graph recovery",
+    "contributions": "MS-WDRO improves graph recovery",
+    "key_findings": "MS-WDRO improves graph recovery"
+  }
+}

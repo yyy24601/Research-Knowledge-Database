@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2605.31108",
+  "doi": null,
+  "title": "Remembering by Reconstructing: Domain Incremental Learning With Test-Time Training on Video Streams",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "domain-il"
+  ],
+  "paper_id": "2145f883bd1998894e7fde9d",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2605.31108v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.31108v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.31108",
+  "source_sha256": "844b2831261891ca7a316218c4c3f4cf4e3b7da5699db559eef46122eabcf00f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to learn domain-specific LoRA adapters",
+    "key_insight": "A novel approach to domain incremental learning",
+    "contributions": "A novel approach to domain incremental learning",
+    "methodology": "A novel approach to domain incremental learning"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1371/journal.pone.0349753",
+  "title": "A black-winged kite improved fuzzy clustering handling imbalanced uncertain data",
+  "year": 2026,
+  "venue": "PLoS ONE",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "252486b34aa4c15c98588168",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://doi.org/10.1371/journal.pone.0349753",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1371/journal.pone.0349753",
+  "source_provider": "crossref",
+  "source_identifier": "10.1371/journal.pone.0349753",
+  "source_sha256": "d3666eefe8db4da44a59f47056ceac4778b913999fc55513b88dda4f6393883c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel algorithm for clustering uncertain data",
+    "research_problem": "A novel algorithm for clustering uncertain data",
+    "motivation": "A novel algorithm for clustering uncertain data",
+    "novelty": "BKIFF consistently outperforms baseline methods",
+    "key_findings": "A novel algorithm for clustering uncertain data"
+  }
+}

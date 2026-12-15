@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2610.25810",
+  "doi": null,
+  "title": "Communication-Efficient Federated Domain Generalization in Edge Networks via Dynamic Prototype Regulation",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "distribution-alignment",
+    "domain-generalization",
+    "federated-learning",
+    "gradient-conflict",
+    "parameter-efficient-adaptation",
+    "prototype-learning"
+  ],
+  "paper_id": "2482b1f5b0ab0461cfdd0ad2",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2610.25810v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.25810v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.25810",
+  "source_sha256": "d765333bc9b1954b8246b2132de5aeb6458f1ebffc89473c0101d09d1b2239b8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose DPGR-GCAM, a communication-efficient federated domain generalization framework.",
+    "conclusion": "We propose DPGR-GCAM, a communication-efficient federated domain generalization framework."
+  }
+}
