@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2608.16409",
+  "doi": null,
+  "title": "SoftModel: A Neural Model That Grows Its Own Topology -- Governed Structural Growth for Continual In-Service Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "06e8aa069f5e2ed883779d51",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2608.16409v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.16409v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.16409",
+  "source_sha256": "71949dabda8bc98e87e35a3b0f6a0a9a15701b34aa0775fe4d6c1517d9207e83",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A neural architecture that is governed growth",
+    "motivation": "to derive the governance a lifelong learner then requires",
+    "novelty": "stability under lifelong change becomes an audit property of the lifecycle",
+    "conclusion": "stability under lifelong change becomes an audit property of the lifecycle",
+    "research_gap": "stability under lifelong change becomes an audit property of the lifecycle",
+    "key_findings": "stability under lifelong change becomes an audit property of the lifecycle"
+  }
+}

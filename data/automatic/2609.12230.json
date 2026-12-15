@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2609.12230",
+  "doi": null,
+  "title": "Repair Before Reinforce: Context-Augmented Knowledge Graph Reasoning for Multi-Hop Question Answering",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "02d45dfdc0b17c8b362497f5",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2609.12230v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.12230v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.12230",
+  "source_sha256": "1f80fb8da282081dfc4418dd482d762112c4b00e65a1964812364c6e6d72c57b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A context-augmented training framework for multi-hop question-answering",
+    "motivation": "A context-augmented training framework for multi-hop question-answering.",
+    "key_insight": "A context-augmented training framework for multi-hop question-answering.",
+    "contributions": "Context-augmented training for multi-hop question-answering",
+    "methodology": "A context-augmented training framework for multi-hop question-answering"
+  }
+}

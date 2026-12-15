@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2603.19275",
+  "doi": null,
+  "title": "Improving Automatic Summarization of Radiology Reports through Mid-Training of Large Language Models",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "044d6a0326e0853580bcf15b",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2603.19275v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.19275v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.19275",
+  "source_sha256": "e2a63ed3d97b91ebca7e11d9f52761d2a500ffb5327cfef6c1fe0b5a01775fa0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A mid-training method to improve summarization of radiology reports.",
+    "research_problem": "A subdomain adaptation through a mid-training method to improve summarization of radiology reports",
+    "research_question": "A subdomain adaptation through a mid-training method to improve summarization",
+    "conclusion": "We propose a subdomain adaptation through a mid-training method to improve summarization.",
+    "research_gap": "A mid-training method to improve summarization of radiology reports",
+    "key_insight": "A subdomain adaptation through a mid-training method to improve summarization",
+    "contributions": "A mid-training method to improve summarization of radiology reports",
+    "methodology": "A mid-training method to improve summarization of radiology reports"
+  }
+}

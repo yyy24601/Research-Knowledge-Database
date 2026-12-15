@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2604.19808",
+  "doi": "10.1109/tnse.2026.3750303",
+  "title": "Anchor-Aided Multi-User Semantic Communication with Adaptive Decoders",
+  "year": 2027,
+  "venue": "IEEE Transactions on Network Science and Engineering",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "5ea9505b157e3c710a8a7ad1",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2604.19808v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.19808v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.19808",
+  "source_sha256": "8289985d5ce377fc3abd40f2aa61c34edb84ade3dbcdfa73b899416e90a50acd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A multi-user semantic communication system with a symmetric encoder architecture.",
+    "research_problem": "A multi-user semantic communication system",
+    "research_question": "A multi-user semantic communication system",
+    "motivation": "A multi-user semantic communication system",
+    "research_gap": "A multi-user semantic communication system",
+    "key_insight": "A multi-user semantic communication system",
+    "contributions": "A multi-user semantic communication system",
+    "methodology": "A multi-user semantic communication system",
+    "key_findings": "A multi-user semantic communication system"
+  }
+}

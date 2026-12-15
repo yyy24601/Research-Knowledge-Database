@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "1806.02942",
+  "doi": null,
+  "title": "SupportNet: solving catastrophic forgetting in class incremental learning with support data",
+  "year": 2018,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "144ada645ef861acda943541",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/1806.02942v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1806.02942v3",
+  "source_provider": "arxiv",
+  "source_identifier": "1806.02942",
+  "source_sha256": "9cbbe30c738ea4cf66055216071b051a45e03a69c13df4e10b69eb3d053b827a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "SupportNet is a novel method for incremental learning that addresses the catastrophic forgetting problem in class incremental learning.",
+    "motivation": "to improve the performance of deep learning",
+    "novelty": "SupportNet dramatically outperforms the state-of-the-art incremental learning methods",
+    "conclusion": "SupportNet dramatically outperforms the state-of-the-art incremental learning methods",
+    "key_findings": "SupportNet dramatically outperforms the state-of-the-art incremental learning methods"
+  }
+}

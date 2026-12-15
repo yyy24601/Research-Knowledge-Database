@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2604.10586",
+  "doi": null,
+  "title": "Preventing Latent Rehearsal Decay in Online Continual SSL with SOLAR",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "replay",
+    "self-supervised-learning"
+  ],
+  "paper_id": "02a5890b603df2b46317cb78",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2604.10586v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.10586v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.10586",
+  "source_sha256": "e3b9ac702b17c6cfc8f5fdf9f054732df72fdd7df333e2e495c18de75dbd7e3d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose SOLAR, a new online proxy of Deviation, to guide buffer management and incorporate an explicit Overlap loss.",
+    "research_problem": "Online Continual Self-Supervised Learning",
+    "motivation": "A framework for adaptively managing plasticity",
+    "novelty": "Achieves state-of-the-art performance on OCSSL vision benchmarks",
+    "contributions": "A novel approach to adaptively manage plasticity"
+  }
+}

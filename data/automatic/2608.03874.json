@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2608.03874",
+  "doi": null,
+  "title": "ContinualSkillBench: Can LLM Agents Truly Evolve Their Capabilities?",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "04db429f6ec231c1bf470219",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2608.03874v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.03874v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.03874",
+  "source_sha256": "caff3dd7db8c9dc3c8ef335b09eaea9d914a8f5af5fd921b32d75c8fd2c78ced",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "ContinualSkillBench is a dynamic evaluation framework for in-context continual skill learning."
+  }
+}

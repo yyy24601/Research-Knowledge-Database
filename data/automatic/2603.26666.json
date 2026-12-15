@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2603.26666",
+  "doi": null,
+  "title": "VLA-OPD: Bridging Offline SFT and Online RL for Vision-Language-Action Models via On-Policy Distillation",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model",
+    "regularization"
+  ],
+  "paper_id": "06b1126b5360003b736cabbd",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2603.26666v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.26666v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.26666",
+  "source_sha256": "1df79f2c1808e7a26c41a20f83bb3fdd02c6810529b939af80b0b7727607a45c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose On-Policy VLA Distillation (VLA-OPD) to bridge the efficiency of SFT and the robustness of Reinforcement Learning.",
+    "research_problem": "On-Policy VLA Distillation",
+    "research_question": "We propose On-Policy VLA Distillation (VLA-OPD)",
+    "motivation": "To improve the effectiveness of vision-language-action models",
+    "novelty": "On-Policy VLA Distillation",
+    "conclusion": "We propose On-Policy VLA Distillation (VLA-OPD)",
+    "key_insight": "On-Policy VLA Distillation",
+    "contributions": "On-Policy VLA Distillation",
+    "methodology": "On-Policy VLA Distillation",
+    "key_findings": "On-Policy VLA Distillation"
+  }
+}

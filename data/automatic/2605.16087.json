@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2605.16087",
+  "doi": null,
+  "title": "Towards Trustworthy and Explainable AI for Perception Models: From Concept to Prototype Vehicle Deployment",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "070042f86e9d74f5a8920ab1",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2605.16087v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.16087v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.16087",
+  "source_sha256": "1fe7017f18226ddc0605d679b4b513bf90a24356ffdf77c31afe464cd5bf1f0f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Trustworthy AI perception module",
+    "motivation": "to improve the reliability of Trustworthy AI perception",
+    "novelty": "remarkably robust, integrates faithful explainability, and calibrated uncertainty estimates",
+    "key_insight": "Trustworthy AI perception module",
+    "contributions": "Trustworthy AI perception module"
+  }
+}

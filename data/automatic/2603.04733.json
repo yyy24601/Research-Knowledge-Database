@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2603.04733",
+  "doi": null,
+  "title": "FOZO: Forward-Only Zeroth-Order Prompt Optimization for Test-Time Adaptation",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "00f0390b3627141d095eea51",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2603.04733v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.04733v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.04733",
+  "source_sha256": "30b71d66282e5d114c4a3f4d3b59c2780eb5ddc83d802c52f049528be5ff5817",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Forward-Only Zeroth-Order Optimization",
+    "research_question": "Forward-Only Zeroth-Order Optimization",
+    "motivation": "A novel and practical backpropagation-free paradigm for TTA",
+    "novelty": "Forward-Only Zeroth-Order Optimization",
+    "conclusion": "Forward-Only Zeroth-Order Optimization",
+    "research_gap": "Forward-Only Zeroth-Order Optimization",
+    "key_insight": "Forward-Only Zeroth-Order Optimization",
+    "contributions": "Forward-Only Zeroth-Order Optimization",
+    "methodology": "Forward-Only Zeroth-Order Optimization",
+    "key_findings": "Forward-Only Zeroth-Order Optimization"
+  }
+}

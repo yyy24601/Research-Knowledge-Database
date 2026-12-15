@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2607.12112",
+  "doi": null,
+  "title": "Continual Learning with Elastic Regularization and Synthetic Replay for Federated MLLM Fine-Tuning",
+  "year": 2026,
+  "venue": "IEEE Journal of Selected Topics in Signal Processing",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "regularization",
+    "replay"
+  ],
+  "paper_id": "0567db5852ae2e61460f027c",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2607.12112v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.12112v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.12112",
+  "source_sha256": "bfaf02f4b18a674adc11a32dc335eecd2c07c219fe4146d33592786575e9a4dd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Federated Continual Multimodal Learning",
+    "research_question": "We propose Federated Continual Multimodal Learning (FedCMM)",
+    "conclusion": "We propose Federated Continual Multimodal Learning (FedCMM)",
+    "key_insight": "Federated Continual Multimodal Learning",
+    "contributions": "Federated Continual Multimodal Learning",
+    "methodology": "Federated Continual Multimodal Learning"
+  }
+}

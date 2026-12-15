@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2610.09043",
+  "doi": null,
+  "title": "Careful Judge: Safe and Efficient Human-AI Collaborative Decision Making",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "05502ba2293a9005a6a5d5bb",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2610.09043v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.09043v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.09043",
+  "source_sha256": "ede4e74cd7bfada7445d5c2884d3b2005afafbd83568b159f3dc929282d578aa",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve future AI decisions for greater automation",
+    "conclusion": "CARE achieves human-aligned decisions while reducing human queries"
+  }
+}

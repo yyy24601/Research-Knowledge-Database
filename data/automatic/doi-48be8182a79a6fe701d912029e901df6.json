@@ -1,0 +1,33 @@
+{
+  "arxiv_id": null,
+  "doi": "10.67014/jadeia.v1i1.0052",
+  "title": "Zero- and few-shot detection of medical waste items in X-ray images of sealed containers: A diagnostic evaluation of vision foundation models",
+  "year": 2026,
+  "venue": "Journal of AI-Driven Engineering Innovation and Applications",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "domain-adaptation",
+    "few-shot-learning"
+  ],
+  "paper_id": "025b8cfa8381c8dc51a9e550",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://doi.org/10.67014/jadeia.v1i1.0052",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.67014/jadeia.v1i1.0052",
+  "source_provider": "crossref",
+  "source_identifier": "10.67014/jadeia.v1i1.0052",
+  "source_sha256": "a7876f17cc3d8dca310577cdbca60e246d122d8bd21df5199449b5d2855516c8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "Aim to evaluate the performance of vision foundation models in X-ray imaging.",
+    "contributions": "A novel class-agnostic segmentation model for X-ray imaging",
+    "methodology": "A two-stage pipeline",
+    "key_findings": "uniform thresholds are not neutral across differently scaled scores"
+  }
+}

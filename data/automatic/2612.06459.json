@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2612.06459",
+  "doi": null,
+  "title": "Few-shot Task Learning via Compositional Concept Inference",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "0292ce3eaca3176af05d465c",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2612.06459v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.06459v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.06459",
+  "source_sha256": "52989d80389fcb07aa8dd656e702a152f12d58e6ac00f722e50a308ca6236c04",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "COIN is a novel approach to learning new tasks by inferring familiar concepts from context demonstrations and composing them.",
+    "motivation": "to address the challenge of imitating demonstrations",
+    "novelty": "COIN outperforms baselines by an increased margin",
+    "conclusion": "COIN outperforms baselines by an increased margin",
+    "key_findings": "COIN outperforms baselines by an increased margin"
+  }
+}

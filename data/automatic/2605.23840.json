@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2605.23840",
+  "doi": null,
+  "title": "MuellerPT: Decomposition Driven Pretraining for Dense Learning in Mueller Polarimetry",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "01378621d3b2dcf092ca4ed9",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2605.23840v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.23840v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.23840",
+  "source_sha256": "b7b3347e0b98af7397c53c89523405b7a0e2a9e3f5742f74ffbcad4928e4b299",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve biomedical inference",
+    "conclusion": "MuellerPT improves label efficiency and cross specimen transfer",
+    "contributions": "MuellerPT improves label efficiency and cross specimen transfer"
+  }
+}

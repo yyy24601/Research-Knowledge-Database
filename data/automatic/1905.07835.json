@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "1905.07835",
+  "doi": null,
+  "title": "Label Mapping Neural Networks with Response Consolidation for Class Incremental Learning",
+  "year": 2019,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "regularization"
+  ],
+  "paper_id": "9fabfe43683cebf9670980df",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/1905.07835v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1905.07835v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1905.07835",
+  "source_sha256": "46b05a4037113fab977cc6d589a618365e87486982c107fc8e4ab7b369e56d54",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new model called Label Mapping with Response Consolidation (LMRC), which can overcome the softmax suppression problem without accessing old classes.",
+    "research_question": "The softmax suppression problem",
+    "motivation": "to address softmax suppression problem",
+    "research_gap": "A new model named Label Mapping with Response Consolidation (LMRC)",
+    "key_insight": "A new model named Label Mapping with Response Consolidation (LMRC)",
+    "contributions": "A new model called Label Mapping with Response Consolidation (LMRC)",
+    "methodology": "A new model named Label Mapping with Response Consolidation (LMRC)"
+  }
+}

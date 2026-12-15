@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2611.11020",
+  "doi": null,
+  "title": "Unified Factored Representations Resist Catastrophic Forgetting",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "representation"
+  ],
+  "paper_id": "04833dbc0dc11e287168620f",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2611.11020v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.11020v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.11020",
+  "source_sha256": "254522033925237066015e72bb95d956bb3b46528fb27b925af59ce9ba8a7c27",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new approach to the problem of catastrophic forgetting.",
+    "research_problem": "A neural network's internal representation is underappreciated and vulnerable to catastrophic forgetting",
+    "research_question": "The quality of a neural network's internal representation and its vulnerability to catastrophic forgetting",
+    "motivation": "To explore the unexpected connection between the quality of a neural network's internal representation and its vulnerability to catastrophic forgetting.",
+    "contributions": "The representational forgetting hypothesis",
+    "key_findings": "The representational forgetting hypothesis"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2607.25568",
+  "doi": null,
+  "title": "Network Reciprocity Shapes Evolutionary Cybersecurity Dynamics",
+  "year": 2027,
+  "venue": "Applied Mathematics and Computation",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "3ec07b7f3521081ec09dcf41",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2607.25568v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.25568v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.25568",
+  "source_sha256": "1154d7555b26bdc6884be5e87b9ad9a399ebe8f81b1248eb793fa439b7027b4e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to understand how interaction structure shapes long-term strategic behaviour",
+    "methodology": "A mixed-role evolutionary game"
+  }
+}

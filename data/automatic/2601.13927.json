@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2601.13927",
+  "doi": null,
+  "title": "Towards Modality-Agnostic Continual Domain-Incremental Brain Lesion Segmentation",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "domain-il"
+  ],
+  "paper_id": "0517b1f4bbe15f6497f2cdcc",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2601.13927v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.13927v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.13927",
+  "source_sha256": "08f1b4ca3c5ec319345506f9b4f683b94569121173e0da404a37de3ea5be5e69",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve Dice score"
+  }
+}

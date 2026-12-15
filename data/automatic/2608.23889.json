@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2608.23889",
+  "doi": null,
+  "title": "Dimensionless Controls of Plasticity Under Alternating Tasks: From Evolutionary Biology to Continual Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "01e45e20d230f6d4f3a6d0c2",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2608.23889v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.23889v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.23889",
+  "source_sha256": "e74e0710e3eb0fc6b6114b0cd53c5b5804835b68de743ef22a2af30c549835a3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A minimal deep-learning analogue",
+    "research_question": "A minimal deep-learning analogue",
+    "motivation": "Motivated by recent work on genotype--phenotype maps",
+    "novelty": "The optimal reach itself follows an approximate inverse power law",
+    "key_insight": "plasticity under changing environments",
+    "contributions": "A minimal deep-learning analogue",
+    "methodology": "A minimal deep-learning analogue",
+    "key_findings": "The optimal reach is a heuristic that sets the optimal reach $T*$ from the task disagreement alone"
+  }
+}

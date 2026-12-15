@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2604.00829",
+  "doi": null,
+  "title": "LinguDistill: Recovering Linguistic Ability in Vision-Language Models via Selective Cross-Modal Distillation",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "foundation-model",
+    "model-compression",
+    "regularization"
+  ],
+  "paper_id": "03251db06fec0a65a461d940",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2604.00829v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.00829v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.00829",
+  "source_sha256": "d1a486417528f2f8003280dc8e6c08df4117b5620462f1f5e1db81d97e066922",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To improve the language ability of a model",
+    "novelty": "LinguDistill uses the original frozen language model as the teacher during multimodal fine-tuning",
+    "conclusion": "LinguDistill is an adapter-free knowledge distillation method that uses the original frozen language model as the teacher during multimodal fine-tuning.",
+    "key_findings": "LinguDistill is a practical teacher for undoing forgetting"
+  }
+}

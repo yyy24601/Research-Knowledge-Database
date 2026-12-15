@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2605.21906",
+  "doi": null,
+  "title": "Universal CT Representations from Anatomy to Disease Phenotype through Agglomerative Pretraining",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "representation",
+    "representation-learning"
+  ],
+  "paper_id": "066b3480742383cf5389d525",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2605.21906v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.21906v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.21906",
+  "source_sha256": "72960cdea28d4542dba17af7dcf8f84b0ce6e1ac84cf23281d6b95a316032673",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to train CT foundation models"
+  }
+}

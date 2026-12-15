@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2609.11275",
+  "doi": null,
+  "title": "Few-Shot Learning for Network Intrusion Detection: Methods, Datasets, and Performance",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "meta-learning"
+  ],
+  "paper_id": "05b1a25e922c5cd643b028b8",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2609.11275v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.11275v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.11275",
+  "source_sha256": "e3f07ebc7834aed9266450a24493451518b51fdd032d6afb2a4f2f767fed9ef6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A systematic review of FSL approaches for NIDS published from 2022 to 2026.",
+    "motivation": "to review FSL approaches for NIDS",
+    "novelty": "A systematic literature review",
+    "key_findings": "A systematic literature review"
+  }
+}

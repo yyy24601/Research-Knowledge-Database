@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2601.20870",
+  "doi": null,
+  "title": "STAER: Temporal Aligned Rehearsal for Continual Spiking Neural Network",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "replay",
+    "representation-learning"
+  ],
+  "paper_id": "067b39970646456a212db290",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2601.20870v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.20870v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.20870",
+  "source_sha256": "fca74bf79f7d390093a093d579a9393ace377b3741be84c4e59e729a74889ab9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Spiking Temporal Alignment with Experience Replay",
+    "research_question": "Spiking Temporal Alignment with Experience Replay",
+    "motivation": "to bridge the performance gap between SNNs and ANNs",
+    "novelty": "Spiking Temporal Alignment with Experience Replay",
+    "conclusion": "Spiking Temporal Alignment with Experience Replay",
+    "research_gap": "Spiking Temporal Alignment with Experience Replay",
+    "key_insight": "Spiking Temporal Alignment with Experience Replay",
+    "contributions": "Spiking Temporal Alignment with Experience Replay",
+    "methodology": "Spiking Temporal Alignment with Experience Replay",
+    "key_findings": "Spiking Temporal Alignment with Experience Replay"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2610.33066",
+  "doi": null,
+  "title": "OvisOCR3 Technical Report",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "06c615adfa26ee9e4a56745f",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2610.33066v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.33066v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.33066",
+  "source_sha256": "5e94e239bbc6fe2f72fd4a8546ab42e4acd88e2d0d5612e95cd48eafd2b76565",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A 0.8B model for document parsing, general OCR, key information extraction, document figure captioning, and cross-page table reconstruction.",
+    "motivation": "to improve OCR-related tasks",
+    "conclusion": "OvisOCR3 achieves strong performance across diverse OCR-related tasks"
+  }
+}

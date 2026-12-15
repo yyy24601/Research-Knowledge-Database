@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2603.02926",
+  "doi": null,
+  "title": "GloPath: An Entity-Centric Foundation Model for Glomerular Lesion Assessment and Clinicopathological Insights",
+  "year": 2026,
+  "venue": "Advanced Science",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "self-supervised-learning"
+  ],
+  "paper_id": "0616f1c5eec57a41e2a736bc",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2603.02926v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.02926v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.02926",
+  "source_sha256": "cc91d531e9c47a77170e6c7eb46f80462e38b617eed89280eecdd62e4d3cbfe4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "GloPath is a multi-view self-supervised learning platform for glomerular lesion assessment and clinical insights discovery.",
+    "motivation": "to improve the accuracy and accuracy of glomerular pathology",
+    "novelty": "GloPath is a scalable and interpretable platform for glomerular lesion assessment and clinical insights discovery.",
+    "conclusion": "GloPath is a scalable and interpretable platform for glomerular lesion assessment and clinical insights discovery.",
+    "research_gap": "A foundation model for glomerular pathology",
+    "contributions": "GloPath is a scalable and interpretable platform for glomerular lesion assessment and clinical insights discovery",
+    "key_findings": "GloPath is a scalable and interpretable platform for glomerular lesion assessment and clinical insights discovery."
+  }
+}

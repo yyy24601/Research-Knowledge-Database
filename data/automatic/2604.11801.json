@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2604.11801",
+  "doi": null,
+  "title": "CLSGen: A Dual-Head Fine-Tuning Framework for Joint Probabilistic Classification and Verbalized Explanation",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "05e2b5bb6fdcaa6abbf7a61a",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2604.11801v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.11801v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.11801",
+  "source_sha256": "19f27145018617f590afa7939ce428ed85244e355a4c77c177c2339d8771f87f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to address the challenge of deploying large language models for practical decision-making",
+    "conclusion": "CLSGen is a novel LLM fine-tuning framework designed for binary classification tasks."
+  }
+}

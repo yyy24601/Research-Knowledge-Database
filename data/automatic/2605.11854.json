@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2605.11854",
+  "doi": null,
+  "title": "Self-Distilled Trajectory-Aware Boltzmann Modeling: Bridging the Training-Inference Discrepancy in Diffusion Language Models",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "regularization"
+  ],
+  "paper_id": "0556d341f2b7b40826925e49",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2605.11854v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.11854v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.11854",
+  "source_sha256": "f0deab469671190b25c0aeba9544c7ba782b6144de89491e0f3508e29b6b9067",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Self-distilled trajectory-based self-distillation",
+    "motivation": "To address the inefficiency of NELBO-based supervised fine-tuning",
+    "key_insight": "Self-distilled trajectory-based self-distillation",
+    "contributions": "Self-distilled trajectory-based self-distillation",
+    "methodology": "Self-distilled trajectory-based self-distillation",
+    "key_findings": "Self-distilled trajectory-based self-distillation"
+  }
+}

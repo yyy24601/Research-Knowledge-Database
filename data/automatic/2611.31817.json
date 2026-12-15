@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2611.31817",
+  "doi": null,
+  "title": "Compressible Representations: Functional Spines in Deep Neural Networks",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "compression",
+    "representation"
+  ],
+  "paper_id": "03da428981ae0b07bc40bb44",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2611.31817v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.31817v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.31817",
+  "source_sha256": "41c83d9c92ad5ed635eef7a2b74d93af194ebe0452142c6eb12dc0ae9bba56eb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "contributions": "A framework for identifying subspaces of the representation that are functionally sensitive to the task"
+  }
+}

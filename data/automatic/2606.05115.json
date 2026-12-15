@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2606.05115",
+  "doi": null,
+  "title": "Continual Visual and Verbal Learning Through a Child's Egocentric Input",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "representation-learning"
+  ],
+  "paper_id": "062f5b9c4933a82045883adc",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2606.05115v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.05115v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.05115",
+  "source_sha256": "29179dfb56955e196bcd4ae935cf797cd1ad9d40a4946d5bd4ba0f430a2ef607",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to learn word-referent mappings"
+  }
+}

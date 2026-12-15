@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2611.22070",
+  "doi": null,
+  "title": "Why do continual physical learners need sleep?",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "0669768869db5bc3f2ead55d",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2611.22070v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.22070v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.22070",
+  "source_sha256": "95d68e992a3a15c6f9d7219e4ffdfdb59f2a3c8daf60841608de23319e60ffd3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A disordered spring network trained to perform mechanical allosteric tasks through local changes in bond stiffness.",
+    "research_question": "Does learning create a need for sleep, even in systems without biological components?",
+    "motivation": "to explore the need for offline restorative phases",
+    "key_insight": "Learning creates a need for sleep, even in systems without biological components",
+    "contributions": "Learning causes a loss of adaptability",
+    "key_findings": "Learning causes a loss of adaptability"
+  }
+}

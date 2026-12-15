@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2602.17174",
+  "doi": null,
+  "title": "Continual Uncertainty Learning for Robust Control of Nonlinear Systems with Multiple Heterogeneous Uncertainties",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "reinforcement-learning",
+    "uncertainty"
+  ],
+  "paper_id": "017ca1f3a6eb1b22baf6f5d1",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2602.17174v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.17174v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.17174",
+  "source_sha256": "788fc9d40783ceb91a21e9b67a8aef97b40a5ad9137e6c551ba74905fb8e0325",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Robust control of nonlinear systems with multiple uncertainties",
+    "key_findings": "Continuous uncertainty learning (CUL)"
+  }
+}

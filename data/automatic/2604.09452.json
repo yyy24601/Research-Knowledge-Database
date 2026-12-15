@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2604.09452",
+  "doi": null,
+  "title": "SafeAdapt: Provably Safe Policy Updates in Deep Reinforcement Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "062b060947dd1efd5d98aada",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2604.09452v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.09452v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.09452",
+  "source_sha256": "2ca466c69b50412fdc71d20245349149bfb01de1bd7c93ff5b7157aaf5793cda",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to provide formal, provable guarantees for RL algorithms used to update a policy",
+    "key_insight": "A priori approach to safe policy updates in continual RL"
+  }
+}

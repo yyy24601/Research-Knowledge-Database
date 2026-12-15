@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2602.21992",
+  "doi": null,
+  "title": "PanoEnv: Exploring 3D Spatial Intelligence in Panoramic Environments with Reinforcement Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "036d521914cec9879fce5b25",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2602.21992v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.21992v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.21992",
+  "source_sha256": "ab04d5c36dceae38f56de4723af0974ec983634c30b4903fe1a470542544c9e2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A reinforcement learning framework based on ground truth-guided reward",
+    "research_gap": "A reinforcement learning framework based on Group Relative Policy Optimization",
+    "key_insight": "A reinforcement learning framework based on Group Relative Policy Optimization",
+    "contributions": "A reinforcement learning framework based on Group Relative Policy Optimization"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2601.02454",
+  "doi": null,
+  "title": "The Rise of Agentic Testing: Multi-Agent Systems for Robust Software Quality Assurance",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "07a8a8b9345ea2aab42cc08f",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2601.02454v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.02454v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.02454",
+  "source_sha256": "38c501e7383399b0270897fe71ea2ab3c0ad36223613ac7a2bc737cbc4b3373d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A self-correcting, self-learning, self-correcting, self-correcting, self-correcting, self-correcting, self-correcting, self-correcting, self-correcting, self-correct",
+    "motivation": "A self-correcting, self-correcting, self-learning, self-correcting, self-correcting, self-correcting, self-correcting, self-correcting, self-correcting, self-correct",
+    "contributions": "A self-correcting, self-correcting, self-correcting, self-correcting, self-correcting, self-correcting, self-correcting, self-correcting, self-correcting, self-"
+  }
+}

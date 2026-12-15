@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2610.09907",
+  "doi": null,
+  "title": "FedSSMCoOp: SSM Encoders for light-weight Federated Prompt Learning for Few-shot Classification",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "distribution-alignment",
+    "few-shot-learning"
+  ],
+  "paper_id": "027d82995715bec4661baa32",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2610.09907v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.09907v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.09907",
+  "source_sha256": "74b8fdf583bc936e51fc4423406aa2b1b1a5a894fc2f760fef51a8e024aaf36a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "federated few-shot image classification framework",
+    "motivation": "to overcome this problem",
+    "research_gap": "federated few-shot image classification framework",
+    "key_findings": "federated few-shot image classification framework"
+  }
+}
