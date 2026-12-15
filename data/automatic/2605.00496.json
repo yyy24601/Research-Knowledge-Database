@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2605.00496",
+  "doi": null,
+  "title": "Effect of Temporal Resolution on Zero-Shot Semantic Understanding of Rapid Human Actions",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "37ae754a81482eaa8b253fac",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2605.00496v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.00496v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.00496",
+  "source_sha256": "3f8a1854cb9453968c68b5b59e6f2d53461b4f72dbe463fd586c6c46135ab17f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A training-free pipeline for zero-shot semantic understanding of high-speed human actions",
+    "motivation": "To train a training-free pipeline for semantic understanding of high-speed human actions."
+  }
+}

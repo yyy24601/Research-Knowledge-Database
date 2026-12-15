@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2605.12286",
+  "doi": null,
+  "title": "Set-Aggregated Genome Embeddings for Microbiome Abundance Prediction",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "3baf84d1cdb7ce83ca19aebd",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2605.12286v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.12286v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.12286",
+  "source_sha256": "d919065e6e326a1e58d890c9c09d8a37f001a5f273ccb612cb79ca8d8bece7dd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We use genomic language models to predict community-level abundance profiles.",
+    "motivation": "to improve community-level abundance profiles",
+    "novelty": "A set-aggregated genome embedding",
+    "conclusion": "We demonstrate improved generalization on novel genomes compared to classical bioinformatics approaches",
+    "key_insight": "A set-aggregated genome embedding",
+    "contributions": "Improved generalization on novel genomes",
+    "methodology": "set-aggregated genome embeddings",
+    "key_findings": "Improved generalization on novel genomes"
+  }
+}

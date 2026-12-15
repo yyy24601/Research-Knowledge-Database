@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2602.17168",
+  "doi": null,
+  "title": "BadCLIP++: Stealthy and Persistent Backdoors in Multimodal Contrastive Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "foundation-model",
+    "self-supervised-learning"
+  ],
+  "paper_id": "3825ddd5ef5bdc2428b72b3d",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2602.17168v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.17168v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.17168",
+  "source_sha256": "2d9712c8bf8d530b6a69806acebec708bde5ced9b25a0c6094904ee84d4b889d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose BadCLIP++, a unified framework that addresses two key challenges: stealthiness and persistence.",
+    "research_question": "We propose BadCLIP++, a unified framework that tackles two key challenges: stealthiness and persistence",
+    "motivation": "A unified framework for backdoor attacks against multimodal contrastive learning models",
+    "novelty": "BadCLIP++ achieves 99.99% attack success rate",
+    "conclusion": "We propose BadCLIP++, a unified framework that tackles both challenges.",
+    "research_gap": "We propose BadCLIP++, a unified framework that tackles both challenges.",
+    "key_findings": "We propose BadCLIP++, a unified framework that tackles two key challenges: stealthiness and persistence"
+  }
+}

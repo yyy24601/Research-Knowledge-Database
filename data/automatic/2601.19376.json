@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2601.19376",
+  "doi": null,
+  "title": "Teaching Machine Learning Fundamentals with LEGO Robotics",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "359a145f0f51c15e1d39c934",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2601.19376v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.19376v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.19376",
+  "source_sha256": "d8bc159ea3a440924d8a4c97616fc435f58a53a935e49423482947cf66b7335f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A web-based platform for teaching machine learning concepts to young learners.",
+    "research_problem": "Machine Learning with Bricks",
+    "motivation": "Increasing motivation for continued learning",
+    "methodology": "Machine Learning with Bricks"
+  }
+}

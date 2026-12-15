@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2603.00136",
+  "doi": null,
+  "title": "TinyVLM: Zero-Shot Object Detection on Microcontrollers via Vision-Language Distillation with Matryoshka Embeddings",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "3a439ea2192542d9257e0ec7",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2603.00136v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.00136v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.00136",
+  "source_sha256": "da39bafda8475327d4766e3979fe499395c0784e11a0f358bd921c1b6441bb9e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Zero-shot object detection",
+    "motivation": "Zero-shot object detection"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2608.19013",
+  "doi": null,
+  "title": "Harness Continual Learning: Continual Adaptation Beyond Model Parameters",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "3d654d69df01d6dca2cc3356",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2608.19013v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.19013v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.19013",
+  "source_sha256": "773acc2a191514ba18612f6fbde67fe3768328fca6f07c760b78f30149f75968",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A continuous learning paradigm",
+    "conclusion": "Harness Continual Learning (HCL)",
+    "key_findings": "Harness Continual Learning (HCL)"
+  }
+}

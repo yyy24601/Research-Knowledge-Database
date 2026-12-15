@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2609.29711",
+  "doi": null,
+  "title": "Decoupling Knowledge and Privacy: Post-Task Self-Distillation Replay for LLM Continual Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "regularization",
+    "replay"
+  ],
+  "paper_id": "38c91a7a81de65179ab615b1",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2609.29711v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.29711v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.29711",
+  "source_sha256": "fe71065be491b59ddc2bceccd076ea691bdf007a7d2eb4c524a1255f5402a55b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve continuous learning utility"
+  }
+}

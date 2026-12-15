@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2610.00431",
+  "doi": null,
+  "title": "ChainLoRA: Geometry-Preserving Task Vector Merging for Continual Learning in LLMs",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "continual-learning",
+    "parameter-efficient",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "3c9abf348f0c7ecec4a13baa",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2610.00431v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.00431v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.00431",
+  "source_sha256": "3aa0800a09752b66a79dd72628e7e568d6c6a9ed9167bf493be0e2fa387c51d0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Continual parameter-efficient fine-tuning for large language models",
+    "research_question": "Abstract: Continual parameter-efficient fine-tuning for large language models",
+    "motivation": "A continuous parameter-efficient fine-tuning framework",
+    "contributions": "Continual parameter-efficient fine-tuning for large language models"
+  }
+}

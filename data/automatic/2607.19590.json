@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2607.19590",
+  "doi": null,
+  "title": "Learning to Transmit: Volatility-Aware Predictive Communication for Energy-Efficient IoT Networks",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "37197df10ce7ccda713a6175",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2607.19590v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.19590v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.19590",
+  "source_sha256": "a49e19c5e4c5e0db52869149d272254fd0bdb59ed8c99a098cf7640c8adf601a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "textscADAPTIVEML, a volatility-aware predictive communication framework, enables IoT devices to intelligently decide when communication is necessary."
+  }
+}

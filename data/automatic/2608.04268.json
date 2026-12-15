@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2608.04268",
+  "doi": null,
+  "title": "The Fairness Collapse Phenomenon: Bias Amplification in Language Models Trained on Synthetic Data",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "3b1d36c4f1e3d9ea1675b3a2",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2608.04268v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.04268v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.04268",
+  "source_sha256": "effd0df5b958fb3fb13a45c77413b4b161a381e32b5d8cd1b4987d9b872c07fb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To investigate the effects of synthetic data on language model training.",
+    "conclusion": "The hypothesized phenomenon fairness collapse emerges before substantial degradation is reflected by standard language-modeling metrics",
+    "methodology": "recursive training on self-generated data",
+    "key_findings": "Fairness collapse emerges before substantial degradation is reflected by standard language-modeling metrics"
+  }
+}

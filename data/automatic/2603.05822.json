@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2603.05822",
+  "doi": null,
+  "title": "Self-Auditing Parameter-Efficient Fine-Tuning for Few-Shot 3D Medical Image Segmentation",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "364151e72ca85fba00717bd1",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2603.05822v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.05822v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.05822",
+  "source_sha256": "795c6d105066e54b774e6324dc3033e71cf23fd0bab81d68670a08d78d81d621",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "SEA-PEFT automates adapter configuration and training in few-shot settings.",
+    "research_problem": "Adapting foundation models to new clinical sites",
+    "motivation": "SEA-PEFT to automate adapter configuration"
+  }
+}

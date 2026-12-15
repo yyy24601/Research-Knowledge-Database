@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2605.17743",
+  "doi": null,
+  "title": "MoASE++: Mixture of Activation Sparsity Experts with Domain-Adaptive On-policy Distillation for Continual Test Time Adaptation",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "RRL",
+    "compression",
+    "domain-adaptation",
+    "expert-routing",
+    "modular",
+    "regularization"
+  ],
+  "paper_id": "3e74a7bc6f533e0e2a17a9d7",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2605.17743v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.17743v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.17743",
+  "source_sha256": "989f259a65a12966c25f05b291aa3687732f71e73142a57ea1ffdedb7a2b11af",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Continual test-time adaptation",
+    "research_question": "Continual test-time adaptation",
+    "motivation": "Continual test-time adaptation"
+  }
+}

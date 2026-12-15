@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2602.13062",
+  "doi": null,
+  "title": "Backdoor Attacks on Contrastive Continual Learning for IoT Systems",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "continual-learning",
+    "representation-learning"
+  ],
+  "paper_id": "35cffd07924b2e387441cba9",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2602.13062v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.13062v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.13062",
+  "source_sha256": "429416e91b7705cf38856c49e852eaa6311b00d1f47b0ace45f1cd946d796985",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A comprehensive analysis of backdoor attacks on CCL in IoT systems.",
+    "research_question": "A comprehensive analysis of backdoor attacks on Contrastive continual learning within IoT systems",
+    "motivation": "A comprehensive analysis of backdoor attacks on Contrastive continual learning within IoT systems",
+    "novelty": "A comprehensive analysis of backdoor attacks on CCL within IoT systems",
+    "conclusion": "A comprehensive analysis of backdoor attacks on Contrastive continual learning within IoT systems.",
+    "contributions": "A comprehensive analysis of backdoor attacks on CCL within IoT systems",
+    "key_findings": "A comprehensive analysis of backdoor attacks on CCL within IoT systems"
+  }
+}

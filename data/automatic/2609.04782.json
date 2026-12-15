@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2609.04782",
+  "doi": null,
+  "title": "DODR: Deterministic Operator-Driven Reasoning in Latent Space",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "362d5462b57f68a3fea47c61",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2609.04782v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.04782v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.04782",
+  "source_sha256": "3a3c55df0579f4a72c3015c7a742e5ee846ed0b1c0bae485ed7bc545aebe7ff9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A Deterministic Operator-Driven Reasoning in Latent Space architecture.",
+    "research_problem": "DETENIMICAL OPERATING SYSTEM IN LATEST SEASON",
+    "motivation": "A architecture for reasoning in a high-dimensional linear-algebraic space",
+    "key_insight": "DETENSISTED OPERATOR-DRIVING REASONING IN LATEST SEASON",
+    "contributions": "Deterministic Operator-Driven Reasoning in Latent Space architecture",
+    "key_findings": "DEFINITISMODER-DRIVERING IN LATEST SEASON"
+  }
+}

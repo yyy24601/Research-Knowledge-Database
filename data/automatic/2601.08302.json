@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2601.08302",
+  "doi": null,
+  "title": "Enhancing Sentiment Classification and Irony Detection in Large Language Models through Advanced Prompt Engineering Techniques",
+  "year": 2026,
+  "venue": "Proceedings of the  12th International Conference on Computing and Artificial Intelligence",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "3a54471e491eddc6c115dac0",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2601.08302v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.08302v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.08302",
+  "source_sha256": "f337b148ed4d0d0d3ee7ef102d1297440c3e8c3f221292b907bceedabf76fec1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A study on the use of prompt engineering to enhance large language models.",
+    "research_problem": "A study on the use of prompt engineering to enhance large language models",
+    "research_question": "A study on the use of prompt engineering to enhance large language models (LLMs)",
+    "motivation": "Aim to improve sentiment analysis",
+    "novelty": "A study on the use of prompt engineering to enhance large language models",
+    "conclusion": "The importance of aligning prompt design with both the model and the task",
+    "key_insight": "Aiming prompt design to both the model and the task",
+    "contributions": "Achieving irony detection in large language models",
+    "methodology": "A few-shot approach",
+    "key_findings": "Achieving irony detection in GPT-4o-mini and chain-of-thought prompting"
+  }
+}

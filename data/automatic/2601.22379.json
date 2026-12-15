@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2601.22379",
+  "doi": null,
+  "title": "SPLA: Block Sparse Plus Linear Attention for Long Context Modeling",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "compression"
+  ],
+  "paper_id": "3a44236374f24620694058e5",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2601.22379v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.22379v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.22379",
+  "source_sha256": "a6768dfa5ecaabda0b4c4ef2e80e3d7b3ad6be1e4c7ed71a79921877390ae78f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Sparse Plus Linear Attention",
+    "research_question": "Sparse Plus Linear Attention",
+    "motivation": "to address low selection fidelity and cumulative contextual loss",
+    "novelty": "Sparse Plus Linear Attention",
+    "conclusion": "Sparse Plus Linear Attention (SPLA) closes the performance gap in continual pretraining",
+    "key_insight": "Sparse Plus Linear Attention",
+    "contributions": "Sparse Plus Linear Attention",
+    "methodology": "Sparse Plus Linear Attention",
+    "key_findings": "Sparse Plus Linear Attention (SPLA)"
+  }
+}

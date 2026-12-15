@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2509.07464",
+  "doi": null,
+  "title": "Safe and Nonconservative Contingency Planning for Autonomous Vehicles via Online Learning-Based Reachable Set Barriers",
+  "year": 2026,
+  "venue": "IEEE Transactions on Control Systems Technology",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "38e4db225af68720c8cee18c",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2509.07464v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.07464v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.07464",
+  "source_sha256": "de28f935447f584796e164c8634bf6d0c38dcb87d6b5ae8a77eecf884c1aeec5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A real-time contingency trajectory optimization framework for autonomous vehicles.",
+    "research_question": "A real-time contingency trajectory optimization framework",
+    "motivation": "to optimize autonomous vehicles' safety and efficiency",
+    "novelty": "Continuously adapts to HV behavioral uncertainties",
+    "conclusion": "A real-time contingency trajectory optimization framework",
+    "key_insight": "A real-time contingency trajectory optimization framework",
+    "contributions": "A real-time contingency trajectory optimization framework",
+    "methodology": "A real-time contingency trajectory optimization framework",
+    "key_findings": "A real-time contingency trajectory optimization framework"
+  }
+}

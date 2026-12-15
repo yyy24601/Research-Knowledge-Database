@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2605.18675",
+  "doi": null,
+  "title": "COOPO: Cyclic Offline-Online Policy Optimization Algorithm",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "3957fc8c79df691030c4f7f6",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2605.18675v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.18675v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.18675",
+  "source_sha256": "1c2ece6e94361ef557e9c323cd464388046e3af3555fb0be7a59219dad74ff86",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "COOPO (Cyclic Offline-Online Policy Optimization)",
+    "novelty": "COOPO achieves better online sample efficiency",
+    "conclusion": "COOPO achieves better online sample efficiency, surpassing pure online RL",
+    "key_findings": "COOPO achieves better online sample efficiency"
+  }
+}

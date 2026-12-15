@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2607.08362",
+  "doi": null,
+  "title": "Echoes Across Vietnam's Highlands, Delta, and Coast: A Multilingual Corpus for Cham, Khmer, and Tay-Nung",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "3e46030e57d0f98ed0c50847",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2607.08362v5",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.08362v5",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.08362",
+  "source_sha256": "b6595aea40863aada48ad89baba9a1bf5907e75b1839ef5357b5151ae39682d7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "CKTN is the first corpus and benchmark for Vietnamese ethnic minority languages.",
+    "motivation": "to improve the accuracy of Vietnamese language classification",
+    "conclusion": "CKTN is a script-aware adaptation recipe that prevents the discriminator from exploiting trivial script mismatches.",
+    "methodology": "script-aware adaptation recipe"
+  }
+}

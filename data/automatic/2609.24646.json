@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2609.24646",
+  "doi": null,
+  "title": "iSDFT: Information-Proximal Self-Distillation for Continual Learning in LLMs",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "regularization"
+  ],
+  "paper_id": "37cd804eac923dec86e439e6",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2609.24646v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.24646v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.24646",
+  "source_sha256": "069f74b5f181603e2228d80cef12728011ee47a7a28dd7e97a7402bd94700890",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new method for evaluating the effectiveness of on-policy self-distillation fine-tuning."
+  }
+}

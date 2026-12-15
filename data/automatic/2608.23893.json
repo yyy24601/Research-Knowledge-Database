@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2608.23893",
+  "doi": null,
+  "title": "Provenance Guided Incremental Learning Under Evolving Concept Definitions",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "38f3f58a8321b3ce43f10508",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2608.23893v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.23893v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.23893",
+  "source_sha256": "082731653aec430858210b676350350ae6e7f1f1155ccb27c26fb90bb99e4234",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A provenance-guided incremental learning framework for reprocessing and retraining of financial, demographic, and cybersecurity data.",
+    "research_problem": "A framework for reevaluating concept definitions",
+    "research_question": "A provenance-guided incremental learning framework",
+    "motivation": "A data-maintenance signal",
+    "research_gap": "A provenance-guided incremental learning framework",
+    "key_insight": "A provenance-guided incremental learning framework",
+    "contributions": "A data-maintenance signal",
+    "methodology": "A provenance-guided incremental learning framework"
+  }
+}

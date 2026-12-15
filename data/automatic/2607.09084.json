@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2607.09084",
+  "doi": null,
+  "title": "A Survey on the Green Development of Large Models: From Resource-Efficient Architectures to Hardware-Software Co-Design",
+  "year": 2026,
+  "venue": "Chinese Journal of Electronics",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "parameter-efficient-adaptation",
+    "survey"
+  ],
+  "paper_id": "381557fc8aaf2dc51de889db",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2607.09084v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.09084v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.09084",
+  "source_sha256": "661c452fa68cf3badce39102bbf7c670312d2193f491c8438c8c73593128315a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A comprehensive overview of the green development of large-scale AI models.",
+    "research_problem": "large-scale AI models",
+    "research_question": "Sustainable, scalable, and socially responsible development of large models",
+    "motivation": "to provide a comprehensive overview of the green development of large models",
+    "novelty": "efficient model construction, linear-complexity architectures, and model sparsification and merging",
+    "conclusion": "Sustainable, scalable, and socially responsible development of large models",
+    "contributions": "Sustainable, scalable, and socially responsible development of large models",
+    "methodology": "A comprehensive overview of the green development of large models"
+  }
+}

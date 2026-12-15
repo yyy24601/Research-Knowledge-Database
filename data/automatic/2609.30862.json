@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2609.30862",
+  "doi": null,
+  "title": "Evaluation of portability and performance of an OpenMP5 offloaded Quantum-Inspired Evolutionary Optimization Across the GPU Ecosystem",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "3b34b495f024fd2b7eec43f0",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2609.30862v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.30862v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.30862",
+  "source_sha256": "6438e75d047cabe9fc4d8b35f0546121f896ad384162aada77b2b034b73db5bc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A single OpenMP source of QIEO is a viable production path in each of these settings.",
+    "research_question": "0/1 knapsack problem",
+    "motivation": "to test the effectiveness of a single machine class",
+    "novelty": "texttt#pragma omp target",
+    "conclusion": "0/1 knapsack problem",
+    "key_insight": "0/1 knapsack problem",
+    "contributions": "texttt#pragma omp target",
+    "methodology": "texttt#pragma omp target",
+    "key_findings": "a single CPU core"
+  }
+}

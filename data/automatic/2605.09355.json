@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2605.09355",
+  "doi": null,
+  "title": "FLAME: Adaptive Mixture-of-Experts for Continual Multimodal Multi-Task Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "RRL",
+    "expert-routing",
+    "modular",
+    "multi-task-learning"
+  ],
+  "paper_id": "3839dc6b26b981bb5709b9c2",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2605.09355v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.09355v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.09355",
+  "source_sha256": "fbb71dd31de516cda6da6afa76fb46225a325317c0e40d411512d69d5fde69d8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Sparse Mixture-of-Experts",
+    "motivation": "to support multimodal model deployment across multiple domains",
+    "novelty": "Sparse Mixture-of-Experts",
+    "research_gap": "Sparse Mixture-of-Experts",
+    "key_insight": "Sparse Mixture-of-Experts",
+    "contributions": "Sparse Mixture-of-Experts",
+    "methodology": "Sparse Mixture-of-Experts",
+    "key_findings": "Sparse Mixture-of-Experts"
+  }
+}

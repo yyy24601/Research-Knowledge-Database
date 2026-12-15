@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2604.11998",
+  "doi": null,
+  "title": "The Second Challenge on Cross-Domain Few-Shot Object Detection at NTIRE 2026: Methods and Results",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "3c6788193c6d2da71b785ca6",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2604.11998v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.11998v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.11998",
+  "source_sha256": "fa8b9af24de6abd072840b62d9459a102d4d1a65d6fd11ff1bad558fee2ad290",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "NTIRE 2026 CD-FSOD Challenge",
+    "research_problem": "Cross-domain few-shot object detection",
+    "research_question": "detecting objects in unseen target domains under limited annotation conditions",
+    "motivation": "to promote progress in detecting objects in unseen target domains",
+    "novelty": "NTIRE 2026 CD-FSOD Challenge",
+    "contributions": "NTIRE 2026 CD-FSOD Challenge",
+    "key_findings": "NTIRE 2026 CD-FSOD Challenge"
+  }
+}

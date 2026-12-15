@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2609.27194",
+  "doi": null,
+  "title": "Diverse by Design: Architectural Constraints for Prototype-Based Interpretability",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "3dbb727d2c46c14a06fb2a60",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2609.27194v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.27194v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.27194",
+  "source_sha256": "218f34e3a76bb0b4c078d87451ae0bd1d29767bd45284d9293c050f226543c10",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Diversity-Aware Prototype Learning",
+    "research_question": "Diversity-Aware Prototype Learning",
+    "motivation": "to improve prototype-based neural networks",
+    "novelty": "Diversity-Aware Prototype Learning",
+    "conclusion": "Diversity-Aware Prototype Learning",
+    "key_insight": "Diversity-Aware Prototype Learning",
+    "contributions": "Diversity-Aware Prototype Learning",
+    "methodology": "Diversity-Aware Prototype Learning",
+    "key_findings": "Diversity-Aware Prototype Learning"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2605.09100",
+  "doi": null,
+  "title": "GRC: Unifying Reasoning-Driven Generation, Retrieval and Compression",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "compression"
+  ],
+  "paper_id": "39a903b880b4b0e6e5bee5ba",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2605.09100v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.09100v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.09100",
+  "source_sha256": "9182487e342eb61992f48e6602f428f2dbecfeef41f86da0122e7818011c924c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a training framework called GRC that bridges the three tasks.",
+    "research_problem": "We propose a training framework called GRC that bridges the three tasks.",
+    "novelty": "We propose a training framework called GRC that bridges the three tasks.",
+    "key_insight": "A training framework for reasoning-driven generation, reasoning-enhanced text representation and context compression tasks",
+    "contributions": "We propose a training framework called GRC that bridges the three tasks.",
+    "methodology": "A training framework called GRC that bridges the three tasks",
+    "key_findings": "We propose a training framework called GRC that bridges the three tasks."
+  }
+}

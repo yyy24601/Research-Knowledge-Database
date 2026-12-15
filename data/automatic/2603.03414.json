@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2603.03414",
+  "doi": null,
+  "title": "Cognitive Dark Matter: Measuring What AI Misses",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "3706f75e5b99ea88de478b59",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2603.03414v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.03414v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.03414",
+  "source_sha256": "c4d18e83f16d3fda4181d25566517dbbdeb27daf2a1a30e0d1b78d306343aac0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose that cognitive dark matter (CDM) is a missing training signal that is largely unmeasured in current AI benchmarks.",
+    "motivation": "to instill cognitive dark matter"
+  }
+}

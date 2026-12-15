@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2611.20258",
+  "doi": null,
+  "title": "Microfitting: Continual Learning via Cached Test-Time Training",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "3df475a0eb7d47a5998057c0",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2611.20258v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.20258v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.20258",
+  "source_sha256": "eed3035a3e93c325727ff16b017e1267c83aeca2f8b64af3ca4034f758415bef",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Microfitting: a method for continuous specialization",
+    "motivation": "to specialize on new data",
+    "conclusion": "Microfitting makes continual specialization practical and cost-efficient"
+  }
+}

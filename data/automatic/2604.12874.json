@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2604.12874",
+  "doi": null,
+  "title": "LIFE -- an energy efficient advanced continual learning agentic AI framework for frontier systems",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "3c28f133d3cfc0462c3a43e7",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2604.12874v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.12874v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.12874",
+  "source_sha256": "47f1368341d896f48f167ae21399a67e558bd0674abbdb9f57578a1fe56158c4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to be a self-learning framework",
+    "conclusion": "LIFE is Incremental, Flexible, and Energy efficient"
+  }
+}

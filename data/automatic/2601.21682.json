@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2601.21682",
+  "doi": null,
+  "title": "FIT to Forget: Robust Continual Unlearning for Large Language Models",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "369d02d06c7a7cd1ed52e8e8",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2601.21682v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.21682v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.21682",
+  "source_sha256": "3c587748ae6640df79c00a584583512e9c7a40dae7fd3406e0ed804bb654ca62",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to address the need to unlearn memorized content"
+  }
+}

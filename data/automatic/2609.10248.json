@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2609.10248",
+  "doi": null,
+  "title": "A-JIT: Agentic Just-In-Time Software Construction",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "3e9c1ba47886d139032d8b8f",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2609.10248v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.10248v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.10248",
+  "source_sha256": "0708857f2cc7446bf7e6fa07417511756b3a99fc819ed7cda147e5e216c23e01",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A-JIT is a framework for a dynamic, self-evolving software architecture that can be used to build applications that can continuously evolve to meet changing demands.",
+    "research_problem": "Agentic Just-In-Time Software Construction",
+    "key_insight": "Agentic Just-In-Time Software Construction"
+  }
+}

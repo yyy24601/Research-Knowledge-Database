@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2609.24510",
+  "doi": null,
+  "title": "0.5%>100%: Bidirectional Reciprocal Learning for Referring Image Segmentation",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "3ac0bd95c411b88874d4f0b4",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2609.24510v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.24510v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.24510",
+  "source_sha256": "09c5805e66736b6e0c6cf2db55d4c3423510e498e1c3bcab3a10782ceb0ffdf0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "adapting vision foundation models to referring image segmentation",
+    "motivation": "to improve the accuracy of vision foundation models",
+    "novelty": "The BRL framework provides a superiority over previous methods",
+    "key_insight": "$textbfB$idirectional $textbfR$eciprocal $textbfL$earning"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2605.14884",
+  "doi": null,
+  "title": "AIMing for Standardised Explainability Evaluation in GNNs: A Framework and Case Study on Graph Kernel Networks",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "graph-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "36eb26de4a6f4332db2dd6a4",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2605.14884v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.14884v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.14884",
+  "source_sha256": "fef11a5b505a135a880114b9c761ce635f1b89a1298f4c0db443ea7ac1cc486a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "AIM is a comprehensive framework for evaluating explainability of inherently interpretable graph neural networks."
+  }
+}

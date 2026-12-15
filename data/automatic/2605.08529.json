@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2605.08529",
+  "doi": null,
+  "title": "The Propagation Field: A Geometric Substrate Theory of Deep Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "376a01a673b01f833ee2d278",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2605.08529v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.08529v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.08529",
+  "source_sha256": "83b21dd6b9108306e574ae1c282dfedde68c2cac72bd145798deff1e030d3308",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a neural propagation field that can be used to train a network beyond its endpoint performance.",
+    "motivation": "A measurable and trainable property of neural networks beyond endpoint performance",
+    "methodology": "A neural propagation field"
+  }
+}

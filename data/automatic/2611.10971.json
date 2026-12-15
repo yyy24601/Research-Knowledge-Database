@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2611.10971",
+  "doi": null,
+  "title": "When Safety Becomes An Outlier: Understanding the Retention of LLM Safety Behaviors",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "3a8b1f3552c817167968ce04",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2611.10971v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.10971v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.10971",
+  "source_sha256": "61cf8664b49b242690303fb989aae8c2836c439de813f46f863ad7dfd394668a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Naturalness-Enhanced Safety Targets (NEST) improves safety retention by constructing natural, context-aware safety targets that maintain the model's existing output distribution and semantics.",
+    "research_problem": "Naturalness-Enhanced Safety Targets",
+    "research_question": "Naturalness-Enhanced Safety Targets",
+    "motivation": "To improve safety retention",
+    "novelty": "Naturalness-Enhanced Safety Targets",
+    "research_gap": "Naturalness-Enhanced Safety Targets",
+    "key_insight": "Naturalness-Enhanced Safety Targets",
+    "contributions": "Naturalness-Enhanced Safety Targets",
+    "methodology": "Naturalness-Enhanced Safety Targets",
+    "key_findings": "Naturalness-Enhanced Safety Targets"
+  }
+}

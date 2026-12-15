@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2601.06973",
+  "doi": null,
+  "title": "LLMs Can't Play Hangman: On the Necessity of a Private Working Memory for Language Agents",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "369d2b16f38eaab45d19a0c0",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2601.06973v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.06973v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.06973",
+  "source_sha256": "929b0fabfbfcaae8672aedc0dc7641ff1a174f9c7ce30cb6a6c3374392ad4b20",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel architecture incorporating explicit private working memory restores consistency with a fixed hidden state.",
+    "research_problem": "Private State Interactive Tasks (PSITs)",
+    "research_question": "Theoretically, can agents reliably perform interactive tasks that depend on hidden state?",
+    "motivation": "to empirically validate this limitation",
+    "novelty": "A novel architecture incorporating an explicit private working memory",
+    "key_insight": "Private State Interactive Tasks",
+    "contributions": "Private State Interactive Tasks",
+    "methodology": "self-consistency testing protocol",
+    "key_findings": "Self-consistency testing protocol"
+  }
+}

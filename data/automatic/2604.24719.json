@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2604.24719",
+  "doi": null,
+  "title": "DiffuSAM: Diffusion-Based Prompt-Free SAM2 for Few-Shot and Source-Free Medical Image Segmentation",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "domain-adaptation",
+    "few-shot-learning",
+    "transfer-learning"
+  ],
+  "paper_id": "3c3b7fcccd298845a0b6b7de",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2604.24719v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.24719v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.24719",
+  "source_sha256": "0b10dabdd0b8172e9d6d7a888b3b11bc33a77620a4faf4e2d2cb47ec1899adea",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "DiffuSAM is a diffusion-based adaptation of Segment Anything Model for prompt-free medical image segmentation.",
+    "conclusion": "DiffuSAM achieves competitive performance with efficient training and inference"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "arxiv_id": "2601.21861",
+  "doi": null,
+  "title": "Spatiotemporal Continual Federated Learning for Agentic Multi-UAV Edge Networks: Mitigating Catastrophic Forgetting",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "RRL",
+    "federated-learning",
+    "gradient-conflict",
+    "reinforcement-learning"
+  ],
+  "paper_id": "3f0d8453abbbeff52f0a85a6",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2601.21861v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.21861v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.21861",
+  "source_sha256": "0dc74c8ec95eb7bb9a7152527f4f9bf90387e38565653d87f2f73811e7f26848",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A spatiotemporal continual federated learning framework for uncrewed aerial vehicle networks.",
+    "research_problem": "A spatiotemporal continual federated learning framework",
+    "research_question": "A spatiotemporal continual federated learning framework",
+    "motivation": "A scalable, communication-efficient approach for autonomous aerial network orchestration",
+    "novelty": "A spatiotemporal continual federated learning framework",
+    "conclusion": "A spatiotemporal continual federated learning framework",
+    "key_insight": "A spatiotemporal continual federated learning framework",
+    "contributions": "A scalable, communication-efficient approach for autonomous aerial network orchestration",
+    "methodology": "A spatiotemporal continual federated learning framework",
+    "key_findings": "A spatiotemporal continual federated learning framework"
+  }
+}
