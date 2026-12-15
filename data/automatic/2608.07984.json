@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2608.07984",
+  "doi": null,
+  "title": "AgriField-40K: Adapting Vision Models to Agriculture With Efficient Continual Pretraining",
+  "year": 2026,
+  "venue": "ECCV Workshop",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "1eb1aa502780358231422774",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2608.07984v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.07984v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.07984",
+  "source_sha256": "42fa8dccebd90592ddff9026f9283b1b002e7e652fc827f8863874a8af939757",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "parameter-efficient continual pretraining baseline"
+  }
+}

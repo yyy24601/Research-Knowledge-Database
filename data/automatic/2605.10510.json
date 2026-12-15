@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2605.10510",
+  "doi": null,
+  "title": "CMKL: Modality-Aware Continual Learning for Evolving Biomedical Knowledge Graphs",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "continual-learning",
+    "expert-routing"
+  ],
+  "paper_id": "19810d4a2f83208afccd7e95",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2605.10510v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.10510v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.10510",
+  "source_sha256": "13b6535e6ce5cf12e3647cf09c879931f5aa982f54055a861b1eeb59cb186963",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Continual Multimodal Knowledge Graph Learner",
+    "research_question": "Continual Multimodal Knowledge Graph Learner",
+    "motivation": "Continual Multimodal Knowledge Graph Learner",
+    "key_insight": "Continual Multimodal Knowledge Graph Learner",
+    "contributions": "Continual Multimodal Knowledge Graph Learner",
+    "key_findings": "We propose the Continual Multimodal Knowledge Graph Learner (CMKL)"
+  }
+}

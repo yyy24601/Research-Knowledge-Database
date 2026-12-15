@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2611.11684",
+  "doi": null,
+  "title": "Self-Indexing Latent Memories for Access-Aware Continual Instruction Tuning of LLMs",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "184278787f9477e9375d0719",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2611.11684v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.11684v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.11684",
+  "source_sha256": "f11d0461fd7897f6c8b947bef145bd06e4e432fc5d4956a3d8d9c7685f603912",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A method for preserving old skills with task-private modules.",
+    "research_problem": "Task-Isolated Latent Adapter Continual Training",
+    "research_question": "A method for preserving old skills with task-private modules.",
+    "motivation": "To preserve old skills",
+    "conclusion": "A replay-free method that makes each task module self-indexing",
+    "key_insight": "Task-Isolated Latent Adapter Continual Training",
+    "methodology": "Task-Isolated Latent Adapter Continual Training",
+    "key_findings": "A replay-free method that makes each task module self-indexing"
+  }
+}

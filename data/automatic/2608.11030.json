@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2608.11030",
+  "doi": null,
+  "title": "Self-Knowledge Retrieval Augmented Generation Framework for Patent Matching",
+  "year": 2026,
+  "venue": "29th International Conference on Computer Supported Cooperative Work in Design (CSCWD)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "1a16cbd6fd84e9fe37e2e554",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2608.11030v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.11030v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.11030",
+  "source_sha256": "cc4528f274bcc22ec5989e6326c9f3d2d551c83ba9873f5abda9b6b0de561230",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the accuracy and application potential of patent retrieval and matching",
+    "key_insight": "Self-knowledge RAG framework",
+    "contributions": "Self-knowledge RAG framework",
+    "methodology": "A self-knowledge RAG framework"
+  }
+}

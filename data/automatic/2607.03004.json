@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2607.03004",
+  "doi": null,
+  "title": "REAL-OW: Rehearsal-free Open World Object Detection with Low-Rank Adaptation and Dual-Stage Objectness Modeling",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "parameter-efficient",
+    "parameter-efficient-adaptation",
+    "replay"
+  ],
+  "paper_id": "1e360205d9b8bbda2ba78421",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2607.03004v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.03004v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.03004",
+  "source_sha256": "d45399ace06e56a2479505e2342f4f7726ef0316e282c012b1837b1982dfa9ff",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel rehearsal-free framework for object detection.",
+    "research_question": "A novel rehearsal-free framework for Open-World Object Detection",
+    "motivation": "A novel rehearsal-free framework for Open-World Object Detection",
+    "conclusion": "A novel rehearsal-free framework for object detection",
+    "research_gap": "A novel rehearsal-free framework for Open-World Object Detection",
+    "contributions": "A novel rehearsal-free framework for object detection",
+    "key_findings": "A novel rehearsal-free framework for object detection"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2611.04417",
+  "doi": null,
+  "title": "Weak uniqueness and autonomous approximation for the SLE-reversible Weil-Petersson response diffusion",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "1c961bceb9cdd23dc324d4ae",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2611.04417v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.04417v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.04417",
+  "source_sha256": "b2a33f7315fb17dbe28b0236a74499c78fa034f88fa38e92cc75881df8cd66b3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Weil-Petersson response differential",
+    "research_question": "Weil-Petersson response differential",
+    "motivation": "Weil-Petersson response differential",
+    "methodology": "Weil-Petersson response differential"
+  }
+}

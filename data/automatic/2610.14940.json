@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2610.14940",
+  "doi": null,
+  "title": "Engram Neuron Inspired Adaptive Memorization for Lifelong Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "1b47052078fe1abc6e1135f4",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2610.14940v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.14940v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.14940",
+  "source_sha256": "bde020391b1b82bc943488ca26c74818a47fc59fc0ae36389fc836e7e8945384",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A framework that constructs a structured memory from gradient representations that regulates parameter updates and guides memory management.",
+    "research_question": "A framework that constructs a structured memory from gradient representations",
+    "motivation": "to improve lifelong learning",
+    "novelty": "A framework that constructs a structured memory from gradient representations",
+    "key_insight": "A framework that constructs a structured memory from gradient representations",
+    "contributions": "A framework that constructs a structured memory from gradient representations",
+    "methodology": "Integrated memory life cycle of engram neurons into artificial learners",
+    "key_findings": "A framework that constructs a structured memory from gradient representations"
+  }
+}

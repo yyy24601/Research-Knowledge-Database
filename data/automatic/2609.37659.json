@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2609.37659",
+  "doi": null,
+  "title": "Are In-Context Images Worth 10 Dimensions?",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "18f1f57dc8a3d473a295a6e1",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2609.37659v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.37659v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.37659",
+  "source_sha256": "ca4d9e778e21e20e5007861bdf2470d2a8f4f7d66f7797e9b6a17d1675ef7a4b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a shared discriminative geometry inside Large Vision Language Models (LVLMs) that reduces the dimensionality of vision representations in early layers.",
+    "research_problem": "We discover a Shared Discriminative Geometry inside Large Vision Language Models",
+    "motivation": "to understand the In-Context Learning capabilities of Large Language Models",
+    "novelty": "We show that linear self-attention can perform a dimensionality reduction of vision representations in early layers via a similar mechanism."
+  }
+}

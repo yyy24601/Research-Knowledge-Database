@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2605.28827",
+  "doi": null,
+  "title": "RightNow-Arabic-0.5B-Turbo: An Open Sub-1B Arabic Language Model via Vocabulary Injection and Edge-First Deployment",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "18b6224473c7cefdd04ee2c0",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2605.28827v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.28827v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.28827",
+  "source_sha256": "2104689f9b1cd842d0c2dae85eaa29c091e707477a3f546c16fcad2434e699a8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "RightNow-Arabic-0.5B-Turbo",
+    "motivation": "to improve the accuracy of open Arabic large language models",
+    "key_insight": "RightNow-Arabic-0.5B-Turbo",
+    "contributions": "RightNow-Arabic-0.5B-Turbo",
+    "methodology": "RightNow-Arabic-0.5B-Turbo"
+  }
+}

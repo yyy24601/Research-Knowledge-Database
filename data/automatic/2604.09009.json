@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2604.09009",
+  "doi": null,
+  "title": "Robust by Design: A Continuous Monitoring and Data Integration Framework for Medical AI",
+  "year": 2026,
+  "venue": "IEEE 23rd International Symposium on Biomedical Imaging (ISBI)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "1895ca9cb9ca9f656d1a9539",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2604.09009v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.09009v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.09009",
+  "source_sha256": "47ade83e653890125b1f3427ec8bb9e29282a195ef4fff1c141b8c6607549263",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A framework for continuous monitoring and data integration that maintains robust performance over time",
+    "research_question": "A framework that maintains robust performance over time",
+    "motivation": "A framework for continuous data integration",
+    "novelty": "A framework that maintains robust performance over time",
+    "key_insight": "A framework for continuous monitoring and data integration",
+    "contributions": "A framework that maintains robust performance over time",
+    "methodology": "A three-stage method",
+    "key_findings": "A framework that maintains robust performance over time"
+  }
+}

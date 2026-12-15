@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2611.41224",
+  "doi": null,
+  "title": "LiT: Towards Efficient Training for Continual Learning Intelligence",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "continual-learning",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "1da72ca8f2233339c32d6c24",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2611.41224v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.41224v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.41224",
+  "source_sha256": "838b0addc6dc19ecd4e65a78a1215a2d02ac9b77d7f2f2fab96bc68662ff2386",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "The computational cost of continual adaptation",
+    "conclusion": "LiT outperforms LoRA in both continual learning and reinforcement learning settings.",
+    "key_findings": "LiT outperforms LoRA in both continual learning and reinforcement learning settings"
+  }
+}

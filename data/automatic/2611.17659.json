@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2611.17659",
+  "doi": null,
+  "title": "INC-SRv6: In-Network Route Exploration and Fast Failover Using Segment Routing Headers in Dynamic UAV Networks",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "modular",
+    "parameter-efficient"
+  ],
+  "paper_id": "1971445cef4cf9078edaa43e",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2611.17659v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.17659v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.17659",
+  "source_sha256": "436ac0129a867947778e552e6e695783c24f1c1f8631eded437d74665d00aa5d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "INC-SRv6 is a self-learning, fast-failover distributed control plane for unmanned aerial vehicle networks.",
+    "research_question": "A self-learning, fast-failover distributed control plane for unmanned aerial vehicle networks",
+    "motivation": "A self-learning, fast-failover distributed control plane",
+    "novelty": "INC-SRv6 improves packet delivery over reactive routing",
+    "conclusion": "INC-SRv6 improves packet delivery over reactive routing",
+    "research_gap": "A self-learning, fast-failover distributed control plane for unmanned aerial vehicle networks",
+    "contributions": "INC-SRv6 improves packet delivery over reactive routing",
+    "key_findings": "INC-SRv6 improves packet delivery over reactive routing"
+  }
+}

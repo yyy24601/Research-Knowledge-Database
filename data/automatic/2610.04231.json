@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2610.04231",
+  "doi": null,
+  "title": "Continual Humanoid Motion Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "distribution-alignment",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "1e6d70a91c9f52ac7acd37e9",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2610.04231v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.04231v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.04231",
+  "source_sha256": "ba78e377bb255484727f94289deebc0db7f22aafb4fa03a581444620bcf30b6a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Continuous Learning for Humanoid Whole-body Motion",
+    "research_question": "Continuous humanoid learning for humanoid whole-body motion",
+    "motivation": "Continuous learning for humanoid whole-body motion",
+    "novelty": "Similarity-guided LoRA-PNN",
+    "conclusion": "Similarity-guided LoRA-PNN achieves the best forward transfer and large efficiency gains",
+    "key_insight": "Similarity-guided LoRA-PNN",
+    "contributions": "Similarity-guided LoRA-PNN",
+    "methodology": "Similarity-guided LoRA-PNN"
+  }
+}

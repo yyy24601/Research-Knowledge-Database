@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2604.23609",
+  "doi": null,
+  "title": "Tube Diffusion Policy: Reactive Visual-Tactile Policy Learning for Contact-rich Manipulation",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "1c1c2e88648ff2c576da9746",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2604.23609v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.23609v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.23609",
+  "source_sha256": "d2fd540c7403ff0c114e2c28b19a2c9c79a2d60a2313ab0e18d790249b1bd89a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To address the challenge of imitation learning",
+    "novelty": "TDP bridges diffusion-based imitation learning with tube-based feedback control",
+    "key_findings": "TDP outperforms state-of-the-art imitation learning"
+  }
+}

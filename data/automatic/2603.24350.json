@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2603.24350",
+  "doi": null,
+  "title": "Evidence of an Emergent \"Self\" in Continual Robot Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "1a254cc2793f99a1269cf4ae",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2603.24350v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.24350v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.24350",
+  "source_sha256": "62bb2a60965e1a3428fcccd544e8e372d76af33440b5fb399455a4bbe22a5a29",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A key challenge to understanding self-awareness",
+    "motivation": "A key challenge to understanding self-awareness",
+    "novelty": "A subnetwork that is significantly more stable than the control"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2605.22984",
+  "doi": null,
+  "title": "Test-Time Training Undermines Safety Guardrails",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "18c3cf3fff4fddd3fedd9135",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2605.22984v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.22984v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.22984",
+  "source_sha256": "a84d51d3356085e15b315d509a78957d7f64b59c1b4e119ab4253a653519995b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "We identify three threat models for Test-Time Training and demonstrate how attackers can leverage them to bypass safety filters.",
+    "motivation": "To identify and demonstrate vulnerabilities in TTT threat models"
+  }
+}

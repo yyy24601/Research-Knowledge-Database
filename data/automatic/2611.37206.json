@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2611.37206",
+  "doi": null,
+  "title": "Continual Test-Time learning in Supply Chain",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "1928e924ad5fa9ca1a00fea8",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2611.37206v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.37206v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.37206",
+  "source_sha256": "fb4ef89613f7c4e92fcb00d6ae8338b67be347bde59d4d8a958880be7e425b69",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new adaptation method for evolving supply chain data environments.",
+    "research_problem": "Continuous test-time learning",
+    "motivation": "to improve model reliability",
+    "novelty": "A new adaptation method for evolving supply chain data environments",
+    "conclusion": "A new adaptation method for evolving supply chain data environments",
+    "key_insight": "Continuous test-time learning",
+    "contributions": "Continuous test-time learning",
+    "methodology": "Continuous test-time learning",
+    "key_findings": "Continuous test-time learning"
+  }
+}

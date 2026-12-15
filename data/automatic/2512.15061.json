@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2512.15061",
+  "doi": "10.1016/j.compbiomed.2025.111384",
+  "title": "Meta-learners for few-shot weakly-supervised optic disc and cup segmentation on fundus images",
+  "year": 2026,
+  "venue": "Computers in Biology and Medicine",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "domain-adaptation",
+    "few-shot-learning"
+  ],
+  "paper_id": "1813293676e6a3f5394ff37e",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2512.15061v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.15061v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.15061",
+  "source_sha256": "7c9ef06ded11cbff8d6e9e2ce9c99332bcd46e1b0e78175c6462398d5fc2fc0a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We develop meta-learners for few-shot weakly-supervised segmentation to address the challenge of optic disc and optic cup segmentation for glaucoma diagnosis with limited labeled fundus images.",
+    "research_problem": "meta-learners for few-shot weakly-supervised segmentation",
+    "research_question": "meta-learners for few-shot weakly-supervised segmentation",
+    "motivation": "to address the challenge of optic disc and optic cup segmentation for glaucoma diagnosis",
+    "key_insight": "meta-learners for few-shot weakly-supervised segmentation",
+    "contributions": "Improve existing meta-learners"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2605.10189",
+  "doi": null,
+  "title": "ProteinOPD: Towards Effective and Efficient Preference Alignment for Protein Design",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "1a26ab104fa9a5d7224398fb",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2605.10189v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.10189v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.10189",
+  "source_sha256": "aa83b10541806b0bcb9b99a7b7c75f42d777d623dea46f29d00136241ce8beff",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To bridge the gap for On-Policy Distillation in multi-objective/teacher alignment"
+  }
+}

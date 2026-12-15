@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2612.04836",
+  "doi": null,
+  "title": "Language Model Enhanced Adaptive Designs for Power and Participant Welfare",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "176e1a9cc7c81841a7ece682",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2612.04836v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.04836v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.04836",
+  "source_sha256": "65960f7a6b2f3da88bf97b939947d7f020d4b324347237b73736019d729de55b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Language model Enhanced Adaptive Designs for Power and Participant Welfare",
+    "key_insight": "Language model Enhanced Adaptive designs for Power and participant welfare",
+    "contributions": "Language model Enhanced Adaptive Designs for Power and Participant Welfare"
+  }
+}

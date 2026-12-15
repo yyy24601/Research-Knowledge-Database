@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2609.22088",
+  "doi": null,
+  "title": "Learning Dynamic Neural Evidence Representations for Time-Adaptive Brain-Computer Interfaces",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "1ae415d5449cf0294d1b13e4",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2609.22088v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.22088v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.22088",
+  "source_sha256": "d0c3715076493175d1aa277024b2e6f0d13bf809d037fd75e2d12a0039da750e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "ProtoTrigger is a two-stage prototype learning-based EEG state encoder for ATDM.",
+    "motivation": "to address state-of-the-art accuracy-time trade-offs"
+  }
+}

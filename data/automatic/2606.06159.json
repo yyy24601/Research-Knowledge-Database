@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2606.06159",
+  "doi": null,
+  "title": "ITP-STDP: A Hardware-Efficient Intrinsic-Timing Power-of-Two Synaptic Learning Engine for On-Chip SNNs",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "18d55fd7d5210c471068f751",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2606.06159v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.06159v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.06159",
+  "source_sha256": "3491eb95e04be5a4fba161c648991286bf31264c49b45fe44fb22399439c9b64",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel design for intrinsic-timing power-of-two STDP and its corresponding prototype learning engine hardware architecture.",
+    "research_problem": "intrinsic-timing power-of-two STDP and its corresponding prototype learning engine hardware architecture",
+    "research_question": "ASIC and FPGA platforms",
+    "motivation": "A novel design for intrinsic-timing power-of-two STDP",
+    "novelty": "ASIC and FPGA platforms",
+    "conclusion": "A novel design for intrinsic-timing power-of-two STDP and its corresponding prototype learning engine hardware architecture",
+    "research_gap": "ASIC and FPGA platforms",
+    "key_insight": "intrinsic-timing power-of-two STDP",
+    "contributions": "A novel design for intrinsic-timing power-of-two STDP",
+    "methodology": "ASIC and FPGA platforms",
+    "key_findings": "A novel design for intrinsic-timing power-of-two STDP and its corresponding prototype learning engine hardware architecture"
+  }
+}

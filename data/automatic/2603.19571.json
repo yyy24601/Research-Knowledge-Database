@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2603.19571",
+  "doi": null,
+  "title": "CurveStream: Boosting Streaming Video Understanding in MLLMs via Curvature-Aware Hierarchical Visual Memory Management",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "1a183ddc23b6e324affa981c",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2603.19571v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.19571v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.19571",
+  "source_sha256": "bde5fc650083d5ca2c5335f68d2d45805345c686880d7df18785dac298e5d990",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "CurveStream is a hierarchical visual memory management framework that enables a single-frame re-use of a single frame in a single-frame stream.",
+    "conclusion": "CurveStream consistently yields absolute performance gains of over 10% over respective baselines"
+  }
+}

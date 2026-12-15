@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2610.03952",
+  "doi": null,
+  "title": "One-Step Curvature Probes Miss the Fitting Operator: Retained Capacity and Terminal Null-Space Correction for Continual Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "1ef148d21adcafa2a4f16fca",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2610.03952v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.03952v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.03952",
+  "source_sha256": "b752447027dd38133a75e0d9a898932de1da65311dd331552e845183f91017a2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel projection method for predicting the old-task curvature of a Jacobian batch.",
+    "research_problem": "Terminal null-space correction",
+    "research_question": "Terminal null-space correction",
+    "motivation": "terminal null-space correction",
+    "novelty": "projection preserves linearized new-task outputs",
+    "conclusion": "Terminal correction preserves linearized new-task outputs on its Jacobian batch",
+    "contributions": "projection preserves linearized new-task outputs"
+  }
+}

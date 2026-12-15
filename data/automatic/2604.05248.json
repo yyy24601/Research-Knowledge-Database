@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2604.05248",
+  "doi": null,
+  "title": "Improving Sparse Memory Finetuning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "compression"
+  ],
+  "paper_id": "1b1fb8915845dcf3a2f99999",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2604.05248v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.05248v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.05248",
+  "source_sha256": "34641185a0663724935752643a991e4310ff9d1e5dd322c5cd22adcd8806a385",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel approach to updating large language models with sparse memory modules.",
+    "motivation": "to improve existing models",
+    "conclusion": "We present an open-source pipeline to retrofit existing pretrained models with sparse memory modules, enabling effective continual learning on consumer hardware.",
+    "key_findings": "We present an open-source pipeline to retrofit existing pretrained models with sparse memory modules, enabling effective continual learning on consumer hardware."
+  }
+}

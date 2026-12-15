@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2601.15643",
+  "doi": null,
+  "title": "Evolving Without Ending: Unifying Multimodal Incremental Learning for Continual Panoptic Perception",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "1f3f66a20f6e4328dd80ae82",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2601.15643v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.15643v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.15643",
+  "source_sha256": "176744078dfc88550f6e0642a40489ace2c5958f816f38cabf54e2c49c069678",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a continuous panoptic perception model for multi-task and multimodal learning.",
+    "research_question": "We extend CL to continual panoptic perception",
+    "conclusion": "We extend CL to continual panoptic perception",
+    "research_gap": "We extend CL to continual panoptic perception",
+    "key_insight": "We extend CL to continual panoptic perception",
+    "contributions": "We extend CL to continual panoptic perception",
+    "methodology": "A collaborative cross-modal encoder for multimodal embedding"
+  }
+}

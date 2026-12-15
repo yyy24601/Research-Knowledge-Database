@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2409.02708",
+  "doi": "10.4208/csiam-am.so-2024-0040",
+  "title": "Few-shot Multi-Task Learning of Linear Invariant Features with Meta Subspace Pursuit",
+  "year": 2026,
+  "venue": "CSIAM Transactions on Applied Mathematics",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "multi-task-learning"
+  ],
+  "paper_id": "17834512d3b64917ba1e6ae1",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2409.02708v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.02708v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.02708",
+  "source_sha256": "4bdf4c1b324c87b00d3884a6439a3f644ab39798045b7ef3d30b442733f2ff66",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new algorithm for multi-task or meta learning that learns invariant subspace shared by different tasks.",
+    "motivation": "to mitigate the issue of insufficient data",
+    "novelty": "Meta-SP achieves superior performance over competing methods",
+    "conclusion": "Meta Subspace Pursuit achieves superior performance over competing methods"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2610.34942",
+  "doi": null,
+  "title": "Intellectual Property Protection of Hyperdimensional Computing Classifiers: Black-Box Ownership Verification via Model Watermarking",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "1f0501cef64499991b68e834",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2610.34942v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.34942v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.34942",
+  "source_sha256": "3520b98ed012a4748dd57c31228327cc817a1603e9b8ca9ae74ed34ee337be76",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Watermarking in hyperdimensional computing",
+    "motivation": "To explore the feasibility of watermarking in hyperdimensional computing",
+    "contributions": "Watermarking in Hyperdimensional Computing"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2611.26469",
+  "doi": null,
+  "title": "Introducing ReTiNA-Cinema: Real-Time Neuro-Augmented Cinema via Generative AI",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "1aebad88bab15ba197a16c0b",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2611.26469v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.26469v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.26469",
+  "source_sha256": "533ef287f9ba998e3d3cc88e01766994a6608321f1e9926eafffcee95feb39f9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A methodological proof-of-concept that integrates electroencephalography and generative AI to enable physiologically guided visual modulation of cinematic material.",
+    "novelty": "Integrated electroencephalography with generative AI"
+  }
+}

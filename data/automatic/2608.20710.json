@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2608.20710",
+  "doi": null,
+  "title": "Geometric Regularization for Long-Tailed Semi-Supervised Learning via Gaussian Feature Bridges",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "19c007c4f5730878aa65a139",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2608.20710v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.20710v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.20710",
+  "source_sha256": "a68fcb4e61974366c40638ecc2b0c5e9d7cc358bada50b2df9228ed74a3a90fc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel framework, Gaussian Bridge Consistency, to address long-tailed label distributions and noisy pseudo-labels."
+  }
+}

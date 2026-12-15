@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2603.13037",
+  "doi": null,
+  "title": "Federated Few-Shot Learning on Neuromorphic Hardware: An Empirical Study Across Physical Edge Nodes",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "domain-adaptation",
+    "federated-learning",
+    "few-shot-learning"
+  ],
+  "paper_id": "185fb9cf0ab3b86d2fa978bf",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2603.13037v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.13037v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.13037",
+  "source_sha256": "2aae76bcf6b32596394b8e7d4248afd54f921ce4f1fcda1a1c065e8a84771a98",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Federated learning on neuromorphic hardware remains unexplored",
+    "research_question": "federated learning on neuromorphic hardware",
+    "motivation": "To explore the federated learning of neuromorphic hardware.",
+    "novelty": "A two-node federated system with BrainChip Akida AKD1000 processors",
+    "key_insight": "federated learning on neuromorphic hardware",
+    "contributions": "federated learning on neuromorphic hardware",
+    "methodology": "federated learning on neuromorphic hardware",
+    "key_findings": "A shared prototype complementarity mechanism"
+  }
+}

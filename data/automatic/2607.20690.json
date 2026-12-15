@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2607.20690",
+  "doi": null,
+  "title": "Learning to Detect UI Principle Violations via Reinforcement Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "1dd98c94d58337a37e392c28",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2607.20690v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.20690v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.20690",
+  "source_sha256": "5766f9deaac5298b09418aac1a4bc054e793041e49fa3bceeefe242ef0bfb171",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to train a lightweight vision-language model to be an effective critic for generated interfaces",
+    "conclusion": "We train a lightweight vision-language model to serve as an effective critic for generated interfaces."
+  }
+}
