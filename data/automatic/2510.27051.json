@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2510.27051",
+  "doi": null,
+  "title": "Adaptive Data Flywheel: Applying MAPE Control Loops to AI Agent Improvement",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "e20153f5e4f6762cb8bd0318",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2510.27051v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.27051v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.27051",
+  "source_sha256": "e0a48e2dc3f74a5dc4087cd7ba728f4f35ed6806dc5683377cc1388369f277bb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve AI agents",
+    "novelty": "A data flywheel in NVInfo AI"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2607.21967",
+  "doi": null,
+  "title": "When Machines Lie Differently: Detecting AI vs Human Fake News",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "c2a8773b7c3e150c0af06078",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2607.21967v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.21967v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.21967",
+  "source_sha256": "fbb4c072c99b1a8fb6e6fe46497766005c38144cfb3b38e39eb70988ba0fcb74",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A systematic review of the literature on the detection of AI-generated fake news.",
+    "research_problem": "Asymmetric detection of AI-generated fake news",
+    "research_question": "Whether detectability depends on the source of deceptive content",
+    "motivation": "To investigate the asymmetry in detection of misinformation",
+    "conclusion": "Asymmetry in misinformation detection",
+    "key_insight": "AI-generated fake news",
+    "contributions": "Asymmetry in misinformation detection",
+    "methodology": "AI-generated fake news",
+    "key_findings": "AI-generated fake news is detected with near-perfect accuracy"
+  }
+}

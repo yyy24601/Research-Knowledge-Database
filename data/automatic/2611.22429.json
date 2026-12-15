@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2611.22429",
+  "doi": null,
+  "title": "When Neural Collapse Fails to Route: Routing Drift in Continual Learning",
+  "year": 2026,
+  "venue": "BMVC",
+  "ccf": "C",
+  "icore": "A",
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "continual-learning",
+    "modular",
+    "representation-learning"
+  ],
+  "paper_id": "86204f6a7ba37cf3f061e369",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2611.22429v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.22429v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.22429",
+  "source_sha256": "7103a98e96000abe801858075abe96cf80837e5962f8f3376eb1d1adb6d462ec",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a classifier-level correction for routing drift in neural-collapse classifiers.",
+    "motivation": "Learning to learn to learn to learn to learn to learn to learn to learn to learn to learn to learn to learn to learn to learn to learn to learn to learn to learn to learn to learn to learn to learn to learn to learn to"
+  }
+}

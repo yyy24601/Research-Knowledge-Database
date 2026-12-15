@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2612.05668",
+  "doi": null,
+  "title": "Spiked-Wishart Predictive QDA with Empirical-Bayes Prototype Projection for Exemplar-Free Class-Incremental Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "prototype",
+    "prototype-learning",
+    "replay"
+  ],
+  "paper_id": "1d9c5b11908734c5c787682f",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2612.05668v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.05668v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.05668",
+  "source_sha256": "9f72631b196cbc2f8b6f0c39122efe181701152a0c8b4590b96f47dfdec809f9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A single-stage, replay-free analytic CIL classifier with Empirical-Bayes Prototype Projection",
+    "research_problem": "Spiked-Wishart Predictive QDA with Empirical-Bayes Prototype Projection",
+    "novelty": "SW-EBP outperforms state-of-the-art analytic CIL methods",
+    "research_gap": "SUBJECT: Exemplar-free class-incremental learning",
+    "key_insight": "Spiked-Wishart Predictive QDA with Empirical-Bayes Prototype Projection",
+    "contributions": "Spiked-Wishart Predictive QDA with Empirical-Bayes Prototype Projection",
+    "key_findings": "SW-EBP outperforms state-of-the-art analytic CIL methods"
+  }
+}

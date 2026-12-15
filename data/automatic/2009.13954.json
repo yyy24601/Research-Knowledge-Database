@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2009.13954",
+  "doi": "10.1109/tnnls.2021.3054423",
+  "title": "Beneficial Perturbation Network for designing general adaptive artificial intelligence systems",
+  "year": 2022,
+  "venue": "TNNLS",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "5227d426a0c60e1216f07bce",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2009.13954v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2009.13954v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2009.13954",
+  "source_sha256": "23a5b4f33cdb917a314d4982f07b049be98497c5b4fac862cf5a901fcb4b5f44",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to learn a new mapping"
+  }
+}

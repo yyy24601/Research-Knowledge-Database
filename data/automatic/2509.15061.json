@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2509.15061",
+  "doi": null,
+  "title": "Ask-to-Clarify: Resolving Instruction Ambiguity through Multi-turn Dialogue",
+  "year": 2026,
+  "venue": "IROS",
+  "ccf": "C",
+  "icore": "A",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "7a25dad73f48e975e84a5564",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2509.15061v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.15061v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.15061",
+  "source_sha256": "fb954c487436e1031507419a4d4d23b5631108651594dbe6b791fc4389c90eeb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A framework for embodied agents that seamlessly integrates dialogue logic with low-level visual perceptual control.",
+    "conclusion": "Ask-to-Clarify significantly outperforms existing methods"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2502.19644",
+  "doi": "10.1109/tvcg.2025.3549179",
+  "title": "Adaptive Score Alignment Learning for Continual Perceptual Quality Assessment of 360-Degree Videos in Virtual Reality",
+  "year": 2025,
+  "venue": "IEEE Transactions on Visualization and Computer Graphics",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "396af83ced800a563273d6e4",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2502.19644v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.19644v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.19644",
+  "source_sha256": "f8ca1c5a848a23c54048e6b7d550fe771668bcadf4e64f49b61bf37fe6b60690",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "Adaptive Score Alignment Learning",
+    "motivation": "to address the inherent challenges of VR-VQA",
+    "novelty": "Adaptive Score Alignment Learning",
+    "research_gap": "Adaptive Score Alignment Learning",
+    "key_insight": "Adaptive Score Alignment Learning",
+    "contributions": "Adaptive Score Alignment Learning",
+    "methodology": "Adaptive Score Alignment Learning",
+    "key_findings": "Adaptive Score Alignment Learning (ASAL) outperforms recent strong baseline models"
+  }
+}

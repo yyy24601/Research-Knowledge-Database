@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2509.17348",
+  "doi": null,
+  "title": "AIMMerging: Adaptive Iterative Model Merging Using Training Trajectories for Language Model Continual Learning",
+  "year": 2025,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "continual-learning",
+    "model-merging"
+  ],
+  "paper_id": "3b26e6acce0f0d0f42033f65",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2509.17348v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.17348v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.17348",
+  "source_sha256": "48d351bb7a7176456ba5ea7548c515843d4f3f5e68c108a389800c91e35e0227",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Adaptive Iterative Model Merging",
+    "research_gap": "Adaptive Iterative Model Merging",
+    "key_insight": "Adaptive Iterative Model Merging",
+    "contributions": "Adaptive Iterative Model Merging",
+    "methodology": "Adaptive Iterative Model Merging"
+  }
+}

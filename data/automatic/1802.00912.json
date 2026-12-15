@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "1802.00912",
+  "doi": "10.1016/j.media.2021.101997",
+  "title": "Active, Continual Fine Tuning of Convolutional Neural Networks for Reducing Annotation Efforts",
+  "year": 2021,
+  "venue": "Medical Image Analysis",
+  "ccf": "C",
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "67c468cc6ed76702699b553e",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/1802.00912v5",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1802.00912v5",
+  "source_provider": "arxiv",
+  "source_identifier": "1802.00912",
+  "source_sha256": "3a10de0700f066f54511aaede6f3d708f0bf3888055b18d2b31715cf3b7dc60c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To dramatically reduce annotation costs",
+    "conclusion": "A novel method to naturally integrate active learning and transfer learning into a single framework"
+  }
+}

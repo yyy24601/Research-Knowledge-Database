@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2505.24369",
+  "doi": null,
+  "title": "Adversarial Preference Learning for Robust LLM Alignment",
+  "year": 2025,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "ce83637c7f5bb999703adbc4",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2505.24369v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.24369v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.24369",
+  "source_sha256": "a3329e9b5d749e017d5810b43bd05ae54abe16b68f6a8f85a578bd26f7626e73",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Adversarial Preference Learning (APL) is an iterative adversarial training method incorporating three key innovations: direct harmfulness metric based on the model's intrinsic preference probabilities, conditional generative"
+  }
+}

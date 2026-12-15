@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2505.16661",
+  "doi": null,
+  "title": "A Japanese Language Model and Three New Evaluation Benchmarks for Pharmaceutical NLP",
+  "year": 2025,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "909ef40096e3a427e5175275",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2505.16661v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.16661v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.16661",
+  "source_sha256": "a5a97451f26988d520f0761a407c3c690388a0a533276a286b86087e12061a4e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A Japanese domain-specific language model for the pharmaceutical field",
+    "research_question": "domain-specific language model for the pharmaceutical field",
+    "motivation": "to provide reusable evaluation resources for future research in pharmaceutical and healthcare NLP",
+    "novelty": "A domain-specific language model for the pharmaceutical field",
+    "key_insight": "A Japanese domain-specific language model for the pharmaceutical field",
+    "contributions": "A Japanese domain-specific language model for the pharmaceutical field",
+    "methodology": "A Japanese domain-specific language model for the pharmaceutical field",
+    "future_work": "A Japanese domain-specific language model for the pharmaceutical field"
+  }
+}
