@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2606.01873",
+  "doi": null,
+  "title": "G2LoRA: Gradient Orthogonal Low-Rank Adaptation Framework for Graph Continual Learning on Text-Attributed Graphs",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "continual-learning",
+    "parameter-efficient-adaptation",
+    "self-supervised-learning"
+  ],
+  "paper_id": "324219206e90a7143a06b374",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2606.01873v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.01873v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.01873",
+  "source_sha256": "28972bdce070c2e65669cd3ac11ec560b5633bb6d9047b81bf6a45ff77df51a8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "We propose G2LoRA, a continual learning framework for Text-Attributed Graphs.",
+    "motivation": "G2LoRA is a continual learning framework for Text-Attributed Graphs",
+    "novelty": "G2LoRA is a continuous learning framework for Text-Attributed Graphs.",
+    "conclusion": "G2LoRA is a continual learning framework for Text-Attributed Graphs",
+    "key_findings": "G2LoRA is a continuous learning framework for Text-Attributed Graphs"
+  }
+}

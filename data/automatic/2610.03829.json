@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2610.03829",
+  "doi": null,
+  "title": "OncoNoteBERT: A Foundation Representation Model for Natural Language Processing of Real-World Outpatient Oncology Notes",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "representation"
+  ],
+  "paper_id": "2ff6f1c599c417f01257c596",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2610.03829v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.03829v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.03829",
+  "source_sha256": "96df450d385634103cdb2c7986ef13719ff89ca8903d3c1a17b79265b1fa1590",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A local oncology-specific BERT encoder for real-world outpatient oncology notes is a better representation than a generic encoder.",
+    "research_problem": "A local strategy for oncology-specific BERT encoders",
+    "motivation": "To evaluate the performance of oncology-specific BERT encoders",
+    "conclusion": "OncoNote-RadBERT and OncoNote-RadBERT are better than both external encoders for describing the institutional placeholder as a single learnable token.",
+    "contributions": "A local strategy for oncology-specific BERT encoders",
+    "key_findings": "OncoNote-RadBERT achieves perplexity and clinical term tokenisation"
+  }
+}

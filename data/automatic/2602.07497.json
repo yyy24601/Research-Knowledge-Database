@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2602.07497",
+  "doi": "10.1145/3774904.3793007",
+  "title": "From Native Memes to Global Moderation: Cross-Cultural Evaluation of Vision-Language Models for Hateful Meme Detection",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "315653ac5561383e8a5eeb9c",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2602.07497v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.07497v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.07497",
+  "source_sha256": "b0c97be3c8a0d32c90c158d1d8938f78ae335bab87230211d2ab1139bd60f551",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve cross-cultural robustness of vision-language models"
+  }
+}

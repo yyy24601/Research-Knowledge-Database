@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2604.18254",
+  "doi": null,
+  "title": "LeGo-Code: Can Modular Curriculum Learning Advance Complex Code Generation? Insights from Text-to-SQL",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "modular"
+  ],
+  "paper_id": "2c20fdc9283016468b9ddb9e",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2604.18254v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.18254v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.18254",
+  "source_sha256": "66574e0f8578369f574f78d353b4caa468e5b58c12beb216070b2cd6df7e3a4f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a modular learning architecture that improves performance on text-to-sql tasks.",
+    "research_problem": "We propose a modular adapter composition strategy for code-oriented LLMs on Text-to-SQL tasks.",
+    "novelty": "We propose a modular adapter composition strategy that improves performance on Text-to-SQL tasks.",
+    "conclusion": "We propose a modular adapter composition strategy that improves performance on Text-to-SQL tasks.",
+    "research_gap": "We propose a modular adapter composition strategy that improves performance on Text-to-SQL tasks.",
+    "contributions": "We propose a modular adapter composition strategy that improves performance on Text-to-SQL tasks.",
+    "key_findings": "We propose a modular adapter composition strategy that improves performance on Text-to-SQL tasks."
+  }
+}

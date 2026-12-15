@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2607.12042",
+  "doi": null,
+  "title": "SymbOmni: Evolving Agentic Omni Models via Symbolic Concept Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "33fdd04740224080cf83ac9b",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2607.12042v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.12042v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.12042",
+  "source_sha256": "c1403c33170dbe940881d0ea8d0def0fa41b40e49cd6223394bc1dad247fee10",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve visual generation"
+  }
+}

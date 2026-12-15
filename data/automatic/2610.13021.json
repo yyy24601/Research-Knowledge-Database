@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2610.13021",
+  "doi": null,
+  "title": "EmbodiedCLBench: Evaluating Continual Learning for Self-Evolving Embodied Agents",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "33615d675076929019e93347",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2610.13021v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.13021v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.13021",
+  "source_sha256": "34452ea5d84ddd642ce30bb3a86ec7658735c26007a6fcf263bbdf6a2bdc2c09",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "Continual learning capability of self-evolving agents",
+    "motivation": "to evaluate continual learning capability of self-evolving agents",
+    "conclusion": "EmbodiedCLBench provides valuable resources for designing effective self-evolving agents in embodied environments.",
+    "research_gap": "largely confined to non-embodied settings",
+    "key_findings": "Continuous learning capability of self-evolving agents"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2611.26504",
+  "doi": null,
+  "title": "Grid Cells as Spectral Successor Features: A Reusable Basis for Continual Reinforcement Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "335196eac51bd329832119a0",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2611.26504v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.26504v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.26504",
+  "source_sha256": "70498995dcb1459aed5f116ab8fbfaa330bc0f431aa16936ccd8ad88a99018bb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We build a generative model of a state-action pair with eigenvectors of the successor representation as a design principle.",
+    "key_findings": "The long-term return is predicted from the same features as the immediate reward"
+  }
+}

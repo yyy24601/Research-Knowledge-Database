@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2607.04711",
+  "doi": null,
+  "title": "Learning Probabilistic Prompt for Continual Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "parameter-efficient"
+  ],
+  "paper_id": "3514d688c2edca55d91d7adb",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2607.04711v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.04711v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.04711",
+  "source_sha256": "ea3d789fa26fe7725478130a37250478ccdec113cd0e5c87ae843ff942fe3425",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to capture diverse patterns of images across a sequence of tasks",
+    "methodology": "Prompt-based continual learning"
+  }
+}

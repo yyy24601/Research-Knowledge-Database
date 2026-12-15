@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2611.26007",
+  "doi": null,
+  "title": "System-One RSI: Building Muscle Memory for Real-Time Agents through Reasoning-Guided Few-Shot Practice",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "reinforcement-learning"
+  ],
+  "paper_id": "32ff0ffaafd7e03ea7fecc50",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2611.26007v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.26007v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.26007",
+  "source_sha256": "998f89e613486fdf05d37dd4a4d99e881a24fa900a44e13c4d563dc56ab75978",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "System-One Recursive Self-Improvement",
+    "research_question": "We present System-One Recursive Self-Improvement (System-One RSI)",
+    "motivation": "A recursive learning framework for reasoning agents",
+    "key_insight": "System-One Recursive Self-Improvement",
+    "contributions": "System-One Recursive Self-Improvement",
+    "methodology": "System-One Recursive Self-Improvement"
+  }
+}

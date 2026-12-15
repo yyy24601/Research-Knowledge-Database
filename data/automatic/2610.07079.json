@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2610.07079",
+  "doi": null,
+  "title": "Few-Shot Bioactivity Prediction with Meta-Learning under Assay Heterogeneity",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "meta-learning"
+  ],
+  "paper_id": "31bd9ac1879119765f8a6f71",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2610.07079v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.07079v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.07079",
+  "source_sha256": "329e8f800dead6e19f7fa087de11407b9f2f073ae30117e64002f49df1e5e37b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "Meta-learning performance degrades as meta-training tasks become more heterogeneous",
+    "contributions": "Meta-learning performance degrades as meta-training tasks become more heterogeneous"
+  }
+}

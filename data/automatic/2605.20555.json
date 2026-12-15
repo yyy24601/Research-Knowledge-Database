@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2605.20555",
+  "doi": null,
+  "title": "LAPO: KL-Free Logit-Averaged Policy Optimization to Leverage RL and SFT in LLM Post-Training",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "2e0c5aef512a2be414ef04e1",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2605.20555v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.20555v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.20555",
+  "source_sha256": "3e726a92d6d0ba149c32d32328a930dcee0fed603e1e1ed30ad15c6274011783",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Logit-Averaged Policy Optimization",
+    "research_question": "Logit-Averaged Policy Optimization",
+    "motivation": "Logit-Averaged Policy Optimization",
+    "novelty": "Logit-Averaged Policy Optimization",
+    "conclusion": "Logit-Averaged Policy Optimization",
+    "key_insight": "Logit-Averaged Policy Optimization",
+    "contributions": "Logit-Averaged Policy Optimization",
+    "methodology": "Logit-Averaged Policy Optimization",
+    "key_findings": "Logit-Averaged Policy Optimization"
+  }
+}

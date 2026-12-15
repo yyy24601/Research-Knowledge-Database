@@ -1,0 +1,40 @@
+{
+  "arxiv_id": null,
+  "doi": "10.21203/rs.3.rs-11808478/v1",
+  "title": "Keeping pathology AI reliable after deployment: a systematic review and benchmark of shift monitoring, test-time adaptation, continual learning and model merging",
+  "year": 2026,
+  "venue": "Research Square",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "continual-learning",
+    "model-merging"
+  ],
+  "paper_id": "338812dc356195e49c6e0b8d",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://doi.org/10.21203/rs.3.rs-11808478/v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.21203/rs.3.rs-11808478/v1",
+  "source_provider": "crossref",
+  "source_identifier": "10.21203/rs.3.rs-11808478/v1",
+  "source_sha256": "79636283dd68af9c3b875f825d5b8c20060b8d6d1a74c2eb24b5102c52ac67b9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Four families of methods address the problem of a model’s accuracy after deployment.",
+    "research_problem": "Four families of methods address this problem",
+    "research_question": "A review of four families of methods for computational pathology",
+    "motivation": "A review of four families of methods for computational pathology",
+    "novelty": "accuracy measured before release may not hold",
+    "conclusion": "Four families of methods address this problem",
+    "research_gap": "accuracy measured before release may not hold",
+    "key_insight": "Four families of methods address this problem",
+    "contributions": "Four families of methods address this problem",
+    "methodology": "Four families of methods address this problem",
+    "key_findings": "Four families of methods address this problem"
+  }
+}

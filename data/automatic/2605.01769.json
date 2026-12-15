@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2605.01769",
+  "doi": null,
+  "title": "VulKey: Automated Vulnerability Repair Guided by Domain-Specific Repair Patterns",
+  "year": 2026,
+  "venue": "Proceedings of the ACM on Software Engineering",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "2f4c29cb3b3f8fdcd701208d",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2605.01769v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.01769v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.01769",
+  "source_sha256": "b8530d370165d16271b53778c35a0778475eabb3aa4f33a10dfe120b6c7bf916",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to build more effective and reliable AVR tools",
+    "key_findings": "VulKey is a novel three-level abstraction of expert knowledge to guide patch generation"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2612.05200",
+  "doi": null,
+  "title": "SLED-LoRA: Streaming LoRA Expert Discovery for Metadata-Free Continual Adaptation of Large Language Models",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model",
+    "modular",
+    "parameter-efficient"
+  ],
+  "paper_id": "34a6d3dd51b6155b58a278fb",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2612.05200v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.05200v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.05200",
+  "source_sha256": "44cbea0cf2dde2febda2eb0e45e90457ad56eacd729ae83188a4c251fb57a8e7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to enable controlled evaluation"
+  }
+}

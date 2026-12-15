@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2611.11152",
+  "doi": null,
+  "title": "Full Fine-Tuning is not the Problem: Why Adam Fails and SGD Succeeds in Few-Shot CLIP Adaptation",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "35767610c1aedd514545c26c",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2611.11152v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.11152v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.11152",
+  "source_sha256": "da478dad797db435c73487ada12c256d40225f07a120448f3739233482834b25",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Few-shot CLIP adaptation",
+    "research_question": "We trace this collapse to unreliable support-set preconditioning.",
+    "motivation": "To prove that parameterization is not parameterization",
+    "conclusion": "We show that parameterization with optimization is the main source of failure in few-shot CLIP adaptation.",
+    "research_gap": "We show that this conclusion conflates parameterization with optimization.",
+    "contributions": "We show that this conclusion conflates parameterization with optimization",
+    "key_findings": "We show that this conclusion conflates parameterization with optimization."
+  }
+}

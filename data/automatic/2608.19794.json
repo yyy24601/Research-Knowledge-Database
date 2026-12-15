@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2608.19794",
+  "doi": null,
+  "title": "Towards general embodied intelligence: integrating large language models, knowledge bases, and reasoning capabilities to build the next generation of AI agents",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "2fd6a449ada38fde90139be0",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2608.19794v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.19794v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.19794",
+  "source_sha256": "52b2dbbce52b18fc8ba36caa06b077631b0853da41bf298bd28c62e09e7d0889",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A conceptual framework for integrating large language models, logical reasoning, and physical embodiment.",
+    "research_problem": "A conceptual framework for embodied intelligence",
+    "research_question": "The evolution of large language models",
+    "motivation": "to explore the evolution of large language models",
+    "novelty": "A conceptual framework for embodied intelligence",
+    "conclusion": "A conceptual framework for embodied intelligence",
+    "key_insight": "A conceptual framework for embodied intelligence",
+    "contributions": "A conceptual framework for perception, reasoning, and action",
+    "methodology": "A conceptual framework for perception, reasoning, and action",
+    "key_findings": "A conceptual framework for embodied intelligence"
+  }
+}

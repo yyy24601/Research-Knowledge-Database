@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2602.22479",
+  "doi": null,
+  "title": "Efficient Continual Learning in Language Models via Thalamically Routed Cortical Columns",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "32625a2f7c0915c9ca6221b4",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2602.22479v6",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.22479v6",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.22479",
+  "source_sha256": "9bbe3628ad65c59cb16c78d762be296aee63b9d621836618af62a31efb81a16b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To improve task-boundary modeling quality and substantially reduce cumulative forgetting",
+    "novelty": "TRC$2$ (Thalamically Routed Cortical Columns)",
+    "conclusion": "TRC$2$ (Thalamically Routed Cortical Columns) improves task-boundary modeling quality and substantially reduces cumulative forgetting"
+  }
+}

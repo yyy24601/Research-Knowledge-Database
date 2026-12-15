@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2609.10776",
+  "doi": null,
+  "title": "A Bellman Optimality Equation for Plasticity",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "2dbd343aefc9c263727bfa0c",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2609.10776v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.10776v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.10776",
+  "source_sha256": "b2ad3b01f15e13e3f2d9a87b0d1938cbc64f3343d3048e62055bcbe7213cc35f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A Bellman optimality equation for optimizing plasticity in Markov decision processes.",
+    "research_question": "The optimization of plasticity within Markov decision processes",
+    "novelty": "The Bellman optimality equation for optimizing plasticity",
+    "conclusion": "The Bellman optimality equation for optimizing plasticity is similar to previous work for empowerment.",
+    "research_gap": "No research addressing the optimization of plasticity under this new definition",
+    "key_findings": "A Bellman optimality equation for optimizing plasticity"
+  }
+}

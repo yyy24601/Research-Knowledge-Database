@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2608.18386",
+  "doi": null,
+  "title": "TTSD-FAR: Test-Time Self-Distillation with Fisher-Anchored Restoration for Missing-Modality Emotion Recognition in LVLMs",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "regularization"
+  ],
+  "paper_id": "310338a08c1b1b27e02b55d7",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2608.18386v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.18386v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.18386",
+  "source_sha256": "5cb6503e4a4dae840962d9545ff9d34115e012ee78640fd82c30dfbbbdd0c8ea",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a unified adaptation-restoration design for multimodal emotion recognition under arbitrary missing modalities.",
+    "research_problem": "adaptive low-rank student under 0%-50% missing modalities",
+    "motivation": "to improve multimodal emotion recognition",
+    "research_gap": "entropy minimization or perplexity reduction",
+    "key_insight": "adaptive low-rank student",
+    "contributions": "unified adaptation-restoration design"
+  }
+}

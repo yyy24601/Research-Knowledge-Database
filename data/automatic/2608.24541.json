@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2608.24541",
+  "doi": null,
+  "title": "Hierarchical Prototype-Memory Adaptation of SAM for Surgical Instrument Segmentation",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "32dbaba7fb4546841e1f03ca",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2608.24541v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.24541v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.24541",
+  "source_sha256": "c40803c4ed17f6ca2e561c670dd72dfa676b8ad84ec6448272cd8be42acc6ac9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A Hierarchical Prototype-Memory Adaptation Framework for Segment Anything Models",
+    "motivation": "to improve the performance of foundation models",
+    "conclusion": "HPMA is a Hierarchical Prototype-Memory Adaptation framework for Segment Anything Model"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2607.15004",
+  "doi": null,
+  "title": "CosFly-VLA: A Spatially Aware Vision-Language-Action Model for UAV Tracking",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "2db0a7dbf667ae2542d6f5ad",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2607.15004v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.15004v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.15004",
+  "source_sha256": "2ad0e509fd1846215d7ed4f39ca124a5444b6508ca3b816299597d9ba10be5e5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To train a spatially aware VLA policy"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2610.33496",
+  "doi": null,
+  "title": "FedSEAM: Federated Continual Learning of LLMs via Subspace Expert Agreement Merging",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "continual-learning",
+    "model-merging",
+    "modular"
+  ],
+  "paper_id": "2e8eda5d980cad6da8dd26dd",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2610.33496v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.33496v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.33496",
+  "source_sha256": "df6fd62eaaa59b12b012ba7ee610197652445f75871a1fb92870e0b76ea724ab",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "FedSEAM is a federated continual learning framework that selectively shares its knowledge across tasks and clients without sharing their data while retaining knowledge of earlier tasks.",
+    "motivation": "A federated continual learning framework"
+  }
+}

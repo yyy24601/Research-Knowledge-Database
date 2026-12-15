@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2605.08098",
+  "doi": "10.1016/j.matdes.2026.116545",
+  "title": "Reinforcement learning for inverse silhouette design and rapid laser cutting of compact parallelogram quad kirigami prototypes",
+  "year": 2026,
+  "venue": "Materials &amp; Design",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "distribution-alignment",
+    "prototype-learning"
+  ],
+  "paper_id": "2db076b210448002f6556120",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2605.08098v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.08098v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.08098",
+  "source_sha256": "82dde89430cc4563e21f0cef4ba69e456cf3aa62998ed0ba51e4a59132f8eaa7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "RL-Kirigami is an inverse design framework for kirigami metamaterials."
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2608.18017",
+  "doi": null,
+  "title": "Can Large Language Models Explain Flight Safety Events? A Prior-Guided Semantic LLM-based Approach",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "2bf7f994cbf3b8d8ce1a8ea7",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2608.18017v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.18017v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.18017",
+  "source_sha256": "6cf263b759fc162a157abd427358dd3818f4d57a0eeb4646aebffc097e60e609",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To overcome domain knowledge"
+  }
+}

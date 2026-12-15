@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2605.20159",
+  "doi": null,
+  "title": "Interpretable Computer Vision for Defect Detection in X-ray Tomography of Aerospace SiC/SiC Composites",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "2d748508dae7b9836f867212",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2605.20159v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.20159v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.20159",
+  "source_sha256": "5bf880165e378ae3e19af5cd45b74e38a569cdb2aee223cfc2b024d9f3616a45",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel convolutional framework for XCT inspection that integrates case-based explanations with a novel model for defect detection."
+  }
+}

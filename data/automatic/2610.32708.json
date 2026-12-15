@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2610.32708",
+  "doi": null,
+  "title": "Score-Preserving Continual Lasso under Task Shift",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "2ea8850f30d64d0493b1dcd6",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2610.32708v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.32708v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.32708",
+  "source_sha256": "0c6a55dcf25663db2a126713bb4ab00ea1251737ee52a736d0935c43c4dba8ef",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Continuous learning for high-dimensional sparse linear regression",
+    "research_question": "We study continual learning for high-dimensional sparse linear regression",
+    "contributions": "Continuous learning for high-dimensional sparse linear regression"
+  }
+}

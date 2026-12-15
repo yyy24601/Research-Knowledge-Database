@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2608.29923",
+  "doi": null,
+  "title": "Towards Continual Test-Time Adaptation of Vision-Language Models in Open-Vocabulary Semantic Segmentation",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "31f217a13cde92a6d2d139ca",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2608.29923v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.29923v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.29923",
+  "source_sha256": "18810d47c1f014ad9660aba68f1e7f2594badbf6cab0bdc90db799ad40b35fa2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Diversify, Anchor, and Filter",
+    "research_question": "We propose Diversify, Anchor, and Filter (DAF)",
+    "motivation": "entropy minimization drives patch-level class collapse",
+    "conclusion": "We propose Diversify, Anchor, and Filter (DAF)",
+    "key_insight": "Diversify, Anchor, and Filter",
+    "contributions": "Diversify, Anchor, and Filter",
+    "methodology": "Diversify, Anchor, and Filter",
+    "key_findings": "Diversify, Anchor, and Filter"
+  }
+}

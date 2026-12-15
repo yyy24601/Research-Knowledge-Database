@@ -1,0 +1,39 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1088/2057-1976/aeb67b",
+  "title": "A fuzzy-enhanced broad learning framework with minority-class ensemble for ECG arrhythmia classification",
+  "year": 2026,
+  "venue": "Biomedical Physics & Engineering Express",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "3239647a25598ea2c7c6dde7",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://doi.org/10.1088/2057-1976/aeb67b",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1088/2057-1976/aeb67b",
+  "source_provider": "crossref",
+  "source_identifier": "10.1088/2057-1976/aeb67b",
+  "source_sha256": "0aefaf8d53f88de6c9ab9ec70daddaa323462553dcaa696f44970781e27c620c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A combinational improvement framework based on broad learning system (BLS)-based electrocardiogram classification methods.",
+    "research_problem": "A combinational improvement framework built upon broad learning system (BLS)-based Electrocardiogram (ECG) arrhythmia classification methods",
+    "research_question": "A combinational improvement framework built upon broad learning system (BLS)-based Electrocardiogram (ECG) arrhythmia classification methods",
+    "motivation": "A combinational improvement framework built upon broad learning system (BLS)-based Electrocardiogram (ECG) arrhythmia classification methods",
+    "novelty": "A combinational improvement framework built upon broad learning system (BLS)-based Electrocardiogram (ECG) arrhythmia classification methods",
+    "conclusion": "A combinational improvement framework built upon broad learning system (BLS)-based Electrocardiogram (ECG) arrhythmia classification methods",
+    "research_gap": "A combinational improvement framework built upon broad learning system (BLS)-based Electrocardiogram (ECG) arrhythmia classification methods",
+    "key_insight": "A combinational improvement framework built upon broad learning system (BLS)-based Electrocardiogram (ECG) arrhythmia classification methods",
+    "contributions": "A combinational improvement framework built upon broad learning system (BLS)-based Electrocardiogram (ECG) arrhythmia classification methods",
+    "methodology": "A combinational improvement framework built upon broad learning system (BLS)-based Electrocardiogram (ECG) arrhythmia classification methods",
+    "key_findings": "A combinational improvement framework built upon broad learning system (BLS)-based Electrocardiogram (ECG) arrhythmia classification methods"
+  }
+}

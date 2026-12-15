@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2612.04441",
+  "doi": null,
+  "title": "SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "3236ed9d8bef909698471442",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2612.04441v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.04441v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.04441",
+  "source_sha256": "78fa2b909a41e40c14d4beb1daaabff8cecee1e2469d5f0cc9b8674ce85c7536",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new tool for enhancing the performance of a large language model agent by leveraging production feedback.",
+    "motivation": "SkillTide automates training, evaluation, and deployment workflows on an enterprise machine learning platform",
+    "novelty": "SkillTide automates training, evaluation, and deployment workflows on an enterprise machine learning platform by evolving its skills from production feedback.",
+    "conclusion": "We present SkillTide, which manages a platform agent by evolving its skills from production feedback.",
+    "contributions": "SkillTide automates training, evaluation, and deployment workflows on an enterprise machine learning platform",
+    "key_findings": "We propose a new model for ML that enables the development of reusable task procedures."
+  }
+}

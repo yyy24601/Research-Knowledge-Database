@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2612.05241",
+  "doi": null,
+  "title": "Zero-Shot and Few-Shot Detection of Parkinson's Disease from Hand-Drawn Wave and Spiral Patterns Using CLIP",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "328148955b365f5d0192b993",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2612.05241v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.05241v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.05241",
+  "source_sha256": "18aa7831388c1f272796552e884b44b5deba10060e0c9cfcb5552a0d3c5ce0b0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel method for detecting PD using hand-drawn wave and spiral patterns.",
+    "motivation": "To improve the accuracy of PD detection using hand-drawn wave and spiral patterns.",
+    "novelty": "The CLIP model achieves better accuracy on wave drawings and spiral drawings than the zero-shot model.",
+    "research_gap": "A few-shot model for PD detection",
+    "contributions": "CLIP model for PD detection",
+    "key_findings": "A few-shot model achieves better accuracy on wave drawings and spiral drawings"
+  }
+}

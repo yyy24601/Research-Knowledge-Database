@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2610.12744",
+  "doi": null,
+  "title": "Static Gradient Attribution Underperforms a Density-Matched Random Mask on Loss-Based Forgetting Within LoRA B-Matrix",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "2fb7cb53e9f5d2785d448615",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2610.12744v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.12744v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.12744",
+  "source_sha256": "916270abccc59ca6644697d47441b216991c9bbbefc4c08f2c20c326f480de9a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "key_insight": "Random masks achieve lower loss-based backward transfer than gradient attribution",
+    "contributions": "Random masks achieve lower loss-based backward transfer than gradient attribution"
+  }
+}

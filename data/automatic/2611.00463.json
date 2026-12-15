@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2611.00463",
+  "doi": null,
+  "title": "Exo: An Architecture for Self-Improving Systems at Runtime",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "312cfa2b88b5386e9addf5ed",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2611.00463v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.00463v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.00463",
+  "source_sha256": "bc0188e0e5435e1cb71684e05874deee14647dda7c589cfbaf2854e89a4c711c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve agent harnesses"
+  }
+}

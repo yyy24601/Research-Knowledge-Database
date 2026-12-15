@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2603.10651",
+  "doi": null,
+  "title": "Interleaving Scheduling and Motion Planning with Incremental Learning of Symbolic Space-Time Motion Abstractions",
+  "year": 2026,
+  "venue": "Proceedings of the International Conference on Automated Planning and Scheduling",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "2ea318619d39afc825448088",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2603.10651v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.10651v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.10651",
+  "source_sha256": "bec19dccee744930ea43df9258a2ff71de8fecba922bed12cf05ad0192c2ff63",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel framework for task and motion planning for multi-object navigation in shared workspaces.",
+    "research_problem": "Scheduling and Motion Planning",
+    "research_question": "Scheduling and Motion Planning for multi-object navigation in shared workspaces",
+    "motivation": "to generate feasible, collision-free execution plans",
+    "key_insight": "Scheduling and Motion Planning",
+    "contributions": "A novel solution framework for task and motion planning",
+    "key_findings": "A novel solution framework for task and motion planning for multi-object navigation in shared workspaces"
+  }
+}

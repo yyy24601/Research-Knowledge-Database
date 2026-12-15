@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2608.01475",
+  "doi": null,
+  "title": "Plasticity of Growing and Elastic Neural Networks in Online Continual Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "310619e2662d50fce8f818bb",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2608.01475v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.01475v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.01475",
+  "source_sha256": "b32dc3b8db38afe3b37edf35822a1aa163d91dbf930fa73e8b999e88a3d9d486",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We study the plasticity of several foundational growing and elastic neural networks in online continual learning.",
+    "motivation": "to study the plasticity of foundational growing and elastic neural networks in online continual learning",
+    "conclusion": "We study the plasticity of several foundational growing and elastic neural networks in online continual learning.",
+    "key_insight": "We study the plasticity of several foundational growing and elastic neural networks in online continual learning.",
+    "contributions": "We study the plasticity of several foundational growing and elastic neural networks in online continual learning.",
+    "methodology": "adaptive growing and elastic neural networks",
+    "key_findings": "We study the plasticity of several foundational growing and elastic neural networks in online continual learning."
+  }
+}

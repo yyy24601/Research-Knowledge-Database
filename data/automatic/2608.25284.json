@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2608.25284",
+  "doi": null,
+  "title": "Generative Action-Chunk Sampling for Adaptive Stiffness Control in Physical Human-Robot Collaboration",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "2ed1811a782ce3d5bfa1349f",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2608.25284v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.25284v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.25284",
+  "source_sha256": "e189a155420390d13e067a974fad06be597909df750f3e0b53d251d5309e3d8d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A generative stiffness framework based on generative action-chunk sampling.",
+    "research_question": "A generative stiffness framework based on generative action-chunk sampling",
+    "motivation": "A generative stiffness framework for physical human-robot collaboration",
+    "novelty": "A generative stiffness framework based on generative action-chunk sampling",
+    "research_gap": "A generative stiffness framework based on generative action-chunk sampling",
+    "key_insight": "generative action-chunk sampling",
+    "methodology": "generative action-chunk sampling",
+    "key_findings": "Variation among action chunks increases the robot's stiffness and damping."
+  }
+}

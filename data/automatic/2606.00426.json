@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2606.00426",
+  "doi": null,
+  "title": "Canonicalized Stable-List Replay for Private Federated Continual Learning over Language-Model Embeddings",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "continual-learning",
+    "distribution-alignment",
+    "replay"
+  ],
+  "paper_id": "2eaf5101529e63f583cfad85",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2606.00426v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.00426v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.00426",
+  "source_sha256": "d5668b2352589217f70242eff223fcb07ac5dc6ef465b6439cd2d65589bd9627",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel method for identifying candidate replay summaries using public anchor sentences.",
+    "research_problem": "Canonicalized Stable-List Replay",
+    "research_question": "We propose Canonicalized Stable-List Replay (CSLR)",
+    "motivation": "To improve the final average task metric",
+    "conclusion": "We propose Canonicalized Stable-List Replay (CSLR)",
+    "key_insight": "Canonicalized Stable-List Replay",
+    "contributions": "Canonicalized Stable-List Replay",
+    "methodology": "Canonicalized Stable-List Replay"
+  }
+}

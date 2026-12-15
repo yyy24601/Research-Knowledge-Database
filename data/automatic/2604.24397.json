@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2604.24397",
+  "doi": null,
+  "title": "Few-Shot Cross-Device Transfer for Quantum Noise Modeling on Real Hardware",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "transfer-learning"
+  ],
+  "paper_id": "2eae0e1c95b53e873b35ffcd",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2604.24397v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.24397v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.24397",
+  "source_sha256": "beb361aad8655f2468e64bf8122c6929c962d12fe850c2c92f8b8fbf5c073654",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We train a residual neural network on a quantum device to map noisy to ideal output distributions.",
+    "motivation": "to learn and fine-tune quantum noise"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2602.06391",
+  "doi": null,
+  "title": "POINTS-GUI-G: GUI-Grounding Journey",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "3141a5c57fe8c2fd501c4dcc",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2602.06391v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.06391v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.06391",
+  "source_sha256": "852813305299178baeda3540cbad539dc30b840681e7bbdaed34dac1341dc0de",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to master the full technical pipeline",
+    "key_insight": "POINTS-GUI-G-8B",
+    "contributions": "POINTS-GUI-G-8B",
+    "methodology": "POINTS-GUI-G-8B"
+  }
+}
