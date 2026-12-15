@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2311.18630",
+  "doi": null,
+  "title": "SATHUR: Self Augmenting Task Hallucinal Unified Representation for Generalized Class Incremental Learning",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "representation"
+  ],
+  "paper_id": "922a3ec2c2583d557c908f9d",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2311.18630v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2311.18630v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2311.18630",
+  "source_sha256": "fa186981df9d66fcccb34ff74b7a9446e477881effa4e6d7930e7dd43e68e395",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel method for class incremental learning that re-initializes the GWR network at each incremental step.",
+    "research_question": "re-initializes the GWR network at each incremental step",
+    "motivation": "to improve GWR's classification performance",
+    "novelty": "re-initializes the GWR network at each incremental step",
+    "conclusion": "We propose a new method for generalized class incremental learning",
+    "contributions": "Self Augmenting Task Hallucinal Unified Representation",
+    "key_findings": "Self Augmenting Task Hallucinal Unified Representation"
+  }
+}

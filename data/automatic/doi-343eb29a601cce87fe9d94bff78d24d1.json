@@ -1,0 +1,31 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/tkde.2025.3544605",
+  "title": "CGoFed: Constrained Gradient Optimization Strategy for Federated Class Incremental Learning",
+  "year": 2025,
+  "venue": "IEEE Transactions on Knowledge and Data Engineering",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "c15ca475b516f6fe085f626d",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://openalex.org/W4407900318",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W4407900318",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W4407900318",
+  "source_sha256": "c4a95b83129b36c34037ec9b9d8e3c50c1ab09607c4577fae7808651cab13736",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel gradient update and cross-task gradient regularization for federated class incremental learning"
+  }
+}

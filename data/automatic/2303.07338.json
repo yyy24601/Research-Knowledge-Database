@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2303.07338",
+  "doi": null,
+  "title": "Revisiting Class-Incremental Learning with Pre-Trained Models: Generalizability and Adaptivity are All You Need",
+  "year": 2023,
+  "venue": "arXiv23",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "foundation-model"
+  ],
+  "paper_id": "0e9b0bd59faf4508ced611d3",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2303.07338v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.07338v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.07338",
+  "source_sha256": "69771b76318e78fbd1fdc113acf11f4d70f26a17c0d67ee73fe996ac20d1083f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a general framework for class-incremental learning with pre-trained models and propose four new benchmarks for assessment.",
+    "research_problem": "Class-incremental learning with PTMs",
+    "motivation": "adaptivity for model updating and generalizability for knowledge transferring",
+    "research_gap": "adaptivity for model updating and generalizability for knowledge transferring"
+  }
+}

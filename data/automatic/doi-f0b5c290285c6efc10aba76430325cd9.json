@@ -1,0 +1,37 @@
+{
+  "arxiv_id": null,
+  "doi": "10.52202/079017-2421",
+  "title": "Continual Audio-Visual Sound Separation",
+  "year": 2024,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "f5be7bcd6f9eef638e6eff7d",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://openalex.org/W4415796831",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W4415796831",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W4415796831",
+  "source_sha256": "9d622db9e7acfc675593e634f6244cb6e607b54d6ee5e755979d01a13fb74ad0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel continual audio-visual sound separation task.",
+    "research_problem": "Continuous audio-visual sound separation task",
+    "research_question": "A novel continual audio-visual sound separation task",
+    "novelty": "A novel continual audio-visual sound separation task",
+    "conclusion": "A novel continual audio-visual sound separation task",
+    "research_gap": "A novel continual audio-visual sound separation task",
+    "key_insight": "A novel continual audio-visual sound separation task",
+    "contributions": "A novel continual audio-visual sound separation task",
+    "methodology": "A novel continual audio-visual sound separation task",
+    "key_findings": "A novel continual audio-visual sound separation task"
+  }
+}

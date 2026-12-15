@@ -1,0 +1,35 @@
+{
+  "arxiv_id": null,
+  "doi": "10.21437/interspeech.2022-10063",
+  "title": "CTRL: Continual Representation Learning to Transfer Information of Pre-trained for WAV2VEC 2.0",
+  "year": 2022,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "CLRD",
+    "foundation-model",
+    "representation",
+    "transfer"
+  ],
+  "paper_id": "5db2097e11569492f5fc1129",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://openalex.org/W4297841660",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W4297841660",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W4297841660",
+  "source_sha256": "585c66815ad5169bf5961985d5e6c4181edcc020bad43565164eda977df61b69",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "We present continual representation learning (CTRL)",
+    "motivation": "to train on multiple domains",
+    "conclusion": "We present continual representation learning (CTRL)",
+    "research_gap": "We present continual representation learning (CTRL)",
+    "key_findings": "Continuous representation learning (CTRL)"
+  }
+}

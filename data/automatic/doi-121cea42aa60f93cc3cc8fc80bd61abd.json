@@ -1,0 +1,32 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/cvpr52733.2024.01223",
+  "title": "Traceable Federated Continual Learning",
+  "year": 2024,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "fe6d1e5f5ed110105734a515",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://openalex.org/W4402753562",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W4402753562",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W4402753562",
+  "source_sha256": "60b573d73ba0d74e3bf24d817685244acaaf256fa313fc7497113411b4296edc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Traceable Federated Continual Learning",
+    "research_question": "Traceable Federated Continual Learning",
+    "motivation": "to achieve collaborative model training among clients that own dynamic data",
+    "research_gap": "Traceable Federated Continual Learning"
+  }
+}

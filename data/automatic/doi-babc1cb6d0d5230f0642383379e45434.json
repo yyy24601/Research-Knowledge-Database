@@ -1,0 +1,34 @@
+{
+  "arxiv_id": null,
+  "doi": "10.21437/interspeech.2020-2962",
+  "title": "Continual Learning in Automatic Speech Recognition",
+  "year": 2020,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "a8a3e426f26013387577ef66",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://openalex.org/W3097968133",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W3097968133",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W3097968133",
+  "source_sha256": "653ed92196bfcf13bc8d2f25a18dc4ef363668246ad900d617f544b1f83db7e6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Continuous learning observed in real life",
+    "novelty": "No loss of performance",
+    "conclusion": "No loss of performance on the original domain",
+    "research_gap": "No loss of performance on the original domain",
+    "contributions": "Continuous learning observed in real life",
+    "key_findings": "No loss of performance on the original domain"
+  }
+}

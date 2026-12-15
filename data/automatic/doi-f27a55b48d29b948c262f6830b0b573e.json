@@ -1,0 +1,31 @@
+{
+  "arxiv_id": null,
+  "doi": "10.21437/interspeech.2020-1797",
+  "title": "Continual Learning for Multi-Dialect Acoustic Models",
+  "year": 2020,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "02505041b1f05ce1233f2c4a",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://openalex.org/W3091787298",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W3091787298",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W3091787298",
+  "source_sha256": "6dd5f509ebb1066cc05104d5ffc7bb32f0462d504bab99a4054c49ff8309799d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a sequential transfer learning method for multi-dialect acoustic models that minimize the WER gap between the best and worst case.",
+    "motivation": "to improve neural network acoustic models",
+    "novelty": "Using loss functions that mitigate catastrophic forgetting"
+  }
+}

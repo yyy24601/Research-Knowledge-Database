@@ -1,0 +1,35 @@
+{
+  "arxiv_id": null,
+  "doi": "10.21437/interspeech.2022-10500",
+  "title": "Rainbow Keywords: Efficient Incremental Learning for Online Spoken Keyword Spotting",
+  "year": 2022,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "168e8fbceca6e1ad28f2f771",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://openalex.org/W4224329471",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W4224329471",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W4224329471",
+  "source_sha256": "924fb9f22ff0a1747ba201c86b3ee49e096f236e60899f6d88e46f00e6c5cb1e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel diversity-aware incremental learning method named Rainbow Keywords (RK) is proposed.",
+    "research_question": "A novel diversity-aware incremental learning method named Rainbow Keywords (RK)",
+    "motivation": "to alleviate catastrophic forgetting",
+    "novelty": "A novel diversity-aware incremental learning method named Rainbow Keywords (RK)",
+    "research_gap": "diversity-aware incremental learning",
+    "contributions": "A novel diversity-aware incremental learning method named Rainbow Keywords",
+    "key_findings": "A novel diversity-aware incremental learning method named Rainbow Keywords (RK)"
+  }
+}

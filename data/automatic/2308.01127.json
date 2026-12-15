@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2308.01127",
+  "doi": null,
+  "title": "DiffusePast: Diffusion-based Generative Replay for Class Incremental Semantic Segmentation",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "0182b23e80f1eb682eb69c1a",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2308.01127v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2308.01127v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2308.01127",
+  "source_sha256": "f827dad1a3042f0dd0695115fa2a2e8eeb8222bbd9f5ebee83be29569eb681e1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel framework for generative replay that generates semantically accurate images with more reliable masks.",
+    "motivation": "to address the issues of catastrophic forgetting and privacy concerns"
+  }
+}

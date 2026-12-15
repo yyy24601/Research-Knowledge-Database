@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2403.18291",
+  "doi": null,
+  "title": "Towards Non-Exemplar Semi-Supervised Class-Incremental Learning",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "f221bc0a0367e5e65f65bfd6",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2403.18291v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.18291v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.18291",
+  "source_sha256": "11d9fd9344df7075730d04de6f09d36a767a4877b13001d80606b64e69c1b4b8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to learn new classes",
+    "novelty": "Semi-IPC outperforms advanced exemplar-based methods",
+    "key_insight": "Semi-supervised class-incremental learning",
+    "methodology": "Semi-supervised CIL framework",
+    "key_findings": "Semi-IPC outperforms advanced exemplar-based methods"
+  }
+}

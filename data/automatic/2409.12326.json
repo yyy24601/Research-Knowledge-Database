@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2409.12326",
+  "doi": null,
+  "title": "ReFu: Recursive Fusion for Exemplar-Free 3D Class-Incremental Learning",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "f8df42ac22da03c1ccdffc0c",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2409.12326v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.12326v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.12326",
+  "source_sha256": "f2c5abab9696cdcc7837339435679bf5f4ad008d94457534f48b8b071e151420",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "exemplar-free 3D Class-Incremental Learning",
+    "research_gap": "exemplar-free 3D Class-Incremental Learning"
+  }
+}

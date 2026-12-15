@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2408.12161",
+  "doi": null,
+  "title": "Rebalancing Multi-Label Class-Incremental Learning",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "f499b314034ffadef2e481b2",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2408.12161v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2408.12161v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2408.12161",
+  "source_sha256": "482139ee68f8941fee1a3801fd78e4f4ceae54ced20887f48948678f91084921",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Rebalance framework for both the Loss and Label levels",
+    "motivation": "to address the issue",
+    "novelty": "Asymmetric knowledge distillation and online relabeling",
+    "key_insight": "Rebalance framework for both the Loss and Label levels"
+  }
+}

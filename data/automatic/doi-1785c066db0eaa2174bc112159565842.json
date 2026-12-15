@@ -1,0 +1,41 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1016/j.comnet.2025.111448",
+  "title": "Explainable federated class incremental learning for Encrypted Network Traffic classification",
+  "year": 2025,
+  "venue": "Computer Networks",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "92a3f5f699450a1f3d16a0f7",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://openalex.org/W4411449385",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W4411449385",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W4411449385",
+  "source_sha256": "c7379383c6d80825741b0cce36ab639ac94cc7dcfcb53dc811783fd15b1c9a61",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a Federated Class Incremental Learning framework that integrates Class Incremental Learning and Federated Learning for network TC while incorporating a comprehensive eXplainable Artificial Intelligence methodology.",
+    "research_problem": "A Federated Class Incremental Learning framework",
+    "research_question": "We propose a Federated Class Incremental Learning framework that integrates Class Incremental Learning and Federated Learning for network TC while incorporating a comprehensive eXplainable Artificial Intelligence methodology",
+    "motivation": "A framework for decentralized privacy-preserving network classification",
+    "novelty": "We propose a Federated Class Incremental Learning framework that integrates Class Incremental Learning and Federated Learning for network TC while incorporating a comprehensive eXplainable Artificial Intelligence methodology, tackling the",
+    "conclusion": "We propose a Federated Class Incremental Learning framework that integrates Class Incremental Learning and Federated Learning for network TC while incorporating a comprehensive eXplainable Artificial Intelligence methodology.",
+    "research_gap": "We propose a Federated Class Incremental Learning framework that integrates Class Incremental Learning and Federated Learning for network TC while incorporating a comprehensive eXplainable Artificial Intelligence methodology",
+    "key_insight": "A Federated Class Incremental Learning framework",
+    "contributions": "We propose a Federated Class Incremental Learning framework that integrates Class Incremental Learning and Federated Learning for network TC while incorporating a comprehensive eXplainable Artificial Intelligence methodology",
+    "methodology": "A Federated Class Incremental Learning framework",
+    "key_findings": "We propose a Federated Class Incremental Learning framework that integrates Class Incremental Learning and Federated Learning for network TC while incorporating a comprehensive eXplainable Artificial Intelligence methodology"
+  }
+}

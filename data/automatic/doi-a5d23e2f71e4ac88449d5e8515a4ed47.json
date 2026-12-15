@@ -1,0 +1,35 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/icassp43922.2022.9746488",
+  "title": "Progressive Continual Learning for Spoken Keyword Spotting",
+  "year": 2022,
+  "venue": "ICASSP",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "1ae6ae98c675342a5859e1a9",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://openalex.org/W4221159370",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W4221159370",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W4221159370",
+  "source_sha256": "4769f2ebd9b32f47449df200cd700c3bbbadd3f2d97c565adfb41aae76dde013",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A progressive continual learning strategy for small-footprint spoken keyword spotting",
+    "motivation": "A progressive continual learning strategy for small-footprint spoken keyword spotting",
+    "novelty": "A progressive continual learning strategy for small-footprint spoken keyword spotting",
+    "key_insight": "A progressive continual learning strategy for small-footprint spoken keyword spotting",
+    "contributions": "A progressive continual learning strategy for small-footprint spoken keyword spotting",
+    "methodology": "A progressive continual learning strategy for small-footprint spoken keyword spotting",
+    "key_findings": "A progressive continual learning strategy for small-footprint spoken keyword spotting"
+  }
+}

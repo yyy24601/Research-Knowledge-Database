@@ -1,0 +1,30 @@
+{
+  "arxiv_id": null,
+  "doi": "10.21437/interspeech.2022-11093",
+  "title": "Online Continual Learning of End-to-End Speech Recognition Models",
+  "year": 2022,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "d9c1175eb8fba83f83fd56af",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://openalex.org/W4296070390",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W4296070390",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W4296070390",
+  "source_sha256": "b8f748d9fd2237f672fcc24e6a75fdcc1184052519ba3694fa344ebdf42cbf0e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose an experimental setting for textitonline continual learning for automatic speech recognition of a single task.",
+    "conclusion": "We propose an experimental setting for textitonline continual learning for automatic speech recognition of a single task."
+  }
+}

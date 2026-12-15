@@ -1,0 +1,29 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/icassp49357.2023.10095147",
+  "title": "Weight Averaging: A Simple Yet Effective Method to Overcome Catastrophic Forgetting in Automatic Speech Recognition",
+  "year": 2023,
+  "venue": "ICASSP",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "79ac3252f03ec828da3b77e0",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://openalex.org/W4372267211",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W4372267211",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W4372267211",
+  "source_sha256": "7ea4f98b8c4d09c3f7e5b995defa17bd085a3d45b9faef7f4dc32919eb8a979f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Adapting a trained Automatic Speech Recognition model to new tasks results in catastrophic forgetting of old tasks",
+    "motivation": "to overcome catastrophic forgetting"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2409.07757",
+  "doi": null,
+  "title": "From Uncertainty to Clarity: Uncertainty-Guided Class-Incremental Learning for Limited Biomedical Samples via Semantic Expansion",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "modular",
+    "uncertainty"
+  ],
+  "paper_id": "f34d38054945a076c0d58fa7",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2409.07757v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.07757v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.07757",
+  "source_sha256": "dc80f19c87a6b6877f65bd5f95fde514298e1a8f7a25bb478a12a75ccbcaeedf",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to tackle the challenges of class incremental learning"
+  }
+}

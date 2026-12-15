@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2405.15157",
+  "doi": null,
+  "title": "Rethinking Class-Incremental Learning from a Dynamic Imbalanced Learning Perspective",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "ff8005dec96523abcb3f19d8",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2405.15157v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.15157v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.15157",
+  "source_sha256": "99f0b1f8fc9d62541727e4577a43f697a9acb9bb88b43039d2beb9de34184a9b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose Uniform Prototype Contrastive Learning (UPCL) to address the dynamic imbalance problem.",
+    "research_problem": "Uniform Prototype Contrastive Learning",
+    "research_question": "We propose Uniform Prototype Contrastive Learning (UPCL)",
+    "motivation": "To address the dynamic imbalance issue",
+    "key_insight": "Uniform Prototype Contrastive Learning",
+    "contributions": "Uniform Prototype Contrastive Learning",
+    "methodology": "Uniform Prototype Contrastive Learning",
+    "key_findings": "We propose Uniform Prototype Contrastive Learning (UPCL)"
+  }
+}

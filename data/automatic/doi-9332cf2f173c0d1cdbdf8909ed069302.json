@@ -1,0 +1,39 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/icassp49660.2025.10887681",
+  "title": "Personalized Federated Class-Incremental Learning through Critical Parameter Transfer",
+  "year": 2025,
+  "venue": "ICASSP",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "transfer"
+  ],
+  "paper_id": "5a5e770e53d6ae0565c727ff",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://openalex.org/W4408347217",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W4408347217",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W4408347217",
+  "source_sha256": "2d408a0a7063a4813ec4f3485c6b6243bba598ae6b53d61f43076edde31088a4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A Personalized Federated Class Incremental Learning framework based on critical parameter transfer.",
+    "research_problem": "Personalized Federated Class Incremental Learning",
+    "research_question": "Personalized Federated Class Incremental Learning (PFCIL)",
+    "motivation": "Personalized Federated Class Incremental Learning",
+    "key_insight": "Personalized Federated Class Incremental Learning",
+    "contributions": "Personalized Federated Class Incremental Learning",
+    "methodology": "Personalized Federated Class Incremental Learning",
+    "key_findings": "A Personalized Federated Class Incremental Learning framework based on critical parameter transfer"
+  }
+}

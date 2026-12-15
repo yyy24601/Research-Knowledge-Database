@@ -1,0 +1,35 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/tmc.2024.3419096",
+  "title": "Federated Class-Incremental Learning With Dynamic Feature Extractor Fusion",
+  "year": 2024,
+  "venue": "IEEE Transactions on Mobile Computing",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "e4bded862e91c364ada91358",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://openalex.org/W4400032915",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W4400032915",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W4400032915",
+  "source_sha256": "de047da93c2ede43d0ea0d08027ff8d9144ba4ae3d8adba66fe28ebb30be115a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel Federated Class-Incremental Learning approach based on Dynamic feature extractor Fusion.",
+    "research_question": "We propose FCIDF, a novel Federated Class-Incremental learning approach based on Dynamics feature extractor Fusion.",
+    "motivation": "to tackle local forgetting",
+    "conclusion": "We propose FCIDF, a novel Federated Class-Incremental learning approach based on Dynamics feature extractor Fusion.",
+    "research_gap": "A novel Federated Class-Incremental learning approach based on Dynamics feature extractor Fusion"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2308.03374",
+  "doi": null,
+  "title": "Heterogeneous Forgetting Compensation for Class-Incremental Learning",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "72c6a9d76c5e8c8e14659865",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2308.03374v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2308.03374v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2308.03374",
+  "source_sha256": "a51b3bc9a41b78eae9e1c5a796ae9a53ff57de824a6c1756a22e56d8019883e6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To surmount the above challenges"
+  }
+}

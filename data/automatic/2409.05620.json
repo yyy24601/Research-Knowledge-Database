@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2409.05620",
+  "doi": null,
+  "title": "Joint Input and Output Coordination for Class-Incremental Learning",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "f23b89f11014acfa4fdf85a2",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2409.05620v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.05620v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.05620",
+  "source_sha256": "448b83a000f8a79693becf544959469fa349c923b6ee9123f6ca297064713062",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A joint input and output coordination mechanism to address the class bias problem.",
+    "research_question": "The problem of class bias within tasks",
+    "motivation": "to address the problem of class bias within tasks",
+    "novelty": "The proposed mechanism is general and flexible",
+    "conclusion": "Joint input and output coordination",
+    "key_insight": "Joint input and output coordination",
+    "contributions": "Joint input and output coordination",
+    "methodology": "Joint input and output coordination",
+    "key_findings": "Joint input and output coordination"
+  }
+}

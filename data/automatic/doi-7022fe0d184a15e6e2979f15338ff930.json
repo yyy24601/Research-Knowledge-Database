@@ -1,0 +1,30 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/tmm.2020.3002177",
+  "title": "Real-world Cross-modal Retrieval via Sequential Learning",
+  "year": 2021,
+  "venue": "IEEE Transactions on Multimedia",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "11799e975bc4dc006c8c91e4",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://openalex.org/W3035516727",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W3035516727",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W3035516727",
+  "source_sha256": "a9f22c6e92d3a526fb133a00a4ce8be87cd1204fd2554931773322bac0a2ddd9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new sequential learning method for real-world cross-modal retrieval.",
+    "motivation": "to improve the learning paradigm",
+    "contributions": "A new sequential learning method for real-world cross-modal retrieval"
+  }
+}

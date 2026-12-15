@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2308.13305",
+  "doi": null,
+  "title": "Dynamic Residual Classifier for Class Incremental Learning",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "1dfb4525655c260d030e81e0",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2308.13305v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2308.13305v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2308.13305",
+  "source_sha256": "d137a08ff3babba2ff225aa57642c7b3e3c3c62a56c12502fbc35e5ffd92a046",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel Dynamic Residual Classifier is proposed to handle the dynamic nature of data imbalance in class incremental learning.",
+    "motivation": "to alleviate the catastrophic forgetting problem in class incremental learning",
+    "conclusion": "A novel Dynamic Residual Classifier is proposed to handle the dynamic nature of data imbalance in class incremental learning"
+  }
+}

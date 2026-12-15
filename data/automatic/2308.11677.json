@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2308.11677",
+  "doi": null,
+  "title": "An Analysis of Initial Training Strategies for Exemplar-Free Class-Incremental Learning",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "8ee986c4657ee54a89b990d8",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2308.11677v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2308.11677v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2308.11677",
+  "source_sha256": "d2e523fc61c81ac762c47142d7e0948c027b217973c9f63fb69a8d90004b4ec5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A statistical analysis of the role of the initial training strategy in incremental learning.",
+    "research_question": "The choice of the CIL algorithm",
+    "motivation": "to build classification models from data streams",
+    "novelty": "The choice of the CIL algorithm is more important in preventing forgetting",
+    "conclusion": "The choice of the CIL algorithm is more important in preventing forgetting",
+    "research_gap": "A statistical analysis framework",
+    "contributions": "The choice of the CIL algorithm",
+    "methodology": "A comprehensive experimental study",
+    "key_findings": "The choice of the CIL algorithm is more important in preventing forgetting"
+  }
+}

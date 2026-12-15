@@ -1,0 +1,35 @@
+{
+  "arxiv_id": null,
+  "doi": "10.18653/v1/2022.findings-emnlp.353",
+  "title": "Federated Continual Learning for Text Classification via Selective Inter-client Transfer",
+  "year": 2022,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "transfer"
+  ],
+  "paper_id": "25b49750d73b85704c20df14",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://openalex.org/W4385573545",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W4385573545",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W4385573545",
+  "source_sha256": "d798c1ade2802b4667289e30cdf446472d923f6c27b8cba387ff113ecdbf9ce6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel framework for Federated Continual Learning (FCL) which selectively combines model parameters of foreign clients.",
+    "research_problem": "A novel framework for Federated Continual Learning",
+    "novelty": "A novel framework for Federated Continual Learning",
+    "key_insight": "a novel framework, Federated Selective Inter-client Transfer",
+    "contributions": "A novel framework for Federated Continual Learning",
+    "key_findings": "A novel framework for Federated Continual Learning"
+  }
+}

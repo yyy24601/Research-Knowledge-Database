@@ -1,0 +1,28 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/icassp49357.2023.10097140",
+  "title": "Quantifying Catastrophic Forgetting in Continual Federated Learning",
+  "year": 2023,
+  "venue": "ICASSP",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "e424189a1e2490fc870f3d9f",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://openalex.org/W4372346575",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W4372346575",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W4372346575",
+  "source_sha256": "23e5595d763fa5658e540505b2ac63c17c32b1e33821332338018294acb9a052",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the performance of a CFL setup"
+  }
+}

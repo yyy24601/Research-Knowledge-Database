@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2304.03980",
+  "doi": null,
+  "title": "Continual Learning for LiDAR Semantic Segmentation: Class-Incremental and Coarse-to-Fine strategies on Sparse Data",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "compression",
+    "continual-learning"
+  ],
+  "paper_id": "39ad122884408b3a1b7a16bb",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://arxiv.org/abs/2304.03980v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2304.03980v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2304.03980",
+  "source_sha256": "5b6d41912a35e14947487c1b7960522eea0f1d6c358c7a67dd08950e223dc44b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A class incremental learning framework for point cloud semantic segmentation.",
+    "research_problem": "Class incremental learning applied to point cloud semantic segmentation",
+    "research_question": "The application of continual learning paradigms to point clouds",
+    "novelty": "Compared approaches and state-of-the-art architectures",
+    "key_insight": "comparing approaches and state-of-the-art architectures",
+    "contributions": "The first example of class-incremental continual learning for point cloud semantic segmentation",
+    "methodology": "Class incremental learning applied to point cloud semantic segmentation",
+    "key_findings": "Compared approaches and state-of-the-art architectures"
+  }
+}

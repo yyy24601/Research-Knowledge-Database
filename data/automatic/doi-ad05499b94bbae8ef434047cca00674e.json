@@ -1,0 +1,36 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/icassp49357.2023.10095484",
+  "title": "Continual Learning for On-Device Speech Recognition Using Disentangled Conformers",
+  "year": 2023,
+  "venue": "ICASSP",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "2bd1fc7411c97ff267fde0c9",
+  "source_catalog_revision": "51d20c7f2849cbadb110cca6aaff2a97ae0735ce",
+  "source_url": "https://openalex.org/W4375868783",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W4375868783",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W4375868783",
+  "source_sha256": "6446b9fec5c13f2555fab26ad175738daa5d2852808e75f392e6994b194689dd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel compute-efficient continual learning algorithm called DisentangledCL for automatic speech recognition.",
+    "research_problem": "We propose a novel compute-efficient continual learning algorithm called DisentangledCL",
+    "research_question": "We propose a novel compute-efficient continual learning algorithm called DisentangledCL.",
+    "motivation": "ASR models are not optimized to be compute-efficient",
+    "novelty": "We propose a novel compute-efficient continual learning algorithm called DisentangledCL.",
+    "conclusion": "We propose a novel compute-efficient continual learning algorithm called DisentangledCL.",
+    "contributions": "We propose a novel compute-efficient continual learning algorithm called DisentangledCL",
+    "key_findings": "We propose a novel compute-efficient continual learning algorithm called DisentangledCL."
+  }
+}
