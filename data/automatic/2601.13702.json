@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2601.13702",
+  "doi": null,
+  "title": "IGAA: Intent-Driven General Agentic AI for Edge Services Scheduling using Generative Meta Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "meta-learning",
+    "transfer-learning"
+  ],
+  "paper_id": "140739b4dcad41e15ec29dca",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2601.13702v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.13702v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.13702",
+  "source_sha256": "ca8aaa0839133caf865278552064c77d7a6cdbe4981fceb9b14e0488f105f87a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel meta-learning framework for agentic AI.",
+    "research_problem": "A novel Intent-Driven General Agentic AI framework",
+    "research_question": "A novel Intent-Driven General Agentic AI framework",
+    "motivation": "A novel meta-learning paradigm for agentic AI",
+    "conclusion": "A novel Intent-Driven General Agentic AI framework",
+    "research_gap": "A novel Intent-Driven General Agentic AI framework",
+    "key_insight": "A novel Intent-Driven General Agentic AI framework",
+    "contributions": "A novel Intent-Driven General Agentic AI framework",
+    "methodology": "A novel Intent-Driven General Agentic AI framework",
+    "key_findings": "A novel Intent-Driven General Agentic AI framework"
+  }
+}

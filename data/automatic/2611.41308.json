@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2611.41308",
+  "doi": null,
+  "title": "DiPACT: Distributional Preference Alignment Approach to Continual Quantum Material Characterization",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "1332a9eab69348465355c77a",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2611.41308v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.41308v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.41308",
+  "source_sha256": "a86fe88cc951df5a1198a35a3ee904e9233180c5fbbf640b61a43220c0a6bcf7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a continuous learning approach to characterization of two-dimensional quantum material flakes in microscopy images.",
+    "research_problem": "Distributional Preference Alignment for Continual Training",
+    "research_question": "Continual Learning and Fine-Grained Characterization",
+    "motivation": "A continuous learning approach for characterization of two-dimensional quantum material flakes",
+    "novelty": "Distribute a smooth minimum of their margins",
+    "conclusion": "We propose a continuous learning approach to characterization of two-dimensional quantum material flakes.",
+    "key_insight": "Distributional Preference Alignment for Continual Training",
+    "contributions": "Distribute a Direct Correction to Improve Feature Selection",
+    "methodology": "Distributional Preference Alignment for Continual Training",
+    "key_findings": "We propose a continuous learning approach to characterization of two-dimensional quantum material flakes in microscopy images."
+  }
+}

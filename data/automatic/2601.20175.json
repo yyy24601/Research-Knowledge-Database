@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2601.20175",
+  "doi": null,
+  "title": "TeleStyle: Content-Preserving Style Transfer in Images and Videos",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "transfer"
+  ],
+  "paper_id": "15536196353c933dfd228973",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2601.20175v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.20175v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.20175",
+  "source_sha256": "d2e789ba2dec82d17e6bfccb4f6c20d45773963dea78759d9d4f17d000dbf0eb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "TeleStyle is a lightweight yet effective model for both image and video stylization.",
+    "motivation": "content preservation and style customization",
+    "novelty": "TeleStyle is lightweight yet effective model for both image and video stylization."
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2608.05808",
+  "doi": null,
+  "title": "STAIL: Semantic Text-Anchored Incremental Learning for Medical Imaging via Large Language Models",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "foundation-model"
+  ],
+  "paper_id": "10a7f8e845c6721a5dd3c4a7",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2608.05808v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.05808v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.05808",
+  "source_sha256": "eea93f043fe5f1473919f1250bb7a642889f5eed4d950033fc2e0e330e5b3e6a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel framework for sequential clinical tasks.",
+    "research_problem": "Semantic Text-Anchored Incremental Learning",
+    "research_question": "Semantic Text-Anchored Incremental Learning",
+    "motivation": "to overcome the rehearsal bottleneck",
+    "key_insight": "Semantic Text-Anchored Incremental Learning",
+    "contributions": "Semantic Text-Anchored Incremental Learning",
+    "key_findings": "A novel framework for sequential clinical tasks"
+  }
+}

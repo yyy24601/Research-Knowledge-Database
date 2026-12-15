@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2610.26445",
+  "doi": null,
+  "title": "A Human-in-the-Loop Comparison of Proportional Control and Adaptive Gravity Compensation in Elbow EMG-Driven Exoskeletons",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "10b91cfc044985ff20fa2c12",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2610.26445v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.26445v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.26445",
+  "source_sha256": "505dd8e43ef352b0a3f1e08b924aa4b6c682c27153a21affddf8f0ee699dff6b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A review of control algorithms for the control of upper-limb exoskeletons.",
+    "research_problem": "A review of control algorithms for the wearable robot arm",
+    "research_question": "A review of control algorithms for the use of EMG-driven adaptive gravity compensation",
+    "motivation": "Achieving adaptive gravity compensation in a human-in-the-loop setting",
+    "novelty": "A novel MB AGC approach based on Recursive Least Squares",
+    "conclusion": "A review of control algorithms for the use of EMG-driven adaptive gravity compensation",
+    "research_gap": "A review of control algorithms for the use of EMG-driven adaptive gravity compensation",
+    "key_insight": "A novel MB AGC approach based on Recursive Least Squares",
+    "contributions": "A novel adaptive gravity compensation approach based on Recursive Least Squares",
+    "methodology": "A novel MB AGC approach based on Recursive Least Squares",
+    "key_findings": "A purely integral AGC (AGC-PI) reduces agonist activity but induced antagonist activation"
+  }
+}

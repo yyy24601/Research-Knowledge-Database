@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2611.05538",
+  "doi": null,
+  "title": "Recasting Vision-Language Models as EEG Foundation Models for Clinical Neurodiagnostics",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "1714aebddc5d634f7587d6ab",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2611.05538v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.05538v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.05538",
+  "source_sha256": "187c7f20b5cd25501bca2b406a9af7e08d54321c8645c4089677b0b0cc2dbff1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to learn how to read and interpret EEG visually",
+    "methodology": "generalist Vision-Language Models"
+  }
+}

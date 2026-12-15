@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2508.15960",
+  "doi": null,
+  "title": "Glo-VLMs: Leveraging Vision-Language Models for Fine-Grained Diseased Glomerulus Classification",
+  "year": 2026,
+  "venue": "Medical Imaging : Digital and Computational Pathology",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "10b27c199ff7b1276e9ebb49",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2508.15960v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.15960v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.15960",
+  "source_sha256": "0609a9fd54c5031b89779e3db495071ca88257b6d3e01ebd9b17f67f53badbd3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a systematic framework for evaluating the performance of large pretrained vision-language models for clinically relevant clinical scenarios.",
+    "motivation": "to explore the adaptation of vision-language models to fine-grained glomerular classification",
+    "novelty": "We explore the adaptation of Vision-language models to fine-grained glomerular classification in data-constrained settings.",
+    "conclusion": "We explore the adaptation of Vision-language models to fine-grained glomerular classification in data-constrained settings.",
+    "key_insight": "A systematic framework designed to explore the adaptation of Vision-language models to fine-grained glomerular classification in data-constrained settings.",
+    "contributions": "We explore the adaptation of Vision-language models to fine-grained glomerular classification in data-constrained settings",
+    "key_findings": "We explore the adaptation of Vision-language models to fine-grained glomerular classification in data-constrained settings."
+  }
+}

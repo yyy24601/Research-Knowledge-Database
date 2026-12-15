@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2604.16207",
+  "doi": null,
+  "title": "AIFIND: Artifact-Aware Interpreting Fine-Grained Alignment for Incremental Face Forgery Detection",
+  "year": 2026,
+  "venue": "Proceedings of the  International Conference on Multimedia Retrieval",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "119f6da5d9a2c36be1035cb2",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2604.16207v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.16207v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.16207",
+  "source_sha256": "bbfcc3c0916e91aed769100f2839f4b6bb2dca1c62657c5d811baa0e90ffc570",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "AIFIND is a semantic anchor-based approach to incremental face forgery detection."
+  }
+}

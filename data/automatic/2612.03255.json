@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2612.03255",
+  "doi": null,
+  "title": "Grasp Any Region v2: Generalist Multimodal Region Experts at Scale",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "modular"
+  ],
+  "paper_id": "13c4199eff1f7e65df4df4cb",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2612.03255v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.03255v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.03255",
+  "source_sha256": "b6d423e96718eddc449a1753e4b905684279f63ca4427fed3f4c11ed088d636c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve regional understanding"
+  }
+}

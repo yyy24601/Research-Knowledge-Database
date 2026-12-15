@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2602.09720",
+  "doi": null,
+  "title": "Continual Learning for non-stationary regression via Memory-Efficient Replay",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "170e5e1776f7b2a99d854a1e",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2602.09720v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.09720v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.09720",
+  "source_sha256": "21ffb7c0e11975454119b1c75d2f7c701a6104b6685c037045ca191333991793",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose the first prototype-based generative replay framework designed for continuous regression without storing raw data.",
+    "motivation": "to improve continuous learning",
+    "novelty": "A prototype-based generative replay framework designed for continual regression without storing raw data",
+    "key_findings": "A prototype-based generative replay framework designed for continual regression without storing raw data"
+  }
+}

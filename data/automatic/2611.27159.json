@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2611.27159",
+  "doi": null,
+  "title": "From Acting to Learning: Experience Selection toward Continually Learning Agents",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "10a4db673bb453cae6bd36f0",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2611.27159v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.27159v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.27159",
+  "source_sha256": "a2892e557f533aab4ed6d8cb7317eed680347abaef297e8d074ea8b17c34ebfc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A comparison of a 4B language agent with a fixed experience pool and a sampling seed.",
+    "research_problem": "A 4B language agent learns from successful interactions",
+    "motivation": "to evaluate the performance of a 4B language agent",
+    "key_insight": "A 4B language agent learns from successful interactions",
+    "contributions": "A comparison of selection rules and coverage constraints",
+    "methodology": "A separate frozen replication on 128 reserved task groups is complete."
+  }
+}

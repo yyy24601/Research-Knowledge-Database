@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2605.09640",
+  "doi": null,
+  "title": "Overcoming Catastrophic Forgetting in Visual Continual Learning with Reinforcement Fine-Tuning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "14da55f3bfe53cb6e32e9acd",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2605.09640v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.09640v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.09640",
+  "source_sha256": "7ec0783d73de5555821b3b6feec6edd8f35582de932851ad382819185c7c89e4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Retention-aware Policy Optimization (RaPO) is a simple yet effective RFT method that mitigates catastrophic forgetting while preserving strong plasticity.",
+    "research_problem": "Retention-aware Policy Optimization",
+    "research_question": "Retention-aware Policy Optimization",
+    "motivation": "Retention-aware Policy Optimization",
+    "conclusion": "Retention-aware Policy Optimization",
+    "key_insight": "Retention-aware Policy Optimization",
+    "contributions": "Retention-aware Policy Optimization",
+    "methodology": "Retention-aware Policy Optimization",
+    "future_work": "Retention-aware Policy Optimization"
+  }
+}

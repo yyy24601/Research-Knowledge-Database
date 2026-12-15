@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2603.20292",
+  "doi": null,
+  "title": "HSI Image Enhancement Classification Based on Knowledge Distillation: A Study on Forgetting",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "model-compression",
+    "regularization"
+  ],
+  "paper_id": "16c1dd88e4c36179b6829965",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2603.20292v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.20292v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.20292",
+  "source_sha256": "341cb5c12886c33413a6b187fcec2faf9f4d0ff73c93e282d0a404c62d1b56ff",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A teacher-based knowledge retention method for incremental image classification.",
+    "research_problem": "A teacher-based knowledge retention method for incremental image classification",
+    "research_question": "A teacher-based knowledge retention method for incremental image classification",
+    "motivation": "A teacher-based knowledge retention method for incremental image classification",
+    "novelty": "A teacher-based knowledge retention method for incremental image classification",
+    "conclusion": "A teacher-based knowledge retention method for incremental image classification",
+    "research_gap": "A teacher-based knowledge retention method for incremental image classification",
+    "key_insight": "A teacher-based knowledge retention method for incremental image classification",
+    "methodology": "A teacher-based knowledge retention method for incremental image classification",
+    "key_findings": "A teacher-based knowledge retention method for incremental image classification"
+  }
+}

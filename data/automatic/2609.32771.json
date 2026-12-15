@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2609.32771",
+  "doi": null,
+  "title": "Continual Learning via Self-Probe Gradients",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "1090f4975136ceb63e210aa2",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2609.32771v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.32771v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.32771",
+  "source_sha256": "e231ca3ef6ef914e425067430327ccac94c833738f59a24966f27582d1b7b549",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "CPLUS expands evidence about what to preserve",
+    "conclusion": "CPLUS learns new data while consistently reducing forgetting",
+    "key_findings": "CPLUS learns new data while consistently reducing forgetting"
+  }
+}

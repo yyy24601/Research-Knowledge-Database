@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2608.19982",
+  "doi": null,
+  "title": "COPA: Continual Preference Optimization for Adaptive Prompt Injection Defense",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "14de597aff7ab8f5c16e1ccc",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2608.19982v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.19982v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.19982",
+  "source_sha256": "fae9804cf2a24fbf5fafa7ff929e25b5122b8345e8a2bbf917b5512d199a552e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "COPA is a continual preference optimization framework that addresses prompt injection defense as a lifelong learning problem.",
+    "motivation": "to defend LLMs against adaptive adversaries",
+    "conclusion": "COPA is an effective paradigm for defending LLMs against adaptive adversaries"
+  }
+}

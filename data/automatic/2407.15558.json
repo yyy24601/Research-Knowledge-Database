@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2407.15558",
+  "doi": "10.1126/sciadv.aec6546",
+  "title": "Few-Shot Neuromorphic Vision in a Nonlinear Photonic Network Laser",
+  "year": 2026,
+  "venue": "Science Advances",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "14c372487d1f122d70de0d1a",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2407.15558v5",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.15558v5",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.15558",
+  "source_sha256": "a1b73cdc86df78404551274b22798a636640e937c89959b70e0fed8f89d55389",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a retinally-inspired photonic computing system that uses spatially-competing lasing modes in a random network laser as heterogeneous, inhibitively-coupled neurons to enable feature detection, few",
+    "research_problem": "A retinally-inspired photonic computing system",
+    "motivation": "to support robust learning and strong performance in low-data regimes",
+    "key_insight": "A retinally-inspired photonic computing system",
+    "contributions": "A retinally-inspired photonic computing system"
+  }
+}

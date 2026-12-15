@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2604.26888",
+  "doi": null,
+  "title": "Multiple Additive Neural Networks for Structured and Unstructured Data",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "15e7f606e744014b67acbd73",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2604.26888v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.26888v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.26888",
+  "source_sha256": "4022c94aa393b6cd2717d73a80ea0cf1716e03955c9e115f7f6ba873d9cace3e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new approach to learning with deep neural networks.",
+    "research_problem": "Multiple Additive Neural Networks",
+    "research_question": "The Multiple Additive Neural Networks methodology",
+    "motivation": "A new approach to learning",
+    "novelty": "Using nearly shallow neural networks instead of decision trees as base learners",
+    "conclusion": "The Multiple Additive Neural Networks methodology is superior precision and generalizability",
+    "key_insight": "Multiple Additive Neural Networks",
+    "contributions": "Multiple Additive Neural Networks (MANN) methodology",
+    "methodology": "Multiple Additive Neural Networks"
+  }
+}

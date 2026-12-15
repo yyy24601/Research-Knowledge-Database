@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2611.15651",
+  "doi": null,
+  "title": "Recover, Don't Just Continue: Learning from Feedback for Physical Failure Understanding and Correction",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "119fc4f9c1e5b84ae25f9376",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2611.15651v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.15651v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.15651",
+  "source_sha256": "5f183d16ec2c0b4bf526fbeee9e5c82794ae60e9b5a10c5eb159759a80fc754a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Embodied-Corrector: Embodied-Corrector: Embodied-Corrector: Embodied-Corrector: Embodied-Corrector: Embodied-Corrector: Embodied-Corrector"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2603.02224",
+  "doi": null,
+  "title": "Subspace Geometry Governs Catastrophic Forgetting in Low-Rank Adaptation",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "parameter-efficient",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "1303de3a7ba6800fe6bc0b49",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2603.02224v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.02224v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.02224",
+  "source_sha256": "76b2daf67ecac06067adbbdadcb363c00312ed2e453cc72edbaf119f15e63a19",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We present a geometric theory characterizing catastrophic forgetting in Low-Rank Adaptation through the lens of gradient subspace interactions.",
+    "research_problem": "We present a geometric theory characterizing catastrophic forgetting in Low-Rank Adaptation through the lens of gradient subspace interactions.",
+    "motivation": "A geometric theory characterizing catastrophic forgetting in Low-Rank Adaptation",
+    "methodology": "A geometric theory characterizing catastrophic forgetting in Low-Rank Adaptation"
+  }
+}

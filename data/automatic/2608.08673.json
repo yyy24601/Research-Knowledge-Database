@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2608.08673",
+  "doi": null,
+  "title": "Catastrophic Forgetting in Continual Reinforcement Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "transferability-estimation"
+  ],
+  "paper_id": "121959b9bc2ae0fc1d317eda",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2608.08673v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.08673v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.08673",
+  "source_sha256": "32bdd392215466db8f5d7f8ea6b20bdc1401aff449bb4545bd42e661f658ebba",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A complex dynamic between task similarity and catastrophic forgetting in reinforcement learning.",
+    "research_problem": "Task similarity and catastrophic forgetting in reinforcement learning",
+    "research_question": "The relationship between task similarity and catastrophic forgetting in reinforcement learning",
+    "conclusion": "The relationship between task similarity and catastrophic forgetting remains unclear",
+    "key_insight": "A complex dynamic between task similarity and catastrophic forgetting in reinforcement learning",
+    "contributions": "A complex dynamic between task similarity and catastrophic forgetting in reinforcement learning",
+    "methodology": "A complex dynamic between task similarity and forgetting"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2611.35179",
+  "doi": null,
+  "title": "Steering to the Point: Cross-Modal Activation Steering for Few-Shot Adaptation of Promptable Segmentation Models",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "domain-adaptation",
+    "few-shot-learning"
+  ],
+  "paper_id": "159c83c9d00ce42e4a6e0108",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2611.35179v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.35179v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.35179",
+  "source_sha256": "05865191c02e7410fa0923a3f12b58314aace16d2518ce3ab16e9d6180e5b472",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Cross-Modal Activation Steering",
+    "motivation": "A few-shot adaptation of promptable segmentation models without parameter updates",
+    "novelty": "Cross-Modal Activation Steering",
+    "research_gap": "Cross-Modal Activation Steering",
+    "key_insight": "Cross-Modal Activation Steering",
+    "contributions": "Cross-Modal Activation Steering",
+    "methodology": "Cross-Modal Activation Steering",
+    "key_findings": "Cross-Modal Activation Steering"
+  }
+}

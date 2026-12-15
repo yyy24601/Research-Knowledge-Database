@@ -1,0 +1,40 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1088/1361-6501/aecd11",
+  "title": "Hybrid epistemic uncertainty modeling for open-world gas turbine fault diagnosis based on sine-focal evidential deep learning and scalable prototype learning",
+  "year": 2026,
+  "venue": "Measurement Science and Technology",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "1600a1fc469f8ffa13a1e81f",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://doi.org/10.1088/1361-6501/aecd11",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1088/1361-6501/aecd11",
+  "source_provider": "crossref",
+  "source_identifier": "10.1088/1361-6501/aecd11",
+  "source_sha256": "44376578889883accb0a4e2d89b3124bb7abb95b6d33eeb870428f9c69650bb8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A hybrid uncertainty modeling approach for open-world fault diagnosis.",
+    "research_problem": "A hybrid uncertainty modeling approach for open-world fault diagnosis",
+    "research_question": "A hybrid uncertainty modeling approach for open-world fault diagnosis",
+    "motivation": "A hybrid uncertainty modeling approach for open-world fault diagnosis",
+    "novelty": "A hybrid uncertainty modeling approach for open-world fault diagnosis",
+    "conclusion": "A hybrid uncertainty modeling approach for open-world fault diagnosis",
+    "research_gap": "A hybrid uncertainty modeling approach for open-world fault diagnosis",
+    "key_insight": "A hybrid uncertainty modeling approach for open-world fault diagnosis",
+    "contributions": "A hybrid uncertainty modeling approach for open-world fault diagnosis",
+    "methodology": "A hybrid uncertainty modeling approach for open-world fault diagnosis",
+    "key_findings": "A hybrid uncertainty modeling approach for open-world fault diagnosis"
+  }
+}

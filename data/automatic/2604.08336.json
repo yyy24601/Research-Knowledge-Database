@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2604.08336",
+  "doi": null,
+  "title": "Leveraging Complementary Embeddings for Replay Selection in Continual Learning with Small Buffers",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "1194cb7ce6d3386ab2f1b2de",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2604.08336v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.08336v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.08336",
+  "source_sha256": "75b65636067a11af97d79ecf319f2eebd5d4599ac4137f5cf72563e3c023c3ed",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A graph-based approach to multi-embedding for continuous learning.",
+    "research_problem": "Multiple Embedding Replay Selection",
+    "motivation": "A new method for Continual Learning",
+    "novelty": "Multiple Embedding Replay Selection",
+    "research_gap": "A graph-based approach to multi-embedding",
+    "key_insight": "Multiple Embedding Replay Selection",
+    "contributions": "Multiple Embedding Replay Selection",
+    "methodology": "Multiple Embedding Replay Selection",
+    "key_findings": "Multiple Embedding Replay Selection"
+  }
+}

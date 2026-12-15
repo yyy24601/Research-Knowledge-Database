@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2610.11450",
+  "doi": null,
+  "title": "Tracing the Thoughts of a Coding Agent Playing ARC-AGI-3: Lessons for Continual Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "1185a27286e1129e9c45b2d1",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2610.11450v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.11450v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.11450",
+  "source_sha256": "b3cc58b5bb3b63a67af44b1873e0cc90dfd2f7dbfdc8d0c7a2f9603db07d59fe",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A coding agent learns across a sequence of abstract reasoning tasks.",
+    "research_problem": "A coding agent learns across a sequence of abstract reasoning tasks",
+    "motivation": "A coding agent learns across a sequence of abstract reasoning tasks",
+    "novelty": "The agent forgets selectively, not catastrophically",
+    "conclusion": "The log preserves everything",
+    "key_insight": "A coding agent learns across a sequence of abstract reasoning tasks",
+    "contributions": "A measurement protocol that traces each thought through these files",
+    "methodology": "A coding agent learns across a sequence of abstract reasoning tasks",
+    "key_findings": "The agent forgets selectively, not catastrophically"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2610.40564",
+  "doi": null,
+  "title": "Training Foundation Models with a Single Algorithm",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "140aae52a5ba7e250b51f2d4",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2610.40564v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.40564v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.40564",
+  "source_sha256": "6c0e263c1ad924ab03f80c43f7e1c32cb5e146da4841e351bcf30c25819f6c1c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Unified training combines static data and RL generations within a single trainer.",
+    "conclusion": "unified training improves accuracy-compute tradeoff and task coverage while preserving broader capabilities",
+    "key_findings": "unified training improves accuracy-compute tradeoff and task coverage while preserving broader capabilities"
+  }
+}

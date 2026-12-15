@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2611.23865",
+  "doi": null,
+  "title": "On Demand, Not Uniformity: Adaptive Expert Orchestration for Multimodal Continual Instruction Tuning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "expert-routing",
+    "modular"
+  ],
+  "paper_id": "116972b7f5cd9915e548fd4e",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2611.23865v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.23865v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.23865",
+  "source_sha256": "802d5639391d129457e1890e8ddeeaafee0523f5da0118a277bb405268c2b7de",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A Coverage-Calibrated Expert Injection and Residual Arbitration Framework for Multimodal Continual Instruction Tuning",
+    "research_problem": "Coverage-Calibrated Expert Injection and Residual Arbitration",
+    "novelty": "CIRA-MoE outperforms existing state-of-the-art methods in MCIT",
+    "conclusion": "CIRA-MoE outperforms existing state-of-the-art methods in MCIT",
+    "key_insight": "Coverage-Calibrated Expert Injection and Residual Arbitration framework",
+    "contributions": "Coverage-Calibrated Expert Injection and Residual Arbitration",
+    "methodology": "Coverage-Calibrated Expert Injection and Residual Arbitration framework",
+    "key_findings": "Coverage-Calibrated Expert Injection and Residual Arbitration framework"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2607.01041",
+  "doi": null,
+  "title": "Data-driven mitigation of catastrophic forgetting in dynamic physical layer attack detection",
+  "year": 2026,
+  "venue": "Journal of Optical Communications and Networking",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "13cd9bb9e6c6139d0b358f53",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2607.01041v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.01041v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.01041",
+  "source_sha256": "05f58b10dbff810a111fd102d3c81bc025eb260bf4b9cb9312b48334fdbae033",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to balance model update datasets",
+    "contributions": "Reduces the average model adaptation time by 37%"
+  }
+}

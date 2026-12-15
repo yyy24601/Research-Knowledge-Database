@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2608.04602",
+  "doi": null,
+  "title": "Adaptive Intrusion Detection System using Transformer-Based Neural Networks and Continual Learning Approach with Adversarial Investigation",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "17094c78c2c9310ebf5e69a9",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2608.04602v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.04602v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.04602",
+  "source_sha256": "6790743fd86987c88f2805006067724d14c9be32dbe7551a069a9f03d95e99ce",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To improve the performance of network intrusion detection systems"
+  }
+}

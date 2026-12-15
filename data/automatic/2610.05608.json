@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2610.05608",
+  "doi": null,
+  "title": "Kandinsky 6.0 Video: Foundation Models for Synchronized Video and Audio Generation",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "14c81c208bf78904c3036be6",
+  "source_catalog_revision": "106bb0f3c3697e95e0c39bc2488e4d8a2f70f905",
+  "source_url": "https://arxiv.org/abs/2610.05608v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.05608v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.05608",
+  "source_sha256": "b21099f9d9e060a47258c3fc4af703f017a4b7a3a1c9d9a004795ab7da7d83ee",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Kandinsky 6.0 Video",
+    "research_question": "synchronized text-to-audio-video generation",
+    "motivation": "to accelerate open research and deployment in multimedia generation",
+    "conclusion": "Kandinsky 6.0 Video Pro is a foundation diffusion model for synchronized text-to-audio-video generation",
+    "key_insight": "Kandinsky 6.0 Video",
+    "contributions": "Kandinsky 6.0 Video",
+    "methodology": "Kandinsky 6.0 Video"
+  }
+}
