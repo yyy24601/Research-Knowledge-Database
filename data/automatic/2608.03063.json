@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2608.03063",
+  "doi": null,
+  "title": "SeqLLM: Augmenting LLMs with Behavioral-Sequence Modeling for High-Stakes Decisions at WeChat Pay",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "99a025ec87e6833de28383c6",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2608.03063v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.03063v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.03063",
+  "source_sha256": "79bc8668114eb7b1044a889edb24ab4f87a29a391ed7b1d1622767e77fe4344a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "SeqLLM achieves state-of-the-art results on public recommendation benchmarks"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2609.10873",
+  "doi": null,
+  "title": "When Validation Stops Learning: Auditing Update Admission for Continual Embodied Agents",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "98590c8759604ba5d656b871",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2609.10873v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.10873v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.10873",
+  "source_sha256": "7bd212f89f31d2894e2f40f4a62f6ad031856f055af435a7ad3c356188fc621e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A paired-binomial construction of a confidence gate allows for a more accurate assessment of the update stream.",
+    "research_problem": "Update admission must be assessed through error control and retained learning opportunities at a stated interaction budget",
+    "research_question": "A standard paired-binomial construction",
+    "motivation": "A standard paired-binomial construction reduces error control and retained learning opportunities at a stated interaction budget",
+    "methodology": "A standard paired-binomial construction"
+  }
+}

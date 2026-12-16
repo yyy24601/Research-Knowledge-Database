@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2604.20736",
+  "doi": null,
+  "title": "F\\textsuperscript{2}LP-AP: Fast \\& Flexible Label Propagation with Adaptive Propagation Kernel",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "graph-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "9e73c06c54a9fbf34fdf5bed",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2604.20736v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.20736v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.20736",
+  "source_sha256": "19a0a5da3bf5d1f3e98546029e1d58a3f4dd044d017dc14ce8a98a6fdf267a03",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "textbfF$2$LP-AP",
+    "research_question": "textbfF$2$LP-AP",
+    "novelty": "textbfF$2$LP-AP",
+    "research_gap": "textbfF$2$LP-AP",
+    "key_insight": "textbfF$2$LP-AP",
+    "contributions": "textbfF$2$LP-AP",
+    "methodology": "textbfF$2$LP-AP",
+    "key_findings": "textbfF$2$LP-AP"
+  }
+}

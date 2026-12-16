@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2611.14397",
+  "doi": null,
+  "title": "A Margin Perspective on LoRA: Robustness to Catastrophic Forgetting and Adapter Merging (MaLoRA)",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "RRL",
+    "multi-task-learning",
+    "parameter-efficient",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "9cee7e16206c7c1cc7735264",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2611.14397v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.14397v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.14397",
+  "source_sha256": "dfa1cb8471810459fad8173dcda86859a60e7d946a9e0b0427a3969c61dae0f6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "We provide a theoretical explanation through a unified textitmargin-based perspective.",
+    "motivation": "We provide a theoretical explanation through a unified textitmargin-based perspective.",
+    "conclusion": "We provide a theoretical explanation through a unified textitmargin-based perspective.",
+    "key_insight": "We provide a theoretical explanation through a unified textitmargin-based perspective.",
+    "contributions": "We provide a theoretical explanation through a unified textitmargin-based perspective",
+    "key_findings": "We provide a theoretical explanation through a unified textitmargin-based perspective."
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2609.20412",
+  "doi": null,
+  "title": "Stress-testing Alignment Midtraining",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "98af2692052c59404491b456",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2609.20412v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.20412v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.20412",
+  "source_sha256": "edc561d848dc94e55749cda76f14428ce1fed70397f7ca0f97b9b39f78a3dec0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We identify several assumptions around midtraining and evaluate them across scale.",
+    "motivation": "to encourage generalisation in later stages of training",
+    "research_gap": "not sufficient public evidence",
+    "contributions": "AMT can address the core difficulties inherent in aligning powerful AI systems"
+  }
+}

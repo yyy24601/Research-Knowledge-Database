@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2611.34579",
+  "doi": null,
+  "title": "Tune for Retention, Not Just Gain: SFT Forgets Far Less than You Think",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "9fbcd06758afffc5fa93973d",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2611.34579v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.34579v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.34579",
+  "source_sha256": "38a642539dc302f85f4060bab1371325b99eedd3271794b224957100dce3006c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to challenge the notion that on-policy learning is key to continual learning"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2601.03054",
+  "doi": null,
+  "title": "IBISAgent: Reinforcing Pixel-Level Visual Reasoning in MLLMs for Universal Biomedical Object Referring and Segmentation",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "9e19bd52657404b30f935850",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2601.03054v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.03054v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.03054",
+  "source_sha256": "32d4b52516ca4e5906889778ab424ec8f465c25c4b21ad06e12f792f44cbb2ba",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to overcome two major challenges",
+    "research_gap": "A novel agentic MLLM"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2611.20427",
+  "doi": null,
+  "title": "Fuzzy Explainable Continual Hierarchical Reinforcement Learning for Robotic Navigation",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "9c87f40fa9a975420e3dafa1",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2611.20427v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.20427v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.20427",
+  "source_sha256": "9ee39e798c0dd98200241b191ad80623bcce2dba4020b153254b87d5b0a1b71f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A Fuzzy Explainable Continual Hierarchical Reinforcement Learning method for continuous robot navigation.",
+    "research_question": "A Fuzzy Explainable Continual Hierarchical Reinforcement Learning method",
+    "motivation": "A method to balance rapid policy adaptation and explainable behavior evolution",
+    "novelty": "A Fuzzy Explainable Continual Hierarchical Reinforcement Learning method",
+    "conclusion": "A Fuzzy Explainable Continual Hierarchical Reinforcement Learning method",
+    "key_insight": "Fuzzy Explainable Continual Hierarchical Reinforcement Learning",
+    "contributions": "Fuzzy Explainable Continual Hierarchical Reinforcement Learning",
+    "key_findings": "A Fuzzy Explainable Continual Hierarchical Reinforcement Learning method"
+  }
+}

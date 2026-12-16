@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2605.04698",
+  "doi": null,
+  "title": "Gray-Box Poisoning of Continuous Malware Ingestion Pipelines",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "98517d2f744cd2a24be7f90f",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2605.04698v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.04698v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.04698",
+  "source_sha256": "cd2b18a9028b7ae9eacf0767686f4816fe3b13ea8de60cfcdb97523f5e07f94b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A gray-box poisoning threat model targeting continuous learning pipelines.",
+    "research_problem": "A realistic gray-box poisoning threat model targeting modern malware detection pipelines",
+    "research_question": "A realistic gray-box poisoning threat model targeting modern malware detection pipelines",
+    "motivation": "A realistic gray-box poisoning threat model targeting modern malware detection pipelines",
+    "novelty": "A gray-box poisoning threat model targeting continuous learning pipelines",
+    "conclusion": "A realistic gray-box poisoning threat model targeting modern malware detection pipelines",
+    "key_insight": "A gray-box poisoning threat model targeting continuous learning systems",
+    "contributions": "A realistic gray-box poisoning threat model targeting continuous learning systems",
+    "methodology": "A realistic gray-box poisoning threat model targeting modern malware detection pipelines",
+    "key_findings": "A gray-box poisoning threat model targeting modern malware detection pipelines"
+  }
+}

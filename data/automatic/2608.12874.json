@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2608.12874",
+  "doi": null,
+  "title": "Sustaining Plasticity via Learnable Wavelet Activations in Continual Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "98845bbf7e78e3b2b703c252",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2608.12874v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.12874v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.12874",
+  "source_sha256": "a8a051190180701b7d33552cc8729f410a86108db5c799c145b28c56f705dd4e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Learning with Learning Wavelets",
+    "motivation": "to improve plasticity loss",
+    "key_insight": "Learning with Wavelet Activation",
+    "contributions": "Learning with a Learnable Wavelet",
+    "methodology": "Learning with Wavelet Injection"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2611.20787",
+  "doi": null,
+  "title": "PhaseCLIP: Phase-Aware Frequency-Domain Adaptation of Vision-Language Models for Few-Shot Remote-Sensing Classification",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "domain-adaptation",
+    "few-shot-learning"
+  ],
+  "paper_id": "9e2bdeba0f6e7f2e3a23aac3",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2611.20787v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.20787v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.20787",
+  "source_sha256": "8eb53abbefa70833e194a44a8f6d3e6704e3bb3a88ca331a7c7ad50d2edb6958",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "PhaseCLIP: a two-stage scheme that trains only 1.30% of its parameters",
+    "motivation": "to learn a semantic category"
+  }
+}

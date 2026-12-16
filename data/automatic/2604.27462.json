@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2604.27462",
+  "doi": null,
+  "title": "Improving Graph Few-shot Learning with Hyperbolic Space and Denoising Diffusion",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "few-shot-learning",
+    "representation-learning"
+  ],
+  "paper_id": "9a6ccaed22370da0175d61c6",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2604.27462v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.27462v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.27462",
+  "source_sha256": "19ddc10209a3b881cf40f1a3fab9a2d74d3ada37981ae957d3cdaf03703c648d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "IMPRESS achieves a tighter generalization bound",
+    "conclusion": "IMPRESS achieves a tighter generalization bound",
+    "key_findings": "IMPRESS consistently outperforms competitive baselines across multiple benchmark datasets"
+  }
+}

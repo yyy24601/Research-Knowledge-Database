@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2601.06774",
+  "doi": null,
+  "title": "ImmuniFraug: A Metacognitive Intervention Anti-Fraud Approach to Enhance Undergraduate Students' Cyber Fraud Awareness",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "9a048fc49512049c1c1a9493",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2601.06774v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.06774v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.06774",
+  "source_sha256": "417b76b7303fa6840c84083c3d7d0f66c79a015de9b65da5314f7328c06de170",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A metacognitive intervention that combines text, voice, and visual avatars across ten prevalent fraud types.",
+    "research_problem": "Anti-fraud training remains predominantly passive",
+    "research_question": "A metacognitive intervention for anti-fraud training and fostering fraud resilience.",
+    "motivation": "A metacognitive intervention for anti-fraud training and fostering fraud resilience.",
+    "novelty": "A metacognitive intervention that provides immersive, multimodal fraud simulations",
+    "conclusion": "A metacognitive intervention that provides immersive, multimodal fraud simulations",
+    "contributions": "A metacognitive intervention that provides immersive, multimodal fraud simulations",
+    "key_findings": "A metacognitive intervention that provides immersive, multimodal fraud simulations"
+  }
+}

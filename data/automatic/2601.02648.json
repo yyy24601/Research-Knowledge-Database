@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2601.02648",
+  "doi": null,
+  "title": "Prioritized Replay for RL Post-training",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "replay"
+  ],
+  "paper_id": "9b046abcc48ff040cd547885",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2601.02648v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.02648v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.02648",
+  "source_sha256": "2a26da25c03651f84e417e40c8001bfdee89489e7cca175200d7846a01d7803e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A method for RL post-training of large language models."
+  }
+}

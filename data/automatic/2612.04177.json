@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2612.04177",
+  "doi": null,
+  "title": "JeVLM: System 1.5 Made Easy for VLMs",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "a042cf690541c2b0f0ef4d0c",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2612.04177v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.04177v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.04177",
+  "source_sha256": "f1efddf5f2e6c5a9484e246eba919dfcbe5f9f15e419b6a62989f9cb04b667ac",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A simple yet effective paradigm that turns a single frozen vision-language model into a System 1.5 reasoner.",
+    "motivation": "to tackle complex problems"
+  }
+}

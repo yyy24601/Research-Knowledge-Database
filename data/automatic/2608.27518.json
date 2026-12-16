@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2608.27518",
+  "doi": null,
+  "title": "When Muon Meets Task Interference: A Spectral Perspective on Continual Learning and Model Merging",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "continual-learning",
+    "model-merging"
+  ],
+  "paper_id": "9dd5cd3094b05154c8646a90",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2608.27518v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.27518v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.27518",
+  "source_sha256": "0c495646595865cc38a84a23b6ee8b9792bb6c5cd76a7bc0714848bb54c4cd52",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new optimization framework for continuous learning and model merging.",
+    "research_problem": "Continual learning and model merging",
+    "research_question": "We propose a new optimization framework for continuous learning and model merging.",
+    "motivation": "to obtain a single model that performs well across multiple tasks",
+    "novelty": "We propose a new optimization framework that enables continuous learning and model merging.",
+    "conclusion": "We propose a principled optimizer-centric approach to continuous learning and model merging.",
+    "contributions": "We propose a principled optimizer-centric approach to continuous learning and model merging.",
+    "key_findings": "We propose a new optimization framework that enables continuous learning and model merging."
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "arxiv_id": "2612.01925",
+  "doi": null,
+  "title": "Bayesian Expandable Ambient Magnetic Mapping: Continual Learning with a Physics-Constrained Bayesian Neural Network",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "bayesian-learning",
+    "continual-learning"
+  ],
+  "paper_id": "9c3a96e63e0ee810cdba6344",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2612.01925v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.01925v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.01925",
+  "source_sha256": "1e07429c3ef2ac90120b65b4ea87c90f510e38cb97aa7d441eb6cb00b5511211",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Bayesian Expandable Ambient Magnetic Mapping (BEAMM) is a physics-constrained Bayesian neural network framework for modeling and interpolating indoor magnetic fields.",
+    "research_problem": "Bayesian Expandable Ambient Magnetic Mapping",
+    "research_question": "Mapping magnetic fields and their anomalies",
+    "motivation": "Aim to improve accuracy",
+    "novelty": "Bayesian Expandable Ambient Magnetic Mapping",
+    "conclusion": "Bayesian Expandable Ambient Magnetic Mapping",
+    "research_gap": "Bayesian Expandable Ambient Magnetic Mapping",
+    "key_insight": "Bayesian Expandable Ambient Magnetic Mapping",
+    "contributions": "Bayesian Expandable Ambient Magnetic Mapping",
+    "methodology": "Bayesian Expandable Ambient Magnetic Mapping",
+    "key_findings": "Bayesian Expandable Ambient Magnetic Mapping"
+  }
+}

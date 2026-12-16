@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2607.09760",
+  "doi": null,
+  "title": "Physics-Informed Structure Anchoring With Capture-Aware Prototype Calibration for Cross-Environment RF Fingerprinting",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "9eed1a91419c2ec55c4d05c4",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2607.09760v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.09760v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.09760",
+  "source_sha256": "ac04adf28b660199be9e8cd850d390031913afba5420a59685842e6484caff6f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A physics-informed structure anchoring with capture-aware prototype calibration to improve cross-environment RFFI",
+    "research_problem": "physicsinformed structure anchoring with capture-aware prototype calibration",
+    "research_question": "A physics-informed structure anchoring with capture-aware prototype calibration",
+    "conclusion": "Physical-informed structure anchoring with capture-aware prototype calibration",
+    "key_insight": "physicsinformed structure anchoring with capture-aware prototype calibration",
+    "contributions": "Physical-informed structure anchoring with capture-aware prototype calibration",
+    "methodology": "physicsinformed structure anchoring with capture-aware prototype calibration",
+    "key_findings": "A physical-motivated representation learning approach to improve cross-environment RFFI"
+  }
+}

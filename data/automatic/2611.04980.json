@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2611.04980",
+  "doi": null,
+  "title": "ProAlign: Progressive Positional and Prototype-Guided Alignment for Aerial-Ground Person Re-Identification",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "prototype-learning",
+    "self-supervised-learning"
+  ],
+  "paper_id": "98c00c44c4a5dc755d1cc1d2",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2611.04980v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.04980v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.04980",
+  "source_sha256": "2409207f0dd394090e1a615adb471846a094d6d9935329276216849253dc128c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "ProAlign is a Progressive Positional and Prototype-Guided Alignment Network for AG-ReID.",
+    "novelty": "ProAlign achieves state-of-the-art overall retrieval performance on CARGO",
+    "conclusion": "ProAlign achieves state-of-the-art overall retrieval performance on CARGO",
+    "key_findings": "ProAlign achieves state-of-the-art overall retrieval performance on CARGO"
+  }
+}

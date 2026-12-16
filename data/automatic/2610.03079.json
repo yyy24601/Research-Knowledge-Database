@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2610.03079",
+  "doi": null,
+  "title": "RIFAR: Reliability-Informed and Forgetting-Aware Replay for Continual Robot Learning with World-Action Models",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "replay"
+  ],
+  "paper_id": "98b07a9de0e36abc32b8481a",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2610.03079v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.03079v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.03079",
+  "source_sha256": "260ff6f490aefa654680952b7df22f1e683523186fa9449929748b1430b95012",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "RIFAR is a reliable and drift-aware generative replay framework that can be used to train a variety of tasks.",
+    "research_gap": "reliability-informed and drift-aware replay"
+  }
+}

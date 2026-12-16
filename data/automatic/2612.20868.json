@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2612.20868",
+  "doi": null,
+  "title": "What Makes a Good Activation Function for Continual Learning?",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "9dff6be34d9d00488734a2f6",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2612.20868v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.20868v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.20868",
+  "source_sha256": "0681b987add0af7bbee3a18bf22fecb9cf13b5d64d096048476d5dbddddc0216",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve knowledge retention"
+  }
+}

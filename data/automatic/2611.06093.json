@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2611.06093",
+  "doi": null,
+  "title": "Drift-adaptive Representation Preservation for Domain-Incremental Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "domain-il",
+    "representation"
+  ],
+  "paper_id": "99f6db40d524a789d9fe67b7",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2611.06093v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.06093v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.06093",
+  "source_sha256": "9273cddc9e1aeaf8bd44b012e8b773210ad123ce34bd027fb47ab5e935f9b961",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We use a Joint-Embedding Predictive Architecture (JEPA) to measure the drift of domain-class concepts.",
+    "motivation": "To track each past domain-class concept individually",
+    "novelty": "We use representation drift as a surrogate for forgetting risk",
+    "conclusion": "We use representation drift as a surrogate for forgetting risk",
+    "key_insight": "Joint-Embedding Predictive Architecture",
+    "contributions": "We use representation drift to measure forgetting risk",
+    "methodology": "Joint-Embedding Predictive Architecture"
+  }
+}

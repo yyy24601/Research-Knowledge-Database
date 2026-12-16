@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2603.28436",
+  "doi": null,
+  "title": "A Probabilistic Generative Model for Spectral Speech Enhancement",
+  "year": 2026,
+  "venue": "IEEE Open Journal of Signal Processing",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "99e1070334a5c3fc82d6eb65",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2603.28436v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.28436v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.28436",
+  "source_sha256": "0e129953316643ec1871afe2e201d8b8da626905e2b4533387184795886f7b40",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A modular framework for Bayesian inference with explicit uncertainty tracking.",
+    "research_problem": "A modular framework for Bayesian inference with explicit uncertainty tracking",
+    "research_question": "A modular framework for Bayesian inference with explicit uncertainty tracking",
+    "motivation": "A modular framework for Bayesian inference with explicit uncertainty tracking",
+    "novelty": "A modular framework for Bayesian inference with explicit uncertainty tracking.",
+    "conclusion": "A modular framework for Bayesian inference with explicit uncertainty tracking.",
+    "key_insight": "A modular framework for Bayesian inference with explicit uncertainty tracking",
+    "contributions": "A modular framework for Bayesian inference with explicit uncertainty tracking",
+    "key_findings": "A modular framework for Bayesian inference with explicit uncertainty tracking."
+  }
+}

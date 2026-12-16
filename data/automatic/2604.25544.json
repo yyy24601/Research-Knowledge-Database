@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2604.25544",
+  "doi": null,
+  "title": "Medoid Prototype Alignment for Cross-Plant Unknown Attack Detection in Industrial Control Systems",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "9977bfd2239c533c1f0df819",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2604.25544v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.25544v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.25544",
+  "source_sha256": "4fd2a0554ea8504d7b689c44c95bd04a33b74f0e97161c050c41177b62ed6622",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A practical solution for robust industrial intrusion detection under domain shift",
+    "contributions": "A practical solution for robust industrial intrusion detection under domain shift",
+    "methodology": "Medoid prototype alignment framework"
+  }
+}

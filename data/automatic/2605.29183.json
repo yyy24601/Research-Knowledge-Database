@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2605.29183",
+  "doi": null,
+  "title": "TIMEGATE: Sustainable Time-Boxed Promotion Gates for Continual ML Adaptation Under Resource Constraints",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "9f7c4de0aca64bd01b7b0177",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2605.29183v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.29183v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.29183",
+  "source_sha256": "80e5e3a93befe635ee025afff8e81b45e9ef2059f207a1471a48a68cd93b5a90",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "TIMEGATE outperforms training by 2.3x on Adult tabular",
+    "conclusion": "TIMEGATE achieves 66% evaluation-compute savings with no silent mis-promotions",
+    "key_findings": "TIMEGATE outperforms training by 2.3x on Adult tabular"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2611.23229",
+  "doi": null,
+  "title": "Ambient LLMs: Data-Efficient Supervised Fine-tuning via Temperature Matching",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "RRL",
+    "domain-adaptation",
+    "model-compression"
+  ],
+  "paper_id": "9f236ef10cd244a134b1e4a2",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2611.23229v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.23229v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.23229",
+  "source_sha256": "230b159c71934e15ad4c84292ac35d7ec110a885f51587a2fa3879aaaadf89f1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "Ambient SFT outperforms standard SFT across domain adaptation, instruction-tuning, and reasoning"
+  }
+}

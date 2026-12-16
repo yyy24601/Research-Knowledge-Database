@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2601.15544",
+  "doi": null,
+  "title": "RDumb++: Drift-Aware Continual Test-Time Adaptation",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "9b31167910ae26626d810978",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2601.15544v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.15544v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.15544",
+  "source_sha256": "c74550032e7bdc7ed81ed083be2783776e29a3cac204a17c813ae94a2392197c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "RDumb++ is a principled extension of RDumb"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2608.13600",
+  "doi": null,
+  "title": "Continual Evolution Strategies in Control Tasks",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "9fa560a3f92e0199f0820b88",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2608.13600v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.13600v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.13600",
+  "source_sha256": "f356412d9c28a103e1dec2486f499907a2bad4009ac6eb40e973fe625d6108da",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Evolution Strategies for continual control",
+    "novelty": "Evolution Strategies (ES) can support continual adaptation in control",
+    "conclusion": "Evolution Strategies can support continual adaptation in control",
+    "key_findings": "Evolution Strategies can support continual adaptation in control"
+  }
+}

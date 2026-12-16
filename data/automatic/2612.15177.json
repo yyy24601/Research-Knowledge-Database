@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2612.15177",
+  "doi": null,
+  "title": "Atom-0.5: Continual Pretraining of World Action Models from Human Egocentric and Robot Data",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "98b2cdc049b2ff8dc7fbeb6b",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2612.15177v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.15177v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.15177",
+  "source_sha256": "771405e83bd850112d95bf6017810e88ce985df7291bb8efff8efe7f0b983f82",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Atom-0.5 is a world action model that uses continuous pretraining to learn visual dynamics and robot actions.",
+    "motivation": "Atom-0.5 is a world action model",
+    "conclusion": "Atom-0.5 is a world action model",
+    "key_findings": "Atom-0.5 is a world action model"
+  }
+}

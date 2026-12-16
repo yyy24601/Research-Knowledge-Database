@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2609.32499",
+  "doi": null,
+  "title": "Learning an Anchored Prompt Space for Continual Adaptation of Large Language Models",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model",
+    "parameter-efficient"
+  ],
+  "paper_id": "99bf4432454d849dd42d46a9",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2609.32499v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.32499v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.32499",
+  "source_sha256": "5dc973d68ac629cac742ad90a3106d70f8acf05181d30edbaab1f64f179b033e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Learning an Anchored Prompt Space",
+    "research_question": "Learning an Anchored Prompt Space",
+    "motivation": "Learning an Anchored Prompt Space",
+    "novelty": "Learning an Anchored Prompt Space",
+    "conclusion": "Learning an Anchored Prompt Space",
+    "research_gap": "Learning an Anchored Prompt Space",
+    "key_insight": "Learning an Anchored Prompt Space",
+    "contributions": "Learning an Anchored Prompt Space",
+    "methodology": "Learning an Anchored Prompt Space",
+    "key_findings": "Learning an Anchored Prompt Space"
+  }
+}

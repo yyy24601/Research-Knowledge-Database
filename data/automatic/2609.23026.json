@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2609.23026",
+  "doi": null,
+  "title": "BrainIAC: Interactive 3D Brain Lesion Segmentation across Heterogeneous MRI Modalities with Online Adaptation",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "9bf01221801adc645a5f797f",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2609.23026v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.23026v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.23026",
+  "source_sha256": "77dea9d8f68ef7bd83ee781d8976e38bd77f8797b2d970c8a30f99eb0e3a0f56",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "BrainIAC is a unified framework for interactive segmentation of brain lesions.",
+    "motivation": "to integrate handling of heterogeneous modality sets with online adaptation"
+  }
+}

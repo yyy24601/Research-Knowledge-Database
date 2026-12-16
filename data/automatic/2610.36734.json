@@ -1,0 +1,41 @@
+{
+  "arxiv_id": "2610.36734",
+  "doi": null,
+  "title": "CAMR: Compatibility-Aware Memory Replay for Continual Learning in Large Language Models",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "foundation-model",
+    "replay"
+  ],
+  "paper_id": "9efa8a4cb6e38fa69f5605cc",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2610.36734v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.36734v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.36734",
+  "source_sha256": "0c42e7def06ec2c8a694a6f82252a711dd1ef126f89c41c4d2ed4a839665f2eb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose Compatibility-Aware Memory Replay (CAMR) to jointly control current-example supervision and historical replay.",
+    "research_problem": "Compatibility-Aware Memory Replay",
+    "research_question": "We propose Compatibility-Aware Memory Replay (CAMR)",
+    "motivation": "We propose Compatibility-Aware Memory Replay (CAMR)",
+    "novelty": "We propose Compatibility-Aware Memory Replay (CAMR)",
+    "conclusion": "We propose Compatibility-Aware Memory Replay (CAMR)",
+    "research_gap": "We propose Compatibility-Aware Memory Replay (CAMR)",
+    "key_insight": "Compatibility-Aware Memory Replay",
+    "contributions": "Compatibility-Aware Memory Replay",
+    "methodology": "Compatibility-Aware Memory Replay",
+    "key_findings": "We propose Compatibility-Aware Memory Replay (CAMR)"
+  }
+}

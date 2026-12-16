@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2601.09111",
+  "doi": null,
+  "title": "Towards Open Environments and Instructions: General Vision-Language Navigation via Fast-Slow Interactive Reasoning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "9fdb002fa8b7e8f72b079093",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2601.09111v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.09111v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.09111",
+  "source_sha256": "09744a0df394f7ebe36698b0ff721e278564dcc8e3898844b1aac3aa5d7e2d9c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose the slow4fast-VLN, a dynamic interactive fast-slow reasoning framework.",
+    "motivation": "to learn generalized navigation ability",
+    "contributions": "A dynamic interactive fast-slow reasoning framework",
+    "key_findings": "A dynamic interactive fast-slow reasoning framework"
+  }
+}

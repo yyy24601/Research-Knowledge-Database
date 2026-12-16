@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2605.05097",
+  "doi": null,
+  "title": "Continual Knowledge Updating in LLM Systems: Learning Through Multi-Timescale Memory Dynamics",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "9f6be0b6c6e6fa100e0d83e9",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2605.05097v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.05097v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.05097",
+  "source_sha256": "afea506dcd919263c9a9ddac0bb0a16b25e8e16fae21bb576c95a88206246dee",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A conceptual design for a reorganizing external memory.",
+    "motivation": "to develop a new theory of external memory",
+    "contributions": "External memory should follow a similar principle"
+  }
+}
