@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2609.38353",
+  "doi": null,
+  "title": "TAGGRAPH: Tag-Augmented Graphs for Graph Retrieval of Agent Persistent Histories",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "b1897e9e9d38dd0f3a110cf3",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2609.38353v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.38353v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.38353",
+  "source_sha256": "3af3438366c8e2cb2ea1999ae7eee4185c331faa20051b349d40f10073230a97",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A controlled evaluation framework based on shared 5W-style conversational memories.",
+    "research_problem": "A controlled evaluation framework based on shared 5W-style conversational memories",
+    "motivation": "A controlled evaluation framework based on shared 5W-style conversational memories",
+    "key_insight": "A controlled evaluation framework based on shared 5W-style conversational memories",
+    "contributions": "A controlled evaluation framework based on shared 5W-style conversational memories",
+    "methodology": "A controlled evaluation framework based on shared 5W-style conversational memories"
+  }
+}

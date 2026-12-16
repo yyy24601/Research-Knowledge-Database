@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2604.24109",
+  "doi": null,
+  "title": "SemiSAM-O1: Pushing the Boundary of Annotation-Efficient Medical Image Segmentation with Generalist Knowledge Fusion",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning",
+    "representation-similarity",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "b33c10cb4eef62157f7c8cb1",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2604.24109v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.24109v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.24109",
+  "source_sha256": "71b9095d16815c8c70358d31fb129654c923d2e9bfb455e95a6c95ae061bf2d6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "SemiSAM-O1 is an annotation-efficient framework for one-label semi-supervised learning.",
+    "research_problem": "SemiSAM-O1 is an annotation-efficient framework for one-label semi-supervised learning.",
+    "motivation": "A novel annotation-efficient framework for one-label semi-supervised learning.",
+    "research_gap": "SemiSAM-O1 is an annotation-efficient framework for one-label semi-supervised learning.",
+    "key_insight": "SemiSAM-O1 is an annotation-efficient framework for one-label semi-supervised learning.",
+    "contributions": "SemiSAM-O1 is an annotation-efficient framework for one-label semi-supervised learning."
+  }
+}

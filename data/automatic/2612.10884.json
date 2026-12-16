@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2612.10884",
+  "doi": null,
+  "title": "DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "b073a02cad3ac90ef88ae161",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2612.10884v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.10884v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.10884",
+  "source_sha256": "64d85f61ef29899bc9c6d255cc0a1bf411dd3c70f213a9ffc4c11e93e82dbd0b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to evaluate agentic memory",
+    "contributions": "A large-scale study of agentic memory on $textbfDejaVuBench"
+  }
+}

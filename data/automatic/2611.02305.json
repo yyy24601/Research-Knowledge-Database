@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2611.02305",
+  "doi": "10.1109/isbi61048.2026.11515600",
+  "title": "Peripheral prototypical contrastive loss for supervised medical image segmentation",
+  "year": 2026,
+  "venue": "IEEE 23rd International Symposium on Biomedical Imaging (ISBI)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "prototype-learning",
+    "self-supervised-learning"
+  ],
+  "paper_id": "afb827c52eed89cb7589cbec",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2611.02305v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.02305v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.02305",
+  "source_sha256": "381f7c32e55f68ecd47e3d2322b2813fcdd4ac8cd6412045b78dc53c4521052d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Peripheral Prototypical Contrastive loss",
+    "research_question": "The Peripheral Prototypical Contrastive loss",
+    "motivation": "A novel loss function for biomedical image segmentation",
+    "key_insight": "Peripheral Prototypical Contrastive loss",
+    "contributions": "Peripheral Prototypical Contrastive loss",
+    "methodology": "Peripheral Prototypical Contrastive loss",
+    "key_findings": "The Peripheral Prototypical Contrastive loss improves boundary recognition and enable stable training even under noisy annotation conditions."
+  }
+}

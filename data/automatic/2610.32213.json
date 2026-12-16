@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2610.32213",
+  "doi": null,
+  "title": "Head Dimension Matters in Language Models for Long-Context Retrieval",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "b24b4b4f8592ecbe679d7da8",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2610.32213v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.32213v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.32213",
+  "source_sha256": "411d0c051327750ab78e75926a8fbbfd86b046fd6c26b6a16915bff355727a76",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to explore the effect of head dimension on long-context retrieval",
+    "methodology": "Aiming to fewer, wider heads improves long-context retrieval performance"
+  }
+}

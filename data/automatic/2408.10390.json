@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2408.10390",
+  "doi": null,
+  "title": "Self-Refined Generative Foundation Models for Wireless Traffic Prediction",
+  "year": 2026,
+  "venue": "IEEE Transactions on Vehicular Technology",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "b299dbea4c7e8e8d12e7d6d1",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2408.10390v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2408.10390v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2408.10390",
+  "source_sha256": "6019094fa1c45b37f13f4db8ab108617a2773f84919cb8e9d216f7ac5f8f80ee",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel self-refined Large Language Model for wireless traffic prediction",
+    "research_problem": "A novel self-refined Large Language Model for wireless traffic prediction",
+    "novelty": "A novel self-refined Large Language Model for wireless traffic prediction",
+    "research_gap": "A novel self-refined Large Language Model for wireless traffic prediction",
+    "key_insight": "A novel self-refined Large Language Model for wireless traffic prediction",
+    "contributions": "A novel self-refined Large Language Model for wireless traffic prediction",
+    "key_findings": "A novel self-refined Large Language Model for wireless traffic prediction"
+  }
+}

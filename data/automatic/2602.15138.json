@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2602.15138",
+  "doi": null,
+  "title": "MB-DSMIL-CL-PL: Scalable Weakly Supervised Ovarian Cancer Subtype Classification and Localisation Using Contrastive and Prototype Learning with Frozen Patch Features",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "b0af097b844f2b6d8033ef22",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2602.15138v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.15138v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.15138",
+  "source_sha256": "d780bd9d7bde0f33fc3ae4c8eb1286cd7feb71b29e8b8c82b1976aa435b50c8b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "key_findings": "AUC gains of 16.9% for instance- and slide-level classification"
+  }
+}

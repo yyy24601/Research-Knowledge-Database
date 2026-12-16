@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2609.28604",
+  "doi": null,
+  "title": "Physics-Informed Self-Supervised Learning for Joint Wire Calibration and Interaction Position Reconstruction in Multi-Wire Parallel Plate Avalanche Counters",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "self-supervised-learning",
+    "uncertainty"
+  ],
+  "paper_id": "afa31336431f83c2dc35bf71",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2609.28604v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.28604v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.28604",
+  "source_sha256": "4c41517bd26f585279751508def90bf0cf9328009a32dc85a2d69d12624a4e5a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A physics-informed self-supervised learning framework for physics-informed self-calibration of multi-wire parallel plate avalanche counters",
+    "research_problem": "physics-informed self-supervised learning framework",
+    "research_question": "A physics-informed self-supervised learning framework",
+    "motivation": "to improve the accuracy of position reconstruction",
+    "novelty": "physics-informed self-supervised learning framework",
+    "key_insight": "physics-informed self-supervised learning framework",
+    "contributions": "physics-informed self-supervised learning framework",
+    "methodology": "physics-informed self-supervised learning framework"
+  }
+}

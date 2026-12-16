@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2607.09518",
+  "doi": null,
+  "title": "Learning When to Intervene on Habitual Behaviors: A Case Study in Oral Health Care",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "b0cdd1e5553cbd44febba958",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2607.09518v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.09518v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.09518",
+  "source_sha256": "fe08ea57a85c5d4cc43c1b8e4d0689555d8a857f80eb035c16fdab46d4416d83",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve habitual behaviors",
+    "novelty": "adaptive intervention timing consistently improves coverage compared to fixed intervention times",
+    "contributions": "adaptive intervention timing improves coverage compared to fixed intervention times",
+    "key_findings": "adaptive intervention timing consistently improves coverage compared to fixed intervention times"
+  }
+}

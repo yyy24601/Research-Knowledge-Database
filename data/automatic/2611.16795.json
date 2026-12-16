@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2611.16795",
+  "doi": null,
+  "title": "KuaiRecV2: Benchmarking Large-Scale Continual Learning for Diversified and Multi-task Recommendation",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "b147c1150733eab01c7c63e4",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2611.16795v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.16795v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.16795",
+  "source_sha256": "f2c50fd9c7aaa348be266cf02ce01a152d70d9d9242a9b9372953b5b556e261f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "KuaiRecV2 is a rigorous benchmark with industrial-level datasets from Kuaishou.",
+    "motivation": "to address critical inconsistencies between simple offline evaluations and complex online results"
+  }
+}

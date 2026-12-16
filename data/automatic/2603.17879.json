@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2603.17879",
+  "doi": null,
+  "title": "Anatomy-Guided Vision-Language Learning with Angular Prototype Separation for Multi-Label Video Capsule Endoscopy Classification Under Class Imbalance",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "afa460e368b5b16624d0b7a9",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2603.17879v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.17879v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.17879",
+  "source_sha256": "d15c1dd1179f1a953b414ea7e42b2d951aeab882a3e875115c5b76255ffb4d66",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A multi-label temporal event detection framework for video capsule endoscopy",
+    "research_problem": "A multi-label temporal event detection framework for video capsule endoscopy",
+    "research_question": "A multi-label temporal event detection framework for video capsule endoscopy",
+    "motivation": "A multi-label temporal event detection framework for video capsule endoscopy",
+    "novelty": "Biological State Machine decoder",
+    "conclusion": "A multi-label temporal event detection framework for video capsule endoscopy",
+    "research_gap": "Angular Separation Loss on class prototypes",
+    "key_insight": "Biological State Machine temporal decoder",
+    "contributions": "Biological State Machine temporal decoder",
+    "methodology": "Biological State Machine temporal decoder",
+    "key_findings": "Biological State Machine temporal decoder"
+  }
+}

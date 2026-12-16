@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2604.10895",
+  "doi": null,
+  "title": "Teaching Robots to Interpret Social Interactions through Lexically-guided Dynamic Graph Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "graph-learning",
+    "multi-task-learning"
+  ],
+  "paper_id": "b146e02b39e6c974c004f6af",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2604.10895v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.10895v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.10895",
+  "source_sha256": "99c00c9fbecc900ab864e5b6162ee9fad638ccf93363a6fd1a6eb9195cbbdcdb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel multi-task learning framework that explicitly models the dynamic relationship between the states represent as six distinct tasks.",
+    "research_problem": "A novel multi-task learning framework",
+    "motivation": "to be socially intelligent",
+    "novelty": "A novel multi-task learning framework",
+    "key_insight": "A novel multi-task learning framework",
+    "contributions": "A novel multi-task learning framework",
+    "methodology": "A novel multi-task learning framework",
+    "key_findings": "A novel multi-task learning framework"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2610.08320",
+  "doi": null,
+  "title": "Humanoid Horizon: Extending Task Horizon in Whole-Body Loco-Manipulation via Parallel Training, Dynamic Starting, and Reward Gating",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "b1eca2b2d85172f52e0b8e72",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2610.08320v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.08320v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.08320",
+  "source_sha256": "467dee047c350c1388c363908dae5b34bbad3b510da5712312e1760086fdb4b7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A unified policy framework for humanoid robots to achieve long-horizon, whole-body loco-manipulation."
+  }
+}

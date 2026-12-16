@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2603.16356",
+  "doi": null,
+  "title": "Toward Experimentation-as-a-Service in 5G/6G: The Plaza6G Prototype for AI-Assisted Trials",
+  "year": 2026,
+  "venue": "21st Wireless On-Demand Network Systems and Services Conference (WONS)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "parameter-efficient-adaptation",
+    "prototype-learning"
+  ],
+  "paper_id": "b0815acc19140823195364a0",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2603.16356v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.16356v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.16356",
+  "source_sha256": "9d04d1db645c366cd11f2f07b3ac3f9d32a1d8eab7d8db9aea45b19acfe464f2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new experimental wireless experiment platform.",
+    "research_problem": "Experiment-as-a-Service",
+    "research_question": "Integrated 5G cores, programmable RANs, and physical or emulated user equipment",
+    "motivation": "to test open, reproducible wireless experimentation",
+    "contributions": "Experiment-as-a-Service",
+    "key_findings": "Integrated cloud resources and 5G cores"
+  }
+}

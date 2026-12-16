@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2607.03925",
+  "doi": null,
+  "title": "NeuroOnline: Bridging Pretraining and Online Adaptation for EEG Foundation Models",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "adef1bb9607501c6fdfbe694",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2607.03925v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.03925v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.03925",
+  "source_sha256": "b5710fe711e7c742f0dfd1b0285b8e2d9ace7fdb7ed057dc5a0315fa5fad717e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "We propose Online Neural Adaptation (NeuroOnline)",
+    "motivation": "A unified framework for continuous adaptation in online settings",
+    "novelty": "A unified framework that enables continuous adaptation in online settings",
+    "conclusion": "We propose Online Neural Adaptation (NeuroOnline)",
+    "research_gap": "A unified framework that enables continuous adaptation in online settings"
+  }
+}

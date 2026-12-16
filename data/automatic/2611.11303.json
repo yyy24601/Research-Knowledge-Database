@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2611.11303",
+  "doi": null,
+  "title": "NCCL-BOT: Closing the Loop on NCCL's Cost Model with Online Bandits",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "aeaceaf3d951aea99cd8eb95",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2611.11303v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.11303v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.11303",
+  "source_sha256": "233e96e84ca0e6c0487f68947540c93d714896d73fe6d774a49b65529a399f4e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to learn from measured latencies",
+    "research_gap": "never sees a measured latency"
+  }
+}

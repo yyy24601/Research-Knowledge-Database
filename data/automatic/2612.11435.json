@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2612.11435",
+  "doi": null,
+  "title": "Latent Depth Recursion Reveals Post-Training Dynamics in Multimodal LLMs",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "b158505d29258628171a8d24",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2612.11435v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.11435v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.11435",
+  "source_sha256": "6ac672e26bc7641aef9725d9cc9d09233d36565a644ee4fa9ade303bb987a078",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "recursion-aware post-training",
+    "motivation": "to improve pretrained LLMs",
+    "research_gap": "recursion-aware post-training",
+    "key_insight": "recursion-aware post-training",
+    "contributions": "recursion-aware post-training",
+    "methodology": "recursion-aware post-training"
+  }
+}

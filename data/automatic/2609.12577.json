@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2609.12577",
+  "doi": null,
+  "title": "SCORE: SubDistribution-aware Collaborative Knowledge Reinforcing for Cloth-Hybrid Lifelong Person Re-Identification",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "adf2b6271effa57f15a70b4f",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2609.12577v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.12577v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.12577",
+  "source_sha256": "5a50fff4f53db655be3eacbd8d48f91faee4b0730c4f078d4d2b76d8cd32ba41",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A SubDistribution-aware COllaborative Knowledge REinforcing framework for lifelong person re-identification",
+    "research_problem": "SubDistribution-aware COllaborative Knowledge REinforcing (SCORE) framework",
+    "research_question": "SubDistribution-aware COllaborative Knowledge REinforcing",
+    "conclusion": "SubDistribution-aware COllaborative Knowledge REinforcing",
+    "key_insight": "SubDistribution-aware COllaborative Knowledge REinforcing",
+    "contributions": "SubDistribution-aware COllaborative Knowledge REinforcing",
+    "methodology": "SubDistribution-aware COllaborative Knowledge REinforcing",
+    "key_findings": "SubDistribution-aware COllaborative Knowledge REinforcing"
+  }
+}

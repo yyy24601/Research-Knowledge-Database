@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2512.13749",
+  "doi": "10.1109/iatmsi68868.2026.11465695",
+  "title": "Comparative Evaluation of Embedding Representations for Financial News Sentiment Analysis",
+  "year": 2026,
+  "venue": "IEEE International Conference on Interdisciplinary Approaches in Technology and Management for Social Innovation (IATMSI)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "aff4082eaf3189aab29af08b",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2512.13749v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.13749v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.13749",
+  "source_sha256": "bae6340d6b4017850abfd9672e92a547a4d84a9bbb09ae304fd3e1a8430703e1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "key_findings": "A substantial gap between validation and test performance"
+  }
+}

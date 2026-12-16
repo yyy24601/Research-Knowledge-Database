@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2612.05253",
+  "doi": null,
+  "title": "Thoughtful Prediction for Data-Efficient Pretraining",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "b336c21760e9ccd14daca2b7",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2612.05253v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.05253v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.05253",
+  "source_sha256": "2998a3c081dbe1ca5acc1a193baa178a290671c83e63fe82bcdd53a3ebe62d6e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel pretraining algorithm that uses thoughts to learn from a corpus of text.",
+    "research_problem": "TRIP (Thoughtful ReInforcement Pretraining)",
+    "research_question": "We propose TRIP (Thoughtful ReInforcement Pretraining) to optimize reasoning for compression.",
+    "motivation": "To improve the performance of pretraining",
+    "research_gap": "TRIP (Thoughtful ReInforcement Pretraining)",
+    "key_insight": "TRIP (Thoughtful ReInforcement Pretraining)",
+    "contributions": "TRIP (Thoughtful ReInforcement Pretraining)",
+    "key_findings": "We propose a method for evaluating pretraining based on thoughts and a novel approach to RL and CPT."
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2610.00678",
+  "doi": null,
+  "title": "Nonparametric Distribution Matching for Self-Supervised Whole-Slide Image Condensation",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "afd544eb0d951d7a4967a6ac",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2610.00678v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.00678v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.00678",
+  "source_sha256": "97c5fded4dbab8a20cc1387175c0aa37b553d01ff401937fd128c828ee3201f0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "scalable histological representation learning",
+    "motivation": "scalable histological representation learning",
+    "novelty": "NICER consistently outperforms prior methods",
+    "key_findings": "NICER consistently outperforms prior methods"
+  }
+}

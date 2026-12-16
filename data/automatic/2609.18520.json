@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2609.18520",
+  "doi": null,
+  "title": "AeroWeaver: An Embodied-Agent Harness for Weaving Aerial Skills into Distributed, Adaptive Swarm Execution",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "aeaa7240c27bdea5a8561bb7",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2609.18520v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.18520v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.18520",
+  "source_sha256": "b18610f76ebbde91c39a6ea41830f375d03ad29932c63806a59e2236e7424a6e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve collective intelligence"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2605.07717",
+  "doi": null,
+  "title": "The AI-Native Large-Scale Agile Software Development Manifesto",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "b06a6ece94bbd55202ae108d",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2605.07717v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.07717v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.07717",
+  "source_sha256": "b04bdf832922743592be74ed5d987e7bf4369418a5ebb306dd975d91d8e715aa",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "AI-Native Large-Scale Agile Software Development Manifesto",
+    "research_problem": "AI-Native Large-Scale Agile Software Development Manifesto",
+    "research_question": "achieving true agility at scale remains elusive",
+    "motivation": "AI-Native Large-Scale Agile Software Development Manifesto",
+    "novelty": "AI-Native Large-Scale Agile Software Development Manifesto",
+    "conclusion": "AI-Native Large-Scale Agile Software Development Manifesto",
+    "key_insight": "AI-Native Large-Scale Agile Software Development Manifesto",
+    "contributions": "AI-Native Large-Scale Agile Software Development Manifesto",
+    "key_findings": "AI-Native Large-Scale Agile Software Development Manifesto"
+  }
+}

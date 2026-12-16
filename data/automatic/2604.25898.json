@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2604.25898",
+  "doi": null,
+  "title": "TSN-Affinity: Similarity-Driven Parameter Reuse for Continual Offline Reinforcement Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "ac19c9e20224f6c10b5bf095",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2604.25898v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.25898v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.25898",
+  "source_sha256": "7589156b048763c24c0f6f2d729cc2c07ac0bfa7d28616aee57b09894466d0e7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "Continual offline reinforcement learning"
+  }
+}

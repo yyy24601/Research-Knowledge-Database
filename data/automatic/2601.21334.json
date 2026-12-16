@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2601.21334",
+  "doi": null,
+  "title": "Do Pathology Foundation Models Encode Disease Progression? A Pseudotime Analysis of Visual Representations",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "b2227321c50292eae260de74",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2601.21334v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.21334v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.21334",
+  "source_sha256": "2af65e6a3b994e57245a1f30cc210530a168259f82ec0faebcf3a736399ab1de",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new framework for evaluating the representation quality of vision foundation models.",
+    "motivation": "To explore the role of latent representations in predicting disease progression",
+    "conclusion": "Learning to represent continuous processes from static observations"
+  }
+}

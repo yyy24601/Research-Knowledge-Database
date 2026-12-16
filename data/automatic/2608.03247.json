@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2608.03247",
+  "doi": null,
+  "title": "CIGTSurv: Clinical Information Guided Tri-modal Survival Prediction with Local Prototype Association and Global Feature Alignment",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "distribution-alignment",
+    "prototype-learning"
+  ],
+  "paper_id": "b0f5ed2c8d84536676a0ce88",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2608.03247v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.03247v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.03247",
+  "source_sha256": "7f9bbed4b345c31ea822d41ddd2534ad6b0380b295293fdc07372210212c04c5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "CIGTSurv is a clinical information guided tri-modal framework for survival prediction.",
+    "conclusion": "CIGTSurv achieves state-of-the-art (SOTA) survival prediction performance"
+  }
+}

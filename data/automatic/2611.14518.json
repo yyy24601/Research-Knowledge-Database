@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2611.14518",
+  "doi": null,
+  "title": "Toward Foundation Detection Models via Example-Based Grounding in EM-DETR",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "representation-learning"
+  ],
+  "paper_id": "b3622513bae634bb698d97b5",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2611.14518v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.14518v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.14518",
+  "source_sha256": "5ee41e0afd5301fce9f15d4c872672994463c0c24282d6c81813197a934835b2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel approach to building a multi-domain foundation model for lesion detection",
+    "motivation": "to build a multi-domain foundation model for lesion detection",
+    "contributions": "A novel approach to building a multi-domain foundation model for lesion detection"
+  }
+}

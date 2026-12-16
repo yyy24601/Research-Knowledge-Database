@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2611.36825",
+  "doi": null,
+  "title": "GROW: Grounding with Long-Term Awareness for Skill-Incremental Robotic Manipulation",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "acbc0dc294fedb91a165e878",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2611.36825v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.36825v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.36825",
+  "source_sha256": "e7e5185338d86b539147ae07430e0a1967d34d489042ac4ebe805844db06e3f8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "GROW consistently improves performance over prior methods",
+    "conclusion": "GROW consistently improves performance over prior skill-incremental learning approaches",
+    "key_findings": "GROW consistently improves performance over prior skill-incremental learning approaches"
+  }
+}

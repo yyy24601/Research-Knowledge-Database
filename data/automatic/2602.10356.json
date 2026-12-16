@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2602.10356",
+  "doi": null,
+  "title": "Autonomous Continual Learning for Environment Adaptation of Computer-Use Agents",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "continual-learning",
+    "reinforcement-learning"
+  ],
+  "paper_id": "b0fff11f944d0f206c3934d9",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2602.10356v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.10356v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.10356",
+  "source_sha256": "d3385966e7b483b33738b3c8e6c9a4d9cf17afa671e1f2e49de4f946cbc5f251",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to provide reliable reward signals",
+    "conclusion": "ACuRL can mitigate performance degradation under environment changes"
+  }
+}

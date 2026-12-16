@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2602.16852",
+  "doi": null,
+  "title": "Meenz bleibt Meenz, but Large Language Models Do Not Speak Its Dialect",
+  "year": 2026,
+  "venue": "Proceedings of the Language Resources and Evaluation Conference",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "b3fc78822fe88a9ea5c089b5",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2602.16852v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.16852v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.16852",
+  "source_sha256": "b1a139be7a2311830b69555903408fbac870f098e5717c10ff19d7def76d04c9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to support researchers in modeling and benchmarking the language",
+    "research_gap": "No NLP research has looked at Meenzerisch"
+  }
+}

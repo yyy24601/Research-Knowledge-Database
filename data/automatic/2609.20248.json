@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2609.20248",
+  "doi": null,
+  "title": "Distance to Class Prototypes: Active Learning for Object Detection",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "b2175809c7bbc975f2ffb68d",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2609.20248v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.20248v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.20248",
+  "source_sha256": "6468b8daa9cb69e3cbb9ecabb80c69f16ae4a61a716f3c7746d57cdffb0586ad",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel supervised contrastive term that is richer than the posterior but still read from one forward pass of one network."
+  }
+}

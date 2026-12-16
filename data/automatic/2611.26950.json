@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2611.26950",
+  "doi": null,
+  "title": "Mechanistic Analysis of Unified Proximity-Tactile Observation by a Capacitive Fingertip Array Constrained by a Metal Phalanx",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "b304983dbb7757abce22d543",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2611.26950v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.26950v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.26950",
+  "source_sha256": "7864e8cb5be592a5b832ee4e6c36a61f684376712fee8e8efbf31cdc25b17f25",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A capacitive fingertip array is simulated by a phalanx-based fEM system.",
+    "research_problem": "capacitance-to-digital converter",
+    "research_question": "The capacitance-to-digital converter",
+    "motivation": "to understand the capacitance-to-digital converter",
+    "conclusion": "The capacitance-to-digital converter (CDC) reading is not material-independent",
+    "key_insight": "capacitance-to-digital converter",
+    "contributions": "capacitance-to-digital converter"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2601.01454",
+  "doi": null,
+  "title": "PartImageNet++ Dataset: Enhancing Visual Models with High-Quality Part Annotations",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "ac506006581fbea2929ff0ca",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2601.01454v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.01454v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.01454",
+  "source_sha256": "e3cc58993cc0a2b21b263f6ca266d6cf62b585b5141eb6501cffa84ce492d42b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "The scarcity of high-quality part annotations in existing datasets",
+    "research_question": "A Multi-scale Part-supervised recognition Model for Robust Classification on ImageNet-1K",
+    "novelty": "A Multi-scale Part-supervised Recognition Model for Robust Classification on ImageNet-1K",
+    "key_insight": "A Multi-scale Part-supervised recognition Model for Robust Classification on ImageNet-1K",
+    "contributions": "Part annotations in improving model performance"
+  }
+}

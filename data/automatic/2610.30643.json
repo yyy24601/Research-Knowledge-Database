@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2610.30643",
+  "doi": null,
+  "title": "Asking Less, Adapting Better: Feedback-Efficient Test-Time Adaptation for Vision-and-Language Navigation",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "b0492dd016db4362cc232484",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2610.30643v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.30643v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.30643",
+  "source_sha256": "911b3b08fa41a5c0207c60276d9d8fcbbeb085dedb60f10ab8dd45fe215728ee",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "FETA improves both feedback efficiency and optimization reliability",
+    "novelty": "FETA improves both feedback efficiency and optimization reliability",
+    "conclusion": "FETA improves both feedback efficiency and optimization reliability",
+    "key_findings": "FETA achieves state-of-the-art performance with fewer human interventions"
+  }
+}

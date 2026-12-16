@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2608.18251",
+  "doi": null,
+  "title": "A Mode-wise Adaptive Observer for Autonomous Switched Nonlinear Systems",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "b36a57d167b5f355f40e3688",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2608.18251v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.18251v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.18251",
+  "source_sha256": "b317b68b626a79eed374579cd04061b3e48377a5316186e63b133cb95175737d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "methodology": "Mode-wise adaptive observer"
+  }
+}

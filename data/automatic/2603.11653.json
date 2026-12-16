@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2603.11653",
+  "doi": null,
+  "title": "Simple Recipe Works: Vision-Language-Action Models are Natural Continual Learners with Reinforcement Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "foundation-model",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "b2e639f1112de3387fb5fbc8",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2603.11653v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.11653v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.11653",
+  "source_sha256": "db142a4eaadd1eacd95f069c52eed504d1215afac5e19b53f8a8d71bb4e03151",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Sequential Fine-Tuning is remarkably strong for continual reinforcement learning with VLAs.",
+    "motivation": "to improve the quality of lifelong learning",
+    "novelty": "Sequential Fine-Tuning is remarkably strong",
+    "contributions": "Sequential Fine-Tuning is remarkably strong",
+    "key_findings": "Sequential Fine-Tuning is remarkably strong"
+  }
+}

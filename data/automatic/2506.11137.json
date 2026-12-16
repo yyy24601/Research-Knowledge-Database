@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2506.11137",
+  "doi": null,
+  "title": "Scalable Medication Extraction and Discontinuation Identification from Electronic Health Records Using Large Language Models",
+  "year": 2026,
+  "venue": "Journal of Clinical Epidemiology",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "b3ec5beef0cbb6801eb6bf80",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2506.11137v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.11137v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.11137",
+  "source_sha256": "0e397d5a63786bac421f916446522ca210acf4185cc49cf16b0c241f537c2305",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We evaluated 12 advanced open-sourced and proprietary large language models for their ability to extract medication information without human annotation.",
+    "research_problem": "Identifying medication discontinuations in electronic health records",
+    "research_question": "We evaluated 12 advanced LLMs and explored multiple LLM prompting strategies.",
+    "novelty": "A review of large language models for identifying discontinuations in electronic health records.",
+    "key_insight": "A study on the scalability of large language models for identifying discontinuations in electronic health records.",
+    "contributions": "Evaluation of large language models for identifying discontinuations in electronic health records",
+    "methodology": "Open-sourced large language models"
+  }
+}

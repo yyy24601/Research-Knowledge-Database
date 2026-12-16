@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2608.03794",
+  "doi": null,
+  "title": "Evaluating LLMs in Database Scenarios: A Lifecycle Benchmark for Assessing Their Potential in Core Database Tasks",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "aceb7aeee2d115b8b3566d62",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2608.03794v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.03794v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.03794",
+  "source_sha256": "8cc89d7e2eabd2652d77b3c4709e274e9d638c2472e7395107397bb823f7cee1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "DBLifeBench is the first benchmark to evaluate large language models across five critical lifecycle phases: Design, Implementation, Operation, Debugging, and Maintenance."
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2605.13412",
+  "doi": null,
+  "title": "LLMs as annotators of credibility assessment in Danish asylum decisions: evaluating classification performance and errors beyond aggregated metrics",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "ae5567469edc02ee74604ee1",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2605.13412v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.13412v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.13412",
+  "source_sha256": "f1280a68430713cbe5bd8b0ca57c84506764dbb2b42b8861b3670f2b3c6f8aa5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "A Danish text classification dataset with high-quality, expert annotations and valuable metadata.",
+    "key_insight": "A Danish text classification dataset with high-quality, expert annotations and valuable metadata."
+  }
+}

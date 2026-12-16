@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2604.07857",
+  "doi": null,
+  "title": "Networking-Aware Energy Efficiency in Agentic AI Inference: A Survey",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "survey"
+  ],
+  "paper_id": "ae87dffe04996116643a8e61",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2604.07857v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.07857v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.07857",
+  "source_sha256": "65e6197e342b6d7b5d6e82c44c797d79823db3ecfda6f702353a886b1bdc85bd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A framework for energy accounting for Agentic AI",
+    "research_problem": "A framework for energy accounting",
+    "motivation": "to identify energy challenges",
+    "novelty": "A framework for energy accounting",
+    "conclusion": "We propose an energy accounting framework identifying computational and communication energy costs across the Perception-Reasoning-Action cycle.",
+    "key_insight": "A framework for energy accounting",
+    "contributions": "A framework for energy accounting",
+    "methodology": "A framework for energy accounting",
+    "key_findings": "A framework for energy accounting"
+  }
+}

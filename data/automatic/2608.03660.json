@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2608.03660",
+  "doi": null,
+  "title": "Taming the Implicit: Dual-Channel Risk-Aware Reinforcement Fine-Tuning for Continual Multimodal Post-Training",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "ac140875e07462fa7ae31547",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2608.03660v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.03660v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.03660",
+  "source_sha256": "dff9dac0973352c5b1f07a4a75c8a37ac4869ffcb3b57dd6a990f4ea4e21737e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Risk-Aware Policy Optimization",
+    "research_question": "We propose Risk-Aware Policy Optimization (RAPO)",
+    "motivation": "to improve the performance of reinforcement fine-tuning",
+    "novelty": "The framework is a plug-and-play strategy requiring no cross-task memory.",
+    "conclusion": "We propose Risk-Aware Policy Optimization (RAPO)",
+    "key_insight": "Risk-Aware Policy Optimization",
+    "contributions": "Risk-Aware Policy Optimization",
+    "methodology": "Risk-Aware Policy Optimization",
+    "key_findings": "Risk-Aware Policy Optimization reduces final forgetting by 79.8% relative to its RLOO backbone"
+  }
+}

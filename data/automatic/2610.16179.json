@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2610.16179",
+  "doi": null,
+  "title": "One-Shot Learning for Double-Shot Latte Art: Adapting Cobot Pouring Skills with Dynamic Movement Primitives",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "af039f7c48232de3064ac019",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2610.16179v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.16179v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.16179",
+  "source_sha256": "8e540b7425ea33561843ae787be3d2e43178279a6ab41b1a80beff6839bd0834",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A one-shot learning system for latte art.",
+    "research_question": "A single barista demonstration",
+    "motivation": "to learn latte art",
+    "novelty": "The one-shot learning system",
+    "key_insight": "Cartesian Dynamic Movement Primitive",
+    "contributions": "A one-shot learning system",
+    "methodology": "one-shot learning system"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2610.00341",
+  "doi": null,
+  "title": "UnifiedAttack: Evaluating the Safety of Large Multimodal Models in Synergistic Harmful Image-Text Generation",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "b2f344b67d136b65fd030338",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2610.00341v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.00341v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.00341",
+  "source_sha256": "775f435642d03cb858edfde232c80adfcfe07071b8969b390432d5a38c8b2c91",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "evaluating LMM safety in synergistic harmful image-text generation tasks",
+    "motivation": "To validate LMM safety in collaborative scenarios",
+    "conclusion": "UnifiedAttack consistently bypasses modern alignment"
+  }
+}

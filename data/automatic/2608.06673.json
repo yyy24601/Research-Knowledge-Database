@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2608.06673",
+  "doi": null,
+  "title": "When Semantics Saturate or Emerge: Adaptation-Conditional Semantic Utility in Source-Free Cross-Domain Few-Shot Learning",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "few-shot-learning",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "adbf75304b5890cecf9c518d",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2608.06673v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.06673v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.06673",
+  "source_sha256": "705956be6a3f6a4781932b728d897f7aba8077f1157ebc812dff4e04ab0990c6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "Whether zero-shot prompt quality remains valid after target-domain visual adaptation"
+  }
+}

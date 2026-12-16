@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2511.15211",
+  "doi": null,
+  "title": "OEMA: Ontology-Enhanced Multi-Agent Collaboration Framework for Zero-Shot Clinical Named Entity Recognition",
+  "year": 2026,
+  "venue": "JAMIA Open",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "b02ad8eb55a66b8550ce218b",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2511.15211v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.15211v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.15211",
+  "source_sha256": "ea8488be4baafcdf76d642d85f928a4171b081d9ab7e5f3944f1ace82e7003d3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve zero-shot clinical NER",
+    "contributions": "OEMA improves zero-shot clinical NER"
+  }
+}

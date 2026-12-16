@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2610.02869",
+  "doi": null,
+  "title": "AgentTrap: Stateful Feedback Deception against Autonomous Penetration Testing Agents",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "b3d5f47c793cbbe48a3cac2b",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2610.02869v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.02869v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.02869",
+  "source_sha256": "f8ca62706ff936f6dc2e1e78c35e54e48c4b86dd87411bb8206d76902250fc90",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "AgentTrap is the first closed-loop honeypot for autonomous penetration testing agents.",
+    "motivation": "AgentTrap is a closed-loop honeypot for autonomous penetration testing agents."
+  }
+}

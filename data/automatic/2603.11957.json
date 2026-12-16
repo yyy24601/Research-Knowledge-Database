@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2603.11957",
+  "doi": null,
+  "title": "CHiL(L)Grader: Calibrated Human-in-the-Loop Short-Answer Grading",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "uncertainty"
+  ],
+  "paper_id": "adf1fce7a0e4647be774fb9f",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2603.11957v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.11957v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.11957",
+  "source_sha256": "faedf2fc4c7c62f1ee121c3d4ad356a13614c24de99d2d2a5b5d32511138faca",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "CHiL(L)Grader is a self-learning grading framework that integrates confidence estimation and continuous learning.",
+    "motivation": "A framework for grading large language models"
+  }
+}
