@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2607.26553",
+  "doi": null,
+  "title": "ThinkOmni: A Reasoning-Driven Omni-Modal LLM Framework for Audio Forgery Detection and Localization",
+  "year": 2026,
+  "venue": "Proceedings of the 34th ACM International Conference on Multimedia",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "747af2ddcf88a4f10559ab85",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2607.26553v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.26553v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.26553",
+  "source_sha256": "bdbb0817d2c713ac132fc1415929416ddf50976dd943205330b7d761d37c1178",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To bridge the gap between question answering and forensic evidence"
+  }
+}

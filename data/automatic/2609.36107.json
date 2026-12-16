@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2609.36107",
+  "doi": null,
+  "title": "Scouting the Dynamics Gap: Test-Time Policy Adaptation via Action-Outcome Feedback",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "7802867e1f8866944848455e",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2609.36107v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.36107v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.36107",
+  "source_sha256": "239a5a032ebcf01594cf9bab4116454c6505f2ce92c6c8d37e5d545d45cf59f5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to accelerate online adaptation",
+    "contributions": "SCOUT accelerates online adaptation"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2602.01427",
+  "doi": null,
+  "title": "Robust Generalization with Adaptive Optimal Transport Priors for Decision-Focused Learning",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "distribution-alignment",
+    "few-shot-learning"
+  ],
+  "paper_id": "73cc6325b2b1addb1ac75982",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2602.01427v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.01427v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.01427",
+  "source_sha256": "1523675b66fd111366d11c489893f316aa05bc3040015de2c5b20709fa304afa",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Prototype-Guided Distributionally Robust Optimization",
+    "motivation": "A framework for few-shot learning",
+    "key_insight": "Prototype-Guided Distributionally Robust Optimization",
+    "contributions": "Prototype-Guided Distributionally Robust Optimization",
+    "methodology": "Prototype-Guided Distributionally Robust Optimization",
+    "key_findings": "Prototype-Guided Distributionally Robust Optimization"
+  }
+}

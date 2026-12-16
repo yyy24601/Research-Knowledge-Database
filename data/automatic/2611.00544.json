@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2611.00544",
+  "doi": null,
+  "title": "Skill++: Towards Lifelong Agents via Routing-Aware Skill Refinement",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "modular"
+  ],
+  "paper_id": "7aa4eabd01577900257b6ef3",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2611.00544v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.00544v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.00544",
+  "source_sha256": "a7e45c84b9b7f9dc6ea0ba71d6ad8a8a34789745f96aaff9385e0c31dbde26aa",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A class-incremental continual learning problem",
+    "research_question": "A class-incremental continual learning problem",
+    "motivation": "A solution must keep earlier skills selectable without suppressing new ones",
+    "key_findings": "Skill++ outperforms all compared approaches"
+  }
+}

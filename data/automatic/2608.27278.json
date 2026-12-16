@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2608.27278",
+  "doi": null,
+  "title": "Decoupled I/O-Dominant Pipelines for Large-Scale Whole-Slide Image Embedding Extraction",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "7a76fc3ecb68727914f0c229",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2608.27278v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.27278v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.27278",
+  "source_sha256": "66ac11843a9bc6409fd16990ecc7425724c71cdf68c6e245fa2f72e655651fe8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Decoupling I/O, computation, and ingestion to achieve high-throughput WSI embedding extraction at scale",
+    "research_problem": "decoupled, I/O-aware pipeline for large-scale WSI embedding extraction",
+    "research_question": "Decoupling I/O, computation, and ingestion",
+    "motivation": "decoupling I/O, computation, and ingestion",
+    "research_gap": "decoupled, I/O-aware pipeline for large-scale WSI embedding extraction",
+    "key_insight": "Decoupling I/O, computation, and ingestion",
+    "methodology": "Decoupling I/O, computation, and ingestion"
+  }
+}

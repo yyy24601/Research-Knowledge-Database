@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2605.06523",
+  "doi": null,
+  "title": "On the Implicit Reward Overfitting and the Low-rank Dynamics in RLVR",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "756e241ea097a71b18b03ac6",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2605.06523v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.06523v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.06523",
+  "source_sha256": "51cfd12332ef46c297841270754d791de126e72a0d0485e455892bfb190645fb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel approach to RL training that optimizes sampling efficiency and improves learning performance.",
+    "research_problem": "Reinforcement Learning with Verifiable Rewards",
+    "research_question": "Reinforcement Learning with Verifiable Rewards",
+    "motivation": "Reinforcement Learning with Verifiable Rewards",
+    "novelty": "Reinforcement Learning with Verifiable Rewards may exhibit implicit reward overfitting to the training dataset",
+    "key_insight": "Reinforcement Learning with Verifiable Rewards",
+    "contributions": "Reinforcement Learning with Verifiable Rewards",
+    "methodology": "Reinforcement Learning with Verifiable Rewards",
+    "key_findings": "Reinforcement Learning with Verifiable Rewards may exhibit implicit reward overfitting to the training dataset"
+  }
+}

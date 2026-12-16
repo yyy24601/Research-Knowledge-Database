@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2607.03810",
+  "doi": null,
+  "title": "TestMate: Test-Time Domain Adaptation Aided by Lightweight Vision Foundation Model",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "domain-adaptation",
+    "foundation-model"
+  ],
+  "paper_id": "78338ac81b27d10c340b4a0f",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2607.03810v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.03810v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.03810",
+  "source_sha256": "a5cac4c437d13a374c8f5bae95a3d958aa24f7273129ca0485bd2ccad1309f7b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "TestMate is a novel, real-time, and backpropagation-free TTDA framework that overcomes critical limitations of memory-bank methods.",
+    "conclusion": "TestMate is a novel, real-time, and backpropagation-free TTDA framework that overcomes critical limitations."
+  }
+}

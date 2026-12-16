@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2605.27564",
+  "doi": null,
+  "title": "The Future of Facts: Tracing the Factual Generation-Verification Gap",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "7579a6f62a720f55d66b00ba",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2605.27564v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.27564v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.27564",
+  "source_sha256": "99d3d2075a2927f949ce737d9c90e9e4f1849f0580d728d70b6bd2382ef351ff",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We investigate the training mechanisms underlying factual generation-verification gaps.",
+    "motivation": "to understand the dynamics of generation-verification gaps",
+    "contributions": "Learning and verification mechanisms",
+    "key_findings": "verification is consistently learned before generation"
+  }
+}

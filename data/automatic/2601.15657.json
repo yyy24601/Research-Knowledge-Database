@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2601.15657",
+  "doi": null,
+  "title": "Integrating Knowledge Distillation Methods: A Sequential Multi-Stage Framework",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "model-compression",
+    "regularization"
+  ],
+  "paper_id": "70f17a1e3620a752a991d544",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2601.15657v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.15657v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.15657",
+  "source_sha256": "9ff50fd690707e6da110149457992dffbd9079b1b8e48ed1557150413fbc4753",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A flexible framework for integrating heterogeneous knowledge distillation methods.",
+    "research_question": "A flexible framework that sequentially integrates heterogeneous KD methods",
+    "motivation": "to integrate heterogeneous KD methods"
+  }
+}

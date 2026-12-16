@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2601.05152",
+  "doi": null,
+  "title": "Safe Continual Reinforcement Learning Methods for Nonstationary Environments. Towards a Survey of the State of the Art",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "meta-learning",
+    "online-learning",
+    "reinforcement-learning",
+    "survey"
+  ],
+  "paper_id": "76ee5aa8ad1101da15ad18d1",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2601.05152v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.05152v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.05152",
+  "source_sha256": "31e3a374f21190ea3dccea5f9aaefaadb67a402f2b924dddd5632aa7c43361b9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "safety constraints formulation for continual learning",
+    "novelty": "COSRL methods in nonstationary environments",
+    "conclusion": "Safety constraints formulation for continual learning",
+    "contributions": "State-of-the-art survey of continual safe online reinforcement learning methods",
+    "key_findings": "Safety constraints formulation for continual learning"
+  }
+}

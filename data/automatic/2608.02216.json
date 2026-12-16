@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2608.02216",
+  "doi": null,
+  "title": "Local Margin Restoration for Test-Time Adaptation of Vision-Language Models",
+  "year": 2026,
+  "venue": "Proceedings of the 34th ACM International Conference on Multimedia",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "753e2e8dc5469d2cbd99a540",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2608.02216v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.02216v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.02216",
+  "source_sha256": "ce0d694d3137cbb1959d75b224b6e2927bea76c4307327934dabd4d72cd9b708",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Local Margin Restoration (LMR) is a lightweight, one-step TTA framework that effectively overcomes the problem of continuous adaptation of vision-language models.",
+    "research_problem": "Continuously adapting vision-language models",
+    "motivation": "to overcome coupled vulnerabilities",
+    "conclusion": "Local Margin Restoration (LMR) consistently outperforms state-of-the-art TTA baselines"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2610.33956",
+  "doi": null,
+  "title": "Continual Learning Exam: Benchmarking Long-Horizon RSI and Experiential Learning in LLM Agents",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "769ac3b7f01f27318eab1a4e",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2610.33956v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.33956v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.33956",
+  "source_sha256": "36ac415bee371afaa8bc0b060b8604b561a7e6456ceb9a9dabe6323f80286e23",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "Continual Learning Exam (CLE)",
+    "motivation": "Continual Learning Exam (CLE)"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2609.38251",
+  "doi": null,
+  "title": "Forensic-Aware Continual Adaptation for Image Forgery Localization",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "72d232115c0b7e1c98426c34",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2609.38251v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.38251v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.38251",
+  "source_sha256": "e5f3cbf0c35d2e89cf6251c5de29addec9c261ac69842adfdfc974f91bf5ba4a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A forensic-aware continual adaptation framework for Image Forgery Localization",
+    "research_question": "forensic-aware continual adaptation framework",
+    "motivation": "A forensic-aware continual adaptation framework",
+    "novelty": "forensic-aware continual adaptation framework",
+    "conclusion": "We propose a forensic-aware continual adaptation framework",
+    "research_gap": "forensic-aware continual adaptation framework",
+    "key_insight": "forensic-aware continual adaptation framework",
+    "contributions": "A forensic-aware continual adaptation framework",
+    "key_findings": "A forensic-aware continual adaptation framework"
+  }
+}

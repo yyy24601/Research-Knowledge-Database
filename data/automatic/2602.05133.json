@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2602.05133",
+  "doi": null,
+  "title": "CAST-CKT: Chaos-Aware Spatio-Temporal and Cross-City Knowledge Transfer for Traffic Flow Prediction",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "7319e71c26d6580339398a54",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2602.05133v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.05133v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.05133",
+  "source_sha256": "f1bc1f8a33515a736107f659e6bb2986975fcadc35809d43276222a426461940",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "CAST-CKT is a novel Chaos-Aware Spatial-Temporal and Cross-City Knowledge Transfer framework."
+  }
+}

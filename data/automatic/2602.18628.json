@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2602.18628",
+  "doi": null,
+  "title": "Non-Interfering Weight Fields: Treating Model Parameters as a Continuously Extensible Function",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "7974d6237852baf34997db91",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2602.18628v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.18628v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.18628",
+  "source_sha256": "df2ed44a35ae5c1adfed1df00fd4cc7901f20b2d9e8946fe9839f0f7922b3cfe",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Non-Interfering Weight Fields",
+    "research_question": "Non-Interfering Weight Fields",
+    "motivation": "to learn new capabilities",
+    "novelty": "Non-Interfering Weight Fields",
+    "conclusion": "Non-interfering Weight Fields",
+    "research_gap": "Non-Interfering Weight Fields",
+    "key_insight": "Non-Interfering Weight Fields",
+    "contributions": "Non-Interfering Weight Fields",
+    "methodology": "Non-Interfering Weight Fields",
+    "key_findings": "Non-Interfering Weight Fields"
+  }
+}

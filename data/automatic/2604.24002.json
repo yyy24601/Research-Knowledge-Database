@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2604.24002",
+  "doi": null,
+  "title": "IntentVLM: Open-Vocabulary Intention Recognition through Forward-Inverse Modeling with Video-Language Models",
+  "year": 2026,
+  "venue": "Proceedings of the 28th International Conference On Multimodal Interaction",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "74736eb2aa12b04437435455",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2604.24002v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.24002v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.24002",
+  "source_sha256": "e233e05061f14f2b187787a642ebf33987d00248e782cefcd3344ecae364db01",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To improve the effectiveness of human-robot interaction"
+  }
+}

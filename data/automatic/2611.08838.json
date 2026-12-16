@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2611.08838",
+  "doi": null,
+  "title": "The APL Doesn't Fall Far From The Tree: Unsupervised Artefact Prototype Learning in Histopathology",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "7a720457a1bf2d6cc2747bd1",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2611.08838v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.08838v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.08838",
+  "source_sha256": "c765ccb0742c5c246c18b2ecfed36fcba9d3d487e998c22a36909dcd07b40932",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Artefact Prototype Learning (APL) is a novel approach to detecting artefacts without labels or fine-tuning."
+  }
+}

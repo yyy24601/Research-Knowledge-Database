@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2610.18404",
+  "doi": null,
+  "title": "Overcoming Catastrophic Forgetting: Continual Learning for Radar Waveform Classification",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "7269b53095f95ffcf58af786",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2610.18404v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.18404v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.18404",
+  "source_sha256": "3b38f65117ca348c5c3c0d42af2f2ded816a1c8515c2e0ea272e71bb76efb5ae",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Large-scale benchmark of continual learning for radar waveform recognition",
+    "research_problem": "Continual Learning for radar waveform recognition",
+    "motivation": "to evaluate the effectiveness of continual learning methods",
+    "novelty": "Large-scale benchmark of continual learning for radar waveform recognition",
+    "research_gap": "Large-scale benchmark of continual learning for radar waveform recognition",
+    "contributions": "Large-scale benchmark of continual learning for radar waveform recognition",
+    "key_findings": "Large-scale benchmark of continual learning for radar waveform recognition"
+  }
+}

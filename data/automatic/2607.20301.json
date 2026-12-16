@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2607.20301",
+  "doi": null,
+  "title": "The Blessing of Dimensionality: How Near-Orthogonality in High-Dimensional Spaces Explains Temporal Portability",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "79fb05e8b20b62ec6a2c84c7",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2607.20301v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.20301v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.20301",
+  "source_sha256": "4b344a9bbf7e93468ebb84289cc812aad1ac2516bed3396d3dcb7ff18c3c8b5a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a theoretical analysis of the long-term temporal portability of PortLLM patches across 10 continuous pretraining steps using base models Mistral, Gemma, and Qwen.",
+    "motivation": "To understand the long-term temporal portability of PortLLM",
+    "novelty": "PortLLM achieves competitive performance",
+    "conclusion": "PortLLM achieves competitive performance",
+    "contributions": "PortLLM achieves competitive performance",
+    "key_findings": "PortLLM achieves competitive performance"
+  }
+}

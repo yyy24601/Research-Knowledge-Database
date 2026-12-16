@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2605.11608",
+  "doi": null,
+  "title": "PRISM: A Geometric Risk Bound for Decomposing Drift into Scale, Shape, and Head",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "7397a581c3f3b629de6f657f",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2605.11608v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.11608v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.11608",
+  "source_sha256": "5343722bf1c7b2d4fac71abab8a240c1d50e23193a2ae3198cec57d71718875e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to evaluate the risk gap between a target model and a proxy variant"
+  }
+}

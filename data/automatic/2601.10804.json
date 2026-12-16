@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2601.10804",
+  "doi": null,
+  "title": "BYOL: Bring Your Own Language Into LLMs",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "75eecb524bf844c430e4f43c",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2601.10804v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.10804v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.10804",
+  "source_sha256": "33f4afc65fc0a7e8fe17e48b6c3d26085d6bff9c53dafdf03c047672fa73f5f5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "a language-aware LLM development tailored to each language's digital footprint",
+    "research_question": "a language-aware LLM development tailored to each language's digital footprint",
+    "motivation": "to address the severe imbalance in global language resources",
+    "conclusion": "We introduce Bring Your Own Language (BYOL)",
+    "key_insight": "Bring Your Own Language",
+    "contributions": "Bring Your Own Language",
+    "methodology": "Bring Your Own Language"
+  }
+}

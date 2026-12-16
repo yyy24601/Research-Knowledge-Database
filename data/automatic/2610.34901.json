@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2610.34901",
+  "doi": null,
+  "title": "LE-GDA: Layer Ensemble Gaussian Discriminant Analysis for Training-Free Few-Shot CLIP Adaptation",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "covariance-estimation",
+    "few-shot-learning"
+  ],
+  "paper_id": "790745083d6cc2a6c67211ee",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2610.34901v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.34901v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.34901",
+  "source_sha256": "aecc64f89f5fc7e404e4bca03962c15b25a13afc4b2d6a9327ecb3af7f458abf",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose Layer-Ensemble Gaussian Discriminant Analysis (LE-GDA) for training-free few-shot adaptation of vision-language models.",
+    "research_problem": "We propose Layer-Ensemble Gaussian Discriminant Analysis (LE-GDA)",
+    "research_question": "We propose Layer-Ensemble Gaussian Discriminant Analysis (LE-GDA)",
+    "motivation": "to improve training-free few-shot adaptation",
+    "novelty": "We propose Layer-Ensemble Gaussian Discriminant Analysis (LE-GDA)",
+    "conclusion": "We propose Layer-Ensemble Gaussian Discriminant Analysis (LE-GDA)",
+    "key_insight": "Layer-Ensemble Gaussian Discriminant Analysis",
+    "contributions": "Learning-free few-shot adaptation of vision-language models",
+    "methodology": "Layer-Ensemble Gaussian Discriminant Analysis",
+    "key_findings": "We propose Layer-Ensemble Gaussian Discriminant Analysis (LE-GDA)"
+  }
+}

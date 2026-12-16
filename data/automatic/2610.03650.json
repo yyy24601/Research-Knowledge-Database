@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2610.03650",
+  "doi": null,
+  "title": "PoCoFL: A Framework for POlicy-COmpliant Federated Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "780ad355050616ce4909509f",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2610.03650v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.03650v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.03650",
+  "source_sha256": "02055da788a609affe1ef782feae5e93333645d555edf80afcf34964af4b916e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "PoCoFL is a policy-compliant federated learning framework that captures complex policy representations across FL settings.",
+    "research_question": "A formalisation of policy-compliant federated learning that captures complex policy representations across FL settings",
+    "motivation": "A federated learning framework that captures complex policy representations across FL settings",
+    "novelty": "PoCoFL captures complex policy representations across the evaluated FL settings",
+    "conclusion": "PoCoFL captures complex policy representations across the evaluated FL settings",
+    "research_gap": "A formalisation that captures policy-dependent relations",
+    "key_findings": "PoCoFL captures complex policy representations across the evaluated FL settings"
+  }
+}

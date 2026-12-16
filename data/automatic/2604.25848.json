@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2604.25848",
+  "doi": null,
+  "title": "A Distributionally Robust Reinforcement Learning Framework for Constrained Urban EV Dispatch",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "75c0b65c0a45389f5c2c38a4",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2604.25848v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.25848v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.25848",
+  "source_sha256": "61885528ebd4e57ce41678858c8688d29820b03a035dc6c053fc33c1c4254f66",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A graph-based learning and optimization framework for urban electric-vehicle ride-hailing.",
+    "research_problem": "A graph-based learning and optimization framework for urban electric-vehicle ride-hailing",
+    "research_question": "A graph-based learning and optimization framework for urban electric-vehicle ride-hailing",
+    "motivation": "A graph-based learning and optimization framework for urban electric-vehicle ride-hailing",
+    "novelty": "A graph-based learning and optimization framework for urban electric-vehicle ride-hailing",
+    "conclusion": "A graph-based learning and optimization framework for urban electric-vehicle ride-hailing",
+    "key_insight": "A graph-based learning and optimization framework for urban electric-vehicle ride-hailing",
+    "contributions": "A graph-based learning and optimization framework for urban electric-vehicle ride-hailing",
+    "methodology": "A graph-based learning and optimization framework for urban electric-vehicle ride-hailing",
+    "key_findings": "A graph-based learning and optimization framework for urban electric-vehicle ride-hailing"
+  }
+}

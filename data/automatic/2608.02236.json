@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2608.02236",
+  "doi": null,
+  "title": "GenPrior: Unleashing Text-to-Motion Generative Priors for Zero-Shot Skeleton-based Action Recognition",
+  "year": 2026,
+  "venue": "Proceedings of the 34th ACM International Conference on Multimedia",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "77cc5590fa578912b7555e6a",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2608.02236v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.02236v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.02236",
+  "source_sha256": "ce01d97c34bfad26fd98a7c0ba9b6e21f6e78e996a885e69fbf81c1f0aeaebf3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "generative priors from pre-trained Text-to-Motion (T2M) models",
+    "motivation": "to bridge the textitsemantic-kinematic gap",
+    "research_gap": "generative priors from pre-trained Text-to-Motion (T2M) models",
+    "methodology": "Text-to-Motion (T2M) models"
+  }
+}

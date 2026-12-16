@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2611.36047",
+  "doi": null,
+  "title": "From Class-Centric to Joint Class-Property Modeling in CLIP-Based Continual Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "foundation-model"
+  ],
+  "paper_id": "77ee82ddd41ddf0f05dc0e57",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2611.36047v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.36047v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.36047",
+  "source_sha256": "fcd26ddd3fd7fc75396d2e95250197903f5cfd6124172c77c8f4837ec6c3169f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "STRIDE achieves superior classification performance while maintaining strong property prediction performance",
+    "key_insight": "Separated Training with Reliability-Aware Interaction for Dual Estimation",
+    "contributions": "Separated Training with Reliability-Aware Interaction for Dual Estimation",
+    "key_findings": "STRIDE achieves superior classification performance while maintaining strong property prediction performance"
+  }
+}

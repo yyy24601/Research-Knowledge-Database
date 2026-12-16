@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2604.03595",
+  "doi": null,
+  "title": "ProtoGuard-SL: Prototype Consistency Based Backdoor Defense for Vertical Split Learning",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "7a80be1adebe983d7f88da83",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2604.03595v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.03595v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.03595",
+  "source_sha256": "d6077933f5a13278715ede5a9fecca21e9882573c85041ff21a3785369c6534a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "contributions": "ProtoGuard-SL improves the robustness of split learning"
+  }
+}

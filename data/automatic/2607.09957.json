@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2607.09957",
+  "doi": null,
+  "title": "Context-Aware Subtitle Translation on CPU: Deployment-Driven Training, Evaluation, and Latency Design",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "7507870077c4c6cab01b1fc7",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2607.09957v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.09957v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.09957",
+  "source_sha256": "6b78ad92f21da8d42779c586923ebb548f3204ad805be1e486bdf71dbeaeda20",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to train a free browser extension",
+    "novelty": "The Sotto-0.7B model has a win rate of 0.576 against the baseline and is slightly below a 27B model",
+    "key_insight": "A free browser extension",
+    "contributions": "A model for English-to-Traditional-Chinese subtitle translation",
+    "methodology": "A free browser extension"
+  }
+}

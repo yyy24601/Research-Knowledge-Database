@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2612.05488",
+  "doi": null,
+  "title": "Similar yet Better Apart: Learning Routable and Specialized CLIP Experts for General Continual Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "foundation-model",
+    "modular"
+  ],
+  "paper_id": "7801bb2d2569d97ff61a0b03",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2612.05488v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.05488v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.05488",
+  "source_sha256": "48214857d9ab8f29dacedfdebe16b925c72beeffd8620ee664ce649884a821ae",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "MOSAIC effectively balances routing and specialization"
+  }
+}

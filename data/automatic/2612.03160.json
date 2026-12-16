@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2612.03160",
+  "doi": null,
+  "title": "PRESS-AD: PCA Residuals for Encoder Supervision and Scoring in Few-Shot Industrial Anomaly Detection",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "79b2b1a5d9fba917f0e30bd8",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2612.03160v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.03160v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.03160",
+  "source_sha256": "9692942ba2a5348368f8bf337d86d2a6987b3e8f9e4c97ee3a9a02759a4e68fc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Anomaly supervised few shot industrial anomaly detection",
+    "research_question": "We propose PCA Residuals for Encoder Supervision and Scoring (PRESS-AD)",
+    "motivation": "Anomaly supervised few shot industrial anomaly detection",
+    "research_gap": "We propose PCA Residuals for Encoder Supervision and Scoring (PRESS-AD)",
+    "key_insight": "Anomaly supervised few shot industrial anomaly detection",
+    "key_findings": "We propose PCA Residuals for Encoder Supervision and Scoring (PRESS-AD)"
+  }
+}

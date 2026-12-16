@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2605.23863",
+  "doi": null,
+  "title": "Robotic Strawberry Harvesting with Robust Vision and Deep Reinforcement Learning based Sim-to-Real Control",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "75f0b47375549fa276a00869",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2605.23863v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.23863v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.23863",
+  "source_sha256": "de70cf1d94507340238c8e089374b07331beb1756356873809691a567d190ca9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A closed-loop robotic strawberry harvesting system",
+    "motivation": "A closed-loop robotic strawberry harvesting system",
+    "methodology": "A closed-loop robotic strawberry harvesting system"
+  }
+}

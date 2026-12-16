@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2606.08749",
+  "doi": null,
+  "title": "Active Source-free Domain Adaptation in Open-set Medical Image Segmentation via Decomposed Uncertainty and Prototype Discrepancy",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "domain-adaptation",
+    "prototype-learning"
+  ],
+  "paper_id": "725e006e7f525ef34186e462",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2606.08749v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.08749v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.08749",
+  "source_sha256": "e8d156d9a323d74b93f84c3c725897601e2723890e766745387a6e7f2988c165",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Active Source-free Open-set Domain Adaptation (ASFOSDA) method",
+    "research_question": "A method for active domain adaptation in open-set medical image segmentation",
+    "motivation": "to improve adaptation performance across different segmentation datasets due to domain shifts",
+    "novelty": "Active Source-free Open-set Domain Adaptation (ASFOSDA) method",
+    "research_gap": "Active Source-free Open-set Domain Adaptation (ASFOSDA) method",
+    "key_insight": "Active Source-free Open-set Domain Adaptation",
+    "contributions": "Active Source-free Open-set Domain Adaptation",
+    "methodology": "Active Source-free Open-set Domain Adaptation (ASFOSDA) method",
+    "key_findings": "Active Source-free Open-set Domain Adaptation (ASFOSDA) method"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2602.11929",
+  "doi": null,
+  "title": "General Humanoid Whole-Body Control via Pretraining and Fast Adaptation",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "788a67cfc9989bad6a692af4",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2602.11929v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.11929v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.11929",
+  "source_sha256": "2af919d0d8bcd586701c6eccbeb7de1760bfa179df78e4865bea0b193ea69228",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We present FAST, a general humanoid whole-body controller framework that enables fast adaptation and stable motion tracking.",
+    "motivation": "A general humanoid controller for humanoid robots"
+  }
+}

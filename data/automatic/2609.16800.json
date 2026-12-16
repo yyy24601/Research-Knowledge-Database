@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2609.16800",
+  "doi": null,
+  "title": "Smarter by the Moment: Environment-Driven Dynamic Policies for Continual LLM Improvement",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "77fb77fc8de522aeeea6dc74",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2609.16800v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.16800v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.16800",
+  "source_sha256": "5fee6d2714a0de9e70b3866f4a256a3acafb94abbbe693e5a45b333e71bc3be3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Dynamic Retrieval-based Policy Generation",
+    "research_question": "Dynamic Retrieval-based Policy Generation",
+    "motivation": "A framework for continuous LLM improvement",
+    "novelty": "Dynamic Retrieval-based Policy Generation",
+    "conclusion": "Dynamic Retrieval-based Policy Generation",
+    "research_gap": "Dynamic Retrieval-based Policy Generation",
+    "key_insight": "Dynamic Retrieval-based Policy Generation",
+    "contributions": "Dynamic Retrieval-based Policy Generation",
+    "methodology": "Dynamic Retrieval-based Policy Generation",
+    "key_findings": "Dynamic Retrieval-based Policy Generation"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2608.02831",
+  "doi": null,
+  "title": "Reinforcement Learning with Evolving Rubrics as Rewards for Audio Reasoning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "7562b2c347d0b376294f842a",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2608.02831v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.02831v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.02831",
+  "source_sha256": "46542e4a5c10a0668c4750686a0cd406c323b079e287621898f401a89bb801e7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "Supervising audio reasoning with self-evolving, audio-grounded rubric rewards",
+    "motivation": "Reinforcement learning with verifiable rewards",
+    "methodology": "Reinforcement learning with verifiable rewards"
+  }
+}

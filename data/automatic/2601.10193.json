@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2601.10193",
+  "doi": null,
+  "title": "GFM4GA: Graph Foundation Model for Group Anomaly Detection",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "self-supervised-learning"
+  ],
+  "paper_id": "75dcc67b0b950f02a91c136b",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2601.10193v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.10193v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.10193",
+  "source_sha256": "250251520ce0c1f92b5ddb706163ddbe719fbdba601af5adf6e8a3941e7ace5c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "Motivated by the success of large language models in natural language processing",
+    "conclusion": "GFM4GA is a novel graph foundation model for group anomaly detection"
+  }
+}

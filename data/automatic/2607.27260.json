@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2607.27260",
+  "doi": null,
+  "title": "Regularizing modality contribution drift in multimodal continual learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "regularization"
+  ],
+  "paper_id": "7a5087d6018172e301539d7f",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2607.27260v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.27260v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.27260",
+  "source_sha256": "1efde73d2ec8e73f6175fc5c80c61b7e5a20c102556a40d01d7abfab5a933002",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Continual Modality Contribution Drift Regularization",
+    "motivation": "Continual Modality Contribution Drift Regularization",
+    "novelty": "Continual Modality Contribution Drift Regularization",
+    "research_gap": "Continual Modality Contribution Drift Regularization",
+    "key_insight": "Continual Modality Contribution Drift Regularization",
+    "methodology": "Continual Modality Contribution Drift Regularization"
+  }
+}

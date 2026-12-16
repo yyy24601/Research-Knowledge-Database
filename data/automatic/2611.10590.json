@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2611.10590",
+  "doi": null,
+  "title": "Strong relaxed dynamics in stochastic control",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "765c83987767324b4c14a29a",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2611.10590v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.10590v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.10590",
+  "source_sha256": "ed8d8fb4bfbe0b47e968cf0befdf3d798e4a71d57bb86e4da68c5270fb3d166f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "The relaxation of relaxed dynamics",
+    "motivation": "to characterize relaxed dynamics",
+    "novelty": "Unlike relaxed controls, these parametrizations determine action couplings",
+    "conclusion": "The same type of dynamics is recovered again",
+    "key_findings": "The relaxation of the state map is a finite family of strong state solutions"
+  }
+}

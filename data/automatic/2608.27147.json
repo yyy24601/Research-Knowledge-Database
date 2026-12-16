@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2608.27147",
+  "doi": null,
+  "title": "Thomson: Continual Learning of Frontier Models for SovereignAI",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "continual-learning",
+    "domain-adaptation"
+  ],
+  "paper_id": "75a2002eb9fac41f01a9254c",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2608.27147v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.27147v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.27147",
+  "source_sha256": "cbe69ea1fb0eda8aa66e9859d745cf74ea2ef58da814349f7016998ccb177414",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Continual Learning on readily available open-weight models",
+    "motivation": "Continual Learning on readily available open-weight models",
+    "novelty": "Continual Learning on readily available open-weight models",
+    "conclusion": "Continual Learning on readily available open-weight models",
+    "contributions": "Continual Learning on readily available open-weight models",
+    "key_findings": "Continual Learning on readily available open-weight models"
+  }
+}

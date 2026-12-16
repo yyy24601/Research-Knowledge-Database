@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2604.10952",
+  "doi": null,
+  "title": "UniPROT: Uniform Prototype Selection via Partial Optimal Transport with Submodular Guarantees",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "distribution-alignment",
+    "prototype-learning"
+  ],
+  "paper_id": "77f92e03e50e742d856439f0",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2604.10952v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.10952v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.10952",
+  "source_sha256": "27d58550bc38fea8643e29e1c9db424ffc3c58fa5f620b804e0bbe71b4bfe679",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "UniPROT is a novel subset selection framework that minimizes the optimal transport distance between a uniformly weighted prototypical distribution and the target distribution.",
+    "motivation": "UniPROT is a scalable, theoretically grounded solution for uniform-weighted prototype selection",
+    "novelty": "UniPROT is a scalable, theoretically grounded solution for uniform-weighted prototype selection",
+    "conclusion": "UniPROT is a scalable, theoretically grounded solution for uniform-weighted prototype selection."
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2608.16931",
+  "doi": null,
+  "title": "SW-ProxyCE: Zero-Query Adversarial Transfer from Public EEG Encoders to Private Downstream Models",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "7152d407100e9f8452878d44",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2608.16931v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.16931v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.16931",
+  "source_sha256": "bfc6e8ee3e990340f3f666d7ceb0a74e48b63b55b5dd17e76775acc3a1b6e6a5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "key_insight": "Shrinkage-Whitened Proxy Cross-Entropy",
+    "contributions": "Shrinkage-Whitened Proxy Cross-Entropy",
+    "methodology": "Shrinkage-Whitened Proxy Cross-Entropy"
+  }
+}
