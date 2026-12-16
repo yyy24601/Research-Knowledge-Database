@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2607.21949",
+  "doi": null,
+  "title": "MA-DAR: Manifold-Aligned Dynamic Adaptive Routing for Continual Temporal Knowledge Graph Reasoning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "modular"
+  ],
+  "paper_id": "cc50b00624ab11210a45327e",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2607.21949v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.21949v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.21949",
+  "source_sha256": "1e9001fa4d9fadc988cd3ceabeaa050c0109ab41366853f87f905f74385ff3d3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "MA-DAR is a lightweight plug-and-play framework for replay representation fusion.",
+    "motivation": "MA-DAR is a lightweight plug-and-play framework for replay representation fusion.",
+    "novelty": "MA-DAR is a lightweight plug-and-play framework for replay representation fusion."
+  }
+}

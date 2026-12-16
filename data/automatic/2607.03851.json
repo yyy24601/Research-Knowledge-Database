@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2607.03851",
+  "doi": null,
+  "title": "ContiStain: Cross-Domain Relation-Preserving Distillation for Continual Multi-Domain Virtual IHC Staining",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "expert-routing",
+    "regularization"
+  ],
+  "paper_id": "d326a648a37e0ab7894f024e",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2607.03851v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.03851v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.03851",
+  "source_sha256": "60ea0b67789cdcf031576cf8971675a2ad1ce74589e25eb073b660669bfc81e5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "ContiStain is a multi-domain relational distillation framework for continuous virtual staining.",
+    "motivation": "to improve the stability of multiplex virtual staining",
+    "novelty": "ContiStain mitigates forgetting while retaining adaptability to new domains",
+    "conclusion": "ContiStain mitigates forgetting while retaining adaptability to new domains",
+    "key_findings": "ContiStain mitigates forgetting while retaining adaptability to new domains"
+  }
+}

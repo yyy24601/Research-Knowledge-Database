@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2610.31927",
+  "doi": null,
+  "title": "ENCL: Enabling Efficient Neuromorphic Continual Learning with Local Learning Rule and Sub-Network Freezing Strategy",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "d0c1feb9853583d1e2176463",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2610.31927v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.31927v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.31927",
+  "source_sha256": "876ca8065e3a62987baef3d0a8c266553f3cc19ae7b01b2fc64ea656b137fadc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to enable their power/energy-efficient CL processing"
+  }
+}

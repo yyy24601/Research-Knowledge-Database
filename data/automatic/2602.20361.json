@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2602.20361",
+  "doi": null,
+  "title": "Learning During Detection: Continual Learning for Neural OFDM Receivers via DMRS",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "cb01a7aa9b733ae90b507d4c",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2602.20361v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.20361v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.20361",
+  "source_sha256": "ad30765c9ce1e61f84a340dd0cf31fdb3b935ce15ab7e48b22e2d361eaf7b0cb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel online and continual learning framework for orthogonal frequency-division multiplexing neural receivers that directly detect the soft bits of received signals.",
+    "research_problem": "A framework for orthogonal frequency-division multiplexing neural receivers that directly detect the soft bits of received signals",
+    "research_question": "A framework for orthogonal frequency-division multiplexing neural receivers that directly detect the soft bits of received signals",
+    "motivation": "A framework for orthogonal frequency-division multiplexing neural receivers",
+    "novelty": "A flexibly supported joint demodulation and learning framework for orthogonal frequency-division multiplexing neural receivers",
+    "conclusion": "A framework for orthogonal frequency-division multiplexing neural receivers that directly detect the soft bits of received signals",
+    "research_gap": "A framework for orthogonal frequency-division multiplexing neural receivers that directly detect the soft bits of received signals",
+    "key_insight": "A framework for orthogonal frequency-division multiplexing neural receivers that directly detect the soft bits of received signals",
+    "contributions": "A continuous learning framework for orthogonal frequency-division multiplexing neural receivers",
+    "methodology": "Asynchronous demodulation and learning"
+  }
+}

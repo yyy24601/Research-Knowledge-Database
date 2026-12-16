@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2604.28084",
+  "doi": null,
+  "title": "Intelligent Self-tuning Active EMI Filtering for Electrified Automotive Power Systems Using Reinforcement Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "ceac1011a8a528c7d1f34a05",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2604.28084v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.28084v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.28084",
+  "source_sha256": "3b41ad6562e680144181282a6ca5006092ee131c05e73a8df87d79daf6723071",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the reliability and adaptability of electric and autonomous vehicles"
+  }
+}

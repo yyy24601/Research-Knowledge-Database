@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2610.20426",
+  "doi": "10.23919/iiai-aaicps00095.2026.00072",
+  "title": "Continual Learning for Reliable In-Sequence Molecular Communication",
+  "year": 2026,
+  "venue": "20th IIAI International Congress on Advanced Applied Informatics (IIAI-AAI)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "d14de9934f1f265cade9f86d",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2610.20426v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.20426v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.20426",
+  "source_sha256": "0b22fb0debcdf4bc03618579d481753874fb237eab4f5f38f811f58af596dfdd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Affine Memory Replay (AMR) is a simulation-based method to evaluate communication protocols by gradually increasing the complexity of experimental settings.",
+    "motivation": "Affine Memory Replay (AMR)"
+  }
+}

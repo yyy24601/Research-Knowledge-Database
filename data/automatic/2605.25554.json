@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2605.25554",
+  "doi": null,
+  "title": "PHGNet: Prototype-Guided Hypergraph Construction for Heterogeneous Spatiotemporal Forecasting",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "ced129404a3365696b1c0404",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2605.25554v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.25554v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.25554",
+  "source_sha256": "dd819b7084309a4babc5ed7a52eb17bbc05354fa6abb3c67fdfae4bcf0b2d2ce",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel spatiotemporal forecasting framework based on prototype-guided hypergraph construction.",
+    "motivation": "A novel spatiotemporal forecasting framework based on prototype-guided hypergraph construction",
+    "research_gap": "A novel spatiotemporal forecasting framework based on prototype-guided hypergraph construction"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2609.14633",
+  "doi": null,
+  "title": "REVOLVE: An Automated Closed-Loop Framework for Evolving Robot Manipulation with Minimal Human Intervention",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "d0d71bffca56a3bae105a49b",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2609.14633v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.14633v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.14633",
+  "source_sha256": "02e03d538c3fa8d0a4c2461916ecc4f0665ee0e7d0d850317c4a46815b07c822",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "RevOLVE is an automated closed-loop framework for robot manipulation with minimal human intervention."
+  }
+}

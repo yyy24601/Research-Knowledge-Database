@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2611.17105",
+  "doi": null,
+  "title": "Predicting Ethanol Drinking Status from Nonhuman Primate Liver Histology: A Proof of Concept for Parameter-efficient Fine-tuning in Few-Shot Vision-Language Modeling",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "cc859e724aea5c2c5b9eb1c8",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2611.17105v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.17105v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.17105",
+  "source_sha256": "9e50b2e675e6272402487a97f46890e2d5ec721dc7520c7ad2349dd74cce2aa9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel approach to predicting ethanol drinking status from nonhuman primate liver histology.",
+    "research_problem": "A promising approach to few-shot whole-slide image classification in computational pathology",
+    "research_question": "ethanol drinking status from nonhuman primate liver histology",
+    "motivation": "A promising approach to few-shot whole-slide image classification in computational pathology",
+    "novelty": "Achieve higher mean balanced accuracy than non-PEFT configurations",
+    "conclusion": "A promising approach to few-shot whole-slide image classification in computational pathology",
+    "key_insight": "PARAmeter-efficient fine-tuning",
+    "contributions": "A promising approach to few-shot whole-slide image classification in computational pathology",
+    "methodology": "Parameter-efficient fine-tuning",
+    "key_findings": "A promising approach to few-shot whole-slide image classification in computational pathology"
+  }
+}

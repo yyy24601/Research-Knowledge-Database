@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2607.00293",
+  "doi": null,
+  "title": "Rosetta: Composable Native Multimodal Pretraining",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "expert-routing",
+    "gradient-conflict"
+  ],
+  "paper_id": "ce561ac8a1afa7830fc2175f",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2607.00293v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.00293v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.00293",
+  "source_sha256": "54849800edd8122daa783ef4f9d13b4ba807994bc0893db05748410f25379402",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To provide a non-destructive, non-destructive framework for multimodal pretraining",
+    "conclusion": "Rosetta provides a non-destructive composition",
+    "key_findings": "Rosetta provides a non-destructive composition"
+  }
+}

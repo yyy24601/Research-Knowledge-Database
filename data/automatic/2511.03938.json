@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2511.03938",
+  "doi": null,
+  "title": "LogHD: Robust Compression of Hyperdimensional Classifiers via Logarithmic Class-Axis Reduction",
+  "year": 2026,
+  "venue": "Design, Automation &amp;amp; Test in Europe Conference (DATE)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "d3483dddd8e1749f1b32b865",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2511.03938v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.03938v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.03938",
+  "source_sha256": "7f5b216ee85ae39db991df9fa5abd855476059e8ca7da5f58f1190be54cf47ed",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve memory, energy, and reliability",
+    "novelty": "LogHD achieves competitive accuracy with smaller models and higher resilience at matched memory",
+    "conclusion": "LogHD achieves competitive accuracy with smaller models and higher resilience at matched memory.",
+    "key_findings": "LogHD achieves competitive accuracy with smaller models and higher resilience at matched memory"
+  }
+}

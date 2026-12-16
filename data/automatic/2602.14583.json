@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2602.14583",
+  "doi": null,
+  "title": "All-pole centroids in the Wasserstein metric with applications to clustering of spectral densities",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "distribution-alignment",
+    "prototype-learning"
+  ],
+  "paper_id": "d268bdebdbc3426a282c0c60",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2602.14583v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.14583v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.14583",
+  "source_sha256": "8d727e8226ecc96a041c107a7ac4d00e475b038eff564a701ba356aa53518bff",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A method for computing centroids in the Wasserstein-2 metric for sets of power spectral densities.",
+    "novelty": "The method is compact, low-dimensional, and interpretable"
+  }
+}

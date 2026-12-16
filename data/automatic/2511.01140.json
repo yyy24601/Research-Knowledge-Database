@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2511.01140",
+  "doi": null,
+  "title": "Few-Shot Multimodal Medical Imaging: A Theoretical Framework",
+  "year": 2026,
+  "venue": "IEEE 2nd International Conference on Quantum Photonics, Artificial Intelligence &amp;amp; Networking (QPAIN)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "meta-learning"
+  ],
+  "paper_id": "d05fc37966528a469ebe5a03",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2511.01140v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.01140v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.01140",
+  "source_sha256": "0a73da475087c67a1a79f591c73fe1ffb7ac207bf23e99468044e877690d1f84",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A framework for few shot multimodal medical imaging",
+    "research_question": "A theoretical framework for few shot multimodal medical imaging",
+    "motivation": "A theoretical framework for few shot multimodal medical imaging",
+    "conclusion": "A theoretical framework for few shot multimodal medical imaging",
+    "research_gap": "A theoretical framework for few shot multimodal medical imaging",
+    "key_insight": "A framework for few shot multimodal medical imaging",
+    "contributions": "A theoretical framework for few shot multimodal medical imaging",
+    "methodology": "A framework for few shot multimodal medical imaging",
+    "key_findings": "A theoretical framework for few shot multimodal medical imaging"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2602.23817",
+  "doi": null,
+  "title": "Footprint-Guided Exemplar-Free Continual Histopathology Report Generation",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "replay"
+  ],
+  "paper_id": "d0cfb62ad5347756bc3ad5bc",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2602.23817v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.23817v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.23817",
+  "source_sha256": "7b637a29acd2600da005265a0d1c7bf4467435ea65e95ff69ad1125bf7be48f2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "exemplar-free continual learning framework for WSI-to-report generation",
+    "research_question": "A generative replay framework for pathology report generation",
+    "motivation": "exemplar-free continual learning framework for WSI-to-report generation",
+    "conclusion": "A generative replay framework for pathology report generation that avoids storing raw slides or patch exemplars",
+    "research_gap": "exemplar-free continual learning framework for WSI-to-report generation",
+    "key_insight": "A compact domain footprint built in a frozen patch-embedding space",
+    "methodology": "exemplar-free continual learning framework",
+    "key_findings": "exemplar-free continual learning framework for WSI-to-report generation"
+  }
+}

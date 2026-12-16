@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2611.33671",
+  "doi": null,
+  "title": "Look at What Matters: Learning Lesion Prototypes from Severity Labels for Domain-Generalized Diabetic Retinopathy Grading",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "domain-generalization",
+    "prototype-learning"
+  ],
+  "paper_id": "cd3982be4df3c9c9dadd6922",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2611.33671v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.33671v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.33671",
+  "source_sha256": "bab3b5e431c644b5e962223576b5c18d21c5272ff266391512d844cadae2e16a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a method for grading diabetic retinopathy using only image severity labels.",
+    "research_problem": "Learning from lesion evidence using additive ordinal scoring",
+    "research_question": "A teacher guided preservation method for diabetic retinopathy grading",
+    "motivation": "Learning from lesion evidence",
+    "novelty": "A teacher guided preservation method for grading diabetic retinopathy",
+    "conclusion": "We propose a new method for grading diabetic retinopathy using only image severity labels.",
+    "research_gap": "A teacher guided preservation method for diabetic retinopathy grading",
+    "key_insight": "Learning from lesion evidence using a teacher guided preservation under image degradations and spatial regularization",
+    "contributions": "Learning from lesion evidence",
+    "methodology": "Learning from lesion evidence",
+    "key_findings": "Learning from lesion evidence with a standardized grading model"
+  }
+}

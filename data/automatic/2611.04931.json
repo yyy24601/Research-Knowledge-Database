@@ -1,0 +1,41 @@
+{
+  "arxiv_id": "2611.04931",
+  "doi": null,
+  "title": "Modulating Merging Strengths via Joint Loss Estimation for LoRA-based Continual Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "continual-learning",
+    "parameter-efficient",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "d0b4a3b1d1a6516b35db2a54",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2611.04931v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.04931v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.04931",
+  "source_sha256": "4078eabf0e17be1e6c1785c8ed62fbdfc3e62019f1e441af92dc85ec26031143",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose Merging Strength Modulation via Joint Loss Estimation (M2LE) to improve the stability of the learned update under subsequent merging.",
+    "research_problem": "Merging Strength Modulation via Joint Loss Estimation",
+    "research_question": "We propose Merging Strength Modulation via Joint Loss Estimation (M2LE)",
+    "motivation": "to improve the stability of the learned update under subsequent merging",
+    "novelty": "Merging Strength Modulation via Joint Loss Estimation",
+    "conclusion": "We propose Merging Strength Modulation via Joint Loss Estimation (M2LE)",
+    "key_insight": "Merging Strength Modulation via Joint Loss Estimation",
+    "contributions": "Merging Strength Modulation via Joint Loss Estimation",
+    "methodology": "Merging Strength Modulation via Joint Loss Estimation",
+    "key_findings": "Merging Strength Modulation via Joint Loss Estimation"
+  }
+}

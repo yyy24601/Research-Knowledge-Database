@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2603.12658",
+  "doi": null,
+  "title": "Beyond Static Models: An Evolving Framework for Continual Learning in Large Language Models across Training Stages",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "foundation-model"
+  ],
+  "paper_id": "d3560a2ba88bee7dfcb85d9b",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2603.12658v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.12658v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.12658",
+  "source_sha256": "4d8bddaeb82b5002258c0f01480901061168bfc55549350c074fd5330c36982d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A comprehensive overview of Continual Learning for Large Language Models.",
+    "research_question": "A comprehensive overview of Continual Learning methodologies for large language models",
+    "motivation": "A comprehensive overview of Continual Learning methodologies for large language models",
+    "novelty": "A comprehensive overview of Continual Learning methodologies for large language models",
+    "conclusion": "A comprehensive overview of Continual Learning methodologies for large language models",
+    "contributions": "A comprehensive overview of Continual Learning methodologies for large language models",
+    "key_findings": "A comprehensive overview of Continual Learning methodologies for large language models"
+  }
+}

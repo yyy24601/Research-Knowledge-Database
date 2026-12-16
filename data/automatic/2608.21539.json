@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2608.21539",
+  "doi": null,
+  "title": "Federated Continual Learning as a Distributed Drift-Plus-Penalty Control Problem",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "cd8a0b1f883cfd0bde69f702",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2608.21539v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.21539v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.21539",
+  "source_sha256": "c8ed608f10c99ec15fb99bcb20649dcb8d43c07ee38cd9d62734bf739d204d5d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a framework based on Lyapunov drift-plus-penalty optimization to optimize continuous learning.",
+    "motivation": "To improve current-task performance",
+    "novelty": "We propose a framework based on Lyapunov drift-plus-penalty optimization to improve current-task performance while significantly reducing forgetting under heterogeneous data distributions.",
+    "conclusion": "We propose a framework based on Lyapunov drift-plus-penalty optimization to optimize the stability-plasticity trade-off.",
+    "key_insight": "Federated Queue-Regulated Continual Learning",
+    "contributions": "A framework for continuous learning that combines heuristics and projection-based constraints to achieve a single parameter, without requiring gradient projection or additional communication overhead.",
+    "key_findings": "We propose Federated Queue-Regulated Continual Learning (FedQCL)"
+  }
+}

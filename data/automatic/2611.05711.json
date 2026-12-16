@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2611.05711",
+  "doi": null,
+  "title": "Self-Supervised Pretraining for Label-Efficient Facial Expression Recognition using Smart Glasses",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "cdba5637cc3e935848dc9ef9",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2611.05711v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.05711v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.05711",
+  "source_sha256": "bcba5f3cae8260081bc7997b36e8230f5724b0317572ea48c3970399c584a7eb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Self-Supervised Learning (SSL)",
+    "research_question": "Self-Supervised Learning (SSL)",
+    "motivation": "Self-Supervised Learning (SSL)",
+    "novelty": "Self-Supervised Learning (SSL)",
+    "conclusion": "Self-Supervised Learning (SSL) improves labelling efficiency for optomyographic smart glasses",
+    "key_findings": "Self-Supervised Learning (SSL) improves labelling efficiency for optomyographic smart glasses"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2603.08967",
+  "doi": null,
+  "title": "Can You Hear, Localize, and Segment Continually? An Exemplar-Free Continual Learning Benchmark for Audio-Visual Segmentation",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "d1fe7981c5e99158b126d72e",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2603.08967v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.08967v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.08967",
+  "source_sha256": "11a8687b1a9dc624ad2d0dc106204ecbfb635efc91ac924cffccbb69d5d504fe",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A continuous learning benchmark for Audio-Visual Segmentation",
+    "research_question": "exemplar-free continual learning benchmark for Audio-Visual Segmentation",
+    "motivation": "to produce pixel-level masks of sound producing objects in videos",
+    "novelty": "exemplar-free continual learning benchmark for Audio-Visual Segmentation",
+    "conclusion": "We mitigate catastrophic forgetting by introducing Low-Rank Anchoring (LRA)",
+    "research_gap": "exemplar-free continual learning benchmark for Audio-Visual Segmentation",
+    "key_insight": "exemplar-free continual learning benchmark for Audio-Visual Segmentation",
+    "contributions": "exemplar-free continual learning benchmark for Audio-Visual Segmentation"
+  }
+}

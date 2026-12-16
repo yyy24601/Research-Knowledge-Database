@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2604.16400",
+  "doi": null,
+  "title": "CoLLM: Continuous Adaptation for SLO-Aware LLM Serving on Shared GPU Clusters",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "cda22f3433e9e88ee8be22f6",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2604.16400v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.16400v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.16400",
+  "source_sha256": "046cabad13686932825cce4a4dece88e2c4f5cde3d1bf8a8790912ffd201bbec",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to power domain-specific applications and personalized services",
+    "novelty": "CoLLM consistently outperforms state-of-the-art LLM systems",
+    "key_findings": "CoLLM consistently outperforms state-of-the-art LLM systems"
+  }
+}

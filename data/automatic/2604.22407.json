@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2604.22407",
+  "doi": null,
+  "title": "Hidden Failure Modes of Gradient Modification under Adam in Continual Learning, and Adaptive Decoupled Moment Routing as a Repair",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "modular"
+  ],
+  "paper_id": "d0f54720b527e0719c27bce5",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2604.22407v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.22407v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.22407",
+  "source_sha256": "35114a6f19dfdff229a7a751aca3c5d621ec3c0fdddb8e823c2764d110fedd1d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We show that continuous-learning methods modify gradients upstream while treating Adam as a neutral backend.",
+    "research_problem": "Continuous-learning methods modify gradients upstream",
+    "research_question": "We show this composition has a hidden failure mode",
+    "motivation": "to explain the failure mode of continual-learning methods",
+    "research_gap": "Non-adaptive 8-domain continual LM",
+    "key_insight": "A hidden failure mode",
+    "key_findings": "We show this composition has a hidden failure mode."
+  }
+}

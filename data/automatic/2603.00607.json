@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2603.00607",
+  "doi": null,
+  "title": "IdGlow: Dynamic Identity Modulation for Multi-Subject Generation",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "cc8f319abf96aaf4a6231e81",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2603.00607v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.00607v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.00607",
+  "source_sha256": "df4da920482f765b21250120e6b0b83dde023e876c586f41e4d3f256cc1d6c56",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To address the \"stability-plasticity dilemma\"",
+    "conclusion": "IdGlow fundamentally mitigates the stability-plasticity conflict"
+  }
+}

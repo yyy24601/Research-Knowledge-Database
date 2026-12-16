@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2603.15184",
+  "doi": null,
+  "title": "CATFormer: When Continual Learning Meets Spiking Transformers With Dynamic Thresholds",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "cbaf916686fa98b5c8eb23d1",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2603.15184v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.15184v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.15184",
+  "source_sha256": "9f0eabc09d1c6845f3e4d90b20b925cffffcf92a132b415d10132f13f2f00a3c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "CATFormer is a scalable framework for class-incremental learning that overcomes the problem of catastrophic forgetting.",
+    "motivation": "CATFormer is an efficient, energy-efficient, true-class incremental learning framework",
+    "novelty": "CATFormer outperforms existing rehearsal-free CIL algorithms across various task splits",
+    "conclusion": "CATFormer overcomes the problem of catastrophic forgetting",
+    "key_findings": "CATFormer outperforms existing rehearsal-free CIL algorithms across various task splits"
+  }
+}

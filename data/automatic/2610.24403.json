@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2610.24403",
+  "doi": null,
+  "title": "Prototype-Guided Optimization of Quantum Data Embeddings with Linear Cost",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "cf207eb86d1a28a47ae3326b",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2610.24403v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.24403v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.24403",
+  "source_sha256": "9d3c0a107287b46839d06de12d72db87a787e33f07a70bda7d6d354107769c0d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A prototype-guided framework for efficient data-adaptive quantum embedding",
+    "research_question": "A prototype-guided framework for efficient data-adaptive quantum embedding",
+    "motivation": "A prototype-guided framework for efficient data-adaptive quantum embedding",
+    "novelty": "A prototype-guided framework for efficient data-adaptive quantum embedding",
+    "research_gap": "A prototype-guided framework for efficient data-adaptive quantum embedding",
+    "key_insight": "A prototype-guided framework for efficient data-adaptive quantum embedding",
+    "contributions": "A prototype-guided framework for efficient data-adaptive quantum embedding",
+    "methodology": "A prototype-guided framework for efficient data-adaptive quantum embedding",
+    "key_findings": "A prototype-guided framework for efficient data-adaptive quantum embedding"
+  }
+}

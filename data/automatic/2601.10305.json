@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2601.10305",
+  "doi": null,
+  "title": "DanQing: An Up-to-Date Large-Scale Chinese Vision-Language Pre-training Dataset",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "ce5bccc844737b4c84886a0d",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2601.10305v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.10305v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.10305",
+  "source_sha256": "dc155172eac0dade2bf1ed74acb5398b1b33279d780a01ac5c320f48f27987f8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the quality of Chinese vision-language pre-training models"
+  }
+}

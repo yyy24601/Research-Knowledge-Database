@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2610.22650",
+  "doi": null,
+  "title": "The Ephemeral Cost of Switching Optimizers Across LLM Training Stages",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "cbed3881622eb5d513e7095b",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2610.22650v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.22650v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.22650",
+  "source_sha256": "a0059fb44659177d0213aa2ebd11d38ff4f144ac262c5039fe94584524f6772b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to investigate the mismatch between optimizers",
+    "novelty": "We find little evidence of a meaningful optimizer mismatch penalty",
+    "conclusion": "We find little evidence of a meaningful optimizer mismatch penalty",
+    "research_gap": "systematic investigation of this phenomenon is lacking",
+    "contributions": "We find little evidence of a meaningful optimizer mismatch penalty",
+    "key_findings": "We find little evidence of a meaningful optimizer mismatch penalty"
+  }
+}

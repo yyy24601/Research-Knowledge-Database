@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2605.16429",
+  "doi": null,
+  "title": "QuantFPFlow: Quantum Amplitude Estimation for Fokker--Planck Policy Optimisation in Continuous Reinforcement Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "d27423aad9f52bb15a813904",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2605.16429v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.16429v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.16429",
+  "source_sha256": "1be5dbf2e98f93b771862594c353a62c3ccd78aabe03ea75ba40fe38c7653762",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "QuantFPFlow)$ for RL agents.",
+    "motivation": "RL agent to achieve global optimal reward landscapes"
+  }
+}

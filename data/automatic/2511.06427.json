@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2511.06427",
+  "doi": null,
+  "title": "Dutch Metaphor Extraction from Cancer Patients' Interviews and Forum Data using LLMs and Human in the Loop",
+  "year": 2026,
+  "venue": "Proceedings of the Language Resources and Evaluation Conference",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "d0f2c6465adf44c2327b22e5",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2511.06427v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.06427v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.06427",
+  "source_sha256": "47708110a3ff5802215bcc34361c52e1f62a6a94ad7b728118e73f9c0d28fd76",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to explore the role of metaphors and metaphorical language in healthcare communication",
+    "contributions": "Metaphors and metaphorical language can support better patient care",
+    "key_findings": "We use Dutch language data from cancer patients to extract metaphors and construct a health questionnaire."
+  }
+}

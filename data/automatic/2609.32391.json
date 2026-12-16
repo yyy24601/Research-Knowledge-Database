@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2609.32391",
+  "doi": null,
+  "title": "SCLATE: a Substrate for Continual-Learning Agent Training and Evaluation",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "d10e8830175fb0ca28d6128a",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2609.32391v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.32391v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.32391",
+  "source_sha256": "81102fa2405b879078b6be0c845268646736ec0461826ffcc5a588e9ef2dee01",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We present SCLATE, an execution substrate for continuous-learning agents.",
+    "motivation": "Evaluating and training continuous-learning agents",
+    "conclusion": "SCLATE is an execution substrate",
+    "key_findings": "SCLATE is a simulated clock engine that runs any agent's harness and memory unmodified"
+  }
+}

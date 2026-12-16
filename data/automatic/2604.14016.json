@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2604.14016",
+  "doi": null,
+  "title": "The Projector Forgets Too: Joint Merging for Multimodal Continual Instruction Tuning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "cce48848cd7a7680694205ef",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2604.14016v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.14016v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.14016",
+  "source_sha256": "c03da24248a959b17527b34cdcfa142ddf7c9925170199911d2f522a863a66e7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We present a novel multimodal continuual instruction tuning paradigm that combines cross-modal projector and LoRA adapters."
+  }
+}

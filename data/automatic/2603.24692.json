@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2603.24692",
+  "doi": null,
+  "title": "Reconstructing Spiking Neural Networks Using a Single Neuron with Autapses",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "cd002a389833d4520c2b090a",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2603.24692v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.24692v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.24692",
+  "source_sha256": "94934c0ce8279fad956b0aa6da0ceb13eb33cf655fd978adfb0cf7a23b4b223e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "time-delayed autapse neural networks",
+    "motivation": "To improve the performance of neural networks",
+    "key_insight": "Time-delayed autapse SNN",
+    "contributions": "Time-delayed autapse SNN",
+    "methodology": "time-delayed autapse SNN"
+  }
+}

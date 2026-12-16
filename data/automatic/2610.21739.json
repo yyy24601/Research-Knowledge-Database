@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2610.21739",
+  "doi": null,
+  "title": "Reliable Knowledge Acquisition for Continual Learning Agents",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "d223f3012b8d3d0c3a6d3bbb",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2610.21739v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.21739v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.21739",
+  "source_sha256": "71002f5e2883d7d930e2e618310f797679d1af4df16bbf346d54d3fc93870b30",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel method for evaluating the reliability of claims extracted from a task stream.",
+    "motivation": "to improve performance and efficiency on future tasks",
+    "novelty": "RIKA achieves the highest aggregate score on every backbone",
+    "conclusion": "RIKA achieves the highest aggregate score on every backbone",
+    "key_findings": "RIKA achieves the highest aggregate score on every backbone"
+  }
+}

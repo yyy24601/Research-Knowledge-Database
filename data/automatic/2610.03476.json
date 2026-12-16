@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2610.03476",
+  "doi": null,
+  "title": "MobiAgent: Dual-Loop Recursive Policy Self-Improvement for Long-Horizon Mobile Manipulation",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "cfbf673fe3ad194b23289154",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2610.03476v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.03476v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.03476",
+  "source_sha256": "7b5fd27b1f6f41e01286545a8207dc0aa3f449eb135dbf4bbb871febfae25b0f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "MobiAgent bridges robust deployment execution and recursive policy self-improvement.",
+    "motivation": "to bridge robust deployment execution and recursive policy self-improvement",
+    "novelty": "MobiAgent bridges robust deployment execution and recursive policy self-improvement",
+    "conclusion": "MobiAgent bridges robust deployment execution and recursive policy self-improvement",
+    "contributions": "MobiAgent bridges robust deployment execution and recursive policy self-improvement"
+  }
+}

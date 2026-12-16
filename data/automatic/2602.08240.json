@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2602.08240",
+  "doi": null,
+  "title": "PTS-SNN: A Prompt-Tuned Temporal Shift Spiking Neural Networks for Efficient Speech Emotion Recognition",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "parameter-efficient",
+    "self-supervised-learning"
+  ],
+  "paper_id": "cf08dc410ba7a00c79e81d72",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2602.08240v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.08240v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.08240",
+  "source_sha256": "4d597ccd730706ac426bcdc1c475b59a25ceb59a5e7305c33926b11c85820c51",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Prompt-Tuned Spiking Neural Networks",
+    "research_question": "Prompt-Tuned Spiking Neural Networks",
+    "novelty": "Prompt-Tuned Spiking Neural Networks",
+    "conclusion": "Prompt-Tuned Spiking Neural Networks (PTS-SNN) achieves 73.34% accuracy on IEMOCAP",
+    "research_gap": "Prompt-Tuned Spiking Neural Networks",
+    "key_insight": "Prompt-Tuned Spiking Neural Networks",
+    "contributions": "Prompt-Tuned Spiking Neural Networks",
+    "methodology": "Prompt-Tuned Spiking Neural Networks",
+    "key_findings": "Prompt-Tuned Spiking Neural Networks"
+  }
+}

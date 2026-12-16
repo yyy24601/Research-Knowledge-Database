@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2609.18779",
+  "doi": null,
+  "title": "CERA-MoA: Co-Evolving Routing Mechanisms with Continually Learning LLM Agents",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "modular"
+  ],
+  "paper_id": "cfeaa76981d30c57ad4a499b",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2609.18779v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.18779v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.18779",
+  "source_sha256": "ebbcd31b7f5e56386bd7d663140acf9e9530b10bf03837abd06ccc6ebfec1869",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a Co-Evolving Router with continually learning Agents for Mixture-of-Agents that enables agent training to be adapted to evolving agent capabilities.",
+    "conclusion": "CERA-MoA promotes capability differentiation",
+    "contributions": "CERA-MoA promotes capability differentiation"
+  }
+}

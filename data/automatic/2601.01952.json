@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2601.01952",
+  "doi": null,
+  "title": "Context-Adaptive Requirements Defect Prediction through Human-LLM Collaboration",
+  "year": 2026,
+  "venue": "Proceedings of the IEEE/ACM 48th International Conference on Software Engineering",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "cdf8083b8001a72d3f06ce80",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2601.01952v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.01952v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.01952",
+  "source_sha256": "0da6b590f02c317978a439203e0c86884be9c15a5ce49eb54c8549630b89838f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A Human-LLM Collaboration Approach to Defect Prediction",
+    "research_question": "A Human-LLM Collaboration Approach to Defect Prediction",
+    "motivation": "A feedback loop approach to defect prediction",
+    "novelty": "A Human-LLM Collaboration Approach to Defect Prediction",
+    "research_gap": "A Human-LLM Collaboration Approach to Defect Prediction",
+    "key_insight": "A Human-LLM Collaboration Approach to Defect Prediction",
+    "contributions": "A Human-LLM Collaboration Approach to Defect Prediction"
+  }
+}

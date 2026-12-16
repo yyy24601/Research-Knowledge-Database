@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2605.09608",
+  "doi": null,
+  "title": "Geometry Conflict: Explaining and Controlling Forgetting in LLM Continual Post-Training",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "d2f4b9acf64b949b27d08127",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2605.09608v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.09608v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.09608",
+  "source_sha256": "7d28861f168099dcdbc39b7218f3e01d3d800f023f06dc832e307291c76c7ac3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose Geometry-Conflict Wasserstein Merging (GCWM) for LLM continual post-training.",
+    "research_problem": "We propose Geometry-Conflict Wasserstein Merging (GCWM)",
+    "motivation": "We propose Geometry-Conflict Wasserstein Merging (GCWM)",
+    "novelty": "We propose Geometry-Conflict Wasserstein Merging (GCWM)",
+    "conclusion": "We propose Geometry-Conflict Wasserstein Merging (GCWM)",
+    "research_gap": "We propose Geometry-Conflict Wasserstein Merging (GCWM)",
+    "key_insight": "Geometry-Conflict Wasserstein Merging",
+    "contributions": "We propose Geometry-Conflict Wasserstein Merging (GCWM)",
+    "methodology": "Geometry-Conflict Wasserstein Merging",
+    "key_findings": "We propose Geometry-Conflict Wasserstein Merging (GCWM)"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2608.14634",
+  "doi": null,
+  "title": "Metaplasticity as adaptive gradient preconditioning for incremental learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "cf4ba4dfbc060da968705273",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2608.14634v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.14634v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.14634",
+  "source_sha256": "518d333994953586fc032ff27f5478e186c86e70224b5075e1c1234384f2f311",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "SynGAP is a continuous neural network framework based on adaptive gradient preconditioning.",
+    "motivation": "to optimize adaptive neural networks"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2611.18891",
+  "doi": null,
+  "title": "Bring Back Language to Actions: Restoring VLM capabilities in VLA Models via Parameter Merging",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "d2672f111ce65c2e2d8aafea",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2611.18891v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.18891v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.18891",
+  "source_sha256": "eb280f331ef7fb427d6338a3ba5cc14fa26b318d0cfc0df1015b37eab6d94a52",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We combine the parameters of a VLM and its VLA derivative without retraining both models."
+  }
+}

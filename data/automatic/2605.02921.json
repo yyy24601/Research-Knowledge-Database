@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2605.02921",
+  "doi": null,
+  "title": "EvoJail: Evolutionary Diverse Jailbreak Prompt Generation for Large Language Models",
+  "year": 2026,
+  "venue": "Information Processing &amp; Management",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model",
+    "parameter-efficient"
+  ],
+  "paper_id": "d051c7180ea6ef40113eb740",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2605.02921v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.02921v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.02921",
+  "source_sha256": "26e6ccd801da803418d9cda259124de285249ef4c857be1ff84448808c249482",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to reveal safety weaknesses and guide model improvement",
+    "novelty": "EvoJail integrates jailbreak prompt generation into an iterative evolutionary loop"
+  }
+}
