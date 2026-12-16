@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2611.38641",
+  "doi": null,
+  "title": "FedGEM: Federated Gradient-Energy Guided Multi-metric Aggregation for Federated Few-Shot Learning",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "85ec22c4ef3ac7770c548de0",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2611.38641v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.38641v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.38641",
+  "source_sha256": "58b457483877408417cd1ee2c4ffc6c345f330bc297b01af4f703fc789d518d5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A semantic behaviour-guided aggregation framework for federated few-shot learning.",
+    "motivation": "to address data scarcity and strict privacy constraints",
+    "novelty": "FedGEM outperforms FedProx, FedNova, FCSA, and FedAPA across IID and non-IID settings",
+    "conclusion": "FedGEM outperforms FedProx, FedNova, FCSA, and FedAPA across IID and non-IID settings",
+    "key_findings": "FedGEM outperforms FedProx, FedNova, FCSA, and FedAPA across IID and non-IID settings"
+  }
+}

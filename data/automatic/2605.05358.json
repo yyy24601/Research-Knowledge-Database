@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2605.05358",
+  "doi": null,
+  "title": "Balancing Stability and Plasticity in Sequentially Trained Early-Exiting Neural Networks",
+  "year": 2026,
+  "venue": "IEEE International Conference on Image Processing (ICIP)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "86814f1429013b053f9d457d",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2605.05358v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.05358v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.05358",
+  "source_sha256": "230b7dadcd1adc509d9599b1a038e55897998877803a4d5416a44391cf5364f7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose two approaches that operate at different levels of the model.",
+    "research_problem": "A problem with early-exiting neural networks",
+    "motivation": "to improve early-exit performance",
+    "research_gap": "A novel approach to early-exiting neural networks",
+    "key_insight": "A novel approach to early-exiting neural networks",
+    "contributions": "Improve early-exit performance"
+  }
+}

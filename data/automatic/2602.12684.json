@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2602.12684",
+  "doi": null,
+  "title": "Xiaomi-Robotics-0: An Open-Sourced Vision-Language-Action Model with Real-Time Execution",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "84cc7dd0992a2059980324e3",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2602.12684v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.12684v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.12684",
+  "source_sha256": "3c52fd9ff38db831148401196f5346a5126e8e95c70030e0793b5cfea8049ba1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to optimize real-time real-robot execution"
+  }
+}

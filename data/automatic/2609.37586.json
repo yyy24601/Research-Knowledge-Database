@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2609.37586",
+  "doi": null,
+  "title": "Learning as Deepfakes Evolve: RF-Prompt for Continual Audio Deepfake Detection",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "868f4601eee60a225fd842d6",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2609.37586v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.37586v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.37586",
+  "source_sha256": "5a5e14bb666a76b01cb35ef98a3cd66eca8b176b1044f940e9b07ade5632c205",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Continual audio deepfake detection",
+    "research_question": "Asymmetric continual prompt-learning",
+    "motivation": "Asymmetric continual prompt-learning",
+    "novelty": "Asymmetric continual prompt-learning",
+    "research_gap": "Asymmetric continual prompt-learning",
+    "contributions": "Asymmetric continual prompt-learning",
+    "key_findings": "Asymmetric continual prompt-learning"
+  }
+}

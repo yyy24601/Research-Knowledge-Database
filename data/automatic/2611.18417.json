@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2611.18417",
+  "doi": null,
+  "title": "CoPre-MoE: Consolidating and Preserving MoE for Multimodal Continual Instruction Tuning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "8946e2c4bcd8f1a0e5718cf6",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2611.18417v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.18417v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.18417",
+  "source_sha256": "21689ebc949fa06456a576438e3487dff7ad4ff14930ff8af1a2160f5ed53134",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose Consolidating and Preserving MoE (CoPre-MoE) to reduce parameter redundancy and parameter growth across tasks.",
+    "research_problem": "Consolidating and Preserving MoE",
+    "research_question": "We propose Consolidating and Preserving MoE (CoPre-MoE)",
+    "motivation": "To reduce parameter redundancy without inducing forgetting",
+    "novelty": "Consolidating and Preserving MoE",
+    "conclusion": "Consolidating and Preserving MoE",
+    "research_gap": "Consolidating and Preserving MoE",
+    "key_insight": "Consolidating and Preserving MoE",
+    "contributions": "Consolidating and Preserving MoE",
+    "methodology": "Consolidating and Preserving MoE",
+    "key_findings": "Consolidating and Preserving MoE"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2610.27904",
+  "doi": null,
+  "title": "Staged Continual Adaptation of Multimodal Foundation Models for Japanese Financial Documents",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "8b633381a21ab0b9d2ae5089",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2610.27904v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.27904v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.27904",
+  "source_sha256": "dfd50a8fd973d173afec46b6ee0eda776f51dbb79bed23c578b4f161825719ca",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A study of the interactions of three training phases on Japanese financial documents.",
+    "research_problem": "The domain phase repairs more than it installs",
+    "research_question": "The phases interact non-additively",
+    "motivation": "to understand how each phase interacts",
+    "novelty": "The best checkpoint is task-dependent",
+    "conclusion": "The domain phase repairs more than it installs",
+    "contributions": "The phases interact non-additively",
+    "key_findings": "The phases interact non-additively"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2611.22812",
+  "doi": null,
+  "title": "Pluggable Subband-Decoupled Fusion and Unlabeled Capture Prototype Calibration: Bridging High-SNR Null-Subcarrier Regrowth and Low-SNR Coherent Preambles for Cross-Domain IoT RF Fingerprinting",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "distribution-alignment",
+    "prototype-learning"
+  ],
+  "paper_id": "84a46ff27fa7d8ba11e63133",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2611.22812v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.22812v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.22812",
+  "source_sha256": "5f0832accbdb0892d754b29f242cd0dcd8625f7f017f91e08de13d922764dc46",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "key_findings": "Low-SNR loss of a single-point RFFI threshold"
+  }
+}

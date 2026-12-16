@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2604.01712",
+  "doi": null,
+  "title": "Transformer self-attention encoder-decoder with multimodal deep learning for response time series forecasting and digital twin support in wind structural health monitoring",
+  "year": 2026,
+  "venue": "Computers &amp; Structures",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "852fdbdfd0c054ae3186b5fa",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2604.01712v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.01712v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.01712",
+  "source_sha256": "efb7fdece461449ca24604a60a913950c29e7785f883065e515717d486460b91",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel transformer methodology for prediction of structural response is developed.",
+    "motivation": "to provide a digital twin component for bridge structural health monitoring",
+    "key_insight": "A novel transformer methodology",
+    "methodology": "A novel transformer methodology"
+  }
+}

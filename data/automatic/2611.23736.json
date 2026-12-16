@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2611.23736",
+  "doi": null,
+  "title": "GaussLearner: 3D Gaussian Primitives as Self-Regulating Continual Learners",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "860fda5ef70a8e3284005cb0",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2611.23736v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.23736v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.23736",
+  "source_sha256": "22298862626d42bb25c795ab06e63b3e157b252bf5b29502c5d86aa67c6de490",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "GaussLearner is a self-regulating continuous learning model for 3D Gaussian fields.",
+    "motivation": "to maintain faithful reconstructions of the evolving world"
+  }
+}

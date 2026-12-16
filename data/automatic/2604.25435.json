@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2604.25435",
+  "doi": null,
+  "title": "PI-TTA: Physics-Informed Source-Free Test-Time Adaptation for Robust Human Activity Recognition on Mobile Devices",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "843469bb6ec4f4e231a9b1d9",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2604.25435v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.25435v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.25435",
+  "source_sha256": "38de2185407c2376d7094d878bf84a483ecf8c74b01486c770c6cafe5e152970",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "PI-TTA is lightweight source-free adaptation framework",
+    "contributions": "PI-TTA stabilizes online updates"
+  }
+}

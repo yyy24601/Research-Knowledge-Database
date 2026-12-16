@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2609.15309",
+  "doi": null,
+  "title": "When Agents Slow Down: Understanding LLM Agents' Test-Time Strategies via Elo-per-token Analysis",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "85062f50e47f629d17f4c722",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2609.15309v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.15309v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.15309",
+  "source_sha256": "931fdf545030c3da598f0bfb0d4824681e4dd1ca0afbe4a6cd899a082749f00e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Elo-per-token analysis",
+    "novelty": "Elo-per-token analysis",
+    "key_insight": "Elo-per-token analysis",
+    "contributions": "Elo-per-token analysis",
+    "methodology": "Elo-per-token analysis",
+    "key_findings": "Elo-per-token analysis"
+  }
+}

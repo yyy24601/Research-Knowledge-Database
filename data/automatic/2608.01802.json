@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2608.01802",
+  "doi": null,
+  "title": "CoNav-UAV: Cooperative Dual-Altitude Aerial Navigation via Stackelberg Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "89972b375ea213e4352fcc30",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2608.01802v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.01802v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.01802",
+  "source_sha256": "ea919d9a446ec26afc25e8ead968e17dc3bcd0e0db8fd66098eaf028a5221081",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "Aerial vision-and-language navigation"
+  }
+}

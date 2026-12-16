@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2508.21615",
+  "doi": null,
+  "title": "Adapting to Change: A Comparison of Continual and Transfer Learning for Modeling Building Thermal Dynamics under Concept Drifts",
+  "year": 2026,
+  "venue": "Energy and Buildings",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "transfer"
+  ],
+  "paper_id": "8b3b2fac07644a00f077fe0a",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2508.21615v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.21615v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.21615",
+  "source_sha256": "cee5501a933a50ef3024c8a9b63c6a407c338c2fa0b0eaea45087736d0f6a758",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A Continual Learning strategy for modeling building thermal dynamics"
+  }
+}

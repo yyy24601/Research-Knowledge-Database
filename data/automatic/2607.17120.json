@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2607.17120",
+  "doi": null,
+  "title": "The generator is the tracker: Multi-object tracking by painting persistent identity colours",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "8a1d31739d410af9b5d85b58",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2607.17120v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.17120v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.17120",
+  "source_sha256": "72e21f8aec64e2f0d4efe5a3982c61bfc11407d52e77b76d6b1cbadcae2db4aa",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A video generator can maintain identity in pixels.",
+    "research_problem": "Whether a video generator can keep that state in pixels",
+    "research_question": "Whether a video generator can keep that state in pixels",
+    "motivation": "A proof of concept",
+    "key_insight": "Video generator can keep identity in pixels",
+    "contributions": "A video generator can keep identity in pixels",
+    "key_findings": "A 2x2 factorial on validation shows where identity comes from"
+  }
+}

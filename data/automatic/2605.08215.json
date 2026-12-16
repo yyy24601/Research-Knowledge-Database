@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2605.08215",
+  "doi": null,
+  "title": "Test-Time Training for Visual Foresight Vision-Language-Action Models",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "8b42fd1bb183fd19dc190829",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2605.08215v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.08215v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.08215",
+  "source_sha256": "367915659a8fc0b1001e26e85afa3c2bb340108f5e31f4051aa338ab0d77036a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A test-time training approach to Visual Foresight VLA.",
+    "research_question": "The inherent design of Visual Foresight VLA makes it particularly vulnerable to out-of-distribution (OOD) shifts",
+    "motivation": "to address the inherent design of Visual Foresight VLA",
+    "research_gap": "The inherent design of Visual Foresight VLA makes it particularly vulnerable to out-of-distribution (OOD) shifts",
+    "key_insight": "Test-Time Training Visual Foresight VLA",
+    "contributions": "Test-Time Training Visual Foresight VLA",
+    "methodology": "adaptive update filtering mechanism",
+    "key_findings": "T3$VF mitigates the OOD vulnerability of Visual Foresight VLA at a modest additional inference cost"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2603.06639",
+  "doi": null,
+  "title": "RECAP: Local Hebbian Prototype Learning as a Self-Organizing Readout for Reservoir Dynamics",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "8671f31101d3a02f4bcfde5d",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2603.06639v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.06639v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.06639",
+  "source_sha256": "63acea879900059d25da9eb2436214f65c6374f2b0ed11b7f6dc5ac92c789567",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "Bio-inspired learning strategy for robust image classification"
+  }
+}

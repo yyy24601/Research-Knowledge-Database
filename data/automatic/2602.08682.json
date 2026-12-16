@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2602.08682",
+  "doi": null,
+  "title": "ALIVE: Animate Your World with Lifelike Audio-Video Generation",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "8828a3c9463ab197ee6ba98a",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2602.08682v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.08682v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.08682",
+  "source_sha256": "286c9dac61f0a643f547a9bf37380826f86e1c1fb01a54a6a46122a33014c748",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve audio-video generation"
+  }
+}

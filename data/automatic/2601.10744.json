@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2601.10744",
+  "doi": null,
+  "title": "Explore with Long-term Memory: A Benchmark and Multimodal LLM-based Reinforcement Learning Framework for Embodied Exploration",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "parameter-efficient",
+    "reinforcement-learning"
+  ],
+  "paper_id": "8565829598605f8271f5cdcb",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2601.10744v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.10744v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.10744",
+  "source_sha256": "7451644791bb2d668e8be76e3173ff5e072b73ed8a537c9dd69a6dd92e7bd1e5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Long-term Memory Embodied Exploration (LMEE) is a novel method for enhancing agent's lifelong learning capabilities.",
+    "research_problem": "Long-term Memory Embodied Exploration (LMEE)",
+    "research_question": "Long-term Memory Embodied Exploration (LMEE)",
+    "novelty": "Long-term Memory Embodied Exploration (LMEE)",
+    "conclusion": "Long-term Memory Embodied Exploration (LMEE)",
+    "research_gap": "Long-term Memory Embodied Exploration",
+    "key_insight": "Long-term Memory Embodied Exploration",
+    "contributions": "Long-term Memory Embodied Exploration",
+    "methodology": "Long-term Memory Embodied Exploration",
+    "key_findings": "Long-term Memory Embodied Exploration (LMEE)"
+  }
+}

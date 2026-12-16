@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2603.13459",
+  "doi": null,
+  "title": "Reconciling In-Context and In-Weight Learning via Dual Representation Space Encoding",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "few-shot-learning",
+    "representation-learning"
+  ],
+  "paper_id": "845095864c482d26e47a39f4",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2603.13459v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.13459v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.13459",
+  "source_sha256": "20dc7261fe49a32b66f509c96385b36dc43198d856e36989cb6b967e05176603",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "The shared encoding space for context and samples in Transformers",
+    "motivation": "to improve in-context learning",
+    "research_gap": "The shared encoding space for context and samples in Transformers"
+  }
+}

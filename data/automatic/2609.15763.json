@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2609.15763",
+  "doi": null,
+  "title": "Sylvas: Synergistic Learning Value based Device Scheduling in Federated Continual Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "85d0c9850bb3c4e098643edf",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2609.15763v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.15763v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.15763",
+  "source_sha256": "7fd0ae9eacaa8f5d6ee9d931d6b6fbe9c9d469942c1842db00206ab399f52b26",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to optimize the learning of distributed data"
+  }
+}

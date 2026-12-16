@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2602.10740",
+  "doi": null,
+  "title": "Reinforced Curriculum Pre-Alignment for Domain-Adaptive VLMs",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "domain-adaptation",
+    "reinforcement-learning"
+  ],
+  "paper_id": "8985b3d0725b1011335c8362",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2602.10740v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.10740v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.10740",
+  "source_sha256": "f908f624483efc67188b5ea27a5ef6617ec5c8ff03fcae0e93fc8c8a1e7afdc5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Reinforced Curriculum Pre-Alignment",
+    "research_question": "Reinforced Curriculum Pre-Alignment",
+    "motivation": "to bridge the gap between general-purpose and domain-adaptive vision-language models",
+    "novelty": "Reinforced Curriculum Pre-Alignment",
+    "conclusion": "Reinforced Curriculum Pre-Alignment",
+    "key_insight": "Reinforced Curriculum Pre-Alignment",
+    "contributions": "Reinforced Curriculum Pre-Alignment",
+    "key_findings": "Reinforced Curriculum Pre-Alignment"
+  }
+}

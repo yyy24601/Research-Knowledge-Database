@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2602.11961",
+  "doi": null,
+  "title": "Scaling Model and Data for Multilingual Machine Translation with Open Large Language Models",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "8a3fe73dd868e749d214e5d9",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2602.11961v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.11961v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.11961",
+  "source_sha256": "be73558b03e8756dabd0854ddac81f7a0fabf4820b33a7b46cf7a37c44e967c9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve multilingual machine translation"
+  }
+}

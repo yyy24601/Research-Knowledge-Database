@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2602.02767",
+  "doi": null,
+  "title": "Provable Effects of Data Replay in Continual Learning: A Feature Learning Perspective",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "continual-learning",
+    "replay",
+    "representation-learning"
+  ],
+  "paper_id": "843d04f6b9dd53b58cc781af",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2602.02767v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.02767v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.02767",
+  "source_sha256": "7bfa8300eaa96752a451a19625353e8c6efa801f8519a4b0cbb500de09e20435",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a theoretical framework for analyzing full data-replay training in continuous learning from a feature learning perspective.",
+    "research_problem": "Full data replay in continual learning",
+    "motivation": "To explore the theoretical effectiveness of full data replay in continuous learning",
+    "research_gap": "A theoretical framework for analyzing full data-replay training in continual learning",
+    "key_insight": "A theoretical framework for analyzing full data-replay training in continual learning",
+    "contributions": "Theoretical framework for analyzing full data-replay training in continual learning"
+  }
+}

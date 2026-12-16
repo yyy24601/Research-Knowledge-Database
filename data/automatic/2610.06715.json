@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2610.06715",
+  "doi": null,
+  "title": "Domain adaptation of Russian ModernBERT for long legal documents",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "88e858db04c5d1c47f119142",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2610.06715v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.06715v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.06715",
+  "source_sha256": "1a625cef032b72d3c41915279aed6ae76bb6193bf76ed4845a10d70e74df7535",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A Russian ModernBERT encoder on legal text is improved by continuous pretraining on Russian legislative documents.",
+    "research_problem": "A Russian ModernBERT encoder on legal text",
+    "motivation": "A Russian ModernBERT encoder on legal text",
+    "novelty": "A Russian ModernBERT encoder on legal text",
+    "research_gap": "A Russian ModernBERT encoder on legal text",
+    "key_insight": "A Russian ModernBERT encoder on legal text",
+    "contributions": "Improves a Russian ModernBERT encoder on legal text",
+    "methodology": "A Russian ModernBERT encoder on legal text",
+    "key_findings": "A Russian ModernBERT encoder improves on legal text"
+  }
+}

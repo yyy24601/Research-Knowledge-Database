@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2605.08738",
+  "doi": null,
+  "title": "SlimQwen: Exploring the Pruning and Distillation in Large MoE Model Pre-training",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "compression",
+    "expert-routing",
+    "foundation-model",
+    "model-compression",
+    "model-merging",
+    "regularization"
+  ],
+  "paper_id": "85ca2fde3dbcafa72eb39189",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2605.08738v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.08738v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.08738",
+  "source_sha256": "e5fadfe6c834c65654092091ab0b9042d15bf80ae70965db93179a76419755ff",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "key_insight": "Structured pruning and knowledge distillation",
+    "methodology": "Structured pruning and knowledge distillation"
+  }
+}

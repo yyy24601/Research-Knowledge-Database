@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2603.18101",
+  "doi": null,
+  "title": "Training-Only Heterogeneous Image-Patch-Text Graph Supervision for Advancing Few-Shot Learning Adapters",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "8b66428d06d1e5c282552af2",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2603.18101v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.18101v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.18101",
+  "source_sha256": "91fecd8105b278f8cdd72a6867aaa2a8378f1ef484749c85ebf70c16fdad41be",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel asymmetric training-only framework for few-shot adapter-based CLIP tuning.",
+    "research_problem": "A novel asymmetric training-only framework",
+    "research_question": "A novel asymmetric training-only framework",
+    "motivation": "to bridge the gap without incurring inference costs",
+    "conclusion": "We introduce a novel asymmetric training-only framework.",
+    "key_insight": "A novel asymmetric training-only framework",
+    "contributions": "A novel asymmetric training-only framework",
+    "methodology": "auxiliary Heterogeneous Graph Teacher",
+    "key_findings": "A novel asymmetric training-only framework"
+  }
+}

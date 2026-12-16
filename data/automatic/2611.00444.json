@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2611.00444",
+  "doi": null,
+  "title": "CLiS: Plug-and-Play Attention Acceleration for Video Diffusion on TPUs via Certified Stabilization",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "85c467afa0b1290e649d7c83",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2611.00444v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.00444v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.00444",
+  "source_sha256": "e698ad7622a2489f10475c5725fa05b158e64a40a21cc9af75ff2da48e4c74f7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "CLiS is a training-free, plug-and-play optimization for video diffusion inference.",
+    "motivation": "CLiS is a training-free, plug-and-play optimization for video diffusion inference"
+  }
+}

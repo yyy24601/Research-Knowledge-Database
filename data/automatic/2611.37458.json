@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2611.37458",
+  "doi": null,
+  "title": "Deep Prototype Learning: A Unified Taxonomy and Survey in Medical Imaging",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning",
+    "representation-learning"
+  ],
+  "paper_id": "86b15407f6b329d3812c21ca",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2611.37458v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.37458v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.37458",
+  "source_sha256": "f5f5410757a467015d05235d2d73ac604ea526fd51c08dd505ba77354b422d65",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Prototype learning in medical imaging",
+    "research_question": "A comprehensive survey of prototype learning in medical imaging",
+    "motivation": "A comprehensive survey of prototype learning in medical imaging",
+    "novelty": "A comprehensive survey of prototype learning in medical imaging",
+    "conclusion": "We provide a comprehensive survey of prototype learning in medical imaging.",
+    "key_insight": "Representation, Learning Strategy, and Utilization",
+    "contributions": "Prototype learning in medical imaging",
+    "methodology": "Prototype learning in medical imaging",
+    "key_findings": "A comprehensive survey of prototype learning in medical imaging"
+  }
+}

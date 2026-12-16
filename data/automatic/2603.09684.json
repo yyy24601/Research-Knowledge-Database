@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2603.09684",
+  "doi": null,
+  "title": "On Catastrophic Forgetting in Low-Rank Decomposition-Based Parameter-Efficient Fine-Tuning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "parameter-efficient",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "883179df2ba0c9c22bc212c4",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2603.09684v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.09684v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.09684",
+  "source_sha256": "312e47c8a2d63a7655b373d90627b6c1a7ec412ef05d9c5c218da75d203d1915",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to provide empirical guidance",
+    "key_insight": "Parameter-efficient fine-tuning",
+    "methodology": "Parameter-efficient fine-tuning"
+  }
+}

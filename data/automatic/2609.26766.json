@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2609.26766",
+  "doi": null,
+  "title": "TM-APR: Thermal Temporal-Memory Localization via Analytic Online Adaptation",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "891fcc4da89f5559c23b9602",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2609.26766v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.26766v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.26766",
+  "source_sha256": "54c25cbe5b058958b79e5a0b32f28499f192ccf9c734c753e4fabca4d3ad6ae8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to achieve robust domain-invariant place recognition",
+    "research_gap": "A novel algebraic equivalence between ACIL and modern control theory",
+    "contributions": "Robust domain-invariant place recognition",
+    "methodology": "A novel algebraic equivalence between ACIL and modern control theory"
+  }
+}

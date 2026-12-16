@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2610.17453",
+  "doi": null,
+  "title": "Effect of Spherical Parameter Space on Number of Non-Forgetting Tasks and Capacity of Continual Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "8a3189294efe0466938b5c1b",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2610.17453v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.17453v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.17453",
+  "source_sha256": "de33f377be6a38ee20407a56fa5898df0fbed87d955ed812d2c1bd957864444c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Continuous learning for non-forgetting tasks with the spherical parameter space $mathbbSd-1(sqrtd)$ in asymptotic regime",
+    "research_problem": "Continuous learning for non-forgetting tasks",
+    "motivation": "Continuous learning for non-forgetting tasks",
+    "novelty": "Continuous learning for non-forgetting tasks",
+    "conclusion": "Continuous learning for non-forgetting tasks",
+    "key_insight": "Continuous learning formulation for $T$ non-forgetting tasks",
+    "contributions": "Continuous learning for non-forgetting tasks",
+    "key_findings": "Continuous learning for non-forgetting tasks"
+  }
+}

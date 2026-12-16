@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2612.22440",
+  "doi": null,
+  "title": "Robustifying Neural Policies for Planetary Landing through Population-Based Adversarial Reinforcement Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "8b1453a5056a126df07c36d0",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2612.22440v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.22440v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.22440",
+  "source_sha256": "ae5a56305f4744c5c09022f16ef40ec349778eb1e3410d5f4514ff84fb0457d6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the robustness of learned landing controllers",
+    "research_gap": "Random sampling alone can miss coordinated perturbation agents that exploit policy vulnerabilities and cause landing failure",
+    "contributions": "Robustness of learned landing controllers"
+  }
+}

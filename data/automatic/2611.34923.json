@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2611.34923",
+  "doi": null,
+  "title": "Mixture-of-Loops Transformer",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "87cc9f48844b75bcf3d156e6",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2611.34923v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.34923v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.34923",
+  "source_sha256": "33fce63b4814ee01c1fb70d28bc639713dfd118452601c95b9b035f94160b792",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a U-shaped Mixture-of-Loops Transformer (MoLT) that combines memory construction with prediction readout to achieve high performance and high quality.",
+    "research_problem": "Mixture-of-Loops Transformer (MoLT)",
+    "motivation": "to improve performance and quality",
+    "key_insight": "Mixture-of-Loops Transformer",
+    "contributions": "Mixture-of-Loops Transformer",
+    "methodology": "Mixture-of-Loops Transformer"
+  }
+}

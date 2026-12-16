@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2611.21309",
+  "doi": null,
+  "title": "Safe Physical Interaction of All-Electric Heavy-Duty Robotic Manipulators via Control Barrier Functions and Variable Impedance Control",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "84cffecad4622f0c0fa1c6c5",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2611.21309v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.21309v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.21309",
+  "source_sha256": "46eb5b0b270049bee5779ac75964f82645f8efaa4554a11973089536b65b2c6e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A safety-aware physical-interaction architecture combining variable impedance control and control barrier functions on top of an established virtual decomposition control framework for electromechanical linear actuator-driven manipulators.",
+    "research_problem": "A safety-aware physical-interaction architecture",
+    "research_question": "A safety-aware physical-interaction architecture",
+    "motivation": "Safety-aware physical-interaction architecture",
+    "novelty": "A safety-aware physical-interaction architecture that combines variable impedance control with control barrier functions",
+    "conclusion": "A safety-aware physical-interaction architecture combining variable impedance control and control barrier functions",
+    "key_insight": "A safety-aware physical-interaction architecture",
+    "contributions": "Safety-aware physical-interaction architecture",
+    "methodology": "A safety-aware physical-interaction architecture",
+    "key_findings": "A safety-aware physical-interaction architecture"
+  }
+}

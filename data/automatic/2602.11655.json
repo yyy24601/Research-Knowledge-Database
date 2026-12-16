@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2602.11655",
+  "doi": null,
+  "title": "LoRA-based Parameter-Efficient LLMs for Continuous Learning in Edge-based Malware Detection",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "8926394d886b135f61a7e68e",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2602.11655v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.11655v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.11655",
+  "source_sha256": "923a4ea6877479b3d182666fe025057617528b1e2583b57c1b659acf2c8ec9b0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Continuous Learning Architecture for Edge-Based Malware Detection",
+    "motivation": "to overcome local adaptation on each device",
+    "contributions": "Continuous learning architecture for edge malware detection",
+    "methodology": "Continuous learning architecture for edge-based malware detection"
+  }
+}

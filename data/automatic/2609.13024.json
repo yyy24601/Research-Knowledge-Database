@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2609.13024",
+  "doi": null,
+  "title": "Label-Guided Knowledge Distillation for 3D-CNNs in Action Recognition",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "model-compression",
+    "prototype-learning"
+  ],
+  "paper_id": "85f29953eed7d4233887a056",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2609.13024v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.13024v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.13024",
+  "source_sha256": "72c73ceeb2226ed4f8c51e7321e665a15bc995057d60eb8985296a99ae03c713",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A method for distilling student model features using ground truth labels.",
+    "novelty": "A novel label-guided knowledge distillation method for 3D-CNNs",
+    "key_insight": "Label-Guided Knowledge Distillation",
+    "methodology": "label-guided knowledge distillation"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2601.00243",
+  "doi": null,
+  "title": "Context-Aware Pesticide Recommendation via Few-Shot Pest Recognition for Precision Agriculture",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "meta-learning"
+  ],
+  "paper_id": "8a6f545d8512ca880c0a095a",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2601.00243v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.00243v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.00243",
+  "source_sha256": "dcffc1829a88fa53dbcd8eded939c5f96b10a8637db6c84fb864517c28bb7deb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A lightweight framework for pest detection and pesticide recommendation.",
+    "research_problem": "pest detection and pesticide recommendation",
+    "research_question": "A lightweight framework for pest detection and pesticide recommendation",
+    "motivation": "to overcome the challenges of traditional pest management",
+    "novelty": "A lightweight framework for pest detection and pesticide recommendation",
+    "conclusion": "A lightweight framework for pest detection and pesticide recommendation",
+    "research_gap": "A lightweight framework for pest detection and pesticide recommendation",
+    "key_insight": "A lightweight framework for pest detection and pesticide recommendation",
+    "contributions": "A lightweight framework for pest detection and pesticide recommendation",
+    "methodology": "A lightweight framework for pest detection and pesticide recommendation",
+    "key_findings": "A lightweight framework for pest detection and pesticide recommendation"
+  }
+}

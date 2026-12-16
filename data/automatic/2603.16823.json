@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2603.16823",
+  "doi": null,
+  "title": "Deep Reinforcement Learning-driven Edge Offloading for Latency-constrained XR pipelines",
+  "year": 2026,
+  "venue": "IEEE 26th International Symposium on Cluster, Cloud and Internet Computing (CCGrid)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "88f8e17c8338c1d353fa0fb3",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2603.16823v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.16823v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.16823",
+  "source_sha256": "136d1103ffd0557fadfb32bee3fc2ec0db0747bb761bf233efdee1e751b9bf80",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A battery-aware execution management framework for edge-assisted XR systems",
+    "key_insight": "A battery-aware execution management framework for edge-assisted XR systems",
+    "methodology": "A battery-aware execution management framework for edge-assisted XR systems"
+  }
+}

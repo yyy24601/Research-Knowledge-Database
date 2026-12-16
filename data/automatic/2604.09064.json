@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2604.09064",
+  "doi": null,
+  "title": "Feature-Label Modal Alignment for Robust Partial Multi-Label Learning",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "87bb4d3aab4b2c51ad91b402",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2604.09064v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.09064v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.09064",
+  "source_sha256": "fd6e3ee27acb323b35f5573d317d017f47060b9a67bf939544260ac2763bb3e9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel partial multi-label learning method based on feature-label modal alignment",
+    "research_problem": "A novel PML method based on feature-label modal alignment",
+    "research_question": "A novel PML method based on feature-label modal alignment",
+    "motivation": "A novel method for partial multi-label learning",
+    "novelty": "A novel PML method based on feature-label modal alignment",
+    "research_gap": "A novel PML method based on feature-label modal alignment",
+    "key_insight": "A novel PML method based on feature-label modal alignment",
+    "contributions": "A novel PML method based on feature-label modal alignment",
+    "methodology": "A novel PML method based on feature-label modal alignment",
+    "key_findings": "A novel PML method based on feature-label modal alignment"
+  }
+}
