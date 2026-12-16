@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2612.08430",
+  "doi": null,
+  "title": "Trust-region Constraint Improves Continual Learning of Self-distillation Fine-tuning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "regularization"
+  ],
+  "paper_id": "241048aaa81c42336ce007a0",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2612.08430v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.08430v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.08430",
+  "source_sha256": "89a53b14831aaceab25e75e671b9fd6273cdf72a0a880c20c079003959390242",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a method for preserving teacher-policy divergence while minimizing its divergence from the current student.",
+    "research_problem": "Self-Distillation Fine-Tuning",
+    "motivation": "to improve instruction-following",
+    "novelty": "Trust-Region Constrained Self-Distillation Fine-Tuning",
+    "research_gap": "Trust-Region Constrained Self-Distillation Fine-Tuning",
+    "key_insight": "Trust-Region Constrained Self-Distillation Fine-Tuning",
+    "contributions": "Trust-Region Constrained Self-Distillation Fine-Tuning",
+    "methodology": "Trust-Region Constrained Self-Distillation Fine-Tuning",
+    "key_findings": "Trust-Region Constrained Self-Distillation Fine-Tuning"
+  }
+}

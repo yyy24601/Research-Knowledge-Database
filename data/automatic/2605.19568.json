@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2605.19568",
+  "doi": null,
+  "title": "m3BERT: A Modern, Multi-lingual, Matryoshka Bidirectional Encoder",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "3f4c8ca4467a2ae80dfb5df3",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2605.19568v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.19568v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.19568",
+  "source_sha256": "e4b8299caff761d0846ffc567d3699ed1966f03b416bbf6aa5d46e62bac34ad8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "m3BERT: a Modern, Multi-lingual, Matryoshka Bidirectional Encoder",
+    "motivation": "to improve the pretraining of pretraining models"
+  }
+}

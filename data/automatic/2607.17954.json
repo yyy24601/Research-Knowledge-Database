@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2607.17954",
+  "doi": null,
+  "title": "Radio Map Updating from Streaming Spectrum Measurements via Memory-Based Online Gaussian Processes",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "bayesian-learning"
+  ],
+  "paper_id": "40ee9640765f9786d6a60a96",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2607.17954v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.17954v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.17954",
+  "source_sha256": "6f2b8bdf5570268cb6e2490c74f146a77229d1d01419000ee24ac9ffdf57c355",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A memory-based online sparse variational Gaussian process",
+    "research_question": "A memory-based online sparse variational Gaussian process",
+    "motivation": "to improve reconstruction accuracy",
+    "novelty": "A memory-based online sparse variational Gaussian process",
+    "research_gap": "A memory-based online sparse variational Gaussian process",
+    "key_insight": "A memory-based online sparse variational Gaussian process",
+    "contributions": "A memory-based online sparse variational Gaussian process"
+  }
+}

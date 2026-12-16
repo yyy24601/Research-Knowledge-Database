@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2610.24807",
+  "doi": null,
+  "title": "Medical Fine-Tuning Reshapes, Not Reduces, Patient-Facing AI Risk: A Rubric-Based, LLM-Judge Evaluation Framework",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "40b33f468fb4d6b000f6885e",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2610.24807v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.24807v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.24807",
+  "source_sha256": "42adef3cde47572940e7334f5312dacc48f16f21d1d9685025d951fdacb878a9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Risk-sensitive evaluation of large language models is anchored on factual correctness.",
+    "motivation": "risk-sensitive evaluation of large language models",
+    "novelty": "risk-bearing language is statistically independent of factual hallucination rate",
+    "key_insight": "A risk-sensitive evaluation framework for large language models",
+    "contributions": "Risk-sensitive evaluation of large language models",
+    "key_findings": "The presence and severity of risk-bearing language is statistically independent of factual hallucination rate"
+  }
+}

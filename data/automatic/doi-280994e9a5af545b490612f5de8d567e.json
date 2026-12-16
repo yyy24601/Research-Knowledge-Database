@@ -1,0 +1,37 @@
+{
+  "arxiv_id": null,
+  "doi": "10.3389/fanim.2026.2004791",
+  "title": "Smart falcon protection using YOLOv11 and few-shot vision transformer with solar-powered camera surveillance",
+  "year": 2026,
+  "venue": "Frontiers in Animal Science",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "3f1012405d36484da64d2d3f",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://doi.org/10.3389/fanim.2026.2004791",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.3389/fanim.2026.2004791",
+  "source_provider": "crossref",
+  "source_identifier": "10.3389/fanim.2026.2004791",
+  "source_sha256": "d094a447ab19a1204cfc409923e67d67a7f4302972e1af17ed5ba5b11ce3301e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A few-shot learning vision transformer model and solar-powered camera networks are proposed to provide a noninvasive, noninvasive, and highly accurate surveillance system for falcon protection against predator threats.",
+    "research_problem": "A transformer-based few-shot learning framework for automated falcon protection against predator threats",
+    "research_question": "A transformer-based few-shot learning framework",
+    "motivation": "to improve falcon welfare and conservation",
+    "novelty": "A transformer-based few-shot learning framework",
+    "research_gap": "A few-shot learning vision transformer model",
+    "key_insight": "A transformer-based few-shot learning framework",
+    "contributions": "Intelligent surveillance system for real-time protection of falcon from predators",
+    "methodology": "A transformer-based few-shot learning framework"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2501.16734",
+  "doi": null,
+  "title": "Distilling Large Language Models for Network Active Queue Management",
+  "year": 2026,
+  "venue": "IEEE Transactions on Networking",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "404cba7c4508e109af68d7fa",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2501.16734v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.16734v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.16734",
+  "source_sha256": "c7b14fbb4b3f542a81e1c5858c635b2a7c811b5910323794de2af9acd88baf1c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "key_findings": "AQM-LLM improves active queue management"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2611.24205",
+  "doi": null,
+  "title": "Learning with Unlearning: Synaptic Role Partitioning for Simultaneous Continual Learning and Machine Unlearning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "415c12784abecc3480b5c493",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2611.24205v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.24205v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.24205",
+  "source_sha256": "4628ed6ecf1655147ab45748b4ccd23b5e951837e68d5bf2ed1bd80833241f80",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "Learning with Unlearning outperforms or matches the strongest baseline",
+    "conclusion": "Learning with Unlearning outperforms or matches the strongest baseline",
+    "key_findings": "Learning with Unlearning outperforms the strongest baseline"
+  }
+}

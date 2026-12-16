@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2609.22241",
+  "doi": null,
+  "title": "H2LooP Telecom Model v1: From Telecom Comprehension to Autonomous Issue and PR Resolution",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "41bab86d5485f32d93f56fe3",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2609.22241v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.22241v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.22241",
+  "source_sha256": "5b68777fe1767232fa9f72fdcca90c8cafcaa52c3a5337a7ad9a09b0950f819d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Domain-specific model variants for telecommunications domain question answering and reasoning.",
+    "research_problem": "Domain-specific large language models",
+    "motivation": "to improve the telecommunications industry",
+    "novelty": "Domain specialization on curated telecom corpora",
+    "conclusion": "Domain-specific model v1",
+    "key_insight": "Domain-specific large language models"
+  }
+}

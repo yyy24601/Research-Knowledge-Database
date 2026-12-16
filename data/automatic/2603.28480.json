@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2603.28480",
+  "doi": null,
+  "title": "INSID3: Training-Free In-Context Segmentation with DINOv3",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "41b6abdf6a559b86246bdd76",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2603.28480v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.28480v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.28480",
+  "source_sha256": "9bdab6a37f7592c9c5296cc67503b57b4ba412106ca2076fe3aa851ccd2590db",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a self-supervised approach to segmenting concepts at varying granularities only from frozen DINOv3 features.",
+    "motivation": "to improve in-domain results"
+  }
+}

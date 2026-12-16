@@ -1,0 +1,41 @@
+{
+  "arxiv_id": "2612.21668",
+  "doi": null,
+  "title": "Feature Space Decoupling and Calibration Re-weighting for Cold-Start Exemplar-Free Class-Incremental Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "replay",
+    "uncertainty"
+  ],
+  "paper_id": "d4fe14853280ca4c2778d49a",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2612.21668v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.21668v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.21668",
+  "source_sha256": "8fc5d62b3fd763e94f36da947627016ef41769cbe93e249a04bbb7de59f2e319",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A unified two-stage EFCIL framework",
+    "research_question": "A unified two-stage EFCIL framework",
+    "motivation": "to improve EFCIL performance",
+    "novelty": "A unified two-stage EFCIL framework",
+    "research_gap": "A unified two-stage EFCIL framework",
+    "key_insight": "A unified two-stage EFCIL framework",
+    "contributions": "A unified two-stage EFCIL framework",
+    "methodology": "A unified two-stage EFCIL framework",
+    "key_findings": "A unified two-stage EFCIL framework"
+  }
+}

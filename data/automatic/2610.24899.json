@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2610.24899",
+  "doi": null,
+  "title": "HybridResearcher: Bridging the Structured-Unstructured Boundary for Deep Research Agents",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "40d7187e7c44ea729c91853f",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2610.24899v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.24899v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.24899",
+  "source_sha256": "c910fdeab422f65e8c0e96949564b232e9f25378c53ca9f531561b2482e05964",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "a single-source task",
+    "motivation": "to bridge evidence across the structured and unstructured boundary"
+  }
+}

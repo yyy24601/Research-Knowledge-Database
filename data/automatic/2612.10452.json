@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2612.10452",
+  "doi": null,
+  "title": "The Structural Bias of $\\ell_2$-Regularized Cross-Entropy Heads in Class-Incremental Learning: Characterization, Limits, and a Gauge-Anchoring Fix",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "regularization"
+  ],
+  "paper_id": "d8fa6c0d54f36ca94dc225f7",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2612.10452v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.10452v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.10452",
+  "source_sha256": "fab185f0408a3c4bec40db11ae9b464fe7fc083fa71d988e81b23824d214a44a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We identify the per-task affine correction that eliminates the structural bias.",
+    "research_problem": "We identify the per-task affine correction that eliminates the structural bias",
+    "research_question": "We identify the per-task affine correction that eliminates the structural bias",
+    "motivation": "to eliminate the structural bias",
+    "key_insight": "Post-hoc de-centering",
+    "methodology": "Post-hoc de-centering",
+    "key_findings": "the per-task affine correction that eliminates the structural bias"
+  }
+}

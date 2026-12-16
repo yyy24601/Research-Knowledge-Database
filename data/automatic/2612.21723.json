@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2612.21723",
+  "doi": null,
+  "title": "Bidirectional Adaptation for CLIP-Based Class-Incremental Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "foundation-model"
+  ],
+  "paper_id": "5306176b2c07eb0f00d4634b",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2612.21723v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.21723v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.21723",
+  "source_sha256": "c852818d8d3f27b21e81cefde79d47ecc1170f9f4e45f76710a0445b167c65c0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose BiDA, a novel method for class-incremental learning.",
+    "research_question": "We propose BiDA, adapting the two branches in different yet coordinated ways.",
+    "motivation": "To enhance the continual learning ability of CLIP",
+    "novelty": "BiDA adapts the textual input with visual information to improve the continuous learning ability of class-incremental learning",
+    "conclusion": "We propose BiDA, adapting the two branches in different yet coordinated ways.",
+    "key_findings": "We propose BiDA, adapting the two branches in different yet coordinated ways."
+  }
+}

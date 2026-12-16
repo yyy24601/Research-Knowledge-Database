@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2602.12256",
+  "doi": null,
+  "title": "Automated Test Suite Enhancement Using Large Language Models with Few-shot Prompting",
+  "year": 2026,
+  "venue": "Proceedings of the  34th IEEE/ACM International Conference on Program Comprehension",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "41ca79934d0c3bc59a7e5f71",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2602.12256v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.12256v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.12256",
+  "source_sha256": "75332d9250092d4e6d1329cb5ef436fd8108019449feae34fc87530566bd997c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A few-shot learning potential for unit test generation"
+  }
+}

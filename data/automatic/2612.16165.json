@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2612.16165",
+  "doi": null,
+  "title": "Spatially-Grounded Lifelong Memory for Safe Task Planning of Embodied Agents",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "362c56a4d6a4747e48871d74",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2612.16165v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.16165v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.16165",
+  "source_sha256": "71ccd5ee439d7bcaaf910ef27bae35ce2f01cfdb03b2dd79bf597d54babb1b2d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "methodology": "A hierarchical graph memory"
+  }
+}

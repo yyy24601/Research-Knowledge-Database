@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2612.21572",
+  "doi": null,
+  "title": "From Non-Reasoning to Reasoning: Task-Aware Self-Replay for Continual Learning of LLMs",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "2ecfe046c92f664e92479d56",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2612.21572v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.21572v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.21572",
+  "source_sha256": "dd27602f843526824b766d3bb91e7bd806bac1c69bc55b9d8be7c5ec7eaf5aa3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Task-Aware Self-Replay",
+    "research_question": "Task-Aware Self-Replay",
+    "motivation": "To address catastrophic forgetting of previously acquired capabilities",
+    "novelty": "Task-Aware Self-Replay",
+    "key_insight": "Task-Aware Self-Replay",
+    "contributions": "Task-Aware Self-Replay",
+    "methodology": "Task-Aware Self-Replay",
+    "key_findings": "Task-Aware Self-Replay achieves a substantially better adaptation-retention tradeoff"
+  }
+}

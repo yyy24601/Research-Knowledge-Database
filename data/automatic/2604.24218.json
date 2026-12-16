@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2604.24218",
+  "doi": null,
+  "title": "RefEvo: Agentic Design with Co-Evolutionary Verification for Agile Reference Model Generation",
+  "year": 2026,
+  "venue": "International Symposium of Electronics Design Automation (ISEDA)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "400f494ec389ae79ba61d1f3",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2604.24218v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.24218v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.24218",
+  "source_sha256": "355c02c4c87a98595dee56a76be2ae0b65ebf5eef9427f148b32463f975e4f8c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to address the challenges of hardware modeling"
+  }
+}

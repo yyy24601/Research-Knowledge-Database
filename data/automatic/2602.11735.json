@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2602.11735",
+  "doi": null,
+  "title": "AC-MASAC: An Attentive Curriculum Learning Framework for Heterogeneous UAV Swarm Coordination",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "3f4e4a9ccabebcb45c5384b9",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2602.11735v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.11735v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.11735",
+  "source_sha256": "c90213083b22a8d44a0d25f10205bee0dc155b243bdcd8455aa3ed571207ef35",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A framework for attentive curriculum learning for multi-agent training.",
+    "research_problem": "A systematic curriculum learning framework",
+    "research_question": "A systematic curriculum learning framework",
+    "motivation": "A systematic curriculum learning framework",
+    "novelty": "A systematic curriculum learning framework",
+    "research_gap": "A systematic curriculum learning framework",
+    "key_insight": "A role-aware heterogeneous attention mechanism to explicitly model asymmetric dependencies",
+    "contributions": "A systematic curriculum learning framework",
+    "key_findings": "A systematic curriculum learning framework"
+  }
+}

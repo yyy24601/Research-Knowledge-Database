@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2612.17504",
+  "doi": null,
+  "title": "GLSense: Continual WiFi Sensing under Activity and Domain Changes",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "0a60e0aeb13db494e86e30d3",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2612.17504v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.17504v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.17504",
+  "source_sha256": "668c0fa8091f6fb8b47e9668ecf0606dad09082e21ceba3df69d7bfca47b644e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "GLSense is a continuous WiFi sensing framework that separates domain adaptation from activity expansion.",
+    "motivation": "Motivated by the inherent separability of WiFi sensing domains"
+  }
+}

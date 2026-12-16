@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2606.17615",
+  "doi": null,
+  "title": "SkillMoV: Mixture-of-View Routing with Prototype-Conditioned Gating for Unified Multi-View Proficiency Estimation",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "expert-routing",
+    "prototype-learning"
+  ],
+  "paper_id": "3f4e6197436a5df57b3d51ef",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2606.17615v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.17615v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.17615",
+  "source_sha256": "5a7624c7f5d7903eec4583e15c13049fae19b94bd748cfc938a42b38786c49eb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "SkillMoV framework for multi-scenario proficiency estimation from synchronized multi-view video."
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2610.25150",
+  "doi": null,
+  "title": "Learning without Overwriting: Structural Knowledge Fusion for Continual Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "4036bf6f62b536a152c92f80",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2610.25150v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.25150v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.25150",
+  "source_sha256": "ca54cbf8ec2a868b700ba3e05448d5b4e498d6985c07c239e6730936d8a91cf5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "Knowledge Fusion Network (KFN) mitigates the stability-plasticity trade-off in sequential deep learning"
+  }
+}

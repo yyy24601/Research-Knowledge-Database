@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2609.21412",
+  "doi": null,
+  "title": "When Online Adaptation Hurts: Parameter-Frozen Test-Time Ensembling for Continual Medical Image Segmentation",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "transfer-learning"
+  ],
+  "paper_id": "414b5ba8187bff0672d57fbc",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2609.21412v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.21412v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.21412",
+  "source_sha256": "03c7c7854537bba473776761a016567eaa12acb5a77f98132fe68d7eb8c0f22c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Parameter-frozen inference enhancement (PIE) is a reliable baseline for medical CTTA.",
+    "research_problem": "parameter-frozen inference enhancement",
+    "research_question": "parameter-frozen inference enhancement",
+    "motivation": "to improve image segmentation",
+    "novelty": "parameter-frozen inference enhancement",
+    "conclusion": "parameter-frozen inference enhancement",
+    "research_gap": "parameter-frozen inference enhancement",
+    "key_insight": "parameter-frozen inference enhancement",
+    "contributions": "parameter-frozen inference enhancement",
+    "methodology": "parameter-frozen inference enhancement",
+    "key_findings": "parameter-frozen inference enhancement"
+  }
+}
