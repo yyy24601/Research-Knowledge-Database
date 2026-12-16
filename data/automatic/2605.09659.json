@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2605.09659",
+  "doi": null,
+  "title": "SACK : Safe Active Continual Koopman Learning for Uncertain Systems with Contractive Guarantees",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "a3fff10a99b5dc805faefb33",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2605.09659v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.09659v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.09659",
+  "source_sha256": "e5e0268196820af18ce62d334665b7426c1ec0a5b2c1890a8438af120453c3d7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve data efficiency and accelerate model refinement"
+  }
+}

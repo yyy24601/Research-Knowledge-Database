@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2608.14774",
+  "doi": null,
+  "title": "p-Spin Glass Network Efficient Single-Batch Continual Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "a38fda5a6bbbbc160fe5ac8c",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2608.14774v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.14774v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.14774",
+  "source_sha256": "720f17886354e9304e2e20fe2f860d2eada2e0b9a877b2bf9fd51732e01f0630",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "$p$-Spin Glass Network",
+    "research_question": "A novel architecture that overcomes these limitations",
+    "motivation": "A novel architecture that overcomes large batch stochastic optimization",
+    "novelty": "The $p$-Spin Glass Network",
+    "key_insight": "$p$-Spin Glass Network",
+    "contributions": "$p$-Spin Glass Network",
+    "methodology": "$p$-Spin Glass Network",
+    "key_findings": "A novel architecture that overcomes large batch stochastic optimization"
+  }
+}

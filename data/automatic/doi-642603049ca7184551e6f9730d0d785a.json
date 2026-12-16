@@ -1,0 +1,36 @@
+{
+  "arxiv_id": null,
+  "doi": "10.22541/essoar.15013946/v1",
+  "title": "Spatiotemporal Deep Learning for Forecasting Seagrass Habitat Loss",
+  "year": 2026,
+  "venue": "ESS Open Archive",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "0ef9b47680c1e977d68615c0",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://doi.org/10.22541/essoar.15013946/v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.22541/essoar.15013946/v1",
+  "source_provider": "crossref",
+  "source_identifier": "10.22541/essoar.15013946/v1",
+  "source_sha256": "567b02db70c3a870cbbab96d504385c9c39c12e6f79f68891e915f9f8da1f652",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Deep learning models for forecasting future seagrass habitat loss from spatiotemporal data from NOAA's Chesapeake Bay Operational Forecast System and Tampa Bay Operational Forecast System can be trained on Chesa",
+    "research_problem": "Deep learning models for forecasting future seagrass habitat loss from multivariate environmental spatiotemporal data",
+    "motivation": "Deep learning models can predict future seagrass habitat loss from multivariate environmental spatiotemporal data",
+    "novelty": "Deep learning models can predict future seagrass habitat loss from multivariate environmental spatiotemporal data",
+    "conclusion": "Deep learning models can predict future seagrass habitat loss from multivariate environmental spatiotemporal data",
+    "key_insight": "Deep learning models can predict future seagrass habitat loss from multivariate environmental spatiotemporal data",
+    "contributions": "Deep learning models can predict future seagrass habitat loss from multivariate environmental spatiotemporal data",
+    "key_findings": "Deep learning models can predict future seagrass habitat loss from multivariate environmental spatiotemporal data"
+  }
+}

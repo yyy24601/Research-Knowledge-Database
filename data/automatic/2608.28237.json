@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2608.28237",
+  "doi": null,
+  "title": "Efficient Online Continual Foundation Model Fine-Tuning for Predictive Process Monitoring",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "a35dc5d7203974b3e496692a",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2608.28237v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.28237v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.28237",
+  "source_sha256": "638c3e0ee090f590f52db25b69d3e111ea0c2f9cdfda81dd794b1229a73427da",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "COMPASS is the first framework for continuous fine-tuning of foundation models for PPM."
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2607.08639",
+  "doi": null,
+  "title": "Native Video-Action Pretraining for Generalizable Robot Control",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "a34b2a3470e7a205b167a416",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2607.08639v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.08639v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.08639",
+  "source_sha256": "395a28bf250b7cc67304978be7aa1a9b7c2eccae3ed50a1cd113764f00cb7f41",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a video-action foundation model for video-action that is based on a semantic visual-action tokenizer and a causal pretraining paradigm.",
+    "research_problem": "LingBot-VA 2.0",
+    "research_question": "LingBot-VA 2.0",
+    "motivation": "A promising path for robot control",
+    "novelty": "LingBot-VA 2.0",
+    "key_insight": "LingBot-VA 2.0",
+    "contributions": "LingBot-VA 2.0",
+    "methodology": "LingBot-VA 2.0"
+  }
+}

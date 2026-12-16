@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2601.07235",
+  "doi": null,
+  "title": "Sentiment Analysis on Movie Reviews: A Deep Dive into Modern Techniques and Open Challenges",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "a27a5ca4e22b9dc36988db02",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2601.07235v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.07235v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.07235",
+  "source_sha256": "ab1a74a6b7144f613961e4e508f55ef6524a031cfa774fdcae1e2b9685808758",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A comprehensive survey of sentiment analysis methods for movie reviews.",
+    "research_problem": "A comprehensive survey of sentiment analysis methods for movie reviews",
+    "research_question": "A comprehensive survey of sentiment analysis methods for movie reviews",
+    "motivation": "A comprehensive survey of sentiment analysis methods for movie reviews",
+    "novelty": "A comprehensive survey of sentiment analysis methods for movie reviews",
+    "conclusion": "A comprehensive survey of sentiment analysis methods for movie reviews",
+    "key_insight": "A comprehensive survey of sentiment analysis methods for movie reviews",
+    "contributions": "A comprehensive survey of sentiment analysis methods for movie reviews",
+    "methodology": "A comprehensive survey of sentiment analysis methods for movie reviews",
+    "key_findings": "A comprehensive survey of sentiment analysis methods for movie reviews",
+    "future_work": "A comprehensive survey of sentiment analysis methods for movie reviews"
+  }
+}

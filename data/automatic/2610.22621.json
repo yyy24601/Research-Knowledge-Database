@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2610.22621",
+  "doi": null,
+  "title": "Noise-shaped Sampling and Annealing for Scalable On-the-edge Training of Binary and Ternary AI Models",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "a37fd087783b4f8981ad6f91",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2610.22621v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.22621v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.22621",
+  "source_sha256": "29e80b0710246a200aff864ace49d6038d9a65cfe8b7cd71512ef1d203d8653e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a noise-shaping optimization framework that combines the noise of weight quantization, high-order frustration, and mini-batch sampling to optimize discrete weight updates.",
+    "research_problem": "We propose a noise-shaping optimization framework for discrete-weight training of binary and ternary neural networks.",
+    "research_question": "We propose a noise-shaping optimization framework that combines the noise of weight quantization, high-order frustration, and mini-batch sampling to optimize discrete-weight network training.",
+    "motivation": "to apply Ising solvers to discrete-weight network training",
+    "novelty": "We use a noise-shaping loop to optimize discrete-weight training.",
+    "conclusion": "We propose a noise-shaping optimization framework that reconciles the objectives of an Ising solver with the energy of a hierarchical high-order Ising model.",
+    "key_findings": "We propose a noise-shaping optimization framework that combines the energy of a hierarchical high-order Ising model with the energy of a hierarchical high-order Ising model."
+  }
+}

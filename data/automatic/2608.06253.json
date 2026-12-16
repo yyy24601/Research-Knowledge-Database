@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2608.06253",
+  "doi": null,
+  "title": "MetaboLLM: a metabolomics-specialized large language model for biochemical knowledge integration and predictive metabolite graph construction",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "a0692d12aa20ccd3dbc44099",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2608.06253v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.06253v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.06253",
+  "source_sha256": "a6696216b14cdd3ccf7ab999d352f3b1ec5fe97f1314b9bc0abf42b46b93d2a3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve prediction of metabolic knowledge"
+  }
+}

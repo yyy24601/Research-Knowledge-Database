@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2603.03543",
+  "doi": null,
+  "title": "Tucano 2 Cool: Better Open Source LLMs for Portuguese",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "a108553dc850db768b8bcfab",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2603.03543v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.03543v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.03543",
+  "source_sha256": "eb224e807dd8d39d48e7b24a336371fbe4456976528f14477e286da2654faab2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to address certain gaps in open-source development for Portuguese LLMs"
+  }
+}

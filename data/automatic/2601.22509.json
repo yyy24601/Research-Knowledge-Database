@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2601.22509",
+  "doi": null,
+  "title": "Keep Rehearsing and Refining: Lifelong Learning Vehicle Routing under Continually Drifting Tasks",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "modular"
+  ],
+  "paper_id": "a224d3bc81b360c9847da211",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2601.22509v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.22509v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.22509",
+  "source_sha256": "31e9fb1ff85d84c18e98f9808ab324e4b7abd19d55ef18715e306b51251498f1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve learning efficiency and mitigate catastrophic forgetting"
+  }
+}

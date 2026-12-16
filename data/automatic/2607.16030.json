@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2607.16030",
+  "doi": null,
+  "title": "Rethinking Quantum Continual Learning with Quantum Fisher Information",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "a40d66b67e456a26546cf8b0",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2607.16030v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.16030v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.16030",
+  "source_sha256": "c680436a832df64cbe0ad7678393261bedc5e75a90b8b1600e1599b80c7fc0b5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Quantum continual learning through quantum-state geometry",
+    "research_question": "Quantum continual learning through quantum-state geometry",
+    "novelty": "Quantum Fisher information-informed regularization method for mitigating forgetting",
+    "key_insight": "Quantum Fisher information-informed regularization method for mitigating forgetting",
+    "contributions": "Quantum continual learning through quantum-state geometry",
+    "methodology": "Quantum Fisher information (QFI)-informed regularization",
+    "key_findings": "Quantum continual learning through quantum-state geometry"
+  }
+}

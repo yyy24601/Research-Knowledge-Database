@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2612.21785",
+  "doi": null,
+  "title": "Mining Sparse Intent Prototypes from Desktop Activity for Proactive Agent Intervention",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "7849b60115fa8b6f13262e61",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2612.21785v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.21785v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.21785",
+  "source_sha256": "cc968d42f57de2152f141ff05f6cd4be8ab42f400f5685329a68c1533ef5f871",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A novel LLM agent",
+    "key_insight": "Simplex Info-Max Prototype Learning",
+    "contributions": "Simplex Info-Max Prototype Learning"
+  }
+}

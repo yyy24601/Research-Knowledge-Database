@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2609.09626",
+  "doi": null,
+  "title": "Hyperbolic Geometry for Open-World Object Detection in Remote Sensing Imagery",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "a21053d0d3246a216f560e0e",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2609.09626v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.09626v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.09626",
+  "source_sha256": "607519b58868fc11610e61551b3ef9cbda5345a6648f1d9dd317c203a8544f0f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Hyperbolic geometry for object detection in remote sensing imagery",
+    "research_question": "Hyperbolic geometry for object detection in remote sensing imagery",
+    "conclusion": "We propose HyRS-OWOD and propose HyRS-OWOD.",
+    "key_findings": "We propose HyRS-OWOD"
+  }
+}

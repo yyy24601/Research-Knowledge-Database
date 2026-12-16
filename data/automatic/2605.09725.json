@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2605.09725",
+  "doi": null,
+  "title": "On-Policy Distillation with Best-of-N Teacher Rollout Selection",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "regularization"
+  ],
+  "paper_id": "a0f6d88ce4d001c7b690e598",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2605.09725v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.09725v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.09725",
+  "source_sha256": "960ab5feb8f3ea2696be788e72ff22ce872f1df07b9ff8ad34123c60b1ca7042",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "BRTS improves over standard OPD on challenging reasoning benchmarks",
+    "key_findings": "BRTS improves over standard OPD on challenging reasoning benchmarks"
+  }
+}

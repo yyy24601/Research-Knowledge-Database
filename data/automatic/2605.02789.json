@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2605.02789",
+  "doi": null,
+  "title": "FunFuzz: An LLM-Powered Evolutionary Fuzzing Framework",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "a1e80f2d2dc98627188aac9b",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2605.02789v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.02789v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.02789",
+  "source_sha256": "64bb6213eb0db079c3b0a85a1aed9714617b33f6ab95c379547a4f2c5691b62c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "FunFuzz achieves higher compiler coverage than previous LLM-driven baselines"
+  }
+}

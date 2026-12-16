@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2610.10270",
+  "doi": null,
+  "title": "Video Prediction Policy 2: Predict Better, Act Better",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "a2f9f519896c4127939dea11",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2610.10270v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.10270v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.10270",
+  "source_sha256": "69c92e5e8b96ca3def55622782baa14533987e363b3a4b3677685360fbcab363",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Video Prediction Policy 2",
+    "novelty": "Video Prediction Policy 2",
+    "research_gap": "Video Prediction Policy 2",
+    "key_insight": "Video Prediction Policy 2",
+    "contributions": "Video Prediction Policy 2",
+    "methodology": "Video Prediction Policy 2"
+  }
+}

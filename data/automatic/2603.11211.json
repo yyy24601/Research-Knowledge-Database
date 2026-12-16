@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2603.11211",
+  "doi": null,
+  "title": "A Simple Efficiency Incremental Learning Framework via Vision-Language Model with Nonlinear Multi-Adapters",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "foundation-model",
+    "parameter-efficient"
+  ],
+  "paper_id": "a2d3c5eb7c98e6b5b8bd8260",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2603.11211v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.11211v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.11211",
+  "source_sha256": "deac31f0fc13821d49572358e3191c16f8b963fafc67bf8baa8ba9a6985fd523",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the model's IL ability"
+  }
+}

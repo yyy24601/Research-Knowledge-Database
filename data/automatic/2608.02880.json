@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2608.02880",
+  "doi": null,
+  "title": "Field-Aware Agent Skill Retrieval",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "a0d99bb606da9a8a4ad248ba",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2608.02880v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.02880v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.02880",
+  "source_sha256": "7791afeed25ee5d6d0f2f703edade23dd6ede1bda8f81c0dc42cbb382d013f33",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We study whether preserving the structure of a skill bank improves skill retrieval.",
+    "research_problem": "We study whether preserving the structure of a skill bank improves skill retrieval",
+    "research_question": "We study whether preserving this structure improves skill retrieval",
+    "motivation": "To improve skill retrieval",
+    "novelty": "We study whether preserving the structure already present in skill files improves skill retrieval",
+    "conclusion": "We study whether preserving the structure already present in skill files can substantially improve skill retrieval.",
+    "research_gap": "We study whether preserving this structure improves skill retrieval",
+    "key_insight": "We study whether preserving the structure already present in skill files can substantially improve skill retrieval.",
+    "methodology": "We study whether preserving the structure already present in skill files can substantially improve skill retrieval.",
+    "key_findings": "We study whether preserving the structure already present in skill files can substantially improve skill retrieval"
+  }
+}

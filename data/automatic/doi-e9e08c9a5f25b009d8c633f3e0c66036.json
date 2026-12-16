@@ -1,0 +1,35 @@
+{
+  "arxiv_id": null,
+  "doi": "10.62527/joiv.10.6.4740",
+  "title": "S4Net: Spectral-Spatial Simple Siamese Network for Few-Shot Oil Spill Detection using Hyperspectral Images",
+  "year": 2026,
+  "venue": "JOIV International Journal on Informatics Visualization",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "a3d9c1d54f2a898f098a032b",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://doi.org/10.62527/joiv.10.6.4740",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.62527/joiv.10.6.4740",
+  "source_provider": "crossref",
+  "source_identifier": "10.62527/joiv.10.6.4740",
+  "source_sha256": "0ce870338e367e0471591ee52d6abe6ada4e65428a034bbff76d199b5a110d64",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A few-shot classification framework for oil spill mapping.",
+    "research_problem": "Few-shot classification for oil spill mapping",
+    "research_question": "A novel few-shot classification framework for oil spill mapping",
+    "motivation": "to improve the accuracy and scalability of deep learning for oil spill detection",
+    "key_insight": "SimSiam-based few-shot learning with a simple backbone network",
+    "contributions": "SimSiam-based few-shot classification framework for real-world automatic oil spill detection",
+    "methodology": "SimSiam-based few-shot learning with a simple backbone network"
+  }
+}

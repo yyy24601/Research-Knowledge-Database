@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2603.22847",
+  "doi": null,
+  "title": "Rethinking Token-Level Policy Optimization for Multimodal Chain-of-Thought",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "a156ea7f58e3728ab0dcae05",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2603.22847v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.22847v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.22847",
+  "source_sha256": "8a0f2300d31a0a27958a5f2d2767fb72cb98829eeed79f978d825e3cd8f3bbb8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Perception-Exploration Policy Optimization (PEPO) is a novel approach to perceptual grounding and exploration.",
+    "research_problem": "Perception-Exploration Policy Optimization",
+    "research_question": "Perception-Exploration Policy Optimization",
+    "motivation": "To improve multimodal reasoning",
+    "novelty": "Perception-Exploration Policy Optimization",
+    "conclusion": "Perception-Exploration Policy Optimization",
+    "key_insight": "Perception-Exploration Policy Optimization",
+    "contributions": "Perception-Exploration Policy Optimization",
+    "methodology": "Perception-Exploration Policy Optimization",
+    "key_findings": "Perception-Exploration Policy Optimization"
+  }
+}
