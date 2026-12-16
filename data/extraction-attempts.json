@@ -21405,13 +21405,13 @@
     "quality_retries": 0
   },
   "doi:10.57760/sciencedb.01e1i": {
-    "time": 1797419257.6343174,
-    "retry_at": 1797421057.6343174,
+    "time": 1797421372.3174896,
+    "retry_at": 1797423172.3174896,
     "state": "source_temporarily_unavailable"
   },
   "doi:10.2172/3012392": {
-    "time": 1797419257.6343093,
-    "retry_at": 1797421057.6343095,
+    "time": 1797421372.317508,
+    "retry_at": 1797423172.317508,
     "state": "source_temporarily_unavailable"
   },
   "2606.30669": {
@@ -21815,88 +21815,88 @@
     "state": "source_temporarily_unavailable"
   },
   "2608.21858": {
-    "time": 1797419257.6343012,
-    "retry_at": 1797421057.6343014,
+    "time": 1797421372.3175015,
+    "retry_at": 1797423172.3175015,
     "state": "source_temporarily_unavailable"
   },
   "2608.15224": {
-    "time": 1797419257.6343038,
-    "retry_at": 1797421057.6343038,
+    "time": 1797421372.3174806,
+    "retry_at": 1797423172.3174808,
     "state": "source_temporarily_unavailable"
   },
   "2603.26030": {
-    "time": 1797419257.6343055,
-    "retry_at": 1797421057.6343055,
+    "time": 1797421372.317499,
+    "retry_at": 1797423172.317499,
     "state": "source_temporarily_unavailable"
   },
   "2605.16865": {
-    "time": 1797419257.6343067,
-    "retry_at": 1797421057.6343067,
+    "time": 1797421372.317495,
+    "retry_at": 1797423172.3174953,
     "state": "source_temporarily_unavailable"
   },
   "2607.15524": {
-    "time": 1797419257.6343071,
-    "retry_at": 1797421057.6343071,
+    "time": 1797421372.3175027,
+    "retry_at": 1797423172.3175027,
     "state": "source_temporarily_unavailable"
   },
   "2605.09647": {
-    "time": 1797419257.6343076,
-    "retry_at": 1797421057.6343076,
+    "time": 1797421372.317504,
+    "retry_at": 1797423172.317504,
     "state": "source_temporarily_unavailable"
   },
   "2602.02633": {
-    "time": 1797419257.634308,
-    "retry_at": 1797421057.634308,
+    "time": 1797421372.317494,
+    "retry_at": 1797423172.317494,
     "state": "source_temporarily_unavailable"
   },
   "2610.18688": {
-    "time": 1797419257.6343117,
-    "retry_at": 1797421057.6343117,
+    "time": 1797421372.317493,
+    "retry_at": 1797423172.317493,
     "state": "source_temporarily_unavailable"
   },
   "2603.01683": {
-    "time": 1797419257.6343126,
-    "retry_at": 1797421057.6343126,
+    "time": 1797421372.3174858,
+    "retry_at": 1797423172.3174858,
     "state": "source_temporarily_unavailable"
   },
   "2608.24273": {
-    "time": 1797419257.6343138,
-    "retry_at": 1797421057.6343138,
+    "time": 1797421372.3175,
+    "retry_at": 1797423172.3175004,
     "state": "source_temporarily_unavailable"
   },
   "2602.03114": {
-    "time": 1797419257.6343145,
-    "retry_at": 1797421057.6343145,
+    "time": 1797421372.3174965,
+    "retry_at": 1797423172.3174965,
     "state": "source_temporarily_unavailable"
   },
   "2612.11738": {
-    "time": 1797419257.634315,
-    "retry_at": 1797421057.634315,
+    "time": 1797421372.3174915,
+    "retry_at": 1797423172.3174918,
     "state": "source_temporarily_unavailable"
   },
   "2405.11637": {
-    "time": 1797419257.6343155,
-    "retry_at": 1797421057.6343155,
+    "time": 1797421372.3175068,
+    "retry_at": 1797423172.3175068,
     "state": "source_temporarily_unavailable"
   },
   "2601.18699": {
-    "time": 1797419257.6343157,
-    "retry_at": 1797421057.6343157,
+    "time": 1797421372.3174834,
+    "retry_at": 1797423172.3174837,
     "state": "source_temporarily_unavailable"
   },
   "2610.17191": {
-    "time": 1797419257.6343164,
-    "retry_at": 1797421057.6343164,
+    "time": 1797421372.3175056,
+    "retry_at": 1797423172.3175058,
     "state": "source_temporarily_unavailable"
   },
   "2601.18190": {
-    "time": 1797419257.6343184,
-    "retry_at": 1797421057.6343184,
+    "time": 1797421372.3174882,
+    "retry_at": 1797423172.3174882,
     "state": "source_temporarily_unavailable"
   },
   "2610.22084": {
-    "time": 1797419257.6343188,
-    "retry_at": 1797421057.6343188,
+    "time": 1797421372.317487,
+    "retry_at": 1797423172.317487,
     "state": "source_temporarily_unavailable"
   },
   "2601.09746": {
@@ -21965,8 +21965,8 @@
     "state": "source_temporarily_unavailable"
   },
   "2608.06467": {
-    "time": 1797419272.6390202,
-    "retry_at": 1797421072.6390204,
+    "time": 1797421372.3174975,
+    "retry_at": 1797423172.317498,
     "state": "source_temporarily_unavailable"
   },
   "2610.18404": {
