@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2609.36892",
+  "doi": null,
+  "title": "Harness Evolution as Learning: Approximation, Generalization, and Optimization Limits of Self-Improving Personal Agents",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "5573c336150859850148d739",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2609.36892v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.36892v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.36892",
+  "source_sha256": "656db490b10f40529c568c1f3934ff35535f02a1f608a3164162fd1a67626e42",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We investigate the limits of personalization through harness evolution and explain the phenomena through empirical and theoretical analyses.",
+    "research_problem": "Theoretical account of harness evolution",
+    "research_question": "Theoretical account of the phenomena",
+    "motivation": "To narrow this gap",
+    "novelty": "A comparative analysis of harness architecture, harness scale, and self-evolution algorithms.",
+    "key_insight": "A preference-oriented benchmark",
+    "contributions": "A unified perspective on the limits of personalization through harness evolution"
+  }
+}

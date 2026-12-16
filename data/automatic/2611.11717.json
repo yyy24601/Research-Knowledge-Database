@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2611.11717",
+  "doi": null,
+  "title": "Autonomous Continual Learning and Knowledge Transfer via Cortex-Inspired Neural Assemblies",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "continual-learning",
+    "expert-routing",
+    "transfer"
+  ],
+  "paper_id": "52e886ac198690a67dfaa585",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2611.11717v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.11717v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.11717",
+  "source_sha256": "b3f7c39c5264e877185cd8a136101b3528c1d77b188b6a5f3b004e77fe495634",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "We introduce Functional Task Networks (FTNs)",
+    "motivation": "to train continuous learning and knowledge transfer tasks"
+  }
+}

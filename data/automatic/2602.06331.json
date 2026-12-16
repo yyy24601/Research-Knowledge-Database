@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2602.06331",
+  "doi": null,
+  "title": "Don't Break the Boundary: Continual Unlearning for OOD Detection Based on Free Energy Repulsion",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "559a8f7080652e5840ef5a62",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2602.06331v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.06331v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.06331",
+  "source_sha256": "7748f1018936d6a5e0f4ccf1f20dd782c657056c8bdcde4a13d85b8f1e586868",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel push-pull game mechanism that effectively unlearning class classifications."
+  }
+}

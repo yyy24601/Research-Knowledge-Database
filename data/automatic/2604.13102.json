@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2604.13102",
+  "doi": null,
+  "title": "CCCE: A Continuous Code Calibration Engine for Autonomous Enterprise Codebase Maintenance via Knowledge Graph Traversal and Adaptive Decision Gating",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "uncertainty"
+  ],
+  "paper_id": "50c7b86e222c1d7a0d4b0ea8",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2604.13102v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.13102v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.13102",
+  "source_sha256": "a827ed067a5a02641f94562dc67f546fad6da12dcf2e4d5c32e0c5ca807504e4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Continuous Code Calibration Engine",
+    "research_question": "Continuous Code Calibration Engine",
+    "motivation": "Continuous Code Calibration Engine",
+    "novelty": "Continuous Code Calibration Engine",
+    "key_insight": "Continuous Code Calibration Engine",
+    "contributions": "Continuous Code Calibration Engine",
+    "methodology": "Continuous Code Calibration Engine",
+    "key_findings": "Continuous Code Calibration Engine"
+  }
+}

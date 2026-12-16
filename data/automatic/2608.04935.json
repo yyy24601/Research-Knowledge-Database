@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2608.04935",
+  "doi": null,
+  "title": "Unleashing the Potential of Vision-Language Models for Generalizable AI-Generated Image Detection",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "53811fe67f93728d0d726397",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2608.04935v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.04935v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.04935",
+  "source_sha256": "e926c1ca14c9b855af0da265ced136a13b8957fd430099c4a44f1d1fa2038f40",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel linear classifier trained on frozen DINOv3 features outperforms specialized detectors of AI-generated images in the wild.",
+    "motivation": "A simple and effective baseline for generalizable AI-generated image detection"
+  }
+}

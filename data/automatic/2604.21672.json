@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2604.21672",
+  "doi": null,
+  "title": "Agentic Artificial Intelligence in Finance: A Comprehensive Survey",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "survey"
+  ],
+  "paper_id": "5034a0aa834e1e3e232cd0d9",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2604.21672v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.21672v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.21672",
+  "source_sha256": "aea542e42d045838e04aab883dfb3930b77a53638b00012c8fc773a33e331caa",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "The emergence of agentic artificial intelligence",
+    "motivation": "to synthesize recent advances in agentic AI",
+    "conclusion": "The emergence of agentic AI represents a fundamental transformation in financial markets"
+  }
+}

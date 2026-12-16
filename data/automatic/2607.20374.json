@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2607.20374",
+  "doi": null,
+  "title": "Online Variance Reduction for Domain Adaptation on Streaming Data",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "52f5659697e640d0b8e3ca38",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2607.20374v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.20374v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.20374",
+  "source_sha256": "ed20b3f37cad25b66eb18d04fb419291980f03ded39b5d2b1a4b594fed0e68a2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Adaptive variance reduction via Online reWeighting (ARROW) is the first online SVR algorithm for the MMD and CORAL loss functions.",
+    "research_problem": "Adaptive variance reduction via Online reWeighting",
+    "research_question": "The problem of stochastic variance reduction",
+    "motivation": "A new online SVR algorithm for the MMD and CORAL loss functions",
+    "novelty": "Adaptive vaRiance Reduction via Online reWeighting",
+    "conclusion": "Adaptive vaRiance Reduction via Online reWeighting",
+    "key_insight": "Adaptive vaRiance Reduction via Online reWeighting",
+    "contributions": "Adaptive variance reduction via Online reWeighting",
+    "methodology": "Adaptive vaRiance Reduction via Online reWeighting",
+    "key_findings": "Adaptive variance reduction via Online reWeighting"
+  }
+}

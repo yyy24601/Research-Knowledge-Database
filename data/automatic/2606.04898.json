@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2606.04898",
+  "doi": null,
+  "title": "CDPM-Align: Multi-Scale Guidance-Aligned Diffusion Pretraining for Robust Few-Shot Anatomical Landmark Detection",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "representation-learning"
+  ],
+  "paper_id": "4d71eb2ac39ea211af27463e",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2606.04898v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.04898v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.04898",
+  "source_sha256": "bbd5468e2f34b2cd2ffa439b84213247d4bdd4d38d72dcf4cf622a54bcc783d3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve accuracy and uncertainty on downstream tasks"
+  }
+}

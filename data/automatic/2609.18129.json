@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2609.18129",
+  "doi": null,
+  "title": "MCLC-NET: Multimodal Continual Learning for Leaf Counting",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "5181d0798a76ed8b41ea55d7",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2609.18129v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.18129v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.18129",
+  "source_sha256": "95429c102a6fba61643803f91a5cd1e91ea37f22b2df1f8469c04f01b6437831",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "MCLC-NET, a multimodal continual learning framework for leaf counting, is a novel multimodal leaf counting framework.",
+    "conclusion": "MCLC-NET consistently outperforms existing methods across all three task orderings",
+    "key_findings": "MCLC-NET consistently outperforms existing methods across all three task orderings"
+  }
+}

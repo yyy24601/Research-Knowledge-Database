@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2608.22796",
+  "doi": null,
+  "title": "DiaScriber: A Speech LLM for Joint Diarization and Transcription in Multi-Speaker Scenarios",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "529feeddc63c4697d68631c0",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2608.22796v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.22796v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.22796",
+  "source_sha256": "8fbe730e59bd3125bdd8b81c9779c156cd5c44dc4bfd372e6db9aa5f593589cc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A speech large language model"
+  }
+}

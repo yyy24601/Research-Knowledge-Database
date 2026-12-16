@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2609.36375",
+  "doi": null,
+  "title": "Neural Succession: A Mesoscopic Theory of Invasion, Coexistence, and Stabilization in Continual Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "51436c82c6aeb1ef4dee8079",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2609.36375v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.36375v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.36375",
+  "source_sha256": "3af2ad5322ca0c0dcdbecb34bf76ed49df6e49cb2636bd4dbf9919a46f8035c9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A mesoscopic account of a resident community, a incoming task, and a memory-based learning system.",
+    "key_findings": "directional pre-invasion compatibility"
+  }
+}

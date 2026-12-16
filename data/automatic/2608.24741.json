@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2608.24741",
+  "doi": null,
+  "title": "One-Shot Learning from Demonstration of Contact-Rich Robotic Manipulation by Identifying Physical Interactions",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "51fe86d17619020b68db2a40",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2608.24741v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.24741v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.24741",
+  "source_sha256": "e6b4662a5c14cbf937084e6d725219bd0377c15926c9e3f115f3045bf628deed",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a method that explicitly model physical interactions between a robot and its environment."
+  }
+}

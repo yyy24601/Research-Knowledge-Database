@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2610.21336",
+  "doi": null,
+  "title": "Ranking and Partitioning of Attention Heads for Sparse and Continual Reinforcement Learning Fine-tuning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "compression"
+  ],
+  "paper_id": "50e513babc7cd60ef486b3b6",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2610.21336v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.21336v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.21336",
+  "source_sha256": "78e1abdf4c7600ffea63f13367a629ef931a3d102f9f6b45fd8cea20e7097559",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Attention-head ranking and partitioning",
+    "motivation": "To improve training effectiveness",
+    "key_insight": "Attention-head ranking and partitioning",
+    "contributions": "Attention-head ranking and partitioning improve training effectiveness",
+    "methodology": "Attention-head ranking and partitioning"
+  }
+}

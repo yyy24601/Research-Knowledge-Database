@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2607.25441",
+  "doi": null,
+  "title": "PIcsC: Partitioning-Induced Covariate Shift Correction",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "51870be09e889572f362a677",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2607.25441v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.25441v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.25441",
+  "source_sha256": "5d81186464b7fca85d816a0bb51a2ea0722964bbdc9a257d49f06f4d62572ef0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose textitPartition-Induced Covariate-Shift Correction (textttPIcsC), a Fisher information-based regularization framework that mitigates distribution mis",
+    "research_problem": "Fisher information-based regularization framework",
+    "research_question": "We propose textitPartition-Induced Covariate-shift Correction (textttPIcsC), a Fisher information-based regularization framework that mitigates distribution mismatch between",
+    "motivation": "textitPartition-Induced Covariate-Shift Correction",
+    "novelty": "textitPartition-Induced Covariate-Shift Correction",
+    "conclusion": "We propose textitPartition-Induced Covariate-Shift Correction (textttPIcsC), a Fisher information-based regularization framework that mitigates distribution mis",
+    "key_insight": "textitPartition-Induced Covariate-Shift Correction",
+    "contributions": "Fisher information-based regularization framework",
+    "methodology": "Fisher information-based regularization framework",
+    "key_findings": "We propose textitPartition-Induced Covariate-Shift Correction (textttPIcsC), a Fisher information-based regularization framework that mitigates distribution mis"
+  }
+}

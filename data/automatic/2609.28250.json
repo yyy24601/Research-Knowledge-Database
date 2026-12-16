@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2609.28250",
+  "doi": null,
+  "title": "Complementary Roles of Activation and Parametric Memory in Few-Shot Learning",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "4dfe3e087fc14ea16f5b0489",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2609.28250v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.28250v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.28250",
+  "source_sha256": "b8e1cc87e6fe3c0d97857b66935b9dce7b7400a07ca7bf0d86b0c288cb2005e7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel model for few-shot learning that integrates activation and parametric memory.",
+    "research_question": "The role of memory in few-shot learning",
+    "motivation": "to explore the role of memory in few-shot learning",
+    "conclusion": "The synergy of both memory types is crucial for the composite task, Conditional Arithmetic.",
+    "contributions": "The synergy of both memory types"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2610.33046",
+  "doi": null,
+  "title": "Organon : From Evolutionary Search to Recursive Self-Improving Agents for Scientific Discovery",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "4fd7b8de3cb415ed9c204149",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2610.33046v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.33046v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.33046",
+  "source_sha256": "a52630622f62eb88e09704521f004a5724cbe610c5ffb2b4957aba5852b736b0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A recursively self-improving agent for scientific discovery.",
+    "motivation": "to improve scientific discovery",
+    "novelty": "Organon achieves the best performance among competing search frameworks on all 21 computational discovery tasks",
+    "conclusion": "Organon achieves the best performance among competing search frameworks on all 21 computational discovery tasks",
+    "research_gap": "recursively self-improving agent for scientific discovery",
+    "contributions": "Organon is a recursively self-improving agent for scientific discovery",
+    "key_findings": "Organon achieves the best performance among competing search frameworks on all 21 computational discovery tasks"
+  }
+}

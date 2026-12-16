@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2609.02653",
+  "doi": null,
+  "title": "HINT: Human-Intent Inception for Agentic Robot Manipulation",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "4ec4267b64d5194051654bd2",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2609.02653v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.02653v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.02653",
+  "source_sha256": "8bb3c7817ebb569f201c39494eb3bcb3cb77b270ebb4bede409b6441907cc947",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "HINT (Human-INTent INcepTion)",
+    "research_gap": "semantic reasoning only at pattern transitions"
+  }
+}

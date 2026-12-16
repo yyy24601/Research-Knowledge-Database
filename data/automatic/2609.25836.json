@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2609.25836",
+  "doi": null,
+  "title": "In-Context Guidance: Learning Inter-Task Synergies via Numerical Foundational Models for Few-Shot Multitask Optimization",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "few-shot-learning",
+    "gradient-conflict",
+    "transfer-learning"
+  ],
+  "paper_id": "53533fd3633fda400a99e4c7",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2609.25836v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.25836v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.25836",
+  "source_sha256": "27caa4ae784441a80d91d3d88acd26297b17614aab09eb417cf3d2f655c8f8bb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel framework for multi-task optimization",
+    "motivation": "A novel framework for multi-task optimization",
+    "research_gap": "A novel framework for multi-task optimization",
+    "contributions": "In-Context Guidance Multitask Optimization"
+  }
+}

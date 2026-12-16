@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2607.12569",
+  "doi": null,
+  "title": "Traceback Translators Against Forgetting in Continual Fake Speech Detection",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "524547b4ad8a9f7dc7eb8874",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2607.12569v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.12569v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.12569",
+  "source_sha256": "bea9f3ff7b90d58197cc7dd643418c1001a5cff41344918b22a0fdd375c23c60",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To cope with this problem"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2606.00047",
+  "doi": null,
+  "title": "Comprehensive AI governance requires addressing non-model gains",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "4f41e330fdb3e0244431e650",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2606.00047v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.00047v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.00047",
+  "source_sha256": "7710dc903a925fe0053f6ff4587229b7e952bce6564f338ecdabebe5436f7d73",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A taxonomy of three distinct vectors of capability gain",
+    "motivation": "to explore the impact of non-model gains on model-level governance"
+  }
+}

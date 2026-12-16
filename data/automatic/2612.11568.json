@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2612.11568",
+  "doi": null,
+  "title": "What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "50bc3344563d49a8f0c34e57",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2612.11568v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.11568v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.11568",
+  "source_sha256": "376189786ba82acac40a5bf3a0496da9c6bf5a20874c724c8908374d496183fc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A real-world benchmark to test the ability of AI assistants to predict user focus accurately.",
+    "research_problem": "Predicting what matters to users right now",
+    "novelty": "Achieving user focus accurately",
+    "conclusion": "Attention misalignment creates substantial communication friction and collaborative cost",
+    "methodology": "A 40,375-turn real-world benchmark",
+    "key_findings": "Attention misalignment creates substantial communication friction and collaborative cost"
+  }
+}

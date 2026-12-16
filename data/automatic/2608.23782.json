@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2608.23782",
+  "doi": null,
+  "title": "GAP-Prompt: Gated Adaptive Prompting for Efficient Continual Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "parameter-efficient"
+  ],
+  "paper_id": "4f74ff33df430475547e5960",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2608.23782v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.23782v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.23782",
+  "source_sha256": "aaea535aa1a6f2c71505147276aead2eff11d9a4cf8fc302252bda30604bc2f5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "We propose Gated Adaptive Prompting (GAP-Prompt)",
+    "novelty": "GAP-Prompt achieves state-of-the-art performance on the CUB-200 dataset.",
+    "key_findings": "We propose Gated Adaptive Prompting (GAP-Prompt)"
+  }
+}

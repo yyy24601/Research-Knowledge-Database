@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2603.05569",
+  "doi": null,
+  "title": "CBR-to-SQL: Rethinking Retrieval-based Text-to-SQL using Case-based Reasoning in the Healthcare Domain",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "501725cbe7a8798096945867",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2603.05569v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.05569v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.05569",
+  "source_sha256": "546b2711d2bb1eac310957cf419c2a18dec185b72143a090f318df1eb75c96ad",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A promising approach to extracting insights from EHR databases",
+    "conclusion": "CBR-to-SQL achieves competitive accuracies compared to fine-tuned methods",
+    "key_findings": "CBR-to-SQL achieves competitive accuracies compared to fine-tuned methods"
+  }
+}

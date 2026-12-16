@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2601.22264",
+  "doi": null,
+  "title": "Predicting Intermittent Job Failure Categories for Diagnosis Using Few-Shot Fine-Tuned Language Models",
+  "year": 2026,
+  "venue": "Proceedings of the 34th ACM International Conference on the Foundations of Software Engineering",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "4f871eedd197b6ea3ce75229",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2601.22264v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.22264v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.22264",
+  "source_sha256": "e46a34c5b62bbf66662940a8a58240a380d578def66fb3e6fdc7eb50a66ab614",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the accuracy of machine learning"
+  }
+}

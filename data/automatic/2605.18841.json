@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2605.18841",
+  "doi": null,
+  "title": "From Cumulative Constraints to Adaptive Runtime Safety Control for Nonstationary Reinforcement Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "4f69a9043eb975f095b4def0",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2605.18841v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.18841v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.18841",
+  "source_sha256": "e2aca9efa2f8cf503daa75fbfe32f3fe0fa91787940f340df0905dbb6c1f3fca",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a runtime mechanism that transforms cumulative safety specifications into adaptive state-level control constraints during execution.",
+    "research_problem": "Constraint Projection Safety Shield",
+    "research_question": "Constraint Projection Safety Shield",
+    "novelty": "Constraint Projection Safety Shield",
+    "conclusion": "Constraint Projection Safety Shield (CPSS) is a runtime mechanism that transforms cumulative safety specifications into adaptive state-level control constraints during execution.",
+    "key_insight": "Constraint Projection Safety Shield",
+    "contributions": "Constraint Projection Safety Shield",
+    "methodology": "Constraint Projection Safety Shield",
+    "key_findings": "Constraint Projection Safety Shield"
+  }
+}

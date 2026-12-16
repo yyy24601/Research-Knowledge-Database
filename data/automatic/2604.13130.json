@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2604.13130",
+  "doi": null,
+  "title": "Generalization Guarantees on Data-Driven Tuning of Gradient Descent with Langevin Updates",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "meta-learning"
+  ],
+  "paper_id": "4ded7a55638e4519b0dacb73",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2604.13130v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.13130v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.13130",
+  "source_sha256": "e1d4f455ac375c3f254e92c444de2fb810148fdd7a4df23fcd1273e51161a73e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose the Langevin Gradient Descent Algorithm (LGD) for learning to learn through the lens of hyperparameter tuning.",
+    "research_problem": "Learning to learn through the lens of hyperparameter tuning",
+    "research_question": "We study learning to learn through the lens of hyperparameter tuning",
+    "motivation": "We propose the Langevin Gradient Descent Algorithm (LGD)",
+    "research_gap": "We propose the Langevin Gradient Descent Algorithm (LGD)",
+    "key_insight": "We propose the Langevin Gradient Descent Algorithm (LGD)",
+    "contributions": "We propose the Langevin Gradient Descent Algorithm (LGD)",
+    "methodology": "We propose the Langevin Gradient Descent Algorithm (LGD)"
+  }
+}

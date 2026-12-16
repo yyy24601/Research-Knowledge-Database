@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2604.08159",
+  "doi": null,
+  "title": "Face-D(^2)CL: Multi-Domain Synergistic Representation with Dual Continual Learning for Facial DeepFake Detection",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "representation"
+  ],
+  "paper_id": "4e0e3c0f946975c14f54a20d",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2604.08159v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.08159v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.08159",
+  "source_sha256": "059645ffbc9939350e989c8bdb8fba0f3e0197920a1a5b02df90301804b63471",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A framework for facial DeepFake detection.",
+    "research_problem": "Face-D(2)CL",
+    "research_question": "Face-D(2)CL",
+    "novelty": "Face-D(2)CL",
+    "conclusion": "Face-D(2)CL, a framework for facial DeepFake detection",
+    "key_insight": "Face-D(2)CL",
+    "contributions": "Face-D(2)CL",
+    "methodology": "Face-D(2)CL",
+    "key_findings": "Face-D(2)CL"
+  }
+}

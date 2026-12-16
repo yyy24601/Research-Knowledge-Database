@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2604.17051",
+  "doi": null,
+  "title": "Efficient Task Adaptation in Large Language Models via Selective Parameter Optimization",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "5087b4d040f3e0c5ebc47fc1",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2604.17051v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.17051v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.17051",
+  "source_sha256": "fad779c4a1804f2cf1bf4aca853f05a7a8fad81e29d3ce0c8e2a50e4e71764aa",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A parameter element importance evaluation method for large language models",
+    "research_problem": "parameter element importance evaluation method",
+    "research_question": "Parameter element importance evaluation method",
+    "motivation": "to improve the generalization ability and transferability of large language models",
+    "novelty": "The parameter element importance evaluation method",
+    "conclusion": "A parameter element importance evaluation method",
+    "key_insight": "Parameter element importance evaluation method",
+    "contributions": "Parameter element importance evaluation method",
+    "methodology": "Parameter element importance evaluation method",
+    "key_findings": "Parameter element importance evaluation method"
+  }
+}

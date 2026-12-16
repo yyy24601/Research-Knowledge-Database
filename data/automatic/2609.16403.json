@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2609.16403",
+  "doi": null,
+  "title": "Implementing a White-Box Undetectable Backdoor for Random Fourier Features",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "51efaf846534a5f6fac152ba",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2609.16403v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.16403v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.16403",
+  "source_sha256": "79267b3ea3f2a251020f9e22055dcb5c724cb293c103a2b013efca6f0c27ea1a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A white-box CLWE-RFF backdoor construction that is not detectable in normal numerical code.",
+    "research_problem": "The construction of a white-box CLWE-RFF backdoor",
+    "research_question": "The construction of the white-box CLWE-RFF backdoor",
+    "novelty": "The construction of the white-box CLWE-RFF backdoor is not a new theoretical result.",
+    "conclusion": "The construction of the white-box CLWE-RFF backdoor is not a new theoretical result",
+    "key_insight": "The construction of a white-box CLWE-RFF backdoor",
+    "contributions": "The construction of the white-box CLWE-RFF backdoor",
+    "methodology": "A white-box CLWE-RFF backdoor construction"
+  }
+}
