@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2603.12659",
+  "doi": null,
+  "title": "AVION: Aerial Vision-Language Instruction from Offline Teacher to Prompt-Tuned Network",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "few-shot-learning",
+    "model-compression"
+  ],
+  "paper_id": "a5a39f3b274757f9cefaf224",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2603.12659v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.12659v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.12659",
+  "source_sha256": "5093ee717501f393fc6154274a89614524dbb31a6adb191717eb7cad6220c976",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "AVION is a knowledge distillation framework for remote sensing adaptation of vision-language models."
+  }
+}

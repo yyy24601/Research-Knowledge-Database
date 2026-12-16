@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2608.14877",
+  "doi": null,
+  "title": "Deep Reinforcement Learning for 6G AI-RAN: A Comprehensive Survey",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "survey",
+    "transfer-learning"
+  ],
+  "paper_id": "aa753eec6737879c2aefcec6",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2608.14877v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.14877v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.14877",
+  "source_sha256": "45847754dc6142c7ff6c1a2593c638f885b5fe66591a5b0a4d0bd51cf7ae2bb4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A comprehensive survey of deep reinforcement learning for Open AI-RAN.",
+    "research_question": "A comprehensive survey of deep reinforcement learning for Open AI-RAN",
+    "motivation": "to provide a comprehensive and systematic review of deep reinforcement learning for Open AI-RAN",
+    "novelty": "A comprehensive survey of deep reinforcement learning for Open AI-RAN",
+    "contributions": "Deep Reinforcement Learning for Open AI-RAN",
+    "key_findings": "A comprehensive survey of deep reinforcement learning for Open AI-RAN"
+  }
+}

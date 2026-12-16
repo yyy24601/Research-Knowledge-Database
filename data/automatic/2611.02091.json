@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2611.02091",
+  "doi": null,
+  "title": "HQNN-CL: Regime-Aware Hybrid Quantum Neural Network with Continual Learning for Financial Forecasting",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "a9fb4e426f910cfac73d8068",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2611.02091v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.02091v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.02091",
+  "source_sha256": "7c658fc3d05e79b445a922bc6d5bf0265f659c0934527eadb297d169cb7a1f3e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A Hybrid Quantum-Classical Neural Network with Continual Learning",
+    "research_problem": "A Hybrid Quantum-Classical Neural Network with Continual Learning",
+    "research_question": "A Hybrid Quantum-Classical Neural Network with Continual Learning",
+    "novelty": "A Hybrid Quantum-Classical Neural Network with Continual Learning",
+    "conclusion": "A Hybrid Quantum-Classical Neural Network with Continual Learning",
+    "research_gap": "A Hybrid Quantum-Classical Neural Network with Continual Learning",
+    "key_insight": "A Hybrid Quantum-Classical Neural Network with Continual Learning",
+    "contributions": "A Hybrid Quantum-Classical Neural Network with Continual Learning",
+    "key_findings": "HQNN-CL has outperformed other methods on the Systems Limited and Teradata datasets"
+  }
+}

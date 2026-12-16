@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2610.14289",
+  "doi": null,
+  "title": "Watermarking for Byzantine Robust LLM Training",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "a4ce54406e180c2277be8a77",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2610.14289v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.14289v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.14289",
+  "source_sha256": "ba460d7b5360f8079c2e05be971556f263116c3b7f1f8dd15025164f9d176f6b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "CamoMark is a aggregator-agnostic watermarking scheme for embedding robust watermarks in federated learning.",
+    "motivation": "a promising approach for detecting downstream model misuse in centralized settings",
+    "novelty": "CamoMark achieves a detection confidence of $p$-value $= 1.82times10-2$ using only 3.3% watermarked data.",
+    "conclusion": "CamoMark achieves a detection confidence of $p$-value $= 1.82times10-2$ using only 3.3% watermarked data."
+  }
+}

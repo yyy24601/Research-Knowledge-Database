@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2605.22454",
+  "doi": null,
+  "title": "Don't Forget the Critic: Value-Based Data Rehearsal for Multi-Cyclic Continual Reinforcement Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "replay"
+  ],
+  "paper_id": "a5543bad15be23c53d2937d5",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2605.22454v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.22454v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.22454",
+  "source_sha256": "beda96878a8e47a39fab9208716ff79068342356c8e4ededdabf5b60c497bfc9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new approach to Continual Reinforcement Learning (CRL) by introducing continuous data rehearsal for deep Q-Networks and introducing \"No-Wait\" regularization.",
+    "motivation": "to improve learning efficiency",
+    "conclusion": "We propose Qreg+NWLU which introduces two simple modifications to Qreg and conventional CRL methods within value function approximation settings.",
+    "contributions": "Improves learning efficiency, forgetting mitigation, and knowledge transfer",
+    "key_findings": "We propose Qreg+NWLU which introduces two simple modifications to Qreg and conventional CRL methods within value function approximation settings."
+  }
+}

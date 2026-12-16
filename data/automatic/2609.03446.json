@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2609.03446",
+  "doi": null,
+  "title": "Preserving Knowledge across Space and Time for Continual Video Deepfake Detection",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "a9163651be60de948d734aea",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2609.03446v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.03446v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.03446",
+  "source_sha256": "92bff53bb46b72d7552166d40fd87219624fdadcde4b6bae7eb905bf43206f89",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A continuous deepfake video detection framework, Modality-Specific Frequency Distillation (MSFD), is proposed to overcome the limitation of the existing deepfake image detection framework.",
+    "research_problem": "Continuous deepfake video detection framework",
+    "research_question": "a continual deepfake video detection framework",
+    "motivation": "to overcome the continuous emergence of high-quality video deepfakes",
+    "novelty": "enables independent preservation of each modality",
+    "key_insight": "Modality-Specific Frequency Distillation",
+    "contributions": "Modality-Specific Frequency Distillation",
+    "methodology": "Modality-Specific Frequency Distillation"
+  }
+}

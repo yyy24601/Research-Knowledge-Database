@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2608.14290",
+  "doi": null,
+  "title": "Intern-S2-Mobius: Foundation Model with Decoupled Knowledge and Reasoning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "a90a6286b821794cdaf97428",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2608.14290v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.14290v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.14290",
+  "source_sha256": "ff79c94f84efe4d4ab9b9fb095a2bdf14827a8ee1697a7f1cd33436a2f37ee33",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve knowledge compression and reasoning efficiency",
+    "novelty": "Mobius achieves better knowledge compression and reasoning efficiency",
+    "conclusion": "Mobius achieves better knowledge compression and reasoning efficiency",
+    "key_findings": "Mobius achieves better knowledge compression and reasoning efficiency"
+  }
+}

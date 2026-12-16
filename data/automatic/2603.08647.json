@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2603.08647",
+  "doi": null,
+  "title": "Grow, Don't Overwrite: Fine-tuning Without Forgetting",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "a8d2f8c9efaf97f475ac8ae2",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2603.08647v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.08647v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.08647",
+  "source_sha256": "4e74e0566784386d15a8a052c4210401e7a9f4d76edc0a49550d5179b661405c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel function-preserving expansion method that solves the problem of catastrophic forgetting.",
+    "motivation": "To improve training stability",
+    "key_insight": "A novel function-preserving expansion method"
+  }
+}

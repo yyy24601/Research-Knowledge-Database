@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2611.10224",
+  "doi": null,
+  "title": "Jais 3: Introducing Arabic-centric Agentic AI",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "a4eec779dfe8dd96352f51d0",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2611.10224v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.10224v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.10224",
+  "source_sha256": "8a9fdd9eb77d33be6c80170d3719c91f938e6bab28bdea2995069430439e7bc4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To improve the performance of Arabic-centric language models",
+    "novelty": "Jais 3 is the largest open Arabic-centric language model to date",
+    "conclusion": "We match or outperform open-weight models of comparable size on Arabic and agentic benchmarks",
+    "contributions": "Jais 3 is the largest open Arabic-centric language model to date"
+  }
+}

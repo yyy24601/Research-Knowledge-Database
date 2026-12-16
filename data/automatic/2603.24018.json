@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2603.24018",
+  "doi": null,
+  "title": "ELITE: Experiential Learning and Intent-Aware Transfer for Self-improving Embodied Agents",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "transfer"
+  ],
+  "paper_id": "a8886a193c79be059aff6d17",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2603.24018v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.24018v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.24018",
+  "source_sha256": "506243748574d8b1fb101fa61f9829e34a2532aa14e2667f884fa67ad240c545",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "ELITE is an embodied agent framework with Experiential Learning and Intent-aware Transfer that enables agents to continuously",
+    "motivation": "ELITE is an embodied agent framework with Experiential Learning and Intent-aware Transfer that enables agents to continuously",
+    "conclusion": "ELITE is an embodied agent framework with Experiential Learning and Intent-aware Transfer that enables agents to continuously"
+  }
+}

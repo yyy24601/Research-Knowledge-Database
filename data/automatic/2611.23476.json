@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2611.23476",
+  "doi": null,
+  "title": "GUARD: Stabilizing Recursive Self-Improvement with Regret Guidance",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "a7e423e4cbeb6df6d08d88dc",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2611.23476v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.23476v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.23476",
+  "source_sha256": "2784419b3ac26bfb12cc7f1ca7be04a4b20a17d6d9faee27fa362f9ddc501f0a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "GUARD is a closed-loop framework for reference-free continual harness evolution."
+  }
+}

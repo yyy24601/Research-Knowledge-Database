@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2403.05826",
+  "doi": null,
+  "title": "Cached Model-as-a-Resource: Provisioning Large Language Model Agents for Edge Intelligence in Space-air-ground Integrated Networks",
+  "year": 2026,
+  "venue": "IEEE Transactions on Networking",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "a4dea8c83b56a25c251357e3",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2403.05826v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.05826v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.05826",
+  "source_sha256": "e69d15045a8128732911763b602b57391445f7030dee28b5ff9f0f2c1ec7f671",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "key_insight": "Joint model caching and inference framework for edge intelligence",
+    "methodology": "Joint model caching and inference framework for edge intelligence"
+  }
+}

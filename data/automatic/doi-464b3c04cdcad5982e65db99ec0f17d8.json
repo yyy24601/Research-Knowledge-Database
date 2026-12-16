@@ -1,0 +1,29 @@
+{
+  "arxiv_id": null,
+  "doi": "10.67443/pt-2026-01020004",
+  "title": "AI trends in plant health recognition: From handcrafted features to multimodal, explainable, and predictive systems",
+  "year": 2026,
+  "venue": "Phytoresearch and Technology",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "a95c8b97c241046d6b38ae8a",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://doi.org/10.67443/pt-2026-01020004",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.67443/pt-2026-01020004",
+  "source_provider": "crossref",
+  "source_identifier": "10.67443/pt-2026-01020004",
+  "source_sha256": "7f5bb06265aa9a339dbe5d0a99f3835a7cc86c7fe64d412c532bf80ef844b824",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A mini-review of the transition from rule-based image processing to data-driven, multimodal, and increasingly predictive systems."
+  }
+}

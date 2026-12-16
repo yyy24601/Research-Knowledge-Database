@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2603.28386",
+  "doi": null,
+  "title": "COvolve: Adversarial Co-Evolution of Large-Language-Model-Generated Policies and Environments via Two-Player Zero-Sum Game",
+  "year": 2026,
+  "venue": "Proceedings of the Genetic and Evolutionary Computation Conference",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "a9aa55c821177e42b4cd720a",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2603.28386v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.28386v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.28386",
+  "source_sha256": "4ec097a1ecd899a35ae6158901c0a7ba05260cab3d0cd0de7a97ece241f07074",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "COvolve is a co-evolutionary framework that leverages large language models to generate both environments and agent policies."
+  }
+}

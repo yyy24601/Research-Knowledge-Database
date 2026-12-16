@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2611.29905",
+  "doi": null,
+  "title": "Bridging the Gap between Continual Learning and Test-Time Adaptation with Domain Preview",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "a98eeecf5e1dedc41b6c2c65",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2611.29905v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.29905v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.29905",
+  "source_sha256": "7bf5104b26353b5992fe4a8d8697e15eee342b840f05a37c2d71ab08739f9358",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose continual learning with domain preview (CL-P) where both train and test data suffer from distribution shift.",
+    "research_question": "We propose continual learning with domain preview (CL-P)",
+    "motivation": "to improve on CL and TTA methods"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2611.02214",
+  "doi": null,
+  "title": "Clock Offsets and Ranges from Optical Pseudoranges",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "a5da9df11e46b58545e401b0",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2611.02214v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.02214v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.02214",
+  "source_sha256": "f5669a2187342fad7120551d74aed441276ca77344cf038e6e23b9051e703c51",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "The Kepler Navigation System.",
+    "research_problem": "estimating ranges and clock offsets",
+    "research_question": "The Joint Problem of estimating Ranges and Clock Offsets",
+    "key_insight": "The Kepler Navigation System",
+    "contributions": "The joint problem of estimating ranges and clock offsets"
+  }
+}

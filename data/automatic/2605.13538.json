@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2605.13538",
+  "doi": null,
+  "title": "Locale-Conditioned Few-Shot Prompting Mitigates Demonstration Regurgitation in On-Device PII Substitution with Small Language Models",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "expert-routing",
+    "few-shot-learning"
+  ],
+  "paper_id": "a849e2d32322b3f799be3130",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2605.13538v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.13538v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.13538",
+  "source_sha256": "4c887790dfee7519a79b2697d9f14bed36cbb53410f016bb65feb958694748c9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A pipeline that substitutes PII with consistent, type-preserving fake values",
+    "key_insight": "A pipeline that substitutes PII with consistent, type-preserving fake values",
+    "contributions": "A pipeline that substitutes PII with consistent, type-preserving fake values",
+    "key_findings": "A pipeline that substitutes PII with consistent, type-preserving fake values"
+  }
+}

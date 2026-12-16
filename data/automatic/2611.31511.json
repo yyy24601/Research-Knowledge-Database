@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2611.31511",
+  "doi": null,
+  "title": "Near-Zero Forgetting Is Not Enough: Out-of-Distribution Robustness in Continual Learning of Pretrained VLAs",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "a9976b594a4dae046220c556",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2611.31511v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.31511v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.31511",
+  "source_sha256": "21a603ef9bcb7308575c2563b5e2be5547f202d8fdc93587d8b14af18332035f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Robustness to domain shift of learned tasks",
+    "research_question": "Robustness to domain shift of learned tasks",
+    "motivation": "Robustness to domain shift of learned tasks",
+    "novelty": "Robustness to domain shift of learned tasks",
+    "conclusion": "Robustness to domain shift of learned tasks",
+    "research_gap": "Robustness to domain shift of learned tasks",
+    "key_insight": "Robustness to domain shift of learned tasks",
+    "contributions": "Robustness to domain shift of learned tasks",
+    "methodology": "Robustness to domain shift of learned tasks",
+    "key_findings": "Robustness to domain shift of learned tasks"
+  }
+}

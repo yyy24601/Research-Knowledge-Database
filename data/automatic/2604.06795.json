@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2604.06795",
+  "doi": null,
+  "title": "FedDAP: Domain-Aware Prototype Learning for Federated Learning under Domain Shift",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "federated-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "abe231241ccfefbfefa571b2",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2604.06795v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.06795v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.06795",
+  "source_sha256": "a213edec7a67bd6068f2a80a9dd7aaaa1f7425a63ad2e4ca64e10e2e07ef4162",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Domain-specific global prototypes",
+    "research_question": "Domain-specific global prototypes",
+    "motivation": "to address domain shift challenges",
+    "novelty": "The proposed framework addresses the domain shift challenges",
+    "key_insight": "Federated Domain-Aware Prototypes",
+    "contributions": "Federated Domain-Aware Prototypes",
+    "methodology": "Federated Domain-Aware Prototypes"
+  }
+}

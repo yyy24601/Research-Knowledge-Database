@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2603.08347",
+  "doi": null,
+  "title": "Local-Global Prompt Learning via Sparse Optimal Transport",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "distribution-alignment",
+    "few-shot-learning"
+  ],
+  "paper_id": "a8e362eba32643cc48482518",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2603.08347v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.08347v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.08347",
+  "source_sha256": "bb803770637bd486cf6626441be868c0f2827dba3cdc3d634476e1a423358f71",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "SOT-GLP learns shared global prompts and class-specific local prompts while preserving global alignment.",
+    "conclusion": "SOT-GLP preserves the native geometry of the CLIP manifold"
+  }
+}

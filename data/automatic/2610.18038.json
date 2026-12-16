@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2610.18038",
+  "doi": null,
+  "title": "Data-Free Continual Learning for World Action Model with Rectified Generative Replay",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "a537bd123d3cc0d257ee8367",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2610.18038v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.18038v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.18038",
+  "source_sha256": "26ed20faa11562e96c2a563375d242bc374c055b477aeefd32b5ddfebf773f14",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Regenerating raw rollouts of previously learned tasks mitigates forgetting by rehearsing data of previous tasks.",
+    "research_problem": "Regenerating its own past",
+    "research_question": "Does a WAM achieve data-free continual learning by regenerating its own past?",
+    "motivation": "to achieve data-free continual learning by regenerating its own past",
+    "novelty": "Regenerating raw rollouts of previously learned tasks reduces forgetting by over 90% relative to sequential fine-tuning",
+    "conclusion": "Regenerating raw rollouts of previously learned tasks mitigates forgetting",
+    "key_insight": "Regenerating its own past",
+    "contributions": "Regenerating its own past",
+    "key_findings": "Regenerating raw rollouts of previously learned tasks mitigates forgetting"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2603.29211",
+  "doi": null,
+  "title": "Xuanwu: Evolving General Multimodal Models into an Industrial-Grade Foundation for Content Ecosystems",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "a94a27224853251e2ebf39a5",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2603.29211v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.29211v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.29211",
+  "source_sha256": "6dd4ec680303095af7be940bf213824bc8ae8d1f6252212f95a44444bb36510a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "Xuanwu VL-2B achieves a practical balance between business specialization and the retention of general capabilities",
+    "conclusion": "Xuanwu VL-2B achieves a practical balance between business alignment, visual perception, general capability retention, and deployment cost",
+    "contributions": "Xuanwu VL-2B achieves a practical balance between business alignment, visual perception, general capability retention, and deployment cost"
+  }
+}

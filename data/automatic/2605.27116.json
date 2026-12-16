@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2605.27116",
+  "doi": null,
+  "title": "COVD: Continual Open-Vocabulary Object Detection with Novel Concept Injection",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "a859236f0e5b564e827a29a8",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2605.27116v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.27116v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.27116",
+  "source_sha256": "d4211cfc9d9aa72ac2c94ae37502054d0f07c1d355f6a79931bfae5521a3e8fc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Continual object detection with Novel Concept Injection",
+    "motivation": "to improve object detection",
+    "conclusion": "NoIn-Det is an efficient continual injection framework without additional parameters."
+  }
+}

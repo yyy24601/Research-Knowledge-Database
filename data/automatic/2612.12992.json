@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2612.12992",
+  "doi": null,
+  "title": "FacetMoE: Rethinking MoE Training for Fine-Grained Experts",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "expert-routing",
+    "modular"
+  ],
+  "paper_id": "aba5b97258adff3e0efd3077",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2612.12992v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.12992v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.12992",
+  "source_sha256": "d0021a605b3108da08210818ce29b368627532f36913e416f2585b2638b11602",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "FacetMoE is a training system designed for fine-grained Mixture-of-Experts architectures.",
+    "research_question": "We present FacetMoE, a training system designed for fine-grained Mixture-of-Experts (MoE) architectures.",
+    "motivation": "to improve model quality",
+    "novelty": "FacetMoE achieves up to $2.50times$ speedup over the fastest evaluated baseline while maintaining comparable numerical accuracy",
+    "conclusion": "FacetMoE achieves up to $2.50times$ speedup over the fastest evaluated baseline while maintaining comparable numerical accuracy",
+    "key_findings": "FacetMoE achieves up to $2.50times$ speedup over the fastest evaluated baseline while maintaining comparable numerical accuracy"
+  }
+}

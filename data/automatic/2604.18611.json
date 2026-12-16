@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2604.18611",
+  "doi": null,
+  "title": "Neuromorphic Continual Learning for Sequential Deployment of Nuclear Plant Monitoring Systems",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "a8074a39a71a628ed488584a",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2604.18611v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.18611v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.18611",
+  "source_sha256": "ceb2f0fcc9c4663c74d71b946be876fbd28b4f9794cac30358d4b33eff4cf40f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a spiking neural network-based anomaly detection system with continual learning for nuclear ICS.",
+    "research_problem": "Anomaly detection in nuclear industrial control systems",
+    "research_question": "Anomaly detection in nuclear industrial control systems",
+    "motivation": "Anomaly detection in nuclear industrial control systems",
+    "novelty": "92.7% input sparsity",
+    "research_gap": "Anomaly detection in nuclear industrial control systems",
+    "contributions": "Anomaly detection in nuclear industrial control systems",
+    "methodology": "spiking neural network (SNN)-based anomaly detection system with continual learning"
+  }
+}

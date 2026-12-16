@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2605.30148",
+  "doi": null,
+  "title": "Overcoming Forgetting in LLM Fine-Tuning with Evolution Strategies",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "a991d03dbdb9d57b8274945b",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2605.30148v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.30148v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.30148",
+  "source_sha256": "7b26fd32e023cf8a77fabb90ca5a672ce95dcb02b674a9b00e9ed040a4fb0fbe",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel parameter-space regularization technique for large language model fine-tuning.",
+    "research_problem": "prior-task forgetting under Evolution Strategies",
+    "research_question": "Prior task forgetting under Evolution Strategies",
+    "motivation": "to improve the performance of large language model training",
+    "novelty": "Prior-task forgetting under Evolution Strategies is largely avoidable",
+    "conclusion": "Prior-task forgetting under Evolution Strategies is largely avoidable",
+    "contributions": "Evolution Strategies is a promising approach for continual learning in LLMs",
+    "key_findings": "Prior-task forgetting under Evolution Strategies is largely avoidable"
+  }
+}

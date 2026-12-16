@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2611.15465",
+  "doi": null,
+  "title": "On-Edge Acoustic Continual Anomaly Detection: A Cross-Platform Comparative Study",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "aa7dbafbc673c7c81b912b1c",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2611.15465v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.15465v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.15465",
+  "source_sha256": "235c402372e842eb2d0b389ab2b05f15a0a8e8ea5c6a49b04f3a09a02113ae83",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Comparison of on-edge continual AAD across two embedded platforms",
+    "conclusion": "Comparison of on-edge continual AAD across two embedded platforms",
+    "contributions": "Comparison of on-edge continual AAD across two embedded platforms",
+    "methodology": "A shared detection model",
+    "key_findings": "Comparison of on-edge continual AAD across two embedded platforms"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2608.21427",
+  "doi": null,
+  "title": "Few-Shot Cross-Dataset Adaptation for Tuberculosis Detection Using DenseNet",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "domain-adaptation",
+    "few-shot-learning"
+  ],
+  "paper_id": "ab0363c013fc17592d25d280",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2608.21427v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.21427v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.21427",
+  "source_sha256": "4f9447e2ee825baaf4863532f56c3ca5fba0797dcd0ee0a3a8692d477a0424e6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a few-shot scaling study to evaluate the performance of deep learning models in a few-shot training regime.",
+    "research_problem": "Full fine-tuning of pretrained models",
+    "motivation": "to improve model performance",
+    "novelty": "Full fine-tuning of a source-pretrained DenseNet121 model",
+    "research_gap": "Full fine-tuning of a source-pretrained DenseNet121 model",
+    "key_insight": "Full fine-tuning of pretrained models",
+    "contributions": "Full fine-tuning of pretrained models",
+    "methodology": "Full fine-tuning of a source-pretrained DenseNet121 model",
+    "key_findings": "Full fine-tuning of pretrained models"
+  }
+}

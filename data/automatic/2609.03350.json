@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2609.03350",
+  "doi": null,
+  "title": "From Zero to Hero: An Open LLM Ecosystem for Armenian",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "a549ef63fe379adddb0a8ac1",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2609.03350v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.03350v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.03350",
+  "source_sha256": "0c5ee745e2f7d3a3c6999ddcf4d6bb3cb229d5abbcf10dd668cf316f3786d5f6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We curate and release two datasets for Armenian news documents and arm-gemma-e4b.",
+    "research_problem": "ArmWeb and ArmSTEM datasets",
+    "motivation": "to improve fluency while eroding knowledge",
+    "conclusion": "We curate and release two datasets",
+    "research_gap": "A dataset with full training data and recipe"
+  }
+}

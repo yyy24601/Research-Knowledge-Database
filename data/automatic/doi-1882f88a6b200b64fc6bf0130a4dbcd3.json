@@ -1,0 +1,29 @@
+{
+  "arxiv_id": null,
+  "doi": "10.21203/rs.3.rs-11795552/v1",
+  "title": "Fusion of a Pre-trained Domain-Shift Branch and a Linear Probe for Cross-Domain Few-Shot Classification with Frozen Foundation Models under Unknown Target Domains",
+  "year": 2026,
+  "venue": "Research Square",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "a56ca466f2299b96b57bc1e5",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://doi.org/10.21203/rs.3.rs-11795552/v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.21203/rs.3.rs-11795552/v1",
+  "source_provider": "crossref",
+  "source_identifier": "10.21203/rs.3.rs-11795552/v1",
+  "source_sha256": "89821d98c1bdeb4b178fe8bee2ee291ffa149bf1d2b45102d34f2109f0abc6f6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "contributions": "ADF provides a safe, robust, and interpretable fusion solution for cross-domain few-shot classification"
+  }
+}

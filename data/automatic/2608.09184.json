@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2608.09184",
+  "doi": null,
+  "title": "Agentic Router: An Execution-Grounded Continual Learning Approach With Memory",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "a71679434d652991f128686f",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2608.09184v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.09184v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.09184",
+  "source_sha256": "244dd01041aad78bf50003e2b673fc9ed0b6a11c80d9ab1bff29172186a5520d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A dual-path consequence-aware agent for CLI-based SONiC operations.",
+    "research_problem": "A dual-path consequence-aware agent for CLI-based SONiC operations",
+    "research_question": "A dual-path consequence-aware agent for CLI-based SONiC operations",
+    "motivation": "A dual-path consequence-aware agent for CLI-based SONiC operations",
+    "novelty": "A dual-path consequence-aware agent for CLI-based SONiC operations",
+    "research_gap": "A dual-path consequence-aware agent for CLI-based SONiC operations",
+    "key_insight": "A dual-path consequence-aware agent for CLI-based SONiC operations",
+    "contributions": "A dual-path consequence-aware agent for CLI-based SONiC operations",
+    "methodology": "A dual-path consequence-aware agent for CLI-based SONiC operations"
+  }
+}

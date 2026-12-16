@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2605.01810",
+  "doi": null,
+  "title": "Federated Semi-Supervised Graph Neural Networks with Prototype-Guided Pseudo-Labeling for Privacy-Preserving Gestational Diabetes Mellitus Prediction",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "graph-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "a78814dbe99b2fde78311cf3",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2605.01810v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.01810v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.01810",
+  "source_sha256": "e3de1d545d66de73c96bd1278ba9bbf8ea73f74a860f6ac08e48293fc2c22363",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A privacy-preserving federated semi-supervised framework for clinical tabular EHR.",
+    "research_question": "A privacy-preserving federated semi-supervised framework for clinical tabular EHR",
+    "motivation": "A privacy-preserving federated semi-supervised framework for clinical tabular EHR",
+    "novelty": "A privacy-preserving federated semi-supervised framework for clinical tabular EHR",
+    "conclusion": "A privacy-preserving federated semi-supervised framework for clinical tabular EHR",
+    "key_findings": "A privacy-preserving federated semi-supervised framework for clinical tabular EHR"
+  }
+}

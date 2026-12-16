@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2605.12741",
+  "doi": null,
+  "title": "Learning with Rare Success but Rich Feedback via Reflection-Enhanced Self-Distillation",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "regularization"
+  ],
+  "paper_id": "aa6afd3d78301b87f2a3d8d1",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2605.12741v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.12741v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.12741",
+  "source_sha256": "e4db74554608f364ae04fc288926d0d3fe0a6055f78c464f40c217d3d8dcff43",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Reflection-Enhanced Self-Distillation",
+    "research_question": "Reflection-Enhanced Self-Distillation",
+    "motivation": "To bridge the gap between passive and active reinforcement learning",
+    "novelty": "Reflection-Enhanced Self-Distillation",
+    "conclusion": "Reflection-Enhanced Self-Distillation (RESD) significantly outperforms standard self-distillation baselines",
+    "research_gap": "Reflection-Enhanced Self-Distillation",
+    "key_insight": "Reflection-Enhanced Self-Distillation",
+    "contributions": "Reflection-Enhanced Self-Distillation",
+    "methodology": "Reflection-Enhanced Self-Distillation",
+    "key_findings": "Reflection-Enhanced Self-Distillation"
+  }
+}

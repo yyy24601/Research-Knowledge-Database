@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2609.02860",
+  "doi": null,
+  "title": "PlantC2USeg: Cross-Scale Consistent Pre-Training for Few-Shot Unified Plant Point Cloud Segmentation",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "transfer-learning"
+  ],
+  "paper_id": "a4401cbf9b6d33ac32a90141",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2609.02860v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.02860v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.02860",
+  "source_sha256": "772c5d0dd8e565c0535f73e90ef9ac458f80a86b2558c5bda3b74b4fedb7245f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "PlantC2USeg is a deep transfer learning framework that enables scalable plant phenotyping and transferable 3D representation learning beyond agriculture.",
+    "novelty": "PlantC2USeg achieves the highest semantic IoU and mWCov among compared methods, at 91.91% and 94.62%.",
+    "key_findings": "PlantC2USeg reduces overall adaptation effort under distribution shifts"
+  }
+}

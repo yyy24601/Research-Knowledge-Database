@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2605.28640",
+  "doi": null,
+  "title": "Augmenting Attention with Exponentially Decaying Memory Improves Query-Aware KV Sparsity",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "compression"
+  ],
+  "paper_id": "a5bea8752a776f9505ae8c7a",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2605.28640v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.28640v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.28640",
+  "source_sha256": "05a25d69019855a5595478f02dce8bc77a09af2abb23f5282dbf3ad3df903abd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a memory module that improves query-aware sparse inference on eight needle-in-a-haystack tasks.",
+    "motivation": "RAT+ improves query-aware sparse inference",
+    "contributions": "RAT+ improves query-aware sparse inference"
+  }
+}

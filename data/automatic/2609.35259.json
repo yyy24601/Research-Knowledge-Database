@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2609.35259",
+  "doi": null,
+  "title": "On-Policy or Off-Policy Learning? A Systematic Study of Distillation Dynamics",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "regularization"
+  ],
+  "paper_id": "a4cb6f3752c7179f4197cb75",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2609.35259v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.35259v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.35259",
+  "source_sha256": "d16470bf5bb5ab0509002a7cbb769aa29159c638be7605973de493866401f09d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We study the effect of rollout policy on the performance of on-policy learning in a strong-to-weak distillation setting.",
+    "research_problem": "Rollout policy in a controlled strong-to-weak distillation setting",
+    "key_insight": "Rollout policy does not necessarily play a central role",
+    "contributions": "Rollout policy does not necessarily play a central role",
+    "methodology": "Rollout policy in a controlled strong-to-weak distillation setting"
+  }
+}

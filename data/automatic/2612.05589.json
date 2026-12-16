@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2612.05589",
+  "doi": null,
+  "title": "CaliPath: Causally Calibrated Shared and Routed Pathways for Continual Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "uncertainty"
+  ],
+  "paper_id": "aa46a3621bdd9bda8fd2b9a1",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2612.05589v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.05589v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.05589",
+  "source_sha256": "50cf377b0054bce1c476a18c9917d6db7af884deb28c2e3cc4a2f19082993c6e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "CaliPath achieves global normalized predictions for individual images without replaying images in training",
+    "contributions": "CaliPath achieves global normalized predictions for individual images without replaying images"
+  }
+}

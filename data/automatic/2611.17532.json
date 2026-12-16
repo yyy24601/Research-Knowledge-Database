@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2611.17532",
+  "doi": null,
+  "title": "Astrocyte Biocomputing: Astrocytic Contributions to Neural Network Computation",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "a47ffaa96afc9f095584187a",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2611.17532v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.17532v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.17532",
+  "source_sha256": "c2a70015e31af845d7b0afae84d2f8432a8e2a6356f63aa7c0035cfdaa878fd5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a neural network architecture based on astrocytes and a rhythmic sharing algorithm.",
+    "motivation": "to improve the performance of an orchestra",
+    "novelty": "astrocyte-derived algorithms outperform neurocentric algorithms significantly",
+    "conclusion": "astrocyte-derived algorithms outperform neurocentric algorithms significantly"
+  }
+}

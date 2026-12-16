@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2612.19012",
+  "doi": null,
+  "title": "FaceDiP: Identity-Level Differential Privacy for Massive Scale Open-Set Face Recognition",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "a56e3b188391f06370cf8c0c",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2612.19012v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.19012v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.19012",
+  "source_sha256": "9d9c1a1f39d2e8d557c26c7de2b826c3cfe97c548010a98041683385801af775",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "FaceDiP is a pre-training method for face recognition that pretrains a backbone on synthetic identities and then fine-tunes it under DP on real identities.",
+    "motivation": "to improve face recognition"
+  }
+}

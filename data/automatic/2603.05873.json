@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2603.05873",
+  "doi": null,
+  "title": "Shifting Adaptation from Weight Space to Memory Space: A Memory-Augmented Agent for Medical Image Segmentation",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "federated-learning",
+    "few-shot-learning"
+  ],
+  "paper_id": "a572c6918322f5b55782b9a0",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2603.05873v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.05873v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.05873",
+  "source_sha256": "a565154eb0b0ee446ef6e70417dc9bacafec7586a2146137a6d801388e4a5134",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A memory-augmented segmentation agent",
+    "motivation": "A memory-augmented segmentation agent",
+    "key_insight": "Memory-augmented segmentation agent",
+    "contributions": "Memory-augmented segmentation agent"
+  }
+}

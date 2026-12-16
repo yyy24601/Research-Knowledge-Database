@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2604.16422",
+  "doi": null,
+  "title": "Injecting Structured Biomedical Knowledge into Language Models: Continual Pretraining vs. GraphRAG",
+  "year": 2026,
+  "venue": "Proceedings of the Language Resources and Evaluation Conference",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "a42994cea52b60b9a0a2d9d1",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2604.16422v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.16422v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.16422",
+  "source_sha256": "f129089aa4e849583149371e1929bd6a44ddc10720c654f7a7043bc29a4527f0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel Graph Retrieval-Augmented Generation pipeline for leveraging structured knowledge from the UMLS Metathesaurus.",
+    "research_problem": "A novel way to leverage structured knowledge from the UMLS Metathesaurus",
+    "motivation": "To improve knowledge access in biomedicine",
+    "novelty": "We construct a large-scale biomedical knowledge graph from UMLS and derive a 100-million-token textual corpus from this graph to continuously pretrain two models: BERTUMLS and Bio",
+    "conclusion": "We propose a Graph Retrieval-Augmented Generation pipeline that can be used to improve knowledge access and improve QA.",
+    "key_insight": "Graph Retrieval-Augmented Generation",
+    "methodology": "Continual pretraining that embeds knowledge into model parameters",
+    "key_findings": "We propose a Graph Retrieval-Augmented Generation pipeline that can be used to improve knowledge access in biomedical language models."
+  }
+}

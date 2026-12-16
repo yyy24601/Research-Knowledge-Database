@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2605.19750",
+  "doi": null,
+  "title": "C2P-VAR: Continual and Compositional Personalization in Visual Autoregressive Models",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "a4e391c26cd0ac10d5e1a638",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2605.19750v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.19750v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.19750",
+  "source_sha256": "545d83e11220a0f734072c6210d3b7c2d62960ac84c1c281fa6d2abc58564232",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a unified framework for continuous and compositional personalization of visual autoregressive models.",
+    "research_question": "A unified framework for continual and compositional personalization in visual autoregressive models",
+    "motivation": "A unified framework for continuous and compositional personalization of visual autoregressive models"
+  }
+}

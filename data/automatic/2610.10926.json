@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2610.10926",
+  "doi": null,
+  "title": "Adaptive Multi-Discriminator WGAN Framework for Resource-Constrained Internet of Vehicles Using Reinforcement Learning and Game Theory",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "a86c0d29741f64ae37a2ae49",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2610.10926v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.10926v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.10926",
+  "source_sha256": "f618ec1357bdbbde9963ab76557d60a23b85fddb34a3cbabe6cb8a628177f663",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A framework for adaptive multi-discriminator Wasserstein GANs that integrates reinforcement learning with game-theoretic coordination to address resource-orchestration and resource-efficient training in the Internet of Vehicles.",
+    "research_problem": "A framework for adaptive multi-discriminator Wasserstein GAN",
+    "research_question": "A framework for adaptive multi-discriminator Wasserstein GAN",
+    "motivation": "A framework for adaptive multi-discriminator Wasserstein GAN",
+    "novelty": "A framework that integrates reinforcement learning with game-theoretic coordination",
+    "conclusion": "A framework for adaptive multi-discriminator Wasserstein GAN",
+    "research_gap": "A framework for adaptive multi-discriminator Wasserstein GAN",
+    "key_insight": "A adaptive multi-discriminator Wasserstein GAN framework",
+    "contributions": "A framework for adaptive multi-discriminator Wasserstein GAN",
+    "key_findings": "A framework for adaptive multi-discriminator Wasserstein GAN"
+  }
+}

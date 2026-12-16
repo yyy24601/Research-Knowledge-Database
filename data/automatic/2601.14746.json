@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2601.14746",
+  "doi": null,
+  "title": "RefProtoFL: Communication-Efficient Federated Learning via External-Referenced Prototype Alignment",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "federated-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "a6d068aaea09b3de1696939f",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2601.14746v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.14746v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.14746",
+  "source_sha256": "9c63396df420a1c71c1f84f7ea153dd12ed4b104688cc20b020ba6ba41a9474b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To improve the performance of federated learning",
+    "novelty": "RefProtoFL achieves higher classification accuracy than state-of-the-art prototype-based FL"
+  }
+}

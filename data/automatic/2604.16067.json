@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2604.16067",
+  "doi": null,
+  "title": "AEGIS: Anchor-Enforced Gradient Isolation for Knowledge-Preserving Vision-Language-Action Fine-Tuning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "a6ed97a2bd400ab723bb6331",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2604.16067v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.16067v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.16067",
+  "source_sha256": "6d56863c6fdbbbb069d6a83adc4a2d3594b288dab8861101232bd68d42c7cb4a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "AEGIS is a layer-wise orthogonal gradient projection framework that preserves pre-trained visual reasoning performance and baseline holdout loss while matching continuous action convergence.",
+    "research_problem": "AEGIS (Anchor-Enforced Gradient Isolation System)",
+    "motivation": "AEGIS preserves pre-trained visual reasoning performance and baseline holdout loss while matching continuous action convergence",
+    "novelty": "AEGIS preserves pre-trained visual reasoning performance and baseline holdout loss while matching continuous action convergence",
+    "conclusion": "AEGIS preserves pre-trained visual reasoning performance and baseline holdout loss while matching continuous action convergence",
+    "research_gap": "AEGIS preserves pre-trained visual reasoning performance and baseline holdout loss while matching continuous action convergence",
+    "contributions": "AEGIS preserves pre-trained visual reasoning performance and baseline holdout loss while matching continuous action convergence"
+  }
+}
