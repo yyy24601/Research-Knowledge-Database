@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "1707.03502",
+  "doi": "10.1016/j.patrec.2018.02.010",
+  "title": "Deep Learning for Sensor-based Activity Recognition: A Survey",
+  "year": 2019,
+  "venue": "Pattern Recognition Letters",
+  "ccf": "C",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "survey"
+  ],
+  "paper_id": "152d8aa461d098b6affc8663",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/1707.03502v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1707.03502v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1707.03502",
+  "source_sha256": "a564dfa4b836d1a564135f596d8d775bf5757dc3365a33ad446d23efc022a95d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A review of the recent advances in sensor-based activity recognition.",
+    "research_problem": "A deep learning-based sensor-based activity recognition task",
+    "research_question": "A recent advance of deep learning based sensor-based activity recognition",
+    "motivation": "A review of the current literature",
+    "novelty": "A review of the current literature on deep learning based sensor-based activity recognition",
+    "conclusion": "A review of the recent advances in sensor-based activity recognition",
+    "key_insight": "Deep learning based sensor-based activity recognition",
+    "contributions": "Deep learning based sensor-based activity recognition",
+    "methodology": "Deep learning based sensor-based activity recognition",
+    "key_findings": "A recent advancement of deep learning based sensor-based activity recognition",
+    "future_work": "A review of the literature on deep learning based sensor-based activity recognition"
+  }
+}

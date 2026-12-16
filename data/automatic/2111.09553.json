@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2111.09553",
+  "doi": "10.1016/j.neunet.2022.09.003",
+  "title": "Continuous learning of spiking networks trained with local rules",
+  "year": 2022,
+  "venue": "Neural Networks",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "31301467a6d04cadd3642d5b",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2111.09553v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2111.09553v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2111.09553",
+  "source_sha256": "401bc82a4f466a3d482daf7f3bb07ec667666a0c4304166e16055ece7903d02c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We develop a biologically inspired method for preventing catastrophic forgetting in artificial neural networks.",
+    "research_problem": "Adaptation of biologically inspired methods for mitigating catastrophic forgetting",
+    "motivation": "to improve the resilience of artificial neural networks",
+    "novelty": "Adaptation of biologically inspired local training rules",
+    "key_insight": "Adaptation of biologically inspired methods for mitigating catastrophic forgetting",
+    "contributions": "We develop and test a biologically inspired method for mitigating catastrophic forgetting"
+  }
+}

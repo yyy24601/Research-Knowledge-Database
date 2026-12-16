@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "1701.03551",
+  "doi": "10.1109/tcsvt.2016.2589879",
+  "title": "Cost-Effective Active Learning for Deep Image Classification",
+  "year": 2017,
+  "venue": "IEEE Transactions on Circuits and Systems for Video Technology",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "be063a18d9448f3f8652be23",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/1701.03551v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1701.03551v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1701.03551",
+  "source_sha256": "385c83afe5f57aa6e951fd1283dbf5b87b314692088a28f44af6f070f6e459ca",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel active learning framework",
+    "research_question": "A novel active learning framework",
+    "motivation": "A novel active learning framework",
+    "novelty": "A novel active learning framework",
+    "research_gap": "A novel active learning framework",
+    "key_insight": "A novel active learning framework",
+    "contributions": "A novel active learning framework",
+    "methodology": "A novel active learning framework",
+    "key_findings": "A novel active learning framework"
+  }
+}

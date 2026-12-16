@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2312.16475",
+  "doi": "10.1109/tkde.2024.3363240",
+  "title": "Federated Continual Learning via Knowledge Fusion: A Survey",
+  "year": 2024,
+  "venue": "IEEE Transactions on Knowledge and Data Engineering",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "survey"
+  ],
+  "paper_id": "d273b3486789f54dc3c3212a",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2312.16475v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2312.16475v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2312.16475",
+  "source_sha256": "ff70a80e980d8e4f0860405fb5b4c89eaa78885c464e8b22cffe0af69c6e94f3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new paradigm for federated continuous learning",
+    "research_question": "federated learning and continual learning",
+    "novelty": "federated learning and continual learning",
+    "conclusion": "federated learning and continual learning",
+    "research_gap": "federated learning and continual learning",
+    "contributions": "federated learning and continual learning",
+    "key_findings": "federated learning and continual learning"
+  }
+}

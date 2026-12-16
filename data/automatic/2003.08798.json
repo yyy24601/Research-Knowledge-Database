@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2003.08798",
+  "doi": "10.1109/tpami.2021.3124133",
+  "title": "Incremental Object Detection via Meta-Learning",
+  "year": 2022,
+  "venue": "TPAMI",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "14a64865ed8f8a7f88f0bfc6",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2003.08798v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2003.08798v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2003.08798",
+  "source_sha256": "26e95af3b7eed1193ae707d0b218de9bba6e4ef0c89c36c3ea13ad12f34a973f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve object detection performance"
+  }
+}

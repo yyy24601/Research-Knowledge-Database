@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2506.21312",
+  "doi": "10.1109/lgrs.2025.3579585",
+  "title": "Continual Self-Supervised Learning with Masked Autoencoders in Remote Sensing",
+  "year": 2025,
+  "venue": "IEEE Geoscience and Remote Sensing Letters",
+  "ccf": "C",
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "c52d5d2e143746dd6ced6bfd",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2506.21312v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.21312v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.21312",
+  "source_sha256": "aa1a17a450362a9895121cb5e1578b8d95af4247ba5732e21f3ebdb5bdb8de19",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve robustness towards catastrophic forgetting"
+  }
+}

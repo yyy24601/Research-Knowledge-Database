@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2501.09052",
+  "doi": "10.1007/s11263-025-02363-0",
+  "title": "Continual Test-Time Adaptation for Single Image Defocus Deblurring via Causal Siamese Networks",
+  "year": 2025,
+  "venue": "International Journal of Computer Vision",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "77cb86bcd0d37aaea979b1d2",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2501.09052v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.09052v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.09052",
+  "source_sha256": "540f7d08d8b4f094723540bee84d5a53412d9a91e000f7077214682e6b2ba1ce",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel Siamese networks-based continual test-time adaptation framework for single image defocus deblurring",
+    "motivation": "to address the intrinsic reason behind the performance degradation",
+    "research_gap": "A novel Siamese networks-based continual test-time adaptation framework",
+    "contributions": "A novel Siamese networks-based continual test-time adaptation framework"
+  }
+}
