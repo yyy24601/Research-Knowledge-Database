@@ -18,8 +18,6 @@
   },
   "source_revision": "921c86160838a1894f51953749138e92599a57c7",
   "counts": {
-    "crossref_requests": 2,
-    "crossref_http_404": 1,
     "returned": 0
   },
   "provider_state": {
@@ -44,5 +42,5 @@
       "last_result": "ok"
     }
   },
-  "elapsed_seconds": 2.1
+  "elapsed_seconds": 0.0
 }
