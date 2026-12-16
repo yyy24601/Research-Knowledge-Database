@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2605.01061",
+  "doi": null,
+  "title": "PRISM: Exposing and Resolving Spurious Isolation in Federated Multimodal Continual Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "continual-learning",
+    "expert-routing",
+    "gradient-conflict",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "4c7a6793c5051a172dd2d02d",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2605.01061v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.01061v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.01061",
+  "source_sha256": "480f6a8358d7fe78d5859e3ecd1310a96f57c392eda88c43b1bf188968e18bf1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "PRISM outperforms sixteen state of the art baselines in average accuracy",
+    "novelty": "PRISM outperforms sixteen state of the art baselines in average accuracy",
+    "conclusion": "PRISM outperforms sixteen state of the art baselines in average accuracy",
+    "research_gap": "PRISM outperforms sixteen state of the art baselines in average accuracy",
+    "contributions": "PRISM outperforms sixteen state of the art baselines in average accuracy",
+    "key_findings": "PRISM outperforms sixteen state of the art baselines in average accuracy"
+  }
+}

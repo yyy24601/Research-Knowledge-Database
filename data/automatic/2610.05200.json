@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2610.05200",
+  "doi": null,
+  "title": "Learning without Overwriting: A Theory of Self-Distillation and Supervised Fine-Tuning in Continual Reasoning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "regularization"
+  ],
+  "paper_id": "5e93e2fb2eee0702dcfda758",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2610.05200v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.05200v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.05200",
+  "source_sha256": "e3cff5da974e5e63c5c1ae7d3379d6b180077d95edfc0dce6b93941a1408d4cc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a theoretical analysis of the dynamics of on-policy self-distillation and supervised fine-tuning in continual reasoning.",
+    "research_problem": "The dynamics of On-policy self-distillation in continual reasoning",
+    "research_question": "The dynamics of on-policy self-distillation and supervised fine-tuning in continual reasoning",
+    "motivation": "To improve reasoning capabilities while preserving previously acquired knowledge.",
+    "research_gap": "A theoretical analysis of the dynamics of on-policy self-distillation and supervised fine-tuning in continual reasoning.",
+    "key_insight": "The dynamics of on-policy self-distillation and supervised fine-tuning in continual reasoning",
+    "contributions": "The dynamics of on-policy self-distillation and supervised fine-tuning in continual reasoning",
+    "methodology": "On-policy self-distillation",
+    "key_findings": "The dynamics of On-policy self-distillation in continual reasoning"
+  }
+}

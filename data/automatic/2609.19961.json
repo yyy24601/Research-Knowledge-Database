@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2609.19961",
+  "doi": null,
+  "title": "Neuro-Symbolic Agentic AI for Networked Low-Altitude UAVs",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "4d5ffaa0e7f2e7010b265661",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2609.19961v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.19961v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.19961",
+  "source_sha256": "796e876b410cfb220ad1b870b31f07a1e132cd029eb3b00791c0ed7e08f63420",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to support more reliable and adaptive UAV autonomy",
+    "contributions": "A Framework for Neuro-Symbolic Agentic AI"
+  }
+}

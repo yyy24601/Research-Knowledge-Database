@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2611.29278",
+  "doi": null,
+  "title": "One-shot is Enough: Boosting SAM for Medical Image Segmentation through Structured Information Modeling",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "5d751b774d22d695652afab2",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2611.29278v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.29278v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.29278",
+  "source_sha256": "e598c0b34957bb21db76ba1399135f7f9b33528bd05f39e80680613097827334",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "OB-SAM is a one-shot enhancement framework for medical image segmentation.",
+    "conclusion": "OB-SAM achieves state-of-the-art performance",
+    "key_findings": "OB-SAM achieves state-of-the-art performance"
+  }
+}

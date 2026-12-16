@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2603.19145",
+  "doi": null,
+  "title": "Enhancing Pretrained Model-based Continual Representation Learning via Guided Random Projection",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "representation",
+    "representation-learning"
+  ],
+  "paper_id": "5d5dc3a7d75b26cac463ca18",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2603.19145v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.19145v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.19145",
+  "source_sha256": "be14ff723994f66fd4faca6a000acb64ebca7b9591654ccbbb807b870bacee88",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Stochastic Continual Learner with MemoryGuard Supervisory Mechanism",
+    "conclusion": "Stochastic Continual Learner with MemoryGuard Supervisory Mechanism",
+    "key_insight": "Stochastic Continual Learner with MemoryGuard Supervisory Mechanism",
+    "contributions": "Stochastic Continual Learner with MemoryGuard Supervisory Mechanism",
+    "methodology": "Stochastic Continual Learner with MemoryGuard Supervisory Mechanism",
+    "key_findings": "Stochastic Continual Learner with MemoryGuard Supervisory Mechanism"
+  }
+}

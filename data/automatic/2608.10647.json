@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2608.10647",
+  "doi": null,
+  "title": "ProtoGIB-Workload: Learning Workload-Specific Neural Topology Prototypes across Subjects",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "information-theory",
+    "prototype-learning"
+  ],
+  "paper_id": "4d04d1fec2f74d13b93356a4",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2608.10647v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.10647v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.10647",
+  "source_sha256": "35acc5362914d34d21e3c013b766eb87c7d6530fb9097998851ce2526d2fba0f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "ProtoGIB-Workload improves cross-subject consistent neural connectivity patterns"
+  }
+}

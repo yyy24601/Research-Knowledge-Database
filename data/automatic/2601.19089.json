@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2601.19089",
+  "doi": null,
+  "title": "EPAS: Efficient Training with Progressive Activation Sharing",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "4c69b72cba700babbafaae84",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2601.19089v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.19089v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.19089",
+  "source_sha256": "51591b151f7f9b5f525e3f175c1d0539034add51ede61f42f8e529bdf0eaf0dc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Efficient training with Progressive Activation Sharing",
+    "motivation": "A novel method for Efficient training with Progressive Activation Sharing (EPAS)",
+    "key_insight": "A novel method for Efficient training with Progressive Activation Sharing (EPAS)",
+    "contributions": "Efficient training with Progressive Activation Sharing",
+    "methodology": "A novel method for Efficient training with Progressive Activation Sharing (EPAS)"
+  }
+}

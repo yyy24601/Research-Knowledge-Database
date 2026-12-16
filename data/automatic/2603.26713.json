@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2603.26713",
+  "doi": null,
+  "title": "Boundary-aware Prototype-driven Adversarial Alignment for Cross-Corpus EEG Emotion Recognition",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning",
+    "representation-learning"
+  ],
+  "paper_id": "49af57e0f999d39928fbb957",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2603.26713v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.26713v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.26713",
+  "source_sha256": "690684091c7c05ca90dc7ad4f510d90fd3b59a90ad77033aeb24e843e7f96a9d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Prototype-driven Adversarial Alignment for Cross-Corpus EEG Emotion Recognition",
+    "research_problem": "Prototype-driven Adversarial Alignment for Cross-Corpus EEG Emotion Recognition",
+    "research_question": "Prototype-driven Adversarial Alignment framework for cross-corpus EEG emotion recognition",
+    "motivation": "to improve EEG emotion recognition performance",
+    "novelty": "Prototype-driven Adversarial Alignment framework for cross-corpus EEG emotion recognition",
+    "conclusion": "Prototype-driven Adversarial Alignment framework for cross-corpus EEG emotion recognition",
+    "research_gap": "Prototype-driven Adversarial Alignment framework for cross-corpus EEG emotion recognition",
+    "key_insight": "Prototype-driven Adversarial Alignment",
+    "contributions": "Prototype-driven Adversarial Alignment",
+    "methodology": "Prototype-driven Adversarial Alignment",
+    "key_findings": "Prototype-driven Adversarial Alignment framework for cross-corpus EEG emotion recognition"
+  }
+}

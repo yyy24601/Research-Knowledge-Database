@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2603.07784",
+  "doi": null,
+  "title": "ProgAgent:A Continual RL Agent with Progress-Aware Rewards",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "4b8d2e96513397554981c5de",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2603.07784v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.07784v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.07784",
+  "source_sha256": "6b34c09c4757028564f9bd83b49e00bd3915c80369e61288e4e51826ad8b7533",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "key_findings": "ProgAgent is a highly efficient, JAX-native reinforcement learning agent that improves learning speed and accuracy"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2612.13887",
+  "doi": null,
+  "title": "Graphs and Complex Networks in Quantum Information Theory: Realistic and Resource-Aware Quantum Information Processing",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "5e2ca2d565d5174964ef4ce0",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2612.13887v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.13887v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.13887",
+  "source_sha256": "14379f1ce0d175ed4bfc059108d2f1440442288faaafdfd7be6e359b6a3e400c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "This thesis investigates how finite and imperfect resources affect quantum information processing.",
+    "research_problem": "This thesis investigates how finite and imperfect resources affect quantum information processing, using complex networks as a unifying framework.",
+    "research_question": "Theoretical entanglement percolation in heterogeneous quantum networks",
+    "motivation": "To explore the limitations of quantum information processing",
+    "conclusion": "This thesis investigates how finite and imperfect resources affect quantum information processing, using complex networks as a unifying framework.",
+    "contributions": "Theoretical and theoretical contributions to quantum information processing"
+  }
+}

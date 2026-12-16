@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2611.27605",
+  "doi": null,
+  "title": "Adapting AI Weather Foundation Models to a Changing Climate",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "4afe9a6898938606ad2f1ecc",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2611.27605v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.27605v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.27605",
+  "source_sha256": "88e558cd2e5cded926e4fdae0e48ad73c23fd14a76806b52b6b131352eb0e72d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A framework for online adaptation of weather forecast errors",
+    "motivation": "A framework for continuous adaptation without full-model retraining",
+    "research_gap": "A robust online adaptation framework",
+    "key_insight": "A framework for online adaptation",
+    "contributions": "A robust online adaptation framework",
+    "methodology": "A online adaptation framework"
+  }
+}

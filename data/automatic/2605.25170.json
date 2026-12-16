@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2605.25170",
+  "doi": null,
+  "title": "Grow-Prune-Freeze Networks: Adaptive & Continual Learning Technique for Olfactory Navigation",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "compression",
+    "continual-learning"
+  ],
+  "paper_id": "5de232ed835d53e224ff4914",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2605.25170v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.25170v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.25170",
+  "source_sha256": "33b3c4fe83b87bec08d40fd3f10e8c0b3afe8d662c3dd2050fba0a1f548d3a58",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to encourage improvements on and more research in olfaction",
+    "key_findings": "GPFs achieve a 94% success rate on turbulent plume navigation"
+  }
+}

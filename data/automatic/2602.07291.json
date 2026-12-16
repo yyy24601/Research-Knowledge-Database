@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2602.07291",
+  "doi": null,
+  "title": "ACORN-IDS: Adaptive Continual Novelty Detection for Intrusion Detection Systems",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "4b592413cb4d686921e9c6be",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2602.07291v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.07291v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.07291",
+  "source_sha256": "21170b4cf2fb9d992997a83d799ca725cc7dab48e68f7ff49bcdbfc3ea945eb6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "ACORN-IDS provides a practical, label-efficient solution for building adaptive and robust intrusion detection systems in dynamic, real-world environments."
+  }
+}

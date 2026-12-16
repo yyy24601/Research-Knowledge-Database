@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2609.29674",
+  "doi": null,
+  "title": "The Sequential Price of Continual Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "4b93d018ba3ca9455d1f37d3",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2609.29674v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.29674v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.29674",
+  "source_sha256": "79e556487814d78fc53d48744fd378a55bbe25318f948cee8a8c3e11f5c116b2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A cost-effective linear-regression model for continuous learning",
+    "research_question": "A lasting performance cost",
+    "motivation": "A continuous learning model",
+    "novelty": "The stationary sequential price is exactly twice the joint-training optimum",
+    "key_insight": "A continuous learning model with i.i.d. task sampling",
+    "contributions": "We study the cost of sequential task updates",
+    "methodology": "A linear-regression model with i.i.d. task sampling"
+  }
+}

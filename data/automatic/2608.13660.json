@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2608.13660",
+  "doi": null,
+  "title": "What to Preserve, Where to Adapt: A Depth-Wise Analysis of Forgetting in Continual Gynecological Image Segmentation",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "5e61263b5cbb4fca58af17e5",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2608.13660v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.13660v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.13660",
+  "source_sha256": "8d5fce694407a511eecda94bc811afa3c1b7c9fcb7bfe027d28aa9494b82fee2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To explore the impact of changes in the backbone on the ability to adapt to new tasks."
+  }
+}

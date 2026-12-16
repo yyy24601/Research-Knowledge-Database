@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2609.08080",
+  "doi": null,
+  "title": "Proactive Context-Forecasted Safety Constraints for Nonstationary Reinforcement Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "5be7eb96cd45331dfe361312",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2609.08080v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.08080v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.08080",
+  "source_sha256": "5761acb1ab5e35df396d5051b21b41d433592b28e76ada39c66e1a4e9ee206a7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Proactive safety constraint generation based on context forecasting is a promising approach for safe reinforcement learning under nonstationarity.",
+    "research_problem": "Proactive safety constraint generation based on context forecasting",
+    "motivation": "To improve safety in reinforcement learning under nonstationarity",
+    "novelty": "Proactive safety constraint generation based on context forecasting",
+    "conclusion": "Proactive safety constraint generation based on context forecasting",
+    "research_gap": "A framework for proactive safety constraint generation based on context forecasting",
+    "key_insight": "A framework for proactive safety constraint generation based on context forecasting",
+    "contributions": "Proactive safety constraint generation based on context forecasting",
+    "methodology": "Proactive safety constraint generation based on context forecasting",
+    "key_findings": "Proactive constraint generation based on context forecasting"
+  }
+}

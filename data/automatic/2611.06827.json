@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2611.06827",
+  "doi": null,
+  "title": "Rules, Traces and Routing Statistics: Training and Calibration Data for Open Models on ARC-AGI-2",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "modular",
+    "uncertainty"
+  ],
+  "paper_id": "5d6f57b8220bb1b37e494bec",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2611.06827v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.06827v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.06827",
+  "source_sha256": "bf454b2d9147783eb9e7d3fe6c071cc9864d7938c62caf059bbbf5e381618341",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "ARC-AGI-2 tasks, we propose a new model for solving them.",
+    "research_problem": "enables the ARC Prize Foundation to measure the performance of three open models",
+    "research_question": "enables the ARC Prize Foundation to measure the performance of three open models",
+    "motivation": "ARC Prize Foundation score, we improve on the real-task model.",
+    "novelty": "ARC Prize Foundation score of 42.36, the score rose from 26.81 to 44.03",
+    "conclusion": "ARC-AGI-2 tasks, we improve on the real-task model.",
+    "research_gap": "No checkpoint trained with synthetic tasks",
+    "contributions": "ARC Prize Foundation score of 42.36, the score rose from 26.81 to 44.03",
+    "key_findings": "enables the ARC Prize Foundation to measure the performance of three open models"
+  }
+}

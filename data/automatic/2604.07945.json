@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2604.07945",
+  "doi": null,
+  "title": "Incremental Residual Reinforcement Learning Toward Real-World Learning for Social Navigation",
+  "year": 2026,
+  "venue": "IEEE 35th International Conference on Robot and Human Interactive Communication (RO-MAN)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "49dfd56c42c53386b82bca1b",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2604.07945v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.07945v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.07945",
+  "source_sha256": "b0268f403d8b329e768c5c25741a4a6dc916007f84d73758c66033cc6f58e88e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose incremental residual RL (IRRL) which improves learning efficiency by training agents on the residuals relative to a base policy.",
+    "research_question": "We propose incremental residual RL (IRRL)",
+    "motivation": "A novel method for deep reinforcement learning",
+    "conclusion": "We propose incremental residual RL (IRRL)",
+    "contributions": "We propose incremental residual RL",
+    "key_findings": "We propose incremental residual RL (IRRL)"
+  }
+}

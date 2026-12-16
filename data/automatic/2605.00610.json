@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2605.00610",
+  "doi": null,
+  "title": "Decouple before Integration: Test-time Synthesis of SFT and RLVR Task Vectors",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "gradient-conflict"
+  ],
+  "paper_id": "4a278be5c4250527ef1c3362",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2605.00610v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.00610v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.00610",
+  "source_sha256": "8b2378a456c970694a65d4a17d313e1a9547f1c3eb56fffc7a13ba8b4dcea8aa",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Decoupled Test-time Synthesis (DoTS) is a post-hoc framework for training SFT and RLVR checkpoints independently without updating model parameters.",
+    "research_problem": "Decoupled Test-time Synthesis",
+    "motivation": "Decoupled Test-time Synthesis",
+    "novelty": "Decoupled Test-time Synthesis",
+    "conclusion": "Decoupled Test-time Synthesis (DoTS)",
+    "research_gap": "SFT and RLVR are difficult to integrate directly",
+    "key_insight": "Decoupled Test-time Synthesis",
+    "contributions": "Decoupled Test-time Synthesis",
+    "methodology": "Decoupled Test-time Synthesis",
+    "key_findings": "Decoupled Test-time Synthesis"
+  }
+}

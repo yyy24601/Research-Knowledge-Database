@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2610.25751",
+  "doi": null,
+  "title": "NADS: Navigator-Guided Data Selection for Mitigating Catastrophic Forgetting in Fine-Tuning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "5f5eccaf05c8c82133ee76bb",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2610.25751v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.25751v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.25751",
+  "source_sha256": "457280c76b0d61b9d15cfb9a33d81e1e510c406d6a332bc73103030de7aea3af",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "NAvigator-guided Data Selection for Large Language Models",
+    "research_problem": "NAvigator-guided Data Selection",
+    "research_question": "NAvigator-guided Data Selection",
+    "motivation": "to improve the quality of training",
+    "novelty": "NAvigator-guided Data Selection",
+    "research_gap": "NAvigator-guided Data Selection",
+    "key_insight": "NAvigator-guided Data Selection",
+    "contributions": "NAvigator-guided Data Selection",
+    "methodology": "NAvigator-guided Data Selection",
+    "key_findings": "NAvigator-guided Data Selection"
+  }
+}

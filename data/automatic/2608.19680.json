@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2608.19680",
+  "doi": null,
+  "title": "Frequency-Aware Continual Learning for Smart Contract Vulnerability Detection with Large Language Models",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "continual-learning",
+    "foundation-model",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "49bae8f01483b1af95c4e75a",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2608.19680v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.19680v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.19680",
+  "source_sha256": "2a359619c715dbaeb2c176c869aabd212af704c263fca3bd67b4822008b42660",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A framework for smart contract vulnerability detection with large language models.",
+    "research_problem": "A framework for smart contract vulnerability detection with Large Language Models",
+    "research_question": "A framework for smart contract vulnerability detection with Large Language Models",
+    "motivation": "A framework for smart contract vulnerability detection with Large Language Models",
+    "novelty": "A framework for smart contract vulnerability detection with Large Language Models",
+    "research_gap": "A framework for smart contract vulnerability detection with Large Language Models",
+    "key_insight": "A framework for smart contract vulnerability detection with Large Language Models",
+    "contributions": "A framework for smart contract vulnerability detection with Large Language Models",
+    "key_findings": "A framework for smart contract vulnerability detection with Large Language Models"
+  }
+}

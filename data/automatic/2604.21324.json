@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2604.21324",
+  "doi": null,
+  "title": "Temporal Prototyping and Hierarchical Alignment for Unsupervised Video-based Visible-Infrared Person Re-Identification",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "prototype-learning",
+    "self-supervised-learning"
+  ],
+  "paper_id": "4d2e5d29437a071fc150b768",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2604.21324v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.21324v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.21324",
+  "source_sha256": "0240b697cfec8662dd5f26ce5009bfc3e9d53146bdb6706115aa5dccbb462082",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "HiTPro is a prototype-driven framework for unsupervised video-based VI-ReID.",
+    "key_findings": "HiTPro achieves state-of-the-art performance under fully unsupervised settings"
+  }
+}

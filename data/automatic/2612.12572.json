@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2612.12572",
+  "doi": null,
+  "title": "From Generalization to Adaptation: Rolling-Origin Subject-Specific Continual Learning for EEG Foundation Models",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "continual-learning",
+    "foundation-model",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "5cda04f25e06de6a9a7a299c",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2612.12572v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.12572v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.12572",
+  "source_sha256": "c311f99dcbab1634fe6d1ae06c2d4b6074d9dff15249c95397772ba861da3b40",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a rolling-origin benchmark for continual within-subject EEG adaptation.",
+    "research_problem": "Continuous within-subject EEG adaptation",
+    "research_question": "We propose a rolling-origin benchmark for continual within-subject EEG adaptation",
+    "motivation": "to improve EEG foundation models",
+    "key_insight": "Rolling-Origin Subject-specific Adaptation",
+    "contributions": "Continuous within-subject EEG adaptation",
+    "methodology": "Rolling-Origin Subject-specific Adaptation"
+  }
+}

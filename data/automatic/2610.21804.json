@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2610.21804",
+  "doi": null,
+  "title": "Co2In: a Bi-level Memory Incremental Learning Framework with Knowledge Encoding, Consolidation, and Integration",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "regularization"
+  ],
+  "paper_id": "4bfc5186cc9a344e9c9e9496",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2610.21804v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.21804v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.21804",
+  "source_sha256": "012a6deb45c79b083191bb41156905dd3c03ff94d0c73d59899a8732ffc06161",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Co2In is a bi-level memory architecture that enables adaptive knowledge acquisition and long-term memory integration.",
+    "motivation": "to achieve state-of-the-art performance",
+    "novelty": "Co2In achieves state-of-the-art performance with efficient memory consumption",
+    "conclusion": "Co2In achieves state-of-the-art performance with efficient memory consumption",
+    "contributions": "Co2In is a bi-level memory architecture",
+    "key_findings": "Co2In achieves state-of-the-art performance with efficient memory consumption"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2611.00586",
+  "doi": null,
+  "title": "Dataset Mismatch Matters in Group Relative Policy Optimization for Reinforcement Learning from Verifiable Rewards",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "5edbde8178afc3bf337619e5",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2611.00586v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.00586v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.00586",
+  "source_sha256": "f3df90f6c68bd89efab5bf2bcf0a8a37baba05f50c170d52d4b162ed1ad45187",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Learning-to-reweight rollout",
+    "research_question": "Learning-to-reweight rollout",
+    "motivation": "to improve efficiency while preserving performance",
+    "conclusion": "Learning-to-reweight rollout improves target-domain performance and increases rollout efficiency",
+    "key_insight": "Learning-to-reweight rollout",
+    "contributions": "Learning-to-reweight rollout",
+    "methodology": "Learning-to-reweight rollout",
+    "key_findings": "Learning-to-reweight rollout improves target-domain performance and increases rollout efficiency"
+  }
+}

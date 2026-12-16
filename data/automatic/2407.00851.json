@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2407.00851",
+  "doi": null,
+  "title": "SAFE: a SAR Feature Extractor based on self-supervised learning and masked Siamese ViTs",
+  "year": 2026,
+  "venue": "IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "49c7e250aca9a02b3380f1b3",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2407.00851v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.00851v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.00851",
+  "source_sha256": "74c80a0e89808d30624f53a741911f98b565ddfdf9ecf1438f6a34d0e77044b4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the performance of deep learning algorithms",
+    "conclusion": "SAFE is applicable across multiple SAR acquisition modes and resolutions"
+  }
+}

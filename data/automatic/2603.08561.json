@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2603.08561",
+  "doi": null,
+  "title": "RetroAgent: From Solving to Evolving via Retrospective Dual Intrinsic Feedback",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "4c8361dc80ce50f8583e3505",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2603.08561v6",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.08561v6",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.08561",
+  "source_sha256": "9c40d8099417e96a8571f2e1b7e084d82c71b0c8bd8d8e1fd1bcb3e5f9427c60",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "RetroAgent improves extrinsic reward rewards with hindsight-generated dual intrinsic feedback"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2607.17340",
+  "doi": null,
+  "title": "Orthogonal Knowledge Refreshing for Domain-Incremental Object Detection",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "domain-il",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "49a30a978a7acbf70887a94b",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2607.17340v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.17340v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.17340",
+  "source_sha256": "e165d83ccfdda35931bc4af57a60eb43d43d0f78524c17e01cbd4bea8c3a3a0b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a gradient-based orthogonal refresh strategy for domain-incremental object detection.",
+    "research_problem": "Domain-incremental object detection",
+    "research_question": "A simple yet effective framework for domain-incremental object detection",
+    "motivation": "to improve the performance of DIOD",
+    "novelty": "A gradient-based orthogonal refresh strategy",
+    "conclusion": "We propose Orthogonal Knowledge Refreshing (OKR)",
+    "research_gap": "A simple yet effective framework for domain-incremental object detection",
+    "methodology": "a gradient-based orthogonal refreshing strategy",
+    "key_findings": "A gradient-based orthogonal refresh strategy"
+  }
+}

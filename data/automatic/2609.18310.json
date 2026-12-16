@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2609.18310",
+  "doi": null,
+  "title": "SEA-LION-v4.8: A Technical Report",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "5b9efb7acdbd1ca168d43fb2",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2609.18310v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.18310v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.18310",
+  "source_sha256": "ee69d32501afd3071c9591f89814e677fc509f04816b6e180719cddb00e5ffdf",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Nemotron-SEA-LION-v4.8",
+    "motivation": "to improve the SEA score",
+    "key_insight": "Nemotron-SEA-LION-v4.8"
+  }
+}

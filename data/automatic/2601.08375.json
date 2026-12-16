@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2601.08375",
+  "doi": null,
+  "title": "Source-Free Domain Adaptation for Geospatial Point Cloud Semantic Segmentation",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "distribution-alignment",
+    "domain-adaptation",
+    "prototype-learning"
+  ],
+  "paper_id": "4c839a8e549e655188ce1519",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2601.08375v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.08375v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.08375",
+  "source_sha256": "7ee672dfcd31f39cb3bdceaac125bbeceeac14350a67961955043a12e4fa31b2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to mitigate domain shifts",
+    "novelty": "LoGo consistently outperforms existing state-of-the-art methods",
+    "conclusion": "LoGo consistently outperforms existing state-of-the-art methods",
+    "research_gap": "Local-Global Dual-Consensus",
+    "contributions": "LoGo consistently outperforms existing state-of-the-art methods",
+    "key_findings": "LoGo consistently outperforms existing state-of-the-art methods"
+  }
+}

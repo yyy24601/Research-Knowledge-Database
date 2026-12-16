@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2501.12596",
+  "doi": null,
+  "title": "Adapting OpenAI's CLIP Model for Few-Shot Image Inspection in Manufacturing Quality Control: An Expository Case Study with Multiple Application Examples",
+  "year": 2026,
+  "venue": "Journal of Quality Technology",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "5c301ea9fb3fb9a426a5b3c3",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2501.12596v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.12596v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.12596",
+  "source_sha256": "992b5706c2c996a62d1ddd0dd89b5aa7636e751022f108407911cbb465c67255",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A few-shot learning model for image-based quality inspection in manufacturing.",
+    "research_problem": "CLIP-based few-shot learning",
+    "research_question": "A simplified approach to image-based quality inspection in manufacturing",
+    "motivation": "To improve the quality control of manufacturing",
+    "novelty": "A simple approach to image-based quality inspection in manufacturing",
+    "conclusion": "A simple, yet robust, approach to image-based quality inspection in manufacturing",
+    "contributions": "CLIP-based few-shot learning",
+    "key_findings": "A few-shot learning model for manufacturing inspection"
+  }
+}

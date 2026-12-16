@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2610.01702",
+  "doi": null,
+  "title": "Task-Oriented Rank Adaptation for Continual Learning in Text Classification",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "RRL",
+    "continual-learning",
+    "parameter-efficient-adaptation",
+    "transfer-learning"
+  ],
+  "paper_id": "5cf9d16ff2f3110e434fd8c7",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2610.01702v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.01702v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.01702",
+  "source_sha256": "7e75941e0bedb0a097d643515bf8646dcbbcee4e37d0a61f920a67c33667f12a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Task-Oriented Rank Adaptation",
+    "motivation": "To improve the performance of a continuous text classification system",
+    "conclusion": "We introduce Task-Oriented Rank Adaptation (TORA)",
+    "key_insight": "Task-Oriented Rank Adaptation",
+    "contributions": "Task-Oriented Rank Adaptation",
+    "methodology": "Task-Oriented Rank Adaptation",
+    "key_findings": "Task-Oriented Rank Adaptation"
+  }
+}

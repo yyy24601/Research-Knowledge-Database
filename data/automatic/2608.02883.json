@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2608.02883",
+  "doi": null,
+  "title": "Test Time Adaptation Methods for Point Cloud Registration in Laparoscopic Surgery",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "distribution-alignment",
+    "prototype-learning"
+  ],
+  "paper_id": "49c6d9021339eac4db00d0c5",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2608.02883v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.02883v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.02883",
+  "source_sha256": "0a6e11345e1d92180e88b0e808d4e01c8cbedf86b329685a8fc849851f142234",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "3D point cloud registration in laparoscopic surgery",
+    "motivation": "to improve 3D point cloud registration"
+  }
+}
