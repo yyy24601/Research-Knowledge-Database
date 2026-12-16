@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2301.12230",
+  "doi": "10.1016/j.patcog.2026.113600",
+  "title": "Continual Graph Learning: A Survey",
+  "year": 2026,
+  "venue": "Pattern Recognition",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "survey"
+  ],
+  "paper_id": "bae9d9fd0ace868b1653aae1",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2301.12230v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2301.12230v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2301.12230",
+  "source_sha256": "670d9972da5579326b9b48e18d2a6d10b6d2de92af91010de23d9c30e34eb855",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose an Adversarial Condensation based Generative Replay framework to improve distribution matching and improve empirical risk minimization.",
+    "research_problem": "Adversarial Condensation based Generative Replay",
+    "research_question": "A framework for generative replay",
+    "motivation": "A framework for generative replay",
+    "novelty": "A framework for generative replay that improves distribution matching",
+    "research_gap": "Adversarial Condensation based Generative Replay",
+    "key_insight": "Adversarial Condensation based Generative Replay",
+    "contributions": "Adversarial Condensation based Generative Replay",
+    "methodology": "Adversarial Condensation based Generative Replay",
+    "key_findings": "A framework for generative replay that improves distribution matching"
+  }
+}

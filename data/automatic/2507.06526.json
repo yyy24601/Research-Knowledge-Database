@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2507.06526",
+  "doi": "10.1109/tifs.2026.3723113",
+  "title": "Concept Unlearning by Modeling Key Steps of Diffusion Process",
+  "year": 2026,
+  "venue": "IEEE Transactions on Information Forensics and Security",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "0624cceaf199dbb413cc149d",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2507.06526v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.06526v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.06526",
+  "source_sha256": "9c86e3caff227b65924686e3a2c9f63fc08f3e0467b921ccda48dc9a023945fe",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Key Step Concept Unlearning (KSCU) is a state-of-the-art method for concept unlearning.",
+    "research_problem": "Key Step Concept Unlearning",
+    "research_question": "Key Step Concept Unlearning",
+    "novelty": "Key Step Concept Unlearning",
+    "conclusion": "Key Step Concept Unlearning",
+    "research_gap": "Key Step Concept Unlearning",
+    "key_insight": "Key Step Concept Unlearning",
+    "contributions": "Key Step Concept Unlearning",
+    "methodology": "Key Step Concept Unlearning",
+    "key_findings": "Key Step Concept Unlearning"
+  }
+}

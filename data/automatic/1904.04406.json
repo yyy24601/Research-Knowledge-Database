@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "1904.04406",
+  "doi": "10.1109/tpami.2018.2878696",
+  "title": "Context-Aware Query Selection for Active Learning in Event Recognition",
+  "year": 2020,
+  "venue": "TPAMI",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "0613671fc5afa583d0f8e3fd",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/1904.04406v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1904.04406v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1904.04406",
+  "source_sha256": "9b1599c98e224b9c822c7d388ceae07ef0f7bb33fe8e0f5c930c23ed23e93484",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "key_insight": "Active learning framework for context-aware activity recognition from unlabeled video",
+    "methodology": "Continuous-learning framework for context-aware activity recognition from unlabeled video"
+  }
+}

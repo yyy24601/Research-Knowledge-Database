@@ -1,0 +1,30 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/icassp48485.2024.10446335",
+  "title": "Stable Distillation: Regularizing Continued Pre-Training for Low-Resource Automatic Speech Recognition",
+  "year": 2024,
+  "venue": "ICASSP",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model",
+    "regularization"
+  ],
+  "paper_id": "598f32c45214bb9ed99c1848",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://openalex.org/W4392904753",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W4392904753",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W4392904753",
+  "source_sha256": "6cf09a48f349c8032e2a0200b6d9eb654474c468f818316b5711c486105c4748",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve ASR performance"
+  }
+}

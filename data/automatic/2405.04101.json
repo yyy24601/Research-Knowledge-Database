@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2405.04101",
+  "doi": "10.1016/j.neunet.2024.106920",
+  "title": "Continual Learning in the Presence of Repetition",
+  "year": 2025,
+  "venue": "Neural Networks",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "4b2f8313502d3c0b315c2503",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2405.04101v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.04101v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.04101",
+  "source_sha256": "5fe9f0ab1738563f16e3997dd94fec135f61690f07b4a08d10aa55a5a2a6773b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A review of the CLVision challenge at CVPR 2023.",
+    "research_question": "The concept of repetition in class-incremental learning",
+    "motivation": "to foster innovative strategy design",
+    "novelty": "Unlike with the rehearsal mechanism in buffer-based strategies, repetition in the data stream naturally stems from the environment",
+    "conclusion": "The CLVision challenge at CVPR 2023",
+    "contributions": "The CLVision challenge at CVPR 2023",
+    "key_findings": "The CLVision challenge at CVPR 2023"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2510.06842",
+  "doi": "10.1109/tpami.2026.3741078",
+  "title": "Continual Action Quality Assessment via Adaptive Manifold-Aligned Graph Regularization",
+  "year": 2026,
+  "venue": "TPAMI",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "regularization"
+  ],
+  "paper_id": "de6a72589b7c0e35250d636b",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2510.06842v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.06842v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.06842",
+  "source_sha256": "a501c218e22bf0724a7d76288f775b52fad1f6cc4d5016035feb4187ee6d3523",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose Adaptive Manifold-Aligned Graph Regularization (MAGR++) to optimize the performance of continuous action quality assessment.",
+    "research_question": "We propose Adaptive Manifold-Aligned Graph Regularization (MAGR++)",
+    "novelty": "Adaptive Manifold-Aligned Graph Regularization",
+    "conclusion": "We propose Adaptive Manifold-Aligned Graph Regularization (MAGR++)",
+    "research_gap": "Adaptive Manifold-Aligned Graph Regularization",
+    "key_insight": "Adaptive Manifold-Aligned Graph Regularization",
+    "contributions": "Adaptive Manifold-Aligned Graph Regularization",
+    "key_findings": "We propose Adaptive Manifold-Aligned Graph Regularization (MAGR++)"
+  }
+}

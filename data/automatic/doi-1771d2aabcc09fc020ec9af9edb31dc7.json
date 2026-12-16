@@ -1,0 +1,41 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/jiot.2025.3553901",
+  "title": "Federated Class-Incremental Learning via Weighted Aggregation and Distillation",
+  "year": 2025,
+  "venue": "IEEE Internet of Things Journal",
+  "ccf": "C",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "regularization"
+  ],
+  "paper_id": "322f0323840ed61a42df63c8",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://openalex.org/W4408791696",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W4408791696",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W4408791696",
+  "source_sha256": "535104b3ef59d2984db698e512518ae5b294830c123ae9852596f4564f8bf9c5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose the Weighted Aggregation and Distillation-based FCIL method to address data heterogeneity arising from class imbalance.",
+    "research_problem": "Weighted Aggregation and Distillation-based FCIL",
+    "research_question": "We propose the Weighted Aggregation and Distillation-based FCIL method to address data heterogeneity arising from class imbalance",
+    "novelty": "Weighted Aggregation and Distillation-based FCIL",
+    "conclusion": "We propose the Weighted Aggregation and Distillation-based FCIL method to address data heterogeneity arising from class imbalance.",
+    "research_gap": "Weighted Aggregation and Distillation-based FCIL",
+    "key_insight": "Weighted Aggregation and Distillation-based FCIL",
+    "contributions": "Weighted Aggregation and Distillation-based FCIL",
+    "methodology": "Weighted Aggregation and Distillation-based FCIL",
+    "key_findings": "Weighted Aggregation and Distillation-based FCIL"
+  }
+}

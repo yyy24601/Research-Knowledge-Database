@@ -1,0 +1,37 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1145/3864049",
+  "title": "Inductive Graph Few-shot Class Incremental Learning via Topology-based Class Augmentation and Prototype Calibration",
+  "year": 2026,
+  "venue": "ACM Transactions on Intelligent Systems and Technology",
+  "ccf": "C",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "class-incremental-learning",
+    "continual-learning",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "54081927f682f815c3ea9b7d",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://doi.org/10.1145/3864049",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1145/3864049",
+  "source_provider": "crossref",
+  "source_identifier": "10.1145/3864049",
+  "source_sha256": "dccbd23b0d8d84fb183a94f78a63a2ab561b005fa140b1bb56823b9c3efed6fa",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel topology-based class augmentation method for base session pretraining, and introduce two novel ideas.",
+    "research_problem": "We propose a novel topology-based class augmentation method for base session pretraining, and introduce two novel ideas.",
+    "motivation": "(a) to demonstrate the strong performance of TAP compared to multiple baseline methods",
+    "conclusion": "We propose a novel topology-based class augmentation method for base session pretraining, and introduce two novel ideas.",
+    "key_insight": "We propose a novel topology-based class augmentation method for base session pretraining, and introduce two novel ideas.",
+    "key_findings": "We propose a novel topology-based class augmentation method for base session pretraining, and introduce two novel ideas."
+  }
+}

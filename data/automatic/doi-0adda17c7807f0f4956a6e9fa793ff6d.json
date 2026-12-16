@@ -1,0 +1,34 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/icassp55912.2026.11461684",
+  "title": "Understanding Textual Capability Degradation in Speech LLMS via Parameter Importance Analysis",
+  "year": 2026,
+  "venue": "ICASSP",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "84fc1a9758c4f1d0b0f19e3a",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://openalex.org/W7155042684",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7155042684",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7155042684",
+  "source_sha256": "a367353ed5377408c303ef3518ea073538dd752811a28a4d72b9dab16f29bb77",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A study of the encoder-adaptor paradigm",
+    "research_question": "The underlying mechanisms of this issue",
+    "motivation": "To analyze the underlying mechanisms of this issue",
+    "novelty": "A study of parameter importance estimation and mitigation strategies for the degradation of parameter distributions in large language models.",
+    "key_insight": "A framework based on parameter importance estimation",
+    "contributions": "A study of parameter importance estimation",
+    "methodology": "A focus on parameter importance estimation"
+  }
+}

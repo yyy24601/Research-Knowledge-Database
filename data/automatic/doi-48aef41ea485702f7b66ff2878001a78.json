@@ -1,0 +1,38 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/jiot.2024.3408634",
+  "title": "Toward Ever-Evolution Network Threats: A Hierarchical Federated Class-Incremental Learning Approach for Network Intrusion Detection in IIoT",
+  "year": 2024,
+  "venue": "IEEE Internet of Things Journal",
+  "ccf": "C",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "527177e3d1cf105c37e72bbc",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://openalex.org/W4399310917",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W4399310917",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W4399310917",
+  "source_sha256": "6911292f8c81d3483ab925ef4a33eafcccdcf3d461bb3b86ac971c5695c60e55",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Hierarchical Federated Incremental Learning Network Intrusion Detection",
+    "motivation": "To address the ever-evolving network intrusion detection challenges in IIoT landscapes",
+    "novelty": "A novel Hierarchical Federated Incremental Learning Network Intrusion Detection approach",
+    "research_gap": "A novel Hierarchical Federated Incremental Learning Network Intrusion Detection approach",
+    "key_insight": "Hierarchical Federated Incremental Learning Network Intrusion Detection",
+    "contributions": "A novel Hierarchical Federated Incremental Learning Network Intrusion Detection",
+    "methodology": "Hierarchical Federated Incremental Learning Network Intrusion Detection",
+    "key_findings": "A novel Hierarchical Federated Incremental Learning Network Intrusion Detection approach"
+  }
+}

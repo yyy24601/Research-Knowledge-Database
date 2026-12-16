@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2409.14494",
+  "doi": "10.1109/icassp49660.2025.10890830",
+  "title": "CPT-Boosted Wav2vec2.0: Towards Noise Robust Speech Recognition for Classroom Environments",
+  "year": 2025,
+  "venue": "ICASSP",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "5b04b5acece63df3064d7fae",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2409.14494v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.14494v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.14494",
+  "source_sha256": "345295dbc2acdd8fe75a68026cb4d5cf28124ec25c851b4087aafe00e5b2e2e4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to develop AI tools to aid teachers and students"
+  }
+}

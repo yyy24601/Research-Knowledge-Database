@@ -1,0 +1,39 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/tnnls.2023.3317493",
+  "title": "Dynamic Recognition of Speakers for Consent Management by Contrastive Embedding Replay",
+  "year": 2024,
+  "venue": "TNNLS",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "replay"
+  ],
+  "paper_id": "dc9f8f31df037dee52a85f60",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://openalex.org/W4387303339",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W4387303339",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W4387303339",
+  "source_sha256": "3005b0447120b3c0ce2f9cddcca4e56516cd5660a973cb4f6c4f24a153a2a687",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel method for equivariance inductive bias recognition of voice assistants.",
+    "research_problem": "A novel method for consent management using speaker recognition",
+    "research_question": "A consent management system addressing the aforementioned challenges",
+    "motivation": "A novel method for consent management",
+    "novelty": "A novel method for dynamic registration of speakers using a portion of old utterances, removal, and reregistration of speakers.",
+    "conclusion": "A novel method for consent management using speaker recognition.",
+    "research_gap": "A novel method for dynamic registration of speakers using a portion of old utterances, removal, and reregistration of speakers.",
+    "key_insight": "A novel method for dynamic registration of speakers using a portion of old utterances, removal, and reregistration of speakers.",
+    "contributions": "A novel method for consent management",
+    "methodology": "A novel method for consent management using speaker recognition.",
+    "key_findings": "A novel method for dynamic registration of speakers using a portion of old utterances, removal, and reregistration of speakers."
+  }
+}

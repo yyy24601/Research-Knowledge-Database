@@ -1,0 +1,39 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/jiot.2024.3434600",
+  "title": "General Federated Class-Incremental Learning With Lightweight Generative Replay",
+  "year": 2024,
+  "venue": "IEEE Internet of Things Journal",
+  "ccf": "C",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "ac640e18bc9bd17457a37309",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://openalex.org/W4401070315",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W4401070315",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W4401070315",
+  "source_sha256": "96d1da9e4d437b790a8af8eb11fd1dd308f32047312e944ac9c1d9b1e0fe33a5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "generative federated class-incremental learning",
+    "motivation": "generative federated class-incremental learning",
+    "conclusion": "We propose a generative federated class-incremental learning framework that effectively addresses the aforementioned challenges.",
+    "research_gap": "We propose a generative federated class-incremental learning framework that effectively addresses the aforementioned challenges.",
+    "key_insight": "generative federated class-incremental learning",
+    "contributions": "generative federated class-incremental learning",
+    "methodology": "generative federated class-incremental learning",
+    "key_findings": "We propose a generative federated class-incremental learning framework that effectively alleviates the impact of catastrophic forgetting and heterogeneity in federated learning scenarios."
+  }
+}

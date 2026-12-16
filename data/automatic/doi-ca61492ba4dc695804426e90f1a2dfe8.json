@@ -1,0 +1,29 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/icassp48485.2024.10448147",
+  "title": "FusDom: Combining in-Domain and Out-of-Domain Knowledge for Continuous Self-Supervised Learning",
+  "year": 2024,
+  "venue": "ICASSP",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "c29e1cae8b5b7019ea88a318",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://openalex.org/W4392902734",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W4392902734",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W4392902734",
+  "source_sha256": "fac06faea15d72ea9062fe06f8c05f628875f0d9308da8395d7db7aaeaf66a78",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "FusDom is a novel methodology for continued pre-training on SSL.",
+    "motivation": "to improve ASR performance"
+  }
+}

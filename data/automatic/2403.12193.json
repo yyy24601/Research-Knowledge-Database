@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2403.12193",
+  "doi": "10.1109/iros58592.2024.10802060",
+  "title": "Continual Domain Randomization",
+  "year": 2024,
+  "venue": "IROS",
+  "ccf": "C",
+  "icore": "A",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "aa2787e1c9ab528fc6ee74c2",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2403.12193v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.12193v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.12193",
+  "source_sha256": "c12774fb65d26c4b7a50e267a3109c38983e00a88ffe049c890ddd9bf2e75aaa",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Continual Domain Randomization for Reinforcement Learning",
+    "motivation": "to provide a more flexible training process",
+    "conclusion": "Continuous Domain Randomization for Reinforcement Learning"
+  }
+}

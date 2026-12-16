@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2612.22116",
+  "doi": null,
+  "title": "Forgetting-Resistant Few-Shot Adaptation in Medical Imaging via Localized Plasticity in Kolmogorov-Arnold Networks",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "few-shot-learning"
+  ],
+  "paper_id": "c40eb6e82ca162e3e133a4a6",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2612.22116v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.22116v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.22116",
+  "source_sha256": "ff3fe22a8709972a67c58f510898a8b3f215af3529f8d02231d3c23efc6ab7cb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new meta-learning architecture that reduces catastrophic forgetting in gradient-based meta-learning.",
+    "research_problem": "We propose the Kolmogorov-Arnold Meta Learner (KAML)",
+    "research_question": "We propose the Kolmogorov-Arnold Meta Learner (KAML)",
+    "motivation": "We propose the Kolmogorov-Arnold Meta Learner (KAML)",
+    "research_gap": "We propose the Kolmogorov-Arnold Meta Learner (KAML)",
+    "key_insight": "Kolmogorov-Arnold Meta Learner",
+    "key_findings": "We propose the Kolmogorov-Arnold Meta Learner (KAML)"
+  }
+}

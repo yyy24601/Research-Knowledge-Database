@@ -1,0 +1,42 @@
+{
+  "arxiv_id": null,
+  "doi": "10.3390/electronics15245885",
+  "title": "Cross-Domain Prototypical Contrastive Learning for Few-Shot Partial Discharge Diagnosis on Embedded Edge Platforms",
+  "year": 2026,
+  "venue": "Electronics",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "domain-adaptation",
+    "domain-generalization",
+    "few-shot-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "64205c6d4ba07dd769f018e7",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://doi.org/10.3390/electronics15245885",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.3390/electronics15245885",
+  "source_provider": "crossref",
+  "source_identifier": "10.3390/electronics15245885",
+  "source_sha256": "ce9caae8c5bfad70159c1585b59ccd4fa8c9f427892b49a37637a8b2b59dcaf0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A few-shot domain adaptation framework for partial discharge diagnosis across AC and DC power sources.",
+    "research_problem": "A few-shot domain adaptation framework for partial discharge diagnosis across AC and DC power sources",
+    "research_question": "A few-shot domain adaptation framework for partial discharge diagnosis across AC and DC power sources",
+    "motivation": "A few-shot domain adaptation framework for partial discharge diagnosis across AC and DC power sources",
+    "novelty": "A few-shot domain adaptation framework",
+    "conclusion": "A few-shot domain adaptation framework for partial discharge diagnosis across AC and DC power sources",
+    "research_gap": "A few-shot domain adaptation framework",
+    "key_insight": "A few-shot domain adaptation framework",
+    "contributions": "A few-shot domain adaptation framework for partial discharge diagnosis across AC and DC power sources",
+    "methodology": "A few-shot domain adaptation framework",
+    "key_findings": "A few-shot domain adaptation framework"
+  }
+}

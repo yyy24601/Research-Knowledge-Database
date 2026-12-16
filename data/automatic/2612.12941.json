@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2612.12941",
+  "doi": "10.1016/j.eswa.2025.129948",
+  "title": "Advancing broad learning through structured feature generation",
+  "year": 2026,
+  "venue": "Expert Systems with Applications",
+  "ccf": "C",
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "04d584ecd92dfecf2b99304e",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2612.12941v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.12941v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.12941",
+  "source_sha256": "584ec58d532b25d1abc77cc94b876337c3d68c917cf628f9ae58456c46290d57",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Structured BLS improves latent features by incorporating a structured random basis.",
+    "conclusion": "Structured BLS outperforms BLS in terms of performance, robustness to noise, and interpretability"
+  }
+}

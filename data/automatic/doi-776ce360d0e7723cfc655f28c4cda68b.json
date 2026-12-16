@@ -1,0 +1,30 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/icassp48485.2024.10446424",
+  "title": "Multi-Modal Continual Pre-Training For Audio Encoders",
+  "year": 2024,
+  "venue": "ICASSP",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "a17d39ffb6e49a3aed85a6e2",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://openalex.org/W4392909815",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W4392909815",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W4392909815",
+  "source_sha256": "4ece222bc6e343bc04f07c734319797afe72be13c34a42c788bfbae3eba53a72",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a continual learning approach for audio encoders to learn fundamental audio knowledge.",
+    "motivation": "to learn fundamental audio knowledge"
+  }
+}

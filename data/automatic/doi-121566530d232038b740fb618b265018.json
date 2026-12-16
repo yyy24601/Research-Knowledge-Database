@@ -1,0 +1,32 @@
+{
+  "arxiv_id": null,
+  "doi": "10.21437/interspeech.2023-2313",
+  "title": "Adapter-Based Extension of Multi-Speaker Text-To-Speech Model for New Speakers",
+  "year": 2023,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "767c0db1e8c3d42a2ea0fe6c",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://openalex.org/W4385822455",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W4385822455",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W4385822455",
+  "source_sha256": "eea95759ec62b1ec19ca0c05c3c971323275c08d90fa06921b9e434a52a319fe",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose an alternative approach for TTS adaptation based on parameter-efficient adapter modules.",
+    "research_problem": "A new approach for TTS adaptation based on parameter-efficient adapter modules",
+    "key_insight": "A new approach for TTS adaptation based on parameter-efficient adapter modules",
+    "key_findings": "parameter-efficient adapter modules"
+  }
+}

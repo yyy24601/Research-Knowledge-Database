@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2104.09396",
+  "doi": "10.1016/j.ins.2021.04.062",
+  "title": "Continual Learning in Sensor-based Human Activity Recognition: an Empirical Benchmark Analysis",
+  "year": 2021,
+  "venue": "Information Sciences",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "11915a836842c2a73789790c",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2104.09396v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2104.09396v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2104.09396",
+  "source_sha256": "ad7c0ef7e4689944fafe08c2294d273251608088b0b7a64afc2b1bf2243583b6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A framework for evaluating the performance of continual learning techniques on a wide range of HAR datasets.",
+    "motivation": "to assess the effectiveness of continual learning techniques",
+    "contributions": "A framework to evaluate the performance of continual learning techniques on various types of commonly used HAR datasets",
+    "key_findings": "computational cost and effectiveness of tackling HAR-specific challenges"
+  }
+}

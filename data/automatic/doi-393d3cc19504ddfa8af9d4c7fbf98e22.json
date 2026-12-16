@@ -1,0 +1,33 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1016/j.neucom.2026.133365",
+  "title": "FedCapD: Federated class-incremental learning via capsule distillation and diffusion replay",
+  "year": 2026,
+  "venue": "Neurocomputing",
+  "ccf": "C",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "regularization",
+    "replay"
+  ],
+  "paper_id": "8d32d2e86a72b3fcc300cb0d",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://openalex.org/W7138272853",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7138272853",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7138272853",
+  "source_sha256": "683e5a5364d384727e896aa8843d7c64e8a6c562d9a5e2525c7333f979e7438f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to address critical challenges"
+  }
+}
