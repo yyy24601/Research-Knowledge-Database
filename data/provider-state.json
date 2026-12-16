@@ -11,9 +11,9 @@
       "last_result": "429"
     },
     "crossref": {
-      "failures": 1,
-      "next_allowed": 1797424952.86238,
-      "last_result": "429"
+      "failures": 0,
+      "next_allowed": 1797425051.884094,
+      "last_result": "404"
     },
     "openalex": {
       "failures": 0,
