@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2607.13499",
+  "doi": null,
+  "title": "M2P-AD: Memory-to-Prototype Learning with Boundary-aware Score Refinement for 3D Anomaly Detection",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "6907c6f098dd6977b023f839",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2607.13499v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.13499v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.13499",
+  "source_sha256": "2cdecc407aa472655406862110a631f45a4300a754f38e87e0d9a049c55da164",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A novel 3D anomaly detection model",
+    "motivation": "A novel 3D anomaly detection model",
+    "key_insight": "Memory-to-Prototype Anomaly Detection",
+    "contributions": "Memory-to-Prototype Anomaly Detection",
+    "methodology": "Memory-to-Prototype Anomaly Detection"
+  }
+}

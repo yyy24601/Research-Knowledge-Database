@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2607.12625",
+  "doi": null,
+  "title": "KnowAct-GUIClaw: Know Deeply, Act Perfectly, Personal GUI Assistant with Self-Evolving Memory and Skill",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "68ff1143691d879eb7cc450d",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2607.12625v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.12625v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.12625",
+  "source_sha256": "281de2bb6e45a58efd047735accc2049deab0f8815931c86abbd38b86b6d23bf",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "KnowAct-GUIClaw achieves superior efficiency, accuracy and cross-platform adaptability",
+    "key_insight": "Know-Route-Act-Reflect",
+    "contributions": "Know-Route-Act-Reflect framework",
+    "key_findings": "KnowAct-GUIClaw achieves superior efficiency, accuracy and cross-platform adaptability"
+  }
+}

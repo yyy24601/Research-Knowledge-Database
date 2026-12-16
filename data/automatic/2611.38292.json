@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2611.38292",
+  "doi": null,
+  "title": "Proposal2Adapter: Aggregating Instance-Conditioned Low-Rank Updates for Few-Shot Test-Time Domain Adaptation",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "domain-adaptation",
+    "few-shot-learning"
+  ],
+  "paper_id": "67df5d3883c7d17a6ef8fe8d",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2611.38292v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.38292v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.38292",
+  "source_sha256": "fdf295b59a497c2abf9bb5b05e63c3944e105587cdce5bcd340df0091477a0e7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Few-shot test-time domain adaptation",
+    "motivation": "To develop a scalable approach to few-shot test-time domain adaptation."
+  }
+}

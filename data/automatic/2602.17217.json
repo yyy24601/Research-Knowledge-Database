@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2602.17217",
+  "doi": null,
+  "title": "Continual learning and refinement of causal models through dynamic predicate invention",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "6a91c00389d96fa32c836885",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2602.17217v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.17217v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.17217",
+  "source_sha256": "c268d1c04ce3c6f993fe5464fc06314ec61b9286fd71d1490cb6e6659c1ca778",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A framework for constructing symbolic causal world models entirely online",
+    "motivation": "A framework for constructing symbolic causal world models entirely online",
+    "contributions": "A framework for constructing symbolic causal world models entirely online",
+    "methodology": "A framework for constructing symbolic causal world models entirely online"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2602.12441",
+  "doi": null,
+  "title": "Prototype-driven fusion of pathology and spatial transcriptomics for interpretable survival prediction",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "6c1c22c5a4275cc8857b8636",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2602.12441v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.12441v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.12441",
+  "source_sha256": "417f3b99d35ef191dc617ba32e4dcfb2847828d01762bb48f9332daed2388372",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "PathoSpatial is a scalable and interpretable multimodal learning framework for spatial omics-pathology fusion.",
+    "key_findings": "PathoSpatial provides robust and consistent performance across five survival endpoints"
+  }
+}

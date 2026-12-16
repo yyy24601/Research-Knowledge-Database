@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2610.09178",
+  "doi": null,
+  "title": "CAP: Codebook-Aligned Prediction for Tokenized Robot Policies",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "6669c8f9504f8f9154055f8b",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2610.09178v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.09178v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.09178",
+  "source_sha256": "26d866eeb4aea6025ac00d551620a51347b622916f9fe5e031564663a5b3fed2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To improve task success over standard token classification heads",
+    "key_findings": "A method that directly reuses the tokenizer code vectors as policy class prototypes"
+  }
+}

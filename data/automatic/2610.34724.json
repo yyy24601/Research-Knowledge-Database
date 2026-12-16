@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2610.34724",
+  "doi": null,
+  "title": "Harness-Model Collaboration for Long-Horizon Continual Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "67495994e2a8f42717465f08",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2610.34724v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.34724v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.34724",
+  "source_sha256": "dda9a7e78830efe24a2dea37d6bcf7d7a649667d3df0d28c847fb278c8961bfa",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A collaborative framework for preserving and adapting procedural knowledge.",
+    "motivation": "A collaborative framework for preserving and adapting procedural knowledge"
+  }
+}

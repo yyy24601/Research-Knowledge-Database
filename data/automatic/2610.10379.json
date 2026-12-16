@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2610.10379",
+  "doi": null,
+  "title": "Continual Learning without Continual Training",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "6baebc56060397676a187ac2",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2610.10379v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.10379v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.10379",
+  "source_sha256": "6be8cf5039135cae4447bbe0edcc5a8834390e20e1ccde1c0beb2a37ca2de29b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a meta-trained, and then frozen, model that is meta-trained, and then frozen, adapting to new domains and new classes only by extending an in-context evidence set."
+  }
+}

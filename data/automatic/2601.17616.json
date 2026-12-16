@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2601.17616",
+  "doi": null,
+  "title": "Sparse Subspace-to-Expert Sharing for Task-Agnostic Continual Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "compression",
+    "continual-learning",
+    "modular"
+  ],
+  "paper_id": "67960566cf38cd9326c65eba",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2601.17616v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.17616v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.17616",
+  "source_sha256": "3c90cd24c26af4d31910382dc590db6822c3f953e66df038a48fad552a952dee",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a framework that combines sparse subspace decomposition into task-specific expert modules.",
+    "research_problem": "Continual learning in Large Language Models",
+    "motivation": "to solve the plasticity-stability dilemma",
+    "key_insight": "Mixture of Sparse Experts for Task-Agnostic Continual Learning",
+    "contributions": "Mixture of Sparse Experts for Task-Agnostic Continual Learning",
+    "methodology": "Mixture of Sparse Experts for Task-Agnostic Continual Learning"
+  }
+}

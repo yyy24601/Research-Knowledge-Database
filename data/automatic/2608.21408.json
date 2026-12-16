@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2608.21408",
+  "doi": null,
+  "title": "Hate Speech Classification In Roman Urdu: A Comparative Study On Parameter Efficient Fine-Tuning And Prompt Engineering",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "few-shot-learning",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "6c53ac08b73c33158b94008d",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2608.21408v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.21408v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.21408",
+  "source_sha256": "9e15d8c16dd266b2c766875b202b1459d753713098e53d7c25edf317d6397d68",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A study on the use of prompt tuning and parameter-efficient fine-tuning in a low-resource language.",
+    "key_insight": "A study on the best methods for hate speech classification in low-resource settings with limited data.",
+    "contributions": "A review of the latest approaches to hate speech classification in low-resource settings",
+    "methodology": "A four-stage experiment",
+    "key_findings": "Achieving this objective, four experiments were designed."
+  }
+}

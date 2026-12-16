@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2607.25826",
+  "doi": null,
+  "title": "Prototype Adaptation for Zero-Shot sEMG Movement Classification",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "683909af19b6c43196d85557",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2607.25826v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.25826v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.25826",
+  "source_sha256": "4481d06e01e66e5770f1e8042e16d98747dde3a2eb086a2b3cb846e1d7b443c3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Synthetic Adaptation for Prototypes",
+    "motivation": "to learn new motions",
+    "novelty": "a linear interpolation assumption in the embedding space",
+    "research_gap": "a linear interpolation assumption in the embedding space",
+    "key_insight": "Synthetic Adaptation for Prototypes",
+    "contributions": "Synthetic Adaptation for Prototypes",
+    "methodology": "Compositional Prototype Interpolation (CPI) and Synthetic Adaptation for Prototypes (SAP)",
+    "key_findings": "Synthetic Adaptation for Prototypes"
+  }
+}

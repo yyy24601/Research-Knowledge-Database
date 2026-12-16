@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2603.00638",
+  "doi": null,
+  "title": "RAIE: Region-Aware Incremental Preference Editing with LoRA for LLM-based Recommendation",
+  "year": 2026,
+  "venue": "Proceedings of the ACM Web Conference",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "parameter-efficient",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "6a1705fd169cdf50f618d6df",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2603.00638v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.00638v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.00638",
+  "source_sha256": "3f2a88a19a4985140a8401d73717cbc2149aefb738dfa6dcd7a0fcd3a95e9396",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Region-Aware Incremental Editing",
+    "research_question": "Region-Aware Incremental Editing",
+    "motivation": "Region-Aware Incremental Editing",
+    "novelty": "Region-Aware Incremental Editing",
+    "conclusion": "Region-Aware Incremental Editing",
+    "research_gap": "Region-Aware Incremental Editing",
+    "key_insight": "Region-Aware Incremental Editing",
+    "contributions": "Region-Aware Incremental Editing",
+    "methodology": "Region-Aware Incremental Editing",
+    "key_findings": "Region-Aware Incremental Editing"
+  }
+}

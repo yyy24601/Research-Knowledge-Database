@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2610.03119",
+  "doi": null,
+  "title": "How to Find and Reuse Policies for Continuous Adaptation in Lifelong Reinforcement Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "transferability-estimation"
+  ],
+  "paper_id": "6ddbd7577e6d6c678f707c84",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2610.03119v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.03119v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.03119",
+  "source_sha256": "7aad771e3edc908c094fa550b205055db31b0e3c6d5d639772d0b1e1cfdd6de4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Adaptive Mask Selection and Composition (AMSC) is a novel task-embedding technique for lifelong reinforcement learning.",
+    "motivation": "to evaluate task similarity",
+    "research_gap": "retaining previously learned policies",
+    "methodology": "Adaptive Mask Selection and Composition"
+  }
+}

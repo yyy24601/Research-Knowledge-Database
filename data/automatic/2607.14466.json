@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2607.14466",
+  "doi": null,
+  "title": "Interleaved Noise Injection Improves Clean, Corrupted, and OOD Performance",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "67a46e028c4db1ed2b5c4b11",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2607.14466v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.14466v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.14466",
+  "source_sha256": "13d09204caafbdbf0157c06c5fe3dac8d6b76f39e3816a565c6497124f0e1779",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the test performance"
+  }
+}

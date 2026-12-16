@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2603.02267",
+  "doi": null,
+  "title": "Boosting Meta-Learning for Few-Shot Text Classification via Label-guided Distance Scaling",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "meta-learning"
+  ],
+  "paper_id": "6b03c9e7d023418fb584414c",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2603.02267v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.02267v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.02267",
+  "source_sha256": "e763c508a685adbebab6e3fbe4013be27fa61e18ac4d3ebc99d0221d72ca788d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a textbfLabel-guided textbfDistance textbfScaling (LDS) strategy to improve few-shot text classification",
+    "research_problem": "Few-shot text classification",
+    "research_question": "We propose a textbfLabel-guided textbfDistance textbfScaling (LDS) strategy",
+    "motivation": "to improve few-shot text classification",
+    "novelty": "We propose a textbfLabel-guided textbfDistance textbfScaling (LDS) strategy. The core of our method is",
+    "conclusion": "We propose a textbfLabel-guided textbfDistance textbfScaling (LDS) strategy.",
+    "research_gap": "A textbfLabel-guided textbfDistance textbfScaling (LDS) strategy",
+    "key_insight": "A textbfLabel-guided textbfDistance textbfScaling (LDS) strategy",
+    "contributions": "A novel label-guided text classification strategy",
+    "methodology": "textbfLabel-guided textbfDistance textbfScaling (LDS) strategy",
+    "key_findings": "We propose a textbfLabel-guided textbfDistance textbfScaling (LDS) strategy"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2609.40108",
+  "doi": null,
+  "title": "OverdoseMoE: A Multi-Expert Framework for Opioid Overdose Risk Prediction",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "modular"
+  ],
+  "paper_id": "6ad95c496c413cb94ec74828",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2609.40108v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.40108v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.40108",
+  "source_sha256": "c04de5397ab40172b8380d8acd16b3b701df9fd209284cc587df986d865d35b0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We develop a diagnostic-specific language-model adaptation for 180-day opioid overdose risk prediction from patients' prior ICD histories.",
+    "motivation": "A multi-expert framework for predicting opioid overdose risk",
+    "contributions": "Improves prediction accuracy and predictability of opioid overdose risk across heterogeneous electronic health record populations"
+  }
+}

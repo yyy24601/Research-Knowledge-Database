@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2610.25119",
+  "doi": null,
+  "title": "Memory as Belief: Bayesian Evolution of Memory for Self-Evolving LLM Agents",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "665e27e9bcfc357a4307a8fd",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2610.25119v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.25119v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.25119",
+  "source_sha256": "b45db50e4aed4a21a58c103ec3f71bab50c7c6582ae57b81dd02e5eff2f5d377",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Memory value evaluation remains largely underexplored"
+  }
+}

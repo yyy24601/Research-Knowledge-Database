@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2611.04309",
+  "doi": null,
+  "title": "What Is the Influence of Task Order in Continual Learning? An Empirical Study and Order-Aware Evaluation for Motion Forecasting",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "6d187d29c34e43c35e08a5a2",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2611.04309v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.04309v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.04309",
+  "source_sha256": "40100d36e6247aa79e58d03109e18c247c035d70bcd00d3b02e5cd40f94edd48",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a method for estimating the order distribution of continuous learning algorithms.",
+    "research_problem": "Aggregate scores for continual learning algorithms rest on a declared order distribution",
+    "research_question": "The motion forecasting task order distribution",
+    "motivation": "to evaluate continuous learning algorithms",
+    "novelty": "The order distribution of continuous learning algorithms rests on a distribution over task orders that is rarely stated.",
+    "conclusion": "The order distribution is a common parameter for continuous learning algorithms.",
+    "contributions": "Aggregate scores for continual learning algorithms rest on a declared order distribution",
+    "key_findings": "Order distribution is a useful parameter for continuous learning algorithms"
+  }
+}

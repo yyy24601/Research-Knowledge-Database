@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2609.17784",
+  "doi": null,
+  "title": "Centroids for weak optimal transport with barycentric cost",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "distribution-alignment",
+    "prototype-learning"
+  ],
+  "paper_id": "6bd90b4f8ca058db3acef985",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2609.17784v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.17784v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.17784",
+  "source_sha256": "7a00831791efb27c666b8f481130d728c13d653818f8308e397d7e3a07d0bf5e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We find a multi-marginal formulation and its dual problem.",
+    "research_problem": "The theory of Wasserstein barycenters between N given measures",
+    "research_question": "The theory of Wasserstein barycenters between N given measures",
+    "motivation": "We find a multi-marginal formulation and its dual problem.",
+    "conclusion": "We find a multi-marginal formulation and its dual problem.",
+    "key_insight": "The theory of Wasserstein barycenters between N given measures",
+    "contributions": "We find a multi-marginal formulation and its dual problem",
+    "key_findings": "The multi-marginal problem is new in itself"
+  }
+}

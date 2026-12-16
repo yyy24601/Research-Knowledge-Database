@@ -1,0 +1,36 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1177/10775463261515186",
+  "title": "A degradation consistency-constrained meta-learning framework with adaptive feature selection for few-shot RUL prediction",
+  "year": 2026,
+  "venue": "Journal of Vibration and Control",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "meta-learning"
+  ],
+  "paper_id": "68d67dec0fee348cb933faa3",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://doi.org/10.1177/10775463261515186",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1177/10775463261515186",
+  "source_provider": "crossref",
+  "source_identifier": "10.1177/10775463261515186",
+  "source_sha256": "43325e899541a33b6a951d0f36d61800dd949c8fbbee8ff9da8104cce6980a38",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A degradation consistency-constrained meta-learning framework with adaptive feature selection for few-shot RUL prediction",
+    "research_question": "A degradation consistency-constrained meta-learning framework with adaptive feature selection for few-shot RUL prediction",
+    "motivation": "A meta-learning framework with adaptive feature selection for few-shot RUL prediction",
+    "research_gap": "A degradation consistency-constrained meta-learning framework with adaptive feature selection",
+    "key_insight": "A degradation consistency-constrained meta-learning framework with adaptive feature selection",
+    "contributions": "A degradation consistency-constrained meta-learning framework with adaptive feature selection for few-shot RUL prediction",
+    "methodology": "A degradation consistency-constrained meta-learning framework with adaptive feature selection"
+  }
+}

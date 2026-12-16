@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2605.07512",
+  "doi": null,
+  "title": "Hierarchical Dual-Subspace Decoupling for Continual Learning in Vision-Language Models",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "foundation-model"
+  ],
+  "paper_id": "6713ab183d23780acd9978bf",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2605.07512v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.07512v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.07512",
+  "source_sha256": "bca517449c86726d50d725c1744f39d9075d2f83b82a256cf74497feaaace89f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to continuously acquire new knowledge while preserving previously learned information",
+    "conclusion": "HDSD achieves state-of-the-art results",
+    "methodology": "Hierarchical Dual-Subspace Decoupling framework",
+    "key_findings": "HDSD achieves state-of-the-art results"
+  }
+}

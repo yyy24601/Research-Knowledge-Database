@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2610.07842",
+  "doi": null,
+  "title": "Privileged Context as Drift in On-Policy Self-Distillation",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "regularization"
+  ],
+  "paper_id": "6dd0a71bef0850ca23f472c5",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2610.07842v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.07842v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.07842",
+  "source_sha256": "76444f35d2341efb27535be900d050ec7173e5e065f1bc2266329674c7d05b59",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We study how privileged context affects policy drift.",
+    "research_question": "We study how the choice of privileged context affects policy drift.",
+    "motivation": "to reduce catastrophic forgetting",
+    "novelty": "We study how the choice of privileged context affects policy drift.",
+    "conclusion": "We study how the choice of privileged context affects policy drift.",
+    "contributions": "We study how the choice of privileged context affects policy drift.",
+    "key_findings": "We study how the choice of privileged context affects policy drift."
+  }
+}

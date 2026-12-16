@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2609.29329",
+  "doi": null,
+  "title": "Hyperbolic Multimodal Continual Learning: A Closest-Admissible Solution",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "6a26dac39444b3f267fa936e",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2609.29329v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.29329v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.29329",
+  "source_sha256": "6b7cff5c53e999d96a75b1eac14d8b8cdc19536062781d08ad24281c6f49796b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a joint closest-admissible correction that preserves the shared rotation best matching the candidate modal updates.",
+    "research_problem": "Hyperbolic Multimodal Continual Learning",
+    "research_question": "We address this gap with Hyperbolic Multimodal Continual Learning (HMCL)",
+    "novelty": "We propose a joint closest-admissible correction that preserves the shared rotation best matching the candidate modal updates.",
+    "conclusion": "We propose a joint closest-admissible correction that preserves the shared rotation best matching the candidate modal updates.",
+    "research_gap": "We propose a joint closest-admissible correction that preserves the shared rotation best matching the candidate modal updates",
+    "key_insight": "Hyperbolic Multimodal Continual Learning",
+    "contributions": "Hyperbolic Multimodal Continual Learning",
+    "methodology": "Hyperbolic Multimodal Continual Learning"
+  }
+}

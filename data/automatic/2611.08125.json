@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2611.08125",
+  "doi": null,
+  "title": "ProtoGestalt: Interpretable Prototypes for Facial Phenotyping and Diagnosis of Rare Genetic Disorders",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "672f8b14da4ed0c084a53517",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2611.08125v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.08125v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.08125",
+  "source_sha256": "3cc04fb3dddf898bf32bba9f17daece239d1d861fb9eb646ea600115b280d14d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "ProtoGestalt provides a novel interpretable framework for facial phenotyping, rare-disease screening, and syndrome identification.",
+    "conclusion": "ProtoGestalt provides an interpretable alternative that links predictions to anatomically meaningful facial regions",
+    "key_findings": "ProtoGestalt provides a novel interpretable framework for facial phenotyping, rare-disease screening, and syndrome identification."
+  }
+}

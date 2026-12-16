@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2603.21217",
+  "doi": null,
+  "title": "Reframing Long-Tailed Learning via Loss Landscape Geometry",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "66dd3abcf936055f92d3dfe5",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2603.21217v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.21217v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.21217",
+  "source_sha256": "8db01b84b90229fe8c3186a61cc4467df3ff0986ee477fa60b37f2d95e566bb5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a continuous learning inspired framework to prevent \"tail performance degradation\" on long-tail data distributions.",
+    "research_problem": "Balancing performance trade-off on long-tail data distributions",
+    "research_question": "balancing performance trade-off on long-tail data distributions",
+    "motivation": "to avoid \"tail performance degradation\"",
+    "novelty": "A continuous learning inspired framework to prevent \"tail performance degradation\"",
+    "conclusion": "A continuous learning inspired framework to prevent \"tail performance degradation\"",
+    "research_gap": "A continuous learning inspired framework to prevent \"tail performance degradation\"",
+    "contributions": "A continuous learning inspired framework to prevent \"tail performance degradation\"",
+    "key_findings": "A continuous learning inspired framework to prevent \"tail performance degradation\""
+  }
+}

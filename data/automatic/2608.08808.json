@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2608.08808",
+  "doi": null,
+  "title": "AdapterMoE: A Two-Stage Hard-Routing Mixture-of-Experts Architecture for Multi-Crop Disease Recognition with Calibrated Rejection and Incremental Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "continual-learning",
+    "expert-routing",
+    "modular",
+    "parameter-efficient",
+    "uncertainty"
+  ],
+  "paper_id": "6af93a93cb98e353f0161581",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2608.08808v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.08808v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.08808",
+  "source_sha256": "34e3b669456f4abf363ea3186bfc22da412c455dbd686190b8d12961c7b04bcd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "AdapterMoE achieves accuracy statistically indistinguishable from the best baselines",
+    "key_findings": "AdapterMoE achieves accuracy statistically indistinguishable from the best baselines"
+  }
+}

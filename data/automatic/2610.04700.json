@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2610.04700",
+  "doi": null,
+  "title": "Decouple, Purify and Unite: Semantic-Structural Prototype Learning for Federated Medical Segmentation",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "federated-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "6827e6a9157cdcc6e3f5ebed",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2610.04700v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.04700v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.04700",
+  "source_sha256": "57dd114ca72df673617d55b1bf723c3e70881f3bb8cc507bf92147205080e670",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose FedBCS+, federated decoupled contextual alignment with style-purified aggregation.",
+    "research_question": "We propose FedBCS+, federated decoupled contextual alignment with style-purified aggregation.",
+    "motivation": "A federated decoupled contextual alignment with style-purified aggregation",
+    "novelty": "FedBCS+ achieves the highest mean Dice among the compared methods",
+    "conclusion": "We propose FedBCS+, federated decoupled contextual alignment with style-purified aggregation.",
+    "research_gap": "We propose FedBCS+, federated decoupled contextual alignment with style-purified aggregation.",
+    "key_findings": "We propose FedBCS+, federated decoupled contextual alignment with style-purified aggregation."
+  }
+}

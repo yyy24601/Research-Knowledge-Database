@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2611.31053",
+  "doi": null,
+  "title": "ReWeave: Emergent Physical Task Topologies for Embodied Harness Optimization and Cross-Task Meta-Distillation",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "regularization"
+  ],
+  "paper_id": "669ab439414c486a453e90a8",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2611.31053v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.31053v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.31053",
+  "source_sha256": "df7823f49787b1672b232775197b2d8b9e56d7864c6c37a30fa3f5fbdbc9aad3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "ReWeave improves held-out success"
+  }
+}

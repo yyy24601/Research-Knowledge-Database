@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2611.26252",
+  "doi": null,
+  "title": "The Stability Gap in Continual Reinforcement Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "6d3285ae2bbea9fafc45daa2",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2611.26252v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.26252v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.26252",
+  "source_sha256": "1dece9147d1ffce867b630c237f8d08f85f92ea5b1d7a981641f61a86af4a319",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "Continual reinforcement learning (CRL)",
+    "contributions": "A simple CRL benchmark"
+  }
+}

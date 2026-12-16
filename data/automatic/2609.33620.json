@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2609.33620",
+  "doi": null,
+  "title": "Learning Dynamics of Continual Learning: A Unified View of Data Attribution, Forgetting, and Plasticity Loss",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "6b1288c37734e48843db3c14",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2609.33620v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.33620v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.33620",
+  "source_sha256": "7bff545effed9d47d2fa53998ad03525ea656d205b3cf13dc062b32beb6e8457",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to understand the dynamics of learning"
+  }
+}

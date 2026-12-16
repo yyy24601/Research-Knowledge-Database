@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2606.02172",
+  "doi": null,
+  "title": "Closing the Alignment-Maturity Gap in Federated Prototype Learning",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "federated-learning",
+    "prototype-learning",
+    "representation-learning"
+  ],
+  "paper_id": "6adda0ae566a935fef787e46",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2606.02172v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.02172v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.02172",
+  "source_sha256": "9e611c5f350bfa6a157a135e1ce859d67a0985a109a9290e0dbaeacf5b7bde35",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Learning discriminative visual representations from distributed, heterogeneous data",
+    "motivation": "A framework for federated representation learning"
+  }
+}

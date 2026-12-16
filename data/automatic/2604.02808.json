@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2604.02808",
+  "doi": null,
+  "title": "CMCC-ReID: Cross-Modality Clothing-Change Person Re-Identification",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "6989cc178bd066811836c927",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2604.02808v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.02808v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.02808",
+  "source_sha256": "32544ae0da426e9035d984e079ca88674236b8eece880249af913ca232f388eb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Cross-Modality Clothing-Change Re-Identification (CMCC-ReID)",
+    "motivation": "To address the dual heterogeneity of long-term surveillance",
+    "key_insight": "Progressive Identity Alignment Network",
+    "contributions": "Progressive Identity Alignment Network",
+    "methodology": "Progressive Identity Alignment Network",
+    "key_findings": "Progressive Identity Alignment Network"
+  }
+}

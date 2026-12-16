@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2601.06392",
+  "doi": null,
+  "title": "Continual Quantum Architecture Search with Tensor-Train Encoding: Theory and Applications to Signal Processing",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "6b2d5ce6dd349fa8eec9aaf0",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2601.06392v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.06392v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.06392",
+  "source_sha256": "e71e31f4080172e3280dbcb141ac5e559b24c8d72745fc96a06c027d6e14b95e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve quantum architecture search"
+  }
+}

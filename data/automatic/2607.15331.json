@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2607.15331",
+  "doi": null,
+  "title": "Training-Free Open-Vocabulary 3D Point-Cloud Segmentation on the Generalized Few-Shot Benchmark",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "696438f924a56675bb0efd3c",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2607.15331v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.15331v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.15331",
+  "source_sha256": "70461ea6c980dced1cd2de6747f6f4dc7f7405635db82628e7ed8a79c315b239",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Generalized few-shot 3D point-cloud segmentation",
+    "key_insight": "Generalized few-shot 3D point-cloud segmentation"
+  }
+}

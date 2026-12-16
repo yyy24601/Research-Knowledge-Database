@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2609.29194",
+  "doi": null,
+  "title": "Continuous Online Fault Detection for Mobile Robots via Adaptive Edge Models",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "6892043d82e7e4e2313c8286",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2609.29194v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.29194v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.29194",
+  "source_sha256": "b4435f8e910c361199eabc625ef65ff1c0b5ea2a05645d493bc2ed8a9e0a3557",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A teacher-student distillation framework for real-time anomaly detection on mobile robots.",
+    "research_problem": "A teacher-student distillation framework for real-time fault detection on mobile robots",
+    "research_question": "A teacher-student distillation framework for real-time fault detection",
+    "motivation": "A teacher-student distillation framework for real-time fault detection",
+    "novelty": "A teacher-student distillation framework for real-time anomaly detection",
+    "conclusion": "A teacher-student distillation framework for real-time anomaly detection on mobile robots",
+    "key_insight": "A teacher-student distillation framework for real-time anomaly detection on mobile robots",
+    "contributions": "A teacher-student distillation framework for real-time anomaly detection on mobile robots",
+    "methodology": "Offline-to-online distillation",
+    "key_findings": "A teacher-student distillation framework for real-time anomaly detection"
+  }
+}

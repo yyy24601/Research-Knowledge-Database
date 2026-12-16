@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2611.25756",
+  "doi": null,
+  "title": "Self-Supervised Operator Learning for Channel Estimation in Fluid Antenna Systems",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "6e0f40e7bf7bb3235d390951",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2611.25756v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.25756v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.25756",
+  "source_sha256": "ca2464c0fc5c9b5da0340e0b706cc0d40a499dcf277254cbcd992fd6ae0d5608",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Self-supervised Fourier Neural Operators",
+    "research_question": "A self-supervised framework for Fourier neural operators",
+    "motivation": "A self-supervised framework for Fourier neural operators",
+    "conclusion": "We develop a self-supervised framework that trains the Fourier neural operators directly from noisy sub-sampled pilots without any labeled channel fields.",
+    "research_gap": "A self-supervised framework that trains the Fourier neural operators directly from noisy sub-sampled pilots without any labeled channel fields",
+    "contributions": "Self-supervised training of Fourier neural operators",
+    "methodology": "Self-supervised training of Fourier neural operators",
+    "key_findings": "A self-supervised framework that trains the Fourier neural operators directly from noisy sub-sampled pilots without any labeled channel fields"
+  }
+}
