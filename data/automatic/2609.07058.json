@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2609.07058",
+  "doi": null,
+  "title": "CNsEMD: An Expert-Annotated Multi-Field-Strength MRI Dataset and a Hyperspherical Manifold Network for Multimodal Cranial Nerve Parcellation",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "b6195466fce79e47b18ed1b3",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2609.07058v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.07058v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.07058",
+  "source_sha256": "a4eb5bab63ebecf2f1ff899e56545c6ef45bde46e3142ca7403dbd2ccc110a9f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a projective hyperspherical manifold network for cranial nerve parcellation from multimodal magnetic resonance imaging (MRI) and propose a geometry-consistent solution for cranial nerve parcellation",
+    "research_problem": "Accurate CN parcellation from multimodal magnetic resonance imaging",
+    "research_question": "Accurate CN parcellation from multimodal magnetic resonance imaging",
+    "motivation": "to improve CN parcellation",
+    "conclusion": "We propose a geometry-consistent solution for multimodal CN parcellation",
+    "research_gap": "A geometry-consistent solution for CN parcellation across diverse MRI acquisitions",
+    "key_insight": "A geometry-consistent solution for CN parcellation",
+    "key_findings": "A geometry-consistent solution for CN parcellation"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2607.20511",
+  "doi": null,
+  "title": "SiGMA: Sign-Guided Merging and Adaptation for Multimodal Continual Instruction Tuning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "expert-routing",
+    "model-merging",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "bab2990b56dc137970c7e30d",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2607.20511v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.20511v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.20511",
+  "source_sha256": "0073dce810eb56bd8febf5603334f664f6d6acb9e4706b384896e79573359197",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to address negative interference",
+    "novelty": "SiGMA significantly reduces negative interference"
+  }
+}

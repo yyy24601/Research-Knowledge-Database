@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2605.04234",
+  "doi": null,
+  "title": "Disentangled Learning Improves Implicit Neural Representations for Medical Reconstruction",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "representation"
+  ],
+  "paper_id": "b8c21d462ea0e350eb676488",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2605.04234v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.04234v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.04234",
+  "source_sha256": "e4da5fa4d41cfdc83f45f82fab570014247afc67ef3cf22181632ae91363e225",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "DisINR is a novel framework for generative neural representations that explicitly disentangles shared and subject-specific representations."
+  }
+}

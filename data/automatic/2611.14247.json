@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2611.14247",
+  "doi": null,
+  "title": "Personalized Affective Perception via Continual Learning in Human-Agent Negotiation",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "b44e9c147598714ac5e6d475",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2611.14247v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.14247v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.14247",
+  "source_sha256": "5c436bb7012ccb04233a5fef7160bff3db3388a5934e8d8724ed5f414cd31212",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A Continual Learning with Imagination for Facial Expression Recognition (CLIFER) for Real-Time Negotiation",
+    "research_problem": "A Continual Learning with Imagination for Facial Expression Recognition (CLIFER) for Real-Time Negotiation",
+    "research_question": "A self-interested intelligent agent that negotiates with humans",
+    "motivation": "Achieve a more effective effect-adaptive negotiation strategy",
+    "novelty": "A Continual Learning with Imagination for Facial Expression Recognition (CLIFER) for affect-adaptive negotiation",
+    "conclusion": "We propose a Continual Learning with Imagination for Facial Expression Recognition (CLIFER) for affect-adaptive negotiation.",
+    "research_gap": "A Continual Learning with Imagination for Facial Expression Recognition (CLIFER) for affect-adaptive negotiation",
+    "key_insight": "A Continual Learning with Imagination for Facial Expression Recognition (CLIFER) for affect-adaptive negotiation",
+    "contributions": "A Continual Learning with Imagination for Facial Expression Recognition",
+    "methodology": "A Continual Learning with Imagination for Facial Expression Recognition (CLIFER)",
+    "key_findings": "A Continual Learning with Imagination for Facial Expression Recognition (CLIFER) for Real-Time Negotiation"
+  }
+}

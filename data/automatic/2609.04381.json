@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2609.04381",
+  "doi": null,
+  "title": "What Do Scan-Derived Class Prototypes Add? Disentangling Supervision, Prototype Content and Query Protocol in Recognition over Frozen Foundation Features",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "b8c9804c3815c990e395ecd8",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2609.04381v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.04381v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.04381",
+  "source_sha256": "fa4c1b71625f49f21a4a89cf3f4d6fc618126311967efde6d172fd0268008de5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A scan supplies labeled images and a geometric reference",
+    "motivation": "A scan supplies labeled images and a geometric reference",
+    "novelty": "The auditor separates prototype content, label supervision and query protocol",
+    "conclusion": "The auditor separates prototype content, label supervision and query protocol",
+    "contributions": "A scan supplies labeled images and a geometric reference"
+  }
+}

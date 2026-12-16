@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2603.24181",
+  "doi": null,
+  "title": "Unlocking Few-Shot Capabilities in LVLMs via Prompt Conditioning and Head Selection",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "b49c1cbee21c38217f69876f",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2603.24181v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.24181v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.24181",
+  "source_sha256": "54197be73cfc6516d2283493e17f7f9d54afa53c0604d7fb9f5c86e5791318ce",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new classifier for large vision language models that improves visual feature class separability at inference and improves the model itself at zero-shot and few-shot classification.",
+    "research_problem": "A novel classifier for large vision language models"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2605.11659",
+  "doi": null,
+  "title": "Reviving In-domain Fine-tuning Methods for Source-Free Cross-domain Few-shot Learning",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "b9920db8e7afecb0917a80db",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2605.11659v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.11659v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.11659",
+  "source_sha256": "9a0960845e63b7331a10692e330f507188a323fcfe892f0b81a6e8fc5199fe2b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Cross-Domain Few-Shot Learning (CDFSL)",
+    "research_question": "Identify the advantages of adapter-based methods",
+    "motivation": "to make those effective in-domain methods competitive again in CDFSL"
+  }
+}

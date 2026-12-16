@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2609.33176",
+  "doi": null,
+  "title": "ABO-Med: Accelerated Bilevel Optimization for Few-Shot Medical Image Classification",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "meta-learning"
+  ],
+  "paper_id": "b66f1e7b1d9174579a063347",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2609.33176v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.33176v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.33176",
+  "source_sha256": "b6fa312a6abe127f9d6e22ec2cb61997ac2a6c6d519b418211b1a5a92cd5d7f6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "ABO-Med is a scalable, model-agnostic meta-learning framework for few-shot learning.",
+    "novelty": "ABO-Med outperforms prior baselines on several public medical datasets",
+    "conclusion": "ABO-Med is a scalable instantiation of MAML-type meta-learning",
+    "key_findings": "ABO-Med outperforms prior baselines on several public medical datasets"
+  }
+}

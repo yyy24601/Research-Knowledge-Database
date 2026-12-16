@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2610.24122",
+  "doi": null,
+  "title": "HAVANA: A Hierarchical Video-Action Model for Vision-Language Navigation",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "b4f59199c1f14404b1c1d438",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2610.24122v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.24122v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.24122",
+  "source_sha256": "6f11923eba765ce58d2e74ba50b6ec6ace70736f193268b7edc18a228de0257a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "HAVANA decouples predictive reasoning from reactive local planning"
+  }
+}

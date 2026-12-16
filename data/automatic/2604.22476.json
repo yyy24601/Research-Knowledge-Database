@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2604.22476",
+  "doi": null,
+  "title": "All Eyes on the Workflow: Automated and Efficient Event Discovery from Video Streams",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "b928b49a459c1415935b167b",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2604.22476v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.22476v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.22476",
+  "source_sha256": "27e8caec0a8433e9e3de63b7cbe99099565b4836a5cfacd3f5597a68d139768e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A method for extracting event data from video.",
+    "research_question": "Extracting event data from videos",
+    "motivation": "To help process mining organizations"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2603.02281",
+  "doi": null,
+  "title": "Quantum-Inspired Fine-Tuning for Few-Shot AIGC Detection via Phase-Structured Reparameterization",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "b9e40ab5395eb32973248d67",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2603.02281v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.02281v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.02281",
+  "source_sha256": "f6fdfee7616aa8979ed6f9241ccbc0a9c366a59f15c88cbdd8441df6ce0c4163",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "Q-LoRA outperforms standard LoRA by over 5% accuracy",
+    "contributions": "Q-LoRA outperforms standard LoRA by over 5% accuracy"
+  }
+}

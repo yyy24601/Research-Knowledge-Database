@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2601.12931",
+  "doi": null,
+  "title": "Online Continual Learning for Time Series: a Natural Score-driven Approach",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "b746e0e6302209270ffb9d86",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2601.12931v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.12931v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.12931",
+  "source_sha256": "a0b42f29eb190061346b7e5d06f441fe35ce1d257ee6f5dafbd8f7a35b474649",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new approach to time series forecasting, combining neural network optimization with a replay buffer and a dynamic scale heuristic.",
+    "novelty": "A robust optimizer and a dynamic scale heuristic",
+    "key_insight": "A neural network optimization framework for time series forecasting",
+    "key_findings": "Natural Score-driven Replay"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2605.28642",
+  "doi": null,
+  "title": "Parameter- and Bandwidth-Efficient Edge--cloud Many-to-Many Speech-to-Text Translation",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "b89da2fa72f8209b48216344",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2605.28642v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.28642v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.28642",
+  "source_sha256": "58759814dc6f9611f77fc71e7acb918e5b7779b255438b79e55d4d1814707edc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Edge--cloud Speech Recognition and Translation",
+    "research_question": "We propose Edge--cloud Speech Recognition and Translation (ESRT)",
+    "motivation": "to improve multilingual balance",
+    "conclusion": "We propose Edge--cloud Speech Recognition and Translation (ESRT)",
+    "research_gap": "We propose Edge--cloud Speech Recognition and Translation (ESRT)",
+    "key_insight": "Edge--cloud Speech Recognition and Translation",
+    "contributions": "Edge--cloud Speech Recognition and Translation",
+    "methodology": "Edge--cloud Speech Recognition and Translation",
+    "key_findings": "We propose Edge--cloud Speech Recognition and Translation (ESRT)"
+  }
+}

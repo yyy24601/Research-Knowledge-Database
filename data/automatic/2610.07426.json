@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2610.07426",
+  "doi": null,
+  "title": "AccentCL: Robust Accent Classification with Incremental Expansion",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "modular"
+  ],
+  "paper_id": "b5840a21667694d5f299bafc",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2610.07426v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.07426v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.07426",
+  "source_sha256": "c781691f28a91593182bfa4d11ab58b47054c71c445c4bee9bd4c4ebc3ab03f2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A class-incremental learning framework for English accent classification",
+    "key_findings": "AccentCL is robust to class imbalance and cross-corpus domain shift."
+  }
+}

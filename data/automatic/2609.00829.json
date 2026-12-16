@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2609.00829",
+  "doi": null,
+  "title": "HarnessEvolve: Learning from Reference Trajectories for Reliable Agent Self-Evolution",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "b58f3e8d22f412e2d1df9d01",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2609.00829v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.00829v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.00829",
+  "source_sha256": "ebbbeba908a5a05530a86fa6e99d95141fb3cc77cfba640f1e06b648a80e7bfb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To improve self-evolving agents",
+    "novelty": "HarnessEvolve overcomes credit assignment failure by generating reference trajectories and aligning failed executions against them to reveal systematic failure patterns."
+  }
+}

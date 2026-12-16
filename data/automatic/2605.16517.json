@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2605.16517",
+  "doi": null,
+  "title": "Customizing an LLM for Enterprise Software Engineering",
+  "year": 2026,
+  "venue": "Proceedings of the 41st IEEE/ACM International Conference on Automated Software Engineering",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "b3ff0a52bda232437e0c5156",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2605.16517v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.16517v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.16517",
+  "source_sha256": "6dd1148b51a9c7d5217c1015c6c0b0289b42c2d7f47b6fa0d3dc7289ed4e47f1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to unlock additional tool possibilities for enterprise software engineering",
+    "key_findings": "A large-scale blind A/B study across 29,000 developers"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2607.11112",
+  "doi": null,
+  "title": "CA-DGCL: Dynamic Graph Continual Learning via Condensation and Attachment",
+  "year": 2026,
+  "venue": "IEEE International Conference on Systems, Man, and Cybernetics (SMC)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "b45b05d417456ea43e285f97",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2607.11112v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.11112v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.11112",
+  "source_sha256": "5c84a9afff72b646fe6d0b80a2cf78914c4b9bf9a6dc28e70337f558aff08d2f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to address catastrophic forgetting in dynamic graphs"
+  }
+}

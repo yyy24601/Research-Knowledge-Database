@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2609.17398",
+  "doi": "10.6028/nist.sp.1329plaba-ntu_nlp",
+  "title": "Enhancing Accessibility of Medical Texts through Large Language Model-Driven Plain Language Adaptation",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "b4dc5de11a217e0ffbd122dd",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2609.17398v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.17398v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.17398",
+  "source_sha256": "57dd25e990fc0a4ca9e9bc03254524c4113dce2958112a7b9595e21068071600",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We leverage large language models to improve adaptability and robustness in PLA tasks.",
+    "research_problem": "Making complex healthcare information more accessible through automated Plain Language Adaptation",
+    "motivation": "To make complex healthcare information more accessible",
+    "novelty": "A novel approach to text simplification",
+    "key_insight": "A novel approach to text simplification",
+    "contributions": "Using Large Language Models",
+    "methodology": "A large language model",
+    "key_findings": "A novel approach to text simplification"
+  }
+}

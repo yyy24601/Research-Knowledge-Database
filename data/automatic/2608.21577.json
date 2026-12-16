@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2608.21577",
+  "doi": null,
+  "title": "Anchoring Bias: A Persistent Fairness Backdoor Attack against MLLMs under Continual Learning",
+  "year": 2026,
+  "venue": "Proceedings of the 35th ACM International Conference on Information and Knowledge Management",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "ba50cde861410c4e93002ac2",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2608.21577v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.21577v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.21577",
+  "source_sha256": "63004b8108e193ddea93a97dd05a49549ba1693b359683aa53ec2aabb55f1e78",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Persistent Fairness Backdoor Attack",
+    "motivation": "to inject persistent and group-specific discrimination into MLLMs",
+    "novelty": "Persistent Fairness Backdoor Attack",
+    "conclusion": "Persistent Fairness Backdoor Attack",
+    "research_gap": "Persistent Fairness Backdoor Attack",
+    "key_insight": "Persistent Fairness Backdoor Attack",
+    "contributions": "Persistent Fairness Backdoor Attack",
+    "methodology": "Persistent Fairness Backdoor Attack",
+    "key_findings": "Persistent Fairness Backdoor Attack"
+  }
+}

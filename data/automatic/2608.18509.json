@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2608.18509",
+  "doi": null,
+  "title": "Characterization of Minimal Degenerate Zero-One Reaction Networks",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "b98b5cb0244bf95a888df2f6",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2608.18509v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.18509v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.18509",
+  "source_sha256": "1b99dddf3409328e96bca4797498e1590cfa925d8b77cdfd7b5f20077902d9dd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A complete classification of two-dimensional zero-one networks.",
+    "research_problem": "A fundamental problem in the algebraic study of biochemical reaction networks",
+    "research_question": "A fundamental problem in the algebraic study of biochemical reaction networks",
+    "motivation": "A fundamental problem in the algebraic study of biochemical reaction networks",
+    "novelty": "A complete classification of two-dimensional zero-one networks",
+    "conclusion": "A complete classification of two-dimensional zero-one networks",
+    "key_insight": "A fundamental problem in the algebraic study of biochemical reaction networks",
+    "contributions": "A complete classification of two-dimensional zero-one networks",
+    "key_findings": "A complete classification of two-dimensional zero-one networks"
+  }
+}

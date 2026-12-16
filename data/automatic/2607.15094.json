@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2607.15094",
+  "doi": null,
+  "title": "AlphaWiSE: Adaptive Weight Interpolation for Continual Multimodal Representation Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "representation"
+  ],
+  "paper_id": "b56e445d4649022986ea0f4d",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2607.15094v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.15094v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.15094",
+  "source_sha256": "ec3035f6331e78b2b705120c8bd3624706cc5ac764b52324a3f1878cbcfc060f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the architecture and inference cost of a single backbone"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2610.03149",
+  "doi": null,
+  "title": "Learning While Inferring: Local and Parallel Learning for Edge SNNs across Sensing Modalities",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "b4d56486c1528bedf689d26e",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2610.03149v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.03149v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.03149",
+  "source_sha256": "50c83ce1d38330d25cc6f375c80c4eac021e4a5ead28f5408c8e62ee1a96f634",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a bidirectional Spike-Based Distillation principle that allows edge SNNs to learn while inferring.",
+    "research_problem": "Bidirectional Spike-Based Distillation",
+    "motivation": "To learn while inferring",
+    "novelty": "Bidirectional Spike-Based Distillation",
+    "key_insight": "Bidirectional Spike-Based Distillation",
+    "contributions": "Bidirectional Spike-Based Distillation",
+    "methodology": "Bidirectional Spike-Based Distillation",
+    "key_findings": "Bidirectional Spike-Based Distillation"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2603.09678",
+  "doi": null,
+  "title": "EsoLang-Bench: Evaluating Genuine Reasoning in Large Language Models via Esoteric Programming Languages",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "b8e108cb86e6f076752dd652",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2603.09678v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.09678v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.09678",
+  "source_sha256": "7db7690bc0fed6d6e62bed83cf3f6640c5e3ae8d0556c388e20509482b004568",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a benchmark for LLM performance on unfamiliar programming languages.",
+    "research_question": "The familiarity of esoteric languages",
+    "motivation": "To study LLM performance on unfamiliar programming languages",
+    "conclusion": "We find a dramatic capability gap in esoteric programming languages"
+  }
+}

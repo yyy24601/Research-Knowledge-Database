@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2607.28050",
+  "doi": null,
+  "title": "IndustryForge-27B: A Domain-Enhanced Multimodal Foundation Model for Industrial CAD",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "b5db8f422b09a9e5f30f6f65",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2607.28050v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.28050v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.28050",
+  "source_sha256": "dbd00c182f8004c15e778d29a26cf8d550d72271736eda85b3bdbfeea18b9f30",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to build a full-stack industrial agent"
+  }
+}

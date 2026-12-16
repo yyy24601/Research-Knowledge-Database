@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2602.06586",
+  "doi": null,
+  "title": "Degradation of Feature Space in Continual Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "b8be7b4f9066c3372c3c8c43",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2602.06586v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.06586v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.06586",
+  "source_sha256": "b7987f3c5c73c930406e5459386b68b16c9e02b3f592ae381c90980f77e1a105",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel approach to the problem of isotropy in continuous learning.",
+    "research_question": "Does isotropy improve representation quality in continual learning?",
+    "motivation": "to improve representation quality in continual learning",
+    "novelty": "promoting feature-space isotropy can enhance representation quality in continual learning",
+    "key_insight": "promoting feature-space isotropy"
+  }
+}

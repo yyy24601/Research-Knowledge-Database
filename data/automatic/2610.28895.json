@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2610.28895",
+  "doi": null,
+  "title": "CSD: Common-Support Distillation for Cross-Tokenizer Knowledge Transfer",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "regularization",
+    "transfer"
+  ],
+  "paper_id": "b806425ce0e9ef5b4e49e866",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2610.28895v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.28895v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.28895",
+  "source_sha256": "0bb8122f8e177f41cecd3fa16f42fec966eb5ef96230dea68b30b600a9546e97",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A unified logits-based framework for a single objective to match the induced distributions of a student to a shared support.",
+    "motivation": "A unified logits-based framework for cross-tokenizer distillation",
+    "novelty": "CSD achieves the highest average performance among the evaluated cross-tokenizer methods",
+    "conclusion": "We introduce Common-Support Distillation (CSD)"
+  }
+}

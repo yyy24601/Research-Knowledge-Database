@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2611.19276",
+  "doi": null,
+  "title": "ReCALM: A Residual-enhanced Crowdsourced Analytic Learning Mechanism for Distributed Continual Service Construction",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "representation-learning"
+  ],
+  "paper_id": "ba95b17815ddc37c38be61a8",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2611.19276v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.19276v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.19276",
+  "source_sha256": "7b4955af4d0ee73f55e0de29e087527c38ed02a9d9995ca662c2a43572b80aad",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the performance of distributed continual service architectures",
+    "novelty": "ReCALM achieves deep nonlinear invariance for distributed continual service construction"
+  }
+}

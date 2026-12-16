@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2605.01295",
+  "doi": null,
+  "title": "Autonomous Drift Learning in Data Streams: A Unified Perspective",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "b7857e35e9e14ee2205ff962",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2605.01295v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.01295v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.01295",
+  "source_sha256": "7caa4dcd662093ee641defc550f0838237bd718d32cb152b6c5bd2365e1d921f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to address the challenges of self-evolving learning systems"
+  }
+}

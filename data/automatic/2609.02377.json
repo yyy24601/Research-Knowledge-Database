@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2609.02377",
+  "doi": null,
+  "title": "ProSR: Semantic-Prototype-Guided Discrete Modeling for Physically Consistent SAR Super-Resolution",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "prototype-learning",
+    "self-supervised-learning"
+  ],
+  "paper_id": "baaf12a5f92a4c90c446bb83",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2609.02377v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.02377v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.02377",
+  "source_sha256": "9772170d3637c0fa3b8494a49e0a46200dbcb6aff8fb6553e26164c0c50ad071",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Semantic Prototype-Guided Super-Resolution",
+    "research_question": "Semantic Prototype-Guided Super-Resolution",
+    "motivation": "Semantic Prototype-Guided Super-Resolution",
+    "novelty": "Semantic Prototype-Guided Super-Resolution",
+    "conclusion": "Semantic Prototype-Guided Super-Resolution",
+    "key_insight": "Semantic Prototype-Guided Super-Resolution",
+    "contributions": "Semantic Prototype-Guided Super-Resolution",
+    "methodology": "Semantic Prototype-Guided Super-Resolution",
+    "key_findings": "Semantic Prototype-Guided Super-Resolution"
+  }
+}

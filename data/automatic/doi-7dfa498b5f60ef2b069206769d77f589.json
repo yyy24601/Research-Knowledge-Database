@@ -1,0 +1,34 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1117/12.3116466",
+  "title": "Mitigating catastrophic forgetting in sequential one‑shot federated object detection via positive unlabelling",
+  "year": 2026,
+  "venue": "Artificial Intelligence for Security and Defence Applications IV",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "b9e7d6ea5708eb2b6e142ac9",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://doi.org/10.1117/12.3116466",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1117/12.3116466",
+  "source_provider": "crossref",
+  "source_identifier": "10.1117/12.3116466",
+  "source_sha256": "fc360814c1a2bab57ac42926a41b4c6a5807299fcfacab42c8d489dd035299be",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new approach to one-shot federated learning that improves object detection performance under highly unbalanced and highly unbalanced settings.",
+    "research_problem": "One-shot federated learning",
+    "motivation": "to improve one-shot federated object detection",
+    "novelty": "Positive unlabeling significantly outperforms EWC, KD, and nave sequential fine-tuning",
+    "conclusion": "Positive unlabeling improves one-shot federated object detection",
+    "contributions": "Positive unlabeling improves one-shot federated object detection",
+    "key_findings": "Positive unlabeling significantly outperforms EWC, KD, and nave sequential fine-tuning"
+  }
+}

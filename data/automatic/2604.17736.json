@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2604.17736",
+  "doi": null,
+  "title": "IncreFA: Breaking the Static Wall of Generative Model Attribution",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "b61da70d30772dfa1f433648",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2604.17736v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.17736v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.17736",
+  "source_sha256": "7974539d8add2d2e1350d46984e8978ba0b81baf967a519bc39751cbcbc1055d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to learn continuously as new generative models emerge",
+    "key_findings": "98.93% unseen detection"
+  }
+}

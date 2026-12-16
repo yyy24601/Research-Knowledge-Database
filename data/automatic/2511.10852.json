@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2511.10852",
+  "doi": "10.1016/j.jmsy.2026.04.004",
+  "title": "Adaptive Digital Twin of Sheet Metal Forming via Proper Orthogonal Decomposition-Based Koopman Operator with Model Predictive Control",
+  "year": 2026,
+  "venue": "Journal of Manufacturing Systems",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "b4ba03aea6b0eec396a86e0a",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2511.10852v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.10852v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.10852",
+  "source_sha256": "8d55705086f3f62c543b95c58af6feb4b054a5694693ba0d904405b77c7470e4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A framework for adaptive DT of nonlinear manufacturing systems that integrates Proper Orthogonal Decomposition with a Koopman operator for a linear lifted space for real-time decision-making via model predictive control.",
+    "research_problem": "adaptive DT of nonlinear manufacturing systems",
+    "research_question": "A framework for adaptive DT of nonlinear manufacturing systems",
+    "motivation": "to enable real-time prediction, monitoring, and control of complex processes",
+    "novelty": "A framework for adaptive DT of nonlinear manufacturing systems",
+    "conclusion": "A framework for adaptive DT of nonlinear manufacturing systems",
+    "research_gap": "A framework for adaptive DT of nonlinear manufacturing systems",
+    "contributions": "A framework for adaptive DT of nonlinear manufacturing systems",
+    "methodology": "A digital Twin DT framework",
+    "key_findings": "A framework for adaptive DT of nonlinear manufacturing systems"
+  }
+}

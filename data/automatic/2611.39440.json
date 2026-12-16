@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2611.39440",
+  "doi": null,
+  "title": "Multi-Spectrogram Test-Time Adaptation for Open-Set Underwater Acoustic Target Recognition on Recording-Ordered Streams",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "b4f5989fbd39c936484682dd",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2611.39440v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.39440v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.39440",
+  "source_sha256": "97ad242ba71621867905352fbcf4cc6e12b4dfc1ebb127d2ce4ee8b7cdf0b6d7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Multi-Spectrogram Test-Time Adaptation (MSTA) is a novel open-set continual test-time adaptation method for underwater acoustic target recognition.",
+    "research_problem": "Multi-Spectrogram Test-Time Adaptation",
+    "research_question": "Multi-Spectrogram Test-Time Adaptation",
+    "motivation": "Multi-Spectrogram Test-Time Adaptation",
+    "novelty": "Multi-Spectrogram Test-Time Adaptation",
+    "conclusion": "We propose Multi-Spectrogram Test-Time Adaptation (MSTA)",
+    "key_insight": "Multi-Spectrogram Test-Time Adaptation",
+    "contributions": "Multi-Spectrogram Test-Time Adaptation",
+    "methodology": "Multi-Spectrogram Test-Time Adaptation",
+    "key_findings": "Multi-Spectrogram Test-Time Adaptation"
+  }
+}

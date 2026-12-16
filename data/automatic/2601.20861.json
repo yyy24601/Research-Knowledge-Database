@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2601.20861",
+  "doi": null,
+  "title": "Evolutionary Strategies lead to Catastrophic Forgetting in LLMs",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "b448144c7cace45502d81237",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2601.20861v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.20861v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.20861",
+  "source_sha256": "bc6263afc7286a9ba365d2a00252eabae6cbc0f60c93b431b2e1eb7cee396022",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to explore the issue of forgetting in gradient-free algorithms"
+  }
+}

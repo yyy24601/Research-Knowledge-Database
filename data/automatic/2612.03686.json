@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2612.03686",
+  "doi": null,
+  "title": "TraffiCL: Regime-Aware Continual Learning for Traffic Forecasting",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "b8d5ba286b925c05bb8aa2b4",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2612.03686v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.03686v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.03686",
+  "source_sha256": "142e84393eb39d397bd6ec5cd24737a86c225cbc44225012be01736112a9ced9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a regime-aware continual learning framework for long-term traffic forecasting.",
+    "motivation": "A regime-aware continual learning framework for long-term traffic forecasting",
+    "contributions": "TraffiCL reduces the average normalized MAE of traffic forecasting"
+  }
+}

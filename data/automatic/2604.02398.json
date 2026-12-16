@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2604.02398",
+  "doi": "10.1016/j.jpdc.2026.105255.",
+  "title": "Improving MPI Error Detection and Repair with Large Language Models and Bug References",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "b6f5e959f8f2b5083fa1b083",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2604.02398v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.02398v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.02398",
+  "source_sha256": "b0838a743904f1b092bef8bec2c23af6db7b51c94c63570ecca02d5534ef06de",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We design a bug detection and repair technique to improve the accuracy of large language models by utilizing Few-Shot Learning (FSL), Chain-of-Thought reasoning, and Retrieval Augmented Generation (RA",
+    "research_problem": "bug detection and repair",
+    "motivation": "to improve error detection accuracy",
+    "novelty": "A bug detection and repair technique",
+    "key_insight": "A bug detection and repair technique",
+    "contributions": "bug detection and repair",
+    "methodology": "A bug detection and repair technique"
+  }
+}

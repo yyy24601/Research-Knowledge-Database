@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2610.25887",
+  "doi": null,
+  "title": "Rethinking Sparse-View 3D Gaussian Splatting: A Few-Shot Learning Perspective on Overfitting Prevention",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "b44962c303dec97ac100959f",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2610.25887v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.25887v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.25887",
+  "source_sha256": "b76188c2b69268aa36ea26eb85a9525d2c1c00628e547f7ef89f4e5b93b17c66",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Sparse-view novel view synthesis",
+    "motivation": "A few-shot learning perspective",
+    "key_insight": "A few-shot learning perspective",
+    "contributions": "A unified framework for systematic improvement of sparse-view 3DGS",
+    "methodology": "A few-shot learning perspective"
+  }
+}
