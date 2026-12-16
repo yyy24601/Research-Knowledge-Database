@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2607.23981",
+  "doi": null,
+  "title": "Multimodal Semantic-Probabilistic Objectness for Open World Object Detection",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "8c29c9a83ced8aa7eb3d1ebe",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2607.23981v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.23981v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.23981",
+  "source_sha256": "1d4f78ec6c217369ee96ead8e6cc309801ebeca564ed259c1aa9e39c344a7deb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A lightweight semantic calibration framework for Open-world object detection"
+  }
+}

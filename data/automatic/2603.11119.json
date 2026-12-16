@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2603.11119",
+  "doi": null,
+  "title": "Group Resonance Network: Learnable Prototypes and Multi-Subject Resonance for EEG Emotion Recognition",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "8c4c3280990fb936540cb7a9",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2603.11119v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.11119v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.11119",
+  "source_sha256": "737317a730aaae60ca494e7f1692c643aa876c69bf662783b6cb2926bd58b7f2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "The Group Resonance Network",
+    "novelty": "GRN consistently outperforms competitive baselines",
+    "key_findings": "GRN consistently outperforms competitive baselines"
+  }
+}

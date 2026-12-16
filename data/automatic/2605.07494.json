@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2605.07494",
+  "doi": null,
+  "title": "DIMoE-Adapters: Dynamic Expert Evolution for Continual Learning in Vision-Language Models",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "continual-learning",
+    "expert-routing",
+    "foundation-model",
+    "modular",
+    "parameter-efficient"
+  ],
+  "paper_id": "8ce62e0430a406b81b2ea8ef",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2605.07494v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.07494v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.07494",
+  "source_sha256": "2625688d0106ff2068174c2edb5c27f719d540e7d5bc38430aa6e47ec8b861e7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "DIMoE-Adapters is a dynamic expert evolution paradigm to balance stability and plasticity.",
+    "motivation": "to balance stability and plasticity"
+  }
+}

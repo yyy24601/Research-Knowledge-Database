@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2611.13262",
+  "doi": null,
+  "title": "Adaptive Residual Quantization for Memory-Efficient Temporal Action Segmentation",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "compression"
+  ],
+  "paper_id": "8cfc7e14d3f1ad59bc43b058",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2611.13262v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.13262v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.13262",
+  "source_sha256": "df29efbad6e861f4eb5fe27f340035498684647262807c8afe5499df97d49c22",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Adaptive Residual-Quantized Variational AutoEncoder",
+    "motivation": "A practical memory representation for TAS",
+    "novelty": "ARQ-VAE achieves a substantially improved storage-performance trade-off over previous replay and condensation methods",
+    "conclusion": "We propose a compact memory representation for TAS features and a promising direction for broader dataset condensation applications.",
+    "research_gap": "Adaptive Residual-Quantized Variational AutoEncoder",
+    "key_insight": "Adaptive Residual-Quantized Variational AutoEncoder",
+    "contributions": "Adaptive Residual-Quantized Variational AutoEncoder",
+    "methodology": "Adaptive Residual-Quantized Variational AutoEncoder"
+  }
+}

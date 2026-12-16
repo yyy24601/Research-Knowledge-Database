@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2603.02061",
+  "doi": null,
+  "title": "SINR Estimation under Limited Feedback via Online Convex Optimization",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "9110397e517c151230980394",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2603.02061v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.02061v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.02061",
+  "source_sha256": "a038af9a08f9b64669b1ecb4fea43182fed9fe03fe758cb39c719ff7c9ebf327",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel online convex optimization framework for estimating the user's signal-to-interference-plus-noise ratio.",
+    "methodology": "A novel online convex optimization framework"
+  }
+}

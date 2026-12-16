@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2609.04237",
+  "doi": null,
+  "title": "Rethinking Speech Codecs: From Compression to Autoregressive Generative Modeling",
+  "year": 2026,
+  "venue": "Proceedings of the 34th ACM International Conference on Multimedia",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "compression",
+    "model-compression"
+  ],
+  "paper_id": "90055d07b1339cdc6e077b80",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2609.04237v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.04237v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.04237",
+  "source_sha256": "aa8f0c51da5f3dfd1d17e08c7c68c9ee5981acff57633606db90d37729136cc7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel framework that explicitly aligns speech tokenization with autoregressive training",
+    "motivation": "To bridge the gap between speech discretization and generative modeling",
+    "novelty": "A novel framework that explicitly aligns speech tokenization with autoregressive training",
+    "research_gap": "A novel framework that explicitly aligns speech tokenization with autoregressive training",
+    "key_insight": "A novel framework that explicitly aligns speech tokenization with autoregressive training",
+    "contributions": "A novel framework that explicitly aligns speech tokenization with autoregressive training",
+    "methodology": "A novel framework that explicitly aligns speech tokenization with autoregressive training",
+    "key_findings": "A novel framework that explicitly aligns speech tokenization with autoregressive training"
+  }
+}

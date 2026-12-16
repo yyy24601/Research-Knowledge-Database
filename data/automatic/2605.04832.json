@@ -1,0 +1,41 @@
+{
+  "arxiv_id": "2605.04832",
+  "doi": null,
+  "title": "Replay-Based Continual Learning for Physics-Informed Neural Operators",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "continual-learning",
+    "replay",
+    "transfer-learning"
+  ],
+  "paper_id": "8efa63d30ffb23aee60fb533",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2605.04832v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.04832v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.04832",
+  "source_sha256": "f891c13c7ea22520ecbf0094c0f85d6a1d956940e884c1dfefd3ab8a96cdf52c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A simple yet effective replay-based continual learning strategy for neural operators with out-of-distribution data.",
+    "research_problem": "A simple yet effective replay-based continual learning strategy",
+    "research_question": "A simple yet effective replay-based continual learning strategy",
+    "motivation": "A simple yet effective replay-based continual learning strategy",
+    "novelty": "A simple yet effective replay-based continual learning strategy",
+    "conclusion": "A simple yet effective replay-based continual learning strategy",
+    "key_insight": "A simple yet effective replay-based continual learning strategy",
+    "contributions": "A simple yet effective replay-based continual learning strategy",
+    "methodology": "A simple yet effective replay-based continual learning strategy",
+    "key_findings": "A simple yet effective replay-based continual learning strategy"
+  }
+}

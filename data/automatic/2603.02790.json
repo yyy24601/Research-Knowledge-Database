@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2603.02790",
+  "doi": null,
+  "title": "Designing UNICORN: a Unified Benchmark for Imaging in Computational Pathology, Radiology, and Natural Language",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "9007627af6f3dce2cecb32a2",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2603.02790v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.02790v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.02790",
+  "source_sha256": "f9c7a0d415acb56032526a3bcf31e6f246160786f0027f62341f126788b9790d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to benchmark and compare model performance across all tasks",
+    "conclusion": "UNICORN is a fundamentally new benchmarking concept for medical foundation models"
+  }
+}

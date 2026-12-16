@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2609.28807",
+  "doi": null,
+  "title": "An Analysis of Streaming Deep Reinforcement Learning for Adaptive Continual Learning in Robotics",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "8f780680d80aff69c8fec41c",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2609.28807v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.28807v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.28807",
+  "source_sha256": "15f0dce810572369482b2860d22d948f56024bf74710931e70c781c8e1359f9b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "adaptive continual learning in robotics",
+    "key_insight": "stream-based deep reinforcement learning",
+    "contributions": "Adaptive continual learning in robotics",
+    "methodology": "stream-based deep reinforcement learning",
+    "limitations": "Streaming deep reinforcement learning for adaptive continual learning in robotics"
+  }
+}

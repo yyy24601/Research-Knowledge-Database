@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2607.18716",
+  "doi": null,
+  "title": "Continual Video-MLLM Adaptation over Evolving Domains",
+  "year": 2026,
+  "venue": "Proceedings of the 34th ACM International Conference on Multimedia",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "8cb224abd370872d7938f738",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2607.18716v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.18716v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.18716",
+  "source_sha256": "d9e60d9b457d38600bfa13e33cb806c39162ee37758006282ee7732e2ce05795",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Distribution-Aware Expert Routing",
+    "key_insight": "Distribution-Aware Expert Routing",
+    "contributions": "Distribution-Aware Expert Routing",
+    "methodology": "Distribution-Aware Expert Routing"
+  }
+}

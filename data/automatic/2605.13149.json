@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2605.13149",
+  "doi": null,
+  "title": "AcquisitionSynthesis: Targeted Data Generation using Acquisition Functions",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "90309239855cc0c7c787f124",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2605.13149v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.13149v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.13149",
+  "source_sha256": "be7168a27c6b545d43ad2b9f3b97aaca5e68a8f8f0dbedc40878e5bcf8a7ff7e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to train language models to generate higher-quality synthetic data"
+  }
+}

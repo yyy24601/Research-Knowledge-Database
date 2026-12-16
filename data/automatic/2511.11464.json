@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2511.11464",
+  "doi": "10.1109/ccnc65079.2026.11366367",
+  "title": "Adaptive Intrusion Detection for Evolving RPL IoT Attacks Using Incremental Learning",
+  "year": 2026,
+  "venue": "IEEE 23rd Consumer Communications &amp;amp; Networking Conference (CCNC)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "82110a7407e562c9b959d540",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2511.11464v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.11464v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.11464",
+  "source_sha256": "b9cda6191650e68dd7e484b38aa2c24f787b93d9134793a82019e29d5c128d4e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To improve intrusion detection in low-power and lossy networks",
+    "key_insight": "A scalable and adaptive strategy for intrusion detection in RPL-based IoT networks",
+    "methodology": "A scalable and adaptive strategy for intrusion detection in RPL-based IoT networks"
+  }
+}

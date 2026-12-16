@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2609.24625",
+  "doi": null,
+  "title": "Custom Named Entity Recognition and Topic Classification for Global Health Publications",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "90f02945eb79b8b3cf2f761c",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2609.24625v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.24625v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.24625",
+  "source_sha256": "fb9cad7000f1f675254ed631e1c90819c678a690c37ec9b3f25edf2e28f1c0f6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A meta-analysis of semantic tag discovery and named entity recognition.",
+    "research_problem": "Abstract: A meta-analysis of semantic tag discovery and named entity recognition.",
+    "motivation": "A meta-analysis of semantic tag discovery and topic classification.",
+    "novelty": "Abstract: A meta-analysis of semantic tag discovery and named entity recognition.",
+    "conclusion": "A meta-analysis of semantic tag discovery and topic classification.",
+    "research_gap": "Abstract: A meta-analysis of semantic tag discovery and topic classification in global health literature.",
+    "key_insight": "Abstract: A meta-analysis of semantic tag discovery and topic classification.",
+    "contributions": "A meta-analysis of semantic tag discovery and topic classification.",
+    "methodology": "A meta-analysis of semantic tag discovery and named entity recognition.",
+    "key_findings": "A meta-analysis of semantic tag discovery and named entity recognition."
+  }
+}

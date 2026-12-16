@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2612.22921",
+  "doi": null,
+  "title": "Where Does Forgetting Live in Actor-Critic? Component-Wise Diagnosis and Targeted Protection in Continual Reinforcement Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "8fcde1842924e9029a08c02b",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2612.22921v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.22921v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.22921",
+  "source_sha256": "9586cf2a6ff25ee3d7c320ae01ac8a1ef8d84a7e0bc4b9ca1a20c65a9a7b6057",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new method for determining the agent's forgetting.",
+    "key_findings": "COMPASS (Component-wise Protection Assignment)"
+  }
+}

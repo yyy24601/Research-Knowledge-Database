@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2603.02041",
+  "doi": null,
+  "title": "EstLLM: Enhancing Estonian Capabilities in Multilingual LLMs via Continued Pretraining and Post-Training",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "9114fcc7530a44324040bde9",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2603.02041v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.02041v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.02041",
+  "source_sha256": "30b145a5b40218594c97451b755d20a557fac5cad947bfce4f91a3691dd1f40b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We study continued pretraining (CPT) of Estonian language competence in multilingual language models, preserving English and general reasoning performance.",
+    "research_problem": "Continued pretraining improves Estonian language competence in multilingual language models",
+    "motivation": "Continued pretraining improves Estonian language competence",
+    "key_insight": "Continued pretraining can improve Estonian language competence in multilingual language models",
+    "contributions": "Continued pretraining improves Estonian language competence",
+    "key_findings": "Continuous pretraining improves Estonian language competence, reasoning, translation, and instruction-following in multilingual language models."
+  }
+}

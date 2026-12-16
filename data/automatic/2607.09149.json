@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2607.09149",
+  "doi": null,
+  "title": "Taxonomy Maintenance In The Wild Over Evolving Scholarly Data: Reliability, Efficiency, and Cost-Effectiveness",
+  "year": 2026,
+  "venue": "Proceedings of the ACM on Management of Data",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "817a676b7409574aaf2b43fd",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2607.09149v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.09149v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.09149",
+  "source_sha256": "9b55cc657ef7f6a9f7a9e8530935e2d98a0d639a247567cb0a4c8aa8b862cb67",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose GIST, a robust framework for maintaining evolving taxonomies.",
+    "conclusion": "GIST outperforms state-of-the-art baselines",
+    "key_findings": "GIST outperforms state-of-the-art baselines"
+  }
+}

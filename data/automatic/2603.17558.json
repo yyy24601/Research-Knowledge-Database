@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2603.17558",
+  "doi": null,
+  "title": "Zipper-LoRA: Dynamic Parameter Decoupling for Speech-LLM based Multilingual Speech Recognition",
+  "year": 2026,
+  "venue": "IEEE Transactions on Audio, Speech and Language Processing",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "8d818de38fbe48ba7330c184",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2603.17558v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.17558v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.17558",
+  "source_sha256": "7e191f061baa39a73c4c868e07ee5cf6571ad03df4a7b070de4339ca98cd84a9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to optimize speech recognition"
+  }
+}

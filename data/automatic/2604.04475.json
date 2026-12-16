@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2604.04475",
+  "doi": null,
+  "title": "Discrete Prototypical Memories for Federated Time Series Foundation Models",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "federated-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "8d9d46b7c125cb3eb1496468",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2604.04475v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.04475v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.04475",
+  "source_sha256": "1914cb19ba1f958fcf8215fc2f39232e55d4c91e553525bccff9e2199e5c4f10",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "federated learning for time series foundation models",
+    "research_question": "federated learning (FL)-based time series foundation models",
+    "novelty": "federated learning framework for time-series foundation models based on discrete prototypical memories"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2605.08311",
+  "doi": null,
+  "title": "Revitalizing the Beginning: Avoiding Storage Dependency for Model Merging in Continual Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "continual-learning",
+    "model-merging"
+  ],
+  "paper_id": "81a69bbfd564a0ee4664cc38",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2605.08311v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.08311v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.08311",
+  "source_sha256": "8c803715513a02d4b2393ac34b738ccd2ccba63173339e136ecee469938070b1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "We systematically analyze existing model merging methods under the constraints of continuous learning",
+    "motivation": "To address the storage limitations inherent to continuous learning",
+    "novelty": "We propose Trajectory Regularized Merging (TRM)",
+    "conclusion": "We propose Trajectory Regularized Merging (TRM)",
+    "research_gap": "A framework for model merging",
+    "key_findings": "We propose Trajectory Regularized Merging (TRM)"
+  }
+}

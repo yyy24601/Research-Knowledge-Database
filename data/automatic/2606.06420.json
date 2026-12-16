@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2606.06420",
+  "doi": null,
+  "title": "A Komi-Yazva--Russian Parallel Corpus and Evaluation Protocol for Zero- and Few-Shot LLM Translation",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "8d32b6ff4e74370984897b64",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2606.06420v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.06420v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.06420",
+  "source_sha256": "0d801db58424b64ac94ca5129a2064b05ef97479912ac06ac9c9dc0ed9f652c3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel, explicit evaluation protocol for endangered-language machine translation",
+    "motivation": "A novel, explicit evaluation protocol for endangered-language machine translation",
+    "novelty": "A novel, explicit evaluation protocol for endangered-language machine translation",
+    "research_gap": "A novel, explicit evaluation protocol for endangered-language machine translation",
+    "key_insight": "A novel evaluation protocol for endangered-language machine translation",
+    "methodology": "A novel, explicit evaluation protocol for endangered-language machine translation"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2610.07077",
+  "doi": null,
+  "title": "What Must Replay Preserve? Separating Correctable Bias from Class Correspondence",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "replay"
+  ],
+  "paper_id": "8ff849e256e9e0f947340969",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2610.07077v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.07077v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.07077",
+  "source_sha256": "b1b19f0f1e7f7dab46565faa5130c13c5f2d2730e3dd5720f2accca1f0cbf52c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A diagnostic framework for class-incremental learning that identifies cached classes and re-establishes them.",
+    "motivation": "to improve class-incremental learning"
+  }
+}

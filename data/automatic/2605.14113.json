@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2605.14113",
+  "doi": null,
+  "title": "ProtoMedAgent: Multimodal Clinical Interpretability via Privacy-Aware Agentic Workflows",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "8e3940fce364c643ef3b56d8",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2605.14113v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.14113v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.14113",
+  "source_sha256": "2ad773b28943f62f8839a3e6f626e0048af517c0c6cf6ae3cb0ee3066617bfe6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "ProtoMedAgent achieves 91.2% Comparison Set Faithfulness",
+    "conclusion": "ProtoMedAgent achieves 91.2% Comparison Set Faithfulness",
+    "key_findings": "ProtoMedAgent achieves 91.2% Comparison Set Faithfulness"
+  }
+}

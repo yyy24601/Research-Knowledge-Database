@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2605.26026",
+  "doi": null,
+  "title": "A Multimodal 3D Foundation Model for Light Sheet Fluorescence Microscopy Enables Few-Shot Segmentation, Classification, and Deblurring",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "representation-learning"
+  ],
+  "paper_id": "8220e23febedbd91e857a137",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2605.26026v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.26026v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.26026",
+  "source_sha256": "7aef6231313cbfd46807f6b39e7c0be81d5efd665abd8022d5b1ff6f2cd2de2c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Pretrained 3D foundation model for LSM data",
+    "research_question": "A 3D foundation model for Light Sheet Fluorescence Microscopy",
+    "motivation": "to improve performance across diverse LSM analysis tasks",
+    "contributions": "Pretrained 3D foundation model for LSM data",
+    "methodology": "Pretrained on a large curated collection of 3D images",
+    "key_findings": "Pretrained LSM foundation model for masked reconstruction and image-text alignment"
+  }
+}

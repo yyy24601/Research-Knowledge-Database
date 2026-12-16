@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2611.38731",
+  "doi": null,
+  "title": "Metacognitive Unison Self-Evolution",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "909165e9388aa8a0e6e45dea",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2611.38731v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.38731v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.38731",
+  "source_sha256": "7d6cc3561b979c84774dd92b140ab97fe5ada3e7f4fbd7316126d96013b9b8f6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Metacognitive Unison Self-Evolution (MUSE) is a prototype for metacognitive self-evolution.",
+    "conclusion": "Metacognitive Unison Self-Evolution",
+    "key_insight": "Metacognitive Unison Self-Evolution",
+    "contributions": "Metacognitive Unison Self-Evolution",
+    "methodology": "Metacognitive Unison Self-Evolution",
+    "key_findings": "Metacognitive Unison Self-Evolution"
+  }
+}

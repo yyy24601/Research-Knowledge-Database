@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2610.06147",
+  "doi": null,
+  "title": "Efficient Test-time Adaptation through Candidate Verification and Divergence Shifts",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "domain-generalization",
+    "few-shot-learning"
+  ],
+  "paper_id": "902023c39d74e8fc02e7ae75",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2610.06147v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.06147v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.06147",
+  "source_sha256": "a8470e12069527ee1f6a631e93eb089ca02caf43b1fd3ef2104a5b6e2934ffc5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a hypothesis-based correction framework that reframes VLM-TTA as candidate verification rather than prediction adjustment.",
+    "research_problem": "We propose Test-Time Correction (TTC) as candidate verification rather than prediction adjustment.",
+    "research_question": "We propose Test-Time Correction (TTC) as candidate verification rather than prediction adjustment.",
+    "motivation": "To improve accuracy over state-of-the-art VLM-TTA methods",
+    "novelty": "We propose Test-Time Correction (TTC) as candidate verification rather than prediction adjustment.",
+    "conclusion": "We propose Test-Time Correction (TTC) as candidate verification rather than prediction adjustment.",
+    "research_gap": "We propose Test-Time Correction (TTC) as candidate verification rather than prediction adjustment.",
+    "key_insight": "We propose Test-Time Correction (TTC) as candidate verification rather than prediction adjustment.",
+    "key_findings": "We propose Test-Time Correction (TTC) as a candidate verification mechanism rather than prediction adjustment."
+  }
+}

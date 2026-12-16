@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2605.01063",
+  "doi": null,
+  "title": "GEODE: Angle-Adaptive OOD Detection with Universal Scorer Compatibility",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning",
+    "representation-learning"
+  ],
+  "paper_id": "82459bfd1e8b72aa801f43af",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2605.01063v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.01063v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.01063",
+  "source_sha256": "a7e19af7eacbf1f3c3bad4ef99b463ed8aa54f66702ea21846292ca7f17bce53",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "GEODE is a GEOmetry-preserving DEtection that combines OE with OE to achieve a standardized OOD coverage.",
+    "motivation": "GEODE is one of the strongest training-based OOD detectors on standard benchmarks",
+    "conclusion": "GEODE replicates boundary calibration",
+    "key_findings": "GEODE outperforms vanilla CE at matched epoch counts"
+  }
+}

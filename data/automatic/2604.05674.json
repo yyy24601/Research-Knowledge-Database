@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2604.05674",
+  "doi": null,
+  "title": "From Incomplete Architecture to Quantified Risk: Multimodal LLM-Driven Security Assessment for Cyber-Physical Systems",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "8c9419568f328a6a5a1b0387",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2604.05674v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.05674v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.05674",
+  "source_sha256": "840d62c77fa860292ff416d92495c1d9c83f3a3cbd7ac05205d10345f4503503",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "ASTRAL is useful and reliable for supporting architecture-centric security assessment",
+    "key_findings": "ASTRAL is useful and reliable for supporting architecture-centric security assessment"
+  }
+}

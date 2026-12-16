@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2610.24844",
+  "doi": null,
+  "title": "An Impossibility Result for ETF Target Geometry, and an Equinorm Remedy for Imbalanced Analytic Continual Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "8f6365ad22575fcd0e838a08",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2610.24844v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.24844v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.24844",
+  "source_sha256": "0e101fddff2ffd61d71460d355fad84f7619f4ab0e532116018a49ce0bbaa838",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Equinorm post-processing of the fitted weights.",
+    "research_question": "if fusion turns out to be identical to plain one-hot ACIL",
+    "motivation": "to improve closed-form continual learning",
+    "key_insight": "Simplex Equiangular Tight Frame",
+    "key_findings": "Equinorm post-processing of the weights"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2612.11327",
+  "doi": null,
+  "title": "Pretrained Vision Transformers for Wood Microscopy via Masked Siamese Networks",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "818e5401dba4e501e9ba0e90",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2612.11327v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.11327v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.11327",
+  "source_sha256": "726082f4011c19a463df858965f42598a0093cd5eb221f49310f734df6ccb4a8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Visual Transformers and ImageNet-pretrained ViT-S/16 vision foundation models",
+    "research_problem": "Identifying species directly from timber",
+    "research_question": "Identifying species directly from timber",
+    "motivation": "to verify species declarations in international trade and support legitimate trade",
+    "novelty": "MSN-GW and ImageNet-pretrained ViT-S/16",
+    "conclusion": "MSN-GW, MSN-W and MSN-G were the best general-purpose encoders on both metrics.",
+    "contributions": "Pretraining a Vision Transformer and ImageNet-pretrained counterpart to obtain MSN-GW",
+    "methodology": "Pretraining a Vision Transformer",
+    "key_findings": "We pretrain a Vision Transformer (ViT-S/16) from scratch and continue pretraining its ImageNet-pretrained counterpart (MSN-G) to obtain MSN-GW"
+  }
+}

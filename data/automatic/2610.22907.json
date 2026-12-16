@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2610.22907",
+  "doi": null,
+  "title": "COMET: Decoupled Distillation, Routing, and Capacity Control for Task-Agnostic Continual Vision--Language Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "modular",
+    "regularization"
+  ],
+  "paper_id": "81a047af3703c547198b650e",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2610.22907v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.22907v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.22907",
+  "source_sha256": "0d0f48a772867d5158e1aa634bb3d54cb18a33dd2baf7a35ecb4588a8ca1208a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "COMET improves continuous vision-language adaptation through three pressures: modal-consistency drift, representation-space interference, and per-task capacity shortfall.",
+    "motivation": "COMET improves continual learning performance",
+    "conclusion": "COMET improves continual learning performance",
+    "key_findings": "COMET improves continual learning performance"
+  }
+}

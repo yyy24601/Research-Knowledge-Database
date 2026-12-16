@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2605.26189",
+  "doi": null,
+  "title": "Max-Window Scale Estimation for Near-Lossless HiF8 W8A8 Quantization-Aware Training",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "compression"
+  ],
+  "paper_id": "9034827cef1e090454cbcaa4",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2605.26189v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.26189v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.26189",
+  "source_sha256": "49eb435c289bdd093ab3d8740302212be8db48de543abb2411da24a2bdafee6f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To improve training efficiency",
+    "conclusion": "We identify and disentangle two orthogonal failure modes: (i) amax saturation (delay-pass clipping) and (ii) catastrophic forgetting (catastrophic forgetting"
+  }
+}

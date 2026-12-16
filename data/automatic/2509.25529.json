@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2509.25529",
+  "doi": null,
+  "title": "Personalized Auto-Grading and Feedback System for Constructive Geometry Tasks Using Large Language Models on an Online Math Platform",
+  "year": 2026,
+  "venue": "IEEE Access",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "83bcd6fae8761a6ab0d58485",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2509.25529v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.25529v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.25529",
+  "source_sha256": "b22ef3129f8d0009bce997c142770c3400a0de87cecdfe0e06627a12b7db2303",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A personalized auto-grading and feedback system for constructive geometry tasks.",
+    "research_problem": "A personalized auto-grading and feedback system for constructive geometry tasks",
+    "research_question": "A personalized auto-grading and feedback system for constructive geometry tasks",
+    "motivation": "A personalized auto-grading and feedback system for constructive geometry tasks",
+    "novelty": "A personalized auto-grading and feedback system for constructive geometry tasks",
+    "key_insight": "A personalized auto-grading and feedback system for constructive geometry tasks",
+    "contributions": "A personalized auto-grading and feedback system for constructive geometry tasks",
+    "methodology": "A personalized auto-grading and feedback system for constructive geometry tasks",
+    "key_findings": "A personalized auto-grading and feedback system for constructive geometry tasks"
+  }
+}

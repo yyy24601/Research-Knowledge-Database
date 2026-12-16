@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2601.06758",
+  "doi": null,
+  "title": "A Backpropagation-Free Feedback-Hebbian Network for Continual Learning Dynamics",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "8345ff340d0e2b7925e74df5",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2601.06758v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.06758v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.06758",
+  "source_sha256": "84ad9594647561277ed5f0fca3fa21b60107538a3a9dfd9cc9be06a68e6bf1e3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A compact prediction-reconstruction architecture with a dedicated feedback pathway provides lightweight, locally trainable temporal context for continual adaptation.",
+    "research_problem": "A compact prediction-reconstruction architecture with a dedicated feedback pathway",
+    "research_question": "A compact prediction-reconstruction architecture with a dedicated feedback pathway",
+    "motivation": "A compact prediction-reconstruction architecture with a dedicated feedback pathway",
+    "novelty": "A compact prediction-reconstruction architecture with a dedicated feedback pathway provides lightweight, locally trainable temporal context for continual adaptation.",
+    "conclusion": "A compact prediction-reconstruction architecture with a dedicated feedback pathway provides lightweight, locally trainable temporal context for continual adaptation.",
+    "research_gap": "A compact prediction-reconstruction architecture with a dedicated feedback pathway",
+    "key_insight": "A compact prediction-reconstruction architecture with a dedicated feedback pathway",
+    "contributions": "A compact prediction-reconstruction architecture with a dedicated feedback pathway",
+    "methodology": "A compact prediction-reconstruction architecture with a dedicated feedback pathway",
+    "key_findings": "A compact prediction-reconstruction architecture with a dedicated feedback pathway provides lightweight, locally trainable temporal context for continual adaptation."
+  }
+}

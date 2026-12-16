@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2601.21426",
+  "doi": null,
+  "title": "MultiModal Fine-tuning with Synthetic Captions",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "81c75ed43841ea83b36b8aec",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2601.21426v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.21426v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.21426",
+  "source_sha256": "e56223f53a948b3b4238cf75f87d0d7899fde20c9f0961c9ca1d40d91583af74",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to bridge the gap between multimodal pre-training and fine-tuning of deep neural networks",
+    "contributions": "A novel approach to improve deep neural networks"
+  }
+}

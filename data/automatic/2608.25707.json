@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2608.25707",
+  "doi": null,
+  "title": "Fairness-Aware Test-Time Prompt Tuning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "8faecf01443369b19fe72071",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2608.25707v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.25707v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.25707",
+  "source_sha256": "67f11f5f37c06ecb6605c30b6c992530f532c0f3e22499fe16f6cf3f67825fe4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Fairness in CLIP classification under subpopulation shifts",
+    "motivation": "Fairness in CLIP classification under distributional shift",
+    "novelty": "FairTPT outperforms state-of-the-art episodic test-time debiasing methods",
+    "contributions": "Fairness in CLIP classification under subpopulation shifts"
+  }
+}

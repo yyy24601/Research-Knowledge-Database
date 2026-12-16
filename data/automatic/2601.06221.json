@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2601.06221",
+  "doi": null,
+  "title": "LDTC: Lifelong deep temporal clustering for multivariate time series",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "8e632e2593823bc7b90b1f56",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2601.06221v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.06221v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.06221",
+  "source_sha256": "66701567469f6d1370b35a84ca7cd07bb15f1eb57a352ce2f821301320ea66b8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel deep temporal clustering algorithm textbfLifelong textbfDeep textbfTemporal textbfC",
+    "research_problem": "A novel algorithm for deep unsupervised learning",
+    "motivation": "to bridge the gap and tackle these issues",
+    "conclusion": "A novel algorithm for deep unsupervised learning",
+    "contributions": "A novel algorithm for deep unsupervised learning"
+  }
+}
