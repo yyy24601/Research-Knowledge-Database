@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2607.20110",
+  "doi": null,
+  "title": "Extreme-RGMT: Continual Learning of Highly Dynamic Skills for Robust Generalist Humanoid Control",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "91e36915985d6c929c8366b3",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2607.20110v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.20110v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.20110",
+  "source_sha256": "7e0a6712cf3289a7f2ada28708add9f10621de908881c63447f4834682d2c3a7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Extreme-RGMT is a two-stage continual learning framework for robust generalist humanoid control.",
+    "motivation": "to improve humanoid control"
+  }
+}

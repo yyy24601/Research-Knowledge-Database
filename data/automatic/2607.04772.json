@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2607.04772",
+  "doi": null,
+  "title": "HilEnT: Hilbert, Entropy Transformed Image Based Malware Detection",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "967936028037178489f9578c",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2607.04772v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.04772v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.04772",
+  "source_sha256": "3967b072939294aa9e92cf27d06ba0dbd99e808ee321c44599281e04e12ce704",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel malware binary to image transformation technique HilEnT",
+    "research_question": "A novel malware binary to image transformation technique HilEnT",
+    "motivation": "A novel malware binary to image transformation technique HilEnT",
+    "novelty": "A novel malware binary to image transformation technique HilEnT",
+    "research_gap": "A novel malware binary to image transformation technique HilEnT",
+    "contributions": "A novel malware binary to image transformation technique HilEnT",
+    "key_findings": "A novel malware binary to image transformation technique HilEnT"
+  }
+}

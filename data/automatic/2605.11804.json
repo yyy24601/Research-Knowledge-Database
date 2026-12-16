@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2605.11804",
+  "doi": null,
+  "title": "Stop Marginalizing My Dreams: Model Inversion via Laplace Kernel for Continual Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "922a6741b31eb7f3f704a869",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2605.11804v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.11804v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.11804",
+  "source_sha256": "a5f62385ad17300a421d5698f07de732016bf8d6e3d58f6c736a45f14f0b29f8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to synthesize pseudo-samples and mitigate catastrophic forgetting"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2611.36398",
+  "doi": null,
+  "title": "WeightRec: Evolving Sequential Recommenders with LLM-Guided Weight Edits",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "93f21f5d6f025c370e5e9bcc",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2611.36398v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.36398v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.36398",
+  "source_sha256": "452432ba262dfadf68ec3771ba4a74ede5e10b4856f0adec06d07211df5a014f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "WeightRec is a LLM-guided weight editing framework that updates sequential recommenders through direct weight editing."
+  }
+}

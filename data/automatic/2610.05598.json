@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2610.05598",
+  "doi": null,
+  "title": "When the Cross-Silo Federation Goes Offline: Continual Learning for Site Onboarding with Limited Unlabeled Data",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "continual-learning",
+    "federated-learning"
+  ],
+  "paper_id": "96af7d1d4ad0853e3b31f615",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2610.05598v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.05598v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.05598",
+  "source_sha256": "9da439635c2f3f6f5f7ba6ca8e6d43773ecf9f5457b5617fa9d34af862b549de",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Cross-silo federated learning",
+    "motivation": "to train a model that generalizes",
+    "novelty": "The old classes are retained",
+    "conclusion": "The old classes are retained in a balanced manner",
+    "key_insight": "Cross-silo federated learning",
+    "contributions": "A self-learning method for federated learning",
+    "methodology": "Cross-silo federated learning"
+  }
+}

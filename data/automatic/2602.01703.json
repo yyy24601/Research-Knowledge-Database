@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2602.01703",
+  "doi": null,
+  "title": "$\\textbf{AGT$^{AO}$}$: Robust and Stabilized LLM Unlearning via Adversarial Gating Training with Adaptive Orthogonality",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "gradient-conflict"
+  ],
+  "paper_id": "93693c6057e86b68f0baeac3",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2602.01703v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.01703v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.01703",
+  "source_sha256": "a4eb5234b214e141056ae8ccb032c6cdb4c95602d17336e101add20f2322d3b7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a unified framework for machine unlearning that combines a latent-space min-max game with a curriculum-based gating mechanism to mitigate catastrophic forgetting.",
+    "research_problem": "A framework for machine unlearning with adaptive orthogonality",
+    "motivation": "to mitigate catastrophic forgetting",
+    "novelty": "A superior trade-off between unlearning efficacy and model utility",
+    "conclusion": "We propose a unified framework designed to reconcile robust erasure with utility preservation.",
+    "key_insight": "A unified framework designed to reconcile robust erasure with utility preservation",
+    "contributions": "A unified framework designed to reconcile robust erasure with utility preservation",
+    "key_findings": "A superior trade-off between unlearning efficacy and model utility"
+  }
+}

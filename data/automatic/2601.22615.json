@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2601.22615",
+  "doi": null,
+  "title": "TTSA3R: Training-Free Temporal-Spatial Adaptive Persistent State for Streaming 3D Reconstruction",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "96863f3fa65fdaf40b2a90ac",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2601.22615v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.22615v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.22615",
+  "source_sha256": "82bcea7320fa008f3500670e7a191f68fb8ef15aeaa32b6ef909d729b6e464e3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "TTSA3R leverages both temporal and spatial state evolution for adaptive state updates in 3D reconstruction.",
+    "motivation": "to improve 3D reconstruction"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2604.12941",
+  "doi": null,
+  "title": "Direct Discrepancy Replay: Distribution-Discrepancy Condensation and Manifold-Consistent Replay for Continual Face Forgery Detection",
+  "year": 2026,
+  "venue": "Proceedings of the 34th ACM International Conference on Multimedia",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "replay"
+  ],
+  "paper_id": "967af6164fca97513d76eba7",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2604.12941v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.12941v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.12941",
+  "source_sha256": "2326f430e7f09fcbee9ebc44b7c4aabfada515d865d1a8e6d6c1d7d189c60484",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel distribution-level replay framework for continuous face forgery detection.",
+    "research_problem": "Continual face forgery detection",
+    "research_question": "We propose a novel distribution-level replay framework for CFFD",
+    "motivation": "To mitigate catastrophic forgetting",
+    "novelty": "We propose a novel distribution-level replay framework that effectively mitigates catastrophic forgetting.",
+    "conclusion": "We propose a novel distribution-level replay framework that effectively mitigates catastrophic forgetting and significantly mitigates identity leakage risk.",
+    "research_gap": "We propose a novel method for CFFD that can restore the distributions of previous forgery tasks without forgetting previously seen manipulations.",
+    "key_insight": "We propose a novel distribution-level replay framework for CFFD",
+    "contributions": "Replaying a small amount of past data to mitigate forgetting",
+    "methodology": "We propose a novel distribution-level replay framework for CFFD.",
+    "key_findings": "We propose a novel distribution-level replay framework that effectively mitigates catastrophic forgetting."
+  }
+}

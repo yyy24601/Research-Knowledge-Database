@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2605.08519",
+  "doi": null,
+  "title": "SeBA: Semi-supervised few-shot learning via Separated-at-Birth Alignment for tabular data",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "self-supervised-learning"
+  ],
+  "paper_id": "964a9cb24812d6e69dfc254d",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2605.08519v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.08519v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.08519",
+  "source_sha256": "efa2bbd2c0e2325c5a3f52252eb6b95aa0f8e0759f43b559fe4824403e84788c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a joint-embedding framework for semi-supervised few-shot learning that eliminates the dependence on augmentations.",
+    "research_problem": "Separated-at-Birth Alignment",
+    "research_question": "Separated-at-Birth Alignment",
+    "motivation": "to improve the feature-label relationship",
+    "novelty": "Separated-at-Birth Alignment",
+    "key_insight": "Separated-at-Birth Alignment",
+    "contributions": "Separated-at-Birth Alignment",
+    "methodology": "Separated-at-Birth Alignment",
+    "key_findings": "Separated-at-Birth Alignment"
+  }
+}

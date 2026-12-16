@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2607.24516",
+  "doi": null,
+  "title": "DecoupleMix: Decoupled Ratio Search and Convex Allocation for Scalable VLM Data Recipes",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "91551f188729e47428f35d7a",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2607.24516v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.24516v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.24516",
+  "source_sha256": "ff4ee5ebdcdb1bd089453595575a75bf18f60757d357b2d8f79be66463b99b1a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To improve the quality of vision language models"
+  }
+}

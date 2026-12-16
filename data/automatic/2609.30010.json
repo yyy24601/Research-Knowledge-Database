@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2609.30010",
+  "doi": null,
+  "title": "Quantifying AI impact in energy transitions: The Energy Justice Impact Assessment (EJIA) framework",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "97f2565b5a294a27f61e25e8",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2609.30010v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.30010v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.30010",
+  "source_sha256": "ad92d2a28ef498e305b74e99f0244cae4daafd94a291cb0b354415ddd125fc3e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A systematic review of AI impact assessment approaches, and a new framework for assessing energy justice.",
+    "research_problem": "Energy Justice Impact Assessment",
+    "research_question": "The Energy Justice Impact Assessment (EJIA) framework",
+    "motivation": "to develop a framework for assessing impact of AI applications",
+    "novelty": "The EJIA framework is descriptive rather than normative",
+    "conclusion": "The EJIA framework is descriptive rather than normative",
+    "key_insight": "Energy Justice Impact Assessment",
+    "contributions": "The Energy Justice Impact Assessment framework",
+    "methodology": "A systematic review of AI impact assessment approaches",
+    "key_findings": "The EJIA framework is descriptive rather than normative"
+  }
+}

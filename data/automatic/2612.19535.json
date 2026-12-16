@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2612.19535",
+  "doi": null,
+  "title": "Learning Lagrangians as Transferable Material Primitives for Manipulating Flexible Objects",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "transfer"
+  ],
+  "paper_id": "91f23166ea798ea993aba191",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2612.19535v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.19535v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.19535",
+  "source_sha256": "5d70c56d6228bd4ecd89edc71efa9ea1a6db72cc9127bb123cbefe1ff7b7731a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Learning a Material Primitive",
+    "research_question": "Learning a material primitive",
+    "motivation": "Learning a material primitive",
+    "novelty": "Learning a material primitive",
+    "conclusion": "Learning a material primitive",
+    "research_gap": "Learning a material primitive",
+    "key_insight": "Learning a Material Primitive",
+    "contributions": "Learning a Material Primitive",
+    "methodology": "Learning a material primitive",
+    "key_findings": "Learning a material primitive"
+  }
+}

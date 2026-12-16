@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2511.10483",
+  "doi": null,
+  "title": "Measuring dissimilarity between convex cones by means of max-min angles",
+  "year": 2026,
+  "venue": "SIAM Journal on Optimization",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "918d12e92eb0e591271b11bd",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2511.10483v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.10483v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.10483",
+  "source_sha256": "db590d751406daf60e9c442052a344439ed235414e28c450123501521f18cace",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel dissimilarity measure between two convex cones",
+    "research_question": "The image-set classification task",
+    "motivation": "A novel dissimilarity measure between two convex cones",
+    "novelty": "A novel dissimilarity measure between two convex cones",
+    "conclusion": "A novel dissimilarity measure between two convex cones",
+    "key_insight": "A novel dissimilarity measure between two convex cones",
+    "contributions": "A novel dissimilarity measure between two convex cones",
+    "methodology": "A nonconvex cutting-plane method",
+    "key_findings": "A novel dissimilarity measure between two convex cones"
+  }
+}

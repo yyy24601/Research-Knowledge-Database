@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2603.11492",
+  "doi": null,
+  "title": "SPEGC: Continual Test-Time Adaptation via Semantic-Prompt-Enhanced Graph Clustering for Medical Image Segmentation",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "distribution-alignment",
+    "parameter-efficient"
+  ],
+  "paper_id": "925b9940dc0d90feaae3c6b1",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2603.11492v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.11492v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.11492",
+  "source_sha256": "60b711c833e1e71ad38ad2697f59b4cb8f7fc20a13b675dd6548bbab5c2c4a3d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Continual Test-Time Adaptation",
+    "motivation": "to overcome the domain gap",
+    "research_gap": "Continual Test-Time Adaptation",
+    "key_insight": "Semantic-Prompt-Enhanced Graph Clustering",
+    "contributions": "Semantic-Prompt-Enhanced Graph Clustering",
+    "methodology": "Semantic-Prompt-Enhanced Graph Clustering"
+  }
+}

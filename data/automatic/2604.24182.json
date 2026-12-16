@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2604.24182",
+  "doi": null,
+  "title": "$M^2$-VLA: Boosting Vision-Language Models for Generalizable Manipulation via Layer Mixture and Meta-Skills",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "956e309f18bed6c42c7239a0",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2604.24182v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.24182v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.24182",
+  "source_sha256": "75b1480592f638ff14cb5eafc691876ac46894a56000ddd8308a7c385df82f44",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a mixture of layers strategy that selectively extracts task-critical information from dense semantic features. We propose a Meta Skill Module that integrates strong inductive biases.",
+    "research_question": "A generalized Vision-Language-Action model",
+    "key_findings": "We propose $M2$-VLA"
+  }
+}

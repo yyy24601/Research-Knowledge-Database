@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2611.10954",
+  "doi": null,
+  "title": "MPSi: Neural Extraction of Site-Specific Multipath Propagation Properties for Massive MIMO",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "918eb7dea90bf66d06117769",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2611.10954v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.10954v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.10954",
+  "source_sha256": "632c6e1ff6f8be1eef187f33b3acd7ba5264528c7e88d6ad41626e5182a03f3e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "MPSi is a physics-guided neural framework for accurate estimation of multipath propagation properties in massive-MIMO systems.",
+    "motivation": "Accurate extraction of site-specific multipath propagation properties",
+    "conclusion": "MPSi is a physics-guided neural framework for accurate estimation of multipath propagation properties in massive-MIMO systems",
+    "contributions": "MPSi is a physics-guided neural framework for accurate estimation of multipath propagation properties in massive-MIMO systems"
+  }
+}

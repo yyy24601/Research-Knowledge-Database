@@ -1,0 +1,41 @@
+{
+  "arxiv_id": "2605.19080",
+  "doi": null,
+  "title": "MANGO: Meta-Adaptive Network Gradient Optimization for Online Continual Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "continual-learning",
+    "meta-learning"
+  ],
+  "paper_id": "94ad9c34f69bdd4870de18e4",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2605.19080v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.19080v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.19080",
+  "source_sha256": "14bbb33fc7769871cf5e202468086558c7603ce3153f87d37d2901b372fd3ead",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose Meta-Adaptive Network Gradient Optimization (MANGO) for online continuous learning.",
+    "research_problem": "Meta-Adaptive Network Gradient Optimization",
+    "research_question": "Meta-Adaptive Network Gradient Optimization (MANGO)",
+    "motivation": "We propose Meta-Adaptive Network Gradient Optimization (MANGO)",
+    "novelty": "Meta-Adaptive Network Gradient Optimization",
+    "conclusion": "We propose Meta-Adaptive Network Gradient Optimization (MANGO)",
+    "research_gap": "Meta-Adaptive Network Gradient Optimization",
+    "key_insight": "Meta-Adaptive Network Gradient Optimization",
+    "contributions": "Meta-Adaptive Network Gradient Optimization",
+    "methodology": "Meta-Adaptive Network Gradient Optimization",
+    "key_findings": "Meta-Adaptive Network Gradient Optimization"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2602.04556",
+  "doi": null,
+  "title": "Rethinking Weight Tying: Pseudo-Inverse Tying for LM Stable Training and Updates",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "91af087b4615bc815c84e1ba",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2602.04556v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.04556v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.04556",
+  "source_sha256": "fd3a8cd37d37f70ea8c631a566d140ecddcd588319440476ecf991dcb3a0a385",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Pseudo-inverse Tying (PIT) improves continuous-pretraining stability and improves explainability probes."
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2612.08728",
+  "doi": null,
+  "title": "Solar Delta Attention: Channel-Grouped Decay Gates for Chunkwise Delta-Rule Linear Attention",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "981a324517c82775354ba563",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2612.08728v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.08728v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.08728",
+  "source_sha256": "f935cdf77f9819a862c5d9e91710365459af0a986f3fa30d7cfc0f736e8d3124",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new approach to the problem of minimizing the state of the attention matrix by reducing the decay resolution.",
+    "research_question": "We propose Solar Delta Attention (SDA)",
+    "motivation": "To support further research",
+    "novelty": "The SDA kernel takes 24.3% less wall-clock time than the reference KDA kernel"
+  }
+}

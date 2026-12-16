@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2602.08594",
+  "doi": null,
+  "title": "MOSAIC: Bridging the Sim-to-Real Gap in Generalist Humanoid Motion Tracking and Teleoperation with Rapid Residual Adaptation",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "94a62a04c3c5fd1671111827",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2602.08594v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.08594v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.08594",
+  "source_sha256": "c84d51b6e892525b3904853b0a881b7ed2caeed607c1f7c6b135b1f574d3c153",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to bridge the sim-to-real interface gap without sacrificing generality"
+  }
+}

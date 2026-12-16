@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2603.17191",
+  "doi": null,
+  "title": "Tabular LLMs for Interpretable Few-Shot Alzheimer's Disease Prediction with Multimodal Biomedical Data",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "domain-adaptation",
+    "few-shot-learning"
+  ],
+  "paper_id": "927c1ea1d66a76c158abf8b3",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2603.17191v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.17191v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.17191",
+  "source_sha256": "9f3a09d570069742130c01c05d8936c120f33758348fc116de0b466a330b9ca8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Tabular Alzheimer's Disease",
+    "research_question": "TAP-GPT Tabular Alzheimer's Prediction GPT",
+    "motivation": "to improve accuracy of AD diagnosis",
+    "novelty": "TAP-GPT Tabular Alzheimer's Prediction GPT",
+    "conclusion": "TAP-GPT Tabular Alzheimer's Prediction GPT",
+    "research_gap": "TAP-GPT Tabular Alzheimer's Prediction GPT",
+    "key_insight": "TAP-GPT Tabular Alzheimer's Prediction GPT",
+    "contributions": "TAP-GPT Tabular Alzheimer's Prediction GPT",
+    "key_findings": "TAP-GPT Tabular Alzheimer's Prediction GPT"
+  }
+}

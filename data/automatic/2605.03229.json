@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2605.03229",
+  "doi": null,
+  "title": "Sparse Memory Finetuning as a Low-Forgetting Alternative to LoRA and Full Finetuning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "compression",
+    "parameter-efficient"
+  ],
+  "paper_id": "91815ce2089de68f0db4a781",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2605.03229v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.03229v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.03229",
+  "source_sha256": "78ede0fbe651fdf23938a1c02ebb49adc694319727d0214c4c129092884bb909",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To improve the general capabilities of a pre-trained language model",
+    "conclusion": "We compare Sparse Memory Finetuning with LoRA and Full Finetuning on MedMCQA"
+  }
+}

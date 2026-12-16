@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2604.08156",
+  "doi": null,
+  "title": "Training Data Size Sensitivity in Unsupervised Rhyme Recognition",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "921cc26bbcc7a8799804c8a9",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2604.08156v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.08156v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.08156",
+  "source_sha256": "b402fe76d8cc31a4e4fea43b26d4cc0e837e7e3d8d35901f4e4a7c6e6480f08f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We evaluate RhymeTagger's accuracy across seven languages and compare its performance to three large language models.",
+    "motivation": "to evaluate RhymeTagger's accuracy",
+    "conclusion": "We evaluate RhymeTagger's accuracy across seven languages"
+  }
+}

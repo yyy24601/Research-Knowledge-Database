@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2601.18766",
+  "doi": null,
+  "title": "Learning to Discover: A Generalized Framework for Raga Identification without Forgetting",
+  "year": 2026,
+  "venue": "National Conference on Communications (NCC)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "representation-learning"
+  ],
+  "paper_id": "91a15ea0cbfe6abd58954b91",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2601.18766v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.18766v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.18766",
+  "source_sha256": "dc54487793b3e1f3628e5eff4cb869125a313fa4259ecc6a1ff6f555d0ddc58a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a unified learning framework that leverages both labeled and unlabeled audio to categorize previously seen, unseen, and all Raga classes.",
+    "research_problem": "a problem of catastrophic forgetting",
+    "research_question": "A unified learning framework that leverages both labeled and unlabeled audio",
+    "novelty": "A unified learning framework that leverages both labeled and unlabeled audio",
+    "key_insight": "A unified learning framework that leverages both labeled and unlabeled audio",
+    "contributions": "A unified learning framework that leverages both labeled and unlabeled audio",
+    "methodology": "A unified learning framework that leverages both labeled and unlabeled audio"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2607.20656",
+  "doi": null,
+  "title": "Adaptive Multi-Horizon Reinforcement Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "96e25d28414a25b75e32ffbb",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2607.20656v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.20656v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.20656",
+  "source_sha256": "345dbde3d3c7ed56916fa9252d89bca1743d1f64f62b027949e207613510a7c6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve parameter efficiency and enhance adaptability"
+  }
+}

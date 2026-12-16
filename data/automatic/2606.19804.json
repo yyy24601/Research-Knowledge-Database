@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2606.19804",
+  "doi": null,
+  "title": "HypOProto: Hyperbolic Ordinal Prototypes for Left Ventricular Filling Pressure Classification",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "9750c8b077225430812ef280",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2606.19804v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.19804v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.19804",
+  "source_sha256": "775f00709f7dc5c59c30efbc2142af5bfbe6e6da9932f483ffb0ee2516b12234",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "HypOProto is a hyperbolic, ordinal prototype-based framework for interpretable Left Ventricular Filling Pressure classification in echocardiography."
+  }
+}

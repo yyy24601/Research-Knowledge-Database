@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2601.09305",
+  "doi": null,
+  "title": "Progressive Mixture-of-Experts with autoencoder routing for continual RANS turbulence modelling",
+  "year": 2026,
+  "venue": "Journal of Fluid Mechanics",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "modular"
+  ],
+  "paper_id": "93891109d6a86c1c193bd9c2",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2601.09305v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.09305v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.09305",
+  "source_sha256": "589d37d364a61bb6e532c35ef707efc499df8ce74a0bb41f468a839a32c5a70c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel framework for continuous learning Reynolds-averaged Navier-Stokes turbulence models.",
+    "motivation": "to enable continual learning for Reynolds-averaged Navier-Stokes (RANS) turbulence modelling",
+    "key_insight": "A novel framework, termed the progressive mixture-of-experts (PMoE)"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2609.10702",
+  "doi": null,
+  "title": "Data-Efficient Language Modeling: From Frontier Advancement to Principle-Guided Model Improvement",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "957d8eb401a983ba4d01f14b",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2609.10702v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.10702v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.10702",
+  "source_sha256": "b345867b78bb31436352f24d0bb9a4d48455a24373fc74b1805276d4f39de355",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Learning from limited text",
+    "motivation": "to improve the learning process",
+    "conclusion": "RSI: recursive self-improvement of the research process"
+  }
+}

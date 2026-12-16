@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2603.20860",
+  "doi": null,
+  "title": "Restoring Neural Network Plasticity for Faster Transfer Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "transfer"
+  ],
+  "paper_id": "971059af4cffbcf1cdb779fc",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2603.20860v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.20860v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.20860",
+  "source_sha256": "f6c8a748822bcfa6131d4b116e21a3b4602662246bbe27f1193864fb76bb0ae5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "loss of neural plasticity",
+    "motivation": "to improve transfer learning",
+    "research_gap": "loss of neural plasticity",
+    "key_insight": "a targeted weight re-initialization strategy",
+    "methodology": "Targeted weight re-initialization strategy"
+  }
+}

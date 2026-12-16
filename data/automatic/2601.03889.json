@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2601.03889",
+  "doi": null,
+  "title": "Spectral Manifold Regularization for Stable and Modular Routing in Deep MoE Architectures",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "expert-routing",
+    "modular",
+    "regularization"
+  ],
+  "paper_id": "950045fee94f762421676426",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2601.03889v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.03889v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.03889",
+  "source_sha256": "45b006ece5cce73308f16810a504bb546549c374ef5dc649325ed115b5a9b151",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Spectrally-Regularized Mixture of Experts",
+    "research_question": "Spectrally-Regularized Mixture of Experts",
+    "motivation": "Spectrally-Regularized Mixture of Experts",
+    "novelty": "Spectrally-Regularized Mixture of Experts",
+    "research_gap": "Spectrally-Regularized Mixture of Experts",
+    "key_insight": "Spectrally-Regularized Mixture of Experts",
+    "contributions": "Spectrally-Regularized Mixture of Experts",
+    "methodology": "Spectrally-Regularized Mixture of Experts",
+    "key_findings": "Spectrally-Regularized Mixture of Experts (SR-MoE) maintains structural integrity"
+  }
+}

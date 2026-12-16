@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2610.32256",
+  "doi": null,
+  "title": "Representation Learning via Composite Subspace Flow Matching",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "distribution-alignment",
+    "few-shot-learning"
+  ],
+  "paper_id": "92c091971247012e8eaea8d4",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2610.32256v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.32256v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.32256",
+  "source_sha256": "6adc38feb55ae3deb674ee68a61d754bfcbdabea1cb50ffeb3c4bc9ca3788669",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose composite subspace flow matching (CSFM) to bridge the gap between generative and non-generative representations.",
+    "research_problem": "composite subspace flow matching",
+    "research_question": "We propose composite subspace flow matching (CSFM)",
+    "novelty": "Composite subspace flow matching",
+    "conclusion": "composite subspace flow matching",
+    "key_insight": "composite subspace flow matching",
+    "contributions": "composite subspace flow matching",
+    "methodology": "composite subspace flow matching",
+    "key_findings": "composite subspace flow matching"
+  }
+}

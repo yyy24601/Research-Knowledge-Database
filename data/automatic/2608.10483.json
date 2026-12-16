@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2608.10483",
+  "doi": null,
+  "title": "Predicting Space Groups of Double Perovskites by LLM with Dynamic Few-Shot Learning",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "93ee12d765f9d9daf0acba3f",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2608.10483v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.10483v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.10483",
+  "source_sha256": "d7134abd48785df70b291cbe8e280c2fdfe5ec607101feef9761bae75d0a1077",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a dynamic few-shot retrieval and rule-guided inference framework for space group prediction in imbalanced materials datasets.",
+    "research_problem": "DyRIS is a LLM-agent-based framework that predicts ranked space groups from a given DP composition.",
+    "research_question": "predicting space groups of stable structures",
+    "motivation": "A LLM-agent-based framework for space group prediction in imbalanced materials datasets.",
+    "key_insight": "DyRIS is a LLM-agent-based framework that predicts ranked space groups from a given DP composition."
+  }
+}

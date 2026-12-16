@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2602.21046",
+  "doi": null,
+  "title": "PIME: Prototype-based Interpretable MCTS-Enhanced Brain Network Analysis for Disorder Diagnosis",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "975483bf86b786733a6f9bb5",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2602.21046v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.21046v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.21046",
+  "source_sha256": "97b7c985e656a680ed338e25d8b889aacbdf945936fb27f472f3fad947381233",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "PIME achieves state-of-the-art performance",
+    "conclusion": "PIME achieves state-of-the-art performance",
+    "key_findings": "PIME achieves state-of-the-art performance"
+  }
+}

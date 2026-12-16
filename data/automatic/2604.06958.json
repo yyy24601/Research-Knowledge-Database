@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2604.06958",
+  "doi": null,
+  "title": "ELC: Evidential Lifelong Classifier for Uncertainty Aware Radar Pulse Classification",
+  "year": 2026,
+  "venue": "IEEE Radar Conference (RadarConf'26)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "uncertainty"
+  ],
+  "paper_id": "96e7183c1b019e91a06a73c3",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2604.06958v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.06958v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.06958",
+  "source_sha256": "247a7f846b06bd3f08d346aad2ffd18a0374d42e997a4f36afc7daac20237338",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel Evidential Lifelong Classifier with Learning-Prune-Share to improve recall and confidence in radar pulse classification.",
+    "motivation": "A lifelong learning approach to uncertainty quantification",
+    "novelty": "A novel Evidential Lifelong Classifier",
+    "research_gap": "A novel Evidential Lifelong Classifier"
+  }
+}

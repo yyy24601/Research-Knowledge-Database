@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2609.00251",
+  "doi": null,
+  "title": "Hypotheses-Guided Self Distillation for Continual Personalization",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "regularization"
+  ],
+  "paper_id": "955a8af0e0dfcea0eb92cf6a",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2609.00251v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.00251v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.00251",
+  "source_sha256": "3ffb9cdc0c7d5d62267c65151a82aa2828c5ceb0e5b6176c093c7d2de12ca829",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to provide a reliable, scalable framework for continual personalization",
+    "conclusion": "HypReflect is a reliable, scalable framework for continual personalization"
+  }
+}

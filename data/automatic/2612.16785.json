@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2612.16785",
+  "doi": null,
+  "title": "Optimizer State as Implicit Protection Against Catastrophic Forgetting",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "93c409de1731fea7df14f4e4",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2612.16785v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.16785v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.16785",
+  "source_sha256": "b5e9b84ed772e410dbe099c31b4543edc633129a8ea12eae11856e2a5b747804",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "Ungrafted Shampoo suppresses updates along directions that received much gradient energy in the past.",
+    "contributions": "accumulated optimizer state can act as an implicit cross-task memory"
+  }
+}

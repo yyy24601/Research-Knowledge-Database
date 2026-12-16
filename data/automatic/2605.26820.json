@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2605.26820",
+  "doi": null,
+  "title": "Can Vision-Language-Action Models Learn from Real-World Data Continually without Forgetting?",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "91b19e330ddd127f1a7a49a7",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2605.26820v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.26820v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.26820",
+  "source_sha256": "c247a7a425d4bc28814d2407a4c7bc2219627775f8a5b1078228bc619cd5e002",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We construct a real-world continual learning benchmark for vision-language-action models.",
+    "research_problem": "Continuous learning for Vision-Language-Action models",
+    "research_question": "Continuous learning for Vision-Language-Action models",
+    "motivation": "Continuous learning for vision-language-action models",
+    "novelty": "Continuous learning for VLA models",
+    "conclusion": "Continuous learning for vision-language-action models is a promising foundation for general-purpose robotics",
+    "research_gap": "Continuous learning for Vision-Language-Action models",
+    "key_insight": "Continuous learning for vision-language-action models",
+    "contributions": "Continuous learning for vision-language-action models"
+  }
+}

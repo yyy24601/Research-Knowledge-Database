@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2609.17076",
+  "doi": null,
+  "title": "Sample-Conditioned Representation Selection for Audio Few-Shot Learning",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "9644cf6e31023f2d4bbd4145",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2609.17076v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.17076v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.17076",
+  "source_sha256": "5b9010bf91a5ad0d622c6c9bdbffc3b1ff0b88da36886592150d20c5f02ea8a3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the matched full-representation control"
+  }
+}
