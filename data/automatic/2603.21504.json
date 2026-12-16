@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2603.21504",
+  "doi": null,
+  "title": "Parameter-efficient Prompt Tuning and Hierarchical Textual Guidance for Few-shot Whole Slide Image Classification",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "representation-learning"
+  ],
+  "paper_id": "bf8d2ebd830ee465d45dccce",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2603.21504v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.21504v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.21504",
+  "source_sha256": "73f8c486462abb1ab42468596b3a427bc29e16ebea6b4b54d922ae913b7cc91d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "We propose two key contributions to the problem of prompt tuning in WSI classification",
+    "motivation": "to improve WSI classification",
+    "conclusion": "We propose two key contributions to the state-of-the-art methods in FSWC."
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2611.17053",
+  "doi": null,
+  "title": "Evaluating Pretrained Language Semantics for Structured EHR Prediction Tasks",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "bc94972dfdd9e43d544a2a03",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2611.17053v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.17053v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.17053",
+  "source_sha256": "43b02c3eb8dc4dca9878c2bae066d8b164e9ab10d791ea54745f4530904b43a8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve EHR prediction",
+    "contributions": "Predicting longitudinal EHR prediction using tEHR"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2603.14354",
+  "doi": null,
+  "title": "Deconfounded Lifelong Learning for Autonomous Driving via Dynamic Knowledge Spaces",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "c1783ae1b5154656ee9353bd",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2603.14354v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.14354v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.14354",
+  "source_sha256": "1baee6c27daddad21c3fe5af85bcddcce539487143b6463733ebecac9f417315",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "DeLL, a Deconfounded Lifelong Learning framework",
+    "novelty": "DeLL integrates a Dirichlet process mixture model with the front-door adjustment mechanism from causal inference"
+  }
+}

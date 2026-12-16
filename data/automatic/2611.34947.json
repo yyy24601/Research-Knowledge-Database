@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2611.34947",
+  "doi": null,
+  "title": "Privacy-Aware 5G Traffic Classification: A Few-Shot RAN Telemetry Framework",
+  "year": 2026,
+  "venue": "35th International Conference on Computer Communications and Networks (ICCCN)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "domain-adaptation",
+    "few-shot-learning"
+  ],
+  "paper_id": "bf126f30ce0088a170546195",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2611.34947v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.34947v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.34947",
+  "source_sha256": "ae74ab364a943806bf7edf851e7fc0a1b3b4ace036b585b28a71919e45c371cf",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a privacy-preserving approach to traffic classification by leveraging machine learning models that operate exclusively on Radio Access Network (RAN) metrics.",
+    "research_problem": "A privacy-preserving approach to traffic classification by leveraging machine learning models that operate exclusively on Radio Access Network (RAN) metrics",
+    "research_question": "A privacy-preserving approach to traffic classification by leveraging machine learning models that operate exclusively on Radio Access Network (RAN) metrics",
+    "motivation": "A privacy-preserving approach to traffic classification",
+    "novelty": "A few-shot calibration framework that enables rapid domain adaptation",
+    "research_gap": "A few-shot calibration framework that enables rapid domain adaptation",
+    "key_insight": "A privacy-preserving approach to traffic classification by leveraging machine learning models that operate exclusively on Radio Access Network (RAN) metrics",
+    "contributions": "A privacy-preserving approach to traffic classification",
+    "methodology": "A few-shot calibration framework",
+    "key_findings": "A few-shot calibration framework that enables rapid domain adaptation"
+  }
+}

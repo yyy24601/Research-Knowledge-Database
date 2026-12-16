@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2604.20156",
+  "doi": null,
+  "title": "Temporally Extended Mixture-of-Experts Models",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "expert-routing",
+    "modular",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "bc38cb43e8efb2fe773a9620",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2604.20156v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.20156v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.20156",
+  "source_sha256": "d23165c7c01896a46dfbc8c6af99dc988c7aac28470e74e0cb5c87bbde49b378",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a temporally extended mixture-of-experts layer that learns when to switch experts and which to load.",
+    "research_problem": "temporally extended mixture-of-experts layers",
+    "motivation": "to learn memory-efficient serving and continual learning in ever-growing MoE models",
+    "methodology": "temporally extended mixture-of-experts layers"
+  }
+}

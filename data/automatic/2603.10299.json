@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2603.10299",
+  "doi": null,
+  "title": "Regime-aware financial volatility forecasting via in-context learning",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "bfcbb5313d301f32820206a1",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2603.10299v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.10299v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.10299",
+  "source_sha256": "56a1a3727d74d814b61407494ceb8e60fdce02c92579464fba5e98d9cae27fb1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A regime-aware in-context learning framework for financial volatility forecasting.",
+    "research_problem": "A regime-aware in-context learning framework",
+    "research_question": "A regime-aware in-context learning framework",
+    "motivation": "A regime-aware in-context learning framework",
+    "key_insight": "A regime-aware in-context learning framework",
+    "contributions": "A regime-aware in-context learning framework",
+    "methodology": "A regime-aware in-context learning framework"
+  }
+}

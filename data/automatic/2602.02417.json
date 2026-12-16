@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2602.02417",
+  "doi": null,
+  "title": "Trust Region Continual Learning as an Implicit Meta-Learner",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "continual-learning",
+    "meta-learning"
+  ],
+  "paper_id": "be625c514018f7fb596740c9",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2602.02417v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.02417v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.02417",
+  "source_sha256": "045a5b955d29cd676093e513408d413820fcb432ea3d3e0fcdda79a5aece2ee2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "Continual learning aims to acquire tasks sequentially without catastrophic forgetting",
+    "contributions": "A hybrid approach to continuous learning"
+  }
+}

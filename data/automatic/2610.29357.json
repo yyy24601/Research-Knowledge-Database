@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2610.29357",
+  "doi": null,
+  "title": "Memory-Centric Continual Learning for AI Agents",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "c04027357115f6a7c41690b4",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2610.29357v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.29357v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.29357",
+  "source_sha256": "4faa018940aa94ec93859b789ad986626d643dc2aa8d115e3dd5f9a5afc0c4e1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a three-axis taxonomy that organizes memory by where state is stored, what form it takes, and how it is managed.",
+    "research_problem": "Whether memory can drive genuine continual learning",
+    "research_question": "Whether memory can drive genuine continual learning",
+    "motivation": "to bridge the gap between passive and continuous memory",
+    "novelty": "We propose Memory-Centric Continual Learning (MCCL)",
+    "conclusion": "We propose Memory-Centric Continual Learning (MCCL)",
+    "key_insight": "Memory-Centric Continual Learning",
+    "contributions": "Memory-Centric Continual Learning",
+    "methodology": "Memory-Centric Continual Learning",
+    "key_findings": "Memory-Centric Continual Learning"
+  }
+}

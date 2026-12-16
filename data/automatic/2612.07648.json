@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2612.07648",
+  "doi": null,
+  "title": "Where Did the Stability-Plasticity Dilemma Go? Rethinking Continual CLIP Benchmarks",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "foundation-model",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "bc3f2df43c8980ced730edee",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2612.07648v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.07648v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.07648",
+  "source_sha256": "5e043706bea3d31984b6f1b34e331517a68a70ab20dcb884c03971fdcbc575f2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "RouteDumb is a simple baseline for open-domain continual learning.",
+    "motivation": "to improve the stability-plasticity dilemma",
+    "novelty": "RouteDumb outperforms every published method without ever facing the dilemma",
+    "conclusion": "RouteDumb outperforms every published method without ever facing the dilemma",
+    "contributions": "RouteDumb outperforms every published method without ever facing the dilemma",
+    "key_findings": "RouteDumb outperforms every published method without ever facing the dilemma"
+  }
+}

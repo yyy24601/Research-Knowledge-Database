@@ -1,0 +1,36 @@
+{
+  "arxiv_id": null,
+  "doi": "10.3389/fmars.2026.1925773",
+  "title": "A comparative study of vision foundation models for few-shot classification in benthic imagery",
+  "year": 2026,
+  "venue": "Frontiers in Marine Science",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "be8ab14beafd646f2a5c0bd6",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://doi.org/10.3389/fmars.2026.1925773",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.3389/fmars.2026.1925773",
+  "source_provider": "crossref",
+  "source_identifier": "10.3389/fmars.2026.1925773",
+  "source_sha256": "e31f6b3f608e35a2a4a220853cd8c8e9e2c4098da9eb03de54bfb98365a66dba",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A foundation-model-based few-shot classification framework for benthic imagery annotation",
+    "research_problem": "Few-shot classification of benthic imagery",
+    "research_question": "A foundation-model-based few-shot classification framework for benthic imagery annotation",
+    "motivation": "to improve annotation efficiency",
+    "novelty": "A foundation-model-based few-shot classification framework for benthic imagery annotation",
+    "conclusion": "A foundation-model-based few-shot classification framework for benthic imagery annotation",
+    "research_gap": "A foundation-model-based few-shot classification framework for benthic imagery annotation",
+    "key_findings": "A foundation-model-based few-shot classification framework for benthic imagery annotation"
+  }
+}

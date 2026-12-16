@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2612.17833",
+  "doi": null,
+  "title": "Dual-Stream Text-Guided Generation for Paired Radiographs and Segmentation Masks in Low-Data Settings",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "be4be99b4c3b4208d736b090",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2612.17833v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.17833v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.17833",
+  "source_sha256": "a7acc95cf90a7f841cfba58c2cdaa7e9dc88215aa7c097e79c4b851cf48ecef1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "mmVAR is a multimodal visual autoregressive framework that generates aligned text-image-mask pairs from text prompts in low-data settings.",
+    "motivation": "mmVAR is a multimodal visual autoregressive framework that generates aligned text-image-mask pairs from text prompts in low-data settings.",
+    "novelty": "mmVAR is a multimodal visual autoregressive framework that generates aligned text-image-mask pairs from text prompts in low-data settings.",
+    "conclusion": "mmVAR is a multimodal visual autoregressive framework that generates aligned text-image-mask pairs from text prompts in low-data settings."
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2611.01345",
+  "doi": null,
+  "title": "Unified Dynamics of Training, Learning, and Inference in Neural Networks",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "c0a26cb5604864ba9e77842a",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2611.01345v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.01345v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.01345",
+  "source_sha256": "d9fa56d25ec5c65408d715a0354f4280d79285f20f21c92daf966277ce0a65c2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We establish and validate fundamental relations between training, learning, and inference (TLI) in neural networks.",
+    "motivation": "to validate the core relationships",
+    "conclusion": "We establish and validate fundamental relations among training, learning, and inference",
+    "key_insight": "A unified system of coupled dynamical equations",
+    "contributions": "We establish and validate fundamental relations among training, learning, and inference",
+    "methodology": "A systematic causal experiment",
+    "key_findings": "We establish and validate fundamental relations among training, learning, and inference"
+  }
+}

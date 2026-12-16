@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2605.28387",
+  "doi": null,
+  "title": "CLANE: Continual Learning of Actions on Neuromorphic Hardware from Event Cameras",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "bcfa09a56d0e58feb0d9da2b",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2605.28387v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.28387v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.28387",
+  "source_sha256": "512fb492d50cce0aea93160ff2495fb231703b2769123a7ced41b5992ba5a330",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "CLANE, Continual Learning of Actions on Neuromorphic Hardware from Event Cameras, is a continuous on-chip learning pipeline for continuous learning of action clips from neural hardware.",
+    "research_problem": "CLANE, Continual Learning of Actions on Neuromorphic Hardware from Event Cameras",
+    "research_question": "CLANE, Continual Learning of Actions on Neuromorphic Hardware from Event Cameras",
+    "motivation": "A continuous on-device learning pipeline for continuous learning of actions on neuromorphic hardware from event cameras",
+    "novelty": "CLANE, Continual Learning of Actions on Neuromorphic Hardware from Event Cameras",
+    "key_insight": "CLANE, Continual Learning of Actions on Neuromorphic Hardware from Event Cameras",
+    "contributions": "CLANE, Continual Learning of Actions on Neuromorphic Hardware from Event Cameras",
+    "methodology": "CLANE, Continual Learning of Actions on Neuromorphic Hardware from Event Cameras"
+  }
+}

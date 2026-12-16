@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2612.03074",
+  "doi": null,
+  "title": "SplatSlopes: A Real2Sim2Real RGB-D Test-Time Training Framework for Humanoid Locomotion on Challenging Terrain",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "bfa37e7c8adab1be04372cc6",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2612.03074v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.03074v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.03074",
+  "source_sha256": "6c557e9bdba4c33ce20d710abe19f497b60995afc05fa8dd95f023c6ed0e03c6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a 3D Gaussian Splatting framework for 3D-based humanoid locomotion policies.",
+    "contributions": "Finetuned humanoid locomotion policies"
+  }
+}

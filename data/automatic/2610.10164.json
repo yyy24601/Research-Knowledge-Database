@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2610.10164",
+  "doi": null,
+  "title": "UniSkill: Learning Actor-Aligned Skill Proposals for an Evolving Policy",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "bc1f437ea212a8e68ecf852a",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2610.10164v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.10164v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.10164",
+  "source_sha256": "d51d086944d3cc7458ea0847a02d57b7a96317ca855e38a287acc1dc51016169",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve across tasks",
+    "key_findings": "UniSkill achieves strong performance on ALFWorld and WebShop while maintaining stable joint training"
+  }
+}

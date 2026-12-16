@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2606.17889",
+  "doi": null,
+  "title": "Dimensionality Controls When Modularity Helps in Continual Learning",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "continual-learning",
+    "transferability-estimation"
+  ],
+  "paper_id": "bd84815cd82b7914a02f788f",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2606.17889v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.17889v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.17889",
+  "source_sha256": "75b68259c7db71641661704380b0d32fb8af3efda24ef4e13c6de5bfb605a9af",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "Functionally beneficial in continual learning",
+    "conclusion": "The modular architecture is functionally beneficial in continual learning",
+    "key_insight": "Modular architecture, task similarity, and representational dimensionality",
+    "methodology": "A sequential A-B-A paradigm"
+  }
+}

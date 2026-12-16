@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2608.15901",
+  "doi": null,
+  "title": "Layers Matter: Why Continual Learning Regularization Should Be Layer-Adaptive",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "regularization"
+  ],
+  "paper_id": "bf9059f4632639bb58ffd2f6",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2608.15901v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.15901v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.15901",
+  "source_sha256": "dcf0015c6e045388ac423af9026dac416696ae6ebb94a06c029835e86a092c90",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To improve the memory of learning regularizers",
+    "novelty": "The recipe protects early layers strongly, let deeper layers move"
+  }
+}

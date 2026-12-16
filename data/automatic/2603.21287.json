@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2603.21287",
+  "doi": null,
+  "title": "Focus on Background: Exploring SAM's Potential in Few-shot Medical Image Segmentation with Background-centric Prompting",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "domain-generalization",
+    "few-shot-learning"
+  ],
+  "paper_id": "bb15f0d0bccaafbcc646fe3d",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2603.21287v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.21287v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.21287",
+  "source_sha256": "950f368551508c3c2991dfa071fe433ce27c60bbfafab49efcc241ca65df4a8d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a framework for prompt localization for Segment Anything Models.",
+    "motivation": "to overcome performance bottlenecks"
+  }
+}

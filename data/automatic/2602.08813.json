@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2602.08813",
+  "doi": null,
+  "title": "Robust Policy Optimization to Prevent Catastrophic Forgetting",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "bd62e907964d65023dc6f316",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2602.08813v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.08813v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.08813",
+  "source_sha256": "4de72125869663e4194b0bc6ea0bae20a4d5a125ef186d3623ab45a04feccf15",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "We propose Fine-tuning Robust Policy Optimization (FRPO)",
+    "research_question": "We propose Fine-tuning Robust Policy Optimization (FRPO)",
+    "motivation": "RLHF to be robust to future adaptation",
+    "novelty": "We propose Fine-tuning Robust Policy Optimization (FRPO)",
+    "conclusion": "We propose Fine-tuning Robust Policy Optimization (FRPO)",
+    "key_insight": "Fine-tuning Robust Policy Optimization",
+    "contributions": "FRPO preserves accuracy under subsequent fine-tuning",
+    "methodology": "Fine-tuning Robust Policy Optimization",
+    "key_findings": "Fine-tuning Robust Policy Optimization"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2607.24996",
+  "doi": null,
+  "title": "Calibrated Partial Resets: Preventing Policy Collapse in Continual Reinforcement Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "uncertainty"
+  ],
+  "paper_id": "bd4c6f0af94c899b8452865e",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2607.24996v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.24996v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.24996",
+  "source_sha256": "6d5358c9e366b717a4b48d80c0dfacb8e5d655f64c74e90840c29a1c37574599",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a utility-scaled neural reconfiguration optimizer that can preserve plasticity without destabilizing training.",
+    "motivation": "To preserve plasticity without destabilizing training",
+    "novelty": "Calibrated Partial Resets avoid brittleness",
+    "conclusion": "Calibrated partial resets avoid policy collapse",
+    "key_findings": "Calibrated Partial Resets (CPR) avoids policy collapse over 400M training steps in SlipperyAnt"
+  }
+}

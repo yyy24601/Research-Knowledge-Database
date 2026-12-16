@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2609.23916",
+  "doi": null,
+  "title": "Time-Incremental Continued Pretraining of LLMs: Knowledge Updates Without Catastrophic Forgetting",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "c1e5821fc690b5b47691f2ad",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2609.23916v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.23916v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.23916",
+  "source_sha256": "7a686f338f3b188a4c0650815d1d5a0682acebe5ce64790c2d13ab834df1430c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Continued pretraining on FineWeb-Edu dumps",
+    "motivation": "Continued pretraining on web-scale dumps",
+    "contributions": "Continued pretraining on FineWeb-Edu dumps",
+    "key_findings": "Continued pretraining on FineWeb-Edu dumps"
+  }
+}

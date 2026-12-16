@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2601.02353",
+  "doi": null,
+  "title": "Meta-Learning Guided Pruning for Few-Shot Plant Pathology on Edge Devices",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "few-shot-learning",
+    "meta-learning",
+    "model-compression"
+  ],
+  "paper_id": "bc7fe05d82f8c2b2ff91d98e",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2601.02353v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.02353v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.02353",
+  "source_sha256": "b7de8eb843f28dd039a6686272d76ab49aa0ca742f09a9bae3f280630f3fc7b8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel pruning method for detecting plant diseases using a few-shot learning pipeline.",
+    "motivation": "A method for identifying plant diseases"
+  }
+}

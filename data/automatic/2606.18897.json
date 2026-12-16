@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2606.18897",
+  "doi": null,
+  "title": "SAERec: Constructing Fine-grained Interpretable Intents Priors via Sparse Autoencoders for Recommendation",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "bc07ae9f44cfaf52b0e25bc3",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2606.18897v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.18897v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.18897",
+  "source_sha256": "a70bc9867a4764b8c4e47b80acee8de2fa813e292c77f94dcd010e2378955b66",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "We propose the Sparse Autoencoder for intent-based recommendation (SAERec)",
+    "motivation": "To improve accuracy and interpretability by modeling the underlying motivations behind user behaviors.",
+    "conclusion": "We propose the Sparse Autoencoder for intent-based recommendation (SAERec)",
+    "key_insight": "Sparse Autoencoder for intent-based recommendation",
+    "contributions": "Sparse Autoencoder for intent-based recommendation",
+    "methodology": "Sparse Autoencoder for intent-based recommendation",
+    "key_findings": "We propose the Sparse Autoencoder for intent-based recommendation (SAERec)"
+  }
+}

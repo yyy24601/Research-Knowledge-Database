@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2604.22127",
+  "doi": null,
+  "title": "Where Should LoRA Go? Component-Type Placement in Hybrid Language Models",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "bc233daffd5022c564d47865",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2604.22127v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.22127v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.22127",
+  "source_sha256": "2cef24f3855347c5f7e5182f62d3f391ac765221ae883c0afb825b8f2549065f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We study component-aware LoRA placement across two hybrid architectures.",
+    "research_problem": "Partition-aware LoRA placement is a necessary design dimension for hybrid architectures",
+    "motivation": "to develop a design dimension for hybrid architectures",
+    "novelty": "The attention pathway outperforms full-model adaptation with 5-10x fewer trainable parameters.",
+    "conclusion": "We find that attention pathway outperforms full-model adaptation with 5-10x fewer trainable parameters.",
+    "key_insight": "component-aware LoRA placement",
+    "contributions": "Partition-aware LoRA placement is a necessary design dimension for hybrid architectures",
+    "methodology": "Partially-aware LoRA placement"
+  }
+}

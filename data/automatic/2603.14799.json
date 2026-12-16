@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2603.14799",
+  "doi": null,
+  "title": "Universe Routing: Why Self-Evolving Agents Need Epistemic Control",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "modular"
+  ],
+  "paper_id": "bd6cfed2050adaeca82129ad",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2603.14799v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.14799v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.14799",
+  "source_sha256": "a4a271aebff8e1886b753635a8c4647134899eee62c1f94932a35221e694e608",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "The universe routing problem"
+  }
+}

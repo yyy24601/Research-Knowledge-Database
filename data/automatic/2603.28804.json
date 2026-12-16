@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2603.28804",
+  "doi": null,
+  "title": "Generalizable Foundation Models for Calorimetry via Mixtures-of-Experts and Parameter Efficient Fine Tuning",
+  "year": 2026,
+  "venue": "Machine Learning: Science and Technology",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "expert-routing",
+    "foundation-model",
+    "modular",
+    "parameter-efficient",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "c0c6722e1e0d7c449753bf80",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2603.28804v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.28804v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.28804",
+  "source_sha256": "5a70945c1d367a6be7633af951eba3038bd378495042189fc96f228f5ba1db91",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A generalizable foundation model for calorimetry",
+    "research_question": "A generalizable foundation model for calorimetry",
+    "motivation": "to support modular adaptation across materials, particle species, and detector configurations",
+    "key_insight": "A generalizable foundation model for calorimetry",
+    "contributions": "A generalizable foundation model for calorimetry",
+    "methodology": "A generalizable foundation model for calorimetry"
+  }
+}

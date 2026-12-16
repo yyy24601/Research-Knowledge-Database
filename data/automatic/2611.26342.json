@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2611.26342",
+  "doi": null,
+  "title": "Training LLMs to Follow Reasoning Instructions with Minimal Edits",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "bce7d9fd958593636e54b65b",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2611.26342v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.26342v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.26342",
+  "source_sha256": "6f75202977f12306f45108284c66e0861f579f862499efb6425083031c42d9a5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "key_findings": "Localized correction improves reasoning instruction"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2612.17114",
+  "doi": null,
+  "title": "Disentangled Deepfake Source Verification: Unified Formulation and Hyperbolic Embedding Framework",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "bd8aa0df00280d3cfd764ce9",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2612.17114v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.17114v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.17114",
+  "source_sha256": "87123d23334f504cfa64f2136a422d84866aabbc07c600cd078af72107a65c3b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose unified disentangled speech deepfake source verification, defining the task and properties of an ideal disentangled system."
+  }
+}

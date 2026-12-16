@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2608.16141",
+  "doi": null,
+  "title": "Continual-learning rules shape representational drift",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "representation"
+  ],
+  "paper_id": "bc23db303292c4e57dc4356e",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2608.16141v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.16141v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.16141",
+  "source_sha256": "04546dda32e84447192196b4aa2b700e3bf07dac29fc5d79ac48d4d52557772d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel model for continuous learning that identifies the complexity of the learning process and identifies the mechanisms that enable continual learning.",
+    "research_problem": "Drift is a sign of the constraints that enable continual learning in brains and machines.",
+    "motivation": "A functional model for continuous learning",
+    "novelty": "Drift is a sign of the constraints that enable continual learning in brains and machines.",
+    "methodology": "A continual-learning mechanism"
+  }
+}

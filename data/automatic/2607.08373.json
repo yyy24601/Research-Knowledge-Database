@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2607.08373",
+  "doi": null,
+  "title": "Self-Adaptive Anomaly Detection with Reinforcement Learning and Human Feedback in Connected Vehicles",
+  "year": 2026,
+  "venue": "IEEE 31st International Conference on Emerging Technologies and Factory Automation (ETFA)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "c2739a09a52573a9ccc3d970",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2607.08373v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.08373v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.08373",
+  "source_sha256": "10b5fa2c8a5556d6470fd5ef3506abac11e5814ac592737cf34db6f81fae1747",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Anomaly detection for autonomous CPS using a self-attention-augmented agent.",
+    "research_problem": "Anomaly detection for autonomous CPS",
+    "research_question": "Anomaly detection framework for autonomous CPS",
+    "motivation": "Anomaly detection for autonomous CPS",
+    "novelty": "Anomaly detection framework for autonomous CPS",
+    "conclusion": "Anomaly detection for autonomous CPS",
+    "research_gap": "Anomaly detection for autonomous CPS",
+    "key_insight": "Anomaly detection for autonomous CPS",
+    "contributions": "Anomaly detection for autonomous CPS",
+    "methodology": "Anomaly detection framework for autonomous CPS",
+    "key_findings": "Anomaly detection for autonomous CPS"
+  }
+}

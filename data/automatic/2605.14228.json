@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2605.14228",
+  "doi": null,
+  "title": "Self-Regulated Learning in Essay Writing: Consistency of Strategies and Impact on Outcomes",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "bc3e9f0e56954b4d265b38c6",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2605.14228v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.14228v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.14228",
+  "source_sha256": "3f8e6a24e7c51661bdf65d5ea111ea9f60faea5c351320d820fcb8e21ad9953f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We identify three dominant SRL strategies grounded in established SRL processes and examine their stability and association with learning outcomes.",
+    "research_problem": "A study of secondary school students' self-regulation strategies during online essay writing",
+    "research_question": "The self-regulation of secondary school students during online essay writing",
+    "motivation": "To explore the influence of SRL strategies on learning outcomes.",
+    "novelty": "A study of the self-regulation of secondary school students during online essay writing.",
+    "conclusion": "We identify three dominant SRL strategies grounded in established SRL processes and examine their stability and association with learning outcomes.",
+    "key_insight": "A study of self-regulation in online learning",
+    "contributions": "A study of self-regulation in online learning",
+    "methodology": "A digital learning platform",
+    "key_findings": "The dominant SRL strategies are based on established SRL processes and are associated with learning outcomes."
+  }
+}

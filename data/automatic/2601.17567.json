@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2601.17567",
+  "doi": null,
+  "title": "Real-Time Trend Prediction via Continually-Aligned LLM Query Generation",
+  "year": 2026,
+  "venue": "Proceedings of the ACM Web Conference",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "c0dacc771c078872c38d71ca",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2601.17567v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.17567v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.17567",
+  "source_sha256": "294e22386f666f7b6b4f38eeac35041b7823a6ef94d1593e470a977275bd2125",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "RTTP provides a novel approach to real-time trend detection in low-traffic search environments."
+  }
+}

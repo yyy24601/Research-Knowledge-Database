@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2612.14835",
+  "doi": null,
+  "title": "Linguistic Competence as Knowledge of Paradigms: Pattern-Structured Evaluation of LLMs",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "bc1b7d625a0efc4206dd0152",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2612.14835v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.14835v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.14835",
+  "source_sha256": "d592344b63fc7ec0b7a8c1fd28670afe1477b7397111299f1335e677846045aa",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We extend intrinsic evaluation with paradigm-based, pattern-structured tasks.",
+    "research_problem": "assessing linguistic competence in large language models",
+    "research_question": "assessing linguistic competence in large language models",
+    "motivation": "A profile of linguistic competence in large language models",
+    "novelty": "We extend intrinsic evaluation with paradigm-based, pattern-structured tasks.",
+    "conclusion": "We extend intrinsic evaluation with paradigm-based, pattern-structured tasks.",
+    "key_insight": "A profile of linguistic competence in large language models",
+    "contributions": "A profile across pattern structure, error type, and task-solving protocols",
+    "methodology": "A profile across pattern structure, error type, and task-solving protocols",
+    "key_findings": "A profile across pattern structure, error type, and task-solving protocols"
+  }
+}

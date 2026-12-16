@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2606.02322",
+  "doi": null,
+  "title": "Repurposing Adversarial Perturbations for Continual Learning: From Defense to Active Alignment",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "continual-learning",
+    "transferability-estimation"
+  ],
+  "paper_id": "bb91e55beeef206ebde99a83",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2606.02322v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.02322v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.02322",
+  "source_sha256": "12d11c405a57f07daa62cee0f345d2d1b73d2bf8b98e0534ae08f2ebc0952918",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "AdvCL is a geometric control signal for continuous learning."
+  }
+}

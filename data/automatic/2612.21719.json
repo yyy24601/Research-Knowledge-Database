@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2612.21719",
+  "doi": null,
+  "title": "Data Selection for Continual Learning: A Theoretical Analysis of Sample Scoring under Task Similarity",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "transfer"
+  ],
+  "paper_id": "bccca3fbc40bd62f50904097",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2612.21719v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.21719v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.21719",
+  "source_sha256": "0e6af82f39ae0b345acabc236b3f36305b8cf60af1b2b5329af116f66ff27fe0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A new method for data-efficient learning",
+    "motivation": "A promising method for data-efficient learning.",
+    "novelty": "A new method for data-efficient learning",
+    "conclusion": "We propose a new method for data-efficient learning.",
+    "key_insight": "A new method for data-efficient learning"
+  }
+}
