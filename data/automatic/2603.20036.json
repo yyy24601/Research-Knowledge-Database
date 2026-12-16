@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2603.20036",
+  "doi": null,
+  "title": "Continual Learning as Shared-Manifold Continuation Under Compatible Shift",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "7e489954263a6a84144598ed",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2603.20036v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.20036v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.20036",
+  "source_sha256": "eeb291a20407946a1329c7558fda6fc8bcbe18f57f5b9a7bbb7c08cf55a5976e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A geometry-preserving variant for continual learning as continuation of a shared manifold",
+    "motivation": "A geometry-preserving variant for continuous learning",
+    "research_gap": "A geometry-preserving variant of SPMA-OG",
+    "key_findings": "A geometry-preserving variant of SPMA-OG"
+  }
+}

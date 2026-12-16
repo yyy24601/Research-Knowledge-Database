@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2607.27632",
+  "doi": null,
+  "title": "First-order Constrained Trilevel Optimization Over Distributed Networks for Robust Coreset Selection",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "81763ca491fb273bacd10811",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2607.27632v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.27632v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.27632",
+  "source_sha256": "bcb3b9dff4687da44382370cda52dcb36382993777e9f4ff43b75bee73e9a114",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A distributed robust coreset selection framework with level-wise constraints.",
+    "research_problem": "Distributed robust coreset selection",
+    "research_question": "A distributed robust coreset selection problem with level-wise constraints",
+    "motivation": "to develop an effective distributed optimization framework for robust coreset selection",
+    "novelty": "The proposed method achieves a non-asymptotic convergence rate of $mathcalO(-3/2)$ for finding an $$-stationary point",
+    "key_insight": "Distributed optimization framework for robust coreset selection",
+    "contributions": "The first distributed optimization framework for robust coreset selection",
+    "key_findings": "The proposed F$2$CTO achieves a non-asymptotic convergence rate of $mathcalO(-3/2)$ for finding an $$-stationary"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2609.34099",
+  "doi": null,
+  "title": "Constrained Nonconvex Stochastic Optimization with One Projection",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "transfer-learning"
+  ],
+  "paper_id": "8026080d0e784486fc5d4d44",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2609.34099v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.34099v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.34099",
+  "source_sha256": "9a7b05bb7a9f2259ab7b38484139a56621a962883f50e16f2fd7d989670e33ba",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a penalized proximal projection algorithm for nonconvex optimization.",
+    "research_problem": "projection onto a functional constraint",
+    "motivation": "to defer projection until the end of nonconvex stochastic optimization",
+    "key_insight": "projection onto a functional constraint",
+    "methodology": "projection onto a functional constraint"
+  }
+}

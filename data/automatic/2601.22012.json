@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2601.22012",
+  "doi": null,
+  "title": "Putting a Face to Forgetting: Continual Learning meets Mechanistic Interpretability",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "7ee507dcd6bb460951ec043d",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2601.22012v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.22012v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.22012",
+  "source_sha256": "85a8d75ea23f19fc71472e5821414650f4e972cc96803e56f35d9932bd669ce6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A mechanistic framework for catastrophic forgetting in continual learning.",
+    "research_problem": "Catastrophic forgetting in continual learning",
+    "motivation": "to provide a geometric interpretation of catastrophic forgetting",
+    "contributions": "Mechanistic interpretation of catastrophic forgetting"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2602.12940",
+  "doi": null,
+  "title": "Bifurcation curve detection with deflation for multiparametric PDEs",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "7bb02809fe6639d4c91ceb58",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2602.12940v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.12940v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.12940",
+  "source_sha256": "ced904f0eef311690d53774de19de84282c65e42557b595a701f9489accdd13a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel framework for capturing bifurcation phenomena and detecting bifurcation curves in nonlinear multiparametric partial differential equations."
+  }
+}

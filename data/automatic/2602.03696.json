@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2602.03696",
+  "doi": null,
+  "title": "Conflict-Resolving and Sharpness-Aware Minimization for Generalized Knowledge Editing with Multiple Updates",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "7b461e2b309b890f33c1a2ec",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2602.03696v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.03696v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.03696",
+  "source_sha256": "07736b29acce79982c7af8f5c5d1b59c9ba578e150308859be8d421ffb6082e7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "CoRSA: a parameter-efficient, holistic approach for knowledge editing with multiple updates",
+    "motivation": "to improve knowledge editing"
+  }
+}

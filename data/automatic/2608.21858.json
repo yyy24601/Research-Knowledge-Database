@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2608.21858",
+  "doi": null,
+  "title": "LLMs are Few-Shot Decision-Makers: Generalized Context-Aware Microgrid Frequency Control through Prompt Decision Transformer",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "self-supervised-learning"
+  ],
+  "paper_id": "6f1ee08616127e5030ee76d9",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2608.21858v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.21858v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.21858",
+  "source_sha256": "fc8fde0a2ec01a25ebeee08558055c84f750761e2a6d6b856467f446f273e79c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel prompt decision transformer architecture for microgrid frequency control.",
+    "research_problem": "A novel prompt decision transformer architecture for microgrid frequency control",
+    "research_question": "We propose a novel prompt decision transformer architecture for microgrid frequency control",
+    "motivation": "to improve the performance of reinforcement learning",
+    "conclusion": "We propose a novel prompt decision transformer architecture for microgrid frequency control.",
+    "key_insight": "A novel prompt decision transformer architecture for microgrid frequency control",
+    "contributions": "A novel prompt decision transformer architecture for microgrid frequency control",
+    "key_findings": "We propose a novel prompt decision transformer architecture for microgrid frequency control"
+  }
+}

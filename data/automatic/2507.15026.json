@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2507.15026",
+  "doi": null,
+  "title": "Deep Generative Models in Condition and Structural Health Monitoring: Opportunities, Limitations and Future Outlook",
+  "year": 2026,
+  "venue": "Mechanical Systems and Signal Processing",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "domain-adaptation",
+    "few-shot-learning"
+  ],
+  "paper_id": "7c18589791325c5dfc778539",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2507.15026v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.15026v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.15026",
+  "source_sha256": "2c34c0f072763b65c3f982bfa11ad5be4240ec45f8ac6a74193ca2e55087999e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A review of state-of-the-art DGM applications in condition and structural health monitoring.",
+    "research_question": "state-of-the-art DGM applications in condition and structural health monitoring",
+    "motivation": "to provide a comprehensive review of state-of-the-art DGM applications in condition and structural health monitoring",
+    "conclusion": "A review of state-of-the-art DGM applications in condition and structural health monitoring",
+    "key_findings": "A review of state-of-the-art DGM applications in condition and structural health monitoring",
+    "future_work": "A review of state-of-the-art DGM applications in condition and structural health monitoring"
+  }
+}

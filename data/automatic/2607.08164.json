@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2607.08164",
+  "doi": null,
+  "title": "Continual Test-Time Adaptation in Computer Vision: Methods, Benchmarks, and Future Directions",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "7af43219794750a4e478ac94",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2607.08164v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.08164v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.08164",
+  "source_sha256": "ed8df5186484c7a07c70e571e00ab42631db3141dbf36ada0faef204c55c1186",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Continual Test-Time Adaptation",
+    "research_question": "Continual Test-Time Adaptation",
+    "motivation": "to address the challenge of continuous test-time adaptation",
+    "novelty": "Continual Test-Time Adaptation",
+    "key_insight": "Continual Test-Time Adaptation",
+    "contributions": "Continual Test-Time Adaptation",
+    "methodology": "Continual Test-Time Adaptation",
+    "key_findings": "Continual Test-Time Adaptation",
+    "future_work": "Continual Test-Time Adaptation"
+  }
+}

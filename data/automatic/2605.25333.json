@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2605.25333",
+  "doi": null,
+  "title": "Teaching Video Generators to Remember: Eliciting Dynamic Memory for Out-of-Sight State Evolution",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "7adcd8c9dd35a7b110b3d213",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2605.25333v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.25333v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.25333",
+  "source_sha256": "2f7099adfd759e1ae4f4d98283189f7391efa2c2c47589213dcdd3cc920415c5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to train dynamic memory behavior"
+  }
+}

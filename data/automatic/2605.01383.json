@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2605.01383",
+  "doi": null,
+  "title": "Sequential Learning and Catastrophic Forgetting in Differentiable Resistor Networks",
+  "year": 2026,
+  "venue": "Physical Review E",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "7f2a1fa4816cf7b2e9b5471c",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2605.01383v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.01383v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.01383",
+  "source_sha256": "fc15f00f2eaaf107bfc8d9e76325a53c920ef693d507b03d7a8021023096c321",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "contributions": "Differentiable resistor networks as compact, physically interpretable testbeds for continuous learning in tunable matter"
+  }
+}

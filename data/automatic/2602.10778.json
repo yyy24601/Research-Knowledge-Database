@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2602.10778",
+  "doi": null,
+  "title": "GoodVibe: Security-by-Vibe for LLM-Based Code Generation",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "7ff1ccc3d623bdec214c3495",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2602.10778v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.10778v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.10778",
+  "source_sha256": "7d125338850ccfc1a3c8d46bb2b76b2a9bb5175e8beed6118b4bd181867c94ca",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To improve code security without sacrificing generality"
+  }
+}

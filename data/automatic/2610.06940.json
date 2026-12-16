@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2610.06940",
+  "doi": null,
+  "title": "Stabilizing language models under continual learning via condition-anchored distillation",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "regularization"
+  ],
+  "paper_id": "816f9ade77d6a6098560e4a1",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2610.06940v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.06940v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.06940",
+  "source_sha256": "0c2be44e162672cd1ef328f9bdab577cc4726d434b72f76da6be32d4b8feddd3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Condition-anchored generative distillation: a common design principle across language-generation objectives.",
+    "research_problem": "Condition-anchored generative distillation",
+    "research_question": "Condition-anchored generative distillation",
+    "motivation": "Condition-anchored generative distillation",
+    "conclusion": "Condition-anchored generative distillation preserves function",
+    "research_gap": "Condition-anchored generative distillation",
+    "key_insight": "Condition-anchored generative distillation",
+    "contributions": "Condition-anchored generative distillation",
+    "methodology": "Condition-anchored generative distillation"
+  }
+}

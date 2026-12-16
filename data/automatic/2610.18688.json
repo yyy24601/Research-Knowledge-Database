@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2610.18688",
+  "doi": null,
+  "title": "RSIgen: Reciprocal Self-Improvement for Agentic Visual Generation",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "6f26c05b82ef0fecd58e9304",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2610.18688v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.18688v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.18688",
+  "source_sha256": "4e344a1c8d01739f3d747be92ef6da33289fec63e49dcc719d6c91d8c263ea0e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "RSIgen improves agent-level learning",
+    "contributions": "RSIgen improves agent-level learning"
+  }
+}

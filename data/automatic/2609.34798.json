@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2609.34798",
+  "doi": null,
+  "title": "InfiMed2: Medical MLLMs from Heterogeneous Evidence and Stability-Aware Explanatory Supervision",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "7ee146cae818ff262bb121ae",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2609.34798v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.34798v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.34798",
+  "source_sha256": "5d1eb7191a283246993f9821e068597c4888a675d9a2ededbdac8e6e11e638e6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To understand how medical multimodal large language models learn from visual evidence and explain their answers",
+    "conclusion": "We organize evidence and construct explanatory supervision"
+  }
+}

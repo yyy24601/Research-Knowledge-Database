@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2608.15224",
+  "doi": null,
+  "title": "Structuring Semantic Embeddings for Principle Evaluation: A Prototype-Guided Contrastive Learning Approach",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "prototype-learning",
+    "self-supervised-learning"
+  ],
+  "paper_id": "6fd8bf6dfab0c77e1dce41f7",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2608.15224v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.15224v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.15224",
+  "source_sha256": "75c85b20687fb8c38e5bf149783b4a99de7946571c0f8210cdee54e3a4498f93",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Prototype-Guided Contrastive Learning (PGCL) improves over raw frozen embeddings on AmazonReviews and gives the clearest direct-baseline margin on AmazonReviews.",
+    "research_problem": "Prototype-Guided Contrastive Learning",
+    "research_question": "Prototype-Guided Contrastive Learning",
+    "motivation": "A prototype-guided geometric regularization module",
+    "conclusion": "Prototype-Guided Contrastive Learning improves over raw frozen embeddings",
+    "key_insight": "Prototype-Guided Contrastive Learning",
+    "contributions": "Prototype-Guided Contrastive Learning",
+    "methodology": "Prototype-Guided Contrastive Learning",
+    "key_findings": "Prototype-Guided Contrastive Learning"
+  }
+}

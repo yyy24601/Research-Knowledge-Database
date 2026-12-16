@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2601.18190",
+  "doi": null,
+  "title": "Multi-Perspective Subimage CLIP with Keyword Guidance for Remote Sensing Image-Text Retrieval",
+  "year": 2026,
+  "venue": "IEEE International Conference on Multimedia and Expo (ICME)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "6f0cb954eafc55644503a2bd",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2601.18190v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.18190v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.18190",
+  "source_sha256": "6fed22656163dbdfdf91f0f885f2477aab34d947fa6cd75ea4c4262315aa9e73",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "Parameter-efficient framework for retrieval of images"
+  }
+}

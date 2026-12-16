@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2608.06467",
+  "doi": null,
+  "title": "Test-Time Adaptation with Online Personalized Energy-Based Cache for Fine-Grained Video Expression Recognition",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "70c016b8e77a0dd2d34ccb94",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2608.06467v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.06467v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.06467",
+  "source_sha256": "b7e48121be29efea54d8e33a2ddf722e88a9753a9d54800580ba0216061528b2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Energy-Based Cache Personalization",
+    "motivation": "EB-CaP is a subject-based online TTA method for video FER",
+    "novelty": "Energy-Based Cache Personalization",
+    "conclusion": "We introduce Energy-Based Cache Personalization (EB-CaP)",
+    "research_gap": "Energy-Based Cache Personalization",
+    "key_insight": "Energy-Based Cache Personalization",
+    "contributions": "Energy-Based Cache Personalization",
+    "methodology": "Energy-Based Cache Personalization",
+    "key_findings": "Energy-Based Cache Personalization"
+  }
+}

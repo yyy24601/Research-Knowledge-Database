@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2607.22043",
+  "doi": null,
+  "title": "Scaling Native Multimodal Pre-Training From Scratch",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "7c303f8eaf1a47c6a434d175",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2607.22043v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.22043v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.22043",
+  "source_sha256": "be0a95710fbf0d4581a1235c29b214a305d5a11cce2117cb7cb9f4d023be9985",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Scaling properties of native multimodal pre-training",
+    "motivation": "To improve multimodal reasoning and multimodal few-shot learning",
+    "conclusion": "We propose a new model-allocation rule for multimodal pre-training under a fixed computational budget.",
+    "research_gap": "Scaling properties of native multimodal pre-training",
+    "key_insight": "A budget-compensation rule for multimodal pre-training",
+    "contributions": "Scaling properties of native multimodal pre-training",
+    "methodology": "A Transformer-based vision-language model",
+    "key_findings": "A budget-compensation rule"
+  }
+}

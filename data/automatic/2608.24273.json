@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2608.24273",
+  "doi": null,
+  "title": "Matched Excess-Outranker Regularization for Candidate-Set Interference in Continual Knowledge Graph Embedding",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "regularization"
+  ],
+  "paper_id": "6f3ad8724ea584e69b68d820",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2608.24273v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.24273v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.24273",
+  "source_sha256": "f314b29756f50d42346756ab3aea6b0b85e6b9a0238b8230879829d85ea1b67b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Matched Excess-Outranker Regularization (MEOR) improves historical current-universe MRR",
+    "research_question": "We formalize candidate admission as a distinct source of continual rank loss and introduce Matched Excess-Outranker Regularization (MEOR)",
+    "motivation": "To improve historical rank",
+    "conclusion": "Matched Excess-Outranker Regularization improves historical current-universe MRR",
+    "research_gap": "Matched Excess-Outranker Regularization",
+    "key_insight": "Matched Excess-Outranker Regularization",
+    "contributions": "Matched Excess-Outranker Regularization",
+    "methodology": "Matched Excess-Outranker Regularization"
+  }
+}

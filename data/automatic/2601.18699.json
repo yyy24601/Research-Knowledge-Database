@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2601.18699",
+  "doi": null,
+  "title": "Mechanistic Analysis of Catastrophic Forgetting in Large Language Models During Continual Fine-tuning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "expert-routing",
+    "foundation-model",
+    "representation-similarity"
+  ],
+  "paper_id": "6f5d5c2acfd7859d0777d771",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2601.18699v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.18699v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.18699",
+  "source_sha256": "748446ff8245a4ba55812f43a44a166f5a829b71741236e05fc53aabbd30f5d3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A systematic comparative study of catastrophic forgetting across twenty premier models.",
+    "research_problem": "A systematic comparative study of catastrophic forgetting across twenty premier models",
+    "motivation": "A systematic comparative study of catastrophic forgetting across twenty premier models",
+    "novelty": "A systematic comparative study of catastrophic forgetting across twenty premier models",
+    "key_insight": "A systematic comparative study of catastrophic forgetting across twenty premier models",
+    "contributions": "A systematic comparative study of catastrophic forgetting across twenty premier models",
+    "key_findings": "Low-Rank Circuit Projection"
+  }
+}

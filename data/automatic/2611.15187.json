@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2611.15187",
+  "doi": null,
+  "title": "OT-BLS: Optimal-Transport-based Backbone Layer Selection for Frozen DINOv3 in Cross-Domain Few-Shot Segmentation",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "distribution-alignment",
+    "few-shot-learning"
+  ],
+  "paper_id": "7fb366ff86e9075cfc2ce01b",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2611.15187v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.15187v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.15187",
+  "source_sha256": "9b86932e028ccd553338ddc3b4c406d8de73d575aa7932cb6506e93aa61a5da5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel layer-selection criterion based on optimal transport correspondence between query and support patch-token features.",
+    "research_problem": "Optimal-Transport-Based Backbone Layer Selection",
+    "research_question": "Optimal-Transport-Based Backbone Layer Selection",
+    "motivation": "to improve cross-domain few-shot segmentation",
+    "research_gap": "Optimal-Transport-Based Backbone Layer Selection",
+    "key_insight": "Optimal-Transport-Based Backbone Layer Selection",
+    "contributions": "Optimal-Transport-Based Backbone Layer Selection",
+    "methodology": "Optimal-Transport-Based Backbone Layer Selection",
+    "key_findings": "Optimal-Transport-Based Backbone Layer Selection"
+  }
+}

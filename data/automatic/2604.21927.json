@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2604.21927",
+  "doi": null,
+  "title": "Same Methods, Different Rankings: Trainable Depth as an Evaluation Variable in Continual Learning",
+  "year": 2026,
+  "venue": "IEEE Access",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "7ed1a1c4d4380e878ef5ca8c",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2604.21927v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.21927v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.21927",
+  "source_sha256": "8d383dcd0d89309b7e67df0e4090372408d61ef8df6c6ad3fdbcf930d4a096f0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new approach to the evaluation of continuual learning by defining the trainable parameter subspace as a key evaluation variable.",
+    "research_problem": "We propose that the fine-tuning regime is itself a key evaluation variable.",
+    "research_question": "We propose that the fine-tuning regime is itself a key evaluation variable.",
+    "motivation": "We propose that the fine-tuning regime is itself a key evaluation variable",
+    "novelty": "We propose that the fine-tuning regime is itself a key evaluation variable.",
+    "conclusion": "We propose that the fine-tuning regime is itself a key evaluation variable.",
+    "research_gap": "We propose that the fine-tuning regime is itself a key evaluation variable.",
+    "key_insight": "We propose that the fine-tuning regime is itself a key evaluation variable.",
+    "contributions": "We propose that the fine-tuning regime is itself a key evaluation variable.",
+    "methodology": "Achieving a Continual Learning Approach",
+    "key_findings": "We propose that the fine-tuning regime is itself a key evaluation variable."
+  }
+}

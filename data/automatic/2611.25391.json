@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2611.25391",
+  "doi": null,
+  "title": "HOPD: Historical On-Policy Distillation for SAR MLLM Continual Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "regularization"
+  ],
+  "paper_id": "7c8df5f2152a83fa105c0e8f",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2611.25391v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.25391v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.25391",
+  "source_sha256": "42bc8e5ed7586e559fbb309ffa4400a36d9cc3d826728495d6dd44e0161f4bd7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Historical On-Policy Distillation",
+    "research_question": "Historical On-Policy Distillation",
+    "motivation": "Historical On-Policy Distillation",
+    "conclusion": "Historical On-Policy Distillation",
+    "key_insight": "Historical On-Policy Distillation",
+    "contributions": "Historical On-Policy Distillation",
+    "methodology": "Historical On-Policy Distillation",
+    "key_findings": "Historical On-Policy Distillation"
+  }
+}

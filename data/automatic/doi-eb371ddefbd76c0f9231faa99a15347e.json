@@ -1,0 +1,32 @@
+{
+  "arxiv_id": null,
+  "doi": "10.21203/rs.3.rs-11618494/v1",
+  "title": "Prototype Learning with Concept Bottleneck Models for Interpretable Insurance Fraud Detection",
+  "year": 2026,
+  "venue": "Research Square",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "8122b6c5f71f78b0a8144d44",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://doi.org/10.21203/rs.3.rs-11618494/v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.21203/rs.3.rs-11618494/v1",
+  "source_provider": "crossref",
+  "source_identifier": "10.21203/rs.3.rs-11618494/v1",
+  "source_sha256": "d39b5b1115723586d0d5fb351066a227969e0bcc6fb1786068f2e969def3564e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel insurance fraud attribution framework based on prototype learning and concept bottleneck models.",
+    "motivation": "To provide an interpretable alternative to post-hoc explanation methods",
+    "contributions": "Intrinsically interpretable insurance-fraud attribution framework",
+    "key_findings": "A novel insurance fraud attribution framework based on prototype learning and concept bottleneck models"
+  }
+}

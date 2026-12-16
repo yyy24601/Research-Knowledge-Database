@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2606.21307",
+  "doi": null,
+  "title": "Task-Differentiated Atomic Skill Expansion and Routing for Continual Learning Across Highly Heterogeneous Tasks",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "continual-learning",
+    "expert-routing"
+  ],
+  "paper_id": "6e7c366045cc52343151c239",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2606.21307v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.21307v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.21307",
+  "source_sha256": "a2e65d18aac559e28c188f848e18f03beb9a6a892f50036352eafd7565b0a1e7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A Task-differentiated Atomic Skill Expansion and Routing framework for continuous learning.",
+    "research_problem": "Task-differentiated Atomic Skill Expansion and Routing",
+    "motivation": "to address the challenge of catastrophic forgetting and inefficient capacity allocation",
+    "key_insight": "Task-differentiated Atomic Skill Expansion and Routing",
+    "contributions": "Task-differentiated Atomic Skill Expansion and Routing",
+    "methodology": "Task-differentiated Atomic Skill Expansion and Routing"
+  }
+}

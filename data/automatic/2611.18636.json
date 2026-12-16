@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2611.18636",
+  "doi": null,
+  "title": "Predictive maintenance in manufacturing: The operational value of continual machine learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "domain-adaptation",
+    "online-learning"
+  ],
+  "paper_id": "7ef6ae0c642734ce849832b3",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2611.18636v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.18636v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.18636",
+  "source_sha256": "b92572ec696788b13eb9a0e6493a9967092df4b63ba01d9e8a75395b8faddf40",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Continuous machine learning for predictive maintenance in high-volume manufacturing.",
+    "research_problem": "Continuous machine learning for prediction maintenance",
+    "motivation": "to support predictive maintenance",
+    "research_gap": "Continuous machine learning methods for addressing domain-incremental learning problem",
+    "contributions": "Continuous machine learning for decision support in maintenance"
+  }
+}

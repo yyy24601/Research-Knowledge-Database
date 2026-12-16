@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2603.06426",
+  "doi": null,
+  "title": "CLoPA: Continual Low Parameter Adaptation of Interactive Segmentation for Medical Image Annotation",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "7bf19388212a764f5ff0f971",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2603.06426v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.06426v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.06426",
+  "source_sha256": "6552ade6152d938fe0b287fc78775174e07f1fc4f825ec76206cd1a240ed92fd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "key_findings": "CLoPA rapidly elevates performance to expert-level"
+  }
+}

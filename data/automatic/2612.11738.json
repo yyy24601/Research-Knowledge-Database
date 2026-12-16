@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2612.11738",
+  "doi": null,
+  "title": "STP: A Parameter-level Sharing CFD Surrogate Model for Steady and Transient Tasks",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "6fd65fd8eaec1d3e0a4594fb",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2612.11738v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.11738v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.11738",
+  "source_sha256": "9aef4da0e39e7b2daf2d974a09b422758517c9ed8c019721367223fe17ff8d0c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose the Steady-Transient Predictor (STP) for parameter-level sharing multi-task computational fluid dynamics (CFD) surrogate models for both steady and unsteady tasks.",
+    "research_question": "We propose the Steady-Transient Predictor (STP)",
+    "motivation": "A parameter-level sharing multi-task computational fluid dynamics surrogate model for both steady and unsteady tasks",
+    "novelty": "A parameter-level sharing multi-task computational fluid dynamics surrogate model for both steady and unsteady tasks.",
+    "conclusion": "We propose the Steady-Transient Predictor (STP) for parameter-level sharing multi-task computational fluid dynamics surrogate models for both steady and unsteady tasks.",
+    "research_gap": "A parameter-level sharing multi-task computational fluid dynamics surrogate model for both steady and unsteady tasks",
+    "methodology": "A parameter-level sharing multi-task computational fluid dynamics surrogate model",
+    "key_findings": "We propose the Steady-Transient Predictor (STP)"
+  }
+}

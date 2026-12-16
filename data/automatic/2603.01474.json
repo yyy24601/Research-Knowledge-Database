@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2603.01474",
+  "doi": null,
+  "title": "ROSER: Few-Shot Robotic Sequence Retrieval for Scalable Robot Learning",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "distribution-alignment",
+    "few-shot-learning"
+  ],
+  "paper_id": "7fc758e2e4ce3f25d3f8cd62",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2603.01474v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.01474v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.01474",
+  "source_sha256": "b49e1a6debc48ceb05ad571e19ddb7c937a08c9643f2dfe66765e82969b193a6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve robot learning",
+    "novelty": "ROSER consistently outperforms all prior methods in both accuracy and efficiency"
+  }
+}

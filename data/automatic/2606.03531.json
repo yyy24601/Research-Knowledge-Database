@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2606.03531",
+  "doi": null,
+  "title": "Voxel-CKM: Voxelized Radio Frequency Radiance Fields for Fast and Few-Shot CKM Construction",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "7aba87206ffb1f3bfd6d729a",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2606.03531v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.03531v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.03531",
+  "source_sha256": "ae1449655e33a9d2970ce915a66b6ef79a1a05b0c3758b183c1e3844ac024951",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose Voxel-CKM, a novel voxelized radio frequency radiance field framework for fast and few-shot CKM construction.",
+    "research_question": "We propose Voxel-CKM, a novel voxelized radio frequency radiance field framework for fast and few-shot CKM construction.",
+    "motivation": "To improve the performance of CKM construction",
+    "novelty": "A novel voxelized radio frequency radiance field framework for fast and few-shot CKM construction",
+    "conclusion": "We propose Voxel-CKM, a novel voxelized radio frequency radiance field framework for fast and few-shot CKM construction.",
+    "research_gap": "A novel voxelized radio frequency radiance field framework for fast and few-shot CKM construction",
+    "key_findings": "We propose Voxel-CKM, a novel voxelized radio frequency radiance field framework for fast and few-shot CKM construction."
+  }
+}

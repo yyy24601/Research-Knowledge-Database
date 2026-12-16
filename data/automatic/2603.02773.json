@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2603.02773",
+  "doi": null,
+  "title": "Model Editing for New Document Integration in Generative Information Retrieval",
+  "year": 2026,
+  "venue": "Proceedings of the ACM Web Conference",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "7aed034b96d63cd91d56f911",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2603.02773v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.02773v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.02773",
+  "source_sha256": "2155f5a963938e055af282f8495c45635cb7e23b0be6e21780c1a762870079a3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel method for modifying GR models to unseen documents.",
+    "motivation": "to improve retrieval performance on new documents",
+    "key_findings": "DOME (docID-oriented model editing)"
+  }
+}

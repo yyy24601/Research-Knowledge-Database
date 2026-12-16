@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2610.12233",
+  "doi": null,
+  "title": "ReSI: Recursive Safety Improvement toward Resistant and Resilient AI",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "814eb6ac37ae5d6127b75f37",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2610.12233v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.12233v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.12233",
+  "source_sha256": "04c05a590fa51b7e12c7ae45ba83793c8dbdfd97e1e1ad15015257439c1d3b15",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Recursive safety improvement framework for recursive self-improvement",
+    "research_question": "Recursive safety improvement framework",
+    "methodology": "Recursive safety improvement framework",
+    "key_findings": "Recursive safety improvement framework"
+  }
+}

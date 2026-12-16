@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2610.22084",
+  "doi": null,
+  "title": "Learning Changes the World and Then What Was Learned has Changed: Training and Deploying Neural Networks in the Control Loop",
+  "year": 2026,
+  "venue": "Proceedings of the 23rd International Conference on Informatics in Control, Automation and Robotics",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "7048ec19d192db28b347a808",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2610.22084v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.22084v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.22084",
+  "source_sha256": "96b5c28baecfe83bf07981b3dc2e3c95e871853312b5890e68255144a59c1f78",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A taxonomy of failure modes for offline-trained neural networks",
+    "research_problem": "A taxonomy to categorize sequential failure modes",
+    "research_question": "A taxonomy to categorize these sequential failure modes",
+    "motivation": "to mitigate trajectory divergence",
+    "novelty": "A unified taxonomy to categorize sequential failure modes",
+    "conclusion": "A taxonomy of failure modes for offline-trained neural networks",
+    "key_insight": "A unified taxonomy to categorize these sequential failure modes",
+    "contributions": "A taxonomy to categorize sequential failure modes",
+    "methodology": "A unified taxonomy to categorize these sequential failure modes",
+    "key_findings": "A taxonomy of failure modes"
+  }
+}

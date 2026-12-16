@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2602.03114",
+  "doi": null,
+  "title": "Demographic Trends in Digital Lifelong Learning in the Age of AI",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "70b253f048dc6a6f38a8a8ca",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2602.03114v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.03114v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.03114",
+  "source_sha256": "731067cb03436e3ef7abbba7c75d16b1534f1dac4d23e591ff7203501b9be07b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A survey of online survey responses on platform use and AI use.",
+    "research_problem": "A survey of online survey responses on platform use and AI use.",
+    "research_question": "A survey of online survey responses",
+    "motivation": "A survey of online learning",
+    "novelty": "A qualitative study of the use of digital learning materials and AI tools in learning.",
+    "key_insight": "A survey of online learning using digital platforms and AI tools.",
+    "contributions": "A descriptive study of the use of digital learning materials and AI tools in learning.",
+    "key_findings": "A higher recalled relevance was associated with a higher likelihood of using digital learning materials"
+  }
+}

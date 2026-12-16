@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2605.16865",
+  "doi": null,
+  "title": "MixSD: Mixed Contextual Self-Distillation for Knowledge Injection",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "distribution-alignment",
+    "regularization"
+  ],
+  "paper_id": "6fedcbcb6026e41ec9ed29bf",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2605.16865v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.16865v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.16865",
+  "source_sha256": "e73262a7c60de074f15092b2a8c848df27eeebbe9b4c34dbe6fd5070fd0a52ac",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "MixSD is a simple external-teacher-free method for distribution-aligned knowledge injection that mitigates catastrophic forgetting.",
+    "motivation": "To address catastrophic forgetting",
+    "contributions": "MixSD provides a more efficient and effective method for knowledge injection that mitigates catastrophic forgetting"
+  }
+}

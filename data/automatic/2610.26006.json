@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2610.26006",
+  "doi": null,
+  "title": "Scaling Synthetic Pre-training Data and Evaluation for Indic LLMs",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "80df102f14e4f8dd983976ce",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2610.26006v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.26006v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.26006",
+  "source_sha256": "ad2d2e31ecc13308f2b0566fccca2a5b672da971db912698a81e7e1feb44986c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To build a scalable foundation for building capable language models for India",
+    "key_insight": "Nemotron-Pretraining-Indic-v1",
+    "methodology": "Nemotron-Pretraining-Indic-v1"
+  }
+}

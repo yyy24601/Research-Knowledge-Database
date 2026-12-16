@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2603.26030",
+  "doi": null,
+  "title": "Constitutive parameterized deep energy method for solid mechanics problems with random material parameters",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "6f76c4e1cd2f3402161a373c",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2603.26030v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.26030v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.26030",
+  "source_sha256": "5333ced140a8ec72552ead7921e4d9f8e166ad47632dbd69be722945a774478c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A purely physics-driven deep learning paradigm for continuous parameter variation in solid mechanics.",
+    "research_problem": "Constitutive Parameterized Deep Energy Method",
+    "research_question": "evaluating mechanical responses under continuous material uncertainty",
+    "motivation": "physics-driven deep learning",
+    "key_insight": "Constitutive Parameterized Deep Energy Method",
+    "methodology": "Constitutive Parameterized Deep Energy Method"
+  }
+}

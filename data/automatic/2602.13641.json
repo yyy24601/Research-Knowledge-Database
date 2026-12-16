@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2602.13641",
+  "doi": null,
+  "title": "SPLIT: Sparse Incremental Learning of Error Dynamics for Control-Oriented Modeling in Autonomous Vehicles",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "compression",
+    "continual-learning",
+    "online-learning"
+  ],
+  "paper_id": "7d202d56b46c48355df05d3f",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2602.13641v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.13641v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.13641",
+  "source_sha256": "341055eeb72d155f400b086a94ca810309172bab6168d8722d0daa580cc35f47",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "SPLIT is a sparse incremental learning framework for control-oriented vehicle dynamics modeling.",
+    "motivation": "SPLIT is a sparse incremental learning framework for control-oriented vehicle dynamics modeling",
+    "novelty": "SPLIT improves model accuracy and control performance online",
+    "conclusion": "SPLIT improves model accuracy and control performance online",
+    "key_findings": "SPLIT improves model accuracy and control performance online"
+  }
+}
