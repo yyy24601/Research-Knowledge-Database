@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-16T09:41:28.082146+00:00",
+  "updated_utc": "2026-12-16T09:42:24.495895+00:00",
   "distinct_cards": 3739,
   "source_provider_counts": {
     "legacy_or_seed": 262,
@@ -24,13 +24,13 @@
     "class_il": 535
   },
   "all_field_counts": {
-    "contributions": 1734,
-    "research_problem": 1701,
     "research_gap": 811,
-    "key_insight": 1501,
     "abstract_summary": 1982,
+    "key_insight": 1501,
+    "research_problem": 1701,
     "key_findings": 1541,
     "core_mechanism": 3,
+    "contributions": 1734,
     "research_question": 1317,
     "novelty": 1362,
     "motivation": 3002,
@@ -40,13 +40,13 @@
     "future_work": 19
   },
   "focus_field_counts": {
-    "contributions": 1727,
-    "research_problem": 1694,
     "research_gap": 808,
-    "key_insight": 1496,
     "abstract_summary": 1977,
+    "key_insight": 1496,
+    "research_problem": 1694,
     "key_findings": 1535,
     "core_mechanism": 2,
+    "contributions": 1727,
     "research_question": 1317,
     "novelty": 1362,
     "motivation": 3002,
