@@ -1,0 +1,41 @@
+{
+  "arxiv_id": "2605.25708",
+  "doi": null,
+  "title": "CMAP: Cross-Modal Adaptive Prompting for Multi-Domain Task-Incremental Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "parameter-efficient",
+    "task-il"
+  ],
+  "paper_id": "c5e755834e33ca3f6980b213",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2605.25708v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.25708v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.25708",
+  "source_sha256": "89a00b92decbca5944883205985d089cc01e32ff5629620d4bf025b7ff9529ef",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new method for multi-domain task-incremental learning that uses a standardized approach to task routing, confidence estimation, and encoder adaptation.",
+    "research_problem": "We address this gap through three contributions: text-space task routing, multi-prototype visual-textual confidence, and symmetric cross-modal gating.",
+    "research_question": "We address this gap through three contributions: text-space task routing, multi-prototype visual-textual confidence, and symmetric cross-modal gating.",
+    "motivation": "We address this gap through three contributions: text-space task routing, multi-prototype visual-textual confidence, and symmetric cross-modal gating.",
+    "novelty": "We address this gap through three contributions: text-space task routing, multi-prototype visual-textual confidence, and symmetric cross-modal gating.",
+    "conclusion": "We address this gap through three contributions: text-space task routing, multi-prototype visual-textual confidence, and symmetric cross-modal gating.",
+    "research_gap": "We address this gap through three contributions: text-space task routing, multi-prototype visual-textual confidence, and symmetric cross-modal gating.",
+    "key_insight": "We address this gap through three contributions: text-space task routing, multi-prototype visual-textual confidence, and symmetric cross-modal gating.",
+    "contributions": "Text-space task routing, multi-prototype visual-textual confidence, and Symmetric cross-modal gating",
+    "methodology": "Text-space task routing",
+    "key_findings": "We address this gap through three contributions: text-space task routing, multi-prototype visual-textual confidence, and symmetric cross-modal gating."
+  }
+}

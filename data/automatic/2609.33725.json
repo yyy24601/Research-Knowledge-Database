@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2609.33725",
+  "doi": null,
+  "title": "Reliable Replay through Spatial Coherence in Online Continual Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "c8bf2419af500c45a16160e9",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2609.33725v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.33725v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.33725",
+  "source_sha256": "c9787b0b711ecbf25f68bf05fa40256fc9b9e23202cae75a099af2cc4199efc6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a general replay-allocation method for reinforcement learning that improves accuracy and reduces forgetting across noisy-label vision tasks.",
+    "research_problem": "SPatial coHErent risk control for REplay",
+    "research_question": "We introduce SPatial coHErent risk control for REplay (SPHERE)",
+    "novelty": "SPHERE improves accuracy and reduces forgetting",
+    "conclusion": "We introduce SPatial coHErent risk control for REplay (SPHERE)",
+    "research_gap": "We introduce SPatial coHErent risk control for REplay (SPHERE)",
+    "key_insight": "SPatial coHErent risk control for REplay",
+    "contributions": "SPatial coHErent risk control for REplay",
+    "methodology": "SPatial coHErent risk control for REplay",
+    "key_findings": "SPHERE improves accuracy and reduces forgetting across noisy-label vision tasks"
+  }
+}

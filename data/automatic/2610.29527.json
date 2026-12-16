@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2610.29527",
+  "doi": null,
+  "title": "RCSD: Reinforcement and Continual Learning for Domain-Specific Speculative Decoding",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "c2cc08e6d19f42427c87d5af",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2610.29527v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.29527v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.29527",
+  "source_sha256": "5800c5adb25d78732a98925bbb13a42fb29105bdcd9e6eb0f3336ffcec87faa1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Speculative decoding accelerates large language model inference",
+    "motivation": "Speculative decoding accelerates large language model inference",
+    "novelty": "RCSD improves average acceptance length by 35% over HASS",
+    "contributions": "RCSD improves acceptance length",
+    "key_findings": "RCSD improves average acceptance length by 35% over HASS"
+  }
+}

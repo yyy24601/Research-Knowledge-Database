@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2602.05787",
+  "doi": null,
+  "title": "Bagging-Based Model Merging for Robust General Text Embeddings",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "c51495d519abc5fff07fc77c",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2602.05787v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.05787v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.05787",
+  "source_sha256": "d820ac7c116c4e70fdd81b1fd2de68e7ac46937ee48ab1936f36eef67fe9b0ba",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a batch-level shuffling-based model merging approach that improves robustness while retaining single-model inference efficiency.",
+    "research_problem": "A systematic study of multi-task training for text embeddings",
+    "motivation": "to improve in-domain and OOD performance",
+    "research_gap": "Bagging-based rObust mOdel Merging",
+    "key_insight": "Bagging-based rObust mOdel Merging",
+    "contributions": "Bagging-based rObust mOdel Merging",
+    "methodology": "Bagging-based rObust mOdel Merging",
+    "key_findings": "Batch-level shuffling yields the strongest overall performance"
+  }
+}

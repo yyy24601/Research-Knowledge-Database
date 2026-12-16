@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2610.35108",
+  "doi": null,
+  "title": "FlowGenesis: Representation-Driven Self-Organization of Neural Architectures",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "representation"
+  ],
+  "paper_id": "c32a5d44032d370afe93ca10",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2610.35108v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.35108v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.35108",
+  "source_sha256": "c6b44485b4f926b0ad638c3c6aa4a7ba10ca69b2d3059da338bac98d525b0452",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "FlowGenesis is a framework for regulating network capacity during training."
+  }
+}

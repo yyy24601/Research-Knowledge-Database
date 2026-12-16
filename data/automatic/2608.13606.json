@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2608.13606",
+  "doi": null,
+  "title": "MobileMem: Learning from a Year of Mobile Experiences",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "c928a437aceae77f48413a12",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2608.13606v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.13606v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.13606",
+  "source_sha256": "f38e9586aa95de87774061830e674a6b2b7ebfdb5a8c0d5e7c30aeba394fe05f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A benchmark and framework for studying on-device long-term memory",
+    "conclusion": "MobileMem is a benchmark and framework for studying on-device long-term memory",
+    "key_findings": "MobileMem is a benchmark and framework for studying on-device long-term memory"
+  }
+}

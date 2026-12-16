@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2604.00809",
+  "doi": null,
+  "title": "Revisiting Human-in-the-Loop Object Retrieval with Pre-Trained Vision Transformers",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "caa583fd2c4b58e887b3b627",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2604.00809v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.00809v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.00809",
+  "source_sha256": "cf476758ab33f15f01227060fe3927e38dd0ad5596c5be051db98b85986371e5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "Identifying objects of a class-of-interest",
+    "motivation": "to improve the retrieval performance of multi-object images",
+    "novelty": "A review of human-in-the-loop object retrieval",
+    "contributions": "A review of human-in-the-loop object retrieval",
+    "methodology": "Active Learning for object class retrieval",
+    "key_findings": "A new approach to object class retrieval"
+  }
+}

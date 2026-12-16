@@ -1,0 +1,36 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1002/aisy.70682",
+  "title": "Hyperspectral Foundation Models for Agricultural Applications: Paradigms, Challenges, and Future Directions",
+  "year": 2026,
+  "venue": "Advanced Intelligent Systems",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "cadc96c0f6fd8fc5e0c6925a",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://doi.org/10.1002/aisy.70682",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1002/aisy.70682",
+  "source_provider": "crossref",
+  "source_identifier": "10.1002/aisy.70682",
+  "source_sha256": "89a9615f34f6d2926900d79ec77e90fcb9b10c877db5ea14de63a253143fc001",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A taxonomy of foundation models for agricultural decision-making.",
+    "research_problem": "A taxonomy of foundation models",
+    "research_question": "A taxonomy of foundation models",
+    "novelty": "A taxonomy of foundation models",
+    "conclusion": "A taxonomy of foundation models and their spectral processing methodologies and abilities to handle hyperspectral data",
+    "key_insight": "A taxonomy of foundation models",
+    "contributions": "A taxonomy of foundation models",
+    "key_findings": "A taxonomy of foundation models"
+  }
+}

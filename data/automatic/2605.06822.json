@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2605.06822",
+  "doi": null,
+  "title": "SHARP: A Self-Evolving Human-Auditable Rubric Policy for Financial Trading Agents",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "c4045f1ed3d65577245b24c6",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2605.06822v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.06822v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.06822",
+  "source_sha256": "6f9a2d1ebdebd589698957d8c85574d39893d33e111c73ceb2be1f65add59637",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Self-Evolving Human-Auditable Rubric Policy",
+    "research_question": "Self-Evolving Human-Auditable Rubric Policy",
+    "motivation": "Self-Evolving Human-Auditable Rubric Policy",
+    "novelty": "Self-Evolving Human-Auditable Rubric Policy",
+    "conclusion": "Self-Evolving Human-Auditable Rubric Policy",
+    "key_insight": "Self-Evolving Human-Auditable Rubric Policy",
+    "contributions": "Self-Evolving Human-Auditable Rubric Policy",
+    "methodology": "Self-Evolving Human-Auditable Rubric Policy",
+    "key_findings": "Self-Evolving Human-Auditable Rubric Policy"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2605.24975",
+  "doi": null,
+  "title": "Bridging the Gap: Enabling Soft Actor Critic for High Performance Legged Locomotion",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "c3bcd0697082c376361ade21",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2605.24975v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.24975v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.24975",
+  "source_sha256": "c5c453e9c21d865fca5c2a0cb39f36409c90f057e24495c3bbb9d8fcece617a7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel algorithm for evaluating the performance of proximal policy optimization in massively parallel training settings.",
+    "research_question": "The root causes of this gap",
+    "motivation": "to improve the performance of a legged robot",
+    "key_findings": "PPO's empirical performance in massively parallel training settings"
+  }
+}

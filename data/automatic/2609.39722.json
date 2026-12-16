@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2609.39722",
+  "doi": null,
+  "title": "Synthetic Speech Attribution via Prototypical Networks",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "c4ebb59c551192c78855e899",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2609.39722v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.39722v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.39722",
+  "source_sha256": "5a2e5f54f255532d752c3ce63c3c99cc0f31ca306dd399ab1b81ec0feadb6586",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A prototype-based model for synthetic speech attribution",
+    "research_problem": "A prototype-based model for synthetic speech attribution",
+    "research_question": "A prototype-based neural network",
+    "motivation": "To improve synthetic speech attribution",
+    "novelty": "A prototype-based model for synthetic speech attribution",
+    "conclusion": "A prototype-based model for synthetic speech attribution",
+    "key_insight": "A prototype-based model for synthetic speech attribution",
+    "contributions": "A prototype-based model for synthetic speech attribution",
+    "key_findings": "A prototype-based model for synthetic speech attribution"
+  }
+}

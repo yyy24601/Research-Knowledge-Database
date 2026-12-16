@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2611.21993",
+  "doi": null,
+  "title": "DEFTS: Data-Efficient, Training-Free Few-Shot Learning for CLIP in the Text Subspace",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "c72c8b5103d01090e77086b2",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2611.21993v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.21993v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.21993",
+  "source_sha256": "6e47561eaa2f025e8f80674caf12a7d1cbd4fd2de16f28414e7eed22a5238c8f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A data-efficient, training-free few-shot classification method",
+    "novelty": "DEFTS significantly improves upon existing training-free methods",
+    "conclusion": "DEFTS significantly improves upon existing training-free methods",
+    "contributions": "DEFTS reduces the image-text modality gap by expressing linear combinations of text embeddings",
+    "key_findings": "DEFTS reduces the image-text modality gap by expressing linear combinations of text embeddings."
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2610.05402",
+  "doi": null,
+  "title": "Task Vector Descent: Learning from Non-IID Batches",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "c8383c2622485f51127626c1",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2610.05402v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.05402v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.05402",
+  "source_sha256": "0a5c649e9c1143b1db0efef3ef6d5871df3075636169b09ab89180d3d7981dbc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a method for evaluating the parameter displacement of a language model on a temporally clustered data set.",
+    "research_problem": "Continuous language model training",
+    "novelty": "We find that task-vector scaling outperforms full integration at the matched learning rate",
+    "conclusion": "We find that task-vector scaling outperforms full integration at the matched learning rate.",
+    "key_insight": "Task-vector scaling outperforms full integration",
+    "contributions": "We find that task-vector scaling outperforms full integration at the matched learning rate"
+  }
+}

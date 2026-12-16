@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2611.31781",
+  "doi": null,
+  "title": "HDMark: Holographic Multi-Bit Model Watermarking for Intellectual Property Protection in Hyperdimensional Computing",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "c603a63e0d37cfcecb638cca",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2611.31781v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.31781v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.31781",
+  "source_sha256": "778c9ace3f7e499e89385d47f59bd85a370095b21bcdb4eda05c9d2592083ee4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "HDMark is the first model watermarking framework native to hyperdimensional computing (HDC) that encodes ownership in the same hyperdimensional algebra the model computes with.",
+    "motivation": "A watermarking framework for hyperdimensional computing",
+    "novelty": "HDMark encodes ownership in the same hyperdimensional algebra the model computes with",
+    "conclusion": "HDMark encodes ownership in the same hyperdimensional algebra the model computes with",
+    "research_gap": "HDMark encodes ownership in the same hyperdimensional algebra the model computes with",
+    "contributions": "HDMark encodes ownership in the same hyperdimensional algebra the model computes with",
+    "key_findings": "HDMark encodes ownership in the same hyperdimensional algebra the model computes with"
+  }
+}

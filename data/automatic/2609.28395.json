@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2609.28395",
+  "doi": null,
+  "title": "Fine-Tuning LLMs for Translation: General Forgetting Mitigation Does Not Preserve MT-Specific Instruction Following",
+  "year": 2026,
+  "venue": "Proceedings of the Eleventh Conference on Machine Translation",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "c72905968980859c4a05dea2",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2609.28395v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.28395v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.28395",
+  "source_sha256": "bcaed9da8a3587f09ca93f54ee9109582e602b379c536337a1611d5b78926065",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We evaluate the effects of machine translation on MT-specific instruction following on general benchmarks.",
+    "motivation": "To evaluate the effects of machine translation on translation quality.",
+    "novelty": "The results of the screening study show that the results of the 8B Spanish model are similar to the results of the 1B Arabic model.",
+    "key_insight": "We propose a method for machine translation fine-tuning and MT-specific instruction following.",
+    "contributions": "MT-specific instruction following",
+    "methodology": "MT-specific instruction following"
+  }
+}

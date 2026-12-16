@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2611.37096",
+  "doi": null,
+  "title": "Simple Flow Gradient: Fine-Tuning Flow Policies with the Direct Q-Gradient",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "ca4f804f1c3fed80584314e2",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2611.37096v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.37096v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.37096",
+  "source_sha256": "bd52c018300070320b231ca3ccb72fe37dddbcfa4c553bef0926bdd708cd8e9d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A direct Q-gradient update can fine-tune a pretrained generative policy without an anchor.",
+    "research_problem": "Direct Q-gradient update can fine-tune a pretrained generative policy without an anchor",
+    "motivation": "to fine-tune a pretrained generative policy without an anchor",
+    "novelty": "Direct Q-gradient update can fine-tune a pretrained generative policy without an anchor",
+    "key_findings": "Direct Q-gradient updates on a pretrained generative policy"
+  }
+}

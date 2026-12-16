@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2608.23000",
+  "doi": null,
+  "title": "Free-Energy-Gated Plasticity for Real-Time Online Motor Learning in Physical Human-Robot Interaction",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "c603709884d142a22a61064c",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2608.23000v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.23000v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.23000",
+  "source_sha256": "f995f87d115c0c5fb0850ad0904767f336f97200d9109653b85dca2f80a3fd04",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose Free-Energy-Gated Plasticity (FEGP) to regulate the effective learning rate according to variational free energy.",
+    "research_problem": "Free-Energy-Gated Plasticity",
+    "motivation": "To improve synaptic adaptation to learn new behaviors",
+    "novelty": "FEGP improves synaptic adaptation",
+    "key_insight": "Free-Energy-Gated Plasticity",
+    "contributions": "Free-Energy-Gated Plasticity"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2610.41169",
+  "doi": null,
+  "title": "ImplicitHop: Evaluating knowledge integration across context and memory",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "c6592388d2ac878ce1d9d7d0",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2610.41169v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.41169v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.41169",
+  "source_sha256": "77b7161a222854c5f564086debbaf1a2944aa4ee24e56ce858ca99d32ad04194",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Information integration in large language models",
+    "research_question": "A formal graph benchmark and a knowledge composition benchmark",
+    "motivation": "to explore information integration in large language models",
+    "novelty": "A formal graph benchmark and a knowledge composition benchmark",
+    "key_insight": "A formal graph benchmark and a knowledge composition benchmark",
+    "contributions": "Learning, Understanding, and Reasoning in Large Language Models",
+    "methodology": "Benchmarks for large-scale evaluation of deductive reasoning"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2609.04329",
+  "doi": null,
+  "title": "Data-Driven Learning of Unknown Nonlinear Differential Equations Using Functional Analysis",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "c63a4339aac72439750d2780",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2609.04329v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.04329v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.04329",
+  "source_sha256": "0ee1135967c1b7c58819b1c977ad5ca4e81523722e0f3658fb246a6034a03fe1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "The problem of data-driven discovery of nonlinear ordinary differential equations",
+    "research_question": "The problem of data-driven discovery of nonlinear ordinary differential equations",
+    "conclusion": "A new interpretable machine learning method is proposed.",
+    "key_insight": "A new interpretable machine learning method",
+    "contributions": "A new interpretable machine learning method",
+    "methodology": "A new interpretable machine learning method"
+  }
+}

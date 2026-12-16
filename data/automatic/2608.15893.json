@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2608.15893",
+  "doi": null,
+  "title": "Breaking and Defending LLM-Powered Social Media Bot Detection Systems",
+  "year": 2026,
+  "venue": "Pragmatic Cybersecurity",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "c4374e1952bb62e0e7ee35b8",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2608.15893v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.15893v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.15893",
+  "source_sha256": "89ffb082f8cb08506b041a9cc422b2e52a7dfbeae742479ecfcb55a9a0792fa6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to counter the threat of social media bots",
+    "methodology": "LLM-powered social media bot detection"
+  }
+}

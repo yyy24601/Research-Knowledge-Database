@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2605.05971",
+  "doi": null,
+  "title": "Training Transformers for KV Cache Compressibility",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "compression"
+  ],
+  "paper_id": "c9d0557a6c901c9ea435dfe5",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2605.05971v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.05971v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.05971",
+  "source_sha256": "f8ba05da2a4afb64272141d785ae212b43ae4f25dbcea3821af08fa32ab9895f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose KV-Compression Aware Training (KV-CAT) that incentivizes the emergence of compressible representations during training.",
+    "research_problem": "KV-Compression Aware Training",
+    "research_question": "We propose KV-Compression Aware Training (KV-CAT)",
+    "motivation": "We propose KV-Compression Aware Training (KV-CAT)",
+    "novelty": "We propose KV-Compression Aware Training (KV-CAT) that incentivizes the emergence of compressible representations during training.",
+    "conclusion": "We propose KV-Compression Aware Training (KV-CAT) that incentivizes the emergence of compressible representations during training.",
+    "research_gap": "We propose KV-Compression Aware Training (KV-CAT)",
+    "key_insight": "KV-Compression Aware Training",
+    "contributions": "KV-Compression Aware Training",
+    "methodology": "KV-Compression Aware Training"
+  }
+}

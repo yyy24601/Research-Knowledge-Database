@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2610.26453",
+  "doi": null,
+  "title": "Learning What to Remember: Resource-Efficient Self-Improvement for Lifelong Agents",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "c5b6ec5fb2f27b5f7238dc1b",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2610.26453v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.26453v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.26453",
+  "source_sha256": "fd4fc355bf6aa2a88210933d4624c774affa96e4fac0b60318a6288f9979281b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "The fundamental challenge for resource-efficient self-improvement",
+    "key_findings": "Learning what is worth remembering"
+  }
+}

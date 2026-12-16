@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2608.04334",
+  "doi": null,
+  "title": "ATLAS: Adaptive Topological Learning with Abstract Successors for Continual Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "c70234af210739931818a6ee",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2608.04334v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.04334v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.04334",
+  "source_sha256": "e6475600c5c2c29d38f4f6695138ee975e9b891c2579623ec9e1800526132cc4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Adaptive Topological Learning with Abstract Successors",
+    "research_question": "Adaptive Topological Learning with Abstract Successors",
+    "motivation": "Adaptive Topological Learning with Abstract Successors",
+    "novelty": "Adaptive Topological Learning with Abstract Successors",
+    "conclusion": "Adaptive Topological Learning with Abstract Successors",
+    "research_gap": "Adaptive Topological Learning with Abstract Successors",
+    "key_insight": "Adaptive Topological Learning with Abstract Successors",
+    "contributions": "Adaptive Topological Learning with Abstract Successors",
+    "methodology": "Adaptive Topological Learning with Abstract Successors",
+    "key_findings": "Adaptive Topological Learning with Abstract Successors"
+  }
+}

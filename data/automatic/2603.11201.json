@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2603.11201",
+  "doi": null,
+  "title": "Representation Finetuning for Continual Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "continual-learning",
+    "parameter-efficient-adaptation",
+    "representation",
+    "representation-learning"
+  ],
+  "paper_id": "c84758b387873a4c0e20fa32",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2603.11201v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.11201v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.11201",
+  "source_sha256": "b62fdf3de1f68425df297a285bc9813c99b947a0ddecca29fddd279455ad7f3b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Continual Representation Learning (CoRe) is a novel framework for continuous learning."
+  }
+}

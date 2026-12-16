@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2602.12236",
+  "doi": null,
+  "title": "Energy-Aware Spike Budgeting for Continual Learning in Spiking Neural Networks for Neuromorphic Vision",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "c4d65441bb3918a59cef1528",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2602.12236v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.12236v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.12236",
+  "source_sha256": "7004f93c1c744f4eab3268fa153529cd7a420c70062e3441d0b2622179f65b45",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A energy-aware spike budgeting framework for continual SNN learning",
+    "motivation": "to optimize accuracy and energy efficiency",
+    "novelty": "A energy-aware spike budgeting framework for continual SNN learning",
+    "research_gap": "A energy-aware spike budgeting framework for continual SNN learning",
+    "key_insight": "A energy-aware spike budgeting framework for continual SNN learning",
+    "contributions": "A energy-aware spike budgeting framework for continual SNN learning",
+    "methodology": "A energy-aware spike budgeting framework for continual SNN learning",
+    "key_findings": "A energy-aware spike budgeting framework for continual SNN learning"
+  }
+}

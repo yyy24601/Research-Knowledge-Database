@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2605.07877",
+  "doi": null,
+  "title": "Melding LLM and temporal logic for reliable human-swarm collaboration in complex scenarios",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "c770905b7333f82001d52504",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2605.07877v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.07877v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.07877",
+  "source_sha256": "088165d50bbb389af37d747b68e91f61659ae65a0b193d32c4819442e825c27c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A neuro-symbolic framework for long-horizon human-swarm collaboration that combines verifiable task planning with context-grounded LLM reasoning.",
+    "research_problem": "Task planning in long-horizon human-swarm collaboration",
+    "research_question": "A neuro-symbolic framework for long-horizon human-swarm collaboration",
+    "motivation": "to provide a framework for human-swarm collaboration",
+    "conclusion": "A neuro-symbolic framework for long-horizon human-swarm collaboration",
+    "research_gap": "A neuro-symbolic framework for long-horizon human-swarm collaboration",
+    "key_insight": "A neuro-symbolic framework for long-horizon human-swarm collaboration",
+    "contributions": "A neuro-symbolic framework for long-horizon human-swarm collaboration",
+    "key_findings": "A neuro-symbolic framework for long-horizon human-swarm collaboration"
+  }
+}

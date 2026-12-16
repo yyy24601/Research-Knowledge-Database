@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2601.17315",
+  "doi": null,
+  "title": "ClinNet: Evidential Ordinal Regression with Bilateral Asymmetry and Prototype Memory for Knee Osteoarthritis Grading",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "ca3a003701541bc4b3bdafce",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2601.17315v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.17315v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.17315",
+  "source_sha256": "4ff9024c9e80be6be22161116d23c7c05b52210ee3643458a5e9f79ad62150bb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel framework for knee osteoarthritis grading that addresses the inherently ordinal nature of disease progression.",
+    "motivation": "A reliable framework for knee osteoarthritis grading"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2602.22474",
+  "doi": null,
+  "title": "When to Act, Ask, or Learn: Uncertainty-Aware Policy Steering",
+  "year": 2026,
+  "venue": "Robotics: Science and Systems XXII",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "uncertainty",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "c50fe4604014326acdd2111a",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2602.22474v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.22474v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.22474",
+  "source_sha256": "d62414019411451994f0903e9368c4e7324ae22a8572e2733046a662696825ae",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "uncertainty-aware policy steering",
+    "research_question": "uncertainty-aware policy steering",
+    "motivation": "to improve the capability of the pre-trained policy",
+    "novelty": "Uncertainty-aware Policy Steering",
+    "conclusion": "Uncertainty-aware policy steering minimizes expensive user interventions",
+    "research_gap": "uncertainty-aware policy steering",
+    "key_insight": "uncertainty-aware policy steering",
+    "contributions": "Uncertainty-aware policy steering",
+    "methodology": "uncertainty-aware policy steering",
+    "key_findings": "Uncertainty-aware policy steering"
+  }
+}

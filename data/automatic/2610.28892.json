@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2610.28892",
+  "doi": null,
+  "title": "Combating Catastrophic Forgetting in Continual Domain Adaptation via Knowledge Recasting",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "c523308874db1e0d8290ec47",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2610.28892v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.28892v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.28892",
+  "source_sha256": "c41ca25698f5b6c1a5e827ea94d368e2870e59860b1eebe8d05d35af5899ed40",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "We propose Skill Schema Transport (SST)",
+    "motivation": "We propose Skill Schema Transport (SST)",
+    "conclusion": "We propose Skill Schema Transport (SST)"
+  }
+}

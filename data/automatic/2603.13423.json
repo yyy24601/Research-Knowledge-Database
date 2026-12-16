@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2603.13423",
+  "doi": null,
+  "title": "From Gradients to Riccati Geometry: Kalman World Models for Single-Pass Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "c596aef782c4124b55e7be69",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2603.13423v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.13423v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.13423",
+  "source_sha256": "5aba2c8af5925cedb908e2bfec36f59885ce9c6c9526704a086672bca4f1a3cd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "We propose Kalman World Models (KWM)",
+    "motivation": "to improve machine learning",
+    "conclusion": "We propose Kalman World Models (KWM)"
+  }
+}

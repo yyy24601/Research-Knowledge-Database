@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2610.25858",
+  "doi": null,
+  "title": "Are Self-Evolving Agents Continual Learners?",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "c45d49ee62d3c211d13a183f",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2610.25858v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.25858v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.25858",
+  "source_sha256": "d50b3012ccbba1f71c22fc87f94e77dbdbdc2281927053553ec860a87f8697ce",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Nonparametric self-evolving agents are effective continual learners across drifting task streams that shift in topic, workflow, or domain.",
+    "research_problem": "Self-evolving agents remain incomplete continual learners",
+    "research_question": "Does self-evolving agents adapt by rewriting their own harness?",
+    "motivation": "to test the effectiveness of nonparametric self-evolving agents",
+    "novelty": "Self-evolving agents are incomplete continual learners",
+    "conclusion": "Self-evolving agents remain incomplete continual learners",
+    "contributions": "Nonparametric self-evolving agents are effective continual learners",
+    "key_findings": "Self-evolving agents remain incomplete continual learners"
+  }
+}

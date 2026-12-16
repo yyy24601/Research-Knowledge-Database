@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2611.40354",
+  "doi": null,
+  "title": "Continuous Learning from Executable Environments: Autonomous Skill Acquisition, Retention, and Transfer in Language Models",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "transfer"
+  ],
+  "paper_id": "c955e6fd84668676aea700d4",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2611.40354v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.40354v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.40354",
+  "source_sha256": "292fc8ee36dc513f94591fdd5ad59728efff93803ba7a147fa2bdf865a5c0d38",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A framework for generating and testing language models."
+  }
+}

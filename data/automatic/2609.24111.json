@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2609.24111",
+  "doi": null,
+  "title": "SPeaR: Test-Time Adaptation with Steering Primitives for Realigning Representations",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "representation"
+  ],
+  "paper_id": "c9f9cbc2153ce72dcc1021d9",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2609.24111v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.24111v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.24111",
+  "source_sha256": "2f112dd4e3176313f575a063abfe9f817187517456d5316dbebeae9cd32cf05a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel method for guiding intermediate representations in test-time adaptation.",
+    "motivation": "to optimize test-time adaptation",
+    "key_findings": "SPeaR is the most effective strategy"
+  }
+}

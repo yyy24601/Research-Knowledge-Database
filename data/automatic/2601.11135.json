@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2601.11135",
+  "doi": null,
+  "title": "Context-aware Graph Causality Inference for Few-Shot Molecular Property Prediction",
+  "year": 2026,
+  "venue": "IEEE Transactions on Computational Biology and Bioinformatics",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "graph-learning"
+  ],
+  "paper_id": "c78d0dd18a366fce27f75915",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2601.11135v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.11135v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.11135",
+  "source_sha256": "74c5ba385bb4dcd611bbee7aa5c83c83d15e5cbfb0f6e2daf45a8a7447a2a01b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A context-aware graph causality inference framework",
+    "conclusion": "CaMol achieves superior accuracy and sample efficiency in few-shot tasks",
+    "key_findings": "CaMol achieves superior accuracy and sample efficiency in few-shot tasks"
+  }
+}

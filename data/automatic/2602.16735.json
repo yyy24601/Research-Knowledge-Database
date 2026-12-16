@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2602.16735",
+  "doi": null,
+  "title": "A Few-Shot LLM Framework for Extreme Day Classification in Electricity Markets",
+  "year": 2026,
+  "venue": "IEEE Power &amp; Energy Society General Meeting (PESGM)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "c5955c9d1c7eaa32f620f095",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2602.16735v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.16735v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.16735",
+  "source_sha256": "c5c1d95ae32d0f97baf8bf9a94bb16a27160aa725687e6b73777724115469328",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A few-shot classification framework based on Large Language Models to predict spikes in real-time electricity prices.",
+    "research_problem": "A few-shot classification framework based on Large Language Models",
+    "research_question": "A few-shot classification framework based on Large Language Models",
+    "motivation": "A few-shot classification framework based on Large Language Models",
+    "conclusion": "A few-shot classification framework based on Large Language Models",
+    "key_insight": "A few-shot classification framework based on Large Language Models",
+    "contributions": "A few-shot classification framework based on Large Language Models",
+    "methodology": "A few-shot classification framework based on Large Language Models",
+    "key_findings": "A few-shot classification framework based on Large Language Models"
+  }
+}

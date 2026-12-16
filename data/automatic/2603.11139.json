@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2603.11139",
+  "doi": null,
+  "title": "H2LooP Spark Preview: Continual Pretraining of Large Language Models for Low-Level Embedded Systems Code",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "c52e1398c98bdb0668491525",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2603.11139v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.11139v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.11139",
+  "source_sha256": "96b5cac787a40a3d059058c2e7b1b023f7721da0b1b04f241260ad0c300b180b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A continuous pretraining pipeline for a fully open language model for embedded systems.",
+    "research_problem": "Continuous pretraining for embedded systems",
+    "research_question": "A continual pretraining pipeline for a fully open language model",
+    "motivation": "to improve code generation",
+    "novelty": "a fully open language model",
+    "research_gap": "a fully open language model",
+    "contributions": "Continuous pretraining with high-rank LoRA yields substantial gains",
+    "key_findings": "A continual pretraining pipeline for a fully open language model"
+  }
+}
