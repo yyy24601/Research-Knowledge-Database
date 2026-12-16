@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2605.25012",
+  "doi": null,
+  "title": "Learning from Semantic Dictionaries: Discriminative Codebook Contrastive Learning for Unified Visual Representation and Generation",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "few-shot-learning",
+    "representation-learning",
+    "self-supervised-learning"
+  ],
+  "paper_id": "d8839b52a912e5a0e5d5ed69",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2605.25012v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.25012v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.25012",
+  "source_sha256": "8b1b05d31feb8b8036b23a19e07acecbc474f6927ea9262e1565f39164e3095f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "LEASE is a self-supervised framework that bridges the gap between discriminative and generative vision models.",
+    "motivation": "LEASE (LEArning from SEmantic Dictionaries)",
+    "novelty": "LEASE achieves state-of-the-art unified performance",
+    "conclusion": "LEASE is a self-supervised framework that bridges the semantic gap between discriminative and generative vision models.",
+    "key_findings": "LEASE achieves state-of-the-art unified performance, outperforming previous MIM methods"
+  }
+}

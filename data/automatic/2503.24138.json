@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2503.24138",
+  "doi": null,
+  "title": "AI-Assisted Colonoscopy: Polyp Detection and Segmentation using Foundation Models",
+  "year": 2026,
+  "venue": "IEEE 23rd International Symposium on Biomedical Imaging (ISBI)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "d689677095a3a3cab538d6b8",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2503.24138v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.24138v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.24138",
+  "source_sha256": "bb9c9415421a7e80c87d7271e91dbaf3b63af799967b5138c5a164b454c70a92",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A comprehensive evaluation of foundation models for polyp segmentation.",
+    "research_problem": "foundation models for polyp segmentation",
+    "research_question": "assessing both detection and delimitation",
+    "motivation": "to evaluate foundation models for polyp segmentation",
+    "contributions": "A comprehensive evaluation of foundation models for polyp segmentation"
+  }
+}

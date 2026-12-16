@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2604.01740",
+  "doi": null,
+  "title": "DDCL: Deep Dual Competitive Learning: A Differentiable End-to-End Framework for Unsupervised Prototype-Based Representation Learning",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning",
+    "representation-learning"
+  ],
+  "paper_id": "d65f0d7d8a6129c15fde7f38",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2604.01740v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.01740v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.01740",
+  "source_sha256": "42b318c7a70352e8fcbc39662cbce3807c35ef1d7d98ef9ad64e9694ab63b582",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A fully differentiable end-to-end framework for unsupervised prototyping.",
+    "research_problem": "Deep Dual Competitive Learning (DDCL)",
+    "motivation": "A persistent structural weakness in deep clustering",
+    "novelty": "The architecture is a single inversion of the k-means, and the decomposition identity is a self-regulating mechanism built into the loss geometry.",
+    "conclusion": "The architecture is fully differentiable",
+    "key_insight": "Deep Dual Competitive Learning",
+    "contributions": "Deep Dual Competitive Learning",
+    "methodology": "A self-regulating mechanism built into the loss geometry",
+    "key_findings": "A self-regulating mechanism built into the loss geometry"
+  }
+}

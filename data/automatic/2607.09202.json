@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2607.09202",
+  "doi": null,
+  "title": "Interference and Retention in Continual Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "d92002f0721abe36b7734496",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2607.09202v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.09202v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.09202",
+  "source_sha256": "e58594756692c1c5c17add7f19cdf095b2709fef860dea290844c49ed517608f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a Fisher-free method that combines the effects of forgetting and interference between tasks to achieve lossless retention.",
+    "conclusion": "Interference-Gated Functional Allocation",
+    "key_insight": "Interference-Gated Functional Allocation",
+    "contributions": "Interference-Gated Functional Allocation"
+  }
+}

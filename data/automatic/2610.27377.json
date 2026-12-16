@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2610.27377",
+  "doi": null,
+  "title": "REM: What to Store, When to Recall, What to Forget in Experience Memory for Coding Agents",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "d8ff6f56082786dbba523e2f",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2610.27377v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.27377v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.27377",
+  "source_sha256": "2054d5e925ab1856c4963a9f700421bf56bcb4410730632835659920e24a876e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "REM (Reusable Experience Memory)",
+    "novelty": "REM (Reusable Experience Memory)",
+    "conclusion": "REM improves end-task resolution",
+    "key_findings": "REM (Reusable Experience Memory)"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2603.04580",
+  "doi": null,
+  "title": "Why Do Neural Networks Forget: A Study of Collapse in Continual Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "d683b9d22a01aa661cd3dc20",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2603.04580v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.04580v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.04580",
+  "source_sha256": "cfaec960e129fb4738241bf1fe65f5b632568063f2b3898ce6d3e7eb0342723e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "The correlation between forgetting and collapse",
+    "motivation": "to investigate the correlation between forgetting and collapse"
+  }
+}

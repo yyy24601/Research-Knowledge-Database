@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2605.07938",
+  "doi": null,
+  "title": "Prototype Guided Post-pretraining for Single-Cell Representation Learning",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning",
+    "representation-learning"
+  ],
+  "paper_id": "dae205ad7bc69117f60df3d6",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2605.07938v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.07938v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.07938",
+  "source_sha256": "127e8c3a07804dd97b23fd4998fb12befd2ad09e75026998880aa287e80ea824",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "CellRefine consistently improves downstream performance",
+    "key_findings": "CellRefine consistently improves downstream performance"
+  }
+}

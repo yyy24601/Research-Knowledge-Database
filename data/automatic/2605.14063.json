@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2605.14063",
+  "doi": null,
+  "title": "Reliability-Gated Source Anchoring for Continual Test-Time Adaptation",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "d61676d4f2e252270174e0c1",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2605.14063v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.14063v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.14063",
+  "source_sha256": "b5f566d4becded7407fb3cb044a93049e8850269ea0738b54ea7706b35a3510b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "RMemSafe is a reliable source-anchored CTTA extension that attenuates all explicit source-coupled uses in the objective.",
+    "motivation": "to attenuate source-coupled uses",
+    "research_gap": "Continual test-time adaptation"
+  }
+}

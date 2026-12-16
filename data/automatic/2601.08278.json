@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2601.08278",
+  "doi": "10.1007/978-3-031-46221-4_10",
+  "title": "One-Shot Identification with Different Neural Network Approaches",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "daa84143554f3e6a279bc2d9",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2601.08278v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.08278v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.08278",
+  "source_sha256": "9bf3ce593530f54775967f1cd4bebe63e34e5e8385e5702a19788ff8cc286dd4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A special technique with stacked images and siamese capsule networks for one-shot identification tasks.",
+    "research_question": "A special technique with stacked images and siamese capsule networks",
+    "motivation": "to explore different approaches to one-shot identification tasks",
+    "novelty": "A special technique with stacked images and siamese capsule networks",
+    "research_gap": "A special technique with stacked images and siamese capsule networks",
+    "key_insight": "A special technique with stacked images and siamese capsule networks",
+    "contributions": "A special technique with stacked images and siamese capsule networks",
+    "methodology": "A special technique with stacked images and siamese capsule networks",
+    "key_findings": "A special technique with stacked images and siamese capsule networks"
+  }
+}

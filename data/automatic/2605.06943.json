@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2605.06943",
+  "doi": null,
+  "title": "ProtoSSL: Self-Supervised Pretraining and Downstream Transfer for Projection-Based Prototype Models",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "dac142528b17d6f21c9d4a53",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2605.06943v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.06943v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.06943",
+  "source_sha256": "0bc4dc37ec60a80cdaf1bc574fe3e7838aeecd9656945c0f1ca0f8da4329b4e7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "ProtoSSL enables both learning foundational prototypes from unlabeled data and transferring them to downstream tasks to create interpretable, projection-based prototype models."
+  }
+}

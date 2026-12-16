@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2611.17974",
+  "doi": null,
+  "title": "Few-Shot Open-Set Hyperspectral Pixel-Wise Classification with Spatial Aware Label Propagation",
+  "year": 2026,
+  "venue": "IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "few-shot-learning",
+    "representation-learning",
+    "self-supervised-learning"
+  ],
+  "paper_id": "d8f10d19dd5146c45fb73569",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2611.17974v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.17974v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.17974",
+  "source_sha256": "63986c8120ac00cc444f163dd4fa7fa658ea41038148ec23cd0f0980d7071e19",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Few-shot Open-set hyperspectral recognition from Self-Supervised Learning training",
+    "motivation": "A unified framework for few-shot, open-set hyperspectral classification that does not require supervised training",
+    "novelty": "A unified framework for few-shot, open-set hyperspectral classification that does not require supervised training",
+    "research_gap": "A unified framework for few-shot, open-set hyperspectral classification that does not require supervised training",
+    "key_insight": "A unified framework for few-shot, open-set hyperspectral classification that does not require supervised training",
+    "contributions": "A unified framework for few-shot, open-set hyperspectral classification that does not require supervised training"
+  }
+}

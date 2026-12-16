@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2601.18266",
+  "doi": "10.1109/taslpro.2026.3658931",
+  "title": "Efficient Rehearsal for Continual Learning in ASR via Singular Value Tuning",
+  "year": 2026,
+  "venue": "IEEE Transactions on Audio, Speech and Language Processing",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "daf0fdde8d16487d371484e0",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2601.18266v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.18266v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.18266",
+  "source_sha256": "810d522541a5a5409666b7775fca6c92ddcaa817dea630538f786beb978d019a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A rehearsal-based CL method that maintains performance even with minimal memory."
+  }
+}

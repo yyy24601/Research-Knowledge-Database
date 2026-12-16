@@ -1,0 +1,33 @@
+{
+  "arxiv_id": null,
+  "doi": "10.64898/2026.11.12.766079",
+  "title": "WildTrust-UAV: uncertainty-aware wildlife detection with privacy-preserving spatial disclosure and verifiable inference provenance",
+  "year": 2026,
+  "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "d7c87e695319f1afdaaeeec3",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://doi.org/10.64898/2026.11.12.766079",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.64898/2026.11.12.766079",
+  "source_provider": "crossref",
+  "source_identifier": "10.64898/2026.11.12.766079",
+  "source_sha256": "7a969aa861349efebf944d9927c1784278e1d64a578c3171ffeb204f96fb43be",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Unmanned aerial vehicle detection pipeline",
+    "motivation": "To improve accuracy and reliability of UAV detection",
+    "novelty": "The evaluations on the public WAID dataset show that the YOLO11 detector is a reliable, robust, and robust UAV detection pipeline at low cost.",
+    "conclusion": "WildTrust-UAV improves accuracy and reliability of UAV detection",
+    "key_findings": "Temperature scaling reduces expected calibration error from 0.0715 to 0.0179 and Brier score from 0.0353 to 0.0222"
+  }
+}

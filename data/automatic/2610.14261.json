@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2610.14261",
+  "doi": null,
+  "title": "BigCell: Generating Gigapixel Whole-Slide Images",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "d56984ba98fb7b25f07b2d84",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2610.14261v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.14261v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.14261",
+  "source_sha256": "3cab1a5ca5aa702502c1d19dd9780847fd612a1df08fcd906adf28e1a418302c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "BigCell is the first approach to generate coherent whole-slide images at native gigapixel resolution.",
+    "motivation": "to generate coherent whole-slide images at native gigapixel resolution",
+    "novelty": "BigCell generates coherent whole-slide images at native gigapixel resolution",
+    "conclusion": "BigCell generates coherent whole-slide images at native gigapixel resolution",
+    "key_findings": "BigCell generates coherent whole-slide images at native gigapixel resolution"
+  }
+}

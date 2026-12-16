@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2609.39367",
+  "doi": null,
+  "title": "A Dynamical Theory of LoRA in Continual Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "RRL",
+    "continual-learning",
+    "online-learning",
+    "parameter-efficient",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "d54d61fecb86af454d31ecb7",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2609.39367v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.39367v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.39367",
+  "source_sha256": "d0f8c2d850ba36ab47cfe3fb8e211e986efe7fb2f50f23e98501981aafa22b8b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We provide an asymptotically exact dynamical characterization of Low-Rank Adaptation in a solvable two-task teacher-student model.",
+    "research_question": "We provide an asymptotically exact dynamical characterization of Low-Rank Adaptation in a solvable two-task teacher-student model.",
+    "motivation": "A dynamical and geometric account of low-rank adaptation in continual learning",
+    "novelty": "We provide an asymptotically exact dynamical characterization of Low-Rank Adaptation in a solvable two-task teacher-student model.",
+    "conclusion": "We provide an asymptotically exact dynamical characterization of Low-Rank Adaptation in a solvable two-task teacher-student model.",
+    "contributions": "Dynamic characterization of Low-Rank Adaptation",
+    "key_findings": "We provide an asymptotically exact dynamical characterization of Low-Rank Adaptation in a solvable two-task teacher-student model."
+  }
+}

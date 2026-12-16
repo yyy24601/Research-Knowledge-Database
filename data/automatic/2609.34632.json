@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2609.34632",
+  "doi": null,
+  "title": "Adaptive metamaterial resonators: a discrete and continuous mechanism",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "d492eda2ec438c6b203b817e",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2609.34632v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.34632v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.34632",
+  "source_sha256": "8b078ac31426ee3b0b035f3c7c8d903d01e1d7b2ce33c48cb08f7615f1fd8ffa",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A passive alternative to fixed-frequency resonators that can adapt to local resonance characteristics directly within the operating environment",
+    "motivation": "to improve local resonance characteristics"
+  }
+}

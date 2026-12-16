@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2605.13775",
+  "doi": null,
+  "title": "RoboEvolve: Co-Evolving Planner-Simulator for Robotic Manipulation with Limited Data",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "d41dd8555baf8c869fdc8928",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2605.13775v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.13775v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.13775",
+  "source_sha256": "982ec8138b4d5ec28db5bbf7f60c757a1b5575c90fc831c3f9228f1b643eb4ce",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "RoboEvolve is a novel framework that couples a vision-language model planner and a video generation model simulator into a mutually reinforcing co-evolutionary loop.",
+    "novelty": "RoboEvolve utilizes a cognitive-inspired dual-phase mechanism"
+  }
+}

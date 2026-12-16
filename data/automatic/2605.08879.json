@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2605.08879",
+  "doi": null,
+  "title": "Preserving Foundational Capabilities in Flow-Matching VLAs through Conservative SFT",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "d9376e2f1ef597bdd7492224",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2605.08879v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.08879v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.08879",
+  "source_sha256": "0544de223daba8730a72dc61b1d70ea2297f41a8fb0555c05989b6076198dbbb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "ConSFT is a novel optimization objective that adapts to target distributions while mitigating catastrophic forgetting.",
+    "novelty": "ConSFT provides a dynamic learning dynamic to prevent parameter overwrites, thereby bounding the intrinsic parameter disruption risk.",
+    "key_insight": "Conservative Supervised Fine-Tuning",
+    "key_findings": "ConSFT improves performance in a prior-data-free environment"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2506.00531",
+  "doi": null,
+  "title": "M2WLLM: Multi-Modal Multi-Task Ultra-Short-term Wind Power Prediction Algorithm Based on Large Language Model",
+  "year": 2026,
+  "venue": "Information Fusion",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "d8de227faddbfe83390b65c7",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2506.00531v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.00531v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.00531",
+  "source_sha256": "eee14a02187b3dd4b28504e5366596ace71d683501e3e24e7698ca13685e9501",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to enhance accuracy and robustness in ultra-short-term wind power forecasting",
+    "conclusion": "M2WLLM consistently outperforms existing methods, such as GPT4TS",
+    "key_findings": "M2WLLM consistently outperforms existing methods"
+  }
+}

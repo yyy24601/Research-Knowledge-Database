@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2610.35089",
+  "doi": null,
+  "title": "Learning to Remember: Advances in Memory Mechanisms for Large Language Models",
+  "year": 2026,
+  "venue": "Vicinagearth",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "d71df524882bb4efbfab8408",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2610.35089v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.35089v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.35089",
+  "source_sha256": "74d45b06313f22a3cacc677ab33ffdb11f46ac9cbd4b32350ec9ce169ccf6100",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A survey of the memory life cycle of large language models.",
+    "research_problem": "A survey of the memory life cycle",
+    "research_question": "The life cycle of memory",
+    "novelty": "The life cycle of memory",
+    "conclusion": "The life cycle of memory",
+    "contributions": "A comprehensive review of the memory life cycle",
+    "methodology": "A survey of the memory life cycle",
+    "key_findings": "A comprehensive review of the memory life cycle"
+  }
+}

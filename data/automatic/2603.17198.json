@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2603.17198",
+  "doi": null,
+  "title": "Structural Abstraction as an Inductive Bias for Non-Stationary Language Model Training",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "d5648c37d969a19fd16efd6b",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2603.17198v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.17198v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.17198",
+  "source_sha256": "5da96cd6089dd8c400e12c6027afda9c417f9309844936b3d9c2d968d802b562",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To study the role of structural abstraction in non-stationary language model training."
+  }
+}

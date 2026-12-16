@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2609.07504",
+  "doi": null,
+  "title": "Mitigating Shortcut Learning: Texture-Penalized Prototype Networks",
+  "year": 2026,
+  "venue": "International Conference on Advanced Visual and Signal-Based Systems (AVSS)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "d62da03c0ffe7df5e840c510",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2609.07504v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.07504v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.07504",
+  "source_sha256": "5d21baf7f0ef516d6522e7d6af3d9fa33e011f6af541d54b45245f3bdb2d0e46",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel architecture that shifts the inherent texture bias of standard CNNs without relying on augmented datasets.",
+    "research_problem": "Texture-Penalized Prototype Network",
+    "research_question": "Texture-Penalized Prototype Network",
+    "motivation": "To address this inherent bias",
+    "novelty": "Texture-Penalized Prototype Network",
+    "conclusion": "Texture-Penalized Prototype Network",
+    "research_gap": "Texture-Penalized Prototype Network",
+    "key_insight": "Texture-Penalized Prototype Network",
+    "contributions": "Texture-Penalized Prototype Network",
+    "methodology": "Texture-Penalized Prototype Network",
+    "key_findings": "Texture-Penalized Prototype Network"
+  }
+}

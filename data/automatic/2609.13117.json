@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2609.13117",
+  "doi": null,
+  "title": "Continue, Adapt, or Yield: In-Turn Adaptation to Overlapping Speech in Full-Duplex Agents",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "d938a8240b0cf86285438880",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2609.13117v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.13117v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.13117",
+  "source_sha256": "8bc5c57d42f4939c845f778abb598fa974e237c49464b57f8296b601ee370540",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Duplex Cue is an evaluation of natural voice interaction.",
+    "motivation": "to evaluate natural voice interaction"
+  }
+}

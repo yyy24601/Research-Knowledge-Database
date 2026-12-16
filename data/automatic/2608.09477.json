@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2608.09477",
+  "doi": "10.1145/3832783.3834611",
+  "title": "SmellCC: A Tool for Automated Code Smells Remediation",
+  "year": 2026,
+  "venue": "Proceedings of the 41st IEEE/ACM International Conference on Automated Software Engineering",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "d4fe927aa12160f2032b9b5f",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2608.09477v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.09477v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.09477",
+  "source_sha256": "9856a1fa725b1f08de1015b6d2c4155ad508523e641a088ef07f663608004015",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel cleaning tool for Python code smells.",
+    "motivation": "to bridge the gap",
+    "conclusion": "SmellCC is promising in helping developers effectively eliminate code smells with high accuracy (i.e., 91.3%)",
+    "key_findings": "SmellCC is promising in helping developers effectively eliminate code smells with high accuracy (i.e., 91.3%)"
+  }
+}

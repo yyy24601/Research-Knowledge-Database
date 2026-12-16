@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2605.15055",
+  "doi": null,
+  "title": "DiffusionOPD: A Unified Perspective of On-Policy Distillation in Diffusion Models",
+  "year": 2026,
+  "venue": "Proceedings of the SIGGRAPH Asia  Conference Papers",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "regularization"
+  ],
+  "paper_id": "d639c0bf148f89fb91778f4f",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2605.15055v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.15055v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.15055",
+  "source_sha256": "10fa8a007278c4c90f7856d267647eae512798bec58b1efc881c5e2d72edbcb6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A new multi-task training paradigm for diffusion models"
+  }
+}

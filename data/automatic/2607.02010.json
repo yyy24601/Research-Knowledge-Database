@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2607.02010",
+  "doi": null,
+  "title": "InduceKV: Fixed-Footprint Continual Adaptation of Multimodal LLMs via Inducing KV Memories",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "d833ba0204fd64ee3666ad78",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2607.02010v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.02010v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.02010",
+  "source_sha256": "54c1487cee0a98c8a71559d6a06e668065480f22eeb7a1aa841342f8f3647a29",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A method for continuous adaptation under bounded deployment footprint"
+  }
+}

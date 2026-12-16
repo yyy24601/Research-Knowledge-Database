@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2611.39067",
+  "doi": null,
+  "title": "Low-Rank Weight Sharing for Neural Architecture Search",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "parameter-efficient",
+    "representation-learning"
+  ],
+  "paper_id": "d519f746992cb96ee03ca038",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2611.39067v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.39067v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.39067",
+  "source_sha256": "c70380f7323dbb628ca3475c6ee65c7cc7526ea1e87c1de6fc9a9ff550240841",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We evaluate the design of low-rank weight sharing in architecture search settings that use policy optimization.",
+    "research_problem": "We evaluate low-rank weight sharing in architecture search settings that use policy optimization",
+    "motivation": "A low-rank weight sharing algorithm for neural architecture search",
+    "contributions": "Low-rank weight sharing",
+    "methodology": "Low-rank weight sharing"
+  }
+}

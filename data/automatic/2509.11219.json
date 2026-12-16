@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2509.11219",
+  "doi": null,
+  "title": "CCoMAML: Efficient Cattle Identification Using Cooperative Model-Agnostic Meta-Learning",
+  "year": 2026,
+  "venue": "IEEE Transactions on Biometrics, Behavior, and Identity Science",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "meta-learning"
+  ],
+  "paper_id": "d56855564ae32412a8c63ef1",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2509.11219v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.11219v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.11219",
+  "source_sha256": "74dbc11e2475ba78dddf9f890d3069923f8ea474bfabf6d842d4e1abbe5fca0f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A novel few-shot learning framework for real-time cattle identification",
+    "motivation": "A few-shot learning framework for real-time cattle identification",
+    "novelty": "A novel few-shot learning framework for real-time cattle identification",
+    "conclusion": "A novel few-shot learning framework for real-time cattle identification",
+    "key_insight": "Cooperative Model-Agnostic Meta-Learning",
+    "contributions": "A novel few-shot learning framework for real-time cattle identification",
+    "key_findings": "A novel few-shot learning framework for real-time cattle identification"
+  }
+}

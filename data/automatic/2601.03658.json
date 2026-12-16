@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2601.03658",
+  "doi": null,
+  "title": "Group and Exclusive Sparse Regularization-based Continual Learning of CNNs",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "compression",
+    "continual-learning",
+    "regularization"
+  ],
+  "paper_id": "d479b5fa099619c3f68501b7",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2601.03658v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.03658v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.03658",
+  "source_sha256": "8be2e440cae4b196eb1f0052a68431cf894e6c99c590c5e0375fce770919282a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "GESCL is a regularization-based approach for continual learning of fixed capacity convolutional neural networks"
+  }
+}

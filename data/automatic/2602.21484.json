@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2602.21484",
+  "doi": null,
+  "title": "Unified Unsupervised and Sparsely-Supervised 3D Object Detection by Semantic Pseudo-Labeling and Prototype Learning",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning",
+    "representation-learning"
+  ],
+  "paper_id": "da74d74ba0cb9aeb4b98e134",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2602.21484v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.21484v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.21484",
+  "source_sha256": "2b192bf5694ca498109c90a3ebdafdda0beedd4d0775523357dd7b417984ae32",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to reduce annotation dependency"
+  }
+}

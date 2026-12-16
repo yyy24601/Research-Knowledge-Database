@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2511.16218",
+  "doi": "10.5194/isprs-annals-xi-3-2026-787-2026",
+  "title": "Mind the Gap: Bridging Prior Shift in Realistic Few-Shot Crop-Type Classification",
+  "year": 2026,
+  "venue": "ISPRS Annals of the Photogrammetry, Remote Sensing and Spatial Information Sciences",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "d7b3bf58713e5d7e651e0c41",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2511.16218v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.16218v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.16218",
+  "source_sha256": "d676fce3a1190ff12e16fe0041f46c536c8d9e695ce5ac34ec0aea1779883300",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose Dirichlet Prior Augmentation (DirPA), a novel method that enables a dynamic feature regularizer during few-shot learning.",
+    "motivation": "To address class imbalance"
+  }
+}

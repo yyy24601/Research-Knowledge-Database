@@ -1,0 +1,41 @@
+{
+  "arxiv_id": "2605.05027",
+  "doi": null,
+  "title": "Prompt-Anchored Vision-Text Distillation for Lifelong Person Re-identification",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "domain-generalization",
+    "parameter-efficient",
+    "regularization"
+  ],
+  "paper_id": "d46a6843d9dad98c2cf9dd72",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2605.05027v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.05027v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.05027",
+  "source_sha256": "60d651758dccaff193ed7b73d9a3adcaad6d90d545bad617c49fe7defa720181",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Prompt-Anchored vision-text Distillation",
+    "research_question": "Prompt-Anchored vision-text Distillation",
+    "motivation": "to train a generalizable model with sequentially collected data",
+    "novelty": "Prompt-Anchored vision-text Distillation",
+    "conclusion": "Prompt-Anchored vision-text Distillation",
+    "research_gap": "Prompt-Anchored vision-text Distillation",
+    "key_insight": "Prompt-Anchored vision-text Distillation",
+    "contributions": "Prompt-Anchored vision-text Distillation",
+    "methodology": "Prompt-Anchored vision-text Distillation",
+    "key_findings": "Prompt-Anchored vision-text Distillation"
+  }
+}

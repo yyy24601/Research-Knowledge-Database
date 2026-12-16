@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2612.12499",
+  "doi": null,
+  "title": "Training-Free Open World Object Detection",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "d92613883d91e4625eb61e05",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2612.12499v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.12499v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.12499",
+  "source_sha256": "871c55fbe8da0c078e0b6c17460c594082b412f5b29ad10674c4c5f991f93a48",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To improve the performance of OWOD",
+    "novelty": "CAVE outperforms OW-OVD"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2603.15404",
+  "doi": null,
+  "title": "Detection of Autonomous Shuttles in Urban Traffic Images Using Adaptive Residual Context",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "d8af54d6b9c3dbf4f6797c70",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2603.15404v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.15404v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.15404",
+  "source_sha256": "ae6fbe12b87428f2b62cee4c81d2868b26136612c14b74c1c5ead571b90c4e73",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Adaptive Residual Context architecture",
+    "research_question": "Adaptive Residual Context architecture",
+    "motivation": "Adaptive Residual Context architecture",
+    "conclusion": "Adaptive Residual Context (ARC) architecture matches fine-tuned baselines while significantly improving knowledge retention",
+    "methodology": "Adaptive Residual Context architecture",
+    "key_findings": "Adaptive Residual Context (ARC) architecture"
+  }
+}

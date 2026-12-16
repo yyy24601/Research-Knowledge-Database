@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2606.21289",
+  "doi": "10.1109/tpami.2023.3347617.",
+  "title": "Reconstructing Randomly Masked Spectra Helps DNNs Identify Discriminant Wavenumbers",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "meta-learning"
+  ],
+  "paper_id": "d440c7b56cd7039b94cf2cf4",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2606.21289v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.21289v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.21289",
+  "source_sha256": "e17cc9ae8c48ec582116172e50764b5828337f2874e2a6be50031bbdab0c7ea6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A task-enhanced augmentation network (TeaNet) for detecting vibrational spectroscopy.",
+    "research_problem": "A task-enhanced augmentation network (TeaNet)",
+    "research_question": "A task-enhanced augmentation network (TeaNet)",
+    "motivation": "to improve the accuracy and interpretability of few-shot learning",
+    "novelty": "TeaNet outperformed CNN by 17%",
+    "conclusion": "We propose a task-enhanced augmentation network (TeaNet)",
+    "contributions": "A task-enhanced augmentation network",
+    "key_findings": "A task-enhanced augmentation network (TeaNet)"
+  }
+}

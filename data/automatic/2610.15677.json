@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2610.15677",
+  "doi": null,
+  "title": "Knowledge Interaction in Hypernetwork-based Continual Learning: Conflict and Composition",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "d3721b33b2bbef1d5e4fb3c3",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2610.15677v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.15677v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.15677",
+  "source_sha256": "c010f71fe08aa0c11172ae6aa012009234ea712ab638c811f77b7444ebc20e86",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We study how knowledge conflict and context influence the model's choices.",
+    "research_question": "Understanding how these sources interact",
+    "motivation": "to understand how these sources interact",
+    "contributions": "Understanding how these sources interact",
+    "methodology": "hypernetwork-based adaptation framework"
+  }
+}

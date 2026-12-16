@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2610.36509",
+  "doi": null,
+  "title": "ARISE: Authentic Reference-Informed Stability Enhancement for Continual Multimodal Forgery Detection",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "d9b3e823e66785bac530f879",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2610.36509v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.36509v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.36509",
+  "source_sha256": "c790d24e42469b551be102b4a436f455499dd609cb95411dfad5088eda34452b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel approach to continuous multimodal forgery detection, based on a novel forged class and a novel architecture.",
+    "research_problem": "A problem as attack-incremental continual multimodal forgery detection",
+    "motivation": "Aim to improve historical retention and final average performance over representative continual-learning baselines.",
+    "novelty": "We propose ARISE (Authentic Reference-Informed Stability Enhancement)",
+    "contributions": "A novel approach to continuous multimodal forgery detection",
+    "key_findings": "We propose ARISE (Authentic Reference-Informed Stability Enhancement)"
+  }
+}

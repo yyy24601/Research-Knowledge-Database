@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2608.18755",
+  "doi": null,
+  "title": "SED-FOD: Scattering-Aware Expert Decomposition for Few-Shot Cross-Sensor SAR Object Detection",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "distribution-alignment",
+    "domain-adaptation",
+    "few-shot-learning"
+  ],
+  "paper_id": "db18263d3cb54de3f1598cbd",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2608.18755v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.18755v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.18755",
+  "source_sha256": "0b831cf2fed761fc037c82e1a5fe8a3630e1a979fe70a6b4d79acecef29cdf15",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the performance of SAR detectors"
+  }
+}

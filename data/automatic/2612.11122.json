@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2612.11122",
+  "doi": null,
+  "title": "AcePlayer: A Generalist 3D Game Player via Action-Conditioned Embedding Prediction of Scene Dynamics",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "representation-learning"
+  ],
+  "paper_id": "d590d168dc3a0edeb018bf08",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2612.11122v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.11122v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.11122",
+  "source_sha256": "5548162b6aec7de64f652c9379332daef187afea25a70db6e89cf62560396eff",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "AcePlayer achieves state-of-the-art average success rates"
+  }
+}

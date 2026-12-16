@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2604.17429",
+  "doi": null,
+  "title": "Jupiter-N Technical Report",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "d9d68ddf43bc52f434a37d75",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2604.17429v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.17429v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.17429",
+  "source_sha256": "73339086a27104a2a31ef05398fa854215bf9645045ad8db5131696d35aaa59e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to train a hybrid reasoning model"
+  }
+}

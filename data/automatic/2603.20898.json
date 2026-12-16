@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2603.20898",
+  "doi": null,
+  "title": "Natural Gradient Descent for Online Continual Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "d3b46dbb4c585a6d554fad3a",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2603.20898v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.20898v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.20898",
+  "source_sha256": "42ff25737b50fda419c23e5f345c12827550b57b74618099c05bfbbbfc51d183",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the performance of OCL models",
+    "key_insight": "Kronecker Factored Approximate Curvature",
+    "methodology": "Natural Gradient Descent optimizer"
+  }
+}

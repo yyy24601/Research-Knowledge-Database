@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2609.16880",
+  "doi": null,
+  "title": "Artificial Intelligence-Enabled Space Robot Operations: Technologies, Challenges and Prospects",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "d950d7e202b9977e7afaf035",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2609.16880v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.16880v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.16880",
+  "source_sha256": "434d092ede066f0fb8a47d37c376fa28d6d0d4466383f1d9924925d31e1d64a2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A review of AI-enabled space robot operations from a capability-building perspective.",
+    "research_problem": "AI-enabled space robot operations",
+    "research_question": "A capability-building perspective",
+    "motivation": "to improve the autonomy and adaptability of space robots",
+    "novelty": "A three-layer technical framework",
+    "conclusion": "This article reviews artificial intelligence-enabled space robot operations from a capability-building perspective.",
+    "key_insight": "A capability-building perspective",
+    "contributions": "A review of AI-enabled space robot operations from a capability-building perspective",
+    "methodology": "A three-layer technical framework",
+    "key_findings": "A framework for capability-building"
+  }
+}

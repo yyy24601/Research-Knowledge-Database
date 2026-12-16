@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2603.17548",
+  "doi": null,
+  "title": "CLeAN: Continual Learning Adaptive Normalization in Dynamic Environments",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "d9c89f193e4eeaad7f3a02c1",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2603.17548v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.17548v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.17548",
+  "source_sha256": "586b48d785a24ff2a85e00b1fc17ea25d169515a037f93a533de92d259fea6b0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Continual Learning Adaptive Normalization (CLeAN) improves model performance on new data and mitigates catastrophic forgetting.",
+    "research_problem": "Continual Learning Adaptive Normalization",
+    "research_question": "Continual Learning Adaptive Normalization",
+    "novelty": "Continual Learning Adaptive Normalization",
+    "conclusion": "Continual Learning Adaptive Normalization (CLeAN) improves model performance on new data but mitigates catastrophic forgetting",
+    "research_gap": "Continual Learning Adaptive Normalization",
+    "key_insight": "Continual Learning Adaptive Normalization",
+    "contributions": "Continual Learning Adaptive Normalization",
+    "methodology": "Continual Learning Adaptive Normalization",
+    "key_findings": "Continual Learning Adaptive Normalization"
+  }
+}

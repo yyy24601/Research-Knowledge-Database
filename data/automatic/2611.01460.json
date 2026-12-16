@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2611.01460",
+  "doi": null,
+  "title": "Can Large Language Model Agents Learn by Watching Tutorial Videos?",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "d839cb3d755a69be34a2c037",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2611.01460v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.01460v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.01460",
+  "source_sha256": "d01eeffa52bfbcdc957d1883c50628b5f5e23b5459fe5ecb2cbc552ce0dc3b91",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Tutorial Agentic Learning (TAL)",
+    "motivation": "to explore the potential of instructional videos for continual learning"
+  }
+}

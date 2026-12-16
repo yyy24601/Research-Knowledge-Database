@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2610.16664",
+  "doi": null,
+  "title": "Making LoRA Identifiable: Orthogonal Alignment for Continual Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "continual-learning",
+    "parameter-efficient",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "d6a5c0d3bd32d61c4698cc26",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2610.16664v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.16664v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.16664",
+  "source_sha256": "8a695df19a8f792a1cddcb1855ad61dd5d2a987161208ea769e98bb89fadc846",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Stiefel Optimization and Aligned Rotation",
+    "research_question": "A two-stage framework for continual LoRA learning",
+    "motivation": "to improve Continual Learning",
+    "conclusion": "We propose Stiefel Optimization and Aligned Rotation (SOAR)",
+    "research_gap": "Insufficient representational alignment across the LoRA parameter space",
+    "key_insight": "Stiefel Optimization and Aligned Rotation",
+    "contributions": "Stiefel Optimization and Aligned Rotation",
+    "methodology": "Stiefel Optimization and Aligned Rotation",
+    "key_findings": "Stiefel Optimization and Aligned Rotation"
+  }
+}
