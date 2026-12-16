@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2611.41823",
+  "doi": null,
+  "title": "Shrink by the Tail, Cap by the Mean: Per-Crop Dosing for Few-Shot Denoiser Adaptation",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "422ec849a26e472917f27ddc",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2611.41823v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.41823v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.41823",
+  "source_sha256": "7b2a9ca8d357ce5fa447caf491df885e58aa70ef0ec23b679594e1f7161d28f3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel method for adjusting a denoiser to a new camera.",
+    "research_question": "The effect of adjusting a denoiser to a new camera",
+    "motivation": "to scale every correction by one shared amount"
+  }
+}

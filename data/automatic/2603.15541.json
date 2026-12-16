@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2603.15541",
+  "doi": null,
+  "title": "Bridging Local and Global Knowledge: Cascaded Mixture-of-Experts Learning for Near-Shortest Path Routing",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "RRL",
+    "expert-routing",
+    "meta-learning",
+    "modular"
+  ],
+  "paper_id": "433af3c2680a9a98f28306d3",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2603.15541v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.15541v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.15541",
+  "source_sha256": "39b2179e95686b446ede91fc7faba05473602448797bba7415fad1ffc53e0a6d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Cascaded Mixture of Experts (Ca-MoE)",
+    "motivation": "To address topological irregularities",
+    "key_insight": "Cascaded Mixture of Experts",
+    "methodology": "Cascaded Mixture of Experts"
+  }
+}

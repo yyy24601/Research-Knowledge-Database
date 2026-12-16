@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2602.21919",
+  "doi": null,
+  "title": "Learning in the Null Space: Small Singular Values for Continual Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "continual-learning",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "451636b4ed3d1976a02437b1",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2602.21919v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.21919v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.21919",
+  "source_sha256": "e4aa67db85f6011d62134b82549466ce219abd35980e981c7b8897bbf5fbbe2f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a method that uses orthogonality to achieve low forgetting and low forgetting.",
+    "motivation": "To improve continuous learning",
+    "conclusion": "NESS (Null-space Estimated from Small Singular Values)"
+  }
+}

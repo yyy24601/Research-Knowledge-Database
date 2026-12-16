@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2601.00451",
+  "doi": null,
+  "title": "Controllable Concept Bottleneck Models",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "436810c89f610d2e235fd7aa",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2601.00451v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.00451v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.00451",
+  "source_sha256": "bcb9b063ce23f5781edf55b6cd7a66f53e62f8bfaec0fb70fe5b0e29d70e2cc0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Controllable Concept Bottleneck Models (CCBMs) are a novel approach to the optimization of concept bottleneck models.",
+    "research_problem": "Controllable Concept Bottleneck Models",
+    "research_question": "Controllable Concept Bottleneck Models",
+    "motivation": "to address the challenges of deriving efficient editable concept bottleneck models",
+    "novelty": "Controllable Concept Bottleneck Models",
+    "conclusion": "Controllable Concept Bottleneck Models (CCBMs)",
+    "research_gap": "Controllable Concept Bottleneck Models",
+    "key_insight": "Controllable Concept Bottleneck Models",
+    "contributions": "Controllable Concept Bottleneck Models",
+    "methodology": "Controllable Concept Bottleneck Models",
+    "key_findings": "Controllable Concept Bottleneck Models"
+  }
+}

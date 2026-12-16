@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2608.23242",
+  "doi": null,
+  "title": "Mind the Couch! Eliciting MLLM Reasoning in Interior Design via Weak-to-Strong Task Vector Injection",
+  "year": 2026,
+  "venue": "Proceedings of the 34th ACM International Conference on Multimedia",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "457481a671bb473b3109e426",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2608.23242v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.23242v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.23242",
+  "source_sha256": "edcf6c0a6c1f1f87d850fbf9bf36c04e9f67ed45b38cb4d23efffab30620b3d3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Dual-prior Activation Residual Task-vectors Injection mechanism",
+    "research_question": "Dual-prior Activation Residual Task-vectors Injection mechanism",
+    "motivation": "to anchor causal reasoning of multimodal Large Language Models for interior design",
+    "novelty": "Dual-prior Activation Residual Task-vectors Injection mechanism",
+    "key_insight": "Dual-prior Activation Residual Task-vectors Injection mechanism",
+    "contributions": "Dual-prior Activation Residual Task-vectors Injection mechanism",
+    "methodology": "Dual-prior Activation Residual Task-vectors Injection mechanism",
+    "key_findings": "Dual-prior Activation Residual Task-vectors Injection mechanism"
+  }
+}

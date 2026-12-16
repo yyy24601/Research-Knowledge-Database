@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2610.12124",
+  "doi": null,
+  "title": "Use and Disuse: Intent-Structured Experience Consolidation for Memory and Learning in LLM Agents",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "regularization"
+  ],
+  "paper_id": "44d27f08cd243ebd7002799c",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2610.12124v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.12124v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.12124",
+  "source_sha256": "1e1afb79a33c0375509eefc80b2380f25bc6a199ff77bdd092384305038c0d2e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A hierarchical memory and continual learning architecture.",
+    "research_question": "The critical challenge of transforming continuous experiences into reusable knowledge",
+    "key_findings": "The architecture of Hippocam is a hierarchical memory and continual learning architecture."
+  }
+}

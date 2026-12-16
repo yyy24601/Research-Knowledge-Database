@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2608.26720",
+  "doi": null,
+  "title": "Parameter Efficient Continual Learning for Sparse Event-Based Transformers",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "compression",
+    "continual-learning",
+    "parameter-efficient",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "43054714b477e6c2051e2a3a",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2608.26720v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.26720v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.26720",
+  "source_sha256": "ed477bfb23f38222558304ac2ee068d95f803453e729f94057cebb32cc21a3d8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "sLoTh is a parameter-efficient continual learning framework for sparse event-based vision transformers.",
+    "conclusion": "sLoTh is a parameter-efficient continual learning framework for pretrained sparse event-based vision transformers",
+    "research_gap": "parameter-efficient fine-tuning"
+  }
+}

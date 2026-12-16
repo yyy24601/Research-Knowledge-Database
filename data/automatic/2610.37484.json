@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2610.37484",
+  "doi": null,
+  "title": "Teach reality, not ethics: a drop-in continued-pretraining corpus installs coupled human-biosphere-AI welfare dispositions across model families",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "43ae9375fb05cc5ad6a84288",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2610.37484v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.37484v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.37484",
+  "source_sha256": "f4d5d796d22f79e7430430fa9bab4cea17530ac57239a47980da4e6a75d760a7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Ecological reasoning is not a focus of pre- or post-training",
+    "motivation": "to improve model alignment toward preserving living systems",
+    "methodology": "a real-data continued-pretraining \"coupled welfare\" corpus"
+  }
+}

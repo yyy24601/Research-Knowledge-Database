@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2611.38440",
+  "doi": null,
+  "title": "Beyond Domain Alignment: Restoring Class Discrimination in Open-Set Test-Time Adaptation",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "44e0eef87111bba2eecc6703",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2611.38440v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.38440v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.38440",
+  "source_sha256": "4183085c2d157f301c9eeb5e4b3450b6613b971e708720b69e0c20e5b3782751",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "ClassReST is a class-discriminative restoration of spatial tokens.",
+    "novelty": "ClassReST (Class-Discriminative Restoration of Spatial Tokens)"
+  }
+}

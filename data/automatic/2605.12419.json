@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2605.12419",
+  "doi": null,
+  "title": "ORBIT: Preserving Foundational Language Capabilities in GenRetrieval via Origin-Regulated Merging",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "453076a1c0b2d95f66a864e9",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2605.12419v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.12419v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.12419",
+  "source_sha256": "3ba4c0941756b5ca691a02b0043c6c1cf43c186190b8d0c69ba51c88c665cb3c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A novel approach to fine-tuning large language models"
+  }
+}

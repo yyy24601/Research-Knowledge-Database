@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2609.37565",
+  "doi": null,
+  "title": "A Model-Agnostic Physics-Guided Adapter for Few-Shot Transfer of Coastal Flood Prediction Models to Unseen Regions",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "450c5bbdddea1a9a24c0044f",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2609.37565v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.37565v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.37565",
+  "source_sha256": "28cfb78b8707702ef37b0dbe8bd46aac461a5eccbc6d80ca8a4a735bebc5f03e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We introduce the Physics Adapter (PA) to improve the performance of deep learning models in coastal flood prediction.",
+    "research_problem": "DL-based coastal flood predictors",
+    "research_question": "transferring flood prediction models to new coastal regions",
+    "motivation": "to improve prediction accuracy"
+  }
+}

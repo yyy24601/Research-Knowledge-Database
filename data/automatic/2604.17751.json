@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2604.17751",
+  "doi": null,
+  "title": "HiP-LoRA: Budgeted Spectral Plasticity for Robust Low-Rank Adaptation",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "parameter-efficient",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "435423c2223b74f104f7d02c",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2604.17751v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.17751v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.17751",
+  "source_sha256": "7d2af4b1125e4ddcc7d9d2585cfb5bd4d4ec5b49466fab8951371c8a5d1e3728",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "HiP-LoRA is a spectrum-aware adaptation framework",
+    "novelty": "HiP-LoRA dramatically reduces pretraining degradation and multi-adapter MergeFail",
+    "conclusion": "HiP-LoRA dramatically reduces pretraining degradation and multi-adapter MergeFail",
+    "contributions": "HiP-LoRA dramatically reduces pretraining degradation and multi-adapter MergeFail",
+    "key_findings": "HiP-LoRA dramatically reduces pretraining degradation and multi-adapter MergeFail"
+  }
+}

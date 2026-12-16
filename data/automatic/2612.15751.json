@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2612.15751",
+  "doi": null,
+  "title": "Multi-Level Drift Consolidation for Prompt-Based Domain-Incremental Recognition",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "459eb2bb36fb209f3d48f18b",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2612.15751v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.15751v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.15751",
+  "source_sha256": "5d978ac9c1e0ea0e259a311cba08b12bf3abd7f07f11d6fb09f24c16651f6c92",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A multi-level drift consolidation framework for domain-incremental recognition.",
+    "research_problem": "A multi-level drift consolidation framework for domain-incremental recognition",
+    "research_question": "A multi-level drift consolidation framework with three stage components",
+    "motivation": "A multi-level drift consolidation framework",
+    "novelty": "A multi-level drift consolidation framework with three stage components",
+    "research_gap": "A multi-level drift consolidation framework with three stage components",
+    "key_insight": "A multi-level drift consolidation framework with three stage components",
+    "contributions": "A multi-level drift consolidation framework",
+    "methodology": "A multi-level drift consolidation framework with three stage components",
+    "key_findings": "A multi-level drift consolidation framework with three stage components"
+  }
+}

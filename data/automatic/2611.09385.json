@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2611.09385",
+  "doi": null,
+  "title": "Against All Likelihood",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "454c4da02a7486930b1d09c9",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2611.09385v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.09385v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.09385",
+  "source_sha256": "663817f829e19badf46b2732f8cbe70ffd13fb6ec8f53d198ed48b4610a49182",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new approach to invariant learning, based on the notion of objective fact and invariance rather than probability."
+  }
+}

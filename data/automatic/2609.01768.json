@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2609.01768",
+  "doi": null,
+  "title": "Emergence of Fibrations, Compression, and Symmetry Breaking in Artificial Neural Networks",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "compression",
+    "model-compression"
+  ],
+  "paper_id": "45dacddbdc6079f747ab0296",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2609.01768v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.01768v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.01768",
+  "source_sha256": "04451c859e96b31dd1333452204924a78f83865b445a6d2dca58b09a28fc13af",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Learning in deep neural networks generates local symmetries",
+    "motivation": "to develop a new foundation for deep neural networks",
+    "methodology": "Learning in deep neural networks"
+  }
+}

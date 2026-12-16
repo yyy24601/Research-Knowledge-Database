@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2610.15322",
+  "doi": null,
+  "title": "SuperAI: Merging Capabilities Across Heterogeneous Foundation Models",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "foundation-model",
+    "model-merging"
+  ],
+  "paper_id": "465097db1dac5db4069853b4",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2610.15322v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.15322v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.15322",
+  "source_sha256": "5d1583627e149aafd0d5916e3c655d832cd07440e009032b9ce99dc2650990d9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To address the challenge of integrating complementary capabilities from multiple source models into a host model"
+  }
+}

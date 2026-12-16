@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2610.29550",
+  "doi": null,
+  "title": "Hyperspherical Simplex Representations for Backward-Compatible Retrieval",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "459797f4cfab3e220a8fce8c",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2610.29550v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.29550v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.29550",
+  "source_sha256": "88bdda29d0480bd92b353ba9bf290dc3ad3fc4044eeffc6a735604c12a5dcb27",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the accuracy of backward-compatibility methods",
+    "key_insight": "A backward-compatibility method for backward-compatible retrieval across independently trained models.",
+    "contributions": "A theoretical basis for the proposed representations"
+  }
+}

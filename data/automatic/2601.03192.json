@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2601.03192",
+  "doi": null,
+  "title": "MemRL: Self-Evolving Agents via Runtime Reinforcement Learning on Episodic Memory",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "43d070528983f9357d755227",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2601.03192v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.03192v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.03192",
+  "source_sha256": "584399327c5241206e56d3e7ba918df075be85b13780c24a7dd109b4deeb061b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "MemRL effectively reconciles the stability-plasticity dilemma",
+    "key_findings": "MemRL effectively reconciles the stability-plasticity dilemma"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2605.02567",
+  "doi": "10.1145/3810988.3812662",
+  "title": "Automated In-the-Wild Data Collection for Continual AI Generated Image Detection",
+  "year": 2026,
+  "venue": "Proceedings of the 5th ACM International Workshop on Multimedia AI against Disinformation",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "44a20cb60e2e3965a650cb76",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2605.02567v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.02567v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.02567",
+  "source_sha256": "9df1eac4567f67c955c90d84954dee0741e7390e37f983df4fd1e3ab8c9833ea",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve detector performance"
+  }
+}

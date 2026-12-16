@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2607.16916",
+  "doi": null,
+  "title": "Enhancing Personalized Bladder Cancer Treatment Through Reinforcement Learning: A Recurrent Patient State Transition Decision Support Framework",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "46ee11e273679ab4d248937b",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2607.16916v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.16916v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.16916",
+  "source_sha256": "df98936483abb41dfec30d2a6c2ab42a4d68daaf1e69f7973d96f0f0370a1490",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "recurrent patient state-transition simulation framework for bladder cancer treatment planning",
+    "motivation": "recurrent patient state-transition simulation with reinforcement learning",
+    "contributions": "recurrent patient state-transition simulation framework for bladder cancer treatment planning"
+  }
+}

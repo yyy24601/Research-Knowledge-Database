@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2612.02025",
+  "doi": null,
+  "title": "SIMB: Self-Improving Cross-Modal Distillation via a Mixture-of-Bridges without Forgetting",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "regularization"
+  ],
+  "paper_id": "448ce81e2916811daa3aef45",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2612.02025v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.02025v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.02025",
+  "source_sha256": "de563c232fdadcbd4abb99c8a012d7f64353a2e113b7d9e94cba86b6b5a8406a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "Self-Improving Cross-Modal Distillation"
+  }
+}

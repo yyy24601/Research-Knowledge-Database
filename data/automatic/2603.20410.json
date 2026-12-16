@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2603.20410",
+  "doi": null,
+  "title": "SLE-FNO: Single-Layer Extensions for Task-Agnostic Continual Learning in Fourier Neural Operators",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "continual-learning",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "47985743b9e161e91b3fa70e",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2603.20410v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.20410v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.20410",
+  "source_sha256": "e2d0dd01e95af5ab25c126490448be1cb4d6589fc522cd499461bbe72157b6ac",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new architecture-based approach to continuous learning in fluid dynamics.",
+    "research_question": "A new architecture-based approach to continuous learning",
+    "motivation": "A new architecture-based approach for continuous learning in fluid dynamics",
+    "research_gap": "A new architecture-based approach to continuous learning",
+    "key_findings": "A new architecture-based approach to continuous learning"
+  }
+}

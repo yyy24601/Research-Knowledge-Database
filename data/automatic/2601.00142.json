@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2601.00142",
+  "doi": null,
+  "title": "An AI Monkey Gets Grapes for Sure -- Sphere Neural Networks for Reliable Decision-Making",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "447ee280afe8117bd387aa13",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2601.00142v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.00142v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.00142",
+  "source_sha256": "63d3f99bb1b5c2d0fc0de2bb4812693cc7f6cf6dadfaf8d3de45bd21e18b53aa",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "The Sphere Neural Networks",
+    "motivation": "A new version of Sphere Neural Networks",
+    "novelty": "The Sphere Neural Networks are the most reliable among the three methodological categories of neural reasoning.",
+    "contributions": "The Sphere Neural Networks can be trained to achieve 100.00% accuracy in classic syllogistic reasoning."
+  }
+}

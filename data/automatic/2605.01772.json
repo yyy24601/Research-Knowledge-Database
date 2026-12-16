@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2605.01772",
+  "doi": null,
+  "title": "Anticipation-VLA: Solving Long-Horizon Embodied Tasks via Anticipation-based Subgoal Generation",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "46a3740d579a8c3318f7f6d2",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2605.01772v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.01772v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.01772",
+  "source_sha256": "0135437d84f88783e803f94552a26d2c909c76ff8d792ebd93a29850298d55e8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To overcome compounding errors"
+  }
+}

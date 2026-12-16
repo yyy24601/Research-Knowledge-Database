@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2602.14767",
+  "doi": null,
+  "title": "SAILS: Segment Anything with Incrementally Learned Semantics for Task-Invariant and Training-Free Continual Learning",
+  "year": 2026,
+  "venue": "IEEE Conference on Artificial Intelligence (CAI)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "450c12b92a2dc97a4bec8526",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2602.14767v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.14767v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.14767",
+  "source_sha256": "bf256a6ccf42c612d4061145813d2d83fc4043a3ae3a66ca80020f09e8e68110",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "SAILS -- Segment Anything with Incrementally Learned Semantics",
+    "research_question": "SAILS -- Segment Anything with Incrementally Learned Semantics",
+    "motivation": "SAILS -- Segment Anything with Incrementally Learned Semantics",
+    "novelty": "SAILS -- Segment Anything with Incrementally Learned Semantics",
+    "conclusion": "SAILS -- Segment Anything with Incrementally Learned Semantics",
+    "research_gap": "SAILS -- Segment Anything with Incrementally Learned Semantics",
+    "key_insight": "SAILS -- Segment Anything with Incrementally Learned Semantics",
+    "contributions": "SAILS -- Segment Anything with Incrementally Learned Semantics",
+    "methodology": "SAILS -- Segment Anything with Incrementally Learned Semantics",
+    "key_findings": "SAILS -- Segment Anything with Incrementally Learned Semantics"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2610.02661",
+  "doi": null,
+  "title": "AIGS: Adaptive Incremental Gating System for Online Representation Learning in Non-Stationary Data Streams",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "representation"
+  ],
+  "paper_id": "45268c3f0dc94baae4a70d36",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2610.02661v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.02661v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.02661",
+  "source_sha256": "36da40da0433c8b65fcdd0c4656a2899473928a95b0b7d195772977e2bfa8c8d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A lightweight closed-loop state-aware adaptation framework for real-world dynamic streams.",
+    "research_problem": "Adaptive Incremental Gating System",
+    "research_question": "Adaptive Incremental Gating System",
+    "motivation": "Adaptive Incremental Gating System",
+    "novelty": "Adaptive Incremental Gating System",
+    "conclusion": "Adaptive Incremental Gating System",
+    "research_gap": "Adaptive Incremental Gating System",
+    "key_insight": "Adaptive Incremental Gating System",
+    "contributions": "Adaptive Incremental Gating System",
+    "methodology": "Adaptive Incremental Gating System",
+    "key_findings": "Adaptive Incremental Gating System"
+  }
+}

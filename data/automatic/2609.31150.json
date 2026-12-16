@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2609.31150",
+  "doi": null,
+  "title": "FedHisto-PAST: Parameter-Efficient Stain-Aware Federated Learning for Cross-Site Lung Histopathology Classification",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "federated-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "43200a294567236bdcbcd3c5",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2609.31150v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.31150v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.31150",
+  "source_sha256": "4ea286c562c32114a1cc5c45fdf672ff87500dfef391937e9d77c0cbdc6f02e0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "A framework for three-way classification of adenocarcinoma, normal, and squamous cell carcinoma",
+    "contributions": "Adenocarcinoma, Normal, and Squamous cell carcinoma",
+    "key_findings": "Adenocarcinoma classification with a unified HIBOU-B foundation model"
+  }
+}
