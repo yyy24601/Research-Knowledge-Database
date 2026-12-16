@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2601.00756",
+  "doi": null,
+  "title": "Memory Bank Compression for Continual Adaptation of Large Language Models",
+  "year": 2026,
+  "venue": "Proceedings of the 41st ACM/SIGAPP Symposium on Applied Computing",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "compression",
+    "foundation-model",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "62124e62576101e1399fd0ce",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2601.00756v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.00756v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.00756",
+  "source_sha256": "6d25d9792e8aba0b3396ca2089ed483876d04d49e64286bb3dfc23c507f560a5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose MBC, a model that compresses the memory bank through codebook optimization strategy during online adaptation learning.",
+    "motivation": "to improve the quality of learning",
+    "novelty": "MBC reduces the memory bank size to 0.3%",
+    "key_findings": "MBC reduces the memory bank size to 0.3%"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2601.03034",
+  "doi": null,
+  "title": "NorwAI's Large Language Models: Technical Report",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "6365822e4614bf331febf9df",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2601.03034v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.03034v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.03034",
+  "source_sha256": "7c34b4a9dd662d71ca63a290946d1db43cadc161d3f1182ba63512b786706ea6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To address this gap",
+    "novelty": "NorwAI large language models",
+    "contributions": "NorwAI's large language models"
+  }
+}

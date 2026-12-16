@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2605.05732",
+  "doi": null,
+  "title": "CRAFT: Forgetting-Aware Intervention-Based Adaptation for Continual Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "continual-learning",
+    "representation-similarity"
+  ],
+  "paper_id": "6622d5590ebb4f3eb7c5f211",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2605.05732v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.05732v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.05732",
+  "source_sha256": "a0d5000621c48c2f757686f963ce57a1f1376b16c2c22fb90604c56f06db7d49",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "CRAFT improves overall performance and reduces forgetting",
+    "key_findings": "CRAFT improves overall performance and reduces forgetting"
+  }
+}

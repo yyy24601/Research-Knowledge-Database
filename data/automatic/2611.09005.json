@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2611.09005",
+  "doi": null,
+  "title": "FASTFUNNELS: Agile Multi Robot Navigation in Narrow Spaces via Adaptive Dynamic Funnels",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "624878387cd18d77230b79f0",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2611.09005v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.09005v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.09005",
+  "source_sha256": "0444c493726bf337addabff4a02a3232c422e36b9f29118e0c68d43a83a2f462",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A key challenge is balancing safety with agility",
+    "motivation": "A key challenge is balancing safety with agility",
+    "contributions": "A hierarchical algorithm that morphs its shape in real time"
+  }
+}

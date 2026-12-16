@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2604.08216",
+  "doi": null,
+  "title": "MemCoT: Test-Time Scaling through Memory-Driven Chain-of-Thought",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "6442ed484eb44d094507e6af",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2604.08216v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.08216v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.08216",
+  "source_sha256": "4e38e3a491142d2f74c307cd9464b2d2cf7481c046d06b719ee0cd283f6a5625",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to overcome fundamental bottlenecks"
+  }
+}

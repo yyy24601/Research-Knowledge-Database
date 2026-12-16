@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2608.17091",
+  "doi": null,
+  "title": "Deep Learning for Cross-Border Electricity Price Forecasting: A Comparative Study",
+  "year": 2026,
+  "venue": "IEEE Access",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "5fa75082aad2c25bf34e1057",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2608.17091v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.17091v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.17091",
+  "source_sha256": "ab54eff0da8b5d84bea57feab4cb263309158c44a3eac683881a07e7e91cb998",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We evaluate deep learning models for electricity price forecasting across multiple market settings.",
+    "research_problem": "A comparative evaluation of deep learning models for electricity price forecasting",
+    "motivation": "to evaluate deep learning models for electricity price forecasting",
+    "key_insight": "A comparative evaluation of six deep learning models for electricity price forecasting",
+    "contributions": "A comparative evaluation of deep learning models for electricity price forecasting",
+    "methodology": "A comparative evaluation of six deep learning models for electricity price forecasting"
+  }
+}

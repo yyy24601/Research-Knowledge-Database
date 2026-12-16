@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2610.23726",
+  "doi": null,
+  "title": "RedDarwin: Evolving Jailbreak Skills against Frontier LLMs",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "611064f3891b80dd2dfe4010",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2610.23726v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.23726v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.23726",
+  "source_sha256": "5cae10cb787adfd4e69f72897b8fe116269f81cdfaefdb6f8edcf7f64511fc4f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "RedDarwin can accelerate adaptive red teaming and inform stronger safeguards"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2608.18803",
+  "doi": null,
+  "title": "Forgetting, plasticity, and co-observation: a third facet of continual learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "638932503f503c6f4cc82fa4",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2608.18803v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.18803v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.18803",
+  "source_sha256": "5d438df286f301a82dc84afa5cbe94adf7f85efc19291de337c9f8d61ac98c64",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new approach to the problem of continuous learning by systematically observing training data together.",
+    "research_problem": "Efficient continual learning remains a fundamental challenge for deep neural networks",
+    "motivation": "Efficient continual learning remains a fundamental challenge for deep neural networks"
+  }
+}

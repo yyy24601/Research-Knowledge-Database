@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2607.18522",
+  "doi": null,
+  "title": "Adaptive Two-Stage Online Learning for Service-Affecting Failure Detection in Mobile Core Networks",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "603ea58c0eff74f4b913928e",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2607.18522v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.18522v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.18522",
+  "source_sha256": "8bd1742c6627bcfb86a5815cb1bf042c367428dabe09f2ff2e52fd5bf06e165b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Reliable failure detection in mobile core networks"
+  }
+}

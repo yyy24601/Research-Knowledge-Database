@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2611.20087",
+  "doi": null,
+  "title": "Does Learning Order Explain Forgetting? The Lie Bracket as an Early-Warning Signal for Catastrophic Forgetting Without Old Data",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "62d2adb5d7a92a8a3f045d14",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2611.20087v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.20087v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.20087",
+  "source_sha256": "ed74f7af03cddb3e3373b6208f92531f6307838028a4587d53bca9740e92a47a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A non-vanishing bracket predicts catastrophic forgetting in training on task A and then task B.",
+    "research_problem": "The storage bracket can predict catastrophic forgetting",
+    "motivation": "A non-vanishing bracket may be linked to catastrophic forgetting",
+    "contributions": "The stored bracket is a useful early-warning signal for the quiet kind of forgetting"
+  }
+}

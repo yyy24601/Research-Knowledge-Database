@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2604.07269",
+  "doi": null,
+  "title": "Joint Optimization of Reasoning and Dual-Memory for Self-Learning Diagnostic Agent",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "6440e5c8cf3b4e22317509f5",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2604.07269v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.07269v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.07269",
+  "source_sha256": "4877271e80f1a6d4d1895d11483ad6d9a2a5d228bf590389f879fcd042908f12",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "SEA is a self-learning diagnostic agent with cognitively inspired dual-memory module."
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2605.16844",
+  "doi": null,
+  "title": "Artificial Adaptive Intelligence: The Missing Stage Between Narrow and General Intelligence",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "6257c2343f189c40183f7b72",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2605.16844v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.16844v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.16844",
+  "source_sha256": "a3c1d1bad2e295d1f8be5ce6ccb4c567774f5546697971b5c8ded8ad73e91add",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A monograph on the path from ANI to AGI.",
+    "conclusion": "The path from ANI to AGI passes through AAI"
+  }
+}

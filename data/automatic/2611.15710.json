@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2611.15710",
+  "doi": null,
+  "title": "Curiosity-0826-4B: Generative Medical Event Sequence Modeling Across Pediatric and Adult Populations",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "664a3b01267998e7783b974d",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2611.15710v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.15710v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.15710",
+  "source_sha256": "2d2e64210131a7f935ff1a712e526420b660a05c511bb6a2e4f48b8b07785bc9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A generative medical event foundation model trained on Epic Cosmos"
+  }
+}

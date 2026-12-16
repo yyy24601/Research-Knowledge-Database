@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2605.09862",
+  "doi": null,
+  "title": "UFO: A Unified Flow-Oriented Framework for Robust Continual Graph Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "614abfcee37df4c6ee2d7b1e",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2605.09862v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.09862v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.09862",
+  "source_sha256": "73bf03b70900a9f6f7a85cde7bf9a5a10b243f46ea2740b30485f5ec89a58c64",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a Unified Flow-Oriented Framework (UFO) to overcome the problem of catastrophic forgetting and noisy supervision in continuous graph learning.",
+    "research_problem": "Unified Flow-Oriented Framework",
+    "research_question": "We propose a Unified Flow-Oriented framework (UFO) that addresses the challenge of continuous graph learning.",
+    "motivation": "to overcome catastrophic forgetting and noisy supervision",
+    "novelty": "robust continual graph learning",
+    "conclusion": "Unified Flow-Oriented Framework",
+    "research_gap": "robust continual graph learning",
+    "key_insight": "Unified Flow-Oriented framework",
+    "contributions": "Unified Flow-Oriented Framework",
+    "methodology": "Unified Flow-Oriented framework",
+    "key_findings": "Unified Flow-Oriented Framework"
+  }
+}

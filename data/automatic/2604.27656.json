@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2604.27656",
+  "doi": null,
+  "title": "When Does Structure Matter in Continual Learning? Dimensionality Controls When Modularity Shapes Representational Geometry",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "continual-learning",
+    "modular",
+    "representation",
+    "transferability-estimation"
+  ],
+  "paper_id": "619c8152f1bfffeb7815d584",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2604.27656v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.27656v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.27656",
+  "source_sha256": "1adaecc4defb3831d0971117eb56f1f6883c7084a643a9d899e424946d68c302",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We study the architecture of a modular recurrent network and the structural dimensionality of the learned representations.",
+    "research_problem": "A structural separation-based learning system",
+    "motivation": "To design continual learning systems",
+    "conclusion": "We propose that structural separation is a key organizing variable governing when structural separation becomes functionally relevant.",
+    "contributions": "We propose that structural separation plays a key role in the design of continual learning systems.",
+    "methodology": "A task-partitioned modular recurrent network",
+    "key_findings": "The architecture of a modular recurrent network is decisive in high-dimensional regimes"
+  }
+}

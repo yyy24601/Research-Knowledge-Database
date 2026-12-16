@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2605.15736",
+  "doi": null,
+  "title": "BiomedAP: A Vision-Informed Dual-Anchor Framework with Gated Cross-Modal Fusion for Robust Medical Vision-Language Adaptation",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "few-shot-learning",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "62ee976e0918b8da4455cb51",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2605.15736v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.15736v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.15736",
+  "source_sha256": "09f1006021e946e78c46f85ca8680965c94c3a74f628b214fde0bce2de87d242",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "BiomedAP is a vision-informed dual-anchor framework with gated cross-modal fusion.",
+    "motivation": "BiomedAP is a vision-informed dual-anchor framework with gated cross-modal fusion.",
+    "novelty": "BiomedAP is a vision-informed dual-anchor framework with gated cross-modal fusion.",
+    "conclusion": "BiomedAP is a vision-informed dual-anchor framework with gated cross-modal fusion.",
+    "research_gap": "BiomedAP is a vision-informed dual-anchor framework with gated cross-modal fusion.",
+    "contributions": "BiomedAP is a vision-informed dual-anchor framework with gated cross-modal fusion",
+    "key_findings": "BiomedAP is a vision-informed dual-anchor framework with gated cross-modal fusion."
+  }
+}

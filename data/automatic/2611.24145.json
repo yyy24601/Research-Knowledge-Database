@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2611.24145",
+  "doi": null,
+  "title": "Inherited Adapter Experts for Replay-Free Domain-Incremental Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "domain-il",
+    "modular",
+    "parameter-efficient",
+    "replay"
+  ],
+  "paper_id": "61d8ea27ecd9f5dda2210b43",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2611.24145v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.24145v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.24145",
+  "source_sha256": "8692b3ce62c3c19e5bfabf268d438b87ecdc6dbfabc7e8236ef5ba7dccb1a4b5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A domain-incremental learning model with a deep learning architecture.",
+    "research_question": "The domain-incremental learning model",
+    "contributions": "Replay-free domain-incremental learning",
+    "methodology": "Replay-free domain-incremental learning"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2611.19151",
+  "doi": null,
+  "title": "MarineSparkLM-4B: A Lightweight Language Model for Marine and Offshore Engineering Built by Parameter-Efficient Adaptation",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "63797ee727c0ecd989d621f7",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2611.19151v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.19151v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.19151",
+  "source_sha256": "8069554c2dc6c6c8e7c655516ab4a7cdd966de2e7f09ed58183f13b40e82193c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We train two LoRA adapters on a workstation-class device.",
+    "research_problem": "A lightweight domain model with parameter-efficient adaptation on a workstation-class device.",
+    "motivation": "A lightweight domain model with parameter-efficient adaptation",
+    "novelty": "A lightweight domain model with parameter-efficient adaptation can be trained on a workstation-class device.",
+    "conclusion": "We evaluate parameter-efficient adaptation on a workstation-class device.",
+    "key_insight": "A lightweight domain model with parameter-efficient adaptation on a workstation-class device.",
+    "contributions": "A lightweight domain model with parameter-efficient adaptation",
+    "methodology": "A lightweight domain model on a workstation-class device.",
+    "key_findings": "We evaluate parameter-efficient adaptation on a workstation-class device."
+  }
+}

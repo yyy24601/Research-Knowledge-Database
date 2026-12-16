@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2607.19104",
+  "doi": null,
+  "title": "SciCodePile: A 128GB Corpus and Executable Benchmark for Challenging Scientific Code Generation",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "62817f9ad282cf85503ad1de",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2607.19104v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.19104v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.19104",
+  "source_sha256": "2f26889b9d48d67161f836d2c82ee6d9ea95e4bb76768d9b61bce96c1e250765",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "how well they handle scientific code",
+    "motivation": "to demonstrate the training utility of SciCodePile",
+    "conclusion": "We demonstrate the training utility of SciCodePile",
+    "research_gap": "The true gap between current LLMs and reliable scientific code generators remains an open question",
+    "methodology": "sandboxed execution environment and automated test harness",
+    "key_findings": "The best CodeBLEU achieves only 12.30% Pass@1 on the executable benchmark"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2608.24192",
+  "doi": null,
+  "title": "Preference Data Selection for Mitigating the Alignment Tax in Large Language Models",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "63c7cb00c3a98cad369c7bed",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2608.24192v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.24192v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.24192",
+  "source_sha256": "8aea1806797778ce04ed4b63dc884eed83691018be30a4df8f781191f4c5d784",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "BALIGN effectively mitigates catastrophic forgetting while optimizing alignment efficacy"
+  }
+}

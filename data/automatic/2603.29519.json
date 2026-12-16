@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2603.29519",
+  "doi": null,
+  "title": "Beyond Dimensionality: Domain Shift and Catastrophic Forgetting in Single- vs. Multi-Vector Retrieval",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "61fef58adce00dd11e8e2437",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2603.29519v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.29519v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.29519",
+  "source_sha256": "481f426ab2d3ed004049fef7d3057ad4e72e2a04f7e6bea8d2a073b011cd931b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel approach to the problem of dimensionality in single-vector embedding models.",
+    "research_problem": "dimensionality alone is unlikely to account for observed failures",
+    "research_question": "linguistic structure, and domain shift",
+    "motivation": "to investigate alternative drivers of poor performance",
+    "novelty": "dimensionality alone is unlikely to account for observed failures",
+    "key_insight": "dimensionality alone is unlikely to account for observed failures",
+    "contributions": "dimensionality alone is unlikely to account for observed failures"
+  }
+}

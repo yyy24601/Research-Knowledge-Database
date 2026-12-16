@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2603.12816",
+  "doi": null,
+  "title": "Residual SODAP: Residual Self-Organizing Domain-Adaptive Prompting with Structural Knowledge Preservation for Continual Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "continual-learning",
+    "domain-adaptation",
+    "parameter-efficient"
+  ],
+  "paper_id": "637a156595de6393ace3ba47",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2603.12816v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.12816v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.12816",
+  "source_sha256": "89d5792837e00c462af0e0da7b956968abfa944f787ccc1137ef5094c8a66288",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Residual SODAP is a framework for prompt-based representation adaptation and classifier-level knowledge preservation in domain-incremental learning.",
+    "motivation": "to improve performance in domain-incremental learning"
+  }
+}

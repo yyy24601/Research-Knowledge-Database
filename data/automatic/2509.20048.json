@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2509.20048",
+  "doi": null,
+  "title": "Manifold-Aware Diffusion-Augmented Contrastive Learning for Noise-Robust Biosignal Representation",
+  "year": 2026,
+  "venue": "International Journal of Online and Biomedical Engineering (iJOE)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "64b1b32991acd8338e9faca6",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2509.20048v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.20048v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.20048",
+  "source_sha256": "01da3c01ff74121f9a866f999531cc0992e02097884de7a30bd6b8ecee9750e8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A manifold-aware Diffusion-Augmented Contrastive Learning framework for detecting atrial fibrillation from a single-lead ECG signal.",
+    "research_problem": "A manifold-aware Diffusion-Augmented Contrastive Learning framework",
+    "research_question": "A manifold-aware Diffusion-Augmented Contrastive Learning framework",
+    "motivation": "A manifold-aware Diffusion-Augmented Contrastive Learning framework",
+    "novelty": "A manifold-aware Diffusion-Augmented Contrastive Learning framework",
+    "conclusion": "A manifold-aware Diffusion-Augmented Contrastive Learning framework",
+    "research_gap": "A manifold-aware Diffusion-Augmented Contrastive Learning framework",
+    "key_insight": "A manifold-aware Diffusion-Augmented Contrastive Learning framework",
+    "contributions": "A manifold-aware Diffusion-Augmented Contrastive Learning framework",
+    "methodology": "A manifold-aware Diffusion-Augmented Contrastive Learning framework",
+    "key_findings": "A manifold-aware Diffusion-Augmented Contrastive Learning framework"
+  }
+}

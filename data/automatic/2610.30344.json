@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2610.30344",
+  "doi": null,
+  "title": "AQL-Lite: Enabling Efficient Knowledge Acquisition for Arabic LLMs via Data-Centric Continual Pretraining",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "6168b8a74b152d0d6e4e7bd8",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2610.30344v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.30344v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.30344",
+  "source_sha256": "e8d5f0da12510d8677df2250b554e65d5dd51375e509640b94ae82f3ac03bab8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "AQL-Lite is a practical route to efficient MSA adaptation",
+    "conclusion": "AQL-Lite is a practical route to efficient MSA adaptation",
+    "key_findings": "AQL-Lite is a practical route to efficient MSA adaptation"
+  }
+}

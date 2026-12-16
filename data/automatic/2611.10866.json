@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2611.10866",
+  "doi": null,
+  "title": "The Surprising Effectiveness of Deleting Weights in LLM Post-Training",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "6568d456ee827743ee33fc31",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2611.10866v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.10866v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.10866",
+  "source_sha256": "3055c86608673ab2022b1ac8dbcbba130cb41b4f0ce63a1a9526519b80df59dc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "How little of a pretrained large language model has to change for it to acquire new capabilities?",
+    "motivation": "To understand why masking alone suffices",
+    "novelty": "Deletion Tuning is closest to FFT across the three measures",
+    "research_gap": "Zeroing fewer than 0.05% of its weights",
+    "contributions": "Zeroing fewer than 0.05% of its weights"
+  }
+}

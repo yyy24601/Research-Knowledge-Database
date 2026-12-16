@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2607.19661",
+  "doi": null,
+  "title": "Leveraging ECRAM for Edge Continual Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "6098234a3c95f81ff2553bd7",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2607.19661v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.19661v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.19661",
+  "source_sha256": "2d6eefd72e36650ff7547d55fd836510b1bf866fdab3e5401c8df83a9c6d3f32",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose CLASP, a Continual Learning Acceleration System Platform, which addresses the challenges of in-memory computing and provides a high-speed, energy-saving training solution for continuous learning.",
+    "motivation": "to address two unique challenges"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2610.25100",
+  "doi": null,
+  "title": "Deep Fusion Memory: A Chunk-Level Parametric Memory for Large Language Models",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "domain-adaptation",
+    "foundation-model"
+  ],
+  "paper_id": "64f92d254a6a81bad526784a",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2610.25100v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.25100v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.25100",
+  "source_sha256": "ed47e268a0ac6034e1424326d801bbb11a6127cc6907cdb4d454b468ab8551bb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We introduce Deep Fusion Memory (DFM) to improve the construction of training data and improve the performance of language models.",
+    "research_question": "We introduce Deep Fusion Memory (DFM)",
+    "motivation": "A parametric memory architecture that reduces construction workload and incorporates learned memory into intermediate hidden states",
+    "novelty": "Deep Fusion Memory (DFM) reduces construction workload and incorporates learned memory into intermediate hidden states",
+    "conclusion": "We introduce Deep Fusion Memory (DFM)"
+  }
+}

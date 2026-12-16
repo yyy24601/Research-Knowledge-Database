@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2605.20022",
+  "doi": null,
+  "title": "FlexDraft: Flexible Speculative Decoding via Attention Tuning and Bonus-Guided Calibration",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "uncertainty"
+  ],
+  "paper_id": "5fc38b8b60bb13c87529c46f",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2605.20022v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.20022v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.20022",
+  "source_sha256": "867d5ed2954464f302f93610637bc6516354c25849ff41bc01e5632d642554f6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a lossless speculative decoding framework that flexibly adapts to batch sizes through three key designs.",
+    "motivation": "Speculative decoding accelerates memory-bound LLM inference without quality degradation",
+    "conclusion": "FlexDraft is lossless speculative decoding framework that flexibly adapts to varying batch sizes",
+    "contributions": "Speculative decoding accelerates memory-bound LLM inference without quality degradation"
+  }
+}

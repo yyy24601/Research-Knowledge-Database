@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2608.18936",
+  "doi": null,
+  "title": "Graphical Design of Interpretable Architectures",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "61cb1817104822a78dfe5080",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2608.18936v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.18936v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.18936",
+  "source_sha256": "3cb93389ee3648eeef77e969f10fcf047e5115ac26fe2a43270e182a5b076c46",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A graphical notation for designing interpretable architectures",
+    "research_problem": "a graphical notation for designing interpretable AI architectures",
+    "research_question": "a graphical notation for designing interpretable AI architectures",
+    "motivation": "to design interpretable architectures",
+    "novelty": "A graphical notation for designing interpretable AI architectures",
+    "key_insight": "a graphical notation for designing interpretable AI architectures",
+    "contributions": "a graphical notation for designing interpretable AI architectures",
+    "key_findings": "A graphical notation for designing interpretable AI architectures"
+  }
+}

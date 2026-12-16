@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2604.13981",
+  "doi": null,
+  "title": "PIEDet: Prototype-Driven Intrinsically Explainable Object Detection",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning",
+    "representation-learning"
+  ],
+  "paper_id": "657eb993da2c45d1916d554b",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2604.13981v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.13981v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.13981",
+  "source_sha256": "4c3ef9968ed9ec2ece8caa9e60a4cf65eff67e990aee42cfd0d4813bb42c16c8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "PIEDet is a prototype-driven intrinsically explainable object detection framework.",
+    "motivation": "PIEDet is a prototype-driven intrinsically explainable object detection framework",
+    "novelty": "PIEDet achieves a better balance between explanation quality and explanation cost",
+    "conclusion": "PIEDet achieves a better balance between explanation quality and explanation cost"
+  }
+}

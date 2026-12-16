@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2606.17893",
+  "doi": null,
+  "title": "Condition-Wise Sinkhorn Drifting for One-Shot Learned Channel Simulation",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "64806883292fc16996bc35dc",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2606.17893v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.17893v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.17893",
+  "source_sha256": "46b202824f5d0aabdcf67eb5d903a2f84c9c7f3169b4e3bb0fa5a25fb26c2a6a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Condition-wise Sinkhorn drifting",
+    "research_question": "Condition-wise Sinkhorn drifting",
+    "motivation": "Condition-wise Sinkhorn drifting",
+    "novelty": "Condition-wise Sinkhorn drifting",
+    "key_insight": "Condition-wise Sinkhorn drifting",
+    "contributions": "Condition-wise Sinkhorn drifting",
+    "methodology": "Condition-wise Sinkhorn drifting"
+  }
+}

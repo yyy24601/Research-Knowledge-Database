@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2608.08801",
+  "doi": null,
+  "title": "IDRAAK: From Multi-Agent NLP to Few-Shot Prompting for Semantic Drift Detection in Technical Requirements",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "64394d13c015b4249b6855e0",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2608.08801v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.08801v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.08801",
+  "source_sha256": "be90a20173d5393e337c6eda653c8b81656b6723f97616b88a24d4958e48c7aa",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "IDRAAK is an interpretable framework for detecting semantic drift using language-independent Semantic Requirement Representation (SRR).",
+    "motivation": "to interpret semantic drift",
+    "novelty": "IDRAAK is presented as an interpretable framework for detecting semantic drift using a language-independent Semantic Requirement Representation (SRR)",
+    "conclusion": "IDRAAK is an interpretable framework for detecting semantic drift using a language-independent Semantic Requirement Representation (SRR)"
+  }
+}

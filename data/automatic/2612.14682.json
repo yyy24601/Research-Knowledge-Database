@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2612.14682",
+  "doi": null,
+  "title": "Loss Goes Down, the Robot Picks the Wrong Bowl: Embodied Priors Make Coding Agents Lifelong Robot Learners",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "643f065cc5cc7c332430871f",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2612.14682v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.14682v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.14682",
+  "source_sha256": "bac34ef7650bf58f18a4e13246d4dcdfddd7e23fa0ea55d4794301f6aa93c140",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a coding agent that rewrites training loops to learn what a robot must not forget."
+  }
+}

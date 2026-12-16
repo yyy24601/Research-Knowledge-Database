@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2605.27762",
+  "doi": null,
+  "title": "PEAM: Parametric Embodied Agent Memory through Contrastive Internalization of Experience in Minecraft",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "66164c8c82d02b202c6e4e33",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2605.27762v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.27762v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.27762",
+  "source_sha256": "094498f006852daa380cf958e5771b9467e9ead967227058ff0f9be5728a64f3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Parametric Embodied Agent Memory",
+    "research_question": "Parametric Embodied Agent Memory framework",
+    "motivation": "Parametric Embodied Agent Memory",
+    "novelty": "Parametric Embodied Agent Memory",
+    "key_insight": "Parametric Embodied Agent Memory",
+    "contributions": "Parametric Embodied Agent Memory",
+    "methodology": "Parametric Embodied Agent Memory framework",
+    "key_findings": "Parametric Embodied Agent Memory"
+  }
+}
