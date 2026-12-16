@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2612.15876",
+  "doi": null,
+  "title": "RoLGaL: Robust Learning for CVR Prediction via Guardrail-Guided Labeling",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "480ee403598a968553dbc673",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2612.15876v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.15876v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.15876",
+  "source_sha256": "422dc479729be1834a99e028e5b291854e0f3bd5ec5e3f6f78067414bec7f550",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "RoLGaL is a framework for robust continual CVR training.",
+    "motivation": "A framework for robust continual CVR training",
+    "research_gap": "Robust continual CVR training",
+    "contributions": "Robust continual CVR training"
+  }
+}

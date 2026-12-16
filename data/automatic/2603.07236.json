@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2603.07236",
+  "doi": null,
+  "title": "HY-WU (Part I): An Extensible Functional Neural Memory Framework and An Instantiation in Text-Guided Image Editing",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "5879944d3d39333b1b754bf9",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2603.07236v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.07236v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.07236",
+  "source_sha256": "eb575c5428bf9ba461929ab16b68e7bac90191db3b347095466c265f88f91f32",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "HY-WU shifts adaptation pressure away from overwriting a single shared parameter point"
+  }
+}

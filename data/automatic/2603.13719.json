@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2603.13719",
+  "doi": null,
+  "title": "Sparse-Dense Mixture of Experts Adapter for Multi-Modal Tracking",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "compression",
+    "expert-routing",
+    "modular",
+    "parameter-efficient",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "490c2530c90cbd73ed7acd98",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2603.13719v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.13719v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.13719",
+  "source_sha256": "77b49151f38dbf1e805dd14a8731fa46da1479d57f441160aa79ddd99bcb20fa",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Parameter-efficient fine-tuning (PEFT) techniques",
+    "motivation": "Parameter-efficient fine-tuning",
+    "research_gap": "Parameter-efficient fine-tuning (PEFT) techniques",
+    "key_insight": "Sparse-Dense Mixture of Experts Adapter",
+    "contributions": "Sparse-Dense Mixture of Experts Adapter"
+  }
+}

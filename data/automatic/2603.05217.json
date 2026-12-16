@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2603.05217",
+  "doi": null,
+  "title": "Scaling Real-Time Traffic Analytics on Edge-Cloud Fabrics for City-Scale Camera Networks",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "49277cdcd03dea10652c7ae0",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2603.05217v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.05217v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.05217",
+  "source_sha256": "5e0bbf5419c1f3375dd81f5fe9eef2c21db9d4fb7ef571f04eedd20021759719",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "key_insight": "AI-driven Intelligent Transportation System",
+    "contributions": "AI-driven Intelligent Transportation System",
+    "methodology": "AI-driven Intelligent Transportation System"
+  }
+}

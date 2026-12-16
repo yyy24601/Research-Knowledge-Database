@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2609.09143",
+  "doi": null,
+  "title": "Studying Image Tokenizers as Visual Languages in Unified Multimodal Models",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "5913e2a242aac267e15ed80b",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2609.09143v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.09143v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.09143",
+  "source_sha256": "9250132de3fb4362abea443b8a1c213b27c11ffb0a318a32ab56e2fcfeca4b4d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A control-based testbed for multimodal learning with text, image, text-to-image, and image-to-text prediction.",
+    "research_problem": "Image tokenizers as visual languages",
+    "motivation": "To study multimodal learnability",
+    "novelty": "A controlled pure-autoregressive testbed",
+    "contributions": "A controllable pure-autoregressive testbed",
+    "methodology": "A controlled pure-autoregressive testbed",
+    "key_findings": "We report on the loss of task-specific validation loss during multimodal continual pretraining across text, image, text-to-image, and image-to-text prediction."
+  }
+}

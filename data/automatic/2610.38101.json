@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2610.38101",
+  "doi": null,
+  "title": "AI-Driven Digital Twin Framework for Warehouse Logistics Automation Optimization",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "58954f6683ad15ddb6ec0198",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2610.38101v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.38101v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.38101",
+  "source_sha256": "0030221ba8ecd3a707dccbb35b14247545bd32b65b6ecd216d058e5d8656622c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel reinforcement learning agent is proposed for real-time product placement optimization.",
+    "research_problem": "A novel framework for real-time product placement optimization",
+    "motivation": "A novel framework for real-time product placement optimization",
+    "contributions": "A novel framework for real-time product placement optimization"
+  }
+}

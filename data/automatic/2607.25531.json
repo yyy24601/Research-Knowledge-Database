@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2607.25531",
+  "doi": null,
+  "title": "Multi-Scale Structural Features for Continual, Comprehensible Visual Recognition in a Developmental Learning Framework",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "5b9a14ac588626a08d4b464a",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2607.25531v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.25531v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.25531",
+  "source_sha256": "9db895ee7ae0ae065ea10ef4f9691d3241ec785b6775752250766121256f3830",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "methodology": "gradient-free learning framework"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2606.02576",
+  "doi": null,
+  "title": "ProtoAda: Prototype-Guided Adaptive Adapter Expansion and Geometric Consolidation for Multimodal Continual Instruction Tuning",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "parameter-efficient-adaptation",
+    "prototype-learning"
+  ],
+  "paper_id": "56e6081a441657c892d35601",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2606.02576v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.02576v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.02576",
+  "source_sha256": "86e505f66485d4ad5912231f04820a281e8c0a5daffd3c18a55026bda8224418",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "ProtoAda is a prototype-guided adaptive tuning framework for multimodal large language models.",
+    "motivation": "ProtoAda is a prototype-guided adaptive tuning framework"
+  }
+}

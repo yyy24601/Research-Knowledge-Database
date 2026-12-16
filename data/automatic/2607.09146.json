@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2607.09146",
+  "doi": null,
+  "title": "Exploring the Potential of Program Flowcharts on Code Generation Using Multimodal LLMs",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "489479921b714f6018e528e9",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2607.09146v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.09146v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.09146",
+  "source_sha256": "1dd3434ef0f585f2a9d17cd40b1e809691a6df71aa52d93a3ed874491a6d2529",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Providing flowcharts with problem statements for code generation",
+    "motivation": "to provide flowcharts with problem statements",
+    "novelty": "Using flowcharts provides a more efficient code generation.",
+    "conclusion": "We provide flowcharts with problem statements to GPT-4o for code generation.",
+    "key_insight": "A flowchart-based code generation tool",
+    "contributions": "Providing flowcharts with problem statements yields performance improvements of up to 10%",
+    "key_findings": "Integrated flowcharts with problem statements yields performance improvements of up to 10%"
+  }
+}

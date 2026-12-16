@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2612.14931",
+  "doi": null,
+  "title": "Lock the Start, Soften the Rest: Split-Position Knowledge Distillation for Input-Free Continual Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "continual-learning",
+    "model-compression",
+    "parameter-efficient-adaptation",
+    "regularization"
+  ],
+  "paper_id": "566073373cc7a7e1c53c80c5",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2612.14931v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.14931v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.14931",
+  "source_sha256": "48bffaf185809b7189111bd9593364a207018ee34a71011e9c3c4e41ea09d9d8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A method for preserving earlier tasks by storing only task prompts and compact output prototypes.",
+    "motivation": "A teacher's first-token preferences",
+    "novelty": "The method is asymmetric",
+    "key_insight": "Split-Position Knowledge Distillation",
+    "key_findings": "SPKD outperforms sequential fine-tuning and uniform distillation"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2609.40089",
+  "doi": null,
+  "title": "Replay on Demand: An Emergent Curriculum for Balancing Adaptation and Forgetting in Continued Pretraining",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "model-merging",
+    "replay"
+  ],
+  "paper_id": "56145209952c4610a1c406c3",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2609.40089v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.40089v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.40089",
+  "source_sha256": "89d4a2224cefa5d98e4651e255b299987da4d44486e70a9d22650dc2181f4f94",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Replay on Demand (RoD) is an online training program that enables language models to adapt to new domains and knowledge without requiring a fixed replay allocation in advance.",
+    "motivation": "Replay on Demand (RoD)",
+    "key_findings": "Replay on Demand (RoD)"
+  }
+}

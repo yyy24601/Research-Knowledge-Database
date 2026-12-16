@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2610.19876",
+  "doi": null,
+  "title": "SPARS: A Stability-Plasticity-Aware Region Selection Framework for Continual Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "compression",
+    "continual-learning"
+  ],
+  "paper_id": "48df592693b4f283a7360fc7",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2610.19876v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.19876v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.19876",
+  "source_sha256": "8a0fb4dc4d766167f3a7ff6544fd8eed5dfcf73b3001ee6f98f02697c40b5cd6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A hybrid framework for parameter isolation and regularization that combines parameter importance with parameter regularization.",
+    "research_problem": "Stability-Plasticity-Aware Region Selection",
+    "research_question": "A hybrid framework combining global parameter isolation with localized parameter regularization",
+    "motivation": "To maintain the stability-plasticity trade-off",
+    "novelty": "A hybrid framework combining global parameter isolation with localized parameter regularization",
+    "conclusion": "A hybrid framework combining global parameter isolation with localized parameter regularization",
+    "research_gap": "A hybrid framework combining global parameter isolation with localized parameter regularization",
+    "key_insight": "Stability-Plasticity-Aware Region Selection",
+    "contributions": "Stability-Plasticity-Aware Region Selection",
+    "methodology": "Stability-Plasticity-Aware Region Selection",
+    "key_findings": "A hybrid framework for parameter isolation and regularization"
+  }
+}

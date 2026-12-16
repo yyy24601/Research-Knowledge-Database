@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2610.29442",
+  "doi": null,
+  "title": "Beyond Shortcut Learning: Hierarchical Spatial Prototype Regularization for Face Forgery Detection",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "domain-generalization",
+    "prototype-learning"
+  ],
+  "paper_id": "56978c6f32967a33a05dd640",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2610.29442v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.29442v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.29442",
+  "source_sha256": "e064045f288be4457152f6fd77dab87a4ebd81612c8dd745be4412ecc6793449",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel regularization module for deepfake detectors",
+    "research_question": "AUC gains of 5.6% and 5.3% in cross-dataset and cross-manipulation settings",
+    "motivation": "Aim to improve generalization of deepfake detectors",
+    "novelty": "A novel regularization module for deepfake detectors",
+    "conclusion": "We propose textbfHierarchical textbfSpatial textbfPrototype (textbfHSP) regularization, which",
+    "research_gap": "A novel regularization module for deepfake detectors",
+    "key_insight": "textbfHierarchical textbfSpatial textbfPrototype (textbfHSP) regularization",
+    "contributions": "textbfHierarchical textbfSpatial textbfPrototype (textbfHSP) regularization",
+    "methodology": "textbfHierarchical textbfSpatial textbfPrototype (textbfHSP) regularization",
+    "key_findings": "We propose textbfHierarchical textbfSpatial textbfPrototype (textbfHSP) regularization, which"
+  }
+}

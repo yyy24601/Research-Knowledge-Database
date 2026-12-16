@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2610.08866",
+  "doi": null,
+  "title": "Geometry-Aware Diffusion Approximate Posterior Sampling for Sparse-View and Limited-Angle CT",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "compression"
+  ],
+  "paper_id": "598d587f3f96e873bb165d52",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2610.08866v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.08866v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.08866",
+  "source_sha256": "cf0f38411f12db5fccff20e35118a86865a76bcc40d7f4df9d4d2da98719e8da",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "key_findings": "spatially resolved empirical uncertainty estimates"
+  }
+}

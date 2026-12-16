@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2610.07497",
+  "doi": null,
+  "title": "Does Muon Need Fine-Grained Spectral Shaping?",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "59916d0d8c0a06d27c097832",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2610.07497v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.07497v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.07497",
+  "source_sha256": "b0570cbf8f2b01ac58f0ca0f02f2ce29c259654a9c23c8df529193a6acaa23c0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a two-band spectral reweighting framework that captures at least as much benefit as the fine-grained power-law profile of Freon.",
+    "research_problem": "We propose a two-band spectral reweighting framework for Muon.",
+    "motivation": "to improve Muon's flat profile",
+    "novelty": "Two-band reweighting captures at least as much benefit as the fine-grained power-law profile of Freon",
+    "conclusion": "We propose a two-band spectral reweighting framework that captures at least as much benefit as the fine-grained power-law profile of Freon.",
+    "contributions": "Two-band spectral reweighting"
+  }
+}

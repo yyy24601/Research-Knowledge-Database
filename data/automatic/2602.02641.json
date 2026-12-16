@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2602.02641",
+  "doi": null,
+  "title": "Benchmarking Large Language Models for Zero-shot and Few-shot Phishing URL Detection",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "55a1a2de9473199333a9514d",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2602.02641v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.02641v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.02641",
+  "source_sha256": "3c6c59b49a09500e60061b86de81f507671710bed06d95d3ebfaa891977dca5a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A comprehensive benchmark of large language models with zero-shot and few-shot prompting.",
+    "research_problem": "phishing URL detection in large-scale cybersecurity defense systems",
+    "research_question": "phishing URL detection in large-scale cybersecurity defense systems",
+    "motivation": "to provide a comprehensive benchmark of large language models",
+    "novelty": "Few-shot prompting improves performance across multiple LLMs",
+    "conclusion": "Few-shot prompting improves performance across multiple LLMs",
+    "research_gap": "Zero-shot and few-shot prompting",
+    "key_insight": "Zero-shot and few-shot learning with large language models",
+    "contributions": "Few-shot and few-shot prompting improve performance across multiple LLMs",
+    "methodology": "Zero-shot and few-shot prompting",
+    "key_findings": "Few-shot prompting improves performance across multiple LLMs"
+  }
+}

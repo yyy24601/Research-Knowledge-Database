@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2503.08008",
+  "doi": "10.1109/comst.2026.3670854",
+  "title": "A Survey on Wi-Fi Sensing Generalizability: Taxonomy, Techniques, Datasets, and Future Research Prospects",
+  "year": 2026,
+  "venue": "IEEE Communications Surveys &amp; Tutorials",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "domain-adaptation",
+    "federated-learning",
+    "meta-learning",
+    "survey"
+  ],
+  "paper_id": "490ef1588b2f079d2d6fffc6",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2503.08008v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.08008v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.08008",
+  "source_sha256": "d211fb798e2e2d9c189de20bfd5ec8ce72834439a4c15e1ca1ccfc1518053ad0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "generalization of Wi-Fi sensing systems",
+    "research_question": "domain adaptation, meta-learning, cross-modal alignment, federated learning, continuous learning, and continuous learning",
+    "motivation": "to improve the generalizability of Wi-Fi sensing systems",
+    "novelty": "The following are key techniques for generalizing Wi-Fi sensing systems: signal preprocessing, domain adaptation, meta-learning, data augmentation, cross-modal alignment, federated learning, and continual learning"
+  }
+}

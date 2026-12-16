@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2605.08887",
+  "doi": null,
+  "title": "Ace-Skill: Bootstrapping Multimodal Agents with Prioritized and Clustered Evolution",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "55d3caca201a771522f5b061",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2605.08887v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.08887v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.08887",
+  "source_sha256": "53425d5e0fc94b7c460c6d30d1d416010d1b19d15249ddc1ffd2d2c11af013cb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve self-evolving multimodal agents",
+    "key_findings": "Ace-Skill improves accuracy and accuracy of self-evolving multimodal agents"
+  }
+}

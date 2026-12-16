@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2612.18964",
+  "doi": null,
+  "title": "Forgetting in Continual Kernel Ridge Regression with a Fixed Coreset",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "56054d22eb3f9d4621067d22",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2612.18964v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.18964v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.18964",
+  "source_sha256": "868a9f62dded9987f44650160fe5174853086dc27cbe28ac6ea71eb3f8a81a6b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A nave continual learner must retain every data point it encounters",
+    "motivation": "to understand the problem of catastrophic forgetting",
+    "methodology": "A nave continual learner must retain every data point it encounters"
+  }
+}

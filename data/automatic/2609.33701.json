@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2609.33701",
+  "doi": null,
+  "title": "Prompt-Anchored Residual Adaptation for Biomedical Vision-Language Models",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "5a61f6f0e8c0f9b73e5264b7",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2609.33701v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.33701v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.33701",
+  "source_sha256": "ba43806d3bcfc4f588af10b0a702808d0f75558f3fad0481914d555517b41818",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Prompt-Anchored Residual Adaptation (PARA) is a novel approach to biomedical image classification that combines the frozen prompt prediction with a visual prediction learned from the support set.",
+    "research_question": "Prompt-Anchored Residual Adaptation",
+    "motivation": "A method for evaluating few-shot classification",
+    "novelty": "Prompt-Anchored Residual Adaptation",
+    "conclusion": "Prompt-Anchored Residual Adaptation",
+    "key_insight": "Prompt-Anchored Residual Adaptation",
+    "contributions": "Prompt-Anchored Residual Adaptation",
+    "methodology": "Prompt-Anchored Residual Adaptation",
+    "key_findings": "Prompt-Anchored Residual Adaptation"
+  }
+}

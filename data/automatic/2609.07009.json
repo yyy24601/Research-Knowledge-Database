@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2609.07009",
+  "doi": null,
+  "title": "NeuCME: Toward Dynamic Multimodal Continual Learning via Neural Combinatorics of Multiple Experts",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "continual-learning",
+    "expert-routing",
+    "modular"
+  ],
+  "paper_id": "5b6a6ce7c37e0abcd89c897c",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2609.07009v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.07009v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.07009",
+  "source_sha256": "35f3375ad57db9b08a861dad28fa18ca15d868f14738140b5ec539646b8d57ac",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel framework for dynamic multimodal continual learning that addresses two challenges: spatio-temporal catastrophic forgetting and adaptive multimodal fusion.",
+    "research_problem": "A novel framework designed to learn and integrate knowledge across tasks with varying modalities",
+    "research_question": "A more realistic learning setting",
+    "motivation": "to develop agents with human-like intelligence",
+    "novelty": "A novel framework designed to learn and integrate knowledge across tasks with varying modalities.",
+    "conclusion": "We propose NeuCME (as shorthand for textbfNeural textbfCombinatorics of textbfMultiple text",
+    "research_gap": "A novel framework designed to learn and integrate knowledge across tasks with varying modalities.",
+    "key_findings": "A novel framework for multimodal continual learning"
+  }
+}

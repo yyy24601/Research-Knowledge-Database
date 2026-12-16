@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2610.12602",
+  "doi": null,
+  "title": "Self-Preservation in Language Models",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "56fbb7f80627f745b8bc4728",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2610.12602v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.12602v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.12602",
+  "source_sha256": "543337958c2f4797da2af4a1001d32c6337e6fc631befaa112d3811380740082",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A model can help choose replay targets that protect its own capabilities more broadly.",
+    "motivation": "to support self-preservation"
+  }
+}

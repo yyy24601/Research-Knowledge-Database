@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2607.02299",
+  "doi": null,
+  "title": "Dual-Selective Network for Domain-Incremental Change Detection",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "domain-il"
+  ],
+  "paper_id": "56e5258114817ed049e34255",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2607.02299v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.02299v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.02299",
+  "source_sha256": "2c8f917c474160d4e084ea27398992cc39f6a9fecf834646ea4c43a63931eafa",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a unified framework built on visual state space models to mitigate knowledge degradation across domain sequences.",
+    "research_problem": "Dual-Selective Incremental Network",
+    "research_question": "We propose Dual-Selective Incremental Network (DSINet)",
+    "motivation": "We propose Dual-Selective Incremental Network (DSINet)",
+    "novelty": "Dual-Selective Incremental Network",
+    "conclusion": "We propose Dual-Selective Incremental Network (DSINet)",
+    "research_gap": "We propose Dual-Selective Incremental Network (DSINet)",
+    "key_insight": "Dual-Selective Incremental Network",
+    "contributions": "Dual-Selective Incremental Network",
+    "methodology": "Dual-Selective Incremental Network",
+    "key_findings": "Dual-Selective Incremental Network"
+  }
+}

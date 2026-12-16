@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2611.08766",
+  "doi": null,
+  "title": "The Complex Magnetic Anatomy of a White Dwarf Chromosphere",
+  "year": 2026,
+  "venue": "Monthly Notices of the Royal Astronomical Society",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "48adcfae56e740617fbc53d6",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2611.08766v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.08766v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.08766",
+  "source_sha256": "12197fe2eea9c435f1e452ce1481b33e329cdfefae31979d9fc11afd0bb4c775",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Spectroscopy and spectropolarimetry of the DAHe white dwarf LP 705-64.",
+    "research_problem": "DAHe white dwarf LP 705-64",
+    "research_question": "DAHe white dwarf LP 705-64",
+    "motivation": "DAHe white dwarf LP 705-64",
+    "contributions": "spectroscopy and spectropolarimetry of the DAHe white dwarf LP 705-64",
+    "key_findings": "chromospheric emission that is intrinsic and localised"
+  }
+}

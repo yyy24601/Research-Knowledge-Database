@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2605.20247",
+  "doi": null,
+  "title": "CP-MoE: Consistency-Preserving Mixture-of-Experts for Continual Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "continual-learning",
+    "expert-routing",
+    "modular",
+    "representation-similarity"
+  ],
+  "paper_id": "58c13ee457ee9acde8790bce",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2605.20247v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.20247v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.20247",
+  "source_sha256": "1ddff7691bb4d633cce58d9fec695493d2d248d65f3f69bc70b56e9e54282c55",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "key_findings": "CP-MoE achieves state-of-the-art performance and consistently reduces forgetting"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2607.03585",
+  "doi": null,
+  "title": "Modular Foundation Models for Time-Series Perception in Digital Twins",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "expert-routing",
+    "few-shot-learning",
+    "self-supervised-learning"
+  ],
+  "paper_id": "598ce8ec98a58bf9ab89c655",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2607.03585v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.03585v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.03585",
+  "source_sha256": "b074c1f3e805a0f6e08286dc2a339d44c759780d9bb79357241c1d7d610fd8d7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "contributions": "A modular foundation model for time-series perception",
+    "methodology": "Self-supervised learning on heterogeneous datasets"
+  }
+}

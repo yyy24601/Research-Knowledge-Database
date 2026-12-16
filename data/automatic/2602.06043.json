@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2602.06043",
+  "doi": null,
+  "title": "Shared LoRA Subspaces for almost Strict Continual Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "continual-learning",
+    "parameter-efficient",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "55a8a582bee8bacfc01ee01f",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2602.06043v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.06043v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.06043",
+  "source_sha256": "9927d4f1a79c471b0a0ac878a65366c1d55b4c5427c484257315b36457880958",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to learn and maintain a single low-rank subspace"
+  }
+}

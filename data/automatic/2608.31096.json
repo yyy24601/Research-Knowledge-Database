@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2608.31096",
+  "doi": null,
+  "title": "One Adapter, Many Tasks: Task-Conditioned Feature Transformations for Continual Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "parameter-efficient"
+  ],
+  "paper_id": "58c4ad86c9aff9ae16c223b6",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2608.31096v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.31096v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.31096",
+  "source_sha256": "7326ef0e4358e92870023ede183624ddee64ce6c7a9cd04649b9482cf289070c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A task-conditioned textbfFACET: task-conditioned textbfFetextbfAture transformation with textbfCondition",
+    "motivation": "to improve parameter efficiency while producing highly discriminative features during inference",
+    "novelty": "textbfFACET: task-conditioned textbfFetextbfAture transformation with textbfConditiontextbf",
+    "conclusion": "We propose a task-conditioned feature transformation with textbfConditiontextbfEd feature consistextbfTency, achieving excellent parameter efficiency while producing highly",
+    "contributions": "textbfFACET: task-conditioned textbfFetextbfAture transformation with textbfConditiontextbf",
+    "key_findings": "textbfFACET: task-conditioned textbfFetextbfAture transformation with textbfConditiontextbf"
+  }
+}

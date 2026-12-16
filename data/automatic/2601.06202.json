@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2601.06202",
+  "doi": null,
+  "title": "QwenStyle: Content-Preserving Style Transfer with Qwen-Image-Edit",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "transfer"
+  ],
+  "paper_id": "57704e2929ea57f163b1ac20",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2601.06202v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.06202v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.06202",
+  "source_sha256": "ab52bddf3bec9fe419681192256f3c5b2a41dae7f59cff19d985f812bf9dee50",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Content-Preserving Style transfer",
+    "motivation": "content preservation and style customization"
+  }
+}

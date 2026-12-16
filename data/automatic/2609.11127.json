@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2609.11127",
+  "doi": null,
+  "title": "KuaiRP Series Role-playing Models Technical Report",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "486e3c1c234d800798a00a15",
+  "source_catalog_revision": "921c86160838a1894f51953749138e92599a57c7",
+  "source_url": "https://arxiv.org/abs/2609.11127v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.11127v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.11127",
+  "source_sha256": "e04072b301d3052dda880de35e5c1b7f549cd37f89e957e6160c4bf6084cfe84",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A multi-stage training pipeline for KuaiRP role-playing models.",
+    "research_problem": "A multi-stage training pipeline for the KuaiRP series of role-playing models",
+    "research_question": "A multi-stage training pipeline for the KuaiRP series of role-playing models",
+    "motivation": "to achieve four core objectives for a dedicated role-playing model",
+    "novelty": "A multi-stage training pipeline",
+    "conclusion": "A multi-stage training pipeline for KuaiRP role-playing models",
+    "research_gap": "A multi-stage training pipeline",
+    "key_insight": "A multi-stage training pipeline",
+    "contributions": "A multi-stage training pipeline for KuaiRP role-playing models",
+    "methodology": "A multi-stage training pipeline",
+    "key_findings": "A multi-stage training pipeline"
+  }
+}
