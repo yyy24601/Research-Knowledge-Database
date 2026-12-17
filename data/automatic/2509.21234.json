@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2509.21234",
+  "doi": null,
+  "title": "AbideGym: Turning Static RL Worlds into Adaptive Challenges",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "dcb582d934a0f330fbe3fdf3",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2509.21234v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.21234v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.21234",
+  "source_sha256": "f1f29f5106db6fbe9042ed738b4082ebf9a706fc485c12657b00201be66d6a56",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "AbideGym is a dynamic MiniGrid wrapper for reinforcement learning.",
+    "motivation": "advancing research in curriculum learning, continual learning, and robust generalization"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2507.14735",
+  "doi": null,
+  "title": "Investigating the Role of LLMs Hyperparameter Tuning and Prompt Engineering to Support Domain Modeling",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "df1d721a8326e2572b172cc7",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2507.14735v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.14735v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.14735",
+  "source_sha256": "fdde879fe72967ba63ec438506fe6bdca74ed7d494309f85eaa30859c7769dd4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a hyperparameter tuning and prompt engineering approach to improve the accuracy of the Llama 3.1 model for domain modeling.",
+    "research_question": "A study of hyperparameter tuning and prompt engineering",
+    "motivation": "to improve the accuracy of the Llama 3.1 model",
+    "novelty": "A notable quality improvement over the baseline LLM",
+    "conclusion": "We demonstrate that combining hyperparameter tuning and prompt engineering can enhance results across nearly all examined domain models.",
+    "research_gap": "Achieving quality improvements in LLMs",
+    "key_insight": "Hyperparameter tuning and prompt engineering",
+    "contributions": "Improve the accuracy of the Llama 3.1 model",
+    "methodology": "hyperparameter tuning and prompt engineering",
+    "key_findings": "A significant quality improvement over the baseline LLM"
+  }
+}

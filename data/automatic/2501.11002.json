@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2501.11002",
+  "doi": null,
+  "title": "pMixFed: Efficient Personalized Federated Learning through Adaptive Layer-Wise Mixup",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "dfcd567d61707b062be494ce",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2501.11002v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.11002v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.11002",
+  "source_sha256": "a134e3012ca65647bf77ad1e0cefcc2d9dc9dd2db308796936a488a638ac20aa",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a dynamic, layer-wise PFL approach that integrates $textitmixup$ between shared global and personalized local models.",
+    "conclusion": "We propose $textitpMixFed$, a dynamic, layer-wise PFL approach that integrates $textitmixup$ between shared global and personalized local models."
+  }
+}

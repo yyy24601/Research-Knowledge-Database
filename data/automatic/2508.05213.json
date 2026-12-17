@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2508.05213",
+  "doi": "10.1145/3746027.3755772",
+  "title": "Textual and Visual Guided Task Adaptation for Source-Free Cross-Domain Few-Shot Segmentation",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "domain-generalization",
+    "few-shot-learning"
+  ],
+  "paper_id": "d73e83523a2e115b2c658534",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2508.05213v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.05213v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.05213",
+  "source_sha256": "96e17b8fde5a4f74dca4a77692a393c854bf4be3e2189abc3a733d3f581a4f4f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Cross-Domain Few-Shot Segmentation",
+    "motivation": "to mitigate domain discrepancies",
+    "research_gap": "Cross-Domain Few-Shot Segmentation",
+    "key_insight": "Cross-Domain Few-Shot Segmentation",
+    "contributions": "Cross-Domain Few-Shot Segmentation",
+    "methodology": "Cross-Domain Few-Shot Segmentation"
+  }
+}

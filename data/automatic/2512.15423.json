@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2512.15423",
+  "doi": null,
+  "title": "The 3D Mirage: Probing and Taming 3D Hallucinations",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "dcfa1a03d29c00d8394d3462",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2512.15423v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.15423v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.15423",
+  "source_sha256": "22cfe6fec491ce436c4e9351a874ab6b4f59d1a96bd4d0c27b9ec719ed94fb87",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel end-to-end framework to probe, score, and tame the 3D Mirage."
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2508.15494",
+  "doi": null,
+  "title": "High-dimensional Asymptotics of Generalization Performance in Continual Ridge Regression",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "d6f1ca1e3918dfc587ed1106",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2508.15494v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.15494v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.15494",
+  "source_sha256": "8d5ff7caaa3c7bd4ce3baab84694e00fb93552dc4041054d45562f8e6a6c3bf4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A theoretical study of continuous learning in high-dimensional linear models.",
+    "research_question": "Theoretical properties of continual ridge regression in high-dimensional linear models",
+    "motivation": "Aim to improve the generalization performance of continuous learning",
+    "conclusion": "Theoretical properties of continual ridge regression in high-dimensional linear models",
+    "contributions": "Theoretical properties of continual ridge regression in high-dimensional linear models",
+    "methodology": "A random matrix theory",
+    "key_findings": "Theoretical properties of continual ridge regression in high-dimensional linear models"
+  }
+}

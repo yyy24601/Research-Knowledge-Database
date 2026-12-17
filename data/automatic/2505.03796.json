@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2505.03796",
+  "doi": null,
+  "title": "AI-Driven IRM: Transforming insider risk management with adaptive scoring and LLM-based threat detection",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "dc414480899c4db008620392",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2505.03796v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.03796v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.03796",
+  "source_sha256": "4a5a95245838800d072899fe0880e0ad7872dbcaeb4960786bc0e9137cd8aa74",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A hybrid scoring mechanism for AI-powered Insider Risk Management.",
+    "research_problem": "AI-powered Insider Risk Management",
+    "research_question": "A hybrid scoring mechanism",
+    "motivation": "AI-powered Insider Risk Management",
+    "novelty": "AI-powered Insider Risk Management",
+    "conclusion": "AI-powered Insider Risk Management (IRM) system",
+    "research_gap": "AI-powered Insider Risk Management",
+    "key_insight": "AI-powered Insider Risk Management",
+    "contributions": "AI-powered Insider Risk Management",
+    "methodology": "AI-powered Insider Risk Management",
+    "key_findings": "AI-powered Insider Risk Management"
+  }
+}

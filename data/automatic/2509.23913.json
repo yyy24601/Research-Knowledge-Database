@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2509.23913",
+  "doi": null,
+  "title": "Continual Learning to Generalize Forwarding Strategies for Diverse Mobile Wireless Networks",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "dd9f7100fcaced464167e76f",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2509.23913v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.23913v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.23913",
+  "source_sha256": "9d5ff0e0f40e7adefee95f659f0e232c81eefa5dc1317d67d23d3037528bd72a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A framework to address the challenge of generalizability",
+    "contributions": "A framework to address the challenge of generalizability",
+    "methodology": "A framework to address the challenge of generalizability"
+  }
+}

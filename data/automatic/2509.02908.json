@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2509.02908",
+  "doi": "10.1007/s13278-025-01521-z",
+  "title": "Advancing Minority Stress Detection with Transformers: Insights from the Social Media Datasets",
+  "year": 2025,
+  "venue": "Social Network Analysis and Mining",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "d78f5d05ce454bc4bf3e85cb",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2509.02908v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.02908v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.02908",
+  "source_sha256": "df158a492f54b88ebdab68463775a69cc00cdd062834e0ad6afe08fea4dd6638",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A comprehensive evaluation of transformer-based architectures for minority stress detection in online discourse.",
+    "research_problem": "Detecting minority stress in online discourse",
+    "research_question": "Detecting minority stress in online discourse",
+    "motivation": "A comprehensive evaluation of transformer-based architectures for minority stress detection in online discourse",
+    "novelty": "Integrated graph structure improves detection performance across transformer-only models",
+    "methodology": "ELECTRA, BERT, RoBERTa, and BART",
+    "key_findings": "Integrated graph structure improves detection performance across transformer-only models"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2512.11218",
+  "doi": null,
+  "title": "Seeing to Act, Prompting to Specify: A Bayesian Factorization of Vision Language Action Policy",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "domain-generalization",
+    "foundation-model",
+    "parameter-efficient"
+  ],
+  "paper_id": "dd89b3e53a4b51e4517ee39d",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2512.11218v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.11218v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.11218",
+  "source_sha256": "a65bab40164268b1b655a421928b7c2279a217ec76121c6c156fc5bdc54f5024",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Bayesian factorization for visual-action generalization",
+    "motivation": "to address a problem in VLA",
+    "conclusion": "BayesVLA preserves generalization and promotes instruction following"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2512.01890",
+  "doi": null,
+  "title": "Elastic Weight Consolidation for Knowledge Graph Continual Learning: An Empirical Evaluation",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "regularization"
+  ],
+  "paper_id": "de2a6fd64dbaa012c611f3b9",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2512.01890v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.01890v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.01890",
+  "source_sha256": "675d823cd14f5d328b82553d98458b2a6143a79d700e75e7832b68ee562e56f6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We evaluate Elastic Weight Consolidation (EWC) on KG link prediction using TransE embeddings on FB15k-237.",
+    "research_problem": "Elastic Weight Consolidation mitigates catastrophic forgetting in KG continual learning",
+    "motivation": "To evaluate the effectiveness of regularization-based continual learning on KG link prediction",
+    "novelty": "Elastic Weight Consolidation reduces catastrophic forgetting in KG continual learning",
+    "conclusion": "Elastic Weight Consolidation mitigates catastrophic forgetting in KG continual learning",
+    "contributions": "Elastic Weight Consolidation mitigates catastrophic forgetting in KG continual learning",
+    "key_findings": "Elastic Weight Consolidation reduces catastrophic forgetting in KG continual learning"
+  }
+}

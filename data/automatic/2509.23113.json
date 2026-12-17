@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2509.23113",
+  "doi": null,
+  "title": "Exploring LLM-based Frameworks for Fault Diagnosis",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "da8c9aa7dc2eff9a9d13c4d4",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2509.23113v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.23113v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.23113",
+  "source_sha256": "d822cf3b8cfcea746528c0fd108bffafbd7a91bc51c38960567d2ae8a0b879c2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A systematic review of large language model-based diagnostic systems.",
+    "research_problem": "A study of the potential of large language models for fault classification",
+    "research_question": "A systematic review of LLM-system architecture, input representations, and context window size",
+    "motivation": "to explore the potential of large language models for autonomous health monitoring",
+    "novelty": "A systematic review of LLM-based systems",
+    "key_insight": "A large language model-based system for fault classification",
+    "contributions": "A systematic review of large language model-based systems",
+    "methodology": "A large language model-based system",
+    "key_findings": "A systematic review of LLM-based systems"
+  }
+}

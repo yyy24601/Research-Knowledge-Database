@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2511.20333",
+  "doi": null,
+  "title": "NNGPT: Rethinking AutoML with Large Language Models",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "dfbfa82dcc9805fd32024981",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2511.20333v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.20333v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.20333",
+  "source_sha256": "61504628510f399ca335f46fc487da10b06daf415ce5c7e87f1c6853e252594e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to build self-improving AI systems"
+  }
+}

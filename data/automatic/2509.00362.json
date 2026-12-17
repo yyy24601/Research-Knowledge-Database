@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2509.00362",
+  "doi": null,
+  "title": "Optimized Weight Initialization on the Stiefel Manifold for Deep ReLU Neural Networks",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "dd2a5c8146713e3ac4c17026",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2509.00362v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.00362v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.00362",
+  "source_sha256": "bf7c43b5448068fd3c31ee8624648d56f6239e97ea0f91c21a0ba771204ac209",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A semi-orthogonal initialization optimized for ReLU with large depth.",
+    "motivation": "to optimize ReLU training",
+    "contributions": "stabilizing signal and gradient flow in deep architectures"
+  }
+}

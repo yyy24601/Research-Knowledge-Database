@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2508.10226",
+  "doi": null,
+  "title": "Using Large Language Models to Measure Symptom Severity in Patients At Risk for Schizophrenia",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "d88d828212dd65175b8d87b4",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2508.10226v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.10226v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.10226",
+  "source_sha256": "a760add336c00e776ad32b411212e68c6a32335286b83a7ce79cedee562c81a1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve and standardize the assessment of CHR patients",
+    "contributions": "Large language models can improve and standardize the assessment of CHR patients",
+    "key_findings": "The accuracy of the LLMs compared to the true assessment"
+  }
+}

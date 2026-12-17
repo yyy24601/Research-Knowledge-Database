@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2508.12137",
+  "doi": null,
+  "title": "Infusing fine-grained visual knowledge to Vision-Language Models",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "domain-adaptation",
+    "foundation-model"
+  ],
+  "paper_id": "d7813f75e43cc46acb7a7337",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2508.12137v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.12137v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.12137",
+  "source_sha256": "8aaeedbd3fd6954fb0472a0e831b4e7d33c58d0e9b7fca0d154701ce466384ed",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Fine-tuning of Visual-and-Language Models",
+    "research_gap": "preserving the visual-text alignment",
+    "contributions": "A fine-tuning method for fine-grained visual retrieval"
+  }
+}

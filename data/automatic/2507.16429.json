@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2507.16429",
+  "doi": null,
+  "title": "Robust Noisy Pseudo-label Learning for Semi-supervised Medical Image Segmentation Using Diffusion Model",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "dfc83d9d2fb7c72c7ed0d0cf",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2507.16429v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.16429v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.16429",
+  "source_sha256": "adacd14f44a2ac5a182ade2972b8c9fb7caf8e92f4cc3cb361ce6ec219a8d918",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel diffusion-based framework for semi-supervised medical image segmentation",
+    "research_question": "A novel diffusion-based framework for semi-supervised medical image segmentation",
+    "motivation": "A novel diffusion-based framework for semi-supervised medical image segmentation",
+    "novelty": "A novel diffusion-based framework for semi-supervised medical image segmentation",
+    "research_gap": "A novel diffusion-based framework for semi-supervised medical image segmentation",
+    "key_insight": "A novel diffusion-based framework for semi-supervised medical image segmentation",
+    "contributions": "A novel diffusion-based framework for semi-supervised medical image segmentation",
+    "methodology": "A novel diffusion-based framework for semi-supervised medical image segmentation",
+    "key_findings": "A novel diffusion-based framework for semi-supervised medical image segmentation"
+  }
+}

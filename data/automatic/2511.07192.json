@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2511.07192",
+  "doi": null,
+  "title": "LiteUpdate: A Lightweight Framework for Updating AI-Generated Image Detectors",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "d779227cbd0d51f0a8697a13",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2511.07192v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.07192v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.07192",
+  "source_sha256": "7e50660fe55f866fc7d71c24f42aefec33c6bdc57a9c0ac78cc4df605c24264f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "LiteUpdate, a lightweight framework for updating AI-generated image detectors, improves detection performance in various detectors.",
+    "motivation": "to overcome low efficiency and catastrophic forgetting in detector updates",
+    "conclusion": "LiteUpdate improves detection performance in various detectors",
+    "key_findings": "LiteUpdate significantly boosts detection performance in various detectors"
+  }
+}

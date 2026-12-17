@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2512.13806",
+  "doi": null,
+  "title": "EEG-D3: A Solution to the Hidden Overfitting Problem of Deep Learning Models",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "de504730d5c6e30bafecf545",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2512.13806v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.13806v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.13806",
+  "source_sha256": "b02cf34e4e9480995b86587a1821f94d783f26595748f97710e577dcd323402f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "Disentangled Decoding Decomposition (D3)",
+    "motivation": "to train deep learning models across EEG datasets",
+    "research_gap": "Disentangled Decoding Decomposition (D3)",
+    "key_findings": "Disentangled Decoding Decomposition (D3)"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2407.15042",
+  "doi": null,
+  "title": "MedSAGa: Few-shot Memory Efficient Medical Image Segmentation using Gradient Low-Rank Projection in SAM",
+  "year": 2025,
+  "venue": "IEEE 22nd International Symposium on Biomedical Imaging (ISBI)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "e01a2ed2f917763cb55b05fa",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2407.15042v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.15042v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.15042",
+  "source_sha256": "84656908a030da1755c737a382a0a8f03de5b70998b01fd1f3d8161836be2dbc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a few-shot learning model for medical image segmentation using the Segment Anything Model.",
+    "research_problem": "Medical Image Segment Anything Model with Galore MedSAGa",
+    "motivation": "to achieve memory-efficient, few-shot medical image segmentation",
+    "novelty": "Memory efficiency and segmentation performance",
+    "research_gap": "Memory efficiency and segmentation performance",
+    "key_insight": "A few-shot learning model for medical image segmentation",
+    "contributions": "Memory efficiency and segmentation performance",
+    "methodology": "A few-shot learning model for medical image segmentation",
+    "key_findings": "Memory efficiency and segmentation performance"
+  }
+}

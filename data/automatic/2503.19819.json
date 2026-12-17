@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2503.19819",
+  "doi": null,
+  "title": "Domain-incremental White Blood Cell Classification with Privacy-aware Continual Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "domain-il"
+  ],
+  "paper_id": "dda98f1751a8806a4fcafcbe",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2503.19819v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.19819v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.19819",
+  "source_sha256": "5e7cb30f8ac91d531535dc99b3bbe09e90c75675f787473abe2305c843804572",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a generative replay-based Continual Learning strategy designed to mitigate catastrophic forgetting in foundation models for white blood cell classification.",
+    "conclusion": "We propose a generative replay-based Continual Learning strategy designed to prevent forgetting in foundation models for white blood cell classification."
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2511.15652",
+  "doi": null,
+  "title": "Continual Reinforcement Learning for Cyber-Physical Systems: Lessons Learned and Open Challenges",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "df7cac7ebde8d5969c9d4b93",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2511.15652v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.15652v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.15652",
+  "source_sha256": "933288583982549898d761d3a9564b3b58d40adf2582aaac106fa472842e8c7c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel reinforcement learning framework for autonomous driving.",
+    "research_question": "A problem in continual RL",
+    "motivation": "to explore open challenges in continual reinforcement learning",
+    "novelty": "A novel reinforcement learning environment",
+    "conclusion": "This paper highlights open challenges in continual RL based on experiments in an autonomous driving environment.",
+    "key_insight": "A branch of machine learning",
+    "contributions": "A review of open challenges in continual reinforcement learning",
+    "key_findings": "A number of open challenges in continual RL"
+  }
+}

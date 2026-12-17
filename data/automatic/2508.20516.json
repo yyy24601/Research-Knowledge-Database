@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2508.20516",
+  "doi": null,
+  "title": "DCFS: Continual Test-Time Adaptation via Dual Consistency of Feature and Sample",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "dc97bc506ec9bab36f236c2f",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2508.20516v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.20516v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.20516",
+  "source_sha256": "3c674b50b1a84db36e6a514115666466fa74e747381b81274489779c6e773450",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Continual test-time adaptation",
+    "motivation": "Continual test-time adaptation"
+  }
+}

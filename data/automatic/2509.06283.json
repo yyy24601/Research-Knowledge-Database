@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2509.06283",
+  "doi": null,
+  "title": "SFR-DeepResearch: Towards Effective Reinforcement Learning for Autonomously Reasoning Single Agents",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "da869224a4688f2f4919d189",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2509.06283v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.06283v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.06283",
+  "source_sha256": "015d9256c1186e6647b3fedf9daa09e69e7523b6b8f502e5cf7744080756b208",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A simple RL recipe for reasoning-optimized LLMs.",
+    "research_problem": "A simple RL recipe with entirely synthetic data",
+    "research_question": "A simple RL recipe with entirely synthetic data",
+    "motivation": "to further enhance agentic skills while preserving reasoning ability",
+    "novelty": "A simple RL recipe with entirely synthetic data",
+    "key_insight": "A simple RL recipe with entirely synthetic data",
+    "contributions": "A simple RL recipe with entirely synthetic data",
+    "methodology": "A simple RL recipe with entirely synthetic data",
+    "key_findings": "A simple RL recipe with entirely synthetic data"
+  }
+}

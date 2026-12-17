@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2507.11955",
+  "doi": null,
+  "title": "Prototypical Progressive Alignment and Reweighting for Generalizable Semantic Segmentation",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "domain-generalization",
+    "prototype-learning"
+  ],
+  "paper_id": "df2ead9d9d547def900591d6",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2507.11955v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.11955v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.11955",
+  "source_sha256": "1e687accfd1439c12a80aecc1ade3e9e5e1610aa2227115fb80c39061e7c5b15",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Prototypical Progressive Alignment and Reweighting (PPAR) is a novel framework for generalizable semantic segmentation.",
+    "research_question": "Prototypical Progressive Alignment and Reweighting",
+    "motivation": "to perform well on unseen target domains",
+    "novelty": "Prototypical Progressive Alignment and Reweighting",
+    "conclusion": "Prototypical Progressive Alignment and Reweighting (PPAR) achieves state-of-the-art performance, validating its effectiveness",
+    "research_gap": "Prototypical Progressive Alignment and Reweighting",
+    "key_insight": "Prototypical Progressive Alignment and Reweighting",
+    "contributions": "Prototypical Progressive Alignment and Reweighting",
+    "methodology": "Prototypical Progressive Alignment and Reweighting",
+    "key_findings": "Prototypical Progressive Alignment and Reweighting (PPAR) achieves state-of-the-art performance, validating its effectiveness"
+  }
+}

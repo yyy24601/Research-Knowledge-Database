@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2504.04385",
+  "doi": null,
+  "title": "Pre-trained Language Models and Few-shot Learning for Medical Entity Extraction",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "dfca029970121192df1ead02",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2504.04385v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.04385v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.04385",
+  "source_sha256": "8355b949f71b04de4a768bf1119fd099888f41ea6af9d1fa9afed865895242db",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel method for medical entity extraction based on Transformer.",
+    "research_problem": "A medical entity extraction method based on Transformer",
+    "research_question": "The use of Transformer in medical entity extraction",
+    "motivation": "to enhance the information extraction capability of medical literature",
+    "novelty": "A medical entity extraction method based on Transformer",
+    "research_gap": "A medical entity extraction method based on Transformer",
+    "key_insight": "A medical entity extraction method based on Transformer",
+    "contributions": "A medical entity extraction method based on Transformer",
+    "methodology": "Pre-trained language model",
+    "future_work": "A medical entity extraction method based on Transformer"
+  }
+}

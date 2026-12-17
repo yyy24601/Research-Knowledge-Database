@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2503.20179",
+  "doi": null,
+  "title": "ProtoBERT-LoRA: Parameter-Efficient Prototypical Finetuning for Immunotherapy Study Identification",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "d68f57054dc27d00c8316c31",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2503.20179v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.20179v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.20179",
+  "source_sha256": "5518637733ef528e13d4692539e807146babcafc0ba76e9e4e592c5451d68173",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "ProtoBERT-LoRA achieves F1-score of 0.624 (precision: 0.481, recall: 0.887)",
+    "conclusion": "ProtoBERT-LoRA improves performance by 29% over stand-alone LoRA",
+    "key_findings": "ProtoBERT-LoRA achieves F1-score of 0.624 (precision: 0.481, recall: 0.887)"
+  }
+}

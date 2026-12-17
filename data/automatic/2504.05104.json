@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2504.05104",
+  "doi": null,
+  "title": "AI for Climate Finance: Agentic Retrieval and Multi-Step Reasoning for Early Warning System Investments",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "dd1ba9511a6a39c09e716439",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2504.05104v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.05104v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.05104",
+  "source_sha256": "f6bf16813d6cdcb61438a60a29f9c56378025acd3253f65e30b068455a608428",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Tracking financial investments in climate adaptation",
+    "motivation": "to improve the accuracy and accuracy of the classification methods",
+    "novelty": "87% accuracy, 89% precision, and 83% recall",
+    "conclusion": "We present an agent-based RAG approach to track financial investments in climate adaptation",
+    "research_gap": "standardized financial reporting across multilateral development banks",
+    "key_insight": "LLM-based agentic AI system",
+    "methodology": "LLM-based agentic AI system",
+    "key_findings": "87% accuracy, 89% precision, and 83% recall"
+  }
+}

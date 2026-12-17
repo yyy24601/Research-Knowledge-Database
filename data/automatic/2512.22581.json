@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2512.22581",
+  "doi": null,
+  "title": "KV-Tracker: Real-Time Pose Tracking with Transformers",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "dd35dee58676066b859c5a56",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2512.22581v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.22581v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.22581",
+  "source_sha256": "a5153bb7314dfcf69662f5f49fe9bfa5c9888adb403ecff5429f10957e74ebad",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A novel way to adapt multi-view 3D geometry networks for online use",
+    "contributions": "A novel way to adapt multi-view 3D geometry networks for online use",
+    "methodology": "A novel way to adapt multi-view 3D geometry networks for online use"
+  }
+}

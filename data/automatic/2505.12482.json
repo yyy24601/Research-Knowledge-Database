@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2505.12482",
+  "doi": null,
+  "title": "Spectral-Spatial Self-Supervised Learning for Few-Shot Hyperspectral Image Classification",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "db399ab2612434047e6ccad1",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2505.12482v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.12482v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.12482",
+  "source_sha256": "bee5f814edbcdcd9bebc10d6d71ed0fc1c82559b2fd7ce4239264ce37fa966dd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Spectral-Spatial Self-Supervised Learning for Few-Shot Hyperspectral Image Classification",
+    "research_question": "Spectral-Spatial Self-Supervised Learning for Few-Shot Hyperspectral Image Classification",
+    "motivation": "Spectral-Spatial Self-Supervised Learning for Few-Shot Hyperspectral Image Classification",
+    "novelty": "Spectral-Spatial Self-Supervised Learning for Few-Shot Hyperspectral Image Classification",
+    "research_gap": "Spectral-Spatial Self-Supervised Learning for Few-Shot Hyperspectral Image Classification",
+    "key_insight": "Spectral-Spatial Self-Supervised Learning for Few-Shot Hyperspectral Image Classification",
+    "contributions": "Spectral-Spatial Self-Supervised Learning for Few-Shot Hyperspectral Image Classification",
+    "methodology": "Spectral-Spatial Self-Supervised Learning for Few-Shot Hyperspectral Image Classification",
+    "key_findings": "Spectral-Spatial Self-Supervised Learning for Few-Shot Hyperspectral Image Classification"
+  }
+}

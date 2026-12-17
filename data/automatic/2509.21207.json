@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2509.21207",
+  "doi": null,
+  "title": "From Physics to Machine Learning and Back: Part II - Learning and Observational Bias in PHM",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "domain-generalization",
+    "few-shot-learning",
+    "meta-learning"
+  ],
+  "paper_id": "d7dee264b953fa84b25ae9f6",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2509.21207v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.21207v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.21207",
+  "source_sha256": "79387afbca2a52d73a504bdee0811859fca39d9c1a4184de05e8f122d89e1aef",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A review of physics-informed machine learning and data strategies for predicting and predicting maintenance behavior.",
+    "motivation": "to improve the accuracy and reliability of PHM models",
+    "conclusion": "Physic-informed machine learning can guide models toward physically consistent and reliable predictions",
+    "key_insight": "physics-informed machine learning",
+    "contributions": "Physic-informed machine learning",
+    "key_findings": "physics-informed machine learning can guide models toward physically consistent and reliable predictions"
+  }
+}

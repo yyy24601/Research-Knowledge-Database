@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2511.13794",
+  "doi": null,
+  "title": "FusionFM: All-in-One Multi-Modal Image Fusion with Flow Matching",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "dcf1ca3a66908bddbd5e473f",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2511.13794v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.13794v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.13794",
+  "source_sha256": "8b554bfa8cab3a52a4ff1b35b344c2ea0d0344383535d7b64a535d3bb1e2f7db",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a method for generating multi-modal image fusion using flow matching and a task-aware selection function.",
+    "motivation": "to improve sampling efficiency and structural consistency",
+    "novelty": "Improve sampling efficiency and structural consistency",
+    "key_findings": "Improve sampling efficiency and structural consistency"
+  }
+}

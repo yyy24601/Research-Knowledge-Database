@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2506.04552",
+  "doi": "10.1109/jlt.2025.3630138.",
+  "title": "DAS-MAE: A self-supervised pre-training framework for universal and high-performance representation learning of distributed fiber-optic acoustic sensing",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "d96faea8557baaf367d3da83",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2506.04552v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.04552v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.04552",
+  "source_sha256": "8b5074e52a20f17ba1b1cd1b85acf22a7b43537baec02d782301738399f885b8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A self-supervised pre-training framework for distributed fiber-optic acoustic sensing.",
+    "motivation": "A self-supervised pre-training framework for distributed fiber-optic acoustic sensing",
+    "contributions": "A self-supervised pre-training framework for distributed fiber-optic acoustic sensing",
+    "key_findings": "DAS-MAE achieves a high-performance and universal representations learned by the DAS-MAE framework"
+  }
+}

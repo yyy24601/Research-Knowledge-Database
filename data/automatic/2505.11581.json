@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2505.11581",
+  "doi": null,
+  "title": "Questioning Representational Optimism in Deep Learning: The Fractured Entangled Representation Hypothesis",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "representation"
+  ],
+  "paper_id": "db6e6b6b84277bfb1fe97398",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2505.11581v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.11581v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.11581",
+  "source_sha256": "cd3de788b50f2a419ad8e971777c92adaacc0d93b3cec65d8e5b2a281d28e865",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We compare neural networks trained via conventional stochastic gradient descent to networks trained via conventional stochastic gradient descent. We show that the SGD-trained networks exhibit a form of disorganization that we call fractured ent"
+  }
+}

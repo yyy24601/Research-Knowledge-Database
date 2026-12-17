@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2505.09304",
+  "doi": null,
+  "title": "Adaptive Noise Resilient Keyword Spotting Using One-Shot Learning",
+  "year": 2025,
+  "venue": "IEEE 11th World Forum on Internet of Things (WF-IoT)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "d88f78507a1662f3ebf9bf6f",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2505.09304v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.09304v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.09304",
+  "source_sha256": "43b1366261fa8d0a2c845b199352bc4266f6e37aaad6daf108b1801775df79f8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "The proposed method is lightweight enough for deployment on resource-constrained devices.",
+    "conclusion": "The proposed method is lightweight enough for deployment on resource-constrained devices.",
+    "key_findings": "The proposed method is lightweight enough for deployment on resource-constrained devices."
+  }
+}

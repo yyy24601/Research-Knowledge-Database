@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2509.22764",
+  "doi": null,
+  "title": "In-Context Learning can Perform Continual Learning Like Humans",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "d88c37e4e54fffa0231c89b2",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2509.22764v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.22764v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.22764",
+  "source_sha256": "8636b06fc8a9b95a960a73c9c8a2d1c43450c519e6d208996536134e1d7a29e1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a human-retention similarity metric to quantify the retention dynamics of in-context continual learning.",
+    "research_problem": "In-context continual learning",
+    "motivation": "Motivated by human memory studies"
+  }
+}

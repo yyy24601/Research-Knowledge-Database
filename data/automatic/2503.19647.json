@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2503.19647",
+  "doi": null,
+  "title": "Show or Tell? Effectively prompting Vision-Language Models for semantic segmentation",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "daa192ea31757c30e814e3af",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2503.19647v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.19647v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.19647",
+  "source_sha256": "fddf70f581996cea0d23151919018c44c61586ea22306435618176bf5d9c7dc8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "methodology": "Text prompts and visual prompts"
+  }
+}

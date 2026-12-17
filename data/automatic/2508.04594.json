@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2508.04594",
+  "doi": null,
+  "title": "GraphProp: Training the Graph Foundation Models using Graph Properties",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "domain-generalization",
+    "few-shot-learning"
+  ],
+  "paper_id": "dae7c411f9d61503aa1f614e",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2508.04594v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.04594v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.04594",
+  "source_sha256": "bf746c4c082e1d55d33e7f66ad378b2ea9b45bfcec6dab6aa376e94a0e4046b6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "GraphProp is a structural generalization model that improves cross-domain information across diverse domains.",
+    "novelty": "GraphProp emphasizes structural generalization",
+    "conclusion": "GraphProp improves cross-domain information compared to node features and graph labels.",
+    "key_findings": "GraphProp improves cross-domain information compared to node features and graph labels"
+  }
+}

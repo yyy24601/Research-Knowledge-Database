@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2505.17684",
+  "doi": "10.1109/icl-gnss65520.2025.11046094",
+  "title": "5G-DIL: Domain Incremental Learning with Similarity-Aware Sampling for Dynamic 5G Indoor Localization",
+  "year": 2025,
+  "venue": "International Conference on Localization and GNSS (ICL-GNSS)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "domain-il"
+  ],
+  "paper_id": "deb8c5b4deb64c2d4f205aa7",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2505.17684v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.17684v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.17684",
+  "source_sha256": "2a721c3c8c5ebc90fbc0574a7a1d36aba3cc7d9b14912dc1c5b565b96d3fd374",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Domain incremental learning (DIL) for dynamic 5G indoor localization",
+    "research_problem": "domain incremental learning (DIL) for dynamic 5G indoor localization",
+    "research_question": "domain incremental learning (DIL) approach for dynamic 5G indoor localization",
+    "motivation": "to improve indoor positioning accuracy",
+    "novelty": "Domain incremental learning (DIL) approach for dynamic 5G indoor localization",
+    "conclusion": "Domain incremental learning (DIL) for dynamic 5G indoor localization",
+    "research_gap": "domain incremental learning (DIL) approach for dynamic 5G indoor localization",
+    "key_findings": "The Chebyshev distance is a useful parameter for dynamic 5G indoor positioning"
+  }
+}

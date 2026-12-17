@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2511.09052",
+  "doi": null,
+  "title": "Efficient Distributed Exact Subgraph Matching via GNN-PE: Load Balancing, Cache Optimization, and Query Plan Ranking",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "deab1eba034eae527f2b3993",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2511.09052v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.09052v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.09052",
+  "source_sha256": "8f94c8c4ed0f648abc1c9f09ecd2ae28d92c69e243fea3312abc249cbaf1ee19",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to address the challenge of efficient exact matching on large-scale graphs",
+    "key_insight": "GNN-based path embedding",
+    "methodology": "GNN-based path embedding"
+  }
+}

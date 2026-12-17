@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2503.08872",
+  "doi": null,
+  "title": "Meta-Reinforcement Learning with Discrete World Models for Adaptive Load Balancing",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "da903d0c6dac3310d6438061",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2503.08872v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.08872v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.08872",
+  "source_sha256": "37c3c9e73fb8757350f30a360c22bd4e7d1d706e16bd71cd005fec7ff508494d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A meta-reinforcement learning algorithm with the DreamerV3 architecture improves load balancing in operating systems.",
+    "research_problem": "meta-reinforcement learning algorithm",
+    "research_question": "A meta-reinforcement learning algorithm",
+    "motivation": "to improve load balancing in operating systems",
+    "novelty": "A meta-reinforcement learning algorithm with the DreamerV3 architecture",
+    "key_insight": "meta-reinforcement learning algorithm",
+    "contributions": "meta-reinforcement learning algorithm",
+    "methodology": "meta-reinforcement learning algorithm",
+    "key_findings": "A meta-reinforcement learning algorithm"
+  }
+}

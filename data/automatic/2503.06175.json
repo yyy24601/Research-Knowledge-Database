@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2503.06175",
+  "doi": null,
+  "title": "Minion Gated Recurrent Unit for Continual Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "continual-learning",
+    "multi-task-learning"
+  ],
+  "paper_id": "dec5758d9bd1d2ba0599ed10",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2503.06175v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.06175v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.06175",
+  "source_sha256": "ad87e776a7f899b1cbf46b2e06a287d954949c4a05d4a9114288445bca379bf8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel variant of GRU",
+    "research_question": "The impact of model simplification on its learning capacity",
+    "motivation": "to address the knowledge gap between continual learning with recurrent neural networks",
+    "novelty": "A new variant of GRU",
+    "research_gap": "A novel variant of GRU",
+    "contributions": "The effectiveness of simplifying RNN architectures",
+    "methodology": "A new variant of GRU"
+  }
+}

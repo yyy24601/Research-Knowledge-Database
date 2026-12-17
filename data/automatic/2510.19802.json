@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2510.19802",
+  "doi": null,
+  "title": "Class-Aware Prototype Learning with Negative Contrast for Test-Time Adaptation of Vision-Language Models",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "d80005481a2f747644fdf6ef",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2510.19802v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.19802v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.19802",
+  "source_sha256": "b9fcf5a5cae2fc191c9405d704d59169b0b10c37fbd88ee5280b44a88a872a9b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A lightweight TTA framework for visual-textual learning with a novel textitClass-Aware Prototype Cache Module.",
+    "research_problem": "textbfClass-Aware textbfPrototype textbfLearning with textbfNegative",
+    "research_question": "textbfClass-Aware textbfPrototype textbfLearning with textbfNegative",
+    "motivation": "To improve vision-language models",
+    "conclusion": "textbfClass-Aware textbfPrototype textbfLearning with textbfNegative",
+    "key_insight": "textbfClass-Aware textbfPrototype textbfLearning with textbfNegative",
+    "contributions": "textbfClass-Aware textbfPrototype textbfLearning with textbfNegative",
+    "methodology": "textbfClass-Aware textbfPrototype textbfLearning with textbfNegative",
+    "key_findings": "textbfClass-Aware textbfPrototype textbfLearning with textbfNegative"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2511.09819",
+  "doi": null,
+  "title": "Improving Graduate Outcomes by Identifying Skills Gaps and Recommending Courses Based on Career Interests",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "e04c6637756a75e08d25a4d4",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2511.09819v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.09819v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.09819",
+  "source_sha256": "7b518a79a039f42245cf026df2adb766617477c0edbbd291670b5e35c2602156",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A course recommendation system based on machine learning and data analytics.",
+    "research_problem": "The challenge of selecting relevant courses for students",
+    "research_question": "The challenge of selecting relevant courses for students",
+    "motivation": "to address the challenge of selecting relevant courses for students",
+    "novelty": "A course recommendation system",
+    "conclusion": "A course recommendation system",
+    "key_insight": "A course recommendation system",
+    "contributions": "A course recommendation system",
+    "methodology": "A course recommendation system",
+    "key_findings": "A course recommendation system"
+  }
+}

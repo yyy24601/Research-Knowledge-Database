@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2509.11054",
+  "doi": null,
+  "title": "Rate-Distortion Limits for Multimodal Retrieval: Theory, Optimal Codes, and Finite-Sample Guarantees",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "d72f7baefa4768dcc47697da",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2509.11054v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.11054v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.11054",
+  "source_sha256": "7dfc8dc7a5dac59a969b26689324401a2d8ceeaf0a93f2c55278e53f0e6a3768",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We establish the first information-theoretic limits for multimodal retrieval.",
+    "research_problem": "We establish the first information-theoretic limits for multimodal retrieval",
+    "research_question": "We establish the first information-theoretic limits for multimodal retrieval",
+    "motivation": "We establish the first information-theoretic limits for multimodal retrieval",
+    "conclusion": "We establish the first information-theoretic limits for multimodal retrieval.",
+    "key_insight": "We establish the first information-theoretic limits for multimodal retrieval",
+    "contributions": "We establish the first information-theoretic limits for multimodal retrieval",
+    "key_findings": "We establish the first information-theoretic limits for multimodal retrieval."
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2509.01299",
+  "doi": null,
+  "title": "Cross-Domain Few-Shot Segmentation via Ordinary Differential Equations over Time Intervals",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "domain-adaptation",
+    "few-shot-learning"
+  ],
+  "paper_id": "de86625a0db2ab332d5cc231",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2509.01299v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.01299v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.01299",
+  "source_sha256": "ce5c77279bb49ca13dda47698fde34386e7c3755dd058f3af75a2e1947357187",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Cross-domain few-shot segmentation",
+    "research_question": "A structurally concise method-Few-Shot Segmentation over Time Intervals",
+    "motivation": "to explore domain-agnostic features and few-shot learning",
+    "novelty": "A structurally concise method-Few-Shot Segmentation over Time Intervals",
+    "conclusion": "A structurally concise method-Few-Shot Segmentation over Time Intervals",
+    "research_gap": "A structurally concise method-Few-Shot Segmentation over Time Intervals",
+    "key_insight": "A structurally concise method-Few-Shot Segmentation over Time Intervals",
+    "contributions": "A structurally concise method-Few-Shot Segmentation over Time Intervals",
+    "methodology": "A structurally concise method-Few-Shot Segmentation over Time Intervals",
+    "key_findings": "A structurally concise method-Few-Shot Segmentation over Time Intervals"
+  }
+}

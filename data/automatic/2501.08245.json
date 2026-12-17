@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2501.08245",
+  "doi": null,
+  "title": "Continual Deep Active Learning for Medical Imaging: Replay-Base Architecture for Context Adaptation",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "replay",
+    "transfer-learning"
+  ],
+  "paper_id": "e0921c436e91d1f257ff6b84",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2501.08245v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.08245v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.08245",
+  "source_sha256": "a9c437e59f66710bf35367f24794d2d5533472b95a475edd6f5012e0f5738784",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel framework for robust medical image analysis.",
+    "research_problem": "Continual Learning and Active Learning",
+    "motivation": "to develop a novel framework for robust medical image analysis",
+    "novelty": "RBACA outperforms a baseline framework without CAL",
+    "conclusion": "RBACA outperforms a baseline framework without CAL",
+    "key_insight": "Replay-Base Architecture for Context Adaptation",
+    "contributions": "a novel framework for robust medical image analysis",
+    "methodology": "Replay-Base Architecture for Context Adaptation",
+    "key_findings": "RBACA outperforms a baseline framework without CAL"
+  }
+}

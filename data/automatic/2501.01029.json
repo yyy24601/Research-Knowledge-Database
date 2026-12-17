@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2501.01029",
+  "doi": null,
+  "title": "State-of-the-art AI-based Learning Approaches for Deepfake Generation and Detection, Analyzing Opportunities, Threading through Pros, Cons, and Future Prospects",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "d6cf4e8ed8d2d7c943c3dcc2",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2501.01029v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.01029v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.01029",
+  "source_sha256": "7e85632b46db58714d19b9ceeb21170fadb1a1e2a5882c08ae507b1da8b88d7d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A comprehensive review of the latest developments in deepfake generation and detection.",
+    "research_problem": "Deepfake generation and detection",
+    "research_question": "The most recent developments in deepfake generation and detection",
+    "motivation": "to explore the latest developments in deepfake generation and detection",
+    "key_insight": "Deepfake generation and detection",
+    "contributions": "A comprehensive review paper",
+    "methodology": "A comprehensive review paper"
+  }
+}
