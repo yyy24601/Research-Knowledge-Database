@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2505.00972",
+  "doi": null,
+  "title": "Seeking to Collide: Online Safety-Critical Scenario Generation for Autonomous Driving with Retrieval Augmented Large Language Models",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "e74af7df9222ac9a116b471b",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2505.00972v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.00972v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.00972",
+  "source_sha256": "55228dcb1f172ed600141409184a6a683c8e6de1e6a120d287b55674e4939180",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We introduce an online, retrieval-augmented large language model framework for generating safety-critical driving scenarios.",
+    "research_problem": "A retrieval-augmented large language model framework for generating safety-critical driving scenarios",
+    "research_question": "A retrieval-augmented large language model framework for generating safety-critical driving scenarios",
+    "motivation": "Safety-critical driving scenarios",
+    "novelty": "A retrieval-augmented large language model framework for generating safety-critical driving scenarios",
+    "conclusion": "We introduce an online, retrieval-augmented large language model framework for generating safety-critical driving scenarios.",
+    "research_gap": "A retrieval-augmented large language model framework for generating safety-critical driving scenarios",
+    "key_insight": "A retrieval-augmented large language model framework for generating safety-critical driving scenarios",
+    "contributions": "A new, online, retrieval-augmented large language model framework for generating safety-critical driving scenarios",
+    "methodology": "A retrieval-augmented large language model",
+    "key_findings": "We introduce an online, retrieval-augmented large language model framework for generating safety-critical driving scenarios."
+  }
+}

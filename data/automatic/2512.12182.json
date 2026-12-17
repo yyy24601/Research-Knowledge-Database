@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2512.12182",
+  "doi": null,
+  "title": "TA-KAND: Two-stage Attention Triple Enhancement and U-KAN based Diffusion For Few-shot Knowledge Graph Completion",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "meta-learning"
+  ],
+  "paper_id": "e4dd60799378298871708344",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2512.12182v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.12182v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.12182",
+  "source_sha256": "3d2dd2965989f12fc57e0855f9a96b41dfd3885411abb23095f1d69de401aa74",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A few-shot knowledge graph completion framework that integrates attention triple enhancer with U-KAN based diffusion model.",
+    "motivation": "to improve knowledge graph completion",
+    "methodology": "A few-shot knowledge graph completion framework",
+    "key_findings": "Attention triple enhancer and U-KAN based diffusion model"
+  }
+}

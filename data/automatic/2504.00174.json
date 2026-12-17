@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2504.00174",
+  "doi": null,
+  "title": "MetaCLBench: Meta Continual Learning Benchmark on Resource-Constrained Edge Devices",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "e7d9213d4686115fc58d6c94",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2504.00174v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.00174v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.00174",
+  "source_sha256": "23a53c9c798f1c0e771721e928b93e92b76df1b0f4d396a333bb8540cd5750d8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "Meta-Continual Learning (Meta-CL) is promising for IoT applications where manual labelling is costly",
+    "novelty": "Meta-CL methods cause out-of-memory failures on sub-1 GB devices",
+    "conclusion": "Meta-Continual Learning (Meta-CL) is a promising IoT application where manual labelling is costly",
+    "key_findings": "Meta-Continual Learning (Meta-CL) methods cause out-of-memory failures on sub-1 GB devices"
+  }
+}

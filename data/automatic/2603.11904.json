@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2603.11904",
+  "doi": "10.1007/978-3-031-91690-8_1",
+  "title": "A Collaborative and Pattern-Based Training Approach to Knowledge Acquisition and Decision-Making During the Design of Software Architectures Courses: A Case Study",
+  "year": 2025,
+  "venue": "Communications in Computer and Information Science",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "e2aba0b2190e95a53183e6b1",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2603.11904v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.11904v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.11904",
+  "source_sha256": "bc301363dcf51bae79a1c6d232fd098837a0cfee44e6d560521a3b0b598e95f3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to apply and evaluate training patterns",
+    "conclusion": "Identify effective practices for replication in other contexts",
+    "research_gap": "abstract nature of architectures",
+    "contributions": "identifying effective practices for replication in other contexts",
+    "key_findings": "a catalog of training patterns was proposed to provide quality training"
+  }
+}

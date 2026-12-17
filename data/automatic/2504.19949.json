@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2504.19949",
+  "doi": null,
+  "title": "Capturing Aerodynamic Characteristics of ATTAS Aircraft with Evolving Intelligent System",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "e984a77dc87ff5c1fac940c3",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2504.19949v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.19949v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.19949",
+  "source_sha256": "9ff282bb6f0ae46f7199782354bb3380d6a6a2eeef8e7f97e7c1e1856d45ed0c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Accurate modeling of aerodynamic coefficients",
+    "research_question": "The aerodynamic coefficients of the ATTAS aircraft",
+    "motivation": "A novel deployment of an Evolving Type-2 Quantum Fuzzy Neural Network",
+    "research_gap": "A novel deployment of an Evolving Type-2 Quantum Fuzzy Neural Network",
+    "key_insight": "Evolving Type-2 Quantum Fuzzy Neural Network",
+    "contributions": "Accurate modeling of aerodynamic coefficients",
+    "methodology": "A novel deployment of an Evolving Type-2 Quantum Fuzzy Neural Network",
+    "key_findings": "The eT2QFNN is superior in comparison to baseline counterparts"
+  }
+}

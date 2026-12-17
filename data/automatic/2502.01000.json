@@ -1,0 +1,41 @@
+{
+  "arxiv_id": "2502.01000",
+  "doi": null,
+  "title": "Adapting Foundation Models for Few-Shot Medical Image Segmentation: Actively and Sequentially",
+  "year": 2025,
+  "venue": "IEEE 22nd International Symposium on Biomedical Imaging (ISBI)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "domain-adaptation",
+    "few-shot-learning",
+    "transfer-learning"
+  ],
+  "paper_id": "e5c277e91edf71c78137837b",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2502.01000v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.01000v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.01000",
+  "source_sha256": "97b32008b817f9f8cb7742829c1a44332994c6aa348bf83da3049c82df4780f2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose an Active and Sequential domain AdaPtation framework for dynamic auxiliary dataset selection in few-shot domain adaptation.",
+    "research_problem": "Active and Sequential domain AdaPtation",
+    "research_question": "Active and Sequential domain AdaPtation",
+    "motivation": "to bridge the distribution gap between source and target domains",
+    "novelty": "Active and Sequential domain AdaPtation",
+    "conclusion": "We propose an Active and Sequential domain AdaPtation framework for dynamic auxiliary dataset selection in FSDA.",
+    "research_gap": "Active and Sequential domain AdaPtation",
+    "key_insight": "Active and Sequential domain AdaPtation",
+    "contributions": "Active and Sequential domain AdaPtation",
+    "methodology": "Active and Sequential domain AdaPtation",
+    "key_findings": "Active and Sequential domain AdaPtation"
+  }
+}

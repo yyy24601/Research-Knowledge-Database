@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2512.13717",
+  "doi": null,
+  "title": "Federated Few-Shot Learning for Epileptic Seizure Detection Under Privacy Constraints",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "eb754b7e0d012fdf1539b29d",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2512.13717v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.13717v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.13717",
+  "source_sha256": "6e0607263d1e51ec6d017b22d5af654321a288e21df16b605fa93222089c69ec",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A two-stage federated few-shot learning framework for personalized EEG-based seizure detection.",
+    "research_problem": "A two-stage federated few-shot learning framework for personalized EEG-based seizure detection",
+    "research_question": "A two-stage federated few-shot learning framework for personalized EEG-based seizure detection",
+    "motivation": "A two-stage federated few-shot learning framework for personalized EEG-based seizure detection",
+    "novelty": "A two-stage federated few-shot learning framework for personalized EEG-based seizure detection",
+    "conclusion": "We propose a two-stage federated few-shot learning framework for personalized EEG-based seizure detection.",
+    "research_gap": "A two-stage federated few-shot learning framework for personalized EEG-based seizure detection",
+    "key_insight": "federated few-shot learning",
+    "contributions": "A two-stage federated few-shot learning framework for personalized EEG-based seizure detection",
+    "methodology": "federated few-shot learning",
+    "key_findings": "A two-stage federated few-shot learning framework for personalized EEG-based seizure detection"
+  }
+}

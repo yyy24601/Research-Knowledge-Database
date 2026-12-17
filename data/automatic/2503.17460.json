@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2503.17460",
+  "doi": null,
+  "title": "ConvoGen: Enhancing Conversational AI with Synthetic Data: A Multi-Agent Approach",
+  "year": 2025,
+  "venue": "IEEE Conference on Artificial Intelligence (CAI)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "eb6544341934f2a6163bf483",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2503.17460v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.17460v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.17460",
+  "source_sha256": "9c9d054b440a3be7f5ac23516b2d3c1bc14206ce0119df8b1afad96981290072",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A framework for generating synthetic conversational data using multi-agent systems",
+    "motivation": "A framework for generating synthetic conversational data using multi-agent systems",
+    "novelty": "A novel framework for generating synthetic conversational data using multi-agent systems",
+    "key_insight": "A framework for generating synthetic conversational data using multi-agent systems",
+    "contributions": "A framework for generating synthetic conversational data using multi-agent systems"
+  }
+}

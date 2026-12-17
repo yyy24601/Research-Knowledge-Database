@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2503.14301",
+  "doi": null,
+  "title": "FeNeC: Enhancing Continual Learning via Feature Clustering with Neighbor- or Logit-Based Classification",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "e1c0fbd0c8828757dada39a6",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2503.14301v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.14301v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.14301",
+  "source_sha256": "3a0dde2ccc48cdded4494d3ea06bce0abc139eead2d7ffba3ca320d9fbd3d176",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We introduce FeNeC and FeNeC-Log, a variant of the FeNeC feature neighborhood classifier.",
+    "motivation": "A novel feature neighborhood classifier",
+    "novelty": "We introduce FeNeC and FeNeC-Log, its variant based on the log-likelihood function.",
+    "conclusion": "We introduce FeNeC and FeNeC-Log, its variant based on the log-likelihood function.",
+    "contributions": "We introduce FeNeC and FeNeC-Log, its variant based on the log-likelihood function.",
+    "methodology": "FeNeC and FeNeC-Log",
+    "key_findings": "We introduce FeNeC and FeNeC-Log, its variant based on the log-likelihood function."
+  }
+}

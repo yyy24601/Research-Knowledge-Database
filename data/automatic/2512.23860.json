@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2512.23860",
+  "doi": null,
+  "title": "Lifelong Domain Adaptive 3D Human Pose Estimation",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "e479ff20f1afc313e9db02df",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2512.23860v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.23860v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.23860",
+  "source_sha256": "63ee4847d0835f06b18b81bb4dd48e343d1c863bef218cbef43f6e35947e9bdf",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel task called lifelong domain adaptive 3D HPE.",
+    "research_problem": "A novel task named lifelong domain adaptive 3D HPE",
+    "research_question": "We propose a novel task named lifelong domain adaptive 3D HPE",
+    "motivation": "to address the challenges of non-stationary target pose datasets",
+    "conclusion": "We propose a novel task named lifelong domain adaptive 3D HPE.",
+    "research_gap": "We propose a novel task named lifelong domain adaptive 3D HPE",
+    "key_insight": "A novel task named lifelong domain adaptive 3D HPE",
+    "methodology": "A novel task named lifelong domain adaptive 3D HPE"
+  }
+}

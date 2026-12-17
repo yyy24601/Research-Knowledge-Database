@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2501.12191",
+  "doi": null,
+  "title": "HEM: a margin-based loss for visual categorisation tasks",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "e759befa00e8f8a6f663a41d",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2501.12191v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.12191v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.12191",
+  "source_sha256": "5e3a95b856f7cba9f27342ec9703ce2462f9b5b5544e18e1928169226f42712e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel loss for neural networks",
+    "research_question": "A novel loss for classification tasks",
+    "motivation": "to improve training dynamics of neural networks",
+    "conclusion": "We propose an alternative loss, high error margin (HEM)",
+    "key_insight": "A novel loss, high error margin",
+    "contributions": "HEM is more effective than CE loss"
+  }
+}

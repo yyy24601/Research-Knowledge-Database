@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2504.11933",
+  "doi": null,
+  "title": "Lifelong Machine Learning Potentials for Chemical Reaction Network Explorations",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "e9ddef751268e2e844039e50",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2504.11933v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.11933v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.11933",
+  "source_sha256": "5fa4d858daa3ef713a6ddb9c26b8b474812ce9b4ea5ffbf4488341eef888f0c5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A lifelong adaptive data selection algorithm for chemical exploration",
+    "research_problem": "lifelong adaptive data selection",
+    "motivation": "to improve computational efficiency",
+    "conclusion": "We propose an improved learning algorithm for lifelong adaptive data selection",
+    "contributions": "improved learning algorithm for lifelong adaptive data selection"
+  }
+}

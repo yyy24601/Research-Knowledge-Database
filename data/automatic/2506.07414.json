@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2506.07414",
+  "doi": null,
+  "title": "DPFormer: Dynamic Prompt Transformer for Continual Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "parameter-efficient"
+  ],
+  "paper_id": "e98b9fd20b5cf6e6d8b5d914",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2506.07414v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.07414v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.07414",
+  "source_sha256": "f8692089ba64d964b2604abf58df4afe74553a051d8a9b88b191e8163fe388a1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel dynamic prompt transformer with prompt schemes.",
+    "motivation": "to solve the aforementioned problems"
+  }
+}

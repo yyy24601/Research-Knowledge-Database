@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2502.19628",
+  "doi": "10.1145/3701716.3715589",
+  "title": "PCL: Prompt-based Continual Learning for User Modeling in Recommender Systems",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "continual-learning",
+    "multi-task-learning",
+    "parameter-efficient"
+  ],
+  "paper_id": "e5b14cbcea73acf562bc814c",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2502.19628v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.19628v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.19628",
+  "source_sha256": "b99e0128964489228e26856c814b839d830d464d390790e21173c1e708424d1b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to optimize user experiences",
+    "contributions": "Prompt-based Continual Learning",
+    "methodology": "Prompt-based Continual Learning",
+    "key_findings": "Continual Learning (CL) faces the challenge of catastrophic forgetting"
+  }
+}

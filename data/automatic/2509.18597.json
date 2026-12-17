@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2509.18597",
+  "doi": null,
+  "title": "Robotic Ultra-Long-Horizon Manipulation Skills via Human-guided Lifelong Code Generation",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "e2f862c8ad09909f1bfa85d2",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2509.18597v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.18597v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.18597",
+  "source_sha256": "bd93cd3a61c985cbcced07acb209339c75be64bcdab37cff520b758105f3e0cb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "key_findings": "LYRA improves the accuracy of tasks"
+  }
+}

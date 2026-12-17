@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2507.18139",
+  "doi": null,
+  "title": "Neuromorphic Computing for Embodied Intelligence in Autonomous Systems: Current Trends, Challenges, and Future Directions",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "e39617aa5a4868255de97fba",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2507.18139v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.18139v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.18139",
+  "source_sha256": "0d2fc001584fca29ed69f7161b62eda85a50d1df3141b7492d9cb8ff1b5c1c22",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A review of recent advances in neuromorphic computing and their applications in real-world autonomous systems.",
+    "research_question": "A comprehensive view of the state of the field",
+    "motivation": "to enhance perception, decision-making, and responsiveness of autonomous platforms",
+    "novelty": "A comprehensive view of the state of the field",
+    "conclusion": "A comprehensive view of the state of the field",
+    "contributions": "A comprehensive view of the state of the field",
+    "methodology": "A comprehensive view of the state of the field",
+    "key_findings": "A review of recent advances in neuromorphic computing"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2512.22305",
+  "doi": null,
+  "title": "PDx -- Adaptive Credit Risk Forecasting Model in Digital Lending using Machine Learning Operations",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "e75d4ae75dd8762fbd45235a",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2512.22305v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.22305v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.22305",
+  "source_sha256": "6e51be63f9769be528584ed981627919f6256fe3c493c9dbf4dbf8d22023a126",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A dynamic, end-to-end model lifecycle management approach for prediction of credit risk using probability of default modeling in digital lending.",
+    "research_problem": "Probability of default modeling in digital lending",
+    "motivation": "PDx is an adaptive, machine learning operations driven decision system for forecasting credit risk using probability of default modeling in digital lending",
+    "novelty": "PDx is an adaptive, machine learning operations driven decision system for forecasting credit risk using probability of default modeling in digital lending.",
+    "conclusion": "PDx is an adaptive, machine learning operations driven decision system for forecasting credit risk using probability of default modeling in digital lending.",
+    "contributions": "PDx, an adaptive, machine learning operations driven decision system for forecasting credit risk using probability of default modeling in digital lending"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2508.10645",
+  "doi": null,
+  "title": "SemPT: Semantic Prompt Tuning for Vision-Language Models",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "eae9eb59ce327c26323c4b5b",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2508.10645v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.10645v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.10645",
+  "source_sha256": "ee14a2f0f276e5449c85c489c4df87fff932c3fd7fdfe2e3f418555f1a79d2f2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Semantic Prompt Tuning (SemPT) is a novel framework for visual transfer learning for unseen categories.",
+    "conclusion": "Semantic Prompt Tuning (SemPT) addresses the generalization challenge by leveraging shared attribute-level knowledge across categories."
+  }
+}

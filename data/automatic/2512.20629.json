@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2512.20629",
+  "doi": null,
+  "title": "Learning Evolving Latent Strategies for Multi-Agent Language Systems without Model Fine-Tuning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "e80a4b08875e8019d71da5c3",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2512.20629v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.20629v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.20629",
+  "source_sha256": "9a56c62055f1cc1a77cce3d0dce4a11b9af0f3c46eda67c1c7f930655ee6ab6e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "methodology": "A dual-loop architecture",
+    "key_findings": "A dual-loop architecture"
+  }
+}

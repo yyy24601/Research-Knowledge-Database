@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2509.12387",
+  "doi": null,
+  "title": "Causal-Symbolic Meta-Learning (CSML): Inducing Causal World Models for Few-Shot Generalization",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "meta-learning"
+  ],
+  "paper_id": "eaf1bfc9bd0fea402cf8c248",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2509.12387v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.12387v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.12387",
+  "source_sha256": "e8d4bd6b8d624fa98536a3e0e76e8db97ed5dfff8a9d5723fc36a90c118bd9ca",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Causal-Symbolic Meta-Learning",
+    "research_question": "Causal-Symbolic Meta-Learning",
+    "motivation": "to improve deep learning",
+    "conclusion": "We introduce Causal-Symbolic Meta-Learning (CSML)",
+    "key_insight": "Causal-Symbolic Meta-Learning",
+    "methodology": "Causal-Symbolic Meta-Learning"
+  }
+}

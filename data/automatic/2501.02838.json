@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2501.02838",
+  "doi": null,
+  "title": "Improving GenIR Systems Based on User Feedback",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "e3c80e4badb0c4a83f23b3b9",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2501.02838v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.02838v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.02838",
+  "source_sha256": "a59501dc21c2ab832d15e63f9144c7bedc2e3fa7a40c98383634b7ede57b7f06",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A comprehensive exploration of the ways to improve the GenIR systems based on user feedback.",
+    "research_problem": "Using user feedback in GenIR",
+    "motivation": "to improve the GenIR systems",
+    "contributions": "Towards the evolution of GenIR"
+  }
+}

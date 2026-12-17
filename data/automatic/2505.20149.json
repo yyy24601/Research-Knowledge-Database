@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2505.20149",
+  "doi": null,
+  "title": "Improvement Strategies for Few-Shot Learning in OCT Image Classification of Rare Retinal Diseases",
+  "year": 2025,
+  "venue": "IEEE 14th Global Conference on Consumer Electronics (GCCE)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "e20b8f33fac6df99b19021fe",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2505.20149v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.20149v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.20149",
+  "source_sha256": "6d178d4da70293fb734db946b5884457f8df1b8942166d62916e963790e49958",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A few-shot learning strategy for classifying OCT diagnoses with major and rare classes.",
+    "motivation": "A baseline for augmentation of OCT diagnosis images",
+    "contributions": "Achieving an overall accuracy of 97.85%",
+    "methodology": "GAN-based augmentation strategy",
+    "key_findings": "A baseline for few-shot learning"
+  }
+}

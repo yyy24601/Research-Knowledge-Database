@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2506.18266",
+  "doi": null,
+  "title": "YouTube-Occ: Learning Indoor 3D Semantic Occupancy Prediction from YouTube Videos",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "e24ef1035bfdfdb1e898a111",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2506.18266v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.18266v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.18266",
+  "source_sha256": "9079576fa9367ef501a4373741ce13c5609b00fb059dc4733daa3a4b088bd139",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "3D semantic occupancy prediction",
+    "motivation": "to inspire future research",
+    "key_findings": "YouTube-Occ delivers consistent gains across three mainstream architectures"
+  }
+}

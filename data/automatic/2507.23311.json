@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2507.23311",
+  "doi": null,
+  "title": "Forgetting of task-specific knowledge in model merging-based continual learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "continual-learning",
+    "model-merging"
+  ],
+  "paper_id": "e44a46257fea4cfdade4c8c8",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2507.23311v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.23311v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.23311",
+  "source_sha256": "5f9b55898e134e54693d60e7f8ffcab85c6bee092a73e461b2d1e77ade8f0d6d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We demonstrate that linear merging of models in continuous learning improves shared knowledge and improves unshared task-specific knowledge.",
+    "research_question": "SELECTED FROM SELECTED DATA",
+    "motivation": "to improve shared knowledge",
+    "conclusion": "SELECTED FROM SELECTED DATA",
+    "key_insight": "SELECTED FROM SELECTED DATA",
+    "contributions": "a linear merging of models in the context of continual learning",
+    "methodology": "a linear merging of models in the context of continual learning",
+    "key_findings": "a linear merging of models in the context of continual learning"
+  }
+}

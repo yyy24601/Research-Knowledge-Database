@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2502.00843",
+  "doi": null,
+  "title": "VLM-Assisted Continual learning for Visual Question Answering in Self-Driving",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "e8a9b9843f4515926b068224",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2502.00843v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.00843v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.00843",
+  "source_sha256": "5283c8a330a02131566e18a4fe5e40c8cf11583efe0d5ac92a6f04cffe15feff",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel continuous learning framework for visual question answering in autonomous driving.",
+    "research_problem": "A novel continual learning framework for visual question answering in autonomous driving",
+    "research_question": "A novel continual learning framework for visual question answering in autonomous driving",
+    "motivation": "A novel continuous learning framework for visual question answering",
+    "novelty": "A novel continual learning framework for visual question answering in autonomous driving",
+    "research_gap": "A novel continual learning framework for visual question answering",
+    "key_insight": "A novel continual learning framework for visual question answering in autonomous driving",
+    "contributions": "A novel continual learning framework for visual question answering",
+    "methodology": "A novel continual learning framework",
+    "key_findings": "A novel continual learning framework for visual question answering in autonomous driving"
+  }
+}

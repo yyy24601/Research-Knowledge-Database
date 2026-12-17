@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2504.10229",
+  "doi": null,
+  "title": "ROSFD: Robust Online Streaming Fraud Detection with Resilience to Concept Drift in Data Streams",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "ea48d93c624be9518830c114",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2504.10229v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.10229v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.10229",
+  "source_sha256": "a8cbd9de88bfa0443b105031f0ceca8dbc887c721b0cf1c3ad2d6efce10179f0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A robust online streaming fraud detection framework.",
+    "research_problem": "A robust online streaming fraud detection framework",
+    "research_question": "A robust online streaming fraud detection framework",
+    "motivation": "A robust online streaming fraud detection framework",
+    "novelty": "A robust online streaming fraud detection framework",
+    "conclusion": "A robust online streaming fraud detection framework",
+    "research_gap": "A robust online streaming fraud detection framework",
+    "key_insight": "A robust online streaming fraud detection framework",
+    "contributions": "A robust online streaming fraud detection framework",
+    "methodology": "A robust online streaming fraud detection framework",
+    "key_findings": "A robust online streaming fraud detection framework"
+  }
+}

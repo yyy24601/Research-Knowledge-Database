@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2501.07818",
+  "doi": null,
+  "title": "A Multi-Encoder Frozen-Decoder Approach for Fine-Tuning Large Language Models",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "eadaca601f786f87c7ae7742",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2501.07818v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.07818v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.07818",
+  "source_sha256": "1a1ddb42e827c8778283499d2b6b7465007404a82b9c8d3fd622158b1609ed50",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We investigate the impact of freezing decoders in a multi-task setup comprising diverse natural language tasks.",
+    "research_problem": "The impact of freezing the decoder in a multi-task setup",
+    "research_question": "The impact of freezing the decoder in a multi-task setup",
+    "motivation": "to reduce deployment overhead and enhance portability to novel tasks",
+    "key_insight": "A viable strategy for a broader range of task types",
+    "contributions": "The impact of freezing decoders in a multi-task setup",
+    "methodology": "A multi-task setup"
+  }
+}

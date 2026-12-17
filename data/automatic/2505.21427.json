@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2505.21427",
+  "doi": null,
+  "title": "Policy Induction: Predicting Startup Success via Explainable Memory-Augmented In-Context Learning",
+  "year": 2025,
+  "venue": "IEEE 12th International Conference on Cyber Security and Cloud Computing (CSCloud)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "e1049a1b72181e354754992a",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2505.21427v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.21427v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.21427",
+  "source_sha256": "441812f0b391e6f78ff8615a9fa0c5509296154dc0d81feeee208b98ab72548d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to predict startup success"
+  }
+}

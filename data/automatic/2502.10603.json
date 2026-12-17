@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2502.10603",
+  "doi": null,
+  "title": "Adaptive Neural Networks for Intelligent Data-Driven Development",
+  "year": 2025,
+  "venue": "IEEE Intelligent Vehicles Symposium (IV)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "eb45133d9453f8a7fc9a6de9",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2502.10603v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.10603v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.10603",
+  "source_sha256": "3428c82595e65faf73b1358df646c6a793196c1fbb88e8b0f3c22cee74a73c30",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to integrate machine learning methods into the automotive development lifecycle",
+    "key_insight": "adaptive neural network architecture",
+    "contributions": "A pragmatic and adaptive pipeline for continuous evolution of perception systems in the context of autonomous driving",
+    "methodology": "adaptive neural network architecture"
+  }
+}

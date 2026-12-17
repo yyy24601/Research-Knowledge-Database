@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2511.14082",
+  "doi": null,
+  "title": "Zero-Training Task-Specific Model Synthesis for Few-Shot Medical Image Classification",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "e70e2666c024f6660982104b",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2511.14082v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.14082v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.14082",
+  "source_sha256": "f460779787bcee10bc6a18a0e47c2005dc897bd6ed920eee264e04cd5a4a2b25",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Zero-Training Task-Specific Model Synthesizer",
+    "research_question": "A novel paradigm: Zero-Training Task-Specific Model Synthesis",
+    "motivation": "to overcome the bottleneck of large-scale, meticulously annotated datasets",
+    "research_gap": "A novel paradigm: Zero-Training Task-Specific Model Synthesis",
+    "key_insight": "Zero-Training Task-Specific Model Synthesizer",
+    "contributions": "Zero-Training Task-Specific Model Synthesizer",
+    "methodology": "Semantic-Guided Parameter Synthesizer",
+    "key_findings": "A novel paradigm for task-specific classification"
+  }
+}

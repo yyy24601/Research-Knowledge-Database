@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2507.08607",
+  "doi": null,
+  "title": "BayesTTA: Continual-Temporal Test-Time Adaptation for Vision-Language Models via Gaussian Discriminant Analysis",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "e2afc14838007c894025bd25",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2507.08607v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.08607v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.08607",
+  "source_sha256": "2c242d9589780425e503b424a7086e496748ea67da9b405b4db34f17be30a7de",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "textitContinual-Temporal Test-Time Adaptation (CT-TTA)",
+    "motivation": "to address the problem of continuous test-time adaptation",
+    "research_gap": "limited memory cache restricts long-range distribution modeling"
+  }
+}

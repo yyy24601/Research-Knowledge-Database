@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2512.01970",
+  "doi": null,
+  "title": "Atomic Skills are the Prerequisite: When Reinforcement Learning Synthesizes Compositional Reasoning, and When It Only Amplifies",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "e85a2e8e5189860ad8acff39",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2512.01970v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.01970v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.01970",
+  "source_sha256": "6fd33cda85cf32f5c3b79b60e909678c810d69380ed67f38b33632bdafd4c56b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Reinforcement Learning (RL) merely amplify existing skills, or synthesize novel skills.",
+    "research_problem": "Reinforcement Learning (RL) merely amplify existing skills, or synthesize novel skills",
+    "motivation": "RL bridges this generalization gap",
+    "conclusion": "RL bridges this generalization gap",
+    "research_gap": "RL bridges this generalization gap",
+    "key_insight": "Reinforcement Learning (RL) merely amplify existing skills, or synthesize novel skills",
+    "contributions": "Reinforcement Learning (RL) bridges this generalization gap",
+    "key_findings": "RL bridges this generalization gap"
+  }
+}

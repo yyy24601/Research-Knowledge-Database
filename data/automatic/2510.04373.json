@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2510.04373",
+  "doi": null,
+  "title": "JEF-Hinter: Leveraging Offline Knowledge for Improving Web Agents Adaptation",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "e44437c5defedcaa78794eb5",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2510.04373v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.04373v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.04373",
+  "source_sha256": "0d4bd517ada9303e765827b3badfa2ee432bc5511ff4ee0cc42d937735e1c8de",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Just-in-time Episodic Feedback Hinter",
+    "research_question": "Just-in-time Episodic Feedback Hinter",
+    "motivation": "Just-in-time Episodic Feedback Hinter",
+    "novelty": "Just-in-time Episodic Feedback Hinter",
+    "conclusion": "Just-in-time Episodic Feedback Hinter",
+    "key_insight": "Just-in-time Episodic Feedback Hinter",
+    "contributions": "Just-in-time Episodic Feedback Hinter",
+    "methodology": "Just-in-time Episodic Feedback Hinter",
+    "key_findings": "Just-in-time Episodic Feedback Hinter"
+  }
+}
