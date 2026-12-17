@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "1705.09847",
+  "doi": "10.1016/j.neucom.2020.02.115",
+  "title": "Lifelong Generative Modeling",
+  "year": 2020,
+  "venue": "Neurocomputing",
+  "ccf": "C",
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "c66728b1d1e696bf29fce3e6",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/1705.09847v7",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1705.09847v7",
+  "source_provider": "arxiv",
+  "source_identifier": "1705.09847",
+  "source_sha256": "1ead4f07376b6b1dca8b348928dd7e631e45f6fddc010b988df485ebcc017b6a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A lifelong learning approach to unsupervised generative modeling",
+    "motivation": "to learn multiple consecutive tasks in a sequential manner",
+    "novelty": "A lifelong learning approach to unsupervised generative modeling",
+    "key_insight": "A lifelong learning approach to unsupervised generative modeling",
+    "methodology": "A student-teacher Variational Autoencoder architecture",
+    "key_findings": "A lifelong learning approach to unsupervised generative modeling"
+  }
+}

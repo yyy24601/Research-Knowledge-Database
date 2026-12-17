@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2007.15779",
+  "doi": "10.1145/3458754",
+  "title": "Domain-Specific Language Model Pretraining for Biomedical Natural Language Processing",
+  "year": 2021,
+  "venue": "ACM Transactions on Computing for Healthcare",
+  "ccf": "C",
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "481f3ad5ac40251e432f6934",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2007.15779v6",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2007.15779v6",
+  "source_provider": "arxiv",
+  "source_identifier": "2007.15779",
+  "source_sha256": "a66737928ce4777295b1850a2804d49f2388e76ad9f9298188f5aba670d78d41",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to accelerate research in biomedical NLP",
+    "contributions": "Pretraining language models from scratch results in substantial gains on biomedical NLP tasks",
+    "methodology": "Pretraining language models from scratch"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2103.08637",
+  "doi": "10.1109/taffc.2022.3181033",
+  "title": "Domain-Incremental Continual Learning for Mitigating Bias in Facial Expression and Action Unit Recognition",
+  "year": 2023,
+  "venue": "IEEE Transactions on Affective Computing",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "domain-il"
+  ],
+  "paper_id": "b28b4526e41e35b4581ab219",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2103.08637v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2103.08637v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2103.08637",
+  "source_sha256": "afad59289bb241dc8658e16a6e0173e13be9ab181ea17bb88207b7d3d83ab649",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose the novel use of Continual Learning (CL) as a potent bias mitigation method to enhance the fairness of facial expression recognition systems while guarding against biases arising from skewed data distributions",
+    "motivation": "to improve the fairness of facial expression recognition systems"
+  }
+}

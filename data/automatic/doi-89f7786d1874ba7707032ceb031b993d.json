@@ -1,0 +1,34 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1200/op.2026.22.10_suppl.8",
+  "title": "Catastrophic cost exposure for oral anticancer therapy under marketplace HDHPs.",
+  "year": 2026,
+  "venue": "JCO Oncology Practice",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "221b9a7834040d0477a95cb3",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://doi.org/10.1200/op.2026.22.10_suppl.8",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1200/op.2026.22.10_suppl.8",
+  "source_provider": "crossref",
+  "source_identifier": "10.1200/op.2026.22.10_suppl.8",
+  "source_sha256": "2835f7a9be3f2ed3a61879d84ca5834a2abbd4927ea05a91dfffa0d1a0fd1ab8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "High-deductible health plans in California have a high burden of annual premiums and OAM OOP costs.",
+    "research_problem": "Cost-sharing of brand-name oral anti-cancer medications",
+    "motivation": "to assess catastrophic out-of-pocket expense",
+    "conclusion": "Cost-sharing of brand-name oral anti-cancer medications is at risk for catastrophic out-of-pocket spending under these plans.",
+    "key_insight": "high-deductible health plan status",
+    "contributions": "Cost-sharing of brand-name oral anti-cancer medications",
+    "methodology": "Estimated annual premium and OAM OOP burden by income, county, and plan type"
+  }
+}

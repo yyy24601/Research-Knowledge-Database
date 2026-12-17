@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "1912.08136",
+  "doi": "10.1109/tpami.2019.2963387",
+  "title": "Direction Concentration Learning: Enhancing Congruency in Machine Learning",
+  "year": 2021,
+  "venue": "TPAMI",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "9bd10a7d6d9b0d79a39be77e",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/1912.08136v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1912.08136v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1912.08136",
+  "source_sha256": "9a9f51be7d3dc0fc1100d8257f078a3567ef9d90b245c5e080d820fc3606234e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a Direction Concentration Learning method to improve congruency in the learning process.",
+    "research_problem": "Congruency in a concepts learning process",
+    "motivation": "to improve congruency in a concepts learning process"
+  }
+}

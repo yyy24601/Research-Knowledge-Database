@@ -1,0 +1,31 @@
+{
+  "arxiv_id": null,
+  "doi": "10.26434/chemrxiv.15010987/v1",
+  "title": "Adapting UMA to spin-polarized AQCat25 without catastrophic forgetting with task-gated LoRA",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "0b0065ef463b64f0b00eb405",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://doi.org/10.26434/chemrxiv.15010987/v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.26434/chemrxiv.15010987/v1",
+  "source_provider": "crossref",
+  "source_identifier": "10.26434/chemrxiv.15010987/v1",
+  "source_sha256": "751df74b818254b1d8c4d8e0db650da175678254c249e4b02776d3ba2b5f57db",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A spin-aware, higher-fidelity mode for atoms",
+    "motivation": "to improve adsorption accuracy",
+    "conclusion": "We add a task-specific mode to UMA"
+  }
+}

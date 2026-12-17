@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2309.07117",
+  "doi": "10.1007/s11432-024-4276-4",
+  "title": "PILOT: A Pre-Trained Model-Based Continual Learning Toolbox",
+  "year": 2025,
+  "venue": "Science China Information Sciences",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "foundation-model"
+  ],
+  "paper_id": "b7d0ab2a2813f455f2f00d64",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2309.07117v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2309.07117v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2309.07117",
+  "source_sha256": "189552bfaf228b43ec652cc6b50418aeefd17340402b9fdf70bd4785068c252c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A pre-trained model-based continual learning toolbox.",
+    "motivation": "to develop continual learning algorithms"
+  }
+}

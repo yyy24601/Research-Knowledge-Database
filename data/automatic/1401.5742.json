@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "1401.5742",
+  "doi": "10.1109/tit.2016.2580665",
+  "title": "Diffusion-Based Adaptive Distributed Detection: Steady-State Performance in the Slow Adaptation Regime",
+  "year": 2016,
+  "venue": "IEEE Transactions on Information Theory",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "09e1f4eec4ca979e3ef03ca3",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/1401.5742v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1401.5742v3",
+  "source_provider": "arxiv",
+  "source_identifier": "1401.5742",
+  "source_sha256": "aa1899cfde6d8bbc4e676b1b0ef9e0bde7316e0470f1bbb777008eca1431f1c7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A fundamental scaling law for distributed detection schemes over fully decentralized networks",
+    "motivation": "to enable continuous adaptation and learning"
+  }
+}

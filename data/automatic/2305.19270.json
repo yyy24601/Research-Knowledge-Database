@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2305.19270",
+  "doi": "10.1109/tpami.2025.3540889",
+  "title": "Learning without Forgetting for Vision-Language Models",
+  "year": 2025,
+  "venue": "TPAMI",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "c176fcc18b284681c3f0b905",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2305.19270v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.19270v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.19270",
+  "source_sha256": "39487019359a49d982544f88cf871a9392052cb074dd6cd69e75bcba18e8f914",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "ProjectiOn Fusion (PROOF) is a novel approach to class-incremental learning.",
+    "motivation": "to learn without forgetting",
+    "novelty": "PROOF enables VLMs to learn without forgetting",
+    "conclusion": "PROOF achieves state-of-the-art performance",
+    "key_findings": "ProjectiOn Fusion (PROOF) enables Vision-Language Models to learn without forgetting"
+  }
+}

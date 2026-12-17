@@ -1,0 +1,34 @@
+{
+  "arxiv_id": null,
+  "doi": "10.5753/eniac.2026.28140",
+  "title": "Understanding Catastrophic Forgetting: A Three-Axis Structural Analysis in Class-Incremental Learning",
+  "year": 2026,
+  "venue": "Anais do XXIII Encontro Nacional de Inteligência Artificial e Computacional (ENIAC )",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "3ea4f960b62c6c82a1e342ad",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://doi.org/10.5753/eniac.2026.28140",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.5753/eniac.2026.28140",
+  "source_provider": "crossref",
+  "source_identifier": "10.5753/eniac.2026.28140",
+  "source_sha256": "75fa556c7cc6a74b2ea19e40b9c9745c81a205040c2dab07da0b6724f4bc21bb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A multidimensional evaluation of catastrophic forgetting is proposed.",
+    "research_question": "When, how, and why catastrophic forgetting occurs",
+    "motivation": "to investigate when, how, and why catastrophic forgetting occurs",
+    "contributions": "A multidimensional evaluation is indispensable for accurate diagnoses"
+  }
+}

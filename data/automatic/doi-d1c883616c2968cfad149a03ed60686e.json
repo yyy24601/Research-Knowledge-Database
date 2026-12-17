@@ -1,0 +1,36 @@
+{
+  "arxiv_id": null,
+  "doi": "10.21872/annual2026_15180",
+  "title": "Keypoint-Aware Generative Adversarial Network for Human Parsing and Anomaly Detection",
+  "year": 2026,
+  "venue": "IISE Annual Conference & Expo",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "206711ba04e859abf04a275c",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://doi.org/10.21872/annual2026_15180",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.21872/annual2026_15180",
+  "source_provider": "crossref",
+  "source_identifier": "10.21872/annual2026_15180",
+  "source_sha256": "c8e36d5a10ee9faa201723e594e6e5c2fc943a45fb6e0a566bdc4b98e74b968d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A unified approach to human pose estimate and anomaly detection.",
+    "research_problem": "A unified approach to human pose estimate, human parsing, and anomaly detection",
+    "research_question": "A unified framework for human pose estimate, human parsing, and anomaly detection",
+    "motivation": "to improve inference speed and model accuracy",
+    "conclusion": "A unified framework for human pose estimate, human parsing, and anomaly detection",
+    "contributions": "A unified approach to human pose estimate, human parsing, and anomaly detection",
+    "methodology": "A unified framework for human pose estimate, human parsing, and anomaly detection",
+    "key_findings": "A unified framework for human pose estimate, human parsing, and anomaly detection"
+  }
+}

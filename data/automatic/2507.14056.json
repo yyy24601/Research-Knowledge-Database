@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2507.14056",
+  "doi": "10.1016/j.neunet.2026.109767",
+  "title": "Dynamic gain neuromodulation attenuates stability gaps during continual joint training",
+  "year": 2027,
+  "venue": "Neural Networks",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "3a3704ea837aedf2fd0e538e",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2507.14056v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.14056v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.14056",
+  "source_sha256": "e0effca3c3900b51c03c23f02711d0ef01688696628b88f26338a67dc9a8cb9a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to isolate their causes from other sources of forgetting"
+  }
+}

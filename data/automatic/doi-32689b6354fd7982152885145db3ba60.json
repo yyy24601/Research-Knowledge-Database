@@ -1,0 +1,39 @@
+{
+  "arxiv_id": null,
+  "doi": "10.5753/eries.2026.34863",
+  "title": "Can Sparse Mixture-of-Experts Modularity Mitigate Catastrophic Forgetting in Class-Incremental Learning?",
+  "year": 2026,
+  "venue": "Anais da XI Escola Regional de Informática do Espírito Santo (ERI-ES )",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "compression",
+    "continual-learning",
+    "modular"
+  ],
+  "paper_id": "8d078cdcc737914df90de4d6",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://doi.org/10.5753/eries.2026.34863",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.5753/eries.2026.34863",
+  "source_provider": "crossref",
+  "source_identifier": "10.5753/eries.2026.34863",
+  "source_sha256": "865d0a4e628a79917a7714daa396a2132979e8286f42e6f22f94b6a0532fccf7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A sparse multilayer perceptron with a three-task extension and a three-task extension is a loss-free learning model.",
+    "research_problem": "Sparse Mixture-of-Experts",
+    "motivation": "to investigate the modularity of Sparse Mixture-of-Experts",
+    "novelty": "modularity alone offers no retention advantage",
+    "conclusion": "modularity alone offers no retention advantage",
+    "contributions": "modularity is an effective inductive bias against it in class-incremental learning",
+    "key_findings": "modularity alone offers no retention advantage"
+  }
+}
