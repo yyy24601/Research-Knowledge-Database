@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2503.22006",
+  "doi": null,
+  "title": "Enhancing Domain-Specific Encoder Models with LLM-Generated Data: How to Leverage Ontologies, and How to Do Without Them",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "b70e7690094ded0d9c1be4e9",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2503.22006v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.22006v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.22006",
+  "source_sha256": "1646d01bc0a03cf6856bbd2eb327ad7e070743953035868299781835099d6606",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel approach to pretraining encoder models in specialized domains with limited training data.",
+    "motivation": "to improve model performance in invasion biology"
+  }
+}

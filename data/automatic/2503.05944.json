@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2503.05944",
+  "doi": null,
+  "title": "Enhancing Reasoning with Collaboration and Memory",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "b76673293d099a6e1ef2954e",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2503.05944v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.05944v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.05944",
+  "source_sha256": "2f797a34fddaf32fd9c7f85a8ccb5d1083c1e8c26239685777ad0362df40c9d1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A system for continuous collaborative learning.",
+    "motivation": "to develop a continuous collaborative learning system",
+    "novelty": "Random exemplar selection can often beat more principled approaches",
+    "contributions": "A continuous collaborative learning system",
+    "methodology": "Random, random, and similarity-based retrieval mechanisms",
+    "key_findings": "Random exemplar selection can often beat more principled approaches"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2506.09428",
+  "doi": null,
+  "title": "Improved Supervised Fine-Tuning for Large Language Models to Mitigate Catastrophic Forgetting",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "b728db7885715aa4bfa4ad43",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2506.09428v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.09428v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.09428",
+  "source_sha256": "26f6a2eb97bef1a5d96d11578135bbfce647d3263d1ab50dc8faa78b3c6873e1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the instruction-following capabilities of Large Language Models"
+  }
+}

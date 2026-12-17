@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2511.23152",
+  "doi": null,
+  "title": "Functional Compression as Occam's Razor: Algebraic Complexity from Sensitivity Minimization",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "compression"
+  ],
+  "paper_id": "b3ded31aceb615cee57c85c5",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2511.23152v5",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.23152v5",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.23152",
+  "source_sha256": "97a50803507031c0d4ea19af031b1cc05cd6d14513cd95ad809b92ac032bcb28",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "We ask how continuous learning objectives can favor functional compression"
+  }
+}

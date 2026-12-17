@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2510.13567",
+  "doi": null,
+  "title": "DOLFIN: Balancing Stability and Plasticity in Federated Continual Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "ba374425a185082f0293298f",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2510.13567v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.13567v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.13567",
+  "source_sha256": "bedd0bb2108d5ca1bd3c00a9b358b5853135e60e920f14c623e5cd348c2a82dd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Distributed Online LoRA for Federated INcremental learning method DOLFIN",
+    "key_insight": "Distributed Online LoRA for Federated INcremental learning method DOLFIN",
+    "contributions": "Distributed Online LoRA for Federated INcremental learning method DOLFIN",
+    "methodology": "Distributed Online LoRA for Federated INcremental learning method DOLFIN"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2508.07590",
+  "doi": null,
+  "title": "MSPT: A Lightweight Face Image Quality Assessment Method with Multi-stage Progressive Training",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "bbc66ba2bb5e5f25ebb97fc2",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2508.07590v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.07590v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.07590",
+  "source_sha256": "f5fb2afd3897c056bc6bb444eea1b737351395647435c0bea6bed97fb2549619",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Accurately assessing the perceptual quality of face images",
+    "research_question": "A lightweight face quality assessment network with Multi-Stage Progressive Training",
+    "motivation": "A lightweight face quality assessment network with Multi-Stage Progressive Training",
+    "novelty": "A lightweight face quality assessment network with Multi-Stage Progressive Training",
+    "key_insight": "Multi-Stage Progressive Training",
+    "contributions": "Multi-Stage Progressive Training",
+    "methodology": "Multi-Stage Progressive Training",
+    "key_findings": "A lightweight face quality assessment network with Multi-Stage Progressive Training"
+  }
+}

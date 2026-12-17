@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2510.08659",
+  "doi": null,
+  "title": "Provably Robust Adaptation for Language-Empowered Foundation Models",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "b5030ba585093d8237a574c5",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2510.08659v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.08659v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.08659",
+  "source_sha256": "ab9c3244a6b567292e1546388ec5085c82db578edee58e575bbbb0338872c761",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel language-empowered few-shot classifier for LeFMs.",
+    "research_problem": "Provably robust few-shot classifier for LeFMs",
+    "motivation": "To improve few-shot classification accuracy",
+    "novelty": "Provably robust few-shot classifier",
+    "research_gap": "A novel few-shot classifier for language-empowered foundation models",
+    "key_insight": "Language-empowered Few-shot Certification",
+    "contributions": "Provably robust few-shot classifier",
+    "methodology": "Language-empowered Few-shot Certification"
+  }
+}

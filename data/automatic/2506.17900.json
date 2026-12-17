@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2506.17900",
+  "doi": null,
+  "title": "Leveraging Large Language Model for Intelligent Log Processing and Autonomous Debugging in Cloud AI Platforms",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "b2b13829c9644f82b20d9f91",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2506.17900v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.17900v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.17900",
+  "source_sha256": "16e0caf97e87412d2619403d3e670052aa4a145bab06c8fcdfe54e6f66011a27",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Intelligent Debugger (LLM-ID) is a framework for intelligent log processing and automatic debugging in the cloud environment.",
+    "motivation": "to improve fault location accuracy",
+    "conclusion": "Intelligent Debugger improves the fault location accuracy by 16.2%"
+  }
+}

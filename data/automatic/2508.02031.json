@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2508.02031",
+  "doi": null,
+  "title": "PRIME: Plasticity-Robust Incremental Model for Encrypted Traffic Classification in Dynamic Network Environments",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "b494537fe047e285bfd8eecd",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2508.02031v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.02031v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.02031",
+  "source_sha256": "e61c5813e6fb7697cdcd7b7e3d12dcad3a87dca4fcdb233986161bafc37723c8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel architecture for incremental learning that can increase parameter scale when model plasticity deteriorates.",
+    "motivation": "to improve model effectiveness",
+    "conclusion": "We propose the PRIME architecture to improve the parameter scale of neural networks when the model's plasticity deteriorates.",
+    "contributions": "PRIME architecture can increase parameter scale when model plasticity deteriorates",
+    "key_findings": "PRIME architecture can appropriately increase parameter scale when model's plasticity deteriorates"
+  }
+}

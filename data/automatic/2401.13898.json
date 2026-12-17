@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2401.13898",
+  "doi": null,
+  "title": "Cross-Modal Prototype based Multimodal Federated Learning under Severely Missing Modality",
+  "year": 2025,
+  "venue": "Information Fusion",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "b3e605212f519b6dbce501df",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2401.13898v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2401.13898v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2401.13898",
+  "source_sha256": "57988a589c90a76daf8324099b14f3b58a8d282021dbc1e8ee9ff2e3162fc180",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel approach for multimodal federated learning under severely missing modalities.",
+    "research_problem": "We propose $textbfMultimodal Federated Cross Prototype Learning (MFCPL)$, a novel approach for multimodal federated learning under severely missing modalities.",
+    "motivation": "to improve the overall performance and robustness of multimodal federated learning",
+    "novelty": "We propose a novel approach for multimodal federated learning under severely missing modalities.",
+    "conclusion": "We propose a novel approach for multimodal federated learning under severely missing modalities.",
+    "research_gap": "We propose a novel approach for multimodal federated learning under severely missing modalities.",
+    "key_insight": "We propose $textbfMultimodal Federated Cross Prototype Learning (MFCPL)$, a novel approach for multimodal federated learning under severely missing modalities.",
+    "contributions": "We propose a novel approach for multimodal federated learning under severely missing modalities.",
+    "methodology": "We propose $textbfMultimodal Federated Cross Prototype Learning (MFCPL)$, a novel approach for multimodal federated learning under severely missing modalities.",
+    "key_findings": "We propose a novel approach for multimodal federated learning under severely missing modalities."
+  }
+}

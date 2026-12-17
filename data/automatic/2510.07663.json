@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2510.07663",
+  "doi": null,
+  "title": "Incremental Hybrid Ensemble with Graph Attention and Frequency-Domain Features for Stable Long-Term Credit Risk Modeling",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "b304728f043cd0c33cec316e",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2510.07663v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.07663v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.07663",
+  "source_sha256": "a18d137b95fdc43a40ea404793c8b9c6b7050701ab70ae852da1e59a4b8ad040",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "HYDRA-EI is a hybrid ensemble incremental learning framework that combines multiple models.",
+    "conclusion": "HYDRA-EI improves model stability and generalization"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2405.09569",
+  "doi": null,
+  "title": "Real-Time Forecasting of Pathological Gait via IMU Navigation: A Few-Shot and Generative Learning Framework for Wearable Devices",
+  "year": 2025,
+  "venue": "Discover Electronics",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "b47f968d062afdb97318d9e4",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2405.09569v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.09569v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.09569",
+  "source_sha256": "929f31d4a0ae3f98fd600ce04f048bb947de017930fbb6a79e3307e9348df5af",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "GaitMotion is a novel machine-learning framework for real-time pathological gait analysis.",
+    "motivation": "to improve the accuracy of pathological gait forecasting"
+  }
+}

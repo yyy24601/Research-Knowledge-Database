@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2508.08677",
+  "doi": null,
+  "title": "Multi-level Collaborative Distillation Meets Global Workspace Model: A Unified Framework for OCIL",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "regularization"
+  ],
+  "paper_id": "b99501ce06665ec58b1ecb2d",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2508.08677v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.08677v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.08677",
+  "source_sha256": "cbb830a9a3019b523a545fd3be2d5e3e2e980cf7d2325128148fa991c33f4eee",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "enhancing ensemble learning through a Global Workspace Model",
+    "motivation": "to improve ensemble learning",
+    "contributions": "Enhances ensemble learning through a Global Workspace Model"
+  }
+}

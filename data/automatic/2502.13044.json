@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2502.13044",
+  "doi": null,
+  "title": "Do we still need Human Annotators? Prompting Large Language Models for Aspect Sentiment Quad Prediction",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "b998b171829cc8adc9c68775",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2502.13044v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.13044v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.13044",
+  "source_sha256": "b460ba67513bca35d88087ade62d1163cb8cb5fbd2261d3cae1ab73dc4b8884b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "Aim to improve performance of ASQP models"
+  }
+}

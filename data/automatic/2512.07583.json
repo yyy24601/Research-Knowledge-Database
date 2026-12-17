@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2512.07583",
+  "doi": "10.2139/ssrn.5577090",
+  "title": "Complementary Learning Approach for Text Classification using Large Language Models",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "b7f2866ce024a1164199a2bb",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2512.07583v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.07583v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.07583",
+  "source_sha256": "44023941b9363e183b1b89ca74b3053b2fe7df37f94a8f24a1f088b356e0c84f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A structured methodology that utilizes large language models",
+    "motivation": "to integrate the strengths of scholars and machines while offsetting their respective weaknesses",
+    "novelty": "Integrated strengths of scholars and machines while offsetting their respective weaknesses",
+    "key_insight": "A structured methodology that utilizes large language models",
+    "contributions": "A structured methodology that utilizes large language models"
+  }
+}

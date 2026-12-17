@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2506.17130",
+  "doi": "10.1109/mnet.2025.3582407",
+  "title": "Chain-of-Trust: A Progressive Trust Evaluation Framework Enabled by Generative AI",
+  "year": 2025,
+  "venue": "IEEE Network",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "bae09f2a6e7793056893b80e",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2506.17130v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.17130v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.17130",
+  "source_sha256": "7b7e7d04c12b0bd5b794fad86c8b94ff69a17ca8b1d4558a29b50134340d1336",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel progressive trust evaluation framework is proposed to make better use of misaligned device attribute data.",
+    "research_problem": "A novel progressive trust evaluation framework",
+    "research_question": "A novel progressive trust evaluation framework",
+    "motivation": "A novel progressive trust evaluation framework",
+    "research_gap": "A novel progressive trust evaluation framework",
+    "key_insight": "A novel progressive trust evaluation framework",
+    "contributions": "A novel progressive trust evaluation framework",
+    "methodology": "A novel progressive trust evaluation framework",
+    "key_findings": "A novel progressive trust evaluation framework"
+  }
+}

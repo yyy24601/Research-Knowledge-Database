@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2509.04161",
+  "doi": null,
+  "title": "Wav2DF-TSL: Two-stage Learning with Efficient Pre-training and Hierarchical Experts Fusion for Robust Audio Deepfake Detection",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model",
+    "modular"
+  ],
+  "paper_id": "b42676df5fc617afbbebb85f",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2509.04161v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.04161v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.04161",
+  "source_sha256": "0ea346f58b884eb9d98180a425caa909a4d9dc5e0363086235a6d981b850508a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the accuracy of the ADD task",
+    "methodology": "pre-training and hierarchical expert fusion"
+  }
+}

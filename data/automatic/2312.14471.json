@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2312.14471",
+  "doi": null,
+  "title": "Prototype-based Cross-Modal Object Tracking",
+  "year": 2025,
+  "venue": "Information Fusion",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "b7568fe17c76cd21772b32a3",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2312.14471v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2312.14471v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2312.14471",
+  "source_sha256": "69ed932dfaad1611a9a755d3f78ae7189d5cc5224a0819537579e442f7b2f87a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Cross-modal object tracking",
+    "conclusion": "ProtoTrack is a prototype-based cross-modal object tracker",
+    "research_gap": "Template based tracking methods"
+  }
+}

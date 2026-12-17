@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2506.23210",
+  "doi": null,
+  "title": "Effective Unbounded Drift Control in Heterogeneous Federated Learning: Bayesian Fine-Tuning Using a Reference Model",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "b9f557124922f7ceedea00a6",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2506.23210v6",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.23210v6",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.23210",
+  "source_sha256": "318db0cb344417782a8826b591a28d7dd8f581c9df904df6dfebb558bfd7b5c7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "FedRef achieves superior generalization"
+  }
+}

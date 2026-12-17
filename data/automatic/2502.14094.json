@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2502.14094",
+  "doi": null,
+  "title": "CND-IDS: Continual Novelty Detection for Intrusion Detection Systems",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "b495beff8dcef7565af06e89",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2502.14094v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.14094v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.14094",
+  "source_sha256": "74dddeac87e8bb8da5f278897fd5951202b914c4d66cfb0d2b06bea997a52c74",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A continuous novelty detection IDS framework that combines a learning-based feature extractor with a novelty detector that identifies new cyber attacks",
+    "motivation": "to improve the performance of machine learning"
+  }
+}

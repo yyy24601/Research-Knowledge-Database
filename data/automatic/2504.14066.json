@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2504.14066",
+  "doi": null,
+  "title": "A Baseline for Self-state Identification and Classification in Mental Health Data: CLPsych 2025 Task",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "b736a18429f6ba1f590ece1a",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2504.14066v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.14066v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.14066",
+  "source_sha256": "ee23c115e7f88a73c6ed59840c3eafd876a52dbc23d314b24b47c2fa7d930ff0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A baseline for the CLPsych 2025 A.1 task",
+    "key_insight": "A baseline for the CLPsych 2025 A.1 task",
+    "contributions": "A baseline for the CLPsych 2025 A.1 task"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2506.08641",
+  "doi": null,
+  "title": "Unlocking Pretrained Vision Transformers for Time Series Classification",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "b7ab439c602b47a98b75a803",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2506.08641v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.08641v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.08641",
+  "source_sha256": "9b72e61afc2cc4b07e081eed0652d07d5de0b53aa23cc4b850fa849b5d9c7b07",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the domain and task adaptation of vision foundation models",
+    "conclusion": "We propose Time Vision Transformer (TiViT)"
+  }
+}

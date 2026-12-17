@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2402.00044",
+  "doi": null,
+  "title": "Training microrobots to swim by a large language model",
+  "year": 2025,
+  "venue": "Physical Review Applied",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "b67e16f9c593f357aac572e9",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2402.00044v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.00044v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.00044",
+  "source_sha256": "80c50b98064ee86d9496ac72bd786d4c2b62380f57cdc61721fe342f11aade48",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A simple, unified prompt for two prototypical microrobots for swimming in viscous fluids.",
+    "research_problem": "A few-shot learning approach to training two prototypical microrobots for swimming in viscous fluids",
+    "research_question": "A few-shot learning approach",
+    "motivation": "to train two prototypical microrobots for swimming in viscous fluids",
+    "contributions": "The use of large language models"
+  }
+}

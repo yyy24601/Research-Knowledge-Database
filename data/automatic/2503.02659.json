@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2503.02659",
+  "doi": null,
+  "title": "Put the Space of LoRA Initialization to the Extreme to Preserve Pre-trained Knowledge",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model",
+    "parameter-efficient"
+  ],
+  "paper_id": "b938b9e75cfb1e42831e6292",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2503.02659v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.02659v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.02659",
+  "source_sha256": "fde356ecdb5af8d35cb7dd14f2f9ff2d6cb33436ffddbca8597b90723151cf4a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a method that initializes LoRA in the null space of activations.",
+    "motivation": "to prevent catastrophic forgetting",
+    "novelty": "The space of LoRA initialization is orthogonal to pre-trained knowledge",
+    "research_gap": "The space of LoRA initialization is orthogonal to pre-trained knowledge",
+    "contributions": "preserving pre-trained knowledge"
+  }
+}

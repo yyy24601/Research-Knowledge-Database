@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2508.04676",
+  "doi": null,
+  "title": "GeRe: Towards Efficient Anti-Forgetting in Continual Learning of LLM via General Samples Replay",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "b748eca6bce6cb8355cc1278",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2508.04676v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.04676v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.04676",
+  "source_sha256": "67a1c41bae053972976723e9f777b062396c3e4385b6f6a12d9d55782b045824",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the continuous learning capability of large language models",
+    "contributions": "Enhanced activation states constrained optimization method using threshold-based margin loss"
+  }
+}

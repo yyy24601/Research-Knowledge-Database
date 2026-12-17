@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2501.16720",
+  "doi": null,
+  "title": "One Head Eight Arms: Block Matrix based Low Rank Adaptation for CLIP-based Few-Shot Learning",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "bbaeabf0bd3f20633b52e403",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2501.16720v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.16720v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.16720",
+  "source_sha256": "59eb8f211a67193981039bf5389c827696edca4c2c923ace0bafb0e6355e493a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel Block matrix-based low-rank adaptation framework, Block-LoRA, for fine-tuning Vision-Language Foundation Models on downstream few-shot learning tasks.",
+    "motivation": "To address the challenges of fine-tuning Vision-Language Foundation Models"
+  }
+}

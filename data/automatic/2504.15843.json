@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2504.15843",
+  "doi": null,
+  "title": "Pre-DPO: Improving Data Utilization in Direct Preference Optimization Using a Guiding Reference Model",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "b9dcbb2a8ace04e5ea42a6d5",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2504.15843v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.15843v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.15843",
+  "source_sha256": "26f74df4609d9e0c656acde89e04753c163d81da669d5269da35712c9d0d572b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To improve preference optimization performance",
+    "novelty": "Pre-DPO improves preference optimization performance by leveraging a guiding reference model"
+  }
+}

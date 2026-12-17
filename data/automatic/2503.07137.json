@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2503.07137",
+  "doi": null,
+  "title": "A Comprehensive Survey of Mixture-of-Experts: Algorithms, Theory, and Applications",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "meta-learning",
+    "modular",
+    "multi-task-learning",
+    "survey"
+  ],
+  "paper_id": "b3fd8e7b60e9db1b74bbb379",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2503.07137v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.07137v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.07137",
+  "source_sha256": "09dfa5895356daeb56f595551f1c63fc53355dbf5464056cad51575ed94e3a35",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We introduce the basic design of Mixture of Experts (MoE) models in machine learning paradigms. We explore the algorithm design of MoE in machine learning paradigms.",
+    "motivation": "to provide a comprehensive summary of recent advances in Mixture of Experts",
+    "novelty": "A comprehensive overview of the development of Mixture of Experts models",
+    "conclusion": "We address the challenges of large-scale, multimodal data.",
+    "contributions": "A comprehensive summary of recent advances in Mixture of Experts",
+    "key_findings": "A review of recent advances in Mixture of Experts models",
+    "future_work": "A comprehensive summary of recent advances in Mixture of Experts models"
+  }
+}

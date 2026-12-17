@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2511.16700",
+  "doi": null,
+  "title": "RAG-Driven Data Quality Governance for Enterprise ERP Systems",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "b53b76ac150aadab635af221",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2511.16700v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.16700v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.16700",
+  "source_sha256": "70f900c559000a12a43a39fb6b563db544250001e825b5e214ebebc14320f33e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A modular architecture for enterprise data governance.",
+    "motivation": "A modular architecture for enterprise data governance",
+    "novelty": "A modular architecture for enterprise data governance",
+    "conclusion": "A modular architecture for enterprise data governance",
+    "research_gap": "A modular architecture for enterprise data governance",
+    "key_insight": "A modular architecture for enterprise data governance",
+    "contributions": "A modular architecture for enterprise data governance",
+    "key_findings": "A modular architecture for enterprise data governance"
+  }
+}

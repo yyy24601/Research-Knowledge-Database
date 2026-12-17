@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2511.21409",
+  "doi": null,
+  "title": "Knowledge Distillation for Continual Learning of Biomedical Neural Fields",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "regularization"
+  ],
+  "paper_id": "bb05562fa09d4dc458259bb1",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2511.21409v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.21409v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.21409",
+  "source_sha256": "78b6bd58d126b5bb6da8c297ae0968db82f5d680a109083d4accf9bbdbe1d62b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A strategy to mitigate catastrophic forgetting in neural fields.",
+    "motivation": "to mitigate catastrophic forgetting",
+    "research_gap": "neural fields cannot be easily extended",
+    "contributions": "Knowledge distillation mitigates catastrophic forgetting"
+  }
+}

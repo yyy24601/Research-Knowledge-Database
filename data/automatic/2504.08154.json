@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2504.08154",
+  "doi": null,
+  "title": "Investigating Vision-Language Model for Point Cloud-based Vehicle Classification",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "b2ab6acf64f920527b374d3f",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2504.08154v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.08154v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.08154",
+  "source_sha256": "3535dd620cbb4750d0a17d9596ed405947a023e926442a1f846e56bc88ba4bbe",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel framework that integrates roadside LiDAR point cloud data with vision-language models to facilitate efficient and accurate truck classification",
+    "research_problem": "A novel framework that integrates roadside LiDAR point cloud data with vision-language models to facilitate efficient and accurate truck classification",
+    "research_question": "A novel framework that integrates roadside LiDAR point cloud data with vision-language models to facilitate efficient and accurate truck classification",
+    "conclusion": "A novel framework that integrates roadside LiDAR point cloud data with vision-language models to facilitate efficient and accurate truck classification",
+    "research_gap": "A novel framework that integrates roadside LiDAR point cloud data with vision-language models to facilitate efficient and accurate truck classification",
+    "key_insight": "A novel framework that integrates roadside LiDAR point cloud data with vision-language models to facilitate efficient and accurate truck classification",
+    "contributions": "A novel framework that integrates roadside LiDAR point cloud data with vision-language models to facilitate efficient and accurate truck classification",
+    "methodology": "LiDAR point cloud data",
+    "key_findings": "A novel framework that integrates roadside LiDAR point cloud data with vision-language models to facilitate efficient and accurate truck classification"
+  }
+}

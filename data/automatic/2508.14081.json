@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2508.14081",
+  "doi": null,
+  "title": "Toward Lifelong Learning in Equilibrium Propagation: Sleep-like and Awake Rehearsal for Enhanced Stability",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "replay"
+  ],
+  "paper_id": "b437e76976bed774d8a013b5",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2508.14081v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.14081v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.14081",
+  "source_sha256": "7d0efe164c08d78f6798c2710ea7f14c4adaeaac35a37226d5abe5253e82a614",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A sleep-like replay consolidation algorithm for recurrent neural networks improves the resilience of the network to catastrophic forgetting.",
+    "research_problem": "A sleep-like replay consolidation algorithm for recurrent neural networks",
+    "research_question": "A sleep-like replay consolidation algorithm for recurrent neural networks",
+    "motivation": "to improve RNNs' resilience to catastrophic forgetting",
+    "novelty": "A sleep-like replay consolidation algorithm for EP-trained RNNs",
+    "conclusion": "We propose a sleep-like replay consolidation algorithm for EP-trained RNNs.",
+    "research_gap": "A sleep-like replay consolidation algorithm for EP-trained RNNs",
+    "key_insight": "A sleep-like replay consolidation algorithm for EP-trained RNNs",
+    "contributions": "Improves RNN's resilience to catastrophic forgetting",
+    "methodology": "Sleep-like replay consolidation",
+    "key_findings": "A sleep-like replay consolidation algorithm for EP-trained RNNs"
+  }
+}

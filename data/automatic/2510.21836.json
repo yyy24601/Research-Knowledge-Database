@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2510.21836",
+  "doi": null,
+  "title": "COLA: Continual Learning via Autoencoder Retrieval of Adapters",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "parameter-efficient"
+  ],
+  "paper_id": "b73f6ee760fcd8ed3c33bf57",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2510.21836v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.21836v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.21836",
+  "source_sha256": "799e632efa22b763c591fc96f8162294d35cf55d49c70d8b365d85c9d6f98395",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "COLA is a novel framework for continuous learning of large language models.",
+    "conclusion": "COLA overcomes catastrophic forgetting"
+  }
+}

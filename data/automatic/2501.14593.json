@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2501.14593",
+  "doi": null,
+  "title": "Geometric Mean Improves Loss For Few-Shot Learning",
+  "year": 2025,
+  "venue": "IEEE International Conference on Image Processing (ICIP)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "b6088a00fcbd3113c3629e85",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2501.14593v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.14593v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.14593",
+  "source_sha256": "7011a2c202f9cebdfb6b5e316c515b8a7aadd0319291d068c0ea5fb561c40533",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel FSL loss based on emphgeometric mean to embed discriminative metric into deep features.",
+    "research_problem": "A novel FSL loss based on emphgeometric mean",
+    "research_question": "A novel FSL loss based on emphgeometric mean",
+    "motivation": "A novel loss based on geometric mean to embed discriminative metric into deep features",
+    "novelty": "A novel FSL loss based on emphgeometric mean to embed discriminative metric into deep features",
+    "key_insight": "A novel FSL loss based on emphgeometric mean",
+    "contributions": "A novel FSL loss based on emphgeometric mean",
+    "methodology": "A novel FSL loss based on emphgeometric mean",
+    "key_findings": "A novel FSL loss based on emphgeometric mean"
+  }
+}

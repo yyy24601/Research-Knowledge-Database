@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2506.08021",
+  "doi": null,
+  "title": "FlowBERT: Prompt-tuned BERT for variable flow field prediction",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "b4abf264fd238606c9ad08cb",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2506.08021v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.08021v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.08021",
+  "source_sha256": "0abb1b04793a0eca61b8162e3c38c3bdc9d93dcfd4711c6e0b4fdfdca562b3f2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A knowledge transfer framework for fluid dynamics prediction",
+    "motivation": "to improve prediction accuracy",
+    "novelty": "Compared to traditional transformer models, our approach outperforms conventional transformer models in few-shot learning scenarios while maintaining over 90% accuracy.",
+    "key_insight": "Knowledge transfer from large language model",
+    "contributions": "Knowledge transfer from large language model",
+    "methodology": "Knowledge transfer from large language model",
+    "key_findings": "FlowBERT improves prediction time to seconds while maintaining over 90% accuracy"
+  }
+}

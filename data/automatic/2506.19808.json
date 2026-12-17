@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2506.19808",
+  "doi": null,
+  "title": "ProtoSolo: Interpretable Image Classification via Single-Prototype Activation",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "b4cb4c371cb7a4075637ff28",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2506.19808v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.19808v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.19808",
+  "source_sha256": "1f77ad5f87cd15b48ccaf74e95ad40d5b8f3edc5518edcc75ff4c72eeb9a1581",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "ProtoSolo is an interpretable deep architecture for image classification that enables the use of only a single prototype to complete the classification.",
+    "motivation": "to improve the transparency of deep learning image classification"
+  }
+}

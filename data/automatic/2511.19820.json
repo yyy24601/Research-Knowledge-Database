@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2511.19820",
+  "doi": null,
+  "title": "CropVLM: Learning to Zoom for Fine-Grained Vision-Language Perception",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "b336b697f8d29547a74bce27",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2511.19820v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.19820v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.19820",
+  "source_sha256": "5507c5efeedcd3e6dc266a847e18675cd31a6cbd250ee3a37ec989f088afd6b0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A low-cost method for improving performance of vision-language models.",
+    "research_question": "A low-cost method for boosting performance",
+    "key_findings": "A low-cost method for boosting performance"
+  }
+}

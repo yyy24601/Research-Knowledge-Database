@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2509.13672",
+  "doi": null,
+  "title": "CL$^2$GEC: A Multi-Discipline Benchmark for Continual Learning in Chinese Literature Grammatical Error Correction",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "b168587aa93604b9b774bc0a",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2509.13672v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.13672v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.13672",
+  "source_sha256": "54368ee74c8a0a4b4a683a1b52cadfcce4766271d567cd2c3566b25b08b7adb7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Continual Learning Benchmark for Chinese Literature Grammatical Error Correction",
+    "research_question": "Continual Learning benchmark for Chinese Literature Grammatical Error Correction",
+    "motivation": "Continual Learning Benchmark for Chinese Literature Grammatical Error Correction",
+    "novelty": "Continual Learning Benchmark for Chinese Literature Grammatical Error Correction",
+    "research_gap": "Continual Learning Benchmark for Chinese Literature Grammatical Error Correction",
+    "contributions": "Continual Learning for Chinese Literature Grammatical Error Correction",
+    "key_findings": "Continual Learning for Chinese Literature Grammatical Error Correction",
+    "future_work": "Continual Learning Benchmark for Chinese Literature Grammatical Error Correction"
+  }
+}

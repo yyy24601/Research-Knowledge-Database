@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2503.23795",
+  "doi": null,
+  "title": "Trajectory Planning for Automated Driving using Target Funnels",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "b567c7698e079546d57024c4",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2503.23795v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.23795v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.23795",
+  "source_sha256": "5bd1d5de825b3e82bb2755985c481585ad58b6fd80f6673a16f039eb8c5e5078",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A predictive trajectory planning algorithm with a novel objective function",
+    "motivation": "A novel objective function",
+    "conclusion": "A novel objective function: tracking a series of target reference sets",
+    "methodology": "A predictive trajectory planning algorithm"
+  }
+}

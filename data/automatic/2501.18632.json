@@ -1,0 +1,41 @@
+{
+  "arxiv_id": "2501.18632",
+  "doi": null,
+  "title": "Towards Safe AI Clinicians: A Comprehensive Study on Large Language Model Jailbreaking in Healthcare",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "domain-adaptation",
+    "foundation-model"
+  ],
+  "paper_id": "b918c25552ce89ef1f67e646",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2501.18632v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.18632v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.18632",
+  "source_sha256": "9afaa9c33aac50502fe7d8df73db4985a97d7ef2e4b4938301df5b6b5729c8ff",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A Continual Fine-Tuning (CFT) approach to evaluating large language models in clinical practice.",
+    "research_problem": "A systematic assessment of the vulnerabilities of seven large language models to three advanced black-box jailbreaking techniques within medical contexts.",
+    "research_question": "A systematic review of seven large language models to three advanced black-box jailbreaking techniques within medical contexts.",
+    "motivation": "to evaluate the safety and reliability of large language models",
+    "novelty": "A Continual Fine-Tuning (CFT) attack method evaluation",
+    "conclusion": "A Continual Fine-Tuning (CFT) strategy for defending against medical adversarial attacks",
+    "research_gap": "A systematic review of the vulnerability of large language models to three advanced black-box jailbreaking techniques",
+    "key_insight": "A domain-adapted agentic evaluation pipeline",
+    "contributions": "A systematic review of the vulnerability of large language models to three advanced black-box jailbreaking techniques",
+    "methodology": "A Continual Fine-Tuning (CFT) attack method evaluation",
+    "key_findings": "A systematic review of the vulnerability of large language models to three advanced black-box jailbreaking techniques"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2502.08860",
+  "doi": null,
+  "title": "Brain in the Dark: Design Principles for Neuromimetic Inference under the Free Energy Principle",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "bb7740f82509c8c32ed59304",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2502.08860v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.08860v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.08860",
+  "source_sha256": "5fe727e5cada6908b7032714dfacc2535ff9c8316566bbc73231d0884245e42d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A framework for neuromimetic deep learning",
+    "motivation": "AI researchers to explore neuromimetic deep learning",
+    "conclusion": "The Free Energy Principle"
+  }
+}

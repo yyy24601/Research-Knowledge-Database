@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2508.15213",
+  "doi": null,
+  "title": "Select to Know: An Internal-External Knowledge Self-Selection Framework for Domain-Specific Question Answering",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "b5cee8796880782f46ca3fa9",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2508.15213v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.15213v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.15213",
+  "source_sha256": "7ca2b14e4e2dc906fd4e4e64bc034caf19f64c1680408b1cd18fad95ebf1b961",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve knowledge acquisition",
+    "conclusion": "We propose Selct2Know (S2K)"
+  }
+}
