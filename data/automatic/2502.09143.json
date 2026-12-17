@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2502.09143",
+  "doi": null,
+  "title": "Feature-based Graph Attention Networks Improve Online Continual Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "3ec8077ff7375e629a206e20",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2502.09143v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.09143v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.09143",
+  "source_sha256": "ce5b18228f4da439f1ba1a6c82bcf1690e510f4d782296800e9167a223500d93",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel online continual learning framework based on Graph Attention Networks",
+    "motivation": "A novel online continual learning framework based on Graph Attention Networks",
+    "novelty": "A novel online continual learning framework based on Graph Attention Networks",
+    "research_gap": "A novel online continual learning framework based on Graph Attention Networks",
+    "key_insight": "A novel online continual learning framework based on Graph Attention Networks",
+    "contributions": "A novel online continual learning framework based on Graph Attention Networks",
+    "methodology": "A novel online continual learning framework based on Graph Attention Networks",
+    "key_findings": "A novel online continual learning framework based on Graph Attention Networks"
+  }
+}

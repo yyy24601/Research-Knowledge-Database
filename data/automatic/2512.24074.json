@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2512.24074",
+  "doi": null,
+  "title": "Balanced Hierarchical Contrastive Learning with Decoupled Queries for Fine-grained Object Detection in Remote Sensing Images",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "3ad513fcfc4276f0ff6b85d4",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2512.24074v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.24074v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.24074",
+  "source_sha256": "d94cc8a161cc6fde76a4694a38897b6f68eb2315a497df84c5fec6802de31dda",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A balanced hierarchical contrastive loss combined with a decoupled learning strategy",
+    "research_question": "A balanced hierarchical contrastive loss combined with a decoupled learning strategy",
+    "motivation": "A balanced hierarchical contrastive loss combined with a decoupled learning strategy",
+    "novelty": "A balanced hierarchical contrastive loss combined with a decoupled learning strategy",
+    "research_gap": "A balanced hierarchical contrastive loss combined with a decoupled learning strategy",
+    "contributions": "A balanced hierarchical contrastive loss combined with a decoupled learning strategy",
+    "key_findings": "A balanced hierarchical contrastive loss combined with a decoupled learning strategy"
+  }
+}

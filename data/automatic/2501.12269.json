@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2501.12269",
+  "doi": null,
+  "title": "Benchmarking Image Perturbations for Testing Automated Driving Assistance Systems",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "3f2aed050b88b0fe6a75d0b7",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2501.12269v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.12269v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.12269",
+  "source_sha256": "cd1ca180aff8b89c9b62ed45f7d00243122189799708d73577ffd42de485d035",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A systematic review of the literature, identifying 38 categories of image perturbations, and evaluating their effectiveness in revealing failures in two different ADAS perception systems.",
+    "research_problem": "A systematic review of the literature",
+    "research_question": "A comprehensive empirical evaluation of image perturbations",
+    "motivation": "to validate and improve the robustness and generalization of Advanced Driver Assistance Systems",
+    "novelty": "A systematic review of the literature",
+    "conclusion": "We evaluate the robustness and generalization of ADAS perception systems.",
+    "research_gap": "A systematic review of the literature",
+    "key_insight": "A comprehensive empirical evaluation of image perturbations",
+    "contributions": "Evaluation of Image Perturbations",
+    "key_findings": "A comprehensive empirical evaluation of image perturbations"
+  }
+}

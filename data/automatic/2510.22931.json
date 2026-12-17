@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2510.22931",
+  "doi": null,
+  "title": "Robust Uncertainty Quantification for Self-Evolving Large Language Models via Continual Domain Pretraining",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model",
+    "uncertainty"
+  ],
+  "paper_id": "3cc5ece0b0e6b215bc9f5163",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2510.22931v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.22931v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.22931",
+  "source_sha256": "fef97ef851e60d93d66038e42459cbf313bf07ef5041f1f2243456cec70c27ad",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose an adaptive rejection and non-exchangeable Conformal Prediction framework to improve the effectiveness and reliability of Conformal Prediction under CDP scenarios.",
+    "research_problem": "adaptive rejection and non-exchangeable Conformal Prediction",
+    "motivation": "to improve the effectiveness and reliability of Conformal Prediction under CDP scenarios",
+    "conclusion": "We propose an adaptive rejection and non-exchangeable Conformal Prediction framework."
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2501.07382",
+  "doi": null,
+  "title": "Information-Theoretic Dual Memory System for Continual Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "4138dc56318713e038e9e38c",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2501.07382v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.07382v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.07382",
+  "source_sha256": "1289fefda99ab4e7e05dbdec3475a00a057b1632092fbc816b4e8665eb453e3b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel dual memory system for continuous learning.",
+    "research_problem": "Continuously acquiring new knowledge from a dynamic environment",
+    "research_question": "A novel dual memory system",
+    "motivation": "to tackle continual learning",
+    "novelty": "The information-theoretic dual memory system",
+    "key_insight": "Information-Theoretic Dual Memory System",
+    "contributions": "The authors propose an innovative dual memory system",
+    "methodology": "A novel information-theoretic memory optimization strategy"
+  }
+}

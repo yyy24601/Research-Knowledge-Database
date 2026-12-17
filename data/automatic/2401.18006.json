@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2401.18006",
+  "doi": null,
+  "title": "EEG-GPT: Exploring Capabilities of Large Language Models for EEG Classification and Interpretation",
+  "year": 2025,
+  "venue": "12th International IEEE/EMBS Conference on Neural Engineering (NER)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "2fe06a4113ec6c6cd8500392",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2401.18006v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2401.18006v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2401.18006",
+  "source_sha256": "2b9f1c54d0a26c9152877531c073e16f89abd53e28889a5804f454315d214cb9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "EEG-GPT is a unifying approach to electroencephalography classification that leverages advances in large language models."
+  }
+}

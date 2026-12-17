@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2510.12843",
+  "doi": null,
+  "title": "Local Timescale Gates for Timescale-Robust Continual Spiking Neural Networks",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "4131028845345f18b2e0750b",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2510.12843v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.12843v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.12843",
+  "source_sha256": "f4b3938cea94193dbca4cf0d4f7aed2e73f50f3bd8551fc2ade0599029d7687f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Local Timescale Gating (LT-Gate)",
+    "novelty": "Local Timescale Gating (LT-Gate) can substantially enhance continual learning in Spiking neural networks",
+    "research_gap": "Local Timescale Gating (LT-Gate)",
+    "contributions": "Local Timescale Gating (LT-Gate) can substantially enhance continual learning in Spiking neural networks",
+    "key_findings": "Local Timescale Gating (LT-Gate) can substantially enhance continual learning in Spiking neural networks"
+  }
+}

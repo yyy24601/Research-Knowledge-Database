@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2503.24102",
+  "doi": null,
+  "title": "Is Small Language Model the Silver Bullet to Low-Resource Languages Machine Translation?",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "3ebb231ce6f5be0df3539fdf",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2503.24102v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.24102v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.24102",
+  "source_sha256": "90311d32e198d64e883301542242c035c5094e42a567ec157b61a99471ddb159",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Large Language Models in Low-Resource Languages",
+    "motivation": "to improve LRL translation systems",
+    "novelty": "Improved translation performance of English to Luxembourgish (EN to LB)",
+    "conclusion": "Improved translation performance of English to Luxembourgish (EN to LB)",
+    "contributions": "Improved translation quality of low-resource languages",
+    "key_findings": "Improved translation performance of English to Luxembourgish (EN to LB)"
+  }
+}

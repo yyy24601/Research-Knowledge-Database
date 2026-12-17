@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2507.22041",
+  "doi": null,
+  "title": "Shallow Deep Learning Can Still Excel in Fine-Grained Few-Shot Learning",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "3cb99d7da699440d193ab1a6",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2507.22041v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.22041v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.22041",
+  "source_sha256": "fce22fd3c6ef142bc91218ab172f0bd7c6f6303edbfb5af270661fcd21219811",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a location-aware constellation network (LCN-4) that can effectively encode few-shot instances and integrate spatial feature fusion, feature clustering, and recessive feature location.",
+    "research_problem": "We propose a location-aware constellation network (LCN-4) that can effectively encode few-shot instances and integrate spatial feature fusion, feature clustering, and recessive feature location.",
+    "motivation": "We propose a location-aware constellation network (LCN-4) that can effectively encode and integrate spatial feature fusion, feature clustering, and recessive feature location.",
+    "conclusion": "We propose a location-aware constellation network (LCN-4) that can effectively encode and integrate spatial feature fusion, feature clustering, and recessive feature location.",
+    "contributions": "We propose a location-aware constellation network (LCN-4) that can effectively encode and integrate spatial feature fusion, feature clustering, and recessive feature location.",
+    "methodology": "Location-aware constellation network"
+  }
+}

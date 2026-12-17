@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2503.22068",
+  "doi": null,
+  "title": "A Proposal for Networks Capable of Continual Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "3b8e5613519453eb158419e3",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2503.22068v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.22068v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.22068",
+  "source_sha256": "e98b2be31a5e57388d8a3eb03fd13fbf03833da7882d121659c7644e041ae718",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Modelleyen is a novel approach to continuous learning that achieves continuous learning without relying on sample replay or predefined task boundaries.",
+    "motivation": "to improve continuous learning"
+  }
+}

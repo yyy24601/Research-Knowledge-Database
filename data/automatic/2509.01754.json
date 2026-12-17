@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2509.01754",
+  "doi": null,
+  "title": "TransMatch: A Transfer-Learning Framework for Defect Detection in Laser Powder Bed Fusion Additive Manufacturing",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "meta-learning"
+  ],
+  "paper_id": "3c188029bbfcb7d9d17f5811",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2509.01754v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.01754v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.01754",
+  "source_sha256": "2444e44f94f7639e56d498e1ddf15c33db782324540bbcc15e4a73f3f8629806",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "TransMatch is a novel transfer learning framework that circumvents the limitations of previous meta-learning approaches."
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2511.13351",
+  "doi": null,
+  "title": "Dual-LoRA and Quality-Enhanced Pseudo Replay for Multimodal Continual Food Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "parameter-efficient",
+    "replay"
+  ],
+  "paper_id": "3c64e4dcd43a1ad2029aefd9",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2511.13351v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.13351v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.13351",
+  "source_sha256": "ee76151541746ab913f9265250e3b5a6fbfe282027a4d3862038827c244910c3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel continual learning framework for multimodal food learning",
+    "motivation": "to improve the reliability of replay data",
+    "research_gap": "A novel continual learning framework for multimodal food learning",
+    "key_insight": "A novel continual learning framework for multimodal food learning",
+    "contributions": "A novel continual learning framework for multimodal food learning",
+    "methodology": "A novel continual learning framework for multimodal food learning"
+  }
+}

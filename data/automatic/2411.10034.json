@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2411.10034",
+  "doi": null,
+  "title": "EveGuard: Defeating Vibration-based Side-Channel Eavesdropping with Audio Adversarial Perturbations",
+  "year": 2025,
+  "venue": "IEEE Symposium on Security and Privacy (SP)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "3d8ffef485f8622605f2f777",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2411.10034v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2411.10034v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2411.10034",
+  "source_sha256": "337c24d95b11544d5f6622f9ac94e08234cd78ed11920679086737c92a2eae57",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "EveGuard effectively suppresses sensor-based eavesdropping while maintaining high audio quality"
+  }
+}

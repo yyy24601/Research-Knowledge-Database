@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2507.21109",
+  "doi": null,
+  "title": "Task-Focused Consolidation with Spaced Recall: Making Neural Networks Learn like College Students",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "regularization"
+  ],
+  "paper_id": "3fc6835d238cfa3906a47989",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2507.21109v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.21109v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.21109",
+  "source_sha256": "434596716d0cd6c37cc0de090292d553a1dacf87f2e43882c63a7ae86ea2d5a5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel continual learning approach inspired by human learning strategies.",
+    "research_problem": "A novel continual learning approach inspired by human learning strategies",
+    "research_question": "A novel continual learning approach inspired by human learning strategies",
+    "motivation": "A novel continual learning approach inspired by human learning strategies",
+    "novelty": "A novel continual learning approach inspired by human learning strategies",
+    "conclusion": "A novel continual learning approach inspired by human learning strategies",
+    "research_gap": "A novel continual learning approach inspired by human learning strategies",
+    "key_insight": "A novel continual learning approach inspired by human learning strategies",
+    "contributions": "A novel continual learning approach inspired by human learning strategies",
+    "methodology": "Task-Focused Consolidation with Spaced Recall",
+    "key_findings": "A novel continual learning approach inspired by human learning strategies"
+  }
+}

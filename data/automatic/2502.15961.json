@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2502.15961",
+  "doi": null,
+  "title": "IA-TIGRIS: An Incremental and Adaptive Sampling-Based Planner for Online Informative Path Planning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "3fdf6f0cbf15425f3b7d5931",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2502.15961v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.15961v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.15961",
+  "source_sha256": "718be4fdcaff35ab05c1f042aa6e2ed0b7f95d0659216b960a6b2df7cd3a7d8a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to optimize planning paths",
+    "novelty": "IA-TIGRIS generates higher-quality paths compared to baseline methods",
+    "conclusion": "IA-TIGRIS generates higher-quality paths compared to baseline methods",
+    "key_findings": "38% improvement in information gain compared to baseline methods"
+  }
+}

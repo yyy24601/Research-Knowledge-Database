@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2512.14755",
+  "doi": null,
+  "title": "SkyCap: Bitemporal VHR Optical-SAR Quartets for Amplitude Change Detection and Foundation-Model Evaluation",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "2fc005e214a07ea804b3c1cf",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2512.14755v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.14755v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.14755",
+  "source_sha256": "0de07e6e660dcfbfee70dea4d5aa8370e1f8e20e6d9875659e3be18fa760af91",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We evaluate foundation models on VHR SAR ACD using optical-to-SAR label transfer.",
+    "research_problem": "SAR amplitude change detection",
+    "motivation": "to evaluate foundation models on VHR SAR ACD",
+    "novelty": "We use optical-to-SAR label transfer to obtain SAR amplitude change detection labels without requiring SAR-expert annotations",
+    "contributions": "We use optical-to-SAR label transfer to obtain SAR amplitude change detection labels",
+    "methodology": "SAR-specific foundation models"
+  }
+}

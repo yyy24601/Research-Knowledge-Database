@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2502.01427",
+  "doi": null,
+  "title": "Structural features of the fly olfactory circuit mitigate the stability-plasticity dilemma in continual learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "3185ae51bc793225cc182053",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2502.01427v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.01427v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.01427",
+  "source_sha256": "18a1786f0041157943a67221ff8a38bbaf62f0b20098ee4459539a49d8c5d40b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A minimal model of the fly olfactory circuit to address the biological strategies that support continual learning.",
+    "motivation": "A minimal model of the fly olfactory circuit",
+    "novelty": "The Fly Model enhances memory stability and learning plasticity",
+    "conclusion": "The Fly Model enhances memory stability and learning plasticity",
+    "research_gap": "A minimal model of the fly olfactory circuit",
+    "contributions": "The Fly Model enhances memory stability and learning plasticity",
+    "key_findings": "The Fly Model enhances both memory stability and learning plasticity"
+  }
+}

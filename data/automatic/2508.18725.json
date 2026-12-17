@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2508.18725",
+  "doi": null,
+  "title": "Toward Edge General Intelligence with Agentic AI and Agentification: Concepts, Technologies, and Future Directions",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "3fa2d794a0e51a70eb8af535",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2508.18725v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.18725v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.18725",
+  "source_sha256": "87cea48dc9c20f01fee0017399ba6ca71649d7d8e72cec81f968c33bf3658257",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A comprehensive survey of Agentic AI and agentification frameworks for edge general intelligence.",
+    "research_question": "A comprehensive survey dedicated to Agentic AI and agentification frameworks tailored specifically for edge general intelligence",
+    "motivation": "A comprehensive survey dedicated to Agentic AI and agentification frameworks tailored specifically for edge general intelligence",
+    "novelty": "A comprehensive survey dedicated to Agentic AI and agentification frameworks tailored specifically for edge general intelligence",
+    "conclusion": "A comprehensive survey dedicated to Agentic AI and agentification frameworks tailored specifically for edge general intelligence",
+    "research_gap": "A comprehensive survey dedicated to Agentic AI and agentification frameworks tailored specifically for edge general intelligence",
+    "contributions": "A comprehensive survey dedicated to Agentic AI and agentification frameworks tailored specifically for edge general intelligence",
+    "key_findings": "A comprehensive survey dedicated to Agentic AI and agentification frameworks tailored specifically for edge general intelligence",
+    "future_work": "A comprehensive survey dedicated to Agentic AI and agentification frameworks tailored specifically for edge general intelligence"
+  }
+}

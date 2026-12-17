@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2508.03175",
+  "doi": "10.1109/taslpro.2025.3587436",
+  "title": "Adaptive Sparse Softmax: An Effective and Efficient Softmax Variant",
+  "year": 2025,
+  "venue": "IEEE Transactions on Audio, Speech and Language Processing",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "compression"
+  ],
+  "paper_id": "3a8637fbbbab58e90938d9ba",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2508.03175v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.03175v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.03175",
+  "source_sha256": "a3dd3c36ee26bcac853fc1e0de335cc1c884497230d91da4cb71951b840b4c96",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To solve the above weaknesses"
+  }
+}

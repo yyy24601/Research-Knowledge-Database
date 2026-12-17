@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2503.24088",
+  "doi": null,
+  "title": "A Plasticity-Aware Method for Continual Self-Supervised Learning in Remote Sensing",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "2fe244c88137f533e9dc7431",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2503.24088v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.24088v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.24088",
+  "source_sha256": "44a9ce2fe27f80e1803603ac938665d5b25c00b716c53c2b058969554cc3bbc3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Continual self-supervised learning (CSSL) methods",
+    "motivation": "to learn tasks sequentially, while achieving high learning plasticity",
+    "research_gap": "Continual self-supervised learning",
+    "methodology": "A knowledge distillation strategy with an integrated decoupling mechanism"
+  }
+}

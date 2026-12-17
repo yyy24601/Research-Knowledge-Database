@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2503.24259",
+  "doi": "10.1002/wics.70040",
+  "title": "Advances in Continual Graph Learning for Anti-Money Laundering Systems: A Comprehensive Review",
+  "year": 2025,
+  "venue": "WIREs Computational Statistics",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "4062d9b438b6a83c38dc74b7",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2503.24259v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.24259v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.24259",
+  "source_sha256": "8eef2bba1d10f8861951c095c586d1877a7abef8d1d512cb85a92c39dfae3d2b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We review state-of-the-art continual graph learning approaches for AML applications.",
+    "research_problem": "Continuous graph learning for AML",
+    "research_question": "Continual graph learning for AML",
+    "motivation": "to improve current anti-money laundering practices",
+    "research_gap": "Continual graph learning for AML",
+    "future_work": "Continual graph learning for money laundering"
+  }
+}

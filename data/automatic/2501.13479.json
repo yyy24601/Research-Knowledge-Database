@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2501.13479",
+  "doi": null,
+  "title": "Adaptive Few-Shot Learning (AFSL): Tackling Data Scarcity with Stability, Robustness, and Versatility",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "domain-adaptation",
+    "few-shot-learning",
+    "meta-learning"
+  ],
+  "paper_id": "3c0a687a06c7c616db6ec561",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2501.13479v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.13479v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.13479",
+  "source_sha256": "a2c3dcd0c646e5e2a5cdcd285b9c1680f5655a2c1a8b76dfcfc4b12783839e82",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Adaptive Few-Shot Learning (AFSL) is a framework that integrates advances in meta-learning, domain alignment, noise resilience, and multi-modal integration.",
+    "research_problem": "Adaptive Few-Shot Learning",
+    "research_question": "Adaptive Few-Shot Learning",
+    "motivation": "Adaptive Few-Shot Learning",
+    "novelty": "Adaptive Few-Shot Learning",
+    "research_gap": "Adaptive Few-Shot Learning",
+    "key_insight": "Adaptive Few-Shot Learning",
+    "contributions": "Adaptive Few-Shot Learning",
+    "methodology": "Adaptive Few-Shot Learning",
+    "key_findings": "Adaptive Few-Shot Learning"
+  }
+}

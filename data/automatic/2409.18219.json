@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2409.18219",
+  "doi": null,
+  "title": "Packet Inspection Transformer: A Self-Supervised Journey to Unseen Malware Detection with Few Samples",
+  "year": 2025,
+  "venue": "IEEE Access",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "3f0ac00de47857000e025bc6",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2409.18219v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.18219v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.18219",
+  "source_sha256": "334b71f258c5041e527a4ddb9021cea6e9f683d09f46c24d53f4e3b60f4fed5a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Self-supervised learning for malware detection",
+    "research_question": "A self-supervised approach to malware detection and network traffic classification",
+    "motivation": "to improve network security",
+    "novelty": "A self-supervised approach to deep packet inspection",
+    "conclusion": "We propose a self-supervised approach to deep packet inspection and propose a novel malware detection algorithm based on self-supervised learning.",
+    "contributions": "Self-supervised learning for malware detection",
+    "key_findings": "A self-supervised approach to malware detection"
+  }
+}

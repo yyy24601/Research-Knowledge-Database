@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2510.18723",
+  "doi": null,
+  "title": "Bayesian Low-Rank Factorization for Robust Model Adaptation",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "3d3cb1115891d366b8754fe0",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2510.18723v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.18723v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.18723",
+  "source_sha256": "207f717993bc4cf87f8ebd5884407d4891eb8314d136fb387d884340f9276e7a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Bayesian factorized adapters for speech foundation models",
+    "research_question": "Bayesian factorized adapters for speech foundation models",
+    "motivation": "to improve speech foundation models without sacrificing generalization",
+    "novelty": "Bayesian factorized adapters for speech foundation models",
+    "conclusion": "Bayesian factorized adapters for speech foundation models",
+    "research_gap": "Bayesian factorized adapters for speech foundation models",
+    "key_insight": "Bayesian factorized adapters for speech foundation models",
+    "contributions": "Bayesian factorized adapters for speech foundation models",
+    "key_findings": "Bayesian factorized adapters for speech foundation models"
+  }
+}

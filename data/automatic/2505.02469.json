@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2505.02469",
+  "doi": null,
+  "title": "Efficient Continual Learning in Keyword Spotting using Binary Neural Networks",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "40291e420b062d96a11a7e9e",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2505.02469v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.02469v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.02469",
+  "source_sha256": "2a792349ba35a90c129424215d8e5646550489891405893bb3890015b0ac4d90",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A Continual Learning Approach for Keyword Spotting",
+    "research_problem": "Continual Learning for Keyword Spotting",
+    "research_question": "A Continual Learning (CL) approach for keyword spotting",
+    "motivation": "A Continual Learning Approach for Keyword Spotting",
+    "novelty": "A Continual Learning Approach for Keyword Spotting",
+    "conclusion": "A Continual Learning Approach for Keyword Spotting",
+    "research_gap": "A Continual Learning Approach for Keyword Spotting",
+    "contributions": "Continual Learning for Keyword Spotting",
+    "key_findings": "A Continual Learning Approach for Keyword Spotting"
+  }
+}

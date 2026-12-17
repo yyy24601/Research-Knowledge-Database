@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2506.07411",
+  "doi": null,
+  "title": "An Intelligent Fault Self-Healing Mechanism for Cloud AI Systems via Integration of Large Language Models and Deep Reinforcement Learning",
+  "year": 2025,
+  "venue": "8th International Conference on Advanced Electronic Materials, Computers and Software Engineering (AEMCSE)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "3fe093ae725b356bb9b38184",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2506.07411v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.07411v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.07411",
+  "source_sha256": "0cd71cd355c35f3493cc4e48ea86c5ec29252b7bda9ea42bdd62516282fc196a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A framework for fault recovery with semantic understanding and policy optimization capabilities in cloud AI systems",
+    "novelty": "A two-stage hybrid architecture",
+    "research_gap": "A two-stage hybrid architecture",
+    "key_insight": "A two-stage hybrid architecture",
+    "contributions": "A two-stage hybrid architecture",
+    "methodology": "A two-stage hybrid architecture",
+    "key_findings": "A novel approach to fault recovery in cloud AI systems"
+  }
+}

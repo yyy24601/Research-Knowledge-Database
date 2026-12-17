@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2504.20303",
+  "doi": null,
+  "title": "DeepAndes: A Self-Supervised Vision Foundation Model for Multi-Spectral Remote Sensing Imagery of the Andes",
+  "year": 2025,
+  "venue": "IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "402e8d7dca306eb2e6f1cf05",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2504.20303v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.20303v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.20303",
+  "source_sha256": "b5015b6fefa69e3499fa77a0ea367c42159ec9e64084bc1af4c1f4f6180f255d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A transformer-based vision foundation model for remote sensing"
+  }
+}

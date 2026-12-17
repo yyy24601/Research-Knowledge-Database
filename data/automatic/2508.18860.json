@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2508.18860",
+  "doi": null,
+  "title": "C-Flat++: Towards a More Efficient and Powerful Framework for Continual Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "3c51e3cb5f1313cbbf5d0bb3",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2508.18860v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.18860v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.18860",
+  "source_sha256": "847c7ebc2c2abc97272fcfe726ee21870c63318464f6212b54b223c5250cfb00",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose textbfContinual textbfFlatness (textbfC-Flat), a method that promotes flatter loss landscapes tailored",
+    "research_question": "We propose textbfContinual textbfFlatness (textbfC-Flat), a method that promotes flatter loss landscapes tailored",
+    "motivation": "to improve continuous learning",
+    "conclusion": "We propose textbfContinual textbfFlatness (textbfC-Flat), a method that promotes flatter loss landscapes tailored",
+    "key_findings": "We propose textbfContinual textbfFlatness (textbfC-Flat), a method that promotes flatter loss landscapes tailored"
+  }
+}

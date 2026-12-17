@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2508.10066",
+  "doi": null,
+  "title": "Stochastic-based Patch Filtering for Few-Shot Learning",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "3b0bc4281bc9687f8ea5faaa",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2508.10066v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.10066v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.10066",
+  "source_sha256": "63a54e3c259403af2334c7968fb885578aea2fb65f2c84d8ce13beeecdaf8b39",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to address the challenge of food images",
+    "key_insight": "Stochastic-based Patch Filtering for Few-Shot Learning",
+    "contributions": "Stochastic-based Patch Filtering for Few-Shot Learning"
+  }
+}

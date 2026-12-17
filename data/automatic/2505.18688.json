@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2505.18688",
+  "doi": null,
+  "title": "Large Language Models in the Task of Automatic Validation of Text Classifier Predictions",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "3ed62b53f9028240deee8116",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2505.18688v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.18688v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.18688",
+  "source_sha256": "bf0901460ee68405905ca715e655251c3008e48b053bb656847b102543e0c459",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel approach to retrain machine learning models for text classification.",
+    "research_problem": "A paper on machine learning for text classification",
+    "research_question": "A method for retraining machine learning models for text classification",
+    "motivation": "to test classifier predictions for correctness",
+    "conclusion": "A novel approach to retrain machine learning models to test correctness",
+    "contributions": "retrain machine learning models",
+    "methodology": "A large language model",
+    "key_findings": "A new approach to classifier prediction for correctness"
+  }
+}

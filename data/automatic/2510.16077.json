@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2510.16077",
+  "doi": null,
+  "title": "Continual Knowledge Consolidation LORA for Domain Incremental Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "domain-il",
+    "parameter-efficient",
+    "regularization"
+  ],
+  "paper_id": "3f92bc318de1aae6fddc5e89",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2510.16077v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.16077v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.16077",
+  "source_sha256": "8aaf4e89eba4bcf80e0be690edf61be6ff84df206a2582573bad7410ade298d2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new approach to domain-specific learning that addresses the ever-ending arrival of new domains without catastrophic forgetting.",
+    "conclusion": "A new approach to domain-specific learning",
+    "key_findings": "A new approach to domain-specific learning"
+  }
+}

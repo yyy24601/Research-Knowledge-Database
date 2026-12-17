@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2502.02998",
+  "doi": null,
+  "title": "Conformal Uncertainty Indicator for Continual Test-Time Adaptation",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "uncertainty"
+  ],
+  "paper_id": "40d19dbf0a208f5d189bf1fe",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2502.02998v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.02998v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.02998",
+  "source_sha256": "5723ce1d113a73a509ddab245c09cfe4875bd8d6dd569bdc36652fa8a9a01f53",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "Conformal Uncertainty Indicator (CUI) for CTTA"
+  }
+}

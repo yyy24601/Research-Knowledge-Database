@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2501.09033",
+  "doi": null,
+  "title": "Adaptive Cybersecurity: Dynamically Retrainable Firewalls for Real-Time Network Protection",
+  "year": 2025,
+  "venue": "Journal of Computer Science",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "3eeaf2e9992e668eecac473f",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2501.09033v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.09033v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.09033",
+  "source_sha256": "762e3d463f7920adea081a79526c24035dc68d1f5bf19210c6e03007ef7fe304",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A study on dynamically retrainable firewalls.",
+    "motivation": "to provide valuable information on the future state of adaptive cyber security",
+    "conclusion": "elucidating areas of future research",
+    "key_findings": "a more robust form of network security"
+  }
+}

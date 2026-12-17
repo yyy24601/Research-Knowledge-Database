@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2505.18929",
+  "doi": null,
+  "title": "Meta-aware Learning in text-to-SQL Large Language Model",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "3b7bf3610dff145de32e7b29",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2505.18929v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.18929v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.18929",
+  "source_sha256": "db7e808296f605924c6ce89537dfb299026c73e25fc32df1ab46dc4ce0235611",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A meta-aware learning framework to improve SQL generation in business domains.",
+    "motivation": "A meta-aware learning framework to improve SQL generation",
+    "conclusion": "A meta-aware learning framework to improve SQL generation quality",
+    "contributions": "A meta-aware learning framework to improve SQL generation",
+    "methodology": "A meta-aware learning framework"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2506.21577",
+  "doi": null,
+  "title": "Language-Aware Prompt Tuning for Parameter-Efficient Seamless Language Expansion in Multilingual ASR",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "modular",
+    "parameter-efficient"
+  ],
+  "paper_id": "3c15b6184de79ad46d1dcf3d",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2506.21577v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.21577v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.21577",
+  "source_sha256": "dca1ed501a88dc96621632d7e01b72d9bf869828bfea540f27d0912ae9e31269",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "The authors propose a new approach to multilingual automatic speech recognition (ASR) with a focus on language expansion and language recognition.",
+    "research_question": "The authors propose three approaches to language expansion and language expansion.",
+    "motivation": "ASR models with minimal computational overhead",
+    "conclusion": "The authors propose a new approach to multilingual automatic speech recognition (ASR) with a minimal computational overhead.",
+    "key_insight": "entire soft prompt tuning (Entire SPT) language-aware prompt tuning (LAPT) language-aware prompt tuning (LAPT) language-aware prompt tuning (LAPT",
+    "contributions": "Entire Soft Prompt Tuning (Entire SPT)",
+    "methodology": "Entire Soft Prompt Tuning (Entire SPT)"
+  }
+}

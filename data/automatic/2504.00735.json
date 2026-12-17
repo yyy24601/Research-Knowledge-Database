@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2504.00735",
+  "doi": null,
+  "title": "Reinforcement learning for robust dynamic metabolic control",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "3c8714dd7aec658e3159d12d",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2504.00735v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.00735v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.00735",
+  "source_sha256": "45c2e77621a75b1cd1641c6629e554a764329b9cf62af64dfbe4cf6749c26695",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Identify optimal dynamic control policies",
+    "research_question": "Identify optimal dynamic control policies",
+    "motivation": "to improve bioprocess flexibility"
+  }
+}

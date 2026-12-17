@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2511.01284",
+  "doi": null,
+  "title": "Adaptation of Foundation Models for Medical Image Analysis: Strategies, Challenges, and Future Directions",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "3cf6b3904534c2cc235d2eb4",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2511.01284v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.01284v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.01284",
+  "source_sha256": "2b61636b58ede796e721b488feba5204d039b8028b6fc340c0a2921e5f22bdb1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A review of strategies for adapting foundation models to the demands of medical imaging.",
+    "research_problem": "A review of strategies for adapting foundation models to the specific demands of medical imaging",
+    "research_question": "A comprehensive review of strategies for adapting foundation models to the specific demands of medical imaging",
+    "novelty": "A comprehensive review of strategies for adapting foundation models to the specific demands of medical imaging.",
+    "conclusion": "A comprehensive review of strategies for adapting foundation models to the specific demands of medical imaging.",
+    "contributions": "A comprehensive review of strategies for adapting foundation models to the specific demands of medical imaging",
+    "methodology": "A comprehensive review of strategies for adapting foundation models to the specific demands of medical imaging",
+    "key_findings": "A comprehensive review of strategies for adapting foundation models to the specific demands of medical imaging."
+  }
+}
