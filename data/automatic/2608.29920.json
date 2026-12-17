@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2608.29920",
+  "doi": null,
+  "title": "Continual Test-Time Adaptation via Entropy Sensitivity-Guidance in Strict Online Setting",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "f7fafedda7daf3ddb2b095a5",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2608.29920v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.29920v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.29920",
+  "source_sha256": "b13f4958c9e759b73f1f212903949a012b93631db2bf0ad95db1391cb1013495",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Sensitivity-Guided Erasing Adaptation (SEGA) is a method for strict online continual TTA on corruption-style streams.",
+    "research_problem": "Sensitivity-Guided Erasing Adaptation",
+    "research_question": "Sensitivity-Guided Erasing Adaptation",
+    "motivation": "Sensitivity-Guided Erasing Adaptation",
+    "novelty": "Sensitivity-Guided Erasing Adaptation",
+    "conclusion": "Sensitivity-Guided Erasing Adaptation",
+    "key_insight": "Sensitivity-Guided Erasing Adaptation",
+    "contributions": "Sensitivity-Guided Erasing Adaptation",
+    "methodology": "Sensitivity-Guided Erasing Adaptation",
+    "key_findings": "Sensitivity-Guided Erasing Adaptation"
+  }
+}

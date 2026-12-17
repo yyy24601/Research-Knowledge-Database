@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2608.13608",
+  "doi": null,
+  "title": "Evaluating Agentic Learning Harness Capabilities Without Labels via the Scaling Hypothesis",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "f8700ffdafcd5f442d548641",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2608.13608v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.13608v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.13608",
+  "source_sha256": "e31e25a729452c1aa532fe436a9b246d976d4763798963fc817471b98eb046f6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Scaling the Scaling Hypothesis",
+    "motivation": "A Scalable Learning Harness",
+    "contributions": "Scaling the Scaling Hypothesis"
+  }
+}

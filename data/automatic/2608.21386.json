@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2608.21386",
+  "doi": null,
+  "title": "Model of Models: When Does Emitting a Specialist Beat Attending, Adapting, or Tuning?",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "f82ea6d04fb0b9661a045c2a",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2608.21386v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.21386v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.21386",
+  "source_sha256": "bf83487a81bec632c8dd6f4b2c666dc3d66aa0cef007cfffe5ae403a8e5652af",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We compare the different methods for emitted specialist weights from a hypernetwork to evaluate their performance on a set of tasks.",
+    "research_problem": "Emission and in-context attention",
+    "motivation": "To compare the different methods of emitted specialist weights.",
+    "novelty": "The emitted specialist is genuinely task-conditioned, not a memorized prior",
+    "conclusion": "We conclude that the emitted specialist is genuinely task-conditioned, not a memorized prior",
+    "contributions": "We compare the different methods of emitted specialist weights from a hypernetwork to determine which is best for the task.",
+    "key_findings": "Emission is genuinely task-conditioned, not a memorized prior"
+  }
+}

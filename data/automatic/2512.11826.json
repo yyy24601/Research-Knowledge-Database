@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2512.11826",
+  "doi": "10.1109/jssc.2026.3709217",
+  "title": "FSL-HDnn: A 40 nm Few-shot On-Device Learning Accelerator with Integrated Feature Extraction and Hyperdimensional Computing",
+  "year": 2026,
+  "venue": "IEEE Journal of Solid-State Circuits",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "f515bd59bc9174d0b6070c3e",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2512.11826v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.11826v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.11826",
+  "source_sha256": "e1f7ec7c91c87632e42e3f4ab4b4553291f7d2a5c91a725ca88db00149b78c3e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel energy-efficient energy-efficient accelerator for on-device few-shot learning.",
+    "key_findings": "A high energy efficiency and low latency training throughput"
+  }
+}

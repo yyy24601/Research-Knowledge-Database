@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2608.17919",
+  "doi": null,
+  "title": "Analysis of Types of Inquiries in Student-AI Interaction: A case study of two CS2 tasks",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "f93ad6d8cbf7da19eb332061",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2608.17919v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.17919v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.17919",
+  "source_sha256": "7b2b0e6bae542d38ccc8141ecc61eefb61b5a53fed7cb3f84f9eb3529c4d49c1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We use the Graesser et al. taxonomy to classify students' interactions with AI systems into 18 different types.",
+    "research_problem": "A few-shot learning approach to classify students' interactions with AI systems",
+    "research_question": "A few-shot learning approach to classify students' interactions with AI systems",
+    "motivation": "To understand the types of questions that students ask AI systems",
+    "novelty": "A few-shot learning approach to classify students' interactions with AI systems",
+    "conclusion": "We use the Graesser et al. taxonomy to classify students' interactions with AI systems into 18 types.",
+    "research_gap": "A few-shot learning approach to classify students' interactions with AI systems",
+    "key_insight": "A few-shot learning approach to classify students' interactions with AI systems",
+    "contributions": "A few-shot learning approach to classify students' interactions with AI systems",
+    "methodology": "A few-shot learning approach",
+    "key_findings": "A few-shot learning approach to classify students' interactions with AI systems"
+  }
+}

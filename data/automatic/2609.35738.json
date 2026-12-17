@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2609.35738",
+  "doi": null,
+  "title": "Harness Learning Enables Generalizable Test-Time Adaptation",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "f52c86902620388edb556a6e",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2609.35738v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.35738v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.35738",
+  "source_sha256": "d26e857dc7a7ac255f30048cb3acba098991437657ad79029260533c983f0998",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A meta-learning process",
+    "novelty": "A meta-learning approach to a language model agent",
+    "contributions": "Learning a language-model agent",
+    "key_findings": "Learning a language-model agent using reinforcement learning"
+  }
+}

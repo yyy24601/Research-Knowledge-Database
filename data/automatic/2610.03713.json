@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2610.03713",
+  "doi": null,
+  "title": "What Should World Models Forget? Stratified Retention for Continual Adaptation",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "f7584e45a6f82d03d95510aa",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2610.03713v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.03713v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.03713",
+  "source_sha256": "dae1ad652d929b5bf25d461adaa201956e598e04b021cda88f4c95ea8958ce13",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the performance of continuous world models"
+  }
+}

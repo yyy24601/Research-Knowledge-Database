@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2602.01776",
+  "doi": null,
+  "title": "Position: Beyond Model-Centric Prediction -- Agentic Time Series Forecasting",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "f91d5ac1c3182ea8a56869dc",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2602.01776v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.01776v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.01776",
+  "source_sha256": "be9aae66b1b2a8223d4ebed791e85de9a85a8ce5a735d78f86e506fb14573e3b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new paradigm for time series forecasting",
+    "research_problem": "agentic time series forecasting",
+    "research_question": "A framework for time series forecasting",
+    "novelty": "A framework for time series forecasting",
+    "conclusion": "We argue for agentic time series forecasting",
+    "key_insight": "agentic time series forecasting",
+    "contributions": "Agentic time series forecasting",
+    "methodology": "A framework for time series forecasting",
+    "key_findings": "A framework for time series forecasting",
+    "future_work": "Agentic time series forecasting"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2605.01131",
+  "doi": null,
+  "title": "Forager: a lightweight testbed for continual learning with partial observability in RL",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "f80976ae924e6c1b5d494644",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2605.01131v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.01131v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.01131",
+  "source_sha256": "d4f184e857f97e4d52d06527fc409ffe0fd43a8b535d907acd20febc6186c61d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Forager is a lightweight partially-observable CRL environment with a constant memory footprint.",
+    "motivation": "To improve continuous reinforcement learning",
+    "key_findings": "Forager is challenging for current CRL agents"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2610.16784",
+  "doi": null,
+  "title": "InfoVis: Unified Slide Image Generation and Editing",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "f94df413d20c029e8dbd49e9",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2610.16784v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.16784v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.16784",
+  "source_sha256": "0850152c9f135e5a1a25e8883e8c3b2e81badad08306dd4c22454016306c018e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A unified 9B slide generation and editing model.",
+    "research_problem": "Generating and editing presentation slides",
+    "motivation": "to train a slide generation and editing model",
+    "novelty": "The model, code, data, and benchmark",
+    "conclusion": "We will release the model, code, data, and benchmark",
+    "research_gap": "lacks large-scale slide-native supervision and diagnostic evaluation",
+    "methodology": "A unified 9B slide generation and editing model",
+    "key_findings": "Aesthetics score on the external SlidesGen-Bench"
+  }
+}

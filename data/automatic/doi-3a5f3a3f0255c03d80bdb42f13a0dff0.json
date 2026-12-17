@@ -1,0 +1,33 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1186/s13321-026-01358-4",
+  "title": "Exploring the potential of large language models for chemical reaction yield prediction",
+  "year": 2026,
+  "venue": "Journal of Cheminformatics",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "456c80ea1d8f9934ecde6951",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://www.semanticscholar.org/paper/9d38c62abfab148eabc96f17d576ec18ee296596",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/9d38c62abfab148eabc96f17d576ec18ee296596",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "9d38c62abfab148eabc96f17d576ec18ee296596",
+  "source_sha256": "98b59011dcaf2d9d4973585cf037079adc322679fd863aa4733bc1444696e0ce",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Large language models can be trained on chemical data without domain-specific pretraining or fine-tuning.",
+    "research_question": "The performance and properties of large language models",
+    "motivation": "to improve chemical synthesis",
+    "contributions": "A new state of the art in chemical language modeling",
+    "methodology": "A few-shot approach to chemical reaction yield prediction"
+  }
+}

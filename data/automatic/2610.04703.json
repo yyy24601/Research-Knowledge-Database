@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2610.04703",
+  "doi": null,
+  "title": "Learning Discriminative Geometry for Drifting Models",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "f62be63544a4696731993344",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2610.04703v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.04703v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.04703",
+  "source_sha256": "1a2eba1cba0d6eb714934832509b245b2e0e7b20375f39e2e1ceb659447d1b22",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "key_insight": "We introduce persistent representation learning"
+  }
+}

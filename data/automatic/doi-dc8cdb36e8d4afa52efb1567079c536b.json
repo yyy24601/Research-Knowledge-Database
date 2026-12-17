@@ -1,0 +1,30 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1177/10775463261515046",
+  "title": "Few-shot compound fault diagnosis of rolling bearings using a dual-metric graph capsule network",
+  "year": 2026,
+  "venue": "Journal of Vibration and Control",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "expert-routing",
+    "few-shot-learning"
+  ],
+  "paper_id": "f57180c5c289b676a9205fb9",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://doi.org/10.1177/10775463261515046",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1177/10775463261515046",
+  "source_provider": "crossref",
+  "source_identifier": "10.1177/10775463261515046",
+  "source_sha256": "dd06cba21a6fcd424b32dcaace45641f95a49b1258e3a46d9aeadafcb4c7fde7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Compound fault diagnosis of rolling bearings"
+  }
+}

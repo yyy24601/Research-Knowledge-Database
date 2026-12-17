@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2612.14792",
+  "doi": null,
+  "title": "Trust-Region Guided Selective Representation Transfer for Prompt-Based Continual Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "continual-learning",
+    "parameter-efficient",
+    "representation",
+    "transfer",
+    "transfer-learning"
+  ],
+  "paper_id": "f709842ab04899891c9bc6af",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2612.14792v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.14792v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.14792",
+  "source_sha256": "baebf55f3ce4a99f9627bbf360a399534353b49bece77b9e0211ac0ee70959bd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A framework for prompt-based continual learning",
+    "research_question": "We propose the Trust-Region Guided Selective Representation Transfer framework for prompt-based continual learning",
+    "motivation": "To address the problem of historical knowledge reuse",
+    "conclusion": "We propose the Trust-Region Guided Selective Representation Transfer framework for prompt-based continual learning.",
+    "key_insight": "Trust-Region Guided Selective Representation Transfer",
+    "contributions": "Trust-Region Guided Selective Representation Transfer",
+    "key_findings": "We propose the Trust-Region Guided Selective Representation Transfer framework for prompt-based continual learning"
+  }
+}

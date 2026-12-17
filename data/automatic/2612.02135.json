@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2612.02135",
+  "doi": null,
+  "title": "ImCDN: Distributed Lifelong Learning for Cooperative 360 Video Content Delivery Networks",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "f604760079a5e00d5bebb1a3",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2612.02135v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.02135v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.02135",
+  "source_sha256": "a0bea66ea23358f96f2ebce6c084b9f876e909be3182baf333893fb7a871e55e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "ImCDN: an end-to-end cooperative content delivery framework",
+    "motivation": "To improve the performance of content delivery networks",
+    "contributions": "ImCDN reduces origin traffic, QoE penalty, and request completion time"
+  }
+}

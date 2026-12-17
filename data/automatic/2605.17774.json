@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2605.17774",
+  "doi": null,
+  "title": "Internalizing Tool Knowledge in Small Language Models via QLoRA Fine-Tuning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "parameter-efficient",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "f75ba72789eca0a352cc5863",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2605.17774v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.17774v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.17774",
+  "source_sha256": "c76e36f66234444192fb14c35a355eeb2dc9085b146d172540f0c614c8ea9d60",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a parameter-efficient model-based parameter-efficient model-based on tool-use knowledge.",
+    "research_problem": "A parameter-efficient model-based inference",
+    "motivation": "Aim to improve tool-use planning quality",
+    "novelty": "A parameter-efficient model-based parameter-efficient model-based on tool-use knowledge",
+    "conclusion": "We propose a parameter-efficient model-based inference framework for tool-use knowledge.",
+    "key_insight": "A parameter-efficient tool-use model",
+    "contributions": "A parameter-efficient model-based parameter-efficient model-based on tool-use knowledge",
+    "methodology": "A parameter-efficient fine-tuning of tool-use knowledge",
+    "key_findings": "A parameter-efficient model-based parameter-efficient model-based on tool-use knowledge"
+  }
+}

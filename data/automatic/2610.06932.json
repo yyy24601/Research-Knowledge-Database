@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2610.06932",
+  "doi": null,
+  "title": "RADC: Risk-Aware Dual Caching for Vision-Language Test-Time Adaptation",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "f532ef668f8d725c734a8fb1",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2610.06932v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.06932v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.06932",
+  "source_sha256": "81da4416e1675e3234a8f8d6c948eb323a2dd62fbdd93a216148536cbd7d5508",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "RADC improves prototype learning through reliable dual caches.",
+    "motivation": "RADC enhances prototype learning through reliable dual caching",
+    "conclusion": "RADC enhances prototype learning through reliable dual caching"
+  }
+}

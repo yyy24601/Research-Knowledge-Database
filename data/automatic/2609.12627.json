@@ -1,0 +1,41 @@
+{
+  "arxiv_id": "2609.12627",
+  "doi": null,
+  "title": "Geometric-to-Semantic Spherical Transfer Learning for Cortical Sulci Labeling",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "transfer",
+    "transfer-learning"
+  ],
+  "paper_id": "f7a962d20232878a2158ac77",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2609.12627v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.12627v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.12627",
+  "source_sha256": "9d2eacf932d907306d224296d2d7e9f01b24d6ed4ed3403841a0371783c9740d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We introduce a Geometric-to-Semantic Spherical Transfer Learning framework.",
+    "research_problem": "Geometric-to-Semantic Spherical Transfer Learning",
+    "research_question": "a Geometric-to-Semantic Spherical Transfer Learning framework",
+    "motivation": "A Geometric-to-Semantic Spherical Transfer Learning framework",
+    "novelty": "We introduce a Geometric-to-Semantic Spherical Transfer Learning framework",
+    "conclusion": "We introduce a Geometric-to-Semantic Spherical Transfer Learning framework",
+    "research_gap": "Geometric-to-Semantic Spherical Transfer Learning framework",
+    "key_insight": "Geometric-to-Semantic Spherical Transfer Learning",
+    "contributions": "Geometric-to-Semantic Spherical Transfer Learning",
+    "methodology": "Geometric-to-Semantic Spherical Transfer Learning framework",
+    "key_findings": "We introduce a Geometric-to-Semantic Spherical Transfer Learning framework"
+  }
+}

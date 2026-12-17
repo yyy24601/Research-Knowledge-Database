@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2610.11794",
+  "doi": null,
+  "title": "Memento 3: Model-Based Recursive Self-Improvement through Reflective Rulebooks",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "f6e4e9af730632da6894f5ce",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2610.11794v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.11794v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.11794",
+  "source_sha256": "84ca80853125905ca2fd6bf96de0f305635431c8e34d98ee472d41da25c8e21e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel model-based approach to recursive self-improvement.",
+    "motivation": "to learn explicit world models"
+  }
+}

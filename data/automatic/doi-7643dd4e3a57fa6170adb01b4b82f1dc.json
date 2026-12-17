@@ -1,0 +1,38 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/tmech.2025.3650331",
+  "title": "An Efficient Continual Learning Grasp Detection Method With Lightweight RGB-D Fusion and Automated Data Annotation for Kitchen Waste Sorting",
+  "year": 2026,
+  "venue": "IEEE/ASME Transactions on Mechatronics",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "4e4518ecbbf5bbf46889bb6d",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://www.semanticscholar.org/paper/2f6d533981eb078342b2335191538ac61f04f6d2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/2f6d533981eb078342b2335191538ac61f04f6d2",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "2f6d533981eb078342b2335191538ac61f04f6d2",
+  "source_sha256": "b95555377275ca8e57801dc27ce1594f07637a215721beb402f925ba402b24f2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A lightweight RGB-D fusion module and labels automated annotation module for grasping tasks.",
+    "research_problem": "A lightweight RGB-D fusion module",
+    "research_question": "A lightweight RGB-D fusion module",
+    "motivation": "To improve grasping accuracy",
+    "novelty": "A lightweight RGB-D fusion module",
+    "research_gap": "A lightweight RGB-D fusion module",
+    "key_insight": "A lightweight RGB-D fusion module",
+    "contributions": "A novel continual learning method",
+    "methodology": "A lightweight RGB-D fusion module",
+    "key_findings": "A novel continual learning method"
+  }
+}

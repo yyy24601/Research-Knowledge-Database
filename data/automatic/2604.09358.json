@@ -1,0 +1,41 @@
+{
+  "arxiv_id": "2604.09358",
+  "doi": null,
+  "title": "Drift-Aware Online Dynamic Learning for Nonstationary Multivariate Time Series: Application to Sintering Quality Prediction",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "RRL",
+    "distribution-alignment",
+    "domain-generalization"
+  ],
+  "paper_id": "f68da9dd376788c3ab0129e0",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2604.09358v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.09358v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.09358",
+  "source_sha256": "4a87d5f6d86a3c8821754ed232f16108f03856806be6a14ed92497cf0541096e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A framework for multi-scale dynamic learning that can be applied to nonstationary data streams.",
+    "research_problem": "Drift-Aware Multi-Scale Dynamic Learning",
+    "research_question": "Drift-Aware Multi-Scale Dynamic Learning",
+    "motivation": "A framework for multi-scale dynamic learning",
+    "novelty": "Drift-Aware Multi-Scale Dynamic Learning",
+    "research_gap": "Drift-Aware Multi-Scale Dynamic Learning",
+    "key_insight": "Drift-Aware Multi-Scale Dynamic Learning",
+    "contributions": "Drift-Aware Multi-Scale Dynamic Learning",
+    "methodology": "Drift-Aware Multi-Scale Dynamic Learning",
+    "key_findings": "A Drift-Aware Multi-Scale Dynamic Learning framework"
+  }
+}

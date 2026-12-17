@@ -1,0 +1,37 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1016/j.smhl.2021.100232",
+  "title": "Privacy preserving synthetic respiratory sounds for class incremental learning",
+  "year": 2022,
+  "venue": "Smart Health",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "5cd8b2d7bbbb24f6fb0fb08c",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://www.semanticscholar.org/paper/4ca937f0418788f2f73550790c23cf1b2faacdf5",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/4ca937f0418788f2f73550790c23cf1b2faacdf5",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "4ca937f0418788f2f73550790c23cf1b2faacdf5",
+  "source_sha256": "a1a1aa542c7fb17df7368cfb5ebd200af7908d4009994986f6d8895ecd08ad58",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A Privacy Preserving Synthetic Data Generation pipeline.",
+    "research_problem": "Privacy Preserving Synthetic Data Generation pipeline",
+    "motivation": "To address the privacy and consent regulations",
+    "key_insight": "Privacy Preserving Synthetic Data Generation pipeline",
+    "contributions": "Privacy Preserving Synthetic Data Generation pipeline",
+    "methodology": "A Privacy Preserving Synthetic Data Generation pipeline",
+    "key_findings": "The anonymization of synthetic audios is possible by a threshold distance of sound embeddings computed from the SNN."
+  }
+}

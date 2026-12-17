@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2606.05661",
+  "doi": null,
+  "title": "Continual Learning Bench: Evaluating Frontier AI Systems in Real-World Stateful Environments",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "continual-learning",
+    "online-learning"
+  ],
+  "paper_id": "f873a6ecfd8376ba5450005a",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2606.05661v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.05661v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.05661",
+  "source_sha256": "de6562154fef4b42d6c440dee3de4ac56a9e107e1942d92a37ce1ea7a94bbf03",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Continual Learning Bench (CL-Bench) is the first rigorous, expert-validated benchmark to evaluate continuous learning across diverse domains.",
+    "motivation": "to evaluate continual learning"
+  }
+}

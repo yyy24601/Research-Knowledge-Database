@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2612.08289",
+  "doi": null,
+  "title": "SPM: Surgical Plasticity Maintenance for Lifelong Reinforcement Learning in Big-World Environments",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "f917c6d0906545ee3eef2d2a",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2612.08289v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.08289v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.08289",
+  "source_sha256": "5ffc8caf6042f073fa211145698c41de44c302f4dd45c722d11508b08bb1783c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "SPM preserves plasticity through online diagnostics and targeted interventions",
+    "key_findings": "SPM maintains plasticity through online diagnostics and targeted interventions"
+  }
+}

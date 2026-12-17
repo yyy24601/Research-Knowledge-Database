@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2608.15964",
+  "doi": null,
+  "title": "LLMs Get Smarter from Targeted Synthetic Multilingual Data",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "f88be3358f95726040aa453a",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2608.15964v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.15964v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.15964",
+  "source_sha256": "bac7fe65d5ac3d3bd805aa6b29a1272807e85468d63b58451a7c02ac8b8a9467",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve multilingual learning",
+    "novelty": "HOTFIXR: Hardness Optimized Training data For Improving X-Lingual Reasoning",
+    "conclusion": "HOTFIXR: Hardness Optimized Training data For Improving X-Lingual Reasoning",
+    "key_findings": "HOTFIXR: Hardness Optimized Training data For Improving X-Lingual Reasoning"
+  }
+}

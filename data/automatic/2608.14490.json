@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2608.14490",
+  "doi": null,
+  "title": "Twin: Playing an Unknown Game with a Test-Time Digital Twin",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "f96e87c3fc852c6d343d96e6",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2608.14490v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.14490v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.14490",
+  "source_sha256": "ef09237097b63147a4ab6ddc7dc96c8cf03059764c0e72bd609edd968f2a63a1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A test-time world model inference system.",
+    "research_problem": "A twin world model for continuous learning tasks",
+    "motivation": "to build a usable world model",
+    "contributions": "A test-time world model for continuous learning tasks"
+  }
+}

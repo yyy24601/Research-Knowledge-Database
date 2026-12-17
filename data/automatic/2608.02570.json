@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2608.02570",
+  "doi": null,
+  "title": "Performance-based Adaptation Termination for Preventing Parameter Drift in Adaptive Vibration Suppression",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "f59c5e9da39fdda8607e082c",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2608.02570v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.02570v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.02570",
+  "source_sha256": "7f601c38dbeef103b3c96c5c5f7f3ac031ccfb31ca9c213b3aa09a81082a532d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A computationally efficient stopping criterion that mitigates parameter drift in adaptive vibration control systems.",
+    "research_problem": "Parameter drift in adaptive vibration control systems",
+    "research_question": "Parameter drift in adaptive vibration control systems",
+    "motivation": "A computationally efficient stopping criterion",
+    "key_insight": "A computationally efficient root-mean-square (RMS)-based stopping criterion",
+    "contributions": "A computationally efficient stopping criterion that mitigates parameter drift",
+    "methodology": "A computationally efficient root-mean-square (RMS)-based stopping criterion"
+  }
+}

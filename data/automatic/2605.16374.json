@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2605.16374",
+  "doi": null,
+  "title": "Lost or Hidden? A Concept-Level Forgetting in Supervised Continual Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "f6654670cb61ddb4c9cf3d3a",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2605.16374v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.16374v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.16374",
+  "source_sha256": "2376600b78ffe37b555fc14c85f91cc69899b95381e2bb440bebe01fa3b21e29",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To provide a diagnostic framework for a wide range of cognitive tasks"
+  }
+}

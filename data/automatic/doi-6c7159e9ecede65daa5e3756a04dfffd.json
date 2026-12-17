@@ -1,0 +1,33 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1007/s10791-026-10485-3",
+  "title": "ColonelAdaptAI a prototype guided perturbation learning framework for stable continual neural network adaptation",
+  "year": 2026,
+  "venue": "Discover Computing",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "prototype-learning",
+    "reinforcement-learning"
+  ],
+  "paper_id": "2522c7d7fddb44251c758b86",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://www.semanticscholar.org/paper/280e0c5f239c0c2946e1c87e826246c56bc9b59c",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/280e0c5f239c0c2946e1c87e826246c56bc9b59c",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "280e0c5f239c0c2946e1c87e826246c56bc9b59c",
+  "source_sha256": "1dfb08b752a2185622bf08321d6e8b41aea76b0389812896a14c9d9b941a00bd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A framework for continuous learning that balances plasticity, learning, and stability.",
+    "motivation": "to overcome the limitations of existing deep learning approaches",
+    "novelty": "a lightweight constraint mechanism for stability regularisation",
+    "research_gap": "Regularisation fails on high-visual and semantically similar tasks"
+  }
+}

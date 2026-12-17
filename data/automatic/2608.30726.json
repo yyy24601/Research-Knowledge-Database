@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2608.30726",
+  "doi": null,
+  "title": "Multimodal Adaptive Expert Selection with Text Routing and Ordinal Prototype Optimization for Sentiment Analysis",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "expert-routing",
+    "prototype-learning",
+    "self-supervised-learning"
+  ],
+  "paper_id": "f51729038222d996e94f67eb",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2608.30726v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.30726v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.30726",
+  "source_sha256": "e424f0d53b32eadc4429974cc13ff2e393639c575a61d1d8a1b82c942abd67b2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel framework to dynamically orchestrate and refine multimodal representations.",
+    "motivation": "to improve multimodal representations",
+    "novelty": "MAESTRO is a novel framework designed to dynamically orchestrate and refine multimodal representations.",
+    "key_findings": "MAESTRO achieves state-of-the-art performance"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2608.16345",
+  "doi": null,
+  "title": "Task-Anchored Representation Shaping for Pre-Trained Model-Based Continual Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "foundation-model",
+    "representation"
+  ],
+  "paper_id": "f71b313f7a591d9c31524b6b",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2608.16345v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.16345v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.16345",
+  "source_sha256": "c151f3b1c0dfbb1d81c9f090fdc73bc5570ce4556ff00b90dbe8c7cac7a61983",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Task-Anchored Inference Latent Shaping",
+    "key_insight": "Task-Anchored Inference Latent Shaping",
+    "contributions": "Task-Anchored Inference Latent Shaping",
+    "methodology": "Task-Anchored Inference Latent Shaping",
+    "key_findings": "Task-Anchored Inference Latent Shaping"
+  }
+}

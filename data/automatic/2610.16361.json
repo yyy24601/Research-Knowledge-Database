@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2610.16361",
+  "doi": null,
+  "title": "HexaBee-4B: Six-Language Translation with Multilingual Answering and Bidirectional Supervision",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "f52558969b411cf38bcb0bc9",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2610.16361v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.16361v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.16361",
+  "source_sha256": "2936e5a8e95872857077c58f0ed036f4226b6aa4f0b3407d560ecc8d16c75f6f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A multilingual translation model for multilingual translation",
+    "research_question": "A multilingual translation model for multilingual translation",
+    "motivation": "A multilingual translation model",
+    "novelty": "Abstract: HexaBee-4B is a multilingual translation model adapted from Gemma 3 4B IT.",
+    "key_insight": "Abstract: HexaBee-4B is a multilingual translation model adapted from Gemma 3 4B IT.",
+    "contributions": "A multilingual translation model for multilingual translation",
+    "methodology": "A multilingual translation model",
+    "key_findings": "A multilingual translation model for multilingual translation"
+  }
+}
