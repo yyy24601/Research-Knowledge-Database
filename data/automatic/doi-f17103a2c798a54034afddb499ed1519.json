@@ -1,0 +1,32 @@
+{
+  "arxiv_id": null,
+  "doi": "10.24283/hjns.202544",
+  "title": "The importance of Technological Education in the Lifelong Learning of Nurses",
+  "year": 2026,
+  "venue": "Hellenic Journal of Nursing Science",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "55f30b41950e889e49deede2",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://doi.org/10.24283/hjns.202544",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.24283/hjns.202544",
+  "source_provider": "crossref",
+  "source_identifier": "10.24283/hjns.202544",
+  "source_sha256": "2160de87738c3e6ecf2d804980ef2200d585294de47733313d503cd497feadba",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A pilot study of the use of videoconferencing in the lifelong learning of nurses.",
+    "research_question": "The importance of technological education in the lifelong learning of nurses",
+    "conclusion": "The importance of technological education in the lifelong learning of nurses",
+    "contributions": "Technological education gained positive reviews in lifelong learning for nurses",
+    "key_findings": "Technological education gained positive reviews in lifelong learning for nurses"
+  }
+}

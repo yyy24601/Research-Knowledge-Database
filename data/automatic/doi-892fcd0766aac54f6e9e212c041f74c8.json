@@ -1,0 +1,38 @@
+{
+  "arxiv_id": null,
+  "doi": "10.61710/n3qvb250",
+  "title": "The Evolution of Deep Learning in EEG-Based BCIs (From CNNs to Transformers): Systematic Review",
+  "year": 2026,
+  "venue": "AlKadhim Journal for Computer Science",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "domain-adaptation",
+    "federated-learning",
+    "few-shot-learning",
+    "self-supervised-learning"
+  ],
+  "paper_id": "9dc1330982089e7861a27506",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://doi.org/10.61710/n3qvb250",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.61710/n3qvb250",
+  "source_provider": "crossref",
+  "source_identifier": "10.61710/n3qvb250",
+  "source_sha256": "25fdcf8b3febbf0a98f6fddc6e0134a654bc62c63efb2ce9c3b5c7bb6989298f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A review of deep learning models applied to EEG-based BCIs.",
+    "research_problem": "A structured overview and analysis of the evolution of deep learning models applied to EEG-based Brain-Computer Interfaces",
+    "novelty": "A structured overview and analysis of the evolution of deep learning models applied to EEG-based Brain-Computer Interfaces.",
+    "research_gap": "A structured overview and analysis of the evolution of deep learning models applied to EEG-based Brain-Computer Interfaces",
+    "key_insight": "A structured overview and analysis of the evolution of deep learning models applied to EEG-based Brain-Computer Interfaces.",
+    "key_findings": "A review of the evolution of deep learning models applied to EEG-based Brain-Computer Interfaces.",
+    "future_work": "A structured overview and analysis of the evolution of deep learning models applied to EEG-based Brain-Computer Interfaces."
+  }
+}

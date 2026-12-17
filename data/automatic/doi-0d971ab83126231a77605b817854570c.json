@@ -1,0 +1,35 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1088/1361-6501/aecfa1",
+  "title": "Generalized few-shot working-condition recognition of sucker-rod pumps from dynamometer cards via dual-representation reconstruction",
+  "year": 2026,
+  "venue": "Measurement Science and Technology",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "b8231b4ba23ffed9440a4685",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://doi.org/10.1088/1361-6501/aecfa1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1088/1361-6501/aecfa1",
+  "source_provider": "crossref",
+  "source_identifier": "10.1088/1361-6501/aecfa1",
+  "source_sha256": "de6f7d4eb724b2436684e4f3542183e6f90f795703494afd3d766ec9ab5194d7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose dual-representation reconstruction classification (DRRC) for extending deployed monitoring systems.",
+    "research_problem": "Dual-representation reconstruction classification",
+    "motivation": "to extend deployed monitoring systems",
+    "conclusion": "We propose dual-representation reconstruction classification (DRRC) for extending deployed monitoring systems.",
+    "key_insight": "Dual-representation reconstruction classification",
+    "contributions": "Dual-representation reconstruction classification",
+    "methodology": "Dual-representation reconstruction classification"
+  }
+}

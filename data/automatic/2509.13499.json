@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2509.13499",
+  "doi": null,
+  "title": "Reproducible workflow for online AI in digital health",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "4a1774a649d9d615a5035dbc",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2509.13499v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.13499v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.13499",
+  "source_sha256": "5c02f861760789d7355b5be6df7575668aa8879bc547521d1ba63bdcfa5cbe21",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "balancing adaptability of online AI with reproducibility",
+    "methodology": "A reproducible scientific workflow"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1177/09544070261509784",
+  "title": "Temporal prototype-guided dynamic memory network for multi-step traffic flow forecasting",
+  "year": 2026,
+  "venue": "Proceedings of the Institution of Mechanical Engineers, Part D: Journal of Automobile Engineering",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "graph-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "8c913cec3b187680cc54f651",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://doi.org/10.1177/09544070261509784",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1177/09544070261509784",
+  "source_provider": "crossref",
+  "source_identifier": "10.1177/09544070261509784",
+  "source_sha256": "1cf4df7acef4bf9de4a014f6f35218b33f9d6d5aee50da3ca15daab56f8c5869",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Temporal Prototype-guided Dynamic Memory Network",
+    "research_question": "A Temporal Prototype-guided Dynamic Memory Network (TPDMNet)",
+    "motivation": "A Temporal Prototype-guided Dynamic Memory Network",
+    "novelty": "A Temporal Prototype-guided Dynamic Memory Network",
+    "conclusion": "A Temporal Prototype-guided Dynamic Memory Network",
+    "research_gap": "Temporal Prototype-guided Dynamic Memory Network",
+    "key_insight": "Temporal Prototype-guided Dynamic Memory Network",
+    "contributions": "Temporal Prototype-guided Dynamic Memory Network",
+    "methodology": "Temporal Prototype-guided Dynamic Memory Network",
+    "key_findings": "Temporal Prototype-guided Dynamic Memory Network"
+  }
+}

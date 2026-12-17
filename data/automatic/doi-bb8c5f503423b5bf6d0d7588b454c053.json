@@ -1,0 +1,37 @@
+{
+  "arxiv_id": null,
+  "doi": "10.3390/jmse14191851",
+  "title": "Dynamic Shear Band Propagation and Catastrophic Failure Criteria for Submarine Slopes Subjected to Progressive Externally Imposed Softening",
+  "year": 2026,
+  "venue": "Journal of Marine Science and Engineering",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "2d2701431abe431544c9e80b",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://doi.org/10.3390/jmse14191851",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.3390/jmse14191851",
+  "source_provider": "crossref",
+  "source_identifier": "10.3390/jmse14191851",
+  "source_sha256": "1b6bc161d51602399d65511b316f0ae9d059d40e6fe01cb53fcba30a9d321a1b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A finite difference method is used to solve the dynamic equation of shear band propagation.",
+    "research_problem": "The governing dynamic equation is solved using a finite difference method.",
+    "research_question": "The effect of the duration of externally imposed softening",
+    "motivation": "Exploring the effects of externally imposed softening on the governing dynamic equation",
+    "novelty": "Simple empirical criteria are proposed to predict both limiting lengths of the externally softened zone.",
+    "conclusion": "The critical length of the externally softened zone is determined.",
+    "key_insight": "limiting lengths of the externally softened zone",
+    "contributions": "The governing dynamic equation is solved using a finite difference method.",
+    "methodology": "A finite difference method",
+    "key_findings": "Simple empirical criteria are proposed to predict both limiting lengths of the externally softened zone"
+  }
+}

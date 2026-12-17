@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2504.17529",
+  "doi": null,
+  "title": "IRA: Adaptive Interest-aware Representation and Alignment for Personalized Multi-interest Retrieval",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "representation"
+  ],
+  "paper_id": "49e460d6c9eb47c53921d874",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2504.17529v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.17529v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.17529",
+  "source_sha256": "56ef17489822629fe1abdfbf084b568aeec407e846d0e5bc647249fc146e9927",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to optimize model to handle such changes in real-time",
+    "conclusion": "IRA continuously adapts to evolving user preferences",
+    "key_insight": "Interest-aware Representation and Alignment",
+    "methodology": "Interest-aware Representation and Alignment",
+    "key_findings": "IRA continuously adapts to evolving user preferences"
+  }
+}

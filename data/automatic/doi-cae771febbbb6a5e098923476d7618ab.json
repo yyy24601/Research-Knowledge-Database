@@ -1,0 +1,31 @@
+{
+  "arxiv_id": null,
+  "doi": "10.14498/tech.2026.3.7",
+  "title": "Сriteria for the identification of catastrophic forms of wear of materials according to the data of channels for measuring the moment of friction during tribological tests",
+  "year": 2026,
+  "venue": "Vestnik of Samara State Technical University. Technical Sciences Series",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "39516102833afa3799f527c1",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://doi.org/10.14498/tech.2026.3.7",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.14498/tech.2026.3.7",
+  "source_provider": "crossref",
+  "source_identifier": "10.14498/tech.2026.3.7",
+  "source_sha256": "95d758d64cf9c08b4c4ecd7fe08fa34050348260f896a6c5fd78e7da4a967d0e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Identify catastrophic forms of wear",
+    "research_question": "Identify catastrophic forms of wear",
+    "motivation": "To increase the reliability of diagnostics",
+    "key_insight": "a stochastic model of the friction signal"
+  }
+}

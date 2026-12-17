@@ -1,0 +1,36 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1177/18758967261500785",
+  "title": "Distribution-calibrated DCGAN for few-shot generative data augmentation with wasserstein regularization",
+  "year": 2026,
+  "venue": "Journal of Intelligent & Fuzzy Systems",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "b4264f59f96f905b493f0b79",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://doi.org/10.1177/18758967261500785",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1177/18758967261500785",
+  "source_provider": "crossref",
+  "source_identifier": "10.1177/18758967261500785",
+  "source_sha256": "f51a2b3814ce8024d45a8ee0947181469fadefb11e4de4e028528c007758d243",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A few-shot generative data augmentation method based on distribution calibration.",
+    "research_problem": "A few-shot generative data augmentation method based on distribution calibration",
+    "research_question": "A few-shot generative data augmentation method based on distribution calibration",
+    "motivation": "to enhance the quality and diversity of generated images",
+    "conclusion": "A few-shot generative data augmentation method based on distribution calibration",
+    "research_gap": "A few-shot generative data augmentation method based on distribution calibration",
+    "contributions": "A few-shot generative data augmentation method based on distribution calibration",
+    "key_findings": "A few-shot generative data augmentation method based on distribution calibration"
+  }
+}

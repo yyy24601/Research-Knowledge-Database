@@ -1,0 +1,30 @@
+{
+  "arxiv_id": null,
+  "doi": "10.3390/s26247922",
+  "title": "PDSRNet: Dual-Encoder Support-Conditioned Covariance Metrics for Few-Shot Cross-Channel Modulation Classification",
+  "year": 2026,
+  "venue": "Sensors",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "covariance-estimation",
+    "few-shot-learning"
+  ],
+  "paper_id": "6d9573f7be80ecdd32d57b99",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://doi.org/10.3390/s26247922",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.3390/s26247922",
+  "source_provider": "crossref",
+  "source_identifier": "10.3390/s26247922",
+  "source_sha256": "3ce6d6d3eb104320bf86ec94a2c7770104cf54a5182fe49acd6357bc7c253beb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "key_findings": "A mean classifier benefit over raw-IQ cosine prototypes"
+  }
+}

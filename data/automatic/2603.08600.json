@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2603.08600",
+  "doi": "10.1109/bigdata66926.2025.11401614",
+  "title": "Don't Look Back in Anger: MAGIC Net for Streaming Continual Learning with Temporal Dependence",
+  "year": 2025,
+  "venue": "IEEE International Conference on Big Data (BigData)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "245dcbb39f22711508730573",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2603.08600v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.08600v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.08600",
+  "source_sha256": "3af7ad238d0fa0872cf77bc67dc543d4479960c1fbadbf6144a794c86b71dd44",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "MAGIC Net improves adaptation to new concepts, limits memory usage, and mitigates forgetting"
+  }
+}

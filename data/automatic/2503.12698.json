@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2503.12698",
+  "doi": null,
+  "title": "A Continual Learning-driven Model for Accurate and Generalizable Segmentation of Clinically Comprehensive and Fine-grained Whole-body Anatomies in CT",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "4b850baf141a54d6f6d19553",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2503.12698v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.12698v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.12698",
+  "source_sha256": "651c2df8dc2e752f7d9de1727d958885c42344f820c5ef6287c4155088cde2b3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Continuous learning-driven CT segmentation model",
+    "motivation": "to improve precision medicine",
+    "research_gap": "a novel continual learning-driven CT model that can dynamically segment complete anatomies presented using dozens of previously partially labeled datasets",
+    "contributions": "Continuous learning-driven CT segmentation model",
+    "methodology": "Continuous learning-driven CT segmentation model"
+  }
+}

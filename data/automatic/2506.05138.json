@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2506.05138",
+  "doi": null,
+  "title": "Federated Isolation Forest for Efficient Anomaly Detection on Edge IoT Systems",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "4ae6f2c983ca71550a0924ac",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2506.05138v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.05138v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.05138",
+  "source_sha256": "bda035cb2456ffd9e91b69fcd5407885be0c4ff6d947e559167fa5ff60a64d17",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We present an efficient federated anomaly detection algorithm based on Isolation Forests, based on Isolation Forests, aimed at small edge devices and IoT systems running MicroPython.",
+    "motivation": "to tackle user privacy concerns and efficiency in embedded systems",
+    "contributions": "federated learning principles of data privacy and collaborative learning"
+  }
+}

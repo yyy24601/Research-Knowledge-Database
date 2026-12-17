@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2507.16983",
+  "doi": null,
+  "title": "Hierarchical Reinforcement Learning Framework for Adaptive Walking Control Using General Value Functions of Lower-Limb Sensor Signals",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "49280e5de3cde239220f561d",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2507.16983v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.16983v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.16983",
+  "source_sha256": "f382663afb6b0f006a34eaa1e0e79f76f2a3ec6b3be07654e2f9c767ff933053",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A Hierarchical Reinforcement Learning Approach to Improve Control Strategies for Lower-Mildred Exoskeletons",
+    "research_question": "Achieving adaptive control strategies for lower-limb exoskeletons",
+    "motivation": "to enhance mobility and autonomy for individuals with motor impairments",
+    "novelty": "A Hierarchical Reinforcement Learning Approach",
+    "key_findings": "Achieving predictive information for decision-making in uncertain terrains"
+  }
+}

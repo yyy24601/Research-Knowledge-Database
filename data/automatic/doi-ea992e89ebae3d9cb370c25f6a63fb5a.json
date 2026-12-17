@@ -1,0 +1,32 @@
+{
+  "arxiv_id": null,
+  "doi": "10.26418/icosin.2026.2",
+  "title": "Auto Cite: A Multi-Agent Web Application for Automated Academic Literature Search and Citation Generation",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "b42aecc3edfc9b809b5ff955",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://doi.org/10.26418/icosin.2026.2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.26418/icosin.2026.2",
+  "source_provider": "crossref",
+  "source_identifier": "10.26418/icosin.2026.2",
+  "source_sha256": "3f5a9be726de12ef488d9492f436338df122e422955a72e79636ad8ca5b54b0f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To address this issue",
+    "novelty": "AutoCite achieves a mean SUS score of 81.0 (Grade A)",
+    "conclusion": "AutoCite achieves a mean SUS score of 81.0 (Grade A)",
+    "key_findings": "AutoCite achieves a mean SUS score of 81.0 (Grade A)"
+  }
+}

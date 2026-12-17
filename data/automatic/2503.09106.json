@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2503.09106",
+  "doi": null,
+  "title": "Freeze and Cluster: A Simple Baseline for Rehearsal-Free Continual Category Discovery",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "replay"
+  ],
+  "paper_id": "490cba021663eecb81b4ff46",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2503.09106v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.09106v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.09106",
+  "source_sha256": "aa163632260881ff1bb3df8e4c03d124cdbf7f9d803cc5d72698455b0870febc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a baseline method for rehearsal-free continuual category discovery.",
+    "research_problem": "Rehearsal-Free Continual Category Discovery",
+    "research_question": "The problem of Rehearsal-Free Continual Category Discovery",
+    "motivation": "To address the unique challenges posed by RF-CCD",
+    "novelty": "We propose a straightforward yet highly effective baseline method to mitigate representation degradation.",
+    "conclusion": "We propose a straightforward yet highly effective baseline method to mitigate representation degradation.",
+    "research_gap": "A baseline method for rehearsal-free continuual category discovery",
+    "key_insight": "Rehearsal-Free Continual Category Discovery",
+    "methodology": "A straightforward yet highly effective baseline method",
+    "key_findings": "We propose a straightforward yet highly effective baseline method to mitigate representation degradation."
+  }
+}

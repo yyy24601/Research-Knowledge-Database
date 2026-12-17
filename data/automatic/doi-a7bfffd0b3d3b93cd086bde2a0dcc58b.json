@@ -1,0 +1,35 @@
+{
+  "arxiv_id": null,
+  "doi": "10.3390/s26247890",
+  "title": "Intelligent Visual Inspection of Stay Cable Defects in Cable-Stayed Bridges: A Review from Deep Learning-Based Detection to Digital Perception",
+  "year": 2026,
+  "venue": "Sensors",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "9d7f1e2c2fc18551a84840a1",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://doi.org/10.3390/s26247890",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.3390/s26247890",
+  "source_provider": "crossref",
+  "source_identifier": "10.3390/s26247890",
+  "source_sha256": "050bcf7dc98b4e08014a49fd6dbf9bed2f0d1f1ec31c6594b8e0b0af463931a6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A survey of the detection and recognition of apparent defects in stay cables.",
+    "research_problem": "detection and recognition of apparent defects in stay cables",
+    "research_question": "detection and recognition of apparent defects in stay cables",
+    "motivation": "to review research published between 2018 and 2026",
+    "novelty": "Detection–Recognition–Deployment (DRD) framework",
+    "conclusion": "Detection–Recognition–Deployment (DRD) framework",
+    "research_gap": "Detection–Recognition–Deployment (DRD) framework"
+  }
+}

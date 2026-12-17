@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2509.18117",
+  "doi": null,
+  "title": "Robust and continuous machine learning of usage habits to adapt digital interfaces to user needs",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "498974377a6d345e4d821310",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2509.18117v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.18117v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.18117",
+  "source_sha256": "39c763b651fbf33b22ed26f2fcd96c9cf2f0266c422101bf8cc6db6b4961c7ff",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "paves the way for adaptive systems"
+  }
+}

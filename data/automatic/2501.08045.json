@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2501.08045",
+  "doi": null,
+  "title": "Continual Reinforcement Learning for Digital Twin Synchronization Optimization",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "498cceec0d789f7a4be46636",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2501.08045v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.08045v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.08045",
+  "source_sha256": "50b83905dd414f5717bd630a882874523cb30c090c2992c5c111033e266c3df0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel adaptive resource allocation scheme for digital twin synchronization optimization over dynamic wireless networks.",
+    "motivation": "Aim to optimize resource allocation for DT synchronization optimization over dynamic wireless networks",
+    "contributions": "A continual reinforcement learning algorithm for adaptive resource allocation",
+    "methodology": "A continual reinforcement learning algorithm"
+  }
+}

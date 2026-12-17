@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2504.12545",
+  "doi": null,
+  "title": "Knowledge Acquisition on Mass-shooting Events via LLMs for AI-Driven Justice",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "49265405f9e6197cdd14dd4e",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2504.12545v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.12545v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.12545",
+  "source_sha256": "5b6cc73967821da4677c22c4e31e1866c95bdcfedd74d0ea6d94abf99f7ad419",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel method for mass-shooting events is proposed.",
+    "research_question": "A dataset designed for knowledge acquisition on mass-shooting events",
+    "motivation": "to support legal and investigative efforts",
+    "key_insight": "A novel method for mass-shooting events",
+    "contributions": "A novel method for mass-shooting",
+    "methodology": "A few-shot prompting",
+    "key_findings": "The GPT-4o model is the most effective model for mass-shooting NER"
+  }
+}

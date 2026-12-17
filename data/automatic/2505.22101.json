@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2505.22101",
+  "doi": null,
+  "title": "MemOS: An Operating System for Memory-Augmented Generation (MAG) in Large Language Models",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "4a82f218bd6eadfe80e8d2e7",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2505.22101v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.22101v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.22101",
+  "source_sha256": "162b4033b21d63c9fb615c50a7266466ee23bc984a0fecbfed0a49b3dfdea8bb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to address a critical gap in current LLM infrastructure"
+  }
+}

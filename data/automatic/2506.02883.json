@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2506.02883",
+  "doi": null,
+  "title": "A Continual Offline Reinforcement Learning Benchmark for Navigation Tasks",
+  "year": 2025,
+  "venue": "IEEE Conference on Games (CoG)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "4a94f6970a64ed1bfdcaecdb",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2506.02883v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.02883v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.02883",
+  "source_sha256": "c524cad99b5bb435c84c997b09f430a2d3a7d058b6614674e9d45cbc74ae2544",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A benchmark for continuous reinforcement learning for video game navigation",
+    "motivation": "to foster reproducible research",
+    "key_findings": "A benchmark for continual reinforcement learning for gaming"
+  }
+}
