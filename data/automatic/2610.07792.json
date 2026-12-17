@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2610.07792",
+  "doi": null,
+  "title": "ServeLearnBench: How Well Can Agents Self-Improve from Serving Experience?",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "fd3d2142adf8ffaa044238a5",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2610.07792v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.07792v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.07792",
+  "source_sha256": "1b111c34ea31bab1bfc6cf0c1fbd44fe830a7d370544e893587ea32bd05fd1cb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to provide systematic evaluation of continual-learning harnesses",
+    "novelty": "A substantial gap remains between task capability and learning from experience",
+    "conclusion": "A substantial gap remains between task capability and learning from experience",
+    "key_insight": "A continuous-learning harness for retail support, banking, and sales-pitch generation",
+    "contributions": "A controlled testbed for systematic evaluation of continual-learning harnesses",
+    "key_findings": "A substantial gap remains between task capability and learning from experience"
+  }
+}

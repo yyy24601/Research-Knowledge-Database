@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2609.06986",
+  "doi": null,
+  "title": "Continual Learning Mechanisms Compose for Long-Horizon Memorization",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "faeb0c90497a5e11856e9947",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2609.06986v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.06986v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.06986",
+  "source_sha256": "2b1898a8980857b9b8e5a98caa55c054ec0d03a8e076646b3c4ff0e8861d834e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new approach to long-horizon memorization that improves retention at the horizon without retaining prior information.",
+    "novelty": "We propose a new approach to long-horizon memorization that improves retention at this horizon.",
+    "conclusion": "We propose a unified composition of complementary mechanisms that improve long-horizon memorization beyond what any individual mechanism achieves.",
+    "key_insight": "We propose a new mechanism for long-horizon memorization.",
+    "key_findings": "We propose a unified composition of complementary mechanisms that improve long-horizon memorization beyond what any individual mechanism achieves."
+  }
+}

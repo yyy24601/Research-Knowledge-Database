@@ -1,0 +1,30 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/jiot.2023.3284843",
+  "title": "Personalized Federated Continual Learning for Task-Incremental Biometrics",
+  "year": 2023,
+  "venue": "IEEE Internet of Things Journal",
+  "ccf": "C",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "task-il"
+  ],
+  "paper_id": "5ed59175997d913e3ac1f8f0",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://www.semanticscholar.org/paper/408ad90f4dfd299469c3eb7108df97946bd5bab6",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/408ad90f4dfd299469c3eb7108df97946bd5bab6",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "408ad90f4dfd299469c3eb7108df97946bd5bab6",
+  "source_sha256": "581f192aed4d9fab94887640a2bab0f858d9809ae0b25b89fa7a630675faaa1e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "methodology": "A personalized FCL framework"
+  }
+}

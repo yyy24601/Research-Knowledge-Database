@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2608.14929",
+  "doi": null,
+  "title": "Training Leaves Traces: Centered Residual Signatures for Language Model Lineage Verification",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "fe6853e6c1186665de5f7383",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2608.14929v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.14929v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.14929",
+  "source_sha256": "7b117cde126ce503e9dfa209f2a08866514f35624c87cabdc13c338e9838571a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A data-free provenance signal for compatible open-weight language models",
+    "key_insight": "A symmetric lineage score",
+    "contributions": "A passive, data-free provenance signal for compatible open-weight language models",
+    "methodology": "A symmetric lineage score"
+  }
+}

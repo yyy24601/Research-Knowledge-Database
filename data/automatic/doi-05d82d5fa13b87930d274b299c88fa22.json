@@ -1,0 +1,33 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/jiot.2024.3440029",
+  "title": "PI-Fed: Continual Federated Learning With Parameter-Level Importance Aggregation",
+  "year": 2024,
+  "venue": "IEEE Internet of Things Journal",
+  "ccf": "C",
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "88953b5f2617b7da93f8398a",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://www.semanticscholar.org/paper/0db0af9c81a17460b169d592ce81e35fdd656daf",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/0db0af9c81a17460b169d592ce81e35fdd656daf",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "0db0af9c81a17460b169d592ce81e35fdd656daf",
+  "source_sha256": "61beff3777669d5cec5e64627f23f1c0fbfbf7f6b8b1c1ee06b925492418417a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a continuous FL framework with parameter-level importance aggregation (PI-Fed) that supports collaborative task-incremental learning with privacy preservation.",
+    "research_problem": "a continual FL framework with parameter-level importance aggregation",
+    "research_question": "We propose a continual FL framework with parameter-level importance aggregation (PI-Fed)",
+    "motivation": "to overcome catastrophic forgetting",
+    "methodology": "Continuous FL framework with parameter-level importance aggregation",
+    "key_findings": "We propose a continual FL framework with parameter-level importance aggregation (PI-Fed)"
+  }
+}

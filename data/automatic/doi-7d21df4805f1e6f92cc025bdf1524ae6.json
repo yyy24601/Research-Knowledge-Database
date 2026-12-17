@@ -1,0 +1,35 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/jcc67032.2025.00019",
+  "title": "Max-Informative Unlabeled Sample Replay for Semi-Supervised Class-Incremental Learning in Audio Classification",
+  "year": 2025,
+  "venue": "IEEE International Conference on Joint Cloud Computing (JCC)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "14408680e97ebd768764ed18",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://www.semanticscholar.org/paper/0b1f5e31098904fe3cea460b8984928117e0dbec",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/0b1f5e31098904fe3cea460b8984928117e0dbec",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "0b1f5e31098904fe3cea460b8984928117e0dbec",
+  "source_sha256": "f90feaac4b13eddd87ad189d8846c9042047be566503c8f14a855ddf86cb67b7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve memory retention",
+    "key_insight": "A novel semi-supervised class-incremental learning framework",
+    "contributions": "A novel semi-supervised class-incremental learning framework",
+    "methodology": "Semi-supervised class-incremental learning framework"
+  }
+}

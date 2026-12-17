@@ -1,0 +1,37 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1145/3767308.3835563",
+  "title": "Mitigating Catastrophic Forgetting in Federated Class-Incremental Learning via Sensitivity-Aware Parameter Partitioning",
+  "year": 2026,
+  "venue": "Proceedings of the 34th ACM International Conference on Multimedia",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "ccf3fda59791d9348ad7dcee",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://www.semanticscholar.org/paper/90c076aa53a741b553f044df78bf167efe420d87",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/90c076aa53a741b553f044df78bf167efe420d87",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "90c076aa53a741b553f044df78bf167efe420d87",
+  "source_sha256": "23cdc0aa20dc2d7474ace75bf6fcdfee11fe6df6841ad03e42a29b95536c90a2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose FedSAP (Federated Sensitivity-Aware Partitioning) to partition classifier parameters by classes, enabling class-specific knowledge sharing across tasks and clients.",
+    "research_question": "We propose FedSAP (Federated Sensitivity-Aware Partitioning)",
+    "motivation": "To address catastrophic forgetting in Continual Learning",
+    "novelty": "We propose FedSAP (Federated Sensitivity-Aware Partitioning) to partition classifier parameters by classes, freezes parameters of absent classes during training, and maximizes angular separation between classifier",
+    "conclusion": "We propose FedSAP (Federated Sensitivity-Aware Partitioning) to partition classifier parameters by classes, freezes parameters of absent classes during training, and maximizes angular separation between classifier",
+    "research_gap": "We propose FedSAP (Federated Sensitivity-Aware Partitioning)",
+    "key_findings": "We propose FedSAP (Federated Sensitivity-Aware Partitioning)"
+  }
+}

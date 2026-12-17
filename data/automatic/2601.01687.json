@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2601.01687",
+  "doi": null,
+  "title": "FALCON: Few-Shot Adversarial Learning for Cross-Domain Medical Image Segmentation",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "meta-learning"
+  ],
+  "paper_id": "fdbabda2d86da9b1c7363a72",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2601.01687v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.01687v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.01687",
+  "source_sha256": "3de147fa3c0e48f9c9229bd22411f511bba3525b5bab9a34a4c1e150d6a40f20",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A few-shot segmentation framework",
+    "key_findings": "FALCON achieves the lowest Hausdorff Distance scores"
+  }
+}

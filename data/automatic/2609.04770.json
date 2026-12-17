@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2609.04770",
+  "doi": null,
+  "title": "Continuous Cognitive Coverage for Autonomous Robots via Event-Dependent Cognitive Treatment and Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "faa169d02ff24abc6c6f9e3a",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2609.04770v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.04770v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.04770",
+  "source_sha256": "9015250af654169e7b3defed73ac265c15ea0c893b1df45c11fd910fbe0066ca",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A continuous cognitive coverage framework for autonomous robots.",
+    "research_question": "A continuous cognitive coverage framework",
+    "motivation": "A continuous cognitive coverage framework",
+    "novelty": "Continuous cognitive coverage framework",
+    "conclusion": "Continuous cognitive coverage framework",
+    "key_insight": "Continuous cognitive coverage framework",
+    "methodology": "Continuous cognitive coverage framework",
+    "key_findings": "Continuous cognitive coverage framework"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2608.20918",
+  "doi": null,
+  "title": "UpgradeBench: A Decision-Centric Benchmark for Upgrading Fine-Tuned LLM Specialists",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "fa2a8fc6fa999915b5d94d46",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2608.20918v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.20918v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.20918",
+  "source_sha256": "4139b3c385b56274e8565c37add51fcdc3040819eb0e015b2a4c342518cf3796",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Benchmarking the transfer of task-specific specialists across versions",
+    "motivation": "A decision-driven longitudinal benchmark"
+  }
+}

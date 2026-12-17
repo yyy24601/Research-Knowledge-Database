@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2610.33539",
+  "doi": null,
+  "title": "CoEvolve: Counterfactual-Guided Co-Evolution of Memory and Collaboration in Multi-Agent Systems",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "fe4c37d86c2b78f5245a3bfc",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2610.33539v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.33539v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.33539",
+  "source_sha256": "389d40c3e16fed4a459fda01ccc513d61e434a1fe71943ef0d8aa45e932e0f81",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "CoEvolve is a skill-centered framework for aligned memory--collaboration evolution.",
+    "key_findings": "CoEvolve achieves the best overall performance among the evaluated baselines"
+  }
+}

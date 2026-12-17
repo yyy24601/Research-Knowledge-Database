@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2612.18029",
+  "doi": null,
+  "title": "OmniSAR: A Unified Dataset and Benchmark for Few-Shot SAR Image Classification",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "fcde1ee7666a23cdfee86b69",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2612.18029v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.18029v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.18029",
+  "source_sha256": "8f92398d131bf2efadd4b75a8e589892dd5ba2c7218ed1c527713aaae0e84db2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "OmniSAR is a novel, unified, and publicly available, SAR image classification dataset.",
+    "motivation": "to improve few-shot image classification",
+    "novelty": "The OmniSAR dataset provides strong baselines, while learned feature separation varies markedly across band settings.",
+    "research_gap": "lack of unified, publicly available, and large-scale datasets and benchmarks",
+    "key_findings": "The OmniSAR dataset provides strong baselines, while learned feature separation varies markedly across band settings."
+  }
+}

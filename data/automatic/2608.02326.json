@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2608.02326",
+  "doi": null,
+  "title": "ChainVLA: Chaining Vision-Language-Action Queries through a Unified Execution State for Long-Horizon Manipulation",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "fce5938afd7d418b7625894d",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2608.02326v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.02326v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.02326",
+  "source_sha256": "26e7d4cedf1cef2c263d5bddc818c7328c9e2f030213a9a72a82e270f92d1ea9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "key_findings": "Asymmetric ablations are consistent with motion continuity"
+  }
+}

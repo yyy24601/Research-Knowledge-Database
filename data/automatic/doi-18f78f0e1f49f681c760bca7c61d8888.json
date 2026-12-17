@@ -1,0 +1,39 @@
+{
+  "arxiv_id": null,
+  "doi": "10.23919/eusipco63237.2025.11226063",
+  "title": "Learning Order Matters in Class-Incremental Learning for Sound Localization and Detection",
+  "year": 2025,
+  "venue": "33rd European Signal Processing Conference (EUSIPCO)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "5c11ab0577784e8e174e21a0",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://www.semanticscholar.org/paper/b0d7d768de9acf50680ed3f7bb29c682bddaa6c9",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/b0d7d768de9acf50680ed3f7bb29c682bddaa6c9",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "b0d7d768de9acf50680ed3f7bb29c682bddaa6c9",
+  "source_sha256": "d6936729d27a65630fa54e80df5e14a1293f4be880975633e0be8fb31954d093",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A systematic study of the impact of class learning order in Class-Incremental Learning for Sound Event Localization and Detection.",
+    "research_problem": "Class-Incremental Learning for Sound Event Localization and Detection",
+    "research_question": "The impact of class learning order in Class-Incremental Learning for Sound Event Localization and Detection",
+    "motivation": "to evaluate the impact of class learning order in Class-Incremental Learning for Sound Event Localization and Detection",
+    "novelty": "A study on the impact of class learning order in Class-Incremental Learning for Sound Event Localization and Detection",
+    "conclusion": "The impact of class learning order on SELD performance",
+    "contributions": "Impact of class learning order in Class-Incremental Learning for Sound Event Localization and Detection",
+    "methodology": "A continual learning model",
+    "key_findings": "A systematic evaluation of class-wise localization error and F1-score across different class-ordering scenarios."
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2603.18641",
+  "doi": null,
+  "title": "A Comparative Empirical Study of Catastrophic Forgetting Mitigation in Sequential Task Adaptation for Continual Natural Language Processing Systems",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "fad651c1991af7a006321d13",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2603.18641v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.18641v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.18641",
+  "source_sha256": "263bba05cfcf533036209399ff6f1900ad57ed2e3238ee338c07dc282e37370b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We evaluate a range of continual learning strategies for detecting catastrophic forgetting in continual intent classification.",
+    "motivation": "To evaluate catastrophic forgetting mitigation in continual intent classification",
+    "conclusion": "We evaluate a range of continual learning strategies and their effectiveness in detecting catastrophic forgetting in continual intent classification."
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "arxiv_id": "2601.05623",
+  "doi": null,
+  "title": "Continual Learning of Achieving Forgetting-free and Positive Knowledge Transfer",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "continual-learning",
+    "transfer",
+    "transferability-estimation"
+  ],
+  "paper_id": "fab753c0d5716640e53d3310",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2601.05623v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.05623v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.05623",
+  "source_sha256": "2790f0a0031e92a6afeb74cedcb6749f6688b2c5eb86a8d8f35e666666295f83",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel Enhanced Task Continual Learning method for continuous learning of tasks.",
+    "research_problem": "Enhanced Task Continual Learning",
+    "research_question": "A novel Enhanced Task Continual Learning method",
+    "motivation": "A novel Enhanced Task Continual Learning method",
+    "novelty": "A novel Enhanced Task Continual Learning method",
+    "conclusion": "A novel Enhanced Task Continual Learning method",
+    "key_insight": "Enhanced Task Continual Learning",
+    "contributions": "Enhanced Task Continual Learning",
+    "methodology": "Enhanced Task Continual Learning",
+    "key_findings": "A novel Enhanced Task Continual Learning method"
+  }
+}

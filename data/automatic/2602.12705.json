@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2602.12705",
+  "doi": null,
+  "title": "MedXIAOHE: A Comprehensive Recipe for Building Medical MLLMs",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "fbdf9d55fb1fb2beabe6422c",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2602.12705v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.12705v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.12705",
+  "source_sha256": "cdf0b6102668dd1a9c854dbd6452098827e032e83cb581c5d7336f2ee6ada1b0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A medical vision-language foundation model for medical reasoning and reasoning."
+  }
+}

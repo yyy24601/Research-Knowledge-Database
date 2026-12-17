@@ -1,0 +1,41 @@
+{
+  "arxiv_id": "2602.21873",
+  "doi": null,
+  "title": "GFPL: Generative Federated Prototype Learning for Resource-Constrained and Data-Imbalanced Vision Task",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "distribution-alignment",
+    "federated-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "fd0bc8852dce84a9e203dbd4",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2602.21873v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.21873v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.21873",
+  "source_sha256": "ac59a6462951f23cc37c455c351eb1592c131cfc63d94c6a38023ca77293c567",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel Generative Federated Prototype Learning framework to address the two critical challenges in real-world deployment of federated learning.",
+    "research_problem": "Generative Federated Prototype Learning",
+    "research_question": "We propose a novel Generative Federated Prototype Learning framework to address these challenges in real-world deployment",
+    "motivation": "to improve model accuracy",
+    "novelty": "A novel Generative Federated Prototype Learning framework",
+    "research_gap": "Generative Federated Prototype Learning",
+    "key_insight": "Generative Federated Prototype Learning",
+    "contributions": "Generative Federated Prototype Learning",
+    "methodology": "Generative Federated Prototype Learning",
+    "key_findings": "We propose a novel Generative Federated Prototype Learning framework to address these challenges in real-world deployment"
+  }
+}

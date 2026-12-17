@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2601.12816",
+  "doi": null,
+  "title": "Fisher-Orthogonal Projected Natural Gradient Descent for Continual Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "fb143d179ca491a9541b41e4",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2601.12816v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.12816v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.12816",
+  "source_sha256": "535be3a7d6ebfefb392f53a0053a12d8399df319570325673d8d02392bac9f64",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Fisher-Orthogonal Projected Natural Gradient Descent optimizer",
+    "research_problem": "Fisher-Orthogonal Projected Natural Gradient Descent",
+    "research_question": "Fisher-Orthogonal Projected Natural Gradient Descent",
+    "motivation": "to enable neural networks to acquire new knowledge on sequential tasks",
+    "novelty": "Fisher-Orthogonal Projected Natural Gradient Descent",
+    "conclusion": "Fisher-Orthogonal Projected Natural Gradient Descent",
+    "research_gap": "Fisher-Orthogonal Projected Natural Gradient Descent",
+    "key_insight": "Fisher-Orthogonal Projected Natural Gradient Descent",
+    "contributions": "Fisher-Orthogonal Projected Natural Gradient Descent",
+    "methodology": "Fisher-Orthogonal Projected Natural Gradient Descent",
+    "key_findings": "Fisher-Orthogonal Projected Natural Gradient Descent"
+  }
+}

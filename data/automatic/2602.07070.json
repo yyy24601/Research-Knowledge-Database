@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2602.07070",
+  "doi": null,
+  "title": "Hybrid Dual-Path Linear Transformations for Efficient Transformer Architectures",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "fe5828cd88f66728f3313cf1",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2602.07070v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.07070v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.07070",
+  "source_sha256": "65c908a0502472bc0cf300dc40b5febeb5386c4769186db22605498dc18b639a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Hybrid Dual-Path Linear (HDPL) is a novel architecture for transformer architectures.",
+    "research_problem": "Hybrid Dual-Path Linear (HDPL) operator",
+    "research_question": "The Hybrid Dual-Path Linear operator",
+    "motivation": "to improve the architecture of transformer architectures",
+    "novelty": "Hybrid Dual-Path Linear",
+    "conclusion": "Hybrid Dual-Path Linear (HDPL) operator",
+    "research_gap": "Hybrid Dual-Path Linear",
+    "key_insight": "Hybrid Dual-Path Linear",
+    "contributions": "Hybrid Dual-Path Linear",
+    "methodology": "Hybrid Dual-Path Linear",
+    "key_findings": "Hybrid Dual-Path Linear (HDPL) operator"
+  }
+}

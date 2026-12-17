@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2605.25525",
+  "doi": null,
+  "title": "SAE-FD: Sparse Autoencoder Feature Distillation for Continual Learning of Large Language Models",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "compression",
+    "continual-learning",
+    "foundation-model",
+    "regularization"
+  ],
+  "paper_id": "fa9c1c1eb8ec069e7d4b7f12",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2605.25525v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.25525v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.25525",
+  "source_sha256": "37eee12df3f3528a89b36aee1fa12c089d037489b4895ef29b0420d95842ab3e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "method consistently outperforms existing regularization-based methods",
+    "key_findings": "method consistently outperforms existing regularization-based methods"
+  }
+}

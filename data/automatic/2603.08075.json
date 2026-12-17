@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2603.08075",
+  "doi": null,
+  "title": "TALON: Test-time Adaptive Learning for On-the-Fly Category Discovery",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "fcc04a9b97f60d6e18221614",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2603.08075v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.08075v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.08075",
+  "source_sha256": "05df0634820f5cb46dca058f3748b1eebf3280aa604e66d5cc56345d86352ded",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A test-time adaptation framework for on-the-fly category discovery.",
+    "research_question": "A test-time adaptation framework that enables learning through discovery",
+    "motivation": "to learn through discovery",
+    "novelty": "A test-time adaptation framework that enables learning through discovery",
+    "research_gap": "A test-time adaptation framework that enables learning through discovery",
+    "key_insight": "A test-time adaptation framework that enables learning through discovery",
+    "contributions": "A test-time adaptation framework that enables learning through discovery",
+    "methodology": "A test-time adaptation framework that enables learning through discovery",
+    "key_findings": "A test-time adaptation framework that enables learning through discovery"
+  }
+}

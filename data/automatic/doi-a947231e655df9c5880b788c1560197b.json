@@ -1,0 +1,33 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/taslpro.2025.3547233",
+  "title": "A Closer Look at Class-Incremental Learning for Multi-Label Audio Classification",
+  "year": 2025,
+  "venue": "IEEE Transactions on Audio, Speech and Language Processing",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "59b3bacf83a9932f45631ff7",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://www.semanticscholar.org/paper/6ba68a6ec7d34b79c2dbdb002fb3b4ba2921011a",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/6ba68a6ec7d34b79c2dbdb002fb3b4ba2921011a",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "6ba68a6ec7d34b79c2dbdb002fb3b4ba2921011a",
+  "source_sha256": "cb616c538fac3cad509c7e264f0869bdb6af390e4e456906b861bfdeb61dfbff",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Class-incremental learning (CIL) using deep learning models is catastrophic forgetting",
+    "motivation": "to mitigate catastrophic forgetting",
+    "contributions": "Adaptation of the class-incremental learning model to the new task"
+  }
+}

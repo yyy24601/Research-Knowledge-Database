@@ -1,0 +1,38 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/icasspw65056.2025.11011278",
+  "title": "Class-Incremental Learning for Sound Event Localization and Detection",
+  "year": 2025,
+  "venue": "IEEE International Conference on Acoustics, Speech, and Signal Processing Workshops (ICASSPW)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "5993a42f8c993446b117c460",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://www.semanticscholar.org/paper/d87959203a1b6e2e8cf6a3db262e82da5616a745",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/d87959203a1b6e2e8cf6a3db262e82da5616a745",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "d87959203a1b6e2e8cf6a3db262e82da5616a745",
+  "source_sha256": "bdb7bc0cbc9f49cc40d8be88d636222a0a0b0c91836385bdf71833c197d7ff6d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A class-incremental learning method for Sound Event Localization and Detection.",
+    "research_problem": "A class-incremental learning method for Sound Event Localization and Detection",
+    "motivation": "to improve sound event localization and detection",
+    "novelty": "A class-incremental learning method for Sound Event Localization and Detection",
+    "conclusion": "A class-incremental learning method for Sound Event Localization and Detection",
+    "key_insight": "A class-incremental learning method for Sound Event Localization and Detection",
+    "contributions": "A class-incremental learning method for Sound Event Localization and Detection",
+    "key_findings": "A class-incremental learning method for Sound Event Localization and Detection"
+  }
+}

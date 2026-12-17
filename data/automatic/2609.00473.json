@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2609.00473",
+  "doi": null,
+  "title": "Expert-like Bone Ultrasound Segmentation through Expert-in-the-loop Mask-conditioned Progressive Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "modular"
+  ],
+  "paper_id": "fab9ad905d370ac6b374e0ce",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2609.00473v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.00473v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.00473",
+  "source_sha256": "2d9b34ae837bf13c98a36518402a86bfb25e0a4d0067b70ff5e9fd609d252644",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "ExiL is a mask-conditioned progressive learning framework that model annotation as a structured refinement trajectory.",
+    "conclusion": "ExiL enables self-improving annotation for ultrasound-guided orthopedic workflows in practical clinical labeling.",
+    "key_findings": "ExiL enables self-improving annotation for ultrasound-guided orthopedic workflows in practical clinical labeling."
+  }
+}

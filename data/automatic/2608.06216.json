@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2608.06216",
+  "doi": null,
+  "title": "Continual Learning in Transition",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "fc150996a5f5ab039ce9c6ea",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2608.06216v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.06216v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.06216",
+  "source_sha256": "d454176080058b3455b1000aad41c86e2706be995d30b795cf245f65555ae34e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "The evolution of continual learning",
+    "motivation": "to characterize the ongoing transition of continual learning",
+    "conclusion": "The evolution of continual learning",
+    "contributions": "Evolution of continual learning",
+    "methodology": "Toward system-level adaptation"
+  }
+}

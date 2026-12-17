@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2603.12187",
+  "doi": null,
+  "title": "Integrated Online Monitoring and Adaptation of Process Model Predictive Controllers",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "fe86e0ad108fc25b84add318",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2603.12187v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.12187v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.12187",
+  "source_sha256": "0a652045b0f42ec803291a94ff818562ecdae0ac85fb5451f88b50e52a38c7e0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to develop an adaptive model predictive control strategy"
+  }
+}

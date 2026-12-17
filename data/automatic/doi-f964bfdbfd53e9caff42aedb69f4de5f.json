@@ -1,0 +1,32 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/icme57554.2024.10688122",
+  "title": "FL-Clip: Bridging Plasticity and Stability in Pre-Trained Federated Class-Incremental Learning Models",
+  "year": 2024,
+  "venue": "IEEE International Conference on Multimedia and Expo (ICME)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning",
+    "foundation-model"
+  ],
+  "paper_id": "4c6e2f4899a704ff5be95485",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://www.semanticscholar.org/paper/25b1b5ce5de341e50c53f62ac43eab9ccc875610",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/25b1b5ce5de341e50c53f62ac43eab9ccc875610",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "25b1b5ce5de341e50c53f62ac43eab9ccc875610",
+  "source_sha256": "9c012b0329f61dae08311038c144c4faceb2db4e18212ca8989f40c4c0e56173",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to bridge the gap in the knowledge-based learning paradigm"
+  }
+}

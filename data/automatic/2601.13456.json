@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2601.13456",
+  "doi": null,
+  "title": "Federated Learning Under Temporal Drift -- Mitigating Catastrophic Forgetting via Experience Replay",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "federated-learning",
+    "replay"
+  ],
+  "paper_id": "fb38e5489e9910a02052a930",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2601.13456v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.13456v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.13456",
+  "source_sha256": "beafce22946688d6b8a0fce36ab0ca79003f95365a03be7afaca471cf381ef31",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a client-side experience replay approach that prevents catastrophic forgetting under seasonal drift.",
+    "motivation": "A simple approach to memory-accuracy",
+    "novelty": "A 50-sample-per-class buffer restores performance to 78-82%",
+    "conclusion": "A small buffer restores performance to 78-82%",
+    "key_insight": "A client-side experience replay",
+    "contributions": "A simple approach to memory-accuracy",
+    "methodology": "A client-side experience replay",
+    "key_findings": "A 50-sample-per-class buffer restores performance to 78-82%"
+  }
+}

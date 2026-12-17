@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2608.12698",
+  "doi": null,
+  "title": "Class Geometry as Supervision for Sample-Efficient Open-World Detection",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "fe1fca4a234b4dd174531264",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2608.12698v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.12698v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.12698",
+  "source_sha256": "d83cd622fee48e4393b3e422fc378e4b7cd968de4915597214620adc3397a939",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose class-geometry supervision (CGS) for the development of open-world object detection models.",
+    "research_question": "We propose class-geometry supervision (CGS)",
+    "motivation": "to improve open-world object detection",
+    "conclusion": "We propose class-geometry supervision (CGS)",
+    "key_findings": "Learning class-representation spaces to preserve visual or semantic class dissimilarities"
+  }
+}

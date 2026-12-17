@@ -1,0 +1,39 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/tnse.2026.3752413",
+  "title": "Adaptive Federated Class-Incremental Learning for Privacy-Preserving Edge Intelligence",
+  "year": 2026,
+  "venue": "IEEE Transactions on Network Science and Engineering",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "class-incremental-learning",
+    "continual-learning",
+    "transferability-estimation"
+  ],
+  "paper_id": "3b72efaf5996b29c22e09092",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://www.semanticscholar.org/paper/48fd81aedfe164bbce88479a875b575b06a1d978",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/48fd81aedfe164bbce88479a875b575b06a1d978",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "48fd81aedfe164bbce88479a875b575b06a1d978",
+  "source_sha256": "f14be3aa863425518b1ce2d9b29cc55eab02ff9e281ad9169786bacb6d42d271",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Meta Representation-based Adaptive Personalized Federated Class Incremental Learning",
+    "research_question": "Meta Representation-based Adaptive Personalized Federated Class Incremental Learning",
+    "motivation": "to bridge the gap between privacy-preserving and adaptive intelligence over heterogeneous data streams",
+    "novelty": "Meta Representation-based Adaptive Personalized Federated Class Incremental Learning",
+    "conclusion": "Meta Representation-based Adaptive Personalized Federated Class Incremental Learning",
+    "key_insight": "Meta Representation-based Adaptive Personalized Federated Class Incremental Learning",
+    "contributions": "Meta Representation-based Adaptive Personalized Federated Class Incremental Learning",
+    "methodology": "Meta Representation-based Adaptive Personalized Federated Class Incremental Learning",
+    "key_findings": "Meta Representation-based Adaptive Personalized Federated Class Incremental Learning"
+  }
+}

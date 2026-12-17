@@ -1,0 +1,32 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1016/j.future.2020.08.002",
+  "title": "Internet of emotional people: Towards continual affective computing cross cultures via audiovisual signals",
+  "year": 2021,
+  "venue": "Future Generation Computer Systems",
+  "ccf": "C",
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "f0b859b9dc4a38c0f25eba76",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://www.semanticscholar.org/paper/b9aeb72415c9a0a89a6b0e109845813ac54fd5bf",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/b9aeb72415c9a0a89a6b0e109845813ac54fd5bf",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "b9aeb72415c9a0a89a6b0e109845813ac54fd5bf",
+  "source_sha256": "8f0cbb5fbfb6a01a52984fc52edf6dc18452345cc97846c1dfb99cc6a2367cc6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A lifelong learning algorithm for audiovisual emotion recognition.",
+    "research_question": "A lifelong learning algorithm of elastic weight consolidation",
+    "motivation": "to shed some fresh light on shifting the conventional isolate affective computing into a lifelong learning paradigm",
+    "novelty": "A lifelong learning algorithm of elastic weight consolidation",
+    "contributions": "A lifelong learning paradigm"
+  }
+}

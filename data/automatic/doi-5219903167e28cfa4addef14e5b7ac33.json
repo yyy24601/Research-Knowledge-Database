@@ -1,0 +1,40 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1145/3664647.3681384",
+  "title": "Overcoming Spatial-Temporal Catastrophic Forgetting for Federated Class-Incremental Learning",
+  "year": 2024,
+  "venue": "Proceedings of the 32nd ACM International Conference on Multimedia",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "ee23fdd59fedffa842d6db43",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://www.semanticscholar.org/paper/b381ad731c3c6a7dbef92e52db028a9d2aa45f7d",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/b381ad731c3c6a7dbef92e52db028a9d2aa45f7d",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "b381ad731c3c6a7dbef92e52db028a9d2aa45f7d",
+  "source_sha256": "626cb0eae4fc1d82a385a93de01bc4603ec0fcd84f71b14738253a6886c991b0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel approach to transfer and fusion knowledge across both temporal and spatial perspectives.",
+    "research_problem": "Federated class-incremental learning",
+    "research_question": "federated class-incremental learning",
+    "motivation": "to address spatial-temporal catastrophic forgetting",
+    "novelty": "The proposed approach combines continuous personalization with selective knowledge fusion",
+    "conclusion": "The proposed approach addresses the problem of spatial-temporal catastrophic forgetting",
+    "key_insight": "Federated Class-specific Binary Classifier",
+    "contributions": "a new approach to transfer and fusing knowledge across both temporal and spatial perspectives",
+    "methodology": "Federated Class-specific Binary Classifier",
+    "key_findings": "The proposed approach is a novel approach to transfer and fusing knowledge across both temporal and spatial perspectives."
+  }
+}

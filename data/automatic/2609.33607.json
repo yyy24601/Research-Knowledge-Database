@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2609.33607",
+  "doi": null,
+  "title": "Hierarchical Response Preservation for Continual Adaptation of Zero-Shot Graph-Text Models",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "fa8893d4e446a48b97c48348",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2609.33607v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.33607v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.33607",
+  "source_sha256": "08b3b0c1d55e3e0096bccd55cdfcbf6ca50c82a5f72d7afb7223466f38df5f96",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Hierarchical Response Preservation (HiRP) is a hierarchical response that maintains historical distinctions and aggregate competition while preserving historical distinctions and aggregate competition."
+  }
+}

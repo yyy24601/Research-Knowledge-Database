@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2609.33165",
+  "doi": null,
+  "title": "Beyond Tasks: A Vision for Reproducing an Animal-like Behavioral Substrate Using Modern Robot Learning Techniques",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "fa904c9168779fbde291d4e8",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2609.33165v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.33165v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.33165",
+  "source_sha256": "931cb683c293eaaff38d90baec8b2b52ac31459e9d22f819e40ea267f268bf2e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A conceptual lens for studying the behavioral competence of animals.",
+    "motivation": "to investigate sustained interaction and adaptation in human-centered environments"
+  }
+}

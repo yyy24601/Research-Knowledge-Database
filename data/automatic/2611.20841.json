@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2611.20841",
+  "doi": null,
+  "title": "Vision-Language Model-Based Phase-OTDR Event Classification",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "fe48f4fbef224062d8b1dd5e",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2611.20841v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.20841v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.20841",
+  "source_sha256": "48939620929b06f3b3df2f561123d6052ce23b1cb764d4ab0794014abed9850c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A few-shot adaptation of a Vision-Language Model for Phase-OTDR event recognition using a few-shot encoder.",
+    "research_problem": "A few-shot adaptation of a Vision-Language Model for Phase-OTDR event recognition",
+    "motivation": "to improve the performance of Phase-OTDR event classification",
+    "novelty": "Tip-Adapter-F effectively outperforms zero-shot CLIP and the standard training-free Tip-Adapter",
+    "conclusion": "The Tip-Adapter-F encoder is a label-efficient Phase-OTDR event classification encoder",
+    "key_insight": "A few-shot adaptation of a Vision-Language Model for Phase-OTDR event recognition",
+    "contributions": "A few-shot adaptation of a Vision-Language Model for Phase-OTDR event recognition",
+    "key_findings": "A few-shot adaptation of a Vision-Language Model for Phase-OTDR event recognition"
+  }
+}

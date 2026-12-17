@@ -1,0 +1,34 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/tmlcn.2023.3344074",
+  "title": "Privacy-Preserving Federated Class-Incremental Learning",
+  "year": 2024,
+  "venue": "IEEE Transactions on Machine Learning in Communications and Networking",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "class-il",
+    "class-incremental-learning",
+    "continual-learning"
+  ],
+  "paper_id": "2a3a5bcbd339524ad113218e",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://www.semanticscholar.org/paper/4ad12bfb80debbc7acab1fbb876ff47341a93f17",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/4ad12bfb80debbc7acab1fbb876ff47341a93f17",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "4ad12bfb80debbc7acab1fbb876ff47341a93f17",
+  "source_sha256": "dbfb6966ba4c8bf69d9ff02293daaf6b39a14850a779f6690e8ea9ce70cb5a70",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Privacy-Preserving Federated Class-Incremental Learning",
+    "motivation": "To improve the quality of learning",
+    "key_insight": "Privacy-Preserving Federated Class-Incremental Learning",
+    "contributions": "Privacy-Preserving Federated Class-Incremental Learning"
+  }
+}

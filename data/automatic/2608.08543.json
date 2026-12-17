@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2608.08543",
+  "doi": null,
+  "title": "Rethinking Higher Education: From Fixed Curricula to Learnity Graphs",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "fbb1344ba7ff1005598969ef",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2608.08543v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.08543v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.08543",
+  "source_sha256": "cd3cf98f330097025ba8a7ca3ae5e8cf0c6a1c308a0a5f4e2cb6150d1482498f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A lifelong learning framework that integrates academic, professional, and personal learning",
+    "research_problem": "A lifelong learning framework that integrates academic, professional, and personal learning",
+    "research_question": "A lifelong learning framework",
+    "novelty": "The value of traditional curricula models warrants reconsideration",
+    "conclusion": "A lifelong learning framework that integrates academic, professional, and personal learning",
+    "key_insight": "Learning as Interconnected Units of Knowledge, Skills, Experience, and Actual Artifacts",
+    "contributions": "Learning is a lifelong learning framework",
+    "methodology": "A lifelong learning framework",
+    "key_findings": "Learning as interconnected units of knowledge, skills, experience, and actual artifacts"
+  }
+}

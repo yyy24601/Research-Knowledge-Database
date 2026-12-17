@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2607.22157",
+  "doi": null,
+  "title": "Learning on the Job: Continual Learning from Deployment Feedback for Frozen-Weights Agents",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "fc55a6de5b3eb7bbca965289",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2607.22157v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.22157v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.22157",
+  "source_sha256": "1702542b40b26d833ca03965178ec955ab921dabba46089b0a22dd0fa99a7876",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A non-memory-based learning model",
+    "research_question": "A no-memory model",
+    "motivation": "to learn from the feedback",
+    "key_insight": "A non-memory model",
+    "methodology": "A no-memory baseline"
+  }
+}

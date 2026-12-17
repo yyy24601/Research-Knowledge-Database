@@ -1,0 +1,37 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1177/10775463261516261",
+  "title": "Log-Euclidean covariance descriptors and class-conditioned alignment for severity-robust compound fault diagnosis",
+  "year": 2026,
+  "venue": "Journal of Vibration and Control",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "prototype-learning",
+    "transfer-learning"
+  ],
+  "paper_id": "fe26ce19a34a6d60da6bcb5f",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://doi.org/10.1177/10775463261516261",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1177/10775463261516261",
+  "source_provider": "crossref",
+  "source_identifier": "10.1177/10775463261516261",
+  "source_sha256": "5adac2f6d6bd3146fdfa1a51ebdaedf6c40ee89f9e3dbf30552b24c4c272ac11",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Riemannian Class-conditioned Invariant Domain Adaptation (RCIDA) addresses the challenge of detecting compound faults in rotating machinery.",
+    "research_problem": "Riemannian Class-conditioned Invariant Domain Adaptation",
+    "research_question": "Riemannian Class-conditioned Invariant Domain Adaptation",
+    "motivation": "Riemannian Class-conditioned Invariant Domain Adaptation",
+    "research_gap": "98.1% five-fold cross-validated accuracy",
+    "key_insight": "Riemannian Class-conditioned Invariant Domain Adaptation",
+    "contributions": "Riemannian Class-conditioned Invariant Domain Adaptation"
+  }
+}

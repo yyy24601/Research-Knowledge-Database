@@ -1,0 +1,30 @@
+{
+  "arxiv_id": null,
+  "doi": "10.3389/frai.2026.1946174",
+  "title": "Few-shot attention encoder with a soft actor-critic-inspired reject policy for zero-day malware detection",
+  "year": 2026,
+  "venue": "Frontiers in Artificial Intelligence",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "fe9feda95c4f65e962bb91f9",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://doi.org/10.3389/frai.2026.1946174",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.3389/frai.2026.1946174",
+  "source_provider": "crossref",
+  "source_identifier": "10.3389/frai.2026.1946174",
+  "source_sha256": "311199d8a6b473ad47ec9f8f08fa019a6398bbaf230a3d42df0865ace82e2fd2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "ZDRL-FSL is a few-shot framework for detecting unseen malware.",
+    "key_findings": "ZDRL-FSL is a few-shot framework for malware detection."
+  }
+}
