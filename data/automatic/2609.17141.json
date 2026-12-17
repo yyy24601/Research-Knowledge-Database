@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2609.17141",
+  "doi": "10.1109/lra.2025.3619687",
+  "title": "Continual Learning for Traversability Prediction with Uncertainty-Aware Adaptation",
+  "year": 2025,
+  "venue": "IEEE Robotics and Automation Letters",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "uncertainty"
+  ],
+  "paper_id": "0caebc9127b4c34700a62788",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2609.17141v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.17141v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.17141",
+  "source_sha256": "99e2555686342db9e3f937c1f7271d7da8c61e85841910668c90f3d510458d67",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to address catastrophic forgetting",
+    "methodology": "Learning-based traversability prediction"
+  }
+}

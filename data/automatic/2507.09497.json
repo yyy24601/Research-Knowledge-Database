@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2507.09497",
+  "doi": null,
+  "title": "GoalfyMax: A Protocol-Driven Multi-Agent System for Intelligent Experience Entities",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "0b39d151425f3b17c3d27a2c",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2507.09497v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.09497v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.09497",
+  "source_sha256": "b2314f68d4a51b4659f271dfbcaa5503eaf18630abec4f69b86ee73c90f0eb09",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "GoalfyMax is a protocol-driven framework for end-to-end multi-agent collaboration.",
+    "motivation": "a scalable, future-ready foundation for multi-agent intelligent systems"
+  }
+}

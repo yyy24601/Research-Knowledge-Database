@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2503.02144",
+  "doi": null,
+  "title": "Malware Classification from Memory Dumps Using Machine Learning, Transformers, and Large Language Models",
+  "year": 2025,
+  "venue": "IEEE 4th International Conference on Computing and Machine Intelligence (ICMI)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "0d6616ed89309a1d7caa6cdd",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2503.02144v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.02144v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.02144",
+  "source_sha256": "81b4047ba91fb3ac6a484606ba59424170118789a951af9eca815856397d0a12",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A study of the performance of various classification models for a malware classification task.",
+    "research_problem": "A malware classification task",
+    "research_question": "A malware classification task",
+    "motivation": "A framework for future research into hybrid approaches and larger datasets",
+    "conclusion": "A study of the performance of various classification models for a malware classification task",
+    "key_insight": "A framework for deep learning",
+    "contributions": "The effectiveness of traditional machine learning models for structured datasets",
+    "methodology": "A framework for evaluating malware classification models",
+    "future_work": "A study of the performance of various classification models for a malware classification task"
+  }
+}

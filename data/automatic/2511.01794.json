@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2511.01794",
+  "doi": null,
+  "title": "Random Initialization of Gated Sparse Adapters",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "compression",
+    "parameter-efficient"
+  ],
+  "paper_id": "06a802e818b0f573f5dcf7d7",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2511.01794v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.01794v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.01794",
+  "source_sha256": "1c6beb899ce185930d62b8b3a6d4005e25c896c91be56201bc9fe394cddc672a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Random Initialization of Gated Sparse Adapters",
+    "research_question": "We introduce Random Initialization of Gated Sparse Adapters (RIGSA)",
+    "motivation": "Random Initialization of Gated Sparse Adapters",
+    "novelty": "Random Initialization of Gated Sparse Adapters",
+    "conclusion": "Random Initialization of Gated Sparse Adapters",
+    "key_insight": "Random Initialization of Gated Sparse Adapters",
+    "contributions": "Random Initialization of Gated Sparse Adapters",
+    "methodology": "Random Initialization of Gated Sparse Adapters",
+    "key_findings": "Random Initialization of Gated Sparse Adapters"
+  }
+}

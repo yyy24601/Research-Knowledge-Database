@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2503.06060",
+  "doi": null,
+  "title": "STAR: A Foundation Model-driven Framework for Robust Task Planning and Failure Recovery in Robotic Systems",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "0d1b97050d2ad772cd83dfdb",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2503.06060v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.06060v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.06060",
+  "source_sha256": "0b612146e89bea8f8bc3ee2ca15274997ae461552cf46df046de98e2f11779d5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "STAR mitigates computational inefficiency, hallucinations, and output inconsistencies",
+    "contributions": "Smart Task Adaptation and Recovery"
+  }
+}

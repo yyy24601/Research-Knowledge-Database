@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2506.21797",
+  "doi": null,
+  "title": "Why Neural Network Can Discover Symbolic Structures with Gradient-based Training: An Algebraic and Geometric Foundation for Neurosymbolic Reasoning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "0ebc2b2ab85aa6f9b03e08bd",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2506.21797v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.21797v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.21797",
+  "source_sha256": "272ec2d11c11ec242420c3a017b97bbd90424e16329286495149cf580d1c693b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A theoretical framework for understanding and designing neurosymbolic systems"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2510.27304",
+  "doi": "10.1109/noms69089.2026.11668223.",
+  "title": "Binary Anomaly Detection in Streaming IoT Traffic under Concept Drift",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "07f340bc691240b9913ca314",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2510.27304v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.27304v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.27304",
+  "source_sha256": "8b177560447f7e0145bc456b54f29bb61e0d5d1150a8691b633bd9162a2636d1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new batch learning approach to anomaly detection in streaming IoT traffic.",
+    "research_problem": "Anomaly detection in streaming IoT traffic as binary classification",
+    "research_question": "Anomaly detection in streaming IoT traffic as binary classification",
+    "motivation": "Aim to improve robustness of batch and streaming learning models",
+    "novelty": "A new batch learning approach to anomaly detection in streaming IoT traffic",
+    "research_gap": "Batch models fail to handle concept drift",
+    "key_insight": "A new batch learning model for classification of anomaly in streaming IoT traffic",
+    "contributions": "A new method for batch anomaly detection",
+    "key_findings": "A new batch learning approach to anomaly detection in streaming IoT traffic"
+  }
+}

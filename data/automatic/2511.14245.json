@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2511.14245",
+  "doi": null,
+  "title": "MuCPT: Music-related Natural Language Model Continued Pretraining",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "0950f7f8a12ae0d711e3803d",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2511.14245v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.14245v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.14245",
+  "source_sha256": "33dc0f2f0cdb319b8a348d1c95fd0c2899d99bff8a40560ce88cdd238333431a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A large, music-related natural language corpus with a domain-first data pipeline.",
+    "research_problem": "A large, music-related natural language corpus",
+    "research_question": "A large, music-related natural language corpus",
+    "motivation": "to build a reusable evaluation tool for domain LLMs",
+    "novelty": "A large, music-related natural language corpus",
+    "key_insight": "A large, music-related natural language corpus",
+    "methodology": "A large, music-related natural language corpus",
+    "key_findings": "A large, music-related natural language corpus"
+  }
+}

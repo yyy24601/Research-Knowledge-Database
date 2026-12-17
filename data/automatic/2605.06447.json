@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2605.06447",
+  "doi": null,
+  "title": "Scene-Adaptive Continual Learning for CSI-based Human Activity Recognition with Mixture of Experts",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "continual-learning",
+    "expert-routing",
+    "modular"
+  ],
+  "paper_id": "f9d8e0ae62f91640766faf36",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2605.06447v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.06447v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.06447",
+  "source_sha256": "b9b8496d45ec2b5ecd878320f1c7100392b03aadbc522a79406c44ea0cd42e1b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Scene-Adaptive Mixture of Experts with Clustered Specialists",
+    "key_insight": "Scene-Adaptive Mixture of Experts with Clustered Specialists",
+    "contributions": "Scene-Adaptive Mixture of Experts with Clustered Specialists",
+    "methodology": "Scene-Adaptive Mixture of Experts with Clustered Specialists"
+  }
+}

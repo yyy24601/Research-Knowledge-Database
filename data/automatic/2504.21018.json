@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2504.21018",
+  "doi": null,
+  "title": "HYPEROFA: Expanding LLM Vocabulary to New Languages via Hypernetwork-Based Embedding Initialization",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "0dd5a4e8d1dcb7437df98b40",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2504.21018v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.21018v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.21018",
+  "source_sha256": "353525823d7432f4fb9a47b223c46dca2c467ff4380ff8b01a0466efd43d8c9b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "HYPEROFA: A hypernetwork-based approach for more adaptive token embedding initialization"
+  }
+}

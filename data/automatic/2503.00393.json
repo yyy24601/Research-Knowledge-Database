@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2503.00393",
+  "doi": null,
+  "title": "Reservoir Network with Structural Plasticity for Human Activity Recognition",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "0bc7fd6daa474397439d9c22",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2503.00393v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.00393v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.00393",
+  "source_sha256": "80d55db5ff0bf1d19d427099b163c6406fcb83239b7b2cfeb33f79382c807736",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A custom-design neural chip based on Echo state network targeting edge devices is proposed.",
+    "research_question": "A custom-design neuromorphic chip based on Echo state network targeting edge devices",
+    "motivation": "A custom-design neuromorphic chip based on Echo state network targeting edge devices",
+    "novelty": "A custom-design neuromorphic chip based on Echo state network targeting edge devices",
+    "conclusion": "A custom-design neuromorphic chip based on Echo state network targeting edge devices is proposed.",
+    "contributions": "A custom-design neuromorphic chip based on Echo state network targeting edge devices",
+    "methodology": "A custom-design neuromorphic chip based on Echo state network targeting edge devices",
+    "key_findings": "A custom-design neuromorphic chip based on Echo state network targeting edge devices is proposed."
+  }
+}

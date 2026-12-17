@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2510.22628",
+  "doi": null,
+  "title": "Sentra-Guard: A Real-Time Multilingual Defense Against Adversarial LLM Prompts",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "0b91be45456c64ce85c8648a",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2510.22628v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.22628v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.22628",
+  "source_sha256": "0cb9db66784f618129158ba36fabc12e8cd1bb07706ee8df5977fd258142a5bd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A real-time modular defense system designed to detect and mitigate jailbreak and prompt injection attacks targeting large language models.",
+    "motivation": "A real-time modular defense system",
+    "novelty": "A real-time modular defense system named Sentra-Guard",
+    "conclusion": "Sentra-Guard is a real-time modular defense system",
+    "key_findings": "A novel adversarial language defense system"
+  }
+}

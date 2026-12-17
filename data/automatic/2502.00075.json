@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2502.00075",
+  "doi": null,
+  "title": "BTS: Harmonizing Specialized Experts into a Generalist LLM",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "model-merging",
+    "modular"
+  ],
+  "paper_id": "0652a941cfa4f8397d98c7c7",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2502.00075v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.00075v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.00075",
+  "source_sha256": "8499662adc6fda295d5131cbc9ce05d2d6666bfd733a3a1120732831adf764a3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to combine experts into a single, capable generalist model",
+    "novelty": "BTS provides a modular and flexible approach",
+    "conclusion": "BTS provides a modular and flexible approach"
+  }
+}

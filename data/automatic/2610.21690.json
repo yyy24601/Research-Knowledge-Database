@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2610.21690",
+  "doi": null,
+  "title": "Abstracts or full text? Evaluating input scope and computational efficiency in biomedical lay summarization",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "fa08b69b8f52b521ee41d023",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2610.21690v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.21690v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.21690",
+  "source_sha256": "d522269f52ab8a09eeefe86266634adc7438cd18c815b76b883bb1bafdd69100",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Abstract-based summarization performs better overall.",
+    "novelty": "Abstract-based summarization performs better overall",
+    "conclusion": "Abstract-based summarization performs better overall",
+    "research_gap": "Abstract-based summarization performs better overall",
+    "key_insight": "Abstract-based summarization performs better overall",
+    "contributions": "Abstract-based summarization performs better overall",
+    "key_findings": "Abstract-based summarization performs better overall"
+  }
+}

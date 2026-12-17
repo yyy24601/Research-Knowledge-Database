@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2508.10315",
+  "doi": null,
+  "title": "A Vision-Language Pre-training Model-Guided Approach for Mitigating Backdoor Attacks in Federated Learning",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "09a257423f5744714820006f",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2508.10315v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.10315v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.10315",
+  "source_sha256": "443bb59a9fe9e54efaa07f8024c80393e1401242c80a2a7189a4f6427af1c7bf",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a zero-shot learning framework for defending backdoor attacks in Federated Learning under heterogeneous client data distributions.",
+    "research_problem": "Defending backdoor attacks in Federated Learning under heterogeneous client data distributions",
+    "motivation": "To improve the coverage of the FL dataset"
+  }
+}

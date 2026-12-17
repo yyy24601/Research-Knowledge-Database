@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2409.02078",
+  "doi": "10.1017/pan.2025.10028",
+  "title": "Political DEBATE: Efficient Zero-shot and Few-shot Classifiers for Political Text",
+  "year": 2025,
+  "venue": "Political Analysis",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "0af7494c68f8b54ad8581ade",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2409.02078v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.02078v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.02078",
+  "source_sha256": "2874971ab39e35f5c4ca13d4599c81b23e3abd2f68f20bd6d5e90e187c2d2751",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to be more efficient and open source"
+  }
+}

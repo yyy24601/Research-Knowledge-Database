@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2504.01241",
+  "doi": null,
+  "title": "Catastrophic Forgetting in LLMs: A Comparative Analysis Across Language Tasks",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "0e88775bd374320a1e9c4805",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2504.01241v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.01241v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.01241",
+  "source_sha256": "c7d5b652da51a9654409e4fddf5d0ebf048cab3369c31a80675086fb6f6ed958",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A study of the continuous fine-tuning of large language models on key NLU tasks.",
+    "research_problem": "Accurately fine-tuning large language models",
+    "motivation": "to understand catastrophic forgetting in large language models",
+    "novelty": "A study of the continuous fine-tuning of large language models",
+    "key_insight": "A study of catastrophic forgetting in large language models",
+    "contributions": "A study on catastrophic forgetting in large language models",
+    "key_findings": "Accurately fine-tuning large language models"
+  }
+}

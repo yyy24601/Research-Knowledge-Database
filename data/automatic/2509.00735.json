@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2509.00735",
+  "doi": null,
+  "title": "Task-Aware Adaptive Modulation: A Replay-Free and Resource-Efficient Approach For Continual Graph Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "replay"
+  ],
+  "paper_id": "0e378f06aa9c85e92e691927",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2509.00735v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.00735v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.00735",
+  "source_sha256": "168a6baecfb9b0086a3594f958248f1c7918d155bc6a352e510f35f51e783724",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Task-Aware Adaptive Modulation (TAAM) is a novel, node-attentive, task-specific, dynamically modulating, node-attentive, node-attentive,",
+    "research_problem": "Task-Aware Adaptive Modulation",
+    "research_question": "Task-Aware Adaptive Modulation",
+    "motivation": "to overcome the Stability-Plasticity Dilemma",
+    "novelty": "Task-Aware Adaptive Modulation",
+    "conclusion": "Task-Aware Adaptive Modulation",
+    "key_insight": "Task-Aware Adaptive Modulation",
+    "contributions": "Task-Aware Adaptive Modulation",
+    "methodology": "Task-Aware Adaptive Modulation",
+    "key_findings": "Task-Aware Adaptive Modulation"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "arxiv_id": "2603.09727",
+  "doi": null,
+  "title": "A Multi-Prototype-Guided Federated Knowledge Distillation Approach in AI-RAN Enabled Multi-Access Edge Computing System",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "federated-learning",
+    "model-compression",
+    "prototype-learning"
+  ],
+  "paper_id": "f9eab99d7740da5c0252e22f",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2603.09727v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.09727v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.09727",
+  "source_sha256": "31282dc12cf7056a447a09347a2ed36f324e5c2e83e479d316985d2fa8f6fd13",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A multi-prototype-guided federated knowledge distillation approach is proposed.",
+    "research_problem": "Multi-prototype-guided federated knowledge distillation",
+    "research_question": "A multi-prototype-guided federated knowledge distillation (MP-FedKD) approach",
+    "motivation": "to develop multi-prototype-guided federated knowledge distillation",
+    "novelty": "A multi-prototype-guided federated knowledge distillation approach",
+    "conclusion": "A multi-prototype-guided federated knowledge distillation approach is proposed.",
+    "research_gap": "A multi-prototype-guided federated knowledge distillation approach",
+    "key_insight": "Multi-prototype-guided federated knowledge distillation",
+    "contributions": "Multi-prototype-guided federated knowledge distillation",
+    "methodology": "Multi-prototype-guided federated knowledge distillation",
+    "key_findings": "A multi-prototype-guided federated knowledge distillation approach"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2505.22120",
+  "doi": null,
+  "title": "LoKI: Low-damage Knowledge Implanting of Large Language Models",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "0ad701b01011bccdd45374ee",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2505.22120v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.22120v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.22120",
+  "source_sha256": "e3ff71f82c66327f4e19119e833edb507ec98aaa0eb00099b4d2de99ea065454",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Low-damage Knowledge Implanting",
+    "research_question": "The issue of catastrophic forgetting",
+    "motivation": "to address the issue of catastrophic forgetting",
+    "conclusion": "We propose Low-damage Knowledge Implanting (LoKI)",
+    "key_insight": "Low-damage Knowledge Implanting",
+    "contributions": "Low-damage Knowledge Implanting",
+    "methodology": "parameter-efficient fine-tuning",
+    "key_findings": "We propose Low-damage Knowledge Implanting (LoKI)"
+  }
+}

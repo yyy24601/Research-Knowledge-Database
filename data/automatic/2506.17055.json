@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2506.17055",
+  "doi": null,
+  "title": "Universal Music Representations? Evaluating Foundation Models on World Music Corpora",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "0e8df85558c35a470c35a278",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2506.17055v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.17055v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.17055",
+  "source_sha256": "30c22fd298c88b64a73fe8ab41d746f334fd459e70500f66290aee307fbe7045",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "Whether foundation models can generalize across diverse musical traditions",
+    "motivation": "to evaluate the effectiveness of foundation models for world music understanding"
+  }
+}

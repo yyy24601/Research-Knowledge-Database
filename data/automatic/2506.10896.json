@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2506.10896",
+  "doi": null,
+  "title": "BioClinical ModernBERT: A State-of-the-Art Long-Context Encoder for Biomedical and Clinical NLP",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "076e19632286e691248807d5",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2506.10896v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.10896v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.10896",
+  "source_sha256": "6f7d9d864d84ea36e30ecb7e180d5e401d6360d5e1fc62846a4a1247e570b3fb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "BioClinical ModernBERT is a domain-adapted encoder that addresses a key limitation of prior clinical encoders"
+  }
+}

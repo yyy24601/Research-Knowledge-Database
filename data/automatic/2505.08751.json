@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2505.08751",
+  "doi": null,
+  "title": "Aya Vision: Advancing the Frontier of Multilingual Multimodality",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "0d9a1621efc652fc67cfaf8d",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2505.08751v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.08751v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.08751",
+  "source_sha256": "f43ed53ff5b5f438a1512ee9975fc19981c1f1a7cfc85b81c2f95878d6641b20",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve multilingual language models",
+    "contributions": "Aya Vision models can produce natural, human-preferred responses to multimodal inputs across many languages"
+  }
+}

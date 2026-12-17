@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2508.04610",
+  "doi": null,
+  "title": "Neuromorphic Cybersecurity with Semi-supervised Lifelong Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "0ae070d40b38f9e62c750f95",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2508.04610v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.04610v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.04610",
+  "source_sha256": "79c91f2a26805a0f0398e2327f985d2ab0c0b561f723dc28dbd0d6093ab97d13",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel Spiking Neural Network architecture for lifelong Network Intrusion Detection System.",
+    "research_problem": "A Spiking Neural Network architecture for lifelong Network Intrusion Detection System",
+    "research_question": "A Spiking Neural Network architecture for lifelong Network Intrusion Detection System",
+    "motivation": "A novel architecture for lifelong Network Intrusion Detection System",
+    "novelty": "A Spiking Neural Network architecture for lifelong Network Intrusion Detection System",
+    "conclusion": "A Spiking Neural Network architecture for lifelong Network Intrusion Detection System",
+    "key_insight": "Spiking Neural Network architecture",
+    "contributions": "A Spiking Neural Network architecture for Lifelong Network Intrusion Detection System",
+    "methodology": "Spiking Neural Network architecture",
+    "key_findings": "A Spiking Neural Network architecture for Lifelong Network Intrusion Detection System"
+  }
+}

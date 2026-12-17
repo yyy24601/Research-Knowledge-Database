@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2505.21462",
+  "doi": null,
+  "title": "M3S-UPD: Efficient Multi-Stage Self-Supervised Learning for Fine-Grained Encrypted Traffic Classification with Unknown Pattern Discovery",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "0980924c21df23d33a5055bc",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2505.21462v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.21462v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.21462",
+  "source_sha256": "f2df0d4f0ccfb22eaf83519c87a83bf379728d0cfe943a56c4e0925abb32ad0e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "M3S-UPD eliminates artificial segregation between classification and detection tasks"
+  }
+}

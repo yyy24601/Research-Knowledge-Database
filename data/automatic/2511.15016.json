@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2511.15016",
+  "doi": null,
+  "title": "CKDA: Cross-modality Knowledge Disentanglement and Alignment for Visible-Infrared Lifelong Person Re-identification",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "08ad2cb473361e618357f889",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2511.15016v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.15016v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.15016",
+  "source_sha256": "bd4a813e31acb5db8e07eca8698fb835c2d716081476c6049546c2eea00184cb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A Cross-modality Knowledge Disentanglement and Alignment method for Lifelong Person Re-IDentification",
+    "research_problem": "Cross-modality Knowledge Disentanglement and Alignment",
+    "key_insight": "Cross-modality Knowledge Disentanglement and Alignment",
+    "contributions": "Cross-modality Knowledge Disentanglement and Alignment"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2512.17969",
+  "doi": null,
+  "title": "Convolutional-neural-operator-based transfer learning for solving PDEs",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "0cb7b4ed0d833a8dd05a39e9",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2512.17969v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.17969v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.17969",
+  "source_sha256": "0810cb2ded3b8a49ba1365ae8718a3815f8d26231ac7dc0d6bf4d3810b6ff9a5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve surrogate accuracy",
+    "methodology": "A CNN-based architecture"
+  }
+}

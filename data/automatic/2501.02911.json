@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2501.02911",
+  "doi": null,
+  "title": "Fluid Antennas: Reshaping Intrinsic Properties for Flexible Radiation Characteristics in Intelligent Wireless Networks",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "0d407cac03aa5930e0893d9f",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2501.02911v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.02911v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.02911",
+  "source_sha256": "f78dbf5f821d07094588db4779e7db1eef3c63656980ec95416ff81be0aa6c4c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "a unified mathematical model for fluid antennas",
+    "motivation": "to harness the fading and interference issues in multiple user wireless systems",
+    "contributions": "a unified mathematical model for fluid antennas"
+  }
+}

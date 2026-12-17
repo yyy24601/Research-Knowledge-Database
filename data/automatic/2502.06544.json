@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2502.06544",
+  "doi": null,
+  "title": "Sequence Transferability and Task Order Selection in Continual Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "transfer"
+  ],
+  "paper_id": "0701eb17a78e7b4c936b61bf",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2502.06544v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.06544v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.06544",
+  "source_sha256": "c75ba617ac18ba1f039677a9ff2d7de5e7c9c2ecc22905c6ee9e1f027b8b365f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new method for task order selection in continual learning.",
+    "research_question": "The effects of sequence transferability on continual learning",
+    "motivation": "to develop advanced algorithms with better accuracy",
+    "key_findings": "The transferability of task sequences is important for developing advanced algorithms with better accuracy."
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2308.06197",
+  "doi": "10.1109/dicta68720.2025.11302420",
+  "title": "Complex Facial Expression Recognition Using Deep Knowledge Distillation of Basic Features",
+  "year": 2025,
+  "venue": "International Conference on Digital Image Computing: Techniques and Applications (DICTA)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "regularization"
+  ],
+  "paper_id": "0d50f2caec318e859a2cf138",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2308.06197v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2308.06197v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2308.06197",
+  "source_sha256": "aaeccc55adf0d00d886788548bb5e76aed64dc98913247bfbc4adcae8983e97e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Continuous learning for complex facial expression recognition",
+    "key_insight": "A novel continual learning method for complex facial expression recognition",
+    "contributions": "Continuous learning for complex facial expression recognition",
+    "methodology": "Continuous learning for complex facial expression recognition"
+  }
+}

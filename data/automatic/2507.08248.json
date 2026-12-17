@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2507.08248",
+  "doi": null,
+  "title": "Transfer Learning and Mixup for Fine-Grained Few-Shot Fungi Classification",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "domain-adaptation",
+    "few-shot-learning",
+    "transfer-learning"
+  ],
+  "paper_id": "0847b8c762ae00b44a4ad644",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2507.08248v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.08248v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.08248",
+  "source_sha256": "72f85f6ded9ad6b9a5dae6301471a2948d09dcb6f057f65cd469ca15608a2dc2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A vision transformer model for FGVC classification",
+    "research_problem": "Accurate identification of fungi species",
+    "motivation": "Accurate identification of fungi species",
+    "conclusion": "A vision transformer model for FGVC",
+    "contributions": "Accurate identification of fungi species"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2508.07407",
+  "doi": null,
+  "title": "A Comprehensive Survey of Self-Evolving AI Agents: A New Paradigm Bridging Foundation Models and Lifelong Agentic Systems",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model",
+    "survey"
+  ],
+  "paper_id": "0dc38484333d5ca2d45eb39d",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2508.07407v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.07407v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.07407",
+  "source_sha256": "7eaf98aff0e426b776b1242f0564609049f5785d534af4178e562d4cc66b8343",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A comprehensive review of existing techniques for self-evolving agentic systems.",
+    "research_problem": "Self-evolving agentic systems",
+    "motivation": "to provide a systematic review of existing techniques for self-evolving agentic systems",
+    "novelty": "A comprehensive review of existing techniques for self-evolving agentic systems",
+    "conclusion": "We provide a systematic review of existing techniques for self-evolving agentic systems.",
+    "key_insight": "Self-evolving agentic systems",
+    "contributions": "A systematic review of existing techniques for self-evolving agentic systems",
+    "methodology": "A comprehensive review of existing techniques for self-evolving agentic systems",
+    "key_findings": "A systematic review of existing techniques for self-evolving agentic systems"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2503.21330",
+  "doi": null,
+  "title": "Large Language Models for Traffic and Transportation Research: Methodologies, State of the Art, and Future Opportunities",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "0bfe6d34dc8dafd77f71034e",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2503.21330v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.21330v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.21330",
+  "source_sha256": "b63aef47be83ade9738849fd2f52f82b1551693c3e94596a2ccfbba734d31b12",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A systematic review of the methodologies and applications of Large Language Models in traffic and transportation.",
+    "research_problem": "A systematic review and synthesis of the existing studies",
+    "research_question": "A systematic review and synthesis of the existing studies",
+    "motivation": "to address critical research gaps",
+    "novelty": "A systematic review and synthesis of the existing studies",
+    "research_gap": "A systematic review and synthesis of the existing studies",
+    "contributions": "A systematic review and synthesis of the existing studies",
+    "methodology": "A systematic review and synthesis of the existing studies",
+    "key_findings": "A systematic review and synthesis of the existing studies",
+    "future_work": "A systematic review and synthesis of the existing studies"
+  }
+}

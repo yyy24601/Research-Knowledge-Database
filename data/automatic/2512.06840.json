@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2512.06840",
+  "doi": null,
+  "title": "CADE: Continual Weakly-supervised Video Anomaly Detection with Ensembles",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "0c9ee728ddad2837de9fcf7c",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2512.06840v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.06840v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.06840",
+  "source_sha256": "cc26a2f850418a6510bf5f76f50e5657b525e5e2135faba5f52e30053ac501a9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Continual Anomaly Detection with Ensembles",
+    "research_question": "Continual Anomaly Detection with Ensembles",
+    "motivation": "to address data imbalance and label uncertainty in WVAD",
+    "novelty": "Continual Anomaly Detection with Ensembles",
+    "key_insight": "Continual Anomaly Detection with Ensembles",
+    "contributions": "Continual Anomaly Detection with Ensembles",
+    "methodology": "Continual Anomaly Detection with Ensembles",
+    "key_findings": "Continual Anomaly Detection with Ensembles"
+  }
+}

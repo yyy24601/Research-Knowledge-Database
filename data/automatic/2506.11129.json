@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2506.11129",
+  "doi": null,
+  "title": "Trustworthy AI for Medicine: Continuous Hallucination Detection and Elimination with CHECK",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "06a03cec52872413066a2bc7",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2506.11129v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.11129v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.11129",
+  "source_sha256": "312238c5895a9e05ccb13e7a9a063d831cedc5c24fecaac7eecc5dfea634b85e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "CHECK reduces hallucination rates from 31% to 0.3%",
+    "key_findings": "CHECK reduces hallucinations below accepted clinical error thresholds"
+  }
+}
