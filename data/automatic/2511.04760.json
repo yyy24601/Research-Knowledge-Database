@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2511.04760",
+  "doi": null,
+  "title": "When Data Falls Short: Grokking Below the Critical Threshold",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "44a936b2f593fd7335d67a1f",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2511.04760v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.04760v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.04760",
+  "source_sha256": "fc5db0892f96e744297171af0d6bb84dbaed1547ff72ed3c53d71f4a7d5eedc6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to investigate the phenomenon of grokking",
+    "novelty": "Knowledge Distillation from a model that has already groked on a distribution can induce and accelerate grokking on a different distribution, even when the available data lies below the critical threshold.",
+    "conclusion": "Knowledge Distillation from a model that has already groked on a distribution can induce and accelerate grokking on a different distribution, even when the available data lies below the critical threshold",
+    "contributions": "Knowledge Distillation (KD) from a model that has already groked on a distribution can induce and accelerate grokking on a different distribution, even when the available data lies below the critical threshold"
+  }
+}

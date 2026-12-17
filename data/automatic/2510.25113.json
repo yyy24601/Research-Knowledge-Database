@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2510.25113",
+  "doi": null,
+  "title": "The Neural Differential Manifold: An Architecture with Explicit Geometric Structure",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "4669c38cde058c01357262c4",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2510.25113v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.25113v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.25113",
+  "source_sha256": "80ddb744ec1e33d3f481038e665d04aebc32e06358bacabddfc468dbd5c941d1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "The Neural Differential Manifold",
+    "motivation": "A novel neural network architecture that explicitly incorporates geometric structure",
+    "contributions": "The Neural Differential Manifold"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2509.24134",
+  "doi": null,
+  "title": "ASTROCO: Self-Supervised Conformer-Style Transformers for Light-Curve Embeddings",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "488f2f413cb02303182d4c76",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2509.24134v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.24134v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.24134",
+  "source_sha256": "1458f16fe18c8841f84576cea401395b2a5097f514be2fa25449e3c83f1d4090",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A Conformer-style encoder for irregular stellar light curves.",
+    "motivation": "to capture global dependencies and local features",
+    "novelty": "61 percent lower error",
+    "conclusion": "AstroCo outperforms Astromer v1 and v2",
+    "key_findings": "61 percent lower error"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2502.04408",
+  "doi": null,
+  "title": "Transforming Multimodal Models into Action Models for Radiotherapy",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "4379bdd86bcaa3c5a1ed00fb",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2502.04408v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.04408v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.04408",
+  "source_sha256": "6a182cbc500adda9b0c71d231ac45abf24ebaa39da157bb00ef96c0777e05957",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel framework to transform a large multimodal foundation model into an action model for radiotherapy treatment planning",
+    "research_question": "A novel framework to transform a large multimodal foundation model into an action model for radiotherapy treatment planning",
+    "motivation": "A novel framework to transform a large multimodal foundation model into an action model for radiotherapy treatment planning",
+    "research_gap": "A novel framework to transform a large multimodal foundation model into an action model for radiotherapy",
+    "key_insight": "A novel framework to transform a large multimodal foundation model into an action model for radiotherapy",
+    "contributions": "A novel framework to transform a large multimodal foundation model into an action model for radiotherapy",
+    "methodology": "A novel framework to transform a large multimodal foundation model into an action model for radiotherapy",
+    "key_findings": "A novel framework to transform a large multimodal foundation model into an action model for radiotherapy"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2505.15506",
+  "doi": null,
+  "title": "Prompt Tuning Vision Language Models with Margin Regularizer for Few-Shot Learning under Distribution Shifts",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "454897773510d1cf25bd3e18",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2505.15506v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.15506v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.15506",
+  "source_sha256": "c04bfe852bc10a1839e5592ddf5c79392864246bdaba3e4e390250d463052ca4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel prompt-tuning method for adapting large-scale VLMs directly on the few target samples.",
+    "research_question": "We propose a novel prompt-tuning method, PromptMargin, for adapting large-scale VLMs directly on the few target samples.",
+    "motivation": "to improve the performance compared to zero-shot evaluation",
+    "novelty": "PromptMargin is a novel prompt-tuning method for adapting large-scale VLMs directly on the few target samples.",
+    "conclusion": "PromptMargin is a novel prompt-tuning method for adapting large-scale VLMs directly on the few target samples."
+  }
+}

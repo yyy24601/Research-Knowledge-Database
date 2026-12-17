@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2503.18089",
+  "doi": null,
+  "title": "$D^2LoRA$: Data-Driven LoRA Initialization for Low Resource Tasks",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "4527759227da62e9a1756f34",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2503.18089v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.18089v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.18089",
+  "source_sha256": "5ef778676ab2539f2eea0f22668ec9a0ffe911db03eb2291dfd9787d0dc7ff41",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To improve training efficiency"
+  }
+}

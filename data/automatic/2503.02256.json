@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2503.02256",
+  "doi": null,
+  "title": "Multi-Robot Data-Free Continual Communicative Learning (CCL) from Black-Box Visual Place Recognition Models",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "46f291e92739866012abbf6c",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2503.02256v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.02256v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.02256",
+  "source_sha256": "3189f3f778ec87d3190a6a3a6009f730d58088b98c93f209308a8516d979ee4c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A data-free multi-robot framework for continuous communication for visual place recognition.",
+    "research_problem": "A data-free multi-robot framework for visual place recognition",
+    "research_question": "A data-free multi-robot framework",
+    "motivation": "A data-free multi-robot framework",
+    "conclusion": "A data-free multi-robot framework for continuous communication for visual place recognition",
+    "research_gap": "A data-free multi-robot framework",
+    "methodology": "A data-free multi-robot framework",
+    "key_findings": "A data-free multi-robot framework for visual place recognition"
+  }
+}

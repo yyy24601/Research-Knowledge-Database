@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2508.17556",
+  "doi": null,
+  "title": "SEFRQO: A Self-Evolving Fine-Tuned RAG-Based Query Optimizer",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "46655edbc6f9e36ebaaeaa5e",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2508.17556v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.17556v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.17556",
+  "source_sha256": "89b986656f21a33c38adb55a7f3066134772363112d8b425860dc3e51b5f8fae",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "SEFRQO is a Self-Evolving Fine-tuned RAG-based Query Optimizer.",
+    "motivation": "SEFRQO is a Self-Evolving Fine-tuned RAG-based Query Optimizer",
+    "novelty": "SEFRQO, a Self-Evolving Fine-tuned RAG-based Query Optimizer",
+    "conclusion": "SEFRQO, a Self-Evolving Fine-tuned RAG-based Query Optimizer"
+  }
+}

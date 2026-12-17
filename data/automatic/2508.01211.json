@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2508.01211",
+  "doi": null,
+  "title": "Multi-Operator Few-Shot Learning for Generalization Across PDE Families",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "44509311ff46fb3114cb044c",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2508.01211v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.01211v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.01211",
+  "source_sha256": "d126f97a809a157c68fb38b37c570595a723a380e27a6297472e8b7b9b74bc3d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "MOFS: a unified multimodal framework for multi-operator few-shot learning",
+    "motivation": "A unified multimodal framework for multi-operator few-shot learning",
+    "novelty": "A unified multimodal framework for multi-operator few-shot learning",
+    "research_gap": "A unified multimodal framework for multi-operator few-shot learning",
+    "contributions": "MOFS: a unified multimodal framework for multi-operator few-shot learning"
+  }
+}

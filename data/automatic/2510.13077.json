@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2510.13077",
+  "doi": null,
+  "title": "A Semi-amortized Lifted Learning-to-Optimize Masked (SALLO-M) Transformer Model for Scalable and Generalizable Beamforming",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "41eb4afffc70ac0fc942164b",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2510.13077v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.13077v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.13077",
+  "source_sha256": "0088ea9d7403c579e3156fb88a8431d2f660815eca9408600d8159edee9fcd25",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "contributions": "Improves convergence and robustness",
+    "methodology": "A semi-amortized lifted learning-to-optimize (SALLO) framework",
+    "key_findings": "Improved robustness and generalizability"
+  }
+}

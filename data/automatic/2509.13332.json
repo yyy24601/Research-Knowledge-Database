@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2509.13332",
+  "doi": null,
+  "title": "Explicit Reasoning Makes Better Judges: A Systematic Study on Accuracy, Efficiency, and Robustness",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "461aa00b1d9b7155deece22c",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2509.13332v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.13332v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.13332",
+  "source_sha256": "f3aed6ad2b172984cd4998e0ad3a990f1e10aaea4fae27ed990e44d7f87a1080",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "The effectiveness of explicit reasoning in the LLM-as-a-judge paradigm",
+    "motivation": "to evaluate the reliability and robustness of large language models",
+    "novelty": "The authors conclude that explicit reasoning extends its benefits beyond English.",
+    "contributions": "Explanatory reasoning extends its benefits beyond English",
+    "methodology": "Open-source Qwen 3 models",
+    "key_findings": "Specific reasoning extends its benefits beyond English"
+  }
+}

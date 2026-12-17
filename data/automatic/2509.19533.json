@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2509.19533",
+  "doi": null,
+  "title": "Semantic-Aware Fuzzing: An Empirical Framework for LLM-Guided, Reasoning-Driven Input Mutation",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "476fa91af209029170dbc22d",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2509.19533v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.19533v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.19533",
+  "source_sha256": "c9896034b4e055fd5fcd78ab1381fcd39516d6edaf234d7658af56a786d5e1d0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "ACL-based reasoning LLMs",
+    "research_question": "Which open-source reasoning LLMs perform best under prompt-only conditions?",
+    "motivation": "A few-shot prompts yield higher-quality mutations than zero-shot"
+  }
+}

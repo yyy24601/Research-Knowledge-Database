@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2602.16024",
+  "doi": "10.1109/iscas56072.2025.11044227",
+  "title": "Bit-Width-Aware Design Environment for Few-Shot Learning on Edge AI Hardware",
+  "year": 2025,
+  "venue": "IEEE International Symposium on Circuits and Systems (ISCAS)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "4583d9f78d4de1e5cff239a1",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2602.16024v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.16024v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.16024",
+  "source_sha256": "e703494dfe577aed4caf334ed7774f471db3882620c0758dc95c821506b61a73",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A method for real-time few-shot learning on tiny FPGA SoCs",
+    "research_question": "A method for real-time few-shot learning on tiny FPGA SoCs",
+    "motivation": "to implement real-time few-shot learning on tiny FPGA SoCs",
+    "novelty": "A method for real-time few-shot learning on tiny FPGA SoCs",
+    "research_gap": "A method for real-time few-shot learning on tiny FPGA SoCs",
+    "contributions": "A method for real-time few-shot learning on tiny FPGA SoCs",
+    "key_findings": "A method for real-time few-shot learning on tiny FPGA SoCs"
+  }
+}

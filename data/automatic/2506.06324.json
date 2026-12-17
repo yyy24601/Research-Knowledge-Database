@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2506.06324",
+  "doi": null,
+  "title": "Mapping Human-Agent Co-Learning and Co-Adaptation: A Scoping Review",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "47974d93c07748623db6a183",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2506.06324v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.06324v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.06324",
+  "source_sha256": "1a4c06ca1c52a68875624ee2063e892ae02d6eec8a257cb6b4c0197462be40c3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A scoping review of existing papers on human-agent co-learning and co-adaptation.",
+    "research_problem": "the challenges of human-AI-robot co-learning and co-adaptation",
+    "motivation": "to gather existing papers discussing this collaboration pattern",
+    "conclusion": "The current scoping review's primary research question",
+    "contributions": "The current scoping review's primary research question",
+    "methodology": "CO-learning and co-adaptation"
+  }
+}

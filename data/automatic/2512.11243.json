@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2512.11243",
+  "doi": null,
+  "title": "Task-Aware Multi-Expert Architecture For Lifelong Deep Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "modular",
+    "transferability-estimation"
+  ],
+  "paper_id": "423fbce6c2fed5b279e04ac4",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2512.11243v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.11243v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.11243",
+  "source_sha256": "b0f9ec22f5606ad30c145a11edb99e9dbb8a5d403d8bbbb5b3622159b6209f0d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Task-Aware Multi-Expert",
+    "motivation": "To train neural networks to learn sequentially across tasks while preserving prior knowledge",
+    "conclusion": "We propose Task-Aware Multi-Expert (TAME)",
+    "key_insight": "Task-Aware Multi-Expert",
+    "contributions": "Task-Aware Multi-Expert",
+    "methodology": "Task-Aware Multi-Expert"
+  }
+}

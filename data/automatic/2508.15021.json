@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2508.15021",
+  "doi": null,
+  "title": "In-Context Iterative Policy Improvement for Dynamic Manipulation",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "44e3a82351bf099cedce0f79",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2508.15021v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.15021v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.15021",
+  "source_sha256": "9d4099b7b45bbdf659310830541427e93357a4e79cc8e876780c17617d88f984",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose an iterative approach to predicting adaptive policy adjustments based on previous interactions.",
+    "research_problem": "In-context learning for dynamic manipulation",
+    "research_question": "We apply in-context learning with pre-trained language models for dynamic manipulation",
+    "motivation": "to improve the accuracy of language learning",
+    "novelty": "We use in-context learning to predict adjustments to a parametric policy based on previous interactions.",
+    "conclusion": "We apply in-context learning with pre-trained language models for dynamic manipulation.",
+    "research_gap": "We use in-context learning to predict adjustments to a parametric policy based on previous interactions.",
+    "key_insight": "We propose an iterative approach to in-context learning for dynamic manipulation.",
+    "contributions": "In-context learning for dynamic manipulation",
+    "methodology": "In-context learning with pre-trained language models for dynamic manipulation",
+    "key_findings": "We propose an iterative approach to predicting adjustments to a parametric policy based on previous interactions."
+  }
+}

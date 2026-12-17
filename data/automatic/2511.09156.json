@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2511.09156",
+  "doi": null,
+  "title": "Zero-Order Sharpness-Aware Minimization",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "48abb4d9dd57ac69dd64b56c",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2511.09156v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.09156v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.09156",
+  "source_sha256": "61f9019a25d0eca43d68a306972d8689b1f8cfd9b6c5b2737aeed8399e973a66",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve prompt learning",
+    "conclusion": "ZOSA significantly outperforms existing methods",
+    "key_findings": "ZOSA significantly outperforms existing methods"
+  }
+}

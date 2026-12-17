@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2509.23893",
+  "doi": null,
+  "title": "Dynamic Orthogonal Continual Fine-tuning for Mitigating Catastrophic Forgettings",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "4815f77d550945cf4b9a1f7b",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2509.23893v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.23893v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.23893",
+  "source_sha256": "8f2ac90ce3ed4f8a1f5c217956ceed68af005cf50aa74751a6762ff2b06dd492",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "Dynamic Orthogonal Continual (DOC) fine-tuning",
+    "motivation": "to improve continuous LLM continual learning",
+    "novelty": "Dynamic Orthogonal Continual (DOC) fine-tuning",
+    "conclusion": "Dynamic Orthogonal Continual (DOC) fine-tuning",
+    "contributions": "Dynamic Orthogonal Continual (DOC) fine-tuning",
+    "methodology": "Dynamic Orthogonal Continual (DOC) fine-tuning",
+    "key_findings": "Dynamic Orthogonal Continual (DOC) fine-tuning"
+  }
+}

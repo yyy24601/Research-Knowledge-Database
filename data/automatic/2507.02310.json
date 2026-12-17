@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2507.02310",
+  "doi": null,
+  "title": "Holistic Continual Learning under Concept Drift with Adaptive Memory Realignment",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "415bb041b95223569b2b23b2",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2507.02310v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.02310v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.02310",
+  "source_sha256": "3b75546fcf9f30911b327b3e7f247e6a3d176a1ade5407e3c0061ba792464688",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose Adaptive Memory Realignment (AMR) as a lightweight alternative to Full Relearning."
+  }
+}

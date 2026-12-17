@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2509.09327",
+  "doi": null,
+  "title": "Exploring Pre-training Across Domains for Few-Shot Surgical Skill Assessment",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "441164183add3bd3cb46e047",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2509.09327v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.09327v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.09327",
+  "source_sha256": "95047480daf8d8df36c8bb54dfa2868ab11a1c467769be30dab0091e1e62493f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a self-supervised pre-training strategy for robotic surgery that improves downstream performance.",
+    "research_problem": "Self-supervised pre-training strategies improve downstream few-shot SSA performance",
+    "motivation": "to develop robust SSA models",
+    "conclusion": "We propose a self-supervised pre-training strategy for robotic surgery that improves downstream performance.",
+    "key_insight": "Self-supervised pre-training strategies improve downstream few-shot SSA performance",
+    "contributions": "We propose a few-shot task for robotic surgery and explore how self-supervised pre-training strategies affect downstream performance.",
+    "methodology": "Self-supervised pre-training strategies improve downstream few-shot SSA performance",
+    "key_findings": "We propose a self-supervised pre-training strategy for robotic surgery that improves downstream performance."
+  }
+}

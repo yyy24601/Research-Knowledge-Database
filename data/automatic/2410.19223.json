@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2410.19223",
+  "doi": null,
+  "title": "Integrating Large Language Models with Internet of Things Applications",
+  "year": 2025,
+  "venue": "Discover Internet of Things",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "482e078d5d674c9d91b88b9b",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2410.19223v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2410.19223v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2410.19223",
+  "source_sha256": "041a1e7dd76ca907ce13d61db81b5cc912814360307ef910b67b4a6dd342c844",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A case study of large language models for Internet of Things networks.",
+    "research_problem": "Large Language Models (LLMs) can make Internet of Things networks more intelligent and responsive",
+    "research_question": "A case study of large language models",
+    "motivation": "to make Internet of Things networks more intelligent and responsive",
+    "novelty": "A case study of large language models",
+    "conclusion": "A case study of large language models",
+    "contributions": "Large Language Models (LLMs) can make Internet of Things networks more intelligent and responsive",
+    "key_findings": "87.6% detection accuracy"
+  }
+}

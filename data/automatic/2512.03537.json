@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2512.03537",
+  "doi": null,
+  "title": "Pushing the Limits of Distillation-Based Continual Learning via Classifier-Proximal Lightweight Plugins",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "regularization"
+  ],
+  "paper_id": "459f54784e0c0ac16e360011",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2512.03537v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.03537v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.03537",
+  "source_sha256": "18e2bcb3ba4168a6f01cb5e4074e8c60be254361818fe2b8b9f58991e84eb5c2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a plugin extension paradigm for distillation-based CL.",
+    "novelty": "Distillation-aware Lightweight Components",
+    "key_insight": "Distillation-aware Lightweight Components",
+    "contributions": "Distillation-aware Lightweight Components"
+  }
+}

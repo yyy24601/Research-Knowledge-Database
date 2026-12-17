@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2509.26036",
+  "doi": null,
+  "title": "SeMoBridge: Semantic Modality Bridge for Efficient Few-Shot Adaptation of CLIP",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "424fd920b0ce022efd22d14a",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2509.26036v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.26036v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.26036",
+  "source_sha256": "85d15057d5ab36c8319e4d592f8e5f483ab1d22fba9364a692e75b14f2805084",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "SeMoBridge is a lightweight yet powerful approach that directly addresses intra-modal misalignment.",
+    "motivation": "to overcome the problem of intra-modal misalignment"
+  }
+}

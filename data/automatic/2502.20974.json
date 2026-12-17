@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2502.20974",
+  "doi": null,
+  "title": "Improving Open-world Continual Learning under the Constraints of Scarce Labeled Data",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "48b3e3bf09fb13c4422ce6e2",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2502.20974v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.20974v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.20974",
+  "source_sha256": "429f46a9c0b492ab4e60ddf5972a67703469ae5c82263a6c767a170eb1052078",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel framework for open-world few-shot continual learning",
+    "research_problem": "Open-world few-shot continual learning",
+    "research_question": "The problem of open-world few-shot continual learning",
+    "motivation": "to improve open-world continual learning",
+    "conclusion": "A novel OFCL framework outperforms all baselines remarkably with practical importance and reproducibility",
+    "key_insight": "A novel OFCL framework",
+    "contributions": "A novel OFCL framework that outperforms all baselines remarkably with practical importance and reproducibility",
+    "methodology": "A novel OFCL framework"
+  }
+}

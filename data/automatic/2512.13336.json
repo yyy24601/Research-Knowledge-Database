@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2512.13336",
+  "doi": null,
+  "title": "KD-PINN: Knowledge-Distilled PINNs for ultra-low-latency real-time neural PDE solvers",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "regularization"
+  ],
+  "paper_id": "46f1d59dda8b8ecd022ef58f",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2512.13336v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.13336v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.13336",
+  "source_sha256": "f30be7ee4a9d59c6429edc607ae2baf29bdf0312f84b247cbc94bbc68594fc16",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Knowledge-Distilled Physics-Informed Neural Networks",
+    "research_question": "The distillation process also revealed a regularizing effect.",
+    "motivation": "to develop accurate ultra-low-latency neural PDE solvers",
+    "novelty": "Knowledge-Distilled Physics-Informed Neural Networks",
+    "conclusion": "The distillation process also revealed a regularizing effect.",
+    "key_insight": "Knowledge-Distilled Physics-Informed Neural Networks",
+    "contributions": "Knowledge-Distilled Physics-Informed Neural Networks",
+    "methodology": "Knowledge-Distilled Physics-Informed Neural Networks",
+    "key_findings": "Knowledge-Distilled Physics-Informed Neural Networks"
+  }
+}

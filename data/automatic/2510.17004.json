@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2510.17004",
+  "doi": null,
+  "title": "ReclAIm: A Multi-Agent Framework for Monitoring and Correcting Performance Decline in Medical Imaging AI",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "4634c0c3bc6f0d0e2528d75d",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2510.17004v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.17004v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.17004",
+  "source_sha256": "0b8ac1f1781fd3a58ed44b5beb3cc5ef2a646664d862d55f126fcaffd55e7f2d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A multi-agent framework for automated monitoring and fine-tuning of performance decline in medical image classification models.",
+    "research_question": "A multi-agent framework for automated monitoring and detection of performance decline in medical image classification models",
+    "methodology": "A multi-agent framework"
+  }
+}

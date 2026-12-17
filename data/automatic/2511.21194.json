@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2511.21194",
+  "doi": null,
+  "title": "BotaCLIP: Contrastive Learning for Botany-Aware Representation of Earth Observation Data",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model",
+    "representation"
+  ],
+  "paper_id": "48a2aecb016a1de64f4a1a7f",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2511.21194v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.21194v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.21194",
+  "source_sha256": "2a6a47a9f5bff40ff802f08d0ce16d35b9f816c915eb8ec30a9ee88c046fa650",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to learn domain-specific representations"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2510.26328",
+  "doi": null,
+  "title": "Agent Skills Enable a New Class of Realistic and Trivially Simple Prompt Injections",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "47fa8bf8ae98dc7f01424395",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2510.26328v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.26328v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.26328",
+  "source_sha256": "72afd3c38b32e43bdd115a122d1e55e76631b9792b081e332e0f2708b30a1d96",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We show that Agent Skills are fundamentally insecure, since they enable trivially simple prompt injections.",
+    "motivation": "To enable continual learning in LLMs",
+    "novelty": "Agent Skills are fundamentally insecure",
+    "conclusion": "Agent Skills are fundamentally insecure",
+    "contributions": "Agent Skills are fundamentally insecure",
+    "key_findings": "Agent Skills are fundamentally insecure"
+  }
+}

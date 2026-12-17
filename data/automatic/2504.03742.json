@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2504.03742",
+  "doi": null,
+  "title": "Hierarchical Local-Global Feature Learning for Few-shot Malicious Traffic Detection",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "48f618d6cc15914d101bcaab",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2504.03742v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.03742v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.03742",
+  "source_sha256": "11b23ca6d1c71769f20c7c3260c2407724be8a551c35b865a355541cd8ddab9e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "HLoG effectively outperforms existing state-of-the-art methods"
+  }
+}

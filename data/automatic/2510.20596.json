@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2510.20596",
+  "doi": null,
+  "title": "Unsupervised Domain Adaptation via Similarity-based Prototypes for Cross-Modality Segmentation",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "domain-adaptation",
+    "prototype-learning"
+  ],
+  "paper_id": "481a3a536f5731e94b6eebb2",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2510.20596v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.20596v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.20596",
+  "source_sha256": "6e8761bf05010c66a684d2a3ae58ce2ac6b3f2bdac3ac217a4e96d9bad667609",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel framework for cross-modality segmentation via similarity-based prototypes.",
+    "research_problem": "A novel framework for cross-modality segmentation via similarity-based prototypes",
+    "research_question": "A novel framework for cross-modality segmentation via similarity-based prototypes",
+    "motivation": "A novel framework for cross-modality segmentation via similarity-based prototypes",
+    "novelty": "A novel framework for cross-modality segmentation via similarity-based prototypes",
+    "conclusion": "A novel framework for cross-modality segmentation via similarity-based prototypes",
+    "research_gap": "A novel framework for cross-modality segmentation via similarity-based prototypes",
+    "key_insight": "A novel framework for cross-modality segmentation via similarity-based prototypes",
+    "contributions": "A novel framework for cross-modality segmentation via similarity-based prototypes",
+    "methodology": "A novel framework for cross-modality segmentation via similarity-based prototypes",
+    "key_findings": "A novel framework for cross-modality segmentation via similarity-based prototypes"
+  }
+}

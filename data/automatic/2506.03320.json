@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2506.03320",
+  "doi": null,
+  "title": "The Future of Continual Learning in the Era of Foundation Models: Three Key Directions",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "foundation-model"
+  ],
+  "paper_id": "478e5b931afd535a8de83273",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2506.03320v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.03320v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.03320",
+  "source_sha256": "984384661f128de6357a3d5e59b1d3fbc51897772804bdfbc3698c95d0a55689",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to explore the rebirth of continual learning",
+    "research_gap": "Continual learning remains essential for three key reasons",
+    "contributions": "Continuous learning remains essential",
+    "key_findings": "Continuous learning remains essential for three key reasons"
+  }
+}

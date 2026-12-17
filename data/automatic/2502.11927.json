@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2502.11927",
+  "doi": null,
+  "title": "Continual Learning Should Move Beyond Incremental Classification",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "44156045b83ccd8a347f7aae",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2502.11927v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.11927v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.11927",
+  "source_sha256": "56c551e548a85b2c7c869df9bbb4059c54002c9fa642af40c873d5578ab7306e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "The nature of continuity in learning problems",
+    "motivation": "to broaden the scope of continuual learning",
+    "novelty": "The nature of continuity in learning problems",
+    "conclusion": "We identify three fundamental challenges to the theoretical development of continuous learning",
+    "key_findings": "We identify three fundamental challenges to the theoretical development of Continual Learning"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2508.17261",
+  "doi": null,
+  "title": "CLIFF: Continual Learning for Incremental Flake Features in 2D Material Identification",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "438764dfa72688e82182fd0e",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2508.17261v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.17261v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.17261",
+  "source_sha256": "8692edc799c131af7961d7e6c85cb4862d94849e28295d87ee59e48913146395",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A Continual-Learning Framework for Flake Layer Classification",
+    "research_problem": "Continual-learning framework for Flake Layer Classification",
+    "research_question": "Continual-learning framework for flake layer classification",
+    "motivation": "Continual-learning framework for flake layer classification",
+    "novelty": "A Continual-Learning Framework for Flake Layer Classification",
+    "conclusion": "A Continual-Learning Framework for Flake Layer Classification",
+    "research_gap": "Continual-learning framework for flake layer classification",
+    "key_insight": "Continual-learning framework for flake layer classification",
+    "contributions": "Continual-learning framework for Flake Layer Classification",
+    "methodology": "Continual-learning framework for flake layer classification",
+    "key_findings": "A Continual-Learning Framework for Flake Layer Classification"
+  }
+}

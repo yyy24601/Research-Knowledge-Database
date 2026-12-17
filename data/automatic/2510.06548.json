@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2510.06548",
+  "doi": null,
+  "title": "Reusing Overtrained Language Models Saturates Scaling",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "48d494f74468a0e12c444df8",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2510.06548v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.06548v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.06548",
+  "source_sha256": "e5004b575ede4faef54b4fb52ecf18eedd5167301a329831ff708d82b90a262f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Scaling efficiency diminishes in a predictable manner",
+    "research_question": "Scaling properties of model reuse",
+    "motivation": "to evaluate the effectiveness of pretraining language models",
+    "novelty": "Scaling efficiency diminishes in a predictable manner",
+    "conclusion": "Scaling efficiency diminishes in a predictable manner",
+    "research_gap": "Scaling efficiency diminishes in a predictable manner",
+    "key_insight": "Scaling efficiency diminishes with the number of tokens used to pretrain the base model",
+    "contributions": "Scaling efficiency diminishes in a predictable manner",
+    "methodology": "Scaling efficiency diminishes in a predictable manner",
+    "key_findings": "Scaling efficiency diminishes in a predictable manner"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2506.18173",
+  "doi": null,
+  "title": "DExNet: Combining Observations of Domain Adapted Critics for Leaf Disease Classification with Limited Data",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "domain-adaptation",
+    "few-shot-learning"
+  ],
+  "paper_id": "48523e44ea17014045856f93",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2506.18173v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.18173v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.18173",
+  "source_sha256": "080a9da7544ed9ee9fbd0e9d7f039c45a12446e51e8fe7ba2dfec1c40136a440",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Domain-adapted Expert Network (DExNet) for plant disease classification",
+    "motivation": "to improve the performance of plant disease classification",
+    "research_gap": "lack of sufficient training data",
+    "key_insight": "Domain-adapted Expert Network",
+    "contributions": "Domain-adapted Expert Network",
+    "methodology": "Domain-adapted Expert Network"
+  }
+}

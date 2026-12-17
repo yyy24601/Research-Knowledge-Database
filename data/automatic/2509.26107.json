@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2509.26107",
+  "doi": null,
+  "title": "Items Proxy Bridging: Enabling Frictionless Critiquing in Knowledge Graph Recommendations",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "43c9b28f68d3f29e99b5f6d8",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2509.26107v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.26107v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.26107",
+  "source_sha256": "fd8e2dcde842133625e4d82259508bfb72160870ec47c1603a95c7ef80f947dd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To provide a streamlined yet potent items proxy generic critiquing framework",
+    "key_insight": "A proxy bridging users and keyphrases",
+    "contributions": "A streamlined yet potent items proxy generic critiquing framework"
+  }
+}
