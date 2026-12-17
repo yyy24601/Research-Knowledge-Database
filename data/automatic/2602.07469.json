@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2602.07469",
+  "doi": null,
+  "title": "Toward Vision-Language Assistants for Radio Astronomical Source Analysis",
+  "year": 2025,
+  "venue": "Proceedings of the International Astronomical Union",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "5ac9b11b34e2ceaf0dfc9f48",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2602.07469v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.07469v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.07469",
+  "source_sha256": "7f30149e6f23d7f63cefbbb6c0613fa78beeb6e848627a0891e33818cea6b059",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A vision-language model for radio astronomy",
+    "research_question": "A series of open-weight and commercial vision-language models on six tasks relevant to radio astronomy",
+    "motivation": "to evaluate vision-language models for domain-specific scientific tasks",
+    "novelty": "A series of open-weight and commercial vision-language models on six tasks relevant to radio astronomy",
+    "key_insight": "A vision-language model for radio astronomy",
+    "contributions": "A novel vision-language model for radio astronomy",
+    "methodology": "A vision-language model"
+  }
+}

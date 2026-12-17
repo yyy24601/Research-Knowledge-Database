@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2508.18462",
+  "doi": null,
+  "title": "VERIRL: Boosting the LLM-based Verilog Code Generation via Reinforcement Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "5ba6789f169956a00204a08b",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2508.18462v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.18462v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.18462",
+  "source_sha256": "b377cf9ee7bdf0a3847d1ca6e4c1b4435e11349cec1faa04a0c1678077cfda88",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We introduce a reinforcement learning framework for Verilog code generation.",
+    "motivation": "to address the challenges of code generation in hardware-centric domains",
+    "conclusion": "We introduce a reinforcement learning framework tailored for Verilog code generation."
+  }
+}

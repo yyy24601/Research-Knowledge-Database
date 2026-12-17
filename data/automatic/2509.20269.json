@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2509.20269",
+  "doi": null,
+  "title": "Predictive Coding-based Deep Neural Network Fine-tuning for Computationally Efficient Domain Adaptation",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "5b44926b685319ab650a439e",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2509.20269v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.20269v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.20269",
+  "source_sha256": "9b8015c008963bcf353d76e3238277792b7a889ce96caba413cbb5c590d92464",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A hybrid training methodology for deep neural networks that enables efficient on-device domain adaptation.",
+    "research_problem": "A hybrid training methodology that enables efficient on-device domain adaptation",
+    "research_question": "A hybrid training methodology that enables efficient on-device domain adaptation",
+    "motivation": "A hybrid training methodology that enables efficient on-device domain adaptation",
+    "novelty": "A hybrid training methodology that enables efficient on-device domain adaptation",
+    "key_insight": "A hybrid training methodology that enables efficient on-device domain adaptation",
+    "contributions": "A hybrid training methodology that enables efficient on-device domain adaptation",
+    "methodology": "A hybrid training methodology that enables efficient on-device domain adaptation",
+    "key_findings": "A hybrid training methodology that enables efficient on-device domain adaptation"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2507.18680",
+  "doi": null,
+  "title": "Market Making Strategies with Reinforcement Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "5bf720fa92f39eb13fec7479",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2507.18680v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.18680v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.18680",
+  "source_sha256": "fcc1d87e4c65d5a862e32e559330d952cf4386be2124de3b5cd2af54b682ef67",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A comprehensive research project focused on applying Reinforcement Learning to the problem of market making in financial markets.",
+    "research_problem": "The problem of market making in financial markets",
+    "research_question": "The problem of market making in financial markets",
+    "motivation": "A comprehensive research project focused on applying Reinforcement Learning to the problem of market making in financial markets",
+    "novelty": "A comprehensive research project focused on applying Reinforcement Learning to the problem of market making in financial markets.",
+    "conclusion": "A comprehensive research project focused on applying Reinforcement Learning to the problem of market making in financial markets.",
+    "contributions": "Reinforcement Learning to transform algorithmic trading in complex financial systems",
+    "key_findings": "A comprehensive research project focused on applying Reinforcement Learning to the problem of market making in financial markets"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2505.19810",
+  "doi": null,
+  "title": "Light distillation for Incremental Graph Convolution Collaborative Filtering",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "regularization"
+  ],
+  "paper_id": "5a0011e179b74768ea38d549",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2505.19810v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.19810v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.19810",
+  "source_sha256": "39e6bbd204d923a69d1104417a77e172aa4f8031110c6e4e8e751e5619cf547d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve Recall@20",
+    "key_insight": "Light preference-driven distillation method",
+    "methodology": "Light preference-driven distillation method"
+  }
+}

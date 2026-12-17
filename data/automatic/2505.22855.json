@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2505.22855",
+  "doi": null,
+  "title": "IRS: Incremental Relationship-guided Segmentation for Digital Pathology",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "5dcbc57efbee82cd34d914fe",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2505.22855v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.22855v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.22855",
+  "source_sha256": "58154c7749ee0aa3100253bee327146eb251e656d151f3a92cbc25b311ac54db",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new spatial-temporal OOD continual learning paradigm for continuous acquisition of digital pathology data.",
+    "motivation": "A new spatial-temporal OOD continual learning paradigm",
+    "key_insight": "Incremental Relationship-guided Segmentation",
+    "methodology": "Incremental Relationship-guided Segmentation"
+  }
+}

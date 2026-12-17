@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2507.00042",
+  "doi": null,
+  "title": "Catastrophic Forgetting Mitigation via Discrepancy-Weighted Experience Replay",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "replay"
+  ],
+  "paper_id": "59e38f6234843853f84e6bfc",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2507.00042v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.00042v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.00042",
+  "source_sha256": "fbfdce2f41fd3d3963fae4a49474a075d4493f274c84b1944366da1e6656fa9c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "ER-EMU is an adaptive experience replay algorithm for a continuous learning model.",
+    "motivation": "ER-EMU is an edge model update algorithm based on adaptive experience replay",
+    "conclusion": "ER-EMU is an edge model update algorithm based on adaptive experience replay"
+  }
+}

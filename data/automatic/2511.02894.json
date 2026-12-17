@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2511.02894",
+  "doi": null,
+  "title": "Adaptive and Robust Data Poisoning Detection and Sanitization in Wearable IoT Systems using Large Language Models",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "55f271ea8ae9837c4290491a",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2511.02894v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.02894v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.02894",
+  "source_sha256": "410aa1855ac498856ace7cee59ca296185e24f4c7394185203fea54d215a35e6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel framework for detecting and sanitizing poisoning in wearable IoT systems.",
+    "research_problem": "A novel framework that uses large language models to perform poisoning detection and sanitization in HAR systems",
+    "research_question": "A novel framework that uses large language models to perform poisoning detection and sanitization in HAR systems",
+    "motivation": "to improve the security and reliability of wearable IoT systems",
+    "novelty": "A novel framework that uses large language models to perform poisoning detection and sanitization in HAR systems",
+    "conclusion": "A novel framework that uses large language models to perform poisoning detection and sanitization in HAR systems",
+    "contributions": "A novel framework that uses large language models to perform poisoning detection and sanitization in HAR systems",
+    "key_findings": "A novel framework that uses large language models to perform poisoning detection and sanitization in HAR systems"
+  }
+}

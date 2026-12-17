@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2509.18839",
+  "doi": null,
+  "title": "Benchmarking Vision-Language and Multimodal Large Language Models in Zero-shot and Few-shot Scenarios: A study on Christian Iconography",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "5c3d829ae2246cf2818fc334",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2509.18839v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.18839v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.18839",
+  "source_sha256": "43ae92e9c1da09342ab9b4e046d0ea883bf0f23ee4c1cb5ac62e847caed4d785",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A benchmarking study of multimodal LLMs and Vision Language Models in the task of single-label classification of Christian Iconography.",
+    "research_problem": "A study of the capabilities of Multimodal Large Language Models and Vision Language Models in the task of single-label classification of Christian Iconography.",
+    "motivation": "Aim to evaluate the capabilities of Multimodal Large Language Models and Vision Language Models in the task of single-label classification of Christian Iconography.",
+    "conclusion": "A benchmarking study of multimodal LLMs and Vision Language Models in the task of single-label classification of Christian Iconography.",
+    "key_insight": "A study of multimodal large language models and vision language models",
+    "contributions": "A study of multimodal large language models and vision language models",
+    "future_work": "A study of multimodal large language models and vision language models in the task of single-label classification of Christian Iconography."
+  }
+}

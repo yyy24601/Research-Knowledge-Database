@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2504.07448",
+  "doi": null,
+  "title": "LoRI: Reducing Cross-Task Interference in Multi-Task Low-Rank Adaptation",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "model-merging",
+    "parameter-efficient"
+  ],
+  "paper_id": "5777e4bcd121eed73ca930bf",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2504.07448v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.07448v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.07448",
+  "source_sha256": "a0f936f4d5744fb20b19a2cb0dfafda8210fd3ab8874f8624c3ec0fffb3ea346",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "methodology": "LoRA with Reduced Interference"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2512.07288",
+  "doi": null,
+  "title": "Investigating Training and Generalization in Faithful Self-Explanations of Large Language Models",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "5afff5f4b0d2e03744256709",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2512.07288v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.07288v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.07288",
+  "source_sha256": "49b642275038091e0cf19b56be5d775b8dcc0eb4cf3d3974bb6b22c616d63962",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Training for faithful self-explanations can improve faithfulness across classification tasks and explanation styles.",
+    "research_problem": "Training for faithful self-explanations",
+    "motivation": "to improve faithful self-explanation ability",
+    "novelty": "A study of the effect of training for faithful self-explanations",
+    "conclusion": "Training for faithful self-explanations can improve faithfulness across classification tasks and explanation styles.",
+    "research_gap": "A study of the effect of training for faithful self-explanations",
+    "key_insight": "Training for faithful self-explanations",
+    "contributions": "Training for faithful self-explanations",
+    "methodology": "Training for faithful self-explanations",
+    "key_findings": "Training for faithful self-explanations"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2512.16108",
+  "doi": null,
+  "title": "WeMusic-Agent: Efficient Conversational Music Recommendation via Knowledge Internalization and Agentic Boundary Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "5a70ea72ada65ac6b5a80308",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2512.16108v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.16108v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.16108",
+  "source_sha256": "e122ea2069c1a26bce7e68d1622474b34fedb8474b1d91e587fd73b0e4f83a4b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "WeMusic-Agent is a training framework for efficient LLM-based conversational music recommendation.",
+    "motivation": "WeMusic-Agent is a training framework for efficient LLM-based conversational music recommendation.",
+    "conclusion": "WeMusic-Agent achieves significant improvements over existing models",
+    "key_findings": "WeMusic-Agent achieves significant improvements over existing models"
+  }
+}

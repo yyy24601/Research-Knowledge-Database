@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2509.08400",
+  "doi": null,
+  "title": "Ubiquitous Intelligence Via Wireless Network-Driven LLMs Evolution",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "5d1702c318d9ca9e8e73c46d",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2509.08400v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.08400v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.08400",
+  "source_sha256": "233b18aeeedd12b66564c96350c5cf7f5f36b7313a164a0a01822951792e50d4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "enabling scalable and continuous intelligence ascension through coordination between networks and LLMs",
+    "motivation": "to develop ubiquitous intelligence",
+    "key_insight": "enabling scalable and continuous intelligence ascension through coordination between networks and LLMs",
+    "key_findings": "enabling scalable and continuous intelligence ascension through coordination between networks and LLMs"
+  }
+}

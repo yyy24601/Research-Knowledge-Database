@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2502.06327",
+  "doi": null,
+  "title": "Prompt-Driven Continual Graph Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "5c0291be8633bdbe58478f4d",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2502.06327v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.06327v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.06327",
+  "source_sha256": "b2168e4cafa30bc2006c1e14125720f75422276cf68404a3321fe838e983a154",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel prompt-driven continual graph learning framework that learns a separate prompt for each incoming task and maintains the graph neural network model fixed.",
+    "research_question": "A novel prompt-driven continual graph learning framework",
+    "motivation": "to learn a distinct prompt for each incoming task",
+    "novelty": "A novel prompt-driven continual graph learning framework",
+    "conclusion": "A novel prompt-driven continual graph learning framework",
+    "methodology": "prompt-driven continual graph learning",
+    "key_findings": "A novel prompt-driven continual graph learning framework"
+  }
+}

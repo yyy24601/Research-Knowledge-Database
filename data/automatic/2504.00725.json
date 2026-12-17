@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2504.00725",
+  "doi": null,
+  "title": "Aplicação de Large Language Models na Análise e Síntese de Documentos Jurídicos: Uma Revisão de Literatura",
+  "year": 2025,
+  "venue": "Anais do XII Latin American Symposium on Digital Government (LASDiGov )",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "5c726b79e22854bc118b4f9a",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2504.00725v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.00725v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.00725",
+  "source_sha256": "bb2f51c4d388bbb99001b97c87af00a17e19dd52f6e48a3f5ddd6e08a8e5444f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A systematic literature review of the state of the art in prompt engineering applied to large language models in the legal context.",
+    "research_problem": "A systematic literature review",
+    "research_question": "A systematic literature review",
+    "conclusion": "A need to improve prompt engineering strategies",
+    "contributions": "A systematic literature review",
+    "methodology": "A systematic literature review",
+    "key_findings": "A systematic literature review"
+  }
+}

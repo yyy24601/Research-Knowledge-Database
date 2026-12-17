@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2512.03799",
+  "doi": null,
+  "title": "Remembrance of Tasks Past in Tunable Physical Networks",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "59935de192d5f213dec78a2b",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2512.03799v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.03799v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.03799",
+  "source_sha256": "a58c098f1a8ae51e6d80f4619db229e16d9323014eb43b70cbf178fbb83dc686",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a hard threshold for tunable resistor networks to improve memory of sequential tasks.",
+    "research_problem": "A hard threshold in the learning rule",
+    "motivation": "To improve memory of previous tasks",
+    "research_gap": "A hard threshold in the learning rule",
+    "key_insight": "We propose a hard threshold in the learning rule that allows only edges with sufficiently large training signals to be altered.",
+    "methodology": "A hard threshold in the learning rule"
+  }
+}

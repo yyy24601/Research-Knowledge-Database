@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2511.14365",
+  "doi": null,
+  "title": "The Tokenization Bottleneck: How Vocabulary Extension Improves Chemistry Representation Learning in Pretrained Language Models",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "representation"
+  ],
+  "paper_id": "5a7301949a6c0a7b5fbdff84",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2511.14365v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.14365v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.14365",
+  "source_sha256": "deab0c8692f3b5c20c08273159e396cde522f0cc29567077f5cce4b5773f8554",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A principled methodology to resolve the \"tokenization bottleneck\" in large language models.",
+    "research_problem": "A principled methodology to resolve this bottleneck",
+    "research_question": "A principled methodology to resolve this bottleneck",
+    "motivation": "to improve the translation of chemical representations",
+    "conclusion": "A principled methodology to resolve this bottleneck",
+    "contributions": "A principled methodology to resolve the \"tokenization bottleneck\"",
+    "methodology": "A principled methodology to resolve this bottleneck",
+    "key_findings": "A principled methodology to resolve this bottleneck"
+  }
+}

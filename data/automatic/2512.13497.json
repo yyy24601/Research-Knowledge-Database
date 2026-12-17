@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2512.13497",
+  "doi": null,
+  "title": "On-Device Continual Learning for Unsupervised Visual Anomaly Detection in Dynamic Manufacturing",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "continual-learning",
+    "online-learning"
+  ],
+  "paper_id": "5e1874fc4cb3875dff48cd81",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2512.13497v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.13497v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.13497",
+  "source_sha256": "eae7e56a933b240f0cb67ace4fb34d6208a399652b4e3734f7a62f94beefa8f2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new method for continuous learning for unsupervised VAD with localization, extending PatchCore to incorporate online learning for real-world industrial scenarios.",
+    "motivation": "to improve visual anomaly detection",
+    "novelty": "12% AUROC improvement over the baseline"
+  }
+}

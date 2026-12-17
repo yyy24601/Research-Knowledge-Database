@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2511.22791",
+  "doi": null,
+  "title": "An Efficient Privacy-preserving Intrusion Detection Scheme for UAV Swarm Networks",
+  "year": 2025,
+  "venue": "This paper has been accepted for publication in the Proceedings of",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "5b5669c6cc4ebe65374485dd",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2511.22791v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.22791v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.22791",
+  "source_sha256": "938c2aba43f3c34c50a876ba6c1716e5a8b2b64413bbc653f8471fbda2856926",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel lightweight and federated continuous learning-based IDS scheme for unmanned aerial vehicles",
+    "research_problem": "federated continuous learning-based IDS scheme",
+    "research_question": "A novel lightweight and federated continuous learning-based IDS scheme",
+    "motivation": "to improve the security of unmanned aerial vehicles",
+    "novelty": "federated continuous learning-based IDS scheme",
+    "conclusion": "We propose a lightweight and federated continuous learning-based IDS scheme to ensure data heterogeneity and privacy.",
+    "research_gap": "federated continuous learning-based IDS scheme",
+    "key_insight": "federated continuous learning-based IDS scheme",
+    "contributions": "Improves the security of UAV swarms",
+    "methodology": "federated continuous learning-based IDS scheme",
+    "key_findings": "federated continuous learning-based IDS scheme"
+  }
+}

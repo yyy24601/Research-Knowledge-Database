@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2512.12816",
+  "doi": null,
+  "title": "Optimal Resource Allocation for ML Model Training and Deployment under Concept Drift",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "5c08b71bcf9153c93d461040",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2512.12816v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.12816v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.12816",
+  "source_sha256": "9b51ac120832ac60fc67ab2719ff2d0f29ea9573e6224ff277b15dd6815c111b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a model-agnostic framework for estimating optimal training policies under concept drift and limited budgets.",
+    "research_problem": "Agnostic framework for ML model management under concept drift and limited budgets",
+    "motivation": "Cost-efficient ML model management under concept drift",
+    "methodology": "A model-agnostic framework"
+  }
+}

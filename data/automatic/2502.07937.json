@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2502.07937",
+  "doi": null,
+  "title": "Active Advantage-Aligned Online Reinforcement Learning with Offline Data",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "5b1c2cc2ade9f4881180c104",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2502.07937v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.07937v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.07937",
+  "source_sha256": "d39a3a8b562b284299599b1f56cc325a819d7a544a75a2046c8a3cb910966a00",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "A3RL outperforms competing online RL techniques that leverage offline data"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2507.01065",
+  "doi": null,
+  "title": "Is It Safe To Learn And Share? On Psychological Safety and Social Learning in (Agile) Communities of Practice",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "5a1a320962748063167e7db9",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2507.01065v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.01065v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.01065",
+  "source_sha256": "11d7a7c812ff69d07586e0fcd27a591839021bddb3bdbd2dee45a7913714463b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A mixed-methods study of psychological safety in Agile CoPs.",
+    "motivation": "to support continuous learning"
+  }
+}

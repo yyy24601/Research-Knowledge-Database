@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2512.04844",
+  "doi": null,
+  "title": "Mitigating Catastrophic Forgetting in Target Language Adaptation of LLMs via Source-Shielded Updates",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "58c4ac05623dcac6f194b256",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2512.04844v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.04844v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.04844",
+  "source_sha256": "09c1b60cc55b23f355c48bda9baa94c646bbf6e8742cfc7974d42304ae21fcc8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose Source-Shielded Updates (SSU) for a selective parameter update strategy that mitigates catastrophic forgetting during adapting instruct LLMs.",
+    "research_question": "We propose Source-Shielded Updates (SSU) that effectively mitigates catastrophic forgetting during adaptation.",
+    "motivation": "To improve the linguistic diversity of instruct large language models",
+    "novelty": "SSU mitigates catastrophic forgetting",
+    "conclusion": "We propose Source-Shielded Updates (SSU) that effectively mitigates catastrophic forgetting.",
+    "key_findings": "SSU mitigates catastrophic forgetting"
+  }
+}

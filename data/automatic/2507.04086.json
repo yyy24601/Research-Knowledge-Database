@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2507.04086",
+  "doi": null,
+  "title": "Are Learning-Based Approaches Ready for Real-World Indoor Navigation? A Case for Imitation Learning",
+  "year": 2025,
+  "venue": "European Conference on Mobile Robots (ECMR)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "5c4a37841c8a402b0f6cfc9a",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2507.04086v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.04086v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.04086",
+  "source_sha256": "40b78fc2003012ddba7f7e5d79ed052e90718edb7244f74f5623f02cabf53788",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "Viability of imitation learning for indoor navigation",
+    "motivation": "to train a learning policy network",
+    "novelty": "IL approach to learning navigation policies"
+  }
+}

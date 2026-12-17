@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2505.20135",
+  "doi": null,
+  "title": "Data-Distill-Net: A Data Distillation Approach Tailored for Reply-based Continual Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "regularization"
+  ],
+  "paper_id": "5b1c8f516540fe455b6ad909",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2505.20135v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.20135v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.20135",
+  "source_sha256": "ca1df97e4872d3530c6dbba1c55b5a058bfab9325c448e3ad21c36fdb07f7439",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new dataset distillation framework for continuous learning.",
+    "research_problem": "A new dataset distillation framework",
+    "research_question": "A new dataset distillation framework",
+    "motivation": "to achieve competitive results and effectively mitigate forgetting across various datasets",
+    "novelty": "A lightweight distillation module that can achieve global information distillation only by generating learnable soft labels for the memory buffer data",
+    "research_gap": "A new dataset distillation framework tailored for continual learning",
+    "key_insight": "A new dataset distillation framework",
+    "contributions": "A new dataset distillation framework",
+    "methodology": "A lightweight distillation module",
+    "key_findings": "A new dataset distillation framework"
+  }
+}

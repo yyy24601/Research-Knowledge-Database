@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2505.20933",
+  "doi": null,
+  "title": "Information-Theoretic Complementary Prompts for Improved Continual Text Classification",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "551b8bf4f95bb5f9073b1444",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2505.20933v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.20933v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.20933",
+  "source_sha256": "936897a7056ad12290f5a484e011e7b4151bec4d52dd837c7f7d66eaa08a70fb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel approach to continuous text classification.",
+    "research_problem": "Continual Text Classification (CTC)",
+    "conclusion": "We propose Information-Theoretic Complementary Prompts (InfoComp)",
+    "key_insight": "Information-Theoretic Complementary Prompts",
+    "contributions": "Information-Theoretic Complementary Prompts",
+    "methodology": "Information-Theoretic Complementary Prompts",
+    "key_findings": "A novel approach for continuous text classification"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2502.15777",
+  "doi": null,
+  "title": "TSS GAZ PTP: Towards Improving Gumbel AlphaZero with Two-stage Self-play for Multi-constrained Electric Vehicle Routing Problems",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "modular"
+  ],
+  "paper_id": "5989444cfcb6710096870253",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2502.15777v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.15777v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.15777",
+  "source_sha256": "56b400b8a591f646d39ce038b1c7df9cdcd4e541d62243e83e13f47211b6713e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "The performance of our proposed TSS GAZ PTP method on TSP",
+    "motivation": "to improve the GAZ method",
+    "key_findings": "The results show the superior performance of TSS GAZ PTP method on TSP"
+  }
+}

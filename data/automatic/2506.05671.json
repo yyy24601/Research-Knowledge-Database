@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2506.05671",
+  "doi": null,
+  "title": "Low-Resource Domain Adaptation for Speech LLMs via Text-Only Fine-Tuning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "5bdab39e0957448095bb1d43",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2506.05671v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.05671v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.05671",
+  "source_sha256": "2ac5e7958f94d80c8aaf3f27b25b93b1e736c75157703c56832ece48e1a3e00f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Text-only fine-tuning for speech recognition",
+    "motivation": "A text-only fine-tuning strategy for Speech LLMs",
+    "novelty": "Text-only fine-tuning for speech recognition",
+    "research_gap": "Text-only fine-tuning for speech recognition",
+    "key_insight": "Text-only fine-tuning for speech recognition",
+    "contributions": "Text-only fine-tuning for speech recognition",
+    "methodology": "Text-only fine-tuning"
+  }
+}

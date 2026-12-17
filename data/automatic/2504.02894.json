@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2504.02894",
+  "doi": null,
+  "title": "OnRL-RAG: Real-Time Personalized Mental Health Dialogue System",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "5722d9142908e89007d930fd",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2504.02894v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.02894v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.02894",
+  "source_sha256": "b35fe3ea67c7a9cd6588bf7a0f795842b22d8315854712e98865b7f4b99cf6e0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To enhance the capabilities of LLMs",
+    "key_insight": "Reinforcement Learning from Human Feedback",
+    "methodology": "Online Reinforcement Learning-based Retrieval-Augmented Generation"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2507.02252",
+  "doi": null,
+  "title": "SurgVisAgent: Multimodal Agentic Model for Versatile Surgical Visual Enhancement",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "57ebe05105ecbfeca2b5586f",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2507.02252v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.02252v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.02252",
+  "source_sha256": "d1d15eacaaafed431674c0daeffa9dfdeb80435b3ed325509993e18a39e917e3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to provide a unified solution for surgical assistance",
+    "key_findings": "SurgVisAgent surpasses traditional single-task models"
+  }
+}

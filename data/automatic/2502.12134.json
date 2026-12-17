@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2502.12134",
+  "doi": null,
+  "title": "SoftCoT: Soft Chain-of-Thought for Efficient Reasoning with LLMs",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "57e784849e6211984cb36191",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2502.12134v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.12134v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.12134",
+  "source_sha256": "a04dc4d66f0b61d1f742631f75ccaed85944a1d963048420da54be41da300ec0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a lightweight fixed assistant model for continuous-space reasoning that does not require modifying the LLM.",
+    "motivation": "to improve LLM reasoning performance",
+    "contributions": "A novel approach for continuous-space reasoning",
+    "methodology": "a lightweight fixed assistant model"
+  }
+}

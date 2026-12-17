@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2511.18039",
+  "doi": null,
+  "title": "Curvature-Aware Safety Restoration In LLMs Fine-Tuning",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "5c663662fc0957bc9a148ae2",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2511.18039v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.18039v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.18039",
+  "source_sha256": "7433e4c9f9163310c965984d7606056cc1e912b70a7864d63d8599ac8e6e5421",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A Curvature-Aware Alignment Restoration Method",
+    "motivation": "To improve safety alignment",
+    "key_insight": "Curvature-aware alignment restoration",
+    "contributions": "Curvature-aware alignment restoration",
+    "methodology": "Curvature-aware alignment restoration"
+  }
+}

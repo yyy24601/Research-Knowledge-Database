@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2509.18751",
+  "doi": null,
+  "title": "Patch-based Memory Gate Model in Time Series Foundation Model",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "58779cad447ebae86ea6185a",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2509.18751v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.18751v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.18751",
+  "source_sha256": "fdb09178f974d2b8a96b868c98ed17b548536fa6a21ce9f2083cd36667dd8275",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "Anomaly detection using a patch-based memory module",
+    "motivation": "to mitigate over-generalization",
+    "contributions": "MOMEMTO improves the performance of its backbone TSFM"
+  }
+}

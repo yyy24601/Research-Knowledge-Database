@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2511.06723",
+  "doi": null,
+  "title": "Multi-Modal Continual Learning via Cross-Modality Adapters and Representation Alignment with Knowledge Preservation",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "parameter-efficient",
+    "representation"
+  ],
+  "paper_id": "583875bbb800bf7ba93f1120",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2511.06723v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.06723v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.06723",
+  "source_sha256": "a10b7ee7289fc089dad6470284b5124c7fbdb5e37c81ddf65fedacf0f1daf2e6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Multi-modal continual learning",
+    "motivation": "to improve multi-modal continual learning",
+    "novelty": "A pre-trained model-based framework for multi-modal continual learning",
+    "research_gap": "A pre-trained model-based framework for multi-modal continual learning",
+    "key_insight": "A pre-trained model-based framework for multi-modal continual learning",
+    "contributions": "A pre-trained model-based framework for multi-modal continual learning",
+    "methodology": "A pre-trained model-based framework for multi-modal continual learning"
+  }
+}

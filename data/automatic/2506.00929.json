@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2506.00929",
+  "doi": null,
+  "title": "Adaptive, Efficient and Fair Resource Allocation in Cloud Datacenters leveraging Weighted A3C Deep Reinforcement Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "59eb8d9e827437a468830463",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2506.00929v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.00929v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.00929",
+  "source_sha256": "e10067c814b9a8bc4cedc906d2ee40400c2021f2af5a512a4ecbe957b15b1129",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Weighted Actor-Critic Deep Reinforcement Learning",
+    "motivation": "to overcome the limitations of existing approaches",
+    "key_insight": "Weighted Actor-Critic Deep Reinforcement Learning",
+    "contributions": "Weighted Actor-Critic Deep Reinforcement Learning",
+    "methodology": "Weighted Actor-Critic Deep Reinforcement Learning",
+    "key_findings": "Weighted Actor-Critic Deep Reinforcement Learning (WA3C)"
+  }
+}

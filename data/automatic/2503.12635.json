@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2503.12635",
+  "doi": null,
+  "title": "Hybrid Learners Do Not Forget: A Brain-Inspired Neuro-Symbolic Approach to Continual Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "5493069ee4bc03ac48d8690a",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2503.12635v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.12635v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.12635",
+  "source_sha256": "80ec69f50a99c0788592ba52c4989864f2f397bbe1483f4da6a1b1ec46c6dba2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a neural network model and a symbolic reasoner to address continual learning.",
+    "key_insight": "Neuro-Symbolic Brain-Inspired Continual Learning",
+    "contributions": "Neuro-Symbolic Brain-Inspired Continual Learning"
+  }
+}

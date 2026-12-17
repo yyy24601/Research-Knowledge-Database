@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2502.06194",
+  "doi": null,
+  "title": "Multimodal Task Representation Memory Bank vs. Catastrophic Forgetting in Anomaly Detection",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "representation"
+  ],
+  "paper_id": "5d3cc4945131a33decc6a4fb",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2502.06194v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.06194v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.06194",
+  "source_sha256": "ba5dd2b31c24e2671b624da2bdec529e22b8811d6afb50919dbd9e598193c4dc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel method for multi-task representation learning",
+    "research_problem": "Multimodal Task Representation Memory Bank",
+    "motivation": "to address the challenges in multi-task representation learning",
+    "key_insight": "Multimodal Task Representation Memory Bank",
+    "contributions": "Multimodal Task Representation Memory Bank",
+    "methodology": "A Key-Prompt-Multimodal Knowledge (KPMK) mechanism",
+    "key_findings": "0.921 at the lowest forgetting rate"
+  }
+}

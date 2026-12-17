@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2402.01826",
+  "doi": "10.1016/j.compbiomed.2025.111128",
+  "title": "Leveraging Few-Shot Learning and Large Language Models for Analyzing Blood Pressure Variations Across Biological Sex from Scientific Literature",
+  "year": 2025,
+  "venue": "Computers in Biology and Medicine",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "54e23976cb47a1c391bb6f03",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2402.01826v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.01826v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.01826",
+  "source_sha256": "03fde89a01bae1bea4e8d43d8ddddfb0b4dbde5aff8aca9ee019e8404818a2ef",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel method for automated extraction of blood pressure data from the scientific literature.",
+    "research_problem": "A large language model for automated extraction of blood pressure data from the scientific literature",
+    "research_question": "A study on the automatic extraction of blood pressure-related information from the scientific literature",
+    "motivation": "To evaluate the feasibility of using large language models for automated extraction of BP-related information from the scientific literature",
+    "novelty": "A natural language processing method for the automatic extraction of BP-related information from the scientific literature",
+    "research_gap": "A novel method for automated extraction of blood pressure data from the scientific literature",
+    "key_insight": "A novel method for automated extraction of blood pressure data from the scientific literature",
+    "contributions": "A novel method for automated extraction of blood pressure data from the scientific literature",
+    "methodology": "A natural language processing method",
+    "key_findings": "A large language model for automated extraction of blood pressure data from the scientific literature"
+  }
+}

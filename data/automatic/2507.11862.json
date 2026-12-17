@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2507.11862",
+  "doi": null,
+  "title": "Cross-Domain Transfer and Few-Shot Learning for Personal Identifiable Information Recognition",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "few-shot-learning",
+    "transferability-estimation"
+  ],
+  "paper_id": "59b1128aeb07f66b3fa93f8d",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2507.11862v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.11862v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.11862",
+  "source_sha256": "24f4f4cebff674223723c3421036ef2cc4f08ee4e2db692f539a1aa5a9e5e22b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A cross-domain model transfer and multi-domain data fusion for PII recognition.",
+    "research_problem": "Aims to improve PII recognition",
+    "motivation": "Aim to improve the accuracy of text anonymization",
+    "contributions": "Achieving high-quality recognition of personal identifiable information",
+    "key_findings": "A cross-domain model transfer of PII recognition"
+  }
+}

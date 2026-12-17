@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2506.17848",
+  "doi": null,
+  "title": "Pathway-based Progressive Inference (PaPI) for Energy-Efficient Continual Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "56728b8148413cd2e5e2f47a",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2506.17848v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.17848v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.17848",
+  "source_sha256": "04e0643ead9b7aeea1e76fd1f5e5fbc2c95b1b4cb2e0c69aa22840d141631432",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Pathway-based Progressive Inference (PaPI) is a novel theoretical framework for continuous learning in energy-constrained settings.",
+    "research_problem": "Pathway-based Progressive Inference",
+    "research_question": "Pathway-based Progressive Inference",
+    "motivation": "Pathway-based Progressive Inference",
+    "novelty": "Pathway-based Progressive Inference",
+    "conclusion": "Pathway-based Progressive Inference",
+    "research_gap": "Pathway-based Progressive Inference",
+    "key_insight": "Pathway-based Progressive Inference",
+    "contributions": "Pathway-based Progressive Inference",
+    "methodology": "Pathway-based Progressive Inference",
+    "key_findings": "Pathway-based Progressive Inference"
+  }
+}

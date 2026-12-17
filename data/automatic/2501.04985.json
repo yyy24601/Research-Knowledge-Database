@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2501.04985",
+  "doi": null,
+  "title": "SpaLLM-Guard: Pairing SMS Spam Detection Using Open-source and Commercial LLMs",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "5cdac1f5e9720255a81421ed",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2501.04985v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.04985v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.04985",
+  "source_sha256": "917e73455c975511ab2a933e939b26f8e868c351a8e5bdb215cf946e333e469c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to evaluate the potential of large language models for SMS spam detection",
+    "novelty": "Fine-tuning and few-shot learning are the most effective strategies for SMS spam detection.",
+    "conclusion": "Fine-tuning and tailored learning strategies can mitigate concept drift and maintain high performance even on evolving spam datasets.",
+    "key_insight": "Fine-tuning and tailored learning strategies to deploy large language models effectively for SMS spam detection",
+    "key_findings": "Fine-tuning and tailored learning strategies can mitigate concept drift and maintain high performance even on evolving spam datasets."
+  }
+}

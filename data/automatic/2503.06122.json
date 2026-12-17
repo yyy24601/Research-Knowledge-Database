@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2503.06122",
+  "doi": null,
+  "title": "Facilitating Daily Practice in Intangible Cultural Heritage through Virtual Reality: A Case Study of Traditional Chinese Flower Arrangement",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "5d2c03c204fa73115f825032",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2503.06122v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.06122v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.06122",
+  "source_sha256": "0488f325c4b03260bc534c374d45cc1d358639b24c6c79fd719aa5026959d19c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A case study of Traditional Chinese Flower Arrangement.",
+    "research_problem": "fostering ICH daily practice",
+    "research_question": "TCFA learners' challenges and expectations",
+    "motivation": "to explore the potential of virtual reality to foster ICH daily practice",
+    "contributions": "fostering ICH daily practice",
+    "methodology": "A case study of Traditional Chinese Flower Arrangement",
+    "key_findings": "A case study of Traditional Chinese Flower Arrangement"
+  }
+}

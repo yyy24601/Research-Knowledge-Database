@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2410.22828",
+  "doi": null,
+  "title": "SLICES-PLUS: A Crystal Representation Leveraging Spatial Symmetry",
+  "year": 2025,
+  "venue": "Materials &amp; Design",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "54b820bb67e4ef6cc17aad51",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2410.22828v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2410.22828v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2410.22828",
+  "source_sha256": "166a4831ebfbf134b40bd3903e05812c0d676a039fcc34e3b3ed89ca8084ca3b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "SLICES-PLUS is an enriched variant of SLICES that emphasizes spatial symmetry.",
+    "motivation": "to bridge the gap in computational materials discovery"
+  }
+}

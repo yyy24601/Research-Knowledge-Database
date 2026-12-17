@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2507.00534",
+  "doi": null,
+  "title": "NIRANTAR: Continual Learning with New Languages and Domains on Real-world Speech Data",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "5ce88d4c1ada0956d6e687be",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2507.00534v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.00534v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.00534",
+  "source_sha256": "b4b2780b3d46a99cc783df0e71812e0c7c9fdfb599a1f9df41044cd076c341f5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A comprehensive framework for evaluating continual learning in multilingual and multi-domain ASR.",
+    "research_problem": "evaluating continual learning in multilingual and multi-domain ASR",
+    "research_question": "evaluating continual learning in multilingual and multi-domain ASR",
+    "motivation": "to evaluate continual learning",
+    "key_findings": "a framework for evaluating continual learning in multilingual and multi-domain ASR"
+  }
+}

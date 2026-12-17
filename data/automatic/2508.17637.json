@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2508.17637",
+  "doi": null,
+  "title": "Weights-Rotated Preference Optimization for Large Language Models",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "5bd4615d7c989e88ac5fe1d9",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2508.17637v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.17637v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.17637",
+  "source_sha256": "f6f8e61fd3f438440e231f454f919e5b2c9e6b57118788cac40eecbf6c0659ee",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "key_insight": "Weights-Rotated Preference Optimization",
+    "contributions": "Weights-Rotated Preference Optimization",
+    "methodology": "Weights-Rotated Preference Optimization"
+  }
+}

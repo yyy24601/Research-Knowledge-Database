@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2512.13706",
+  "doi": null,
+  "title": "Mitigating Catastrophic Forgetting in Mathematical Reasoning Finetuning through Mixed Training",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "5d63660957e69acb805b93c0",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2512.13706v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.13706v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.13706",
+  "source_sha256": "ef141df52a8889c7035a9491e3dc0fda6205f3dd007177e0a61abb5b81a2cb60",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Mixed training eliminates catastrophic forgetting",
+    "novelty": "Mixed training eliminates catastrophic forgetting while maintaining equivalent mathematical performance",
+    "conclusion": "Mixed training eliminates catastrophic forgetting while maintaining equivalent mathematical performance",
+    "research_gap": "A mixed training strategy that interleave mathematical and NLI examples during training",
+    "contributions": "Mixed training eliminates catastrophic forgetting",
+    "key_findings": "Mixed training eliminates catastrophic forgetting while maintaining equivalent mathematical performance"
+  }
+}

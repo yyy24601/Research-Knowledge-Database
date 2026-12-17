@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2507.23648",
+  "doi": null,
+  "title": "Towards Field-Ready AI-based Malaria Diagnosis: A Continual Learning Approach",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "5695cb63230289d28131b63c",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2507.23648v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.23648v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.23648",
+  "source_sha256": "3771767e33f5e4276b2f0858c1d427b57efaa171f86a761da0ae179c7fd348a9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A domain-incremental learning scenario",
+    "motivation": "to enhance the robustness of malaria CAD models to domain shifts",
+    "novelty": "A domain-incremental learning scenario",
+    "contributions": "Continuous learning can enhance the robustness of malaria CAD models to domain shifts",
+    "key_findings": "Continuous learning improves the robustness of malaria CAD models to domain shifts"
+  }
+}

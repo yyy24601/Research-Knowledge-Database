@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2401.05010",
+  "doi": null,
+  "title": "Less is More: A Closer Look at Semantic-based Few-Shot Learning",
+  "year": 2025,
+  "venue": "Information Fusion",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "5756e87ed3f3e1ea17cca49c",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2401.05010v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2401.05010v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2401.05010",
+  "source_sha256": "0fbacd787cb2fc9d32c3164920b796ac3c4ffe6d316f39936ebdae46ac656a4f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A simple but effective framework for few-shot learning tasks.",
+    "novelty": "The framework is designed to exploit the textual information and language model.",
+    "key_insight": "A simple but effective framework for few-shot learning tasks",
+    "contributions": "A simple but effective framework for few-shot learning tasks",
+    "methodology": "A simple but effective framework for few-shot learning tasks"
+  }
+}

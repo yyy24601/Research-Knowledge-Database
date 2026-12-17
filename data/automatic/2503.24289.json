@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2503.24289",
+  "doi": null,
+  "title": "Rec-R1: Bridging Generative Large Language Models and User-Centric Recommendation Systems via Reinforcement Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "5d2b9b4d9779265d5664b786",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2503.24289v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.24289v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.24289",
+  "source_sha256": "73b179811a19eb79e5d76b27c0f2ced70624f6f4b0473b48771af248a31b5445",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Rec-R1 bridges large language models with recommendation systems",
+    "motivation": "A general reinforcement learning framework that bridges large language models with recommendation systems",
+    "conclusion": "Rec-R1 is a promising foundation for continual task-specific adaptation without catastrophic forgetting.",
+    "contributions": "Rec-R1 bridges large language models with recommendation systems",
+    "key_findings": "Rec-R1 is a promising foundation for continual task-specific adaptation without catastrophic forgetting"
+  }
+}
