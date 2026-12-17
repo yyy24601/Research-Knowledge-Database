@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2502.06210",
+  "doi": null,
+  "title": "Achieving Deep Continual Learning via Evolution",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "a78d23cb34c2d6919f888571",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2502.06210v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.06210v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.06210",
+  "source_sha256": "b59fc16f54d23dea2774626af4c29dfaf14d27e7cf78639a0332d18c6b02b0d9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the capabilities of a single model",
+    "novelty": "Evolving Continual Learning significantly outperforms state-of-the-art individual-level CL methods",
+    "conclusion": "Evolving Continual Learning significantly outperforms state-of-the-art individual-level CL methods",
+    "key_findings": "Evolving Continual Learning significantly outperforms state-of-the-art individual-level CL methods"
+  }
+}

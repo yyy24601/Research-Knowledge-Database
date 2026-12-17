@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2512.00946",
+  "doi": null,
+  "title": "Fine-tuning of lightweight large language models for sentiment classification on heterogeneous financial textual data",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "a5a8927b3e084015e8e89250",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2512.00946v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.00946v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.00946",
+  "source_sha256": "8ae842bfa7b02a3bfd1dd90816f0bff5c3eb9517e9306237fe3c05ee4a61cbff",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Small open-source large language models",
+    "motivation": "to generalize sentiment understanding from complex and heterogeneous textual data sources",
+    "novelty": "lightweight open-source large language models",
+    "conclusion": "We find that lightweight open-source large language models perform best in most scenarios, even when trained on only 5% of the available training data.",
+    "research_gap": "Small open-source large language models",
+    "key_insight": "Small open-source large language models",
+    "contributions": "Small, open-source large language models",
+    "methodology": "Open-source large language models",
+    "key_findings": "Small open-source LLMs perform best in most scenarios, even when trained on only 5% of the available training data"
+  }
+}

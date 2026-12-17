@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2504.14520",
+  "doi": null,
+  "title": "Meta-Thinking in LLMs via Multi-Agent Reinforcement Learning: A Survey",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "survey"
+  ],
+  "paper_id": "a3efb97caeae2d2f53b60903",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2504.14520v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.14520v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.14520",
+  "source_sha256": "f812183bbca59ba15a5109a037c3b6dcb2ee25d326c26d4f2495d27332cf1f70",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A survey of meta-thinking capabilities in large language models.",
+    "research_problem": "meta-thinking capabilities in Large Language Models",
+    "research_question": "meta-thinking capabilities in Large Language Models",
+    "motivation": "meta-thinking capabilities in Large Language Models",
+    "novelty": "Meta-thinking self-reflection, assessment, and control of thinking processes",
+    "contributions": "Meta-thinking capabilities in Large Language Models",
+    "methodology": "RL from human feedback",
+    "key_findings": "Meta-thinking self-reflection, assessment, and control of thinking processes"
+  }
+}

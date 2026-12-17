@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2510.21207",
+  "doi": null,
+  "title": "Adaptive Graph Mixture of Residual Experts: Unsupervised Learning on Diverse Graphs with Heterogeneous Specialization",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "a40c15709028134a333b560a",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2510.21207v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.21207v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.21207",
+  "source_sha256": "26e8a69a48122b1f1129ed4ba33970cbb67ec6ec0c62d22ac1e76db496661c6d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A principled framework for unsupervised training of heterogeneous MoE on graphs",
+    "conclusion": "ADaMoRE improves data efficiency and training stability"
+  }
+}

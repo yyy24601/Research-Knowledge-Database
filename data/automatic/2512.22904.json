@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2512.22904",
+  "doi": null,
+  "title": "MetaCD: A Meta Learning Framework for Cognitive Diagnosis based on Continual Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "continual-learning",
+    "meta-learning"
+  ],
+  "paper_id": "a7ab154d375bcf5c8785b0bc",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2512.22904v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.22904v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.22904",
+  "source_sha256": "e844446caaf035b9c3e5012581718337ec3841213ace7c93c70103bc52766835",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "meta-learning framework for cognitive diagnosis",
+    "research_question": "meta-learning framework for cognitive diagnosis",
+    "motivation": "to address the long-tailed problem",
+    "research_gap": "A meta-learning framework for cognitive diagnosis based on continual learning",
+    "key_insight": "meta-learning framework for cognitive diagnosis",
+    "contributions": "Meta-learning framework for cognitive diagnosis",
+    "key_findings": "MetaCD outperforms other baselines in both accuracy and generalization"
+  }
+}

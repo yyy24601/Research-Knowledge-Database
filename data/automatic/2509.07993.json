@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2509.07993",
+  "doi": null,
+  "title": "Revisiting Deepfake Detection: Chronological Continual Learning and the Limits of Generalization",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "a9de2543b704ca1fab3784c4",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2509.07993v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.07993v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.07993",
+  "source_sha256": "6ed18e0c96c361fb707f37a52cb5a3af7d7d89af1ec5c9466185430182aecb23",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "Non-Universal Deepfake Distribution Hypothesis",
+    "conclusion": "Non-Universal Deepfake Distribution Hypothesis",
+    "key_insight": "Non-Universal Deepfake Distribution Hypothesis",
+    "contributions": "Non-Universal Deepfake Distribution Hypothesis"
+  }
+}

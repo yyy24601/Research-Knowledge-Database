@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2505.03184",
+  "doi": null,
+  "title": "Interactive Instance Annotation with Siamese Networks",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "aa705f6c99bbb9a010c577a5",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2505.03184v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.03184v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.03184",
+  "source_sha256": "5dd4ed0794eb334bc7ecfa4bde7d87734ce73f0bfaf3447d1650bed0b988eb34",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to learn object boundaries"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2511.17517",
+  "doi": null,
+  "title": "RI-PIENO -- Revised and Improved Petrol-Filling Itinerary Estimation aNd Optimization",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "a5913ea46dfc3537cf418941",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2511.17517v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.17517v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.17517",
+  "source_sha256": "2933140a1d825576c321a5ad990005d4653b5f5a6db291ffa3fad47a7bab9958",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "RI-PIENO (Revised and Improved Petrol-filling Itinerary Estimation aNd Optimization)"
+  }
+}

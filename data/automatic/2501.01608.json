@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2501.01608",
+  "doi": null,
+  "title": "Online Meta-Learning Channel Autoencoder for Dynamic End-to-end Physical Layer Optimization",
+  "year": 2025,
+  "venue": "IEEE Wireless Communications and Networking Conference (WCNC)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "meta-learning"
+  ],
+  "paper_id": "a5bc04aeae1defab0c7a7bc2",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2501.01608v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.01608v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.01608",
+  "source_sha256": "39adf956877eb052ec96d1f293549e2d756bc46e3a05d4567063b8ce700256a1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A framework for online meta learning channel AE (OML-CAE) for few-shot CAE scenarios with dynamic channels.",
+    "research_question": "The OML-CAE framework for few-shot CAE scenarios with dynamic channels",
+    "motivation": "to improve the design of CAEs",
+    "key_insight": "Online Meta Learning channel AE",
+    "contributions": "Online Meta Learning channel AE",
+    "methodology": "Online Meta Learning channel AE"
+  }
+}

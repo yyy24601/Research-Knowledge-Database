@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2512.17941",
+  "doi": null,
+  "title": "Accelerated Digital Twin Learning for Edge AI: A Comparison of FPGA and Mobile GPU",
+  "year": 2025,
+  "venue": "IEEE 68th International Midwest Symposium on Circuits and Systems (MWSCAS)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "a65a14a66ed04ffa3a8f008e",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2512.17941v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.17941v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.17941",
+  "source_sha256": "2cf45d506bf73995b86448c7e4d29e77e71915dcdb146c55ed7a601cb2bac6a7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to accelerate DT learning"
+  }
+}

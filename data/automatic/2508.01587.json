@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2508.01587",
+  "doi": null,
+  "title": "Beyond Discrete Samples: High Information Density Replay for Efficient Lifelong Person Re-Identification",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "replay"
+  ],
+  "paper_id": "ac07351c7adfd82b1819bc8d",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2508.01587v6",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.01587v6",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.01587",
+  "source_sha256": "6c8fa1c6a2e1b56766d6be823ba091e9f2b5aeca191ed65bc7cdb99657d91af0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a high information density replay framework that rethinks sample selection and information compression.",
+    "research_problem": "High Information Density Replay",
+    "key_insight": "High Information Density Replay",
+    "contributions": "High Information Density Replay",
+    "key_findings": "We propose a High Information Density Replay framework that rethinks LReID replay and shifts the paradigm from sample selection to information compression"
+  }
+}

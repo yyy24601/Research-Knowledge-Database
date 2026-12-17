@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2510.21781",
+  "doi": null,
+  "title": "EdgeSync: Accelerating Edge-Model Updates for Data Drift through Adaptive Continuous Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "a55f38e4c89a6678864c874d",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2510.21781v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.21781v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.21781",
+  "source_sha256": "e60bbee2d8c133cb608c9ca452fcef2dd3c7948a5614aa93f078b8823fd84eab",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve model accuracy"
+  }
+}

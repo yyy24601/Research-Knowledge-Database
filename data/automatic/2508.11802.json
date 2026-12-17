@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2508.11802",
+  "doi": null,
+  "title": "Anticipatory and Adaptive Footstep Streaming for Teleoperated Bipedal Robots",
+  "year": 2025,
+  "venue": "IEEE-RAS 24th International Conference on Humanoid Robots (Humanoids)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "a4f964e2552e2bd3eb3f5253",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2508.11802v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.11802v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.11802",
+  "source_sha256": "74ea1d441485a23cd3f30849c9ef3124a43f7f653bdc6ab50d18d849ed9aeb58",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Achieving seamless synchronization between user and robot motion in teleoperation",
+    "motivation": "Achieving seamless synchronization between user and robot motion in teleoperation"
+  }
+}

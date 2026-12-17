@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2410.10596",
+  "doi": null,
+  "title": "Overcoming classic challenges for artificial neural networks by providing incentives and practice",
+  "year": 2025,
+  "venue": "Nature Machine Intelligence",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "abeb08a36b3d8892af79f361",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2410.10596v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2410.10596v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2410.10596",
+  "source_sha256": "55de511526ebc77e7378afeb02c2609d75a5036603cf2c545f1ebe8bfe779deb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Metalearning is a framework for learning to make complex generalizations.",
+    "motivation": "to overcome several classic challenges"
+  }
+}

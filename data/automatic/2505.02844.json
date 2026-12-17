@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2505.02844",
+  "doi": null,
+  "title": "Feature Staleness Aware Incremental Learning for CTR Prediction",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "a5722e4cad6219d6e3306a85",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2505.02844v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.02844v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.02844",
+  "source_sha256": "b8c5139c770ef3c6056e086736e5350b00973ae85915a1836192dde226e903dd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Feature Staleness Aware Incremental Learning method for CTR prediction",
+    "research_question": "Feature Staleness Aware Incremental Learning method for CTR prediction",
+    "motivation": "to improve the training efficiency",
+    "research_gap": "Feature Staleness Aware Incremental Learning method for CTR prediction",
+    "key_insight": "Feature Staleness Aware Incremental Learning method for CTR prediction",
+    "contributions": "Feature Staleness Aware Incremental Learning method for CTR prediction",
+    "methodology": "Feature Staleness Aware Incremental Learning method for CTR prediction",
+    "key_findings": "Feature Staleness Aware Incremental Learning method for CTR prediction"
+  }
+}

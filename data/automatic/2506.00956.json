@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2506.00956",
+  "doi": null,
+  "title": "Continual-MEGA: A Large-scale Benchmark for Generalizable Continual Anomaly Detection",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "ac02909563bf67124791813c",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2506.00956v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.00956v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.00956",
+  "source_sha256": "2c7dcc558ab617062fa612c27e0b6aad0aae2091feca5ebec990df73b38516d7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new benchmark for continual learning in anomaly detection.",
+    "motivation": "A new benchmark for continual learning in anomaly detection",
+    "contributions": "A new benchmark for continual learning in anomaly detection"
+  }
+}

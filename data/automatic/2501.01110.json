@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2501.01110",
+  "doi": null,
+  "title": "MalCL: Leveraging GAN-Based Generative Replay to Combat Catastrophic Forgetting in Malware Classification",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "replay"
+  ],
+  "paper_id": "a91cd07f772df4f34706428a",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2501.01110v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.01110v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.01110",
+  "source_sha256": "ceffd5a0ae389c622457735cfd83900a7db71f6c6e636b6be173d16e1659a2d4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We introduce a GR-based Continual Learning system that employs Generative Adversarial Networks with feature matching loss to generate high-quality malware samples.",
+    "research_problem": "GR-based malware classification",
+    "research_question": "GR-based malware classification system",
+    "motivation": "GR-based malware classification",
+    "novelty": "GR-based CL system",
+    "research_gap": "GR-based malware classification system",
+    "key_insight": "GR-based malware classification system",
+    "contributions": "GR-based malware classification",
+    "methodology": "Generative Replay (GR)-based CL",
+    "key_findings": "A GR-based CL system that employs Generative Adversarial Networks with feature matching loss to generate high-quality malware samples"
+  }
+}

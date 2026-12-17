@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2511.00130",
+  "doi": null,
+  "title": "A Comparative Analysis of LLM Adaptation: SFT, LoRA, and ICL in Data-Scarce Scenarios",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "a77dd82a28e1542e8ffb0876",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2511.00130v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.00130v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.00130",
+  "source_sha256": "b32058d347dbc5427adf5b2ad11b884e3674634d905438479a5d63683f499f6a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A comparative analysis of Supervised Finetuning and LoRA in data-scarce scenarios.",
+    "research_problem": "A comparative analysis of Supervised Finetuning, LoRA, and ICL in data-scarce scenarios.",
+    "research_question": "Identify the best adaptation strategy for a given task",
+    "motivation": "A comparative analysis of Supervised Finetuning, LoRA, and ICL in data-scarce scenarios.",
+    "conclusion": "A comparative analysis of Supervised Finetuning, LoRA, and ICL in data-scarce scenarios.",
+    "contributions": "A comparative analysis of Supervised Finetuning, LoRA, and ICL in data-scarce scenarios",
+    "key_findings": "A comparative analysis of Supervised Finetuning, LoRA, and ICL in data-scarce scenarios."
+  }
+}

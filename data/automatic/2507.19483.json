@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2507.19483",
+  "doi": null,
+  "title": "The Architecture of Cognitive Amplification: Enhanced Cognitive Scaffolding as a Resolution to the Comfort-Growth Paradox in Human-AI Cognitive Integration",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "a8bd830b00bc89619f80fc7f",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2507.19483v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.19483v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.19483",
+  "source_sha256": "da2d7fb9b019457eace5b679f12b6bad41627817b869b55102c38369949651c3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Enhanced Cognitive Scaffolding addresses the \"comfort-growth paradox\": maximizing cognitive development over convenience in human-AI interaction."
+  }
+}

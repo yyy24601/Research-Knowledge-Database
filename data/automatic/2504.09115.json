@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2504.09115",
+  "doi": null,
+  "title": "CAShift: Benchmarking Log-Based Cloud Attack Detection under Normality Shift",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "abc37d629fc82cedc789e96f",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2504.09115v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.09115v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.09115",
+  "source_sha256": "744e39be8474e0561b0436627618e837c96b1bbfd152fdafb64db0af7757a024",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to evaluate the performance of LAD in cloud",
+    "key_insight": "Log-based Anomaly Detection"
+  }
+}

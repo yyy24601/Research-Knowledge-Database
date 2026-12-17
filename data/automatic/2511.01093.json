@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2511.01093",
+  "doi": null,
+  "title": "Continual Learning, Not Training: Online Adaptation For Agents",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "a7bbad2439ef61f50399e1c2",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2511.01093v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.01093v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.01093",
+  "source_sha256": "0088a04d1a1727ab90e16d04688e460bf7fda06fd655fad7e3df952fee3a359c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a dual-agent architecture that decouples reasoning from execution and incorporates a persistent learning memory that stores guidance from experience.",
+    "research_problem": "Adaptive Teaching and Learning System",
+    "research_question": "Adaptive Teaching and Learning System (ATLAS)",
+    "motivation": "Adaptive Teaching and Learning System (ATLAS) achieves gradient-free continual learning",
+    "novelty": "Gradient-free continual learning",
+    "key_insight": "Adaptive Teaching and Learning System",
+    "contributions": "Adaptive Teaching and Learning System",
+    "methodology": "Adaptive Teaching and Learning System",
+    "key_findings": "Adaptive Teaching and Learning System (ATLAS) achieves gradient-free continual learning"
+  }
+}

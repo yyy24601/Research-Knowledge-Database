@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2504.20109",
+  "doi": null,
+  "title": "Personalized Artificial General Intelligence (AGI) via Neuroscience-Inspired Continuous Learning Systems",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "a7096522bba12979c77995b5",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2504.20109v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.20109v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.20109",
+  "source_sha256": "ba2a7fce7785f88af393542d435d34aa5794c51f3d61faf67738ef9c1d108b84",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel architecture for Personalized AI on the edge.",
+    "research_problem": "Achieving true Artificial General Intelligence",
+    "research_question": "Achieving true Artificial General Intelligence",
+    "motivation": "A novel architecture for Personalized AI on the edge",
+    "novelty": "A novel architecture for Personalized AI on the edge",
+    "conclusion": "A novel architecture for Personalized AI on the edge",
+    "research_gap": "A novel architecture for Personalized AI on the edge",
+    "key_insight": "A novel architecture for Personalized AI on the edge",
+    "contributions": "A novel architecture for Personalized AI on the edge",
+    "methodology": "A novel architecture for Personalized AGI",
+    "key_findings": "A novel architecture for Personalized AI on the edge",
+    "future_work": "A novel architecture for Personalized AI on the edge"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2501.19050",
+  "doi": null,
+  "title": "Norm-Bounded Low-Rank Adaptation",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "abe433a7f1b527c51a074c4a",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2501.19050v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.19050v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.19050",
+  "source_sha256": "9e90e0af42b8c49f16cb8484ec616418af80c6bf2e060734bc4bf83d70cd3691",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "Parameter-efficient fine tuning",
+    "key_insight": "norm-bounded low-rank adaptation"
+  }
+}

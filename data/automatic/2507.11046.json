@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2507.11046",
+  "doi": null,
+  "title": "Using Continual Learning for Real-Time Detection of Vulnerable Road Users in Complex Traffic Scenarios",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "abd25a0c4a720677b6a7f99a",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2507.11046v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.11046v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.11046",
+  "source_sha256": "af54b3fd399291f7961623222e9af41a00fd57d4b0875bbcef0289afc7a83004",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the detection and tracking accuracy of vulnerable road users"
+  }
+}

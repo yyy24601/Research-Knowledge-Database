@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2504.13822",
+  "doi": null,
+  "title": "Parameter-Efficient Continual Fine-Tuning: A Survey",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "parameter-efficient",
+    "survey"
+  ],
+  "paper_id": "aaf718cf9eb3fac541a83070",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2504.13822v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.13822v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.13822",
+  "source_sha256": "8e7f77b72e415802e64cf3e39126de63106707a91584dd2ed47394a6dc100295",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new approach to adaptive learning that addresses the challenge of adapting large-scale models to dynamic learning scenarios.",
+    "research_problem": "Parameter-Efficient Continual Fine-Tuning",
+    "research_question": "Parameter-Efficient Continual Fine-Tuning",
+    "motivation": "to explore the synergy between Continual Learning and Parameter-Efficient Continual Fine-Tuning",
+    "novelty": "Parameter-Efficient Continual Fine-Tuning",
+    "conclusion": "We review the state-of-the-art on Parameter-Efficient Continual Fine-Tuning",
+    "key_insight": "Parameter-Efficient Continual Fine-Tuning",
+    "contributions": "Parameter-Efficient Continual Fine-Tuning",
+    "methodology": "Parameter-Efficient Continual Fine-Tuning",
+    "key_findings": "Parameter-Efficient Continual Fine-Tuning",
+    "future_work": "Parameter-Efficient Continual Fine-Tuning"
+  }
+}

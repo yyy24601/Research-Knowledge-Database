@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2507.07043",
+  "doi": null,
+  "title": "Advances in Intelligent Hearing Aids: Deep Learning Approaches to Selective Noise Cancellation",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "a36270d56b125a53db391d91",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2507.07043v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.07043v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.07043",
+  "source_sha256": "4097e09dfdbf3c3bd1a66ea8d69a7035db1c8b5b1e903fb8b742d900c6c6c9bb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A systematic literature review of advances in AI-driven selective noise cancellation for hearing aids.",
+    "research_problem": "A systematic literature review",
+    "research_question": "A systematic literature review",
+    "motivation": "to evaluate advances in AI-driven selective noise cancellation for hearing aids",
+    "novelty": "A systematic literature review",
+    "conclusion": "A systematic literature review",
+    "key_insight": "AI-driven selective noise cancellation",
+    "contributions": "A systematic literature review",
+    "methodology": "A systematic literature review",
+    "key_findings": "A systematic literature review",
+    "future_work": "A systematic literature review"
+  }
+}

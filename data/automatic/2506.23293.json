@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2506.23293",
+  "doi": null,
+  "title": "Self-Organizing Language",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "ab5159d7fa3f7d419fe1f78f",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2506.23293v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.23293v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.23293",
+  "source_sha256": "ccf8e0abf0c5bcc0b3bcfd3bafe341b325a3e758224fa4d4a88dd7ab328c0fa9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A neuro-symbolic bridge.",
+    "motivation": "to develop a new paradigm of emergent local memory"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2406.05887",
+  "doi": null,
+  "title": "Few-Shot Load Forecasting Under Data Scarcity in Smart Grids: A Meta-Learning Approach",
+  "year": 2025,
+  "venue": "Energies",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "meta-learning"
+  ],
+  "paper_id": "a4f5b4b76bb3c3e45a97bbaa",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2406.05887v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.05887v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.05887",
+  "source_sha256": "812a551ca7a0131c5628a39966d5c8526a1febcd2ab78e39e8179ee9d47b8d5a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A meta-learning model for short-term load forecasting is proposed.",
+    "research_problem": "A meta-learning model for short-term load forecasting",
+    "research_question": "A meta-learning model for short-term load forecasting",
+    "motivation": "A meta-learning model for short-term load forecasting",
+    "novelty": "A meta-learning model for short-term load forecasting",
+    "conclusion": "A meta-learning model for short-term load forecasting",
+    "key_insight": "A meta-learning algorithm for short-term load forecasting",
+    "contributions": "A meta-learning model for short-term load forecasting",
+    "key_findings": "A meta-learning model for short-term load forecasting"
+  }
+}

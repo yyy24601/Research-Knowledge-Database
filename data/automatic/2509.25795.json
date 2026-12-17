@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2509.25795",
+  "doi": "10.1109/bhi67747.2025.11269509",
+  "title": "Assessing Algorithmic Bias in Language-Based Depression Detection: A Comparison of DNN and LLM Approaches",
+  "year": 2025,
+  "venue": "IEEE EMBS International Conference on Biomedical and Health Informatics (BHI)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "a8cf02be7d93387027cd440b",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2509.25795v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.25795v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.25795",
+  "source_sha256": "b39841b13c460d5d83ce8b5ab9881fbb7d01141fe292bac1311f30fceebe9881",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A meta-analysis of language-based models for automated depression detection.",
+    "research_problem": "Aiming to mitigate bias in language-based models for automated depression detection",
+    "motivation": "Aim to mitigate bias in language-based models for automated depression detection",
+    "novelty": "A few-shot learning approach with large language models outperforms DNN-based embeddings",
+    "conclusion": "A review of language-based models for automated depression detection",
+    "key_insight": "A fairness-aware loss function for mitigating bias in deep neural networks",
+    "contributions": "A review of language-based models for automated depression detection",
+    "methodology": "A few-shot learning approach with large language models"
+  }
+}

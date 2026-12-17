@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2409.07832",
+  "doi": null,
+  "title": "Efficient and Reliable Vector Similarity Search Using Asymmetric Encoding with NAND-Flash for Many-Class Few-Shot Learning",
+  "year": 2025,
+  "venue": "Proceedings of the 30th Asia and South Pacific Design Automation Conference",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "a4392ce55503cab66d651bf0",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2409.07832v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.07832v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.07832",
+  "source_sha256": "1c34794c7c26d7ec9148bcd000b55d1d5f701220b676b4da47d2ac408f48e73b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel framework for enhancing the energy efficiency of memory-augmented neural networks.",
+    "research_question": "Asymmetric vector similarity search",
+    "conclusion": "We propose several innovative methods to improve the energy efficiency of memory-augmented neural networks.",
+    "key_insight": "Asymmetric vector similarity search",
+    "contributions": "Improve the energy efficiency of MANNs",
+    "methodology": "Asymmetric vector similarity search"
+  }
+}

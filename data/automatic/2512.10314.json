@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2512.10314",
+  "doi": null,
+  "title": "DualProtoSeg: Simple and Efficient Design with Text- and Image-Guided Prototype Learning for Weakly Supervised Histopathology Image Segmentation",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "aa4646847a2166807d9514fe",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2512.10314v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.10314v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.10314",
+  "source_sha256": "b8c906ed647d056702bccf9053ce4d137bf99d99b8b2ee26ac9dd6d4f146b604",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To improve region discovery under weak supervision",
+    "research_gap": "A prototype-driven framework for WSSS in histopathology",
+    "contributions": "A prototype-driven framework for WSSS in histopathology",
+    "key_findings": "A prototype-driven framework for WSSS in histopathology"
+  }
+}

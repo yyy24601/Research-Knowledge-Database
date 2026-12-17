@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2509.14354",
+  "doi": null,
+  "title": "Bayesian Parameter Inference and Uncertainty-Informed Sensitivity Analysis in a 0D Cardiovascular Model for Intraoperative Hypotension",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "uncertainty"
+  ],
+  "paper_id": "a3c3234d59c0c8189a94426b",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2509.14354v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.14354v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.14354",
+  "source_sha256": "c3abb0884b07390236e5ab20deae725fa9ddb41824dfdb718f0db514d6ca37f4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Bayesian Markov chain Monte Carlo to estimate parameter distributions of a cardiovascular lumped parameter model across different IOH scenarios.",
+    "research_problem": "Bayesian Markov chain Monte Carlo",
+    "research_question": "parameter distributions of a cardiovascular lumped parameter model",
+    "motivation": "to improve parameter inference and sensitivity analysis",
+    "novelty": "Bayesian Markov chain Monte Carlo (MCMC)",
+    "conclusion": "We improve parameter reliability by incorporating clinical knowledge and measurement uncertainties.",
+    "research_gap": "Bayesian Markov chain Monte Carlo",
+    "key_insight": "Bayesian Markov chain Monte Carlo",
+    "contributions": "Improve parameter reliability and identifiability of parameter estimates",
+    "methodology": "Bayesian Markov chain Monte Carlo",
+    "key_findings": "Bayesian Markov chain Monte Carlo (MCMC)"
+  }
+}

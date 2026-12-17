@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2501.13277",
+  "doi": null,
+  "title": "MEDFORM: A Foundation Model for Contrastive Learning of CT Imaging and Clinical Numeric Data in Multi-Cancer Analysis",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "self-supervised-learning"
+  ],
+  "paper_id": "a75c75033d841505811f3cda",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2501.13277v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.13277v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.13277",
+  "source_sha256": "96ad2f74aa140f69cf47d1447ab4a8789ab71eca9078b05a33ae1392dbfc4132",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve cancer classification performance"
+  }
+}

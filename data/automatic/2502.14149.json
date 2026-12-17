@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2502.14149",
+  "doi": null,
+  "title": "PitVQA++: Vector Matrix-Low-Rank Adaptation for Open-Ended Visual Question Answering in Pituitary Surgery",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "a660dbc9101042d060d2bf7f",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2502.14149v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.14149v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.14149",
+  "source_sha256": "0be9f1d42fd2ae5a436ffbc0c0a6fe9803efcbad34768fe3d5cc8b8ce2b0b733",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve intra-operative decision-making"
+  }
+}

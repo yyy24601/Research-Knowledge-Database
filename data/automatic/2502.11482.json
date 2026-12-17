@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2502.11482",
+  "doi": null,
+  "title": "DATA: Decomposed Attention-based Task Adaptation for Rehearsal-Free Continual Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "a62ea82f5e17a3c3e12f300d",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2502.11482v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.11482v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.11482",
+  "source_sha256": "58367d2491ab144360b6bb21cdd31b789c938cd9c781bd7e33a0db49bd186ba4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To tackle a key challenge in Continual Learning",
+    "key_insight": "Decomposed component weighting strategy",
+    "contributions": "We propose a decomposed component weighting strategy that collectively generates attention-based weights",
+    "methodology": "Decomposed component weighting strategy"
+  }
+}

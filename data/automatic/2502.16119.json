@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2502.16119",
+  "doi": null,
+  "title": "FedORGP: Guiding Heterogeneous Federated Learning with Orthogonality Regularization on Global Prototypes",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "federated-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "a774fd98e1e1080fd593a294",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2502.16119v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.16119v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.16119",
+  "source_sha256": "2ab9ebcc835e92441b6e17640d29429bdd0740aecc4e9c0e1cbab8505c86382c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve global prototype separation",
+    "conclusion": "FedORGP improves global prototype separation through orthogonality regularization"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2502.07847",
+  "doi": null,
+  "title": "Confidence-calibrated covariate shift correction for few-shot classification in Vision-Language Models",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "domain-generalization",
+    "few-shot-learning"
+  ],
+  "paper_id": "a648b59040f53e07a064e5c9",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2502.07847v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.07847v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.07847",
+  "source_sha256": "503fe9fe5ce0d7b24e39e0830f4666ad6dc1ecd367a1b65362137c047e9ba81f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel approach to improve model calibration and accuracy on low-shot vision classification tasks.",
+    "research_problem": "A novel approach to improve model calibration and accuracy",
+    "research_question": "We propose a unified approach to address the two critical challenges of domain generalization arising from insufficient target data.",
+    "novelty": "A novel approach to improve model calibration and accuracy",
+    "conclusion": "We propose a novel approach to improve model calibration and accuracy, and demonstrate that CalShift improves model calibration and accuracy.",
+    "research_gap": "A novel approach to improve model calibration and accuracy",
+    "key_insight": "A novel approach to improve model calibration and accuracy",
+    "methodology": "A novel approach to improve model calibration and accuracy",
+    "key_findings": "We propose a novel approach to improve model calibration and accuracy, achieving a 5.82% reduction in ECE."
+  }
+}
