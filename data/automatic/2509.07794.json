@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2509.07794",
+  "doi": null,
+  "title": "Query Expansion in the Age of Pre-trained and Large Language Models: A Comprehensive Survey",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model",
+    "modular",
+    "survey"
+  ],
+  "paper_id": "20b18748547f7463da0213da",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2509.07794v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.07794v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.07794",
+  "source_sha256": "d0fa527dbc8cbe46b869d8c581c2c21456e7319f9af920f92a9b60311dd723e5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A survey of Query Expansion methods in the PLM/LLM era.",
+    "research_question": "A survey of Query expansion methods in the PLM/LLM era",
+    "motivation": "to provide a unified view of the emerging landscape of query expansion",
+    "novelty": "A review of Query Expansion methods in the PLM/LLM era",
+    "contributions": "A survey of Query Expansion methods in the PLM/LLM era",
+    "key_findings": "A review of Query Expansion methods in the PLM/LLM era"
+  }
+}

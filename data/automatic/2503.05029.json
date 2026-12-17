@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2503.05029",
+  "doi": null,
+  "title": "Continual Pre-training of MoEs: How robust is your router?",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "205afab856b2e763d9c053f3",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2503.05029v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.05029v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.05029",
+  "source_sha256": "1bc8854646a8784379b83bbaf6aab492032bc20e01f00141457452540e407f1c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to train MoE models",
+    "research_gap": "exacerbate forgetting relative to a dense model",
+    "key_insight": "Sparsely-activated Mixture of Experts transformers"
+  }
+}

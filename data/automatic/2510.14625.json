@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2510.14625",
+  "doi": null,
+  "title": "Software Testing Education and Industry Needs - Report from the ENACTEST EU Project",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "22cfd78e164f056ed61e0ee0",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2510.14625v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.14625v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.14625",
+  "source_sha256": "b485ba61b0a40839e2560cead8817635bf9d62653d32f4d14bd598d23248bc09",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A scoping review of software testing competency needs in industry.",
+    "research_problem": "Software testing competency needs in industry",
+    "research_question": "Software testing competency needs in industry",
+    "motivation": "to explore knowledge gaps in software testing education",
+    "novelty": "Identifies knowledge gaps in current testing education",
+    "conclusion": "Identify knowledge gaps in current testing education",
+    "key_insight": "Identifying knowledge gaps in current testing education",
+    "contributions": "identifies knowledge gaps in current testing education",
+    "key_findings": "Identifying knowledge gaps in current testing education"
+  }
+}

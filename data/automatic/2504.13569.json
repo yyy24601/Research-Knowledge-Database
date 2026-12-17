@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2504.13569",
+  "doi": null,
+  "title": "Bayesian continual learning and forgetting in neural networks",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "1e866e5731ad014d2d0102bd",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2504.13569v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.13569v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.13569",
+  "source_sha256": "57895288688722b4dc69ba6be57b3dd0dfa32058011778a389576aae2611b056",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Metaplasticity from Synaptic Uncertainty (MESU) is a Bayesian framework that updates network parameters according their uncertainty.",
+    "research_problem": "Metaplasticity from Synaptic Uncertainty",
+    "research_question": "Metaplasticity from Synaptic Uncertainty",
+    "motivation": "metaplasticity from synaptic uncertainty",
+    "novelty": "Metaplasticity from Synaptic Uncertainty",
+    "conclusion": "Metaplasticity from Synaptic Uncertainty",
+    "key_insight": "Metaplasticity from Synaptic Uncertainty",
+    "contributions": "Metaplasticity from Synaptic Uncertainty",
+    "methodology": "Metaplasticity from Synaptic Uncertainty",
+    "key_findings": "Metaplasticity from Synaptic Uncertainty"
+  }
+}

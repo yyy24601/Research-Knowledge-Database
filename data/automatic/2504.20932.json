@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2504.20932",
+  "doi": null,
+  "title": "Improvements of Dark Experience Replay and Reservoir Sampling towards Better Balance between Consolidation and Plasticity",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "regularization",
+    "replay"
+  ],
+  "paper_id": "2232bcdc8bdf16bc7954ae98",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2504.20932v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.20932v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.20932",
+  "source_sha256": "8d453bd55eb3c6168bc289e83e6b7f29103fb6ddd40e9befc30001d4ed21e1e7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "DER mitigates catastrophic forgetting",
+    "conclusion": "DER mitigates catastrophic forgetting",
+    "contributions": "DER mitigates catastrophic forgetting",
+    "key_findings": "DER mitigates catastrophic forgetting"
+  }
+}

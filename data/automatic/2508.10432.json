@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2508.10432",
+  "doi": null,
+  "title": "CRISP: Contrastive Residual Injection and Semantic Prompting for Continual Video Instance Segmentation",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "208571365e163967b5b74581",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2508.10432v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.10432v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.10432",
+  "source_sha256": "89716096905c424529685616897c86578f579f74a110bf02231a66cc4fd33f99",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Contrastive Residual Injection and Semantic Prompting",
+    "research_question": "Contrastive Residual Injection and Semantic Prompting",
+    "novelty": "Contrastive Residual Injection and Semantic Prompting",
+    "conclusion": "Contrastive Residual Injection and Semantic Prompting",
+    "research_gap": "Contrastive Residual Injection and Semantic Prompting",
+    "key_insight": "Contrastive Residual Injection and Semantic Prompting",
+    "contributions": "Contrastive Residual Injection and Semantic Prompting",
+    "methodology": "Contrastive Residual Injection and Semantic Prompting",
+    "key_findings": "Contrastive Residual Injection and Semantic Prompting"
+  }
+}

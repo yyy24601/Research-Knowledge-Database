@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2511.15284",
+  "doi": null,
+  "title": "Path Planning through Multi-Agent Reinforcement Learning in Dynamic Environments",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "1de568fa17de6a50aa93de39",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2511.15284v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.15284v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.15284",
+  "source_sha256": "b259b786971ad84de0e9b46d23f3600263bab9d062d4d2687ef2d67854279944",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a scalable, region-aware reinforcement learning framework for path planning in dynamic environments.",
+    "research_problem": "A scalable, region-aware reinforcement learning framework for path planning in dynamic environments",
+    "research_question": "We propose a scalable, region-aware reinforcement learning framework for path planning in dynamic environments.",
+    "motivation": "A scalable, region-aware reinforcement learning framework for path planning in dynamic environments",
+    "novelty": "We propose a scalable, region-aware reinforcement learning framework for path planning in dynamic environments.",
+    "conclusion": "We propose a scalable, region-aware reinforcement learning framework for path planning in dynamic environments.",
+    "research_gap": "We propose a scalable, region-aware reinforcement learning framework for path planning in dynamic environments.",
+    "key_insight": "A scalable, region-aware reinforcement learning framework for path planning in dynamic environments",
+    "contributions": "We propose a scalable, region-aware reinforcement learning framework for path planning in dynamic environments.",
+    "methodology": "A scalable, region-aware reinforcement learning framework for path planning in dynamic environments",
+    "key_findings": "We propose a scalable, region-aware reinforcement learning framework for path planning in dynamic environments."
+  }
+}

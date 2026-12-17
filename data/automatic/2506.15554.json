@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2506.15554",
+  "doi": null,
+  "title": "DAILOC: Domain-Incremental Learning for Indoor Localization using Smartphones",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "domain-il"
+  ],
+  "paper_id": "205d68753884670afb650658",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2506.15554v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.15554v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.15554",
+  "source_sha256": "239fae71fe0a7bc2f1d4b0682914fefdc572720283bf959b369f3251b4bce5c9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "DAILOC significantly outperforms state-of-the-art methods",
+    "conclusion": "DAILOC significantly outperforms state-of-the-art methods",
+    "key_findings": "DAILOC significantly outperforms state-of-the-art methods"
+  }
+}

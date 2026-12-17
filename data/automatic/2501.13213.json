@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2501.13213",
+  "doi": null,
+  "title": "Distributed Intrusion Detection in Dynamic Networks of UAVs using Few-Shot Federated Learning",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "federated-learning",
+    "few-shot-learning"
+  ],
+  "paper_id": "1cd20131b1a2e9db9f641984",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2501.13213v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.13213v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.13213",
+  "source_sha256": "6467554b996aa3f826a02a3a53b1bd7bbe158aade35f4b6532dd7ba30a0bf80d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A few-shot Federated Learning-based IDS approach to intrusion detection in dynamic FANETs.",
+    "research_problem": "Intrusion detection in Flying Ad Hoc Networks",
+    "research_question": "Intrusion detection in Flying Ad Hoc Networks",
+    "motivation": "to tackle intrusion detection challenges",
+    "key_insight": "Few-shot Federated Learning-based IDS",
+    "contributions": "effectiveness in identifying routing attacks in dynamic FANETs",
+    "methodology": "Few-shot Federated Learning-based IDS",
+    "key_findings": "The use of few-shot Federated Learning-based IDS to tackle intrusion detection challenges"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2510.22535",
+  "doi": null,
+  "title": "OFFSIDE: Benchmarking Unlearning Misinformation in Multimodal Large Language Models",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "1b47cbf2c78be56e6917d816",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2510.22535v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.22535v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.22535",
+  "source_sha256": "a505b7bd5ce74f46adcda5ff3a04023c844fa23a6be745b81cc81b5eac170dc6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "OFFSIDE is a novel benchmark for evaluating misinformation unlearning in multimodal large language models based on football transfer rumors."
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2501.02477",
+  "doi": null,
+  "title": "A Deep Positive-Negative Prototype Approach to Integrated Prototypical Discriminative Learning",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "1cd2543b8ee29c340852849d",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2501.02477v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.02477v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.02477",
+  "source_sha256": "92a0f33b21e453e42fe696421be58aabe0bc043e758330ce1b53ec78cf033694",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A novel Deep Positive-Negative Prototype model",
+    "key_insight": "unified prototype-weight representation",
+    "methodology": "A novel Deep Positive-Negative Prototype model"
+  }
+}

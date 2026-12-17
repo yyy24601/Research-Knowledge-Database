@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2502.04246",
+  "doi": null,
+  "title": "Multi-fidelity emulator for large-scale 21 cm lightcone images: a few-shot transfer learning approach with generative adversarial network",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "transfer-learning"
+  ],
+  "paper_id": "1f451bf4daad44628320baf5",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2502.04246v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.04246v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.04246",
+  "source_sha256": "1f50c2712e24676f65bea2d2120a6ba0bc5126699d2d9040dc93373d6dfbd5a6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "emulating large-scale 21cm lightcone images from the epoch of reionization",
+    "motivation": "emulating large-scale 21cm lightcone images",
+    "research_gap": "emulating large-scale 21cm lightcone images",
+    "key_insight": "it few-shot transfer learning",
+    "contributions": "it few-shot transfer learning",
+    "methodology": "it few-shot transfer learning"
+  }
+}

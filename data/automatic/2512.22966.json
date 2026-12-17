@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2512.22966",
+  "doi": null,
+  "title": "Prompt engineering does not universally improve Large Language Model performance across clinical decision-making tasks",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "22980a23afbaa589d3aac122",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2512.22966v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.22966v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.22966",
+  "source_sha256": "78b7e8289bfac5e229ff6dee7474175a04c26ce57c96c4ffb1ac8a6c5e854720",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A state-of-the-art LLM",
+    "motivation": "to evaluate the practical utility of large language models in clinical decision-making",
+    "novelty": "A state-of-the-art LLM with high accuracy and low baseline accuracy",
+    "key_insight": "A state-of-the-art LLM",
+    "contributions": "The utility of large language models in clinical decision-making",
+    "methodology": "A state-of-the-art LLM",
+    "key_findings": "The impact of prompt engineering is highly model and task-dependent"
+  }
+}

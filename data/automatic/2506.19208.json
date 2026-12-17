@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2506.19208",
+  "doi": null,
+  "title": "Ancient Script Image Recognition and Processing: A Review",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "222daff1f1181a8394371946",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2506.19208v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.19208v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.19208",
+  "source_sha256": "d43d260b056f89daf7c60ab6a9844e53db3d5e5dc118e3ef6cea31508515fdad",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A comprehensive review of ancient script image recognition methods.",
+    "research_problem": "Ancient script image recognition",
+    "research_question": "The development of script image recognition methods",
+    "novelty": "The authors describe the current state of the art in ancient script image recognition.",
+    "conclusion": "A comprehensive review of ancient script image recognition methods",
+    "contributions": "A comprehensive review of ancient script image recognition methods",
+    "methodology": "A comprehensive review of ancient script image recognition methods",
+    "key_findings": "A comprehensive review of ancient script image recognition methods"
+  }
+}

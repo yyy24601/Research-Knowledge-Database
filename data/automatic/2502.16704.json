@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2502.16704",
+  "doi": null,
+  "title": "Code Summarization Beyond Function Level",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "236eff03d4cbcaa828b9a05b",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2502.16704v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.16704v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.16704",
+  "source_sha256": "60bb7fd10415db7b2b9cd1420d251144e42219c01d98316d82f228a1e6a62f2b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A review of benchmarks for code summarization at class and repository levels.",
+    "research_problem": "Code summarization beyond function level",
+    "research_question": "The effectiveness of code summarization models beyond the function level",
+    "motivation": "to evaluate code summarization models beyond the function level",
+    "research_gap": "A review of benchmarks for code summarization at different levels",
+    "key_insight": "Code summarization beyond function level",
+    "contributions": "The effectiveness of code summarization models beyond the function level",
+    "methodology": "Code summarization models beyond the function level"
+  }
+}

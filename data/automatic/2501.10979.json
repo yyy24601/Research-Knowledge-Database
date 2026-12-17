@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2501.10979",
+  "doi": null,
+  "title": "Control LLM: Controlled Evolution for Intelligence Retention in LLM",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "2099f77b2dab4aefc082e30d",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2501.10979v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.10979v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.10979",
+  "source_sha256": "93e9862fa03dd91e90fbfa114383eccb87705dbca07084d8406d9a42ce390c62",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the performance of large language models"
+  }
+}

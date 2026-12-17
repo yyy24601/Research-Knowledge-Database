@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2510.05596",
+  "doi": null,
+  "title": "From Agentification to Self-Evolving Agentic AI for Wireless Networks: Concepts, Approaches, and Future Research Directions",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "1ad891fdd6f05b8a8460a356",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2510.05596v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.05596v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.05596",
+  "source_sha256": "d0d0c50f9e934c6bab58cefaad7c5246b40bfcfa1d8bb51c52901eb1ad480492",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Self-evolving agentic artificial intelligence",
+    "research_question": "A case study on antenna evolution in low-altitude wireless networks",
+    "motivation": "Self-evolving agentic AI",
+    "novelty": "Self-evolving agentic AI",
+    "key_insight": "Self-evolving agentic AI",
+    "contributions": "Self-evolving agentic AI",
+    "methodology": "Self-evolving agentic AI",
+    "key_findings": "A case study on antenna evolution in low-altitude wireless networks"
+  }
+}

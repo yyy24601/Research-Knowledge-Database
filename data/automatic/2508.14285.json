@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2508.14285",
+  "doi": null,
+  "title": "Meta-Learning at Scale for Large Language Models via Low-Rank Amortized Bayesian Meta-Learning",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "meta-learning"
+  ],
+  "paper_id": "20b4141bad512f5c88055c93",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2508.14285v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.14285v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.14285",
+  "source_sha256": "f5df168f989fa79459e797e2a1fc2d0699a7c037d6dcc4977f79d1e5f6a998f6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a method for adapting the weights of large language models to multiple distributions, Amortized Bayesian Meta-Learning for LoRA (ABMLL).",
+    "research_problem": "Amortized Bayesian Meta-Learning for LoRA",
+    "motivation": "to improve training costs",
+    "conclusion": "We propose a method for adapting the weights of large language models to multiple distributions, Amortized Bayesian Meta-Learning for LoRA (ABMLL).",
+    "key_insight": "Amortized Bayesian Meta-Learning for LoRA",
+    "methodology": "Amortized Bayesian Meta-Learning for LoRA",
+    "key_findings": "ABMLL supports effective generalization across datasets and scales to large models"
+  }
+}

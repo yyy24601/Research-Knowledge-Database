@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2507.23361",
+  "doi": null,
+  "title": "SWE-Exp: Experience-Driven Software Issue Resolution",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "1e4f122d64a76583eb790548",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2507.23361v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.23361v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.23361",
+  "source_sha256": "4adcb1c4049a183601dc1017da6b931f580b1a058d048e1adada355439b38441",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve software issue resolution"
+  }
+}

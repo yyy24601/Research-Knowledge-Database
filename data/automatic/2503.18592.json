@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2503.18592",
+  "doi": null,
+  "title": "The Role of Artificial Intelligence in Enhancing Insulin Recommendations and Therapy Outcomes",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "234f630473d107050518e9d3",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2503.18592v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.18592v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.18592",
+  "source_sha256": "887f59a5a7fc19792e3635e63e8453388807e771f1216e0221abca7f4d150e4f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "Managing blood glucose levels",
+    "motivation": "to improve insulin delivery systems",
+    "key_insight": "AI-driven insulin delivery systems",
+    "contributions": "AI-driven insulin delivery systems promise to improve therapy outcomes further"
+  }
+}

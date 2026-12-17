@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2505.13811",
+  "doi": null,
+  "title": "Context-Free Synthetic Data Mitigates Forgetting",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "2071b7ee60546a68e418cb98",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2505.13811v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.13811v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.13811",
+  "source_sha256": "f72816473e1b4d2de426f7e74b766a8a2bc65b69fac63f2833f898277b4b2b61",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a context-free generation method for preserving the zero-shot performance of pretrained-only models and the reasoning performance of thinking models.",
+    "contributions": "Context-free generation mitigates forgetting"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2502.09086",
+  "doi": null,
+  "title": "A Hybrid Model for Few-Shot Text Classification Using Transfer and Meta-Learning",
+  "year": 2025,
+  "venue": "8th International Conference on Advanced Algorithms and Control Engineering (ICAACE)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "meta-learning",
+    "transfer-learning"
+  ],
+  "paper_id": "217f10d17a73dbb7bf72d7fe",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2502.09086v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.09086v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.09086",
+  "source_sha256": "2adb78bf8e89907e6fe46e855edebccd586135d10a5dc1a6777f13a51efb1db9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve model accuracy",
+    "contributions": "Transfer learning and meta-learning",
+    "methodology": "Transfer learning and meta-learning"
+  }
+}

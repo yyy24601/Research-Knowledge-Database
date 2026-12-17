@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2507.11393",
+  "doi": null,
+  "title": "A Neural Network Model of Complementary Learning Systems: Pattern Separation and Completion for Continual Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "23ed78304bad12195e0a053e",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2507.11393v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.11393v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.11393",
+  "source_sha256": "269fce07f88862fcb7e598353f45194f1e6ba0c13597a69fa893f12b6911ec41",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We capture the functional dissociation of pattern separation and completion in a neurally plausible continual learning model.",
+    "research_problem": "Learning new information without forgetting prior knowledge",
+    "research_question": "We capture the functional dissociation of pattern separation and completion in a neurally plausible continual learning model",
+    "motivation": "to capture complementary functions",
+    "novelty": "We leverage the representational generalization capabilities of variational autoencoders and the robust memory storage properties of Modern Hopfield networks to capture the functional dissociation of pattern separation and completion in a neurally plausible continual learning",
+    "methodology": "A neurally plausible continual learning model",
+    "key_findings": "We validate this model on the Split-MNIST task"
+  }
+}

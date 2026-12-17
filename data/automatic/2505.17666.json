@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2505.17666",
+  "doi": null,
+  "title": "Proto-FG3D: Prototype-based Interpretable Fine-Grained 3D Shape Classification",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "1ea12fe867798f342d60a597",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2505.17666v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.17666v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.17666",
+  "source_sha256": "0559ee42587dfdecd35442b9eb91402e4f0dc1eadc079b9ba8512cfc8464dfd3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Proto-FG3D is a prototype-based framework for fine-grained 3D shape classification.",
+    "research_problem": "Proto-FG3D for fine-grained 3D shape classification",
+    "research_question": "Proto-FG3D for fine-grained 3D shape classification",
+    "motivation": "to improve the robustness of multi-view feature allocation and inter-subclass balance",
+    "novelty": "Proto-FG3D achieves a paradigm shift from parametric softmax to non-parametric prototype learning",
+    "conclusion": "Proto-FG3D achieves a paradigm shift from parametric softmax to non-parametric prototype learning",
+    "research_gap": "Proto-FG3D is a prototype-based framework for fine-grained 3D shape classification",
+    "contributions": "Proto-FG3D for fine-grained 3D shape classification",
+    "key_findings": "Proto-FG3D achieves a paradigm shift from parametric softmax to non-parametric prototype learning"
+  }
+}

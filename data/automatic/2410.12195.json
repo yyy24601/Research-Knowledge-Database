@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2410.12195",
+  "doi": null,
+  "title": "Sparse Prototype Network for Explainable Pedestrian Behavior Prediction",
+  "year": 2025,
+  "venue": "IEEE Robotics and Automation Letters",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "1b168e1f48990226a04a8894",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2410.12195v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2410.12195v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2410.12195",
+  "source_sha256": "811efd497b17ee471c4cb0c550cc614aca6e9349499de4d32cbe7ca1c6cdb38e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to bridge the multi-modal input gap"
+  }
+}

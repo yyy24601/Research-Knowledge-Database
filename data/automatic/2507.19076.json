@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2507.19076",
+  "doi": null,
+  "title": "SP-Mamba: Spatial-Perception State Space Model for Unsupervised Medical Anomaly Detection",
+  "year": 2025,
+  "venue": "Proceedings of the 33rd ACM International Conference on Multimedia",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "1e5ad3cb984417a9de540a09",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2507.19076v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.19076v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.19076",
+  "source_sha256": "eef8da7ef23ee6b457ef08bf4982131607b52b62c44f8f8e43365744485698e2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "SP-Mamba is a spatial-perception Mamba framework for unsupervised medical anomaly detection.",
+    "motivation": "to capitalize on the inherent structural regularity of medical images",
+    "conclusion": "SP-Mamba is a spatial-perception Mamba framework for unsupervised medical anomaly detection"
+  }
+}

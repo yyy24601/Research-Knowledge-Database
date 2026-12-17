@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2510.25372",
+  "doi": null,
+  "title": "Prompt Estimation from Prototypes for Federated Prompt Tuning of Vision Transformers",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "2356f5a19dfec2ed2c4b7b8f",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2510.25372v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.25372v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.25372",
+  "source_sha256": "aa6e634bcf696a4134cc0821a5a422dec5b71a8ef105f0c644d3ca9d0e367d90",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to achieve both generalization and personalization in federated prompt tuning of Vision Transformers"
+  }
+}

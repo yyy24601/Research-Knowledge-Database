@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2505.22408",
+  "doi": null,
+  "title": "Frugal Incremental Generative Modeling using Variational Autoencoders",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "20fc2b5f26af6d58368a3528",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2505.22408v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.22408v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.22408",
+  "source_sha256": "5903159b4a65c466b524abb39694c2cc574334ad8326b6a78b4ca1d9c51307ba",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel incremental learning model based on Variational Autoencoders",
+    "research_problem": "Continual or incremental learning",
+    "research_question": "A novel incremental learning model based on Variational Autoencoders",
+    "motivation": "A novel incremental generative modelling",
+    "novelty": "A novel incremental generative modelling",
+    "conclusion": "A novel incremental generative modelling",
+    "key_insight": "A novel incremental generative modelling",
+    "contributions": "A novel incremental generative modelling",
+    "methodology": "Continual or incremental learning",
+    "key_findings": "A novel incremental generative modelling"
+  }
+}

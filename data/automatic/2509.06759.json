@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2509.06759",
+  "doi": null,
+  "title": "Aligning Large Vision-Language Models by Deep Reinforcement Learning and Direct Preference Optimization",
+  "year": 2025,
+  "venue": "8th International Conference on Algorithms, Computing and Artificial Intelligence (ACAI)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "1a6027af816425f07d7c1392",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2509.06759v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.06759v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.06759",
+  "source_sha256": "011b1e3ecc18ba47365a8c2f0663ac886d58f9f5510802eb17a9a9bca51d41bb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Deep Reinforcement Learning and Direct Preference Optimization are promising frameworks for fine-tuning large vision-language models.",
+    "motivation": "to provide a clear understanding of the evolution of robust and human-aligned LVLMs",
+    "novelty": "Deep Reinforcement Learning (DRL) and Direct Preference Optimization (DPO)",
+    "contributions": "Deep Reinforcement Learning and Direct Preference Optimization",
+    "key_findings": "Deep Reinforcement Learning and Direct Preference Optimization"
+  }
+}

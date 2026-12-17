@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2511.09675",
+  "doi": null,
+  "title": "PriVi: Towards A General-Purpose Video Model For Primate Behavior In The Wild",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "219fdbebe1d6a7861303fdfc",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2511.09675v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.09675v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.09675",
+  "source_sha256": "b5f04e0db4e458f8df22838cc5e0934483988f4e2ed3a4383066be7f38534e6a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Primate-centric pretraining for video models improves data efficiency and generalization.",
+    "motivation": "to improve data efficiency and generalization",
+    "novelty": "Primate-centric pretraining significantly improves data efficiency and generalization",
+    "research_gap": "pretraining on similar data but not the target dataset itself",
+    "contributions": "Primate-centric pretraining improves data efficiency and generalization",
+    "methodology": "pretraining on similar data but not the target dataset itself"
+  }
+}

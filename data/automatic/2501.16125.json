@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2501.16125",
+  "doi": null,
+  "title": "SampleLLM: Optimizing Tabular Data Synthesis in Recommendations",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "21fc0d9ccf76115a8e71bc3e",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2501.16125v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.16125v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.16125",
+  "source_sha256": "393f045dfc7ef0fce46c85e5df7638050caec74d4ba4d306f9546375d3630976",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel two-stage framework for tabular data synthesis for recommendation tasks.",
+    "research_problem": "Tabular data synthesis for recommendation tasks",
+    "motivation": "to improve tabular data synthesis for recommendation tasks",
+    "novelty": "SampleLLM significantly surpasses existing methods for recommendation tasks",
+    "key_insight": "A novel two-stage framework named SampleLLM",
+    "contributions": "Improve the quality of LLM-based tabular data synthesis for recommendation tasks"
+  }
+}

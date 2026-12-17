@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2508.19005",
+  "doi": null,
+  "title": "Building Self-Evolving Agents via Experience-Driven Lifelong Learning: A Framework and Benchmark",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "1dcd3d9d5bc5ff231ffab77a",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2508.19005v6",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.19005v6",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.19005",
+  "source_sha256": "5c6369a75ad9845b2859f3ee5abd898b714a73df3e7629da9d53d8729192e0da",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Experience-driven Lifelong Learning",
+    "research_question": "Experience-driven Lifelong Learning",
+    "motivation": "Experience-driven Lifelong Learning",
+    "novelty": "Experience-driven Lifelong Learning",
+    "conclusion": "Experience-driven Lifelong Learning",
+    "key_insight": "Experience-driven Lifelong Learning",
+    "contributions": "Experience-driven Lifelong Learning",
+    "methodology": "Experience-driven Lifelong Learning",
+    "key_findings": "Experience-driven Lifelong Learning"
+  }
+}

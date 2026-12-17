@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2509.12955",
+  "doi": null,
+  "title": "Automated Generation of Research Workflows from Academic Papers: A Full-text Mining Framework",
+  "year": 2025,
+  "venue": "Journal of Informetrics",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "1d86b59e326cfe1afbb6fdc1",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2509.12955v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.12955v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.12955",
+  "source_sha256": "bfb4d1038eaffa533a676c0aacbe5c42c7fe7a37ab0ac8a83fb27569ee30e960",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A framework for automated workflow generation.",
+    "research_problem": "automated generation of research workflows",
+    "research_question": "A framework for automated workflow generation",
+    "motivation": "to improve the reproducibility of research and accelerate the paradigm of \"AI for Science\"",
+    "novelty": "A framework for automated workflow generation",
+    "key_insight": "A framework for automated workflow generation",
+    "contributions": "automated generation of research workflows",
+    "methodology": "automated generation of research workflows",
+    "key_findings": "A framework for automated workflow generation"
+  }
+}

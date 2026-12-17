@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2507.20511",
+  "doi": null,
+  "title": "Beyond Class Tokens: LLM-guided Dominant Property Mining for Few-shot Classification",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "20af6008deb33db202b5717f",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2507.20511v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.20511v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.20511",
+  "source_sha256": "0fd00e184095de138cede04c74e83fd23c15c39ea9fadf930ac0bb2b418d62e2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel Few-Shot Learning method (BCT-CLIP) that explores textbfdominating properties via contrastive learning beyond simply using class tokens.",
+    "research_problem": "Few-Shot Learning (FSL)",
+    "research_question": "A novel Few-Shot Learning method",
+    "motivation": "A novel Few-Shot Learning method",
+    "novelty": "A novel Few-Shot Learning method (BCT-CLIP) that explores textbfdominating properties via contrastive learning beyond simply using class tokens",
+    "conclusion": "A novel Few-Shot Learning method (BCT-CLIP) that explores textbfdominating properties via contrastive learning beyond simply using class tokens",
+    "key_insight": "A novel Few-Shot Learning (FSL) method",
+    "contributions": "A novel Few-Shot Learning method",
+    "key_findings": "A novel Few-Shot Learning method (BCT-CLIP) that explores textbfdominating properties via contrastive learning beyond simply using class tokens"
+  }
+}

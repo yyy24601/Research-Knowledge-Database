@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2403.05641",
+  "doi": "10.1080/17588928.2025.2599784",
+  "title": "A Feature-based Generalizable Prediction Model for Both Perceptual and Abstract Reasoning",
+  "year": 2025,
+  "venue": "Cognitive Neuroscience",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "1b9764c6d125e6feda7d4651",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2403.05641v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.05641v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.05641",
+  "source_sha256": "9182a57bd2f421ba26414cb25091438eee21c221720d475840645e85116bab69",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A model to infer abstract rules from limited experience",
+    "contributions": "A novel algorithmic approach to rule detection and application",
+    "methodology": "A neural network model"
+  }
+}

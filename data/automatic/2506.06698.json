@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2506.06698",
+  "doi": null,
+  "title": "Contextual Experience Replay for Self-Improvement of Language Agents",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "replay"
+  ],
+  "paper_id": "2289ebb3729e9e43c848ecdc",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2506.06698v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.06698v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.06698",
+  "source_sha256": "ed6e1b601437f5020bfaf8c48bf6881c334a00fd498dbf237f2fe199d4522036",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To improve language model agents' self-improvement"
+  }
+}

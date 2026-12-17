@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2503.22175",
+  "doi": null,
+  "title": "Efficient Continual Learning through Frequency Decomposition and Integration",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "21264e505b3c4054972b9794",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2503.22175v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.22175v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.22175",
+  "source_sha256": "b1a293d0d1348be081e5586f3ee62ac3830973e145105e9e90b7f4e58b5bd1e6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "FDINet accelerates training by up to 5$times$",
+    "key_insight": "Frequency Decomposition and Integration Network",
+    "contributions": "Frequency Decomposition and Integration Network"
+  }
+}

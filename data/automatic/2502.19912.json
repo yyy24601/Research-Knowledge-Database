@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2502.19912",
+  "doi": null,
+  "title": "Model-Free Privacy Preserving Power Flow Analysis in Distribution Networks",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "22d851c626d85bc2fd4296a1",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2502.19912v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.19912v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.19912",
+  "source_sha256": "bf3cf13cadcadfa3e99ed00e8893d89926ce2847894dd96adb5febbb21a1355a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a privacy preserving PF calculation framework based on two local strategies: a local randomisation strategy and a local zero-knowledge proof (ZKP)-based data collection strategy.",
+    "research_problem": "A privacy preserving PF calculation framework",
+    "research_question": "A privacy preserving PF calculation framework",
+    "novelty": "A privacy preserving PF calculation framework",
+    "key_insight": "A privacy preserving PF calculation framework",
+    "contributions": "A privacy preserving PF calculation framework",
+    "methodology": "Local randomisation strategy and local zero-knowledge proof (ZKP)-based data collection strategy",
+    "key_findings": "A privacy preserving PF calculation framework"
+  }
+}

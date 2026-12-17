@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2511.21101",
+  "doi": null,
+  "title": "Mortgage Language Model: Domain-Adaptive Pretraining with Residual Instruction, Alignment Tuning, and Task-Specific Routing",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "domain-adaptation",
+    "few-shot-learning"
+  ],
+  "paper_id": "210440e9e6a676cf2eaae07c",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2511.21101v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.21101v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.21101",
+  "source_sha256": "d621207a7ede6755e1fb809a60218af6c00dad0a7838f1570842998957e98053",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A novel domain-specific large language model"
+  }
+}
