@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2503.01897",
+  "doi": null,
+  "title": "Continual Learning-Aided Super-Resolution Scheme for Channel Reconstruction and Generalization in OFDM Systems",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "66be391fadfbaaea96618780",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2503.01897v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.01897v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.01897",
+  "source_sha256": "1092a1bd7013616ec20edc65186f25a051583d2408c7c42d22bb6cec99714182",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel DL-based scheme for efficient OFDM channel estimation",
+    "research_question": "A novel DL-based scheme for efficient OFDM channel estimation",
+    "motivation": "A novel DL-based scheme for efficient OFDM channel estimation",
+    "novelty": "A novel DL-based scheme for efficient OFDM channel estimation",
+    "key_insight": "A novel DL-based scheme for efficient OFDM channel estimation",
+    "contributions": "A novel DL-based scheme for efficient OFDM channel estimation",
+    "methodology": "A novel DL-based scheme for efficient OFDM channel estimation",
+    "key_findings": "A novel DL-based scheme for efficient OFDM channel estimation"
+  }
+}

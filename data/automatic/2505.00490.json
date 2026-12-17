@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2505.00490",
+  "doi": null,
+  "title": "Optimal Interactive Learning on the Job via Facility Location Planning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "602e0a2d79973ac024585080",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2505.00490v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.00490v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.00490",
+  "source_sha256": "492c2affefa1abd2c46d590c6e34beb191407f388ec53d12f341cfb137c111ed",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "COIL (Cost-Optimal Interactive Learning)",
+    "novelty": "COIL (Cost-Optimal Interactive Learning)"
+  }
+}

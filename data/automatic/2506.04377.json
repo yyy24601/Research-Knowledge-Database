@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2506.04377",
+  "doi": null,
+  "title": "Replay Can Provably Increase Forgetting",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "replay"
+  ],
+  "paper_id": "662f38020f3db18a4b0bec2b",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2506.04377v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.04377v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.04377",
+  "source_sha256": "eb1dbf9a016017b8fcc050f5f46c5f6023ec8a00b961290efd5931462bcb871d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A critical challenge for continual learning is forgetting"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2601.12448",
+  "doi": null,
+  "title": "Evaluating Large Language Models for Time Series Anomaly Detection in Aerospace Software",
+  "year": 2025,
+  "venue": "40th IEEE/ACM International Conference on Automated Software Engineering (ASE)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "6907e57084d86043d2e25692",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2601.12448v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.12448v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.12448",
+  "source_sha256": "e4cc400a00c0996fea4b0f408705c1918a72b4f12285753845dbcc07a356fe18",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "ATSADBench is the first benchmark for aerospace time series anomaly detection.",
+    "motivation": "ATSADBench is the first benchmark for aerospace time series anomaly detection.",
+    "conclusion": "ATSADBench is the first benchmark for aerospace time series anomaly detection."
+  }
+}

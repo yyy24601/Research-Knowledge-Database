@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2511.07938",
+  "doi": null,
+  "title": "Decision-Focused Continual Learning for Seaport Power-Logistics Scheduling: Generalization across Varying Tasks",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "64678e9afa76f45a02034687",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2511.07938v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.07938v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.07938",
+  "source_sha256": "1742dd5814a6df38954360e718dbd0a2a2bd5b669a906d3916e64b74d09df628",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to enhance the decision quality of predictions",
+    "key_findings": "Improved decision performance and cross-task generalization over existing methods"
+  }
+}

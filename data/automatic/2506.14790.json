@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2506.14790",
+  "doi": null,
+  "title": "Continuous Evolution Pool: Taming Recurring Concept Drift in Online Time Series Forecasting",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "657910c3ef08a0d16a54d8fb",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2506.14790v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.14790v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.14790",
+  "source_sha256": "37ffd888de56e9bf761b078eb9156f2d56b89de0db247983fc4073d401240a77",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "Continuous Evolution Pool (CEP)",
+    "key_findings": "Continuous Evolution Pool (CEP) significantly outperforms state-of-the-art baselines"
+  }
+}

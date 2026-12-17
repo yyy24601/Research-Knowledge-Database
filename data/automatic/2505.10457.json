@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2505.10457",
+  "doi": null,
+  "title": "SEAL: Searching Expandable Architectures for Incremental Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "6081d567aa28ee7d14e68be9",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2505.10457v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.10457v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.10457",
+  "source_sha256": "3a99f11d11cc793e3f528aaa8ea521c397da02f2959c151ab1bd34654617a0df",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "SEAL is a neural architecture search engine that combines the architecture and growth direction of neural networks to achieve a single initial search without repeating the search.",
+    "motivation": "to train models on a sequential stream of tasks"
+  }
+}

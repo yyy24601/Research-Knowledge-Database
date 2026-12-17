@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2506.07619",
+  "doi": null,
+  "title": "The Catechol Benchmark: Time-series Solvent Selection Data for Few-shot Machine Learning",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "transfer-learning"
+  ],
+  "paper_id": "64925bef2876e2e91c9344e8",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2506.07619v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.07619v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.07619",
+  "source_sha256": "98f05b536822e3ffd979c9155e00e3f4645b29dfcfd2e593919ad6dc42db4355",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel transient flow dataset for machine learning benchmarking",
+    "research_problem": "A novel dataset for yield prediction",
+    "research_question": "A novel dataset for yield prediction",
+    "motivation": "to improve machine learning",
+    "novelty": "A novel transient flow dataset for machine learning benchmarking",
+    "research_gap": "A novel transient flow dataset for machine learning benchmarking",
+    "key_insight": "A novel transient flow dataset for machine learning benchmarking",
+    "contributions": "A novel transient flow dataset for machine learning benchmarking",
+    "methodology": "A novel transient flow dataset for machine learning benchmarking",
+    "key_findings": "A novel transient flow dataset for machine learning benchmarking"
+  }
+}

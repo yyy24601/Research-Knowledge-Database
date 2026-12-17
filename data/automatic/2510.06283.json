@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2510.06283",
+  "doi": null,
+  "title": "SER-Diff: Synthetic Error Replay Diffusion for Incremental Brain Tumor Segmentation",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "replay"
+  ],
+  "paper_id": "66c39e9b2e60b551627191ae",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2510.06283v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.06283v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.06283",
+  "source_sha256": "9f2392365e3992bff03b65eef3f1bb999d04a5356a9814c626e3c312dd9bac89",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Synthetic Error Replay Diffusion (SER-Diff) is a novel adaptive learning framework for brain tumor segmentation.",
+    "research_problem": "Synthetic Error Replay Diffusion",
+    "research_question": "Synthetic Error Replay Diffusion",
+    "motivation": "To improve the performance of incremental learning",
+    "novelty": "Synthetic Error Replay Diffusion",
+    "conclusion": "Synthetic Error Replay Diffusion (SER-Diff)",
+    "research_gap": "Synthetic Error Replay Diffusion",
+    "key_insight": "Synthetic Error Replay Diffusion",
+    "contributions": "Synthetic Error Replay Diffusion",
+    "methodology": "Synthetic Error Replay Diffusion",
+    "key_findings": "Synthetic Error Replay Diffusion"
+  }
+}

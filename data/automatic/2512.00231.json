@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2512.00231",
+  "doi": null,
+  "title": "CodeFlowLM: Incremental Just-In-Time Defect Prediction with Pretrained Language Models and Exploratory Insights into Defect Localization",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "625f02e654be20146a662ac9",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2512.00231v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.00231v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.00231",
+  "source_sha256": "c12ac8d83dd95f0e89567f734782092e9d995c6c524572926bfd120488cfae1b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A framework for incremental JIT-SDP that leverages pre-trained language models.",
+    "motivation": "A framework for incremental JIT-SDP",
+    "novelty": "CodeFlowLM is an incremental learning framework for Just-In-Time Software Defect Prediction",
+    "conclusion": "CodeFlowLM is an incremental learning framework for Just-In-Time Software Defect Prediction",
+    "contributions": "CodeFlowLM is an incremental learning framework for Just-In-Time Software Defect Prediction"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2505.12512",
+  "doi": null,
+  "title": "Scalable Strategies for Continual Learning with Replay",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "continual-learning",
+    "model-merging",
+    "replay"
+  ],
+  "paper_id": "6121d4dff2f72a683a1d853a",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2505.12512v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.12512v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.12512",
+  "source_sha256": "e35d60efcd209fa8a998d147f184823e8f6abb6e1a9c235d61d76443f8a204ca",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a phasic approach to replay and propose sequential merging, a phasic approach to task arithmetic, and a unified model in a continuous learning setting.",
+    "research_question": "We propose a phasic approach to replay and propose sequential merging.",
+    "motivation": "to improve continuous learning",
+    "conclusion": "We propose a phasic approach to replay and propose sequential merging.",
+    "key_insight": "A phasic approach to replay",
+    "contributions": "A highly scalable toolset that outperforms standalone variants"
+  }
+}

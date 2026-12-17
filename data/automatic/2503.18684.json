@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2503.18684",
+  "doi": null,
+  "title": "Efficient Continual Adaptation of Pretrained Robotic Policy with Online Meta-Learned Adapters",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "meta-learning",
+    "parameter-efficient"
+  ],
+  "paper_id": "60016feb5507d62aa1bd55b4",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2503.18684v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.18684v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.18684",
+  "source_sha256": "55e80297c1ee37a17e528b090188d1b2373f996ea2bfa2370f1d24b8fa0e3216",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Online Meta-Learned adapters",
+    "research_problem": "Online Meta-Learned adapters",
+    "research_question": "Online Meta-Learned adapters",
+    "motivation": "to improve adaptation performance",
+    "novelty": "Online Meta-Learned adapters",
+    "conclusion": "Online Meta-Learned adapters",
+    "key_insight": "Online Meta-Learned adapters",
+    "contributions": "Online Meta-Learned adapters",
+    "methodology": "Online Meta-Learned adapters",
+    "key_findings": "Online Meta-Learned adapters"
+  }
+}

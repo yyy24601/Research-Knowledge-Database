@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2506.04376",
+  "doi": null,
+  "title": "Domain Adaptation Method and Modality Gap Impact in Audio-Text Models for Prototypical Sound Classification",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "domain-adaptation",
+    "prototype-learning"
+  ],
+  "paper_id": "66144262fab8d2fe23f0a09f",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2506.04376v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.04376v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.04376",
+  "source_sha256": "7cbb6eb114137580bcf26b27f5f0ac69b00058a42a311408be72ff71f21fd01a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel method that quantifies and integrates the contribution of background soundscapes into the classification process, improving performance without requiring model retraining.",
+    "research_problem": "The degradation of audio-text models is primarily driven by background soundscapes, and independent of background type.",
+    "research_question": "The impact of background sound sources on the performance of zero-shot environmental sound classification",
+    "key_insight": "A novel method that quantifies and integrates the contribution of background soundscapes into the classification process",
+    "contributions": "a novel method that quantifies and integrates the contribution of background sound sources into the classification process",
+    "methodology": "A novel method that quantifies and integrates the contribution of background soundscapes into the classification process"
+  }
+}

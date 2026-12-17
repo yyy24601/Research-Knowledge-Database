@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2504.07252",
+  "doi": null,
+  "title": "Few-Shot Adaptation of Grounding DINO for Agricultural Domain",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "5fe22bb220f027272af6218f",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2504.07252v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.07252v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.07252",
+  "source_sha256": "7820ae2e0c351ca516546f7b732e7f95f934bb5130f94920c9439b4f4734fce1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A few-shot adaptation method for detecting regions of interests based on text prompt input",
+    "research_question": "A few-shot adaptation method for detecting regions of interests based on text prompt input",
+    "motivation": "A few-shot adaptation method for detecting regions of interest based on text prompt input",
+    "research_gap": "A few-shot adaptation method",
+    "key_insight": "A few-shot adaptation method",
+    "contributions": "A few-shot adaptation method for detecting regions of interest based on text prompt input",
+    "key_findings": "A few-shot adaptation method that simplifies the Grounding-DINO architecture"
+  }
+}

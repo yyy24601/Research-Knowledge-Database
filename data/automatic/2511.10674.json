@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2511.10674",
+  "doi": null,
+  "title": "Continual Learning of Domain Knowledge from Human Feedback in Text-to-SQL",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "61346b5bddb5d769cfc4de24",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2511.10674v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.10674v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.10674",
+  "source_sha256": "cd985aa5a58d613d66bff087d51f61c2597cbf6714054c52898a10e6259e707b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve execution accuracy over time"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2507.14725",
+  "doi": null,
+  "title": "GRID: Scaling Task-Agnostic Inference in Continual Prompt Tuning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "6136324974ce3e0c7959c4c6",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2507.14725v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.14725v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.14725",
+  "source_sha256": "67cae6eed60b4b2d9f2dc34e0b1d062245c4cd37c2de2ee944b2a7fa667acc8a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "GRID improves backward transfer",
+    "conclusion": "GRID improves backward transfer"
+  }
+}

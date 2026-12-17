@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2509.22261",
+  "doi": null,
+  "title": "InfiMed-Foundation: Pioneering Advanced Multimodal Medical Models with Compute-Efficient Pre-Training and Multi-Stage Fine-Tuning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "5f4f70620a37abecd44c6481",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2509.22261v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.22261v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.22261",
+  "source_sha256": "8acb77fa85330b7bbedd1afd61da2b0d83c1ae44fb8f4e320d5f060ea3bd2bb1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "InfiMed-Foundation-1.7B and InfiMed-Foundation-4B",
+    "research_question": "InfiMed-Foundation-1.7B and InfiMed-Foundation-4B",
+    "motivation": "to improve training efficiency",
+    "research_gap": "InfiMed-Foundation-1.7B and InfiMed-Foundation-4B",
+    "key_insight": "InfiMed-Foundation-1.7B",
+    "contributions": "InfiMed-Foundation-1.7B and InfiMed-Foundation-4B",
+    "methodology": "InfiMed-Foundation-1.7B and InfiMed-Foundation-4B"
+  }
+}

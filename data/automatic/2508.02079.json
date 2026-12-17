@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2508.02079",
+  "doi": null,
+  "title": "AlignGuard-LoRA: Alignment-Preserving Fine-Tuning via Fisher-Guided Decomposition and Riemannian-Geodesic Collision Regularization",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "parameter-efficient",
+    "regularization"
+  ],
+  "paper_id": "65ca3188e8ca4ab3e9de9c6d",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2508.02079v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.02079v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.02079",
+  "source_sha256": "68849260503722d6fd15896d5be7a25ef075db69829111034b2c90188a70a1cf",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "AlignGuard-LoRA is a principled framework for preserving alignment during finetuning."
+  }
+}

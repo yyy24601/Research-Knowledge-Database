@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2501.03681",
+  "doi": null,
+  "title": "SLAM: Towards Efficient Multilingual Reasoning via Selective Language Alignment",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "61d107ffbe12db08b0a9aa2b",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2501.03681v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.03681v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.03681",
+  "source_sha256": "77cfaf15d4b01cf05bdbfceebb073cd8d0214b6a6d7f85f5012e4385162971fc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve multilingual comprehension",
+    "novelty": "SLAM only tunes 6 layers' feed-forward sub-layers"
+  }
+}

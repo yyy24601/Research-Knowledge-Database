@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2508.01081",
+  "doi": null,
+  "title": "Baseline-free Damage Detection and Localization on Composite Structures with Unsupervised Kolmogorov-Arnold Autoencoder and Guided Waves",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "5fdc4d0bfb9b25cad587d866",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2508.01081v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.01081v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.01081",
+  "source_sha256": "211a40588bb942e1ef41742ce3edd2598b2030b0f68f5ffc0d9384bb7250b209",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Damage detection and localization in composite structures",
+    "contributions": "A hybrid baseline-free damage detection and localization framework"
+  }
+}

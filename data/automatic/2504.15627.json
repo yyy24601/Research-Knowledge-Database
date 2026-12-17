@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2504.15627",
+  "doi": null,
+  "title": "ZeroSlide: Is Zero-Shot Classification Adequate for Lifelong Learning in Whole-Slide Image Analysis in the Era of Pathology Vision-Language Foundation Models?",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "633d6b2cd9b109cecc7154ac",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2504.15627v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.15627v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.15627",
+  "source_sha256": "27d03351319a492bf9822181b4b8b6c1268bfb088fca07c8663669084042076c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A study of lifelong learning for whole slide images.",
+    "research_problem": "Lifelong learning for whole slide images",
+    "conclusion": "Whether these models alone are sufficient for lifelong WSI learning using zero-shot classification",
+    "key_insight": "Lifelong learning for whole slide images",
+    "contributions": "Lifelong learning for whole slide images",
+    "methodology": "Lifelong learning for whole slide images"
+  }
+}

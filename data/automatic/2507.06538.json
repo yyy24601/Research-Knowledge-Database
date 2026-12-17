@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2507.06538",
+  "doi": null,
+  "title": "Few-shot Learning on AMS Circuits and Its Application to Parasitic Capacitance Prediction",
+  "year": 2025,
+  "venue": "62nd ACM/IEEE Design Automation Conference (DAC)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "629cc241e32caa69de5e7790",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2507.06538v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.06538v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.06538",
+  "source_sha256": "f14b43727110e242dc32016f9c8e8f809d3db1d00d5dfeb7317b7d0de4e1a846",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "key_findings": "A few-shot learning method for parasitic effect prediction in analog/mixed-signal circuits"
+  }
+}

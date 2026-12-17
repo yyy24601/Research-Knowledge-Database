@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2507.22057",
+  "doi": null,
+  "title": "MetaLab: Few-Shot Game Changer for Image Recognition",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "meta-learning"
+  ],
+  "paper_id": "5fca630a84da0ce12bd89265",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2507.22057v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.22057v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.22057",
+  "source_sha256": "73f88f075a604051b9f67db6ea47df6e654289b43961f2f5ce9925293b98b1f0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A method for few-shot image recognition",
+    "motivation": "to improve the accuracy of few-shot image recognition",
+    "novelty": "A efficient original method for few-shot image recognition",
+    "key_insight": "A method for few-shot image recognition",
+    "contributions": "A efficient original method for few-shot image recognition",
+    "methodology": "CIELab-Guided Coherent Meta-Learning",
+    "key_findings": "A novel method for few-shot image recognition"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2509.11247",
+  "doi": null,
+  "title": "Contextualized Multimodal Lifelong Person Re-Identification in Hybrid Clothing States",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "60dd194e7a37381d61a72ebc",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2509.11247v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.11247v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.11247",
+  "source_sha256": "68756ba30f03c8655220688a59197e584d4459dc6af75ba476d304e7175ec43d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A CLIP-based framework for person re-identification.",
+    "research_question": "A CLIP-based framework",
+    "conclusion": "A CLIP-based framework for person re-identification",
+    "research_gap": "A CLIP-based framework",
+    "key_insight": "A CLIP-based framework for person re-identification",
+    "key_findings": "A CLIP-based framework for person re-identification"
+  }
+}

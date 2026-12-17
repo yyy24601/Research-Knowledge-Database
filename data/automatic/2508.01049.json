@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2508.01049",
+  "doi": null,
+  "title": "Centralized Adaptive Sampling for Reliable Co-Training of Independent Multi-Agent Policies",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "698830ade3efd764eb47b7b1",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2508.01049v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.01049v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.01049",
+  "source_sha256": "05be6888bf96bdf0c8693409d62ab834a6f748cd3fa559993445b31e652700a5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Cooperative Sampling Error Reduction (CoSER) reduces joint sampling error in the Centralized Training with Decentralized Execution setting.",
+    "research_problem": "Cooperative Sampling Error Reduction",
+    "research_question": "Cooperative Sampling Error Reduction",
+    "motivation": "Cooperative Sampling Error Reduction increases the reliability of independent policy gradient algorithms",
+    "research_gap": "Cooperative Sampling Error Reduction",
+    "key_insight": "Cooperative Sampling Error Reduction",
+    "contributions": "Cooperative Sampling Error Reduction",
+    "methodology": "Cooperative Sampling Error Reduction",
+    "key_findings": "Cooperative Sampling Error Reduction"
+  }
+}

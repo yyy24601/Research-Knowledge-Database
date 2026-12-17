@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2503.17061",
+  "doi": null,
+  "title": "Replay4NCL: An Efficient Memory Replay-based Methodology for Neuromorphic Continual Learning in Embedded AI Systems",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "690dce79de9d2ff437032868",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2503.17061v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.17061v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.17061",
+  "source_sha256": "b2ef4dcb27e455a4caa49642a81dd1b5dd9d2a2713077e35a33a256b982ab814",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Replay4NCL is a novel memory replay-based methodology for enabling continuous learning in embedded AI systems.",
+    "motivation": "to further advance NCL capabilities for embedded AI systems",
+    "conclusion": "Replay4NCL is a novel efficient memory replay-based methodology for enabling continuous learning in embedded AI systems"
+  }
+}

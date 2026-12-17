@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2504.20364",
+  "doi": "10.3389/fncom.2025.1613291",
+  "title": "Exploring internal representation of self-supervised networks: few-shot learning abilities and comparison with human semantics and recognition of objects",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "605530eefd467bb8e05065da",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2504.20364v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.20364v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.20364",
+  "source_sha256": "4eea45301aae80addfbc47327cf9ae141586f90dbc3797cbc88e19c8958b2051",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to model learning mechanisms similar to those of the human brain",
+    "contributions": "The correspondence between neural representations in deep convolutional neural networks and human cognition",
+    "methodology": "Self-supervised contrastive learning"
+  }
+}

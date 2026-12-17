@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2506.03229",
+  "doi": null,
+  "title": "Bridging Weakly-Supervised Learning and VLM Distillation: Noisy Partial Label Learning for Efficient Downstream Adaptation",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "67e9097310fef742dac96068",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2506.03229v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.03229v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.03229",
+  "source_sha256": "c07c4892d5a7ae3003469056621fb23d6af0239d690adae37692073a46081953",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A collaborative consistency regularization framework for noisy partial label learning.",
+    "research_problem": "A collaborative consistency regularization framework for noisy partial label learning",
+    "research_question": "A collaborative consistency regularization framework for noisy partial label learning",
+    "motivation": "To improve knowledge distillation of pre-trained models",
+    "novelty": "A collaborative consistency regularization framework for noisy partial labels learning",
+    "conclusion": "A collaborative consistency regularization framework for noisy partial label learning",
+    "research_gap": "A collaborative consistency regularization framework for noisy partial label learning",
+    "key_findings": "A collaborative consistency regularization framework for noisy partial label learning"
+  }
+}

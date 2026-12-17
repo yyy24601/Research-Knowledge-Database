@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2512.07705",
+  "doi": null,
+  "title": "In-Context and Few-Shots Learning for Forecasting Time Series Data based on Large Language Models",
+  "year": 2025,
+  "venue": "IEEE International Conference on Big Data (BigData)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "683f24ca2c6e18fc3429655a",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2512.07705v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.07705v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.07705",
+  "source_sha256": "786f81a485cfcfeeee423de8d65b3e61c00712b850176a92902f35c8930d4636",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We investigate the performance of pre-trained foundation models for time series data prediction.",
+    "research_problem": "A promising direction for real-time forecasting",
+    "research_question": "The performance of using LLM models for time series data prediction",
+    "motivation": "to investigate the performance of pre-trained foundation models",
+    "novelty": "A promising direction for real-time forecasting",
+    "conclusion": "We investigate the performance of using LLM models for time series data prediction.",
+    "research_gap": "A promising direction for real-time forecasting",
+    "key_insight": "A promising direction for real-time forecasting",
+    "contributions": "The performance of pre-trained time series foundation models",
+    "methodology": "Learning Large Language Models",
+    "key_findings": "A promising direction for real-time forecasting"
+  }
+}

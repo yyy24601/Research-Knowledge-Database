@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2512.03339",
+  "doi": null,
+  "title": "ProtoEFNet: Dynamic Prototype Learning for Inherently Interpretable Ejection Fraction Estimation in Echocardiography",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "63444a3d7f911afb6485a5f5",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2512.03339v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.03339v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.03339",
+  "source_sha256": "8ccfa0c1c22f53c6500396e249781b60799e69d1b0bc93de1ddb78c2b57f07ad",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "ProtoEFNet is a novel video-based prototype learning model for continuous EF regression.",
+    "motivation": "ProtoEFNet is a novel video-based prototype learning model for continuous EF regression."
+  }
+}

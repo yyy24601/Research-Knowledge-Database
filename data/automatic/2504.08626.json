@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2504.08626",
+  "doi": null,
+  "title": "Task-conditioned Ensemble of Expert Models for Continuous Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "modular"
+  ],
+  "paper_id": "639b09f0fdf30a3cb3c4c0cb",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2504.08626v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.08626v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.08626",
+  "source_sha256": "ccf500e8328f11790c5b3f2770f726ff3006737446f780ba6980620474bbce0e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A task-conditioned ensemble of models to maintain the accuracy of the deployed model",
+    "research_question": "a task-conditioned ensemble of models to maintain the accuracy of the existing model",
+    "motivation": "to maintain the accuracy of the deployed model",
+    "research_gap": "A task-conditioned ensemble of models to maintain the accuracy of the existing model",
+    "key_insight": "Task-conditioned ensemble of models",
+    "contributions": "A task-conditioned ensemble of models to maintain the accuracy of the existing model",
+    "methodology": "Task-conditioned ensemble of models"
+  }
+}

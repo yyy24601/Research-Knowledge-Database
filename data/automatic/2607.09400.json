@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2607.09400",
+  "doi": null,
+  "title": "On-Device Adaptive Battery Power Prediction for Electric Vehicles",
+  "year": 2025,
+  "venue": "IEEE 11th International Conference on Edge Computing and Scalable Cloud (EdgeCom)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "689db285ece0c4ee012a27aa",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2607.09400v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.09400v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.09400",
+  "source_sha256": "e17ec2d61a5d666dff997446e0375690514b07482067d211139f339764930bc8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel on-device adaptation strategy for battery prediction in resource-constrained EV systems.",
+    "research_problem": "A novel approach to adaptive power management in electric vehicles",
+    "motivation": "to improve forecasting performance",
+    "contributions": "A novel approach to on-device adaptation of battery prediction models"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2503.18981",
+  "doi": null,
+  "title": "FedSKD: Aggregation-free Model-heterogeneous Federated Learning via Multi-dimensional Similarity Knowledge Distillation for Medical Image Classification",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "federated-learning",
+    "regularization"
+  ],
+  "paper_id": "681690921272cd44f25f27f0",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2503.18981v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.18981v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.18981",
+  "source_sha256": "dfd642dd817766f09fc8c11585b70c4e0fd8e6233325c46e9234e3156d401a78",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel model-heterogeneous learning framework that facilitates direct knowledge exchange through round-robin model circulation.",
+    "motivation": "to improve the quality of federated learning",
+    "conclusion": "FedSKD is a novel federated learning framework that facilitates direct knowledge exchange through round-robin model circulation"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2505.07267",
+  "doi": null,
+  "title": "Adaptive, Robust and Scalable Bayesian Filtering for Online Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "68d16125c2754ce71d4d590e",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2505.07267v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.07267v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.07267",
+  "source_sha256": "17c566f521d6a7c01a5135d0191797b94baa4bd59806f1ce56a8ae0351a5377a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to address diverse sequential machine learning problems"
+  }
+}

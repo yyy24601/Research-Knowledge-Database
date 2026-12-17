@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2507.08527",
+  "doi": null,
+  "title": "Critical dynamics governs deep learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "60a5eb2a729ceafc72c24471",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2507.08527v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.08527v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.08527",
+  "source_sha256": "bf847506149bb4872b47579b07e0bd50d1d0c6e3a0bc95b7e9b16b2c2ef53559",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Criticality provides a fundamental framework linking structure, dynamics, and function in deep neural networks.",
+    "motivation": "to provide a principled framework linking structure, dynamics, and function in DNNs"
+  }
+}

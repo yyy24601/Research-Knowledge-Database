@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2505.14045",
+  "doi": null,
+  "title": "From Unaligned to Aligned: Scaling Multilingual LLMs with Multi-Way Parallel Corpora",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "5eb35f820fe8241bb96e5a1e",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2505.14045v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.14045v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.14045",
+  "source_sha256": "dbda7ffe3f91154ac4765576bc7454ba0d4e6e5674041aa1715aeb2e220a54b6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "Using a large-scale, high-quality multi-way parallel corpus, TED2025",
+    "motivation": "to improve multilingual model performance",
+    "key_findings": "We propose a large-scale, high-quality multi-way parallel corpus based on TED Talks."
+  }
+}

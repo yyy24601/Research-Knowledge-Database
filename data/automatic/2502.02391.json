@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2502.02391",
+  "doi": null,
+  "title": "FewTopNER: Integrating Few-Shot Learning with Topic Modeling and Named Entity Recognition in a Multilingual Framework",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "66ec958d1a6a041be37fc0db",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2502.02391v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.02391v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.02391",
+  "source_sha256": "633dc1b81b9bc4ed4d6ebd80ab72572eeade5f9400004df10dff7a4f5210b305",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A novel framework that integrates few-shot named entity recognition with topic-aware contextual modeling",
+    "conclusion": "FewTopNER outperforms existing state-of-the-art few-shot NER models"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2407.17734",
+  "doi": null,
+  "title": "Cost-effective Instruction Learning for Pathology Vision and Language Analysis",
+  "year": 2025,
+  "venue": "Nature Computational Science",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "5e1e3a6923c568ddfff6766f",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2407.17734v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.17734v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.17734",
+  "source_sha256": "055c7757bf3ddff2fc567922e3ee1dd694457bdcbaca35d892b89a45b22348f9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A cost-effective instruction learning framework for conversational pathology",
+    "motivation": "Cost-effective instruction learning framework for conversational pathology",
+    "novelty": "CLOVER is a cost-effective instruction learning framework for conversational pathology.",
+    "research_gap": "A cost-effective instruction learning framework for conversational pathology",
+    "contributions": "Cost-effective instruction learning framework for conversational pathology"
+  }
+}

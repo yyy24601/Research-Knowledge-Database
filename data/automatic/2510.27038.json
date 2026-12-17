@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2510.27038",
+  "doi": null,
+  "title": "Dataset Creation and Baseline Models for Sexism Detection in Hausa",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "5fb471676f71a71cf889eb31",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2510.27038v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.27038v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.27038",
+  "source_sha256": "9dcda70e8b20886409ba87477501a44b7ee68b6604fc69c4fb2e341e98fce004",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A community-based sexism detection dataset in Hausa.",
+    "research_problem": "sexism detection in Hausa",
+    "motivation": "to develop a sexism detection dataset",
+    "novelty": "A community-based sexism detection dataset",
+    "key_insight": "A community-based sexism detection dataset",
+    "contributions": "Detection of sexism in Hausa",
+    "methodology": "community engagement, qualitative coding, and data augmentation",
+    "key_findings": "a tendency for many false positives in such cases"
+  }
+}

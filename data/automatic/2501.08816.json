@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2501.08816",
+  "doi": null,
+  "title": "IDEA: Image Description Enhanced CLIP-Adapter",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "67faea72384c5839596a87d6",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2501.08816v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.08816v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.08816",
+  "source_sha256": "134a9a4543277489912abaad0043062a35e43ebf474e8f813d232ba2925543db",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Image Description Enhanced CLIP-Adapter",
+    "research_question": "Image Description Enhanced CLIP-Adapter",
+    "motivation": "to adapt CLIP to few-shot image classification tasks",
+    "novelty": "Image Description Enhanced CLIP-Adapter",
+    "research_gap": "Image Description Enhanced CLIP-Adapter",
+    "key_insight": "Image Description Enhanced CLIP-Adapter",
+    "contributions": "Image Description Enhanced CLIP-Adapter",
+    "methodology": "Image Description Enhanced CLIP-Adapter",
+    "key_findings": "Image Description Enhanced CLIP-Adapter"
+  }
+}

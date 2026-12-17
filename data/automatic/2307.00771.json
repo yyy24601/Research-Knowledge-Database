@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2307.00771",
+  "doi": null,
+  "title": "Resistive memory-based zero-shot liquid state machine for multimodal event data learning",
+  "year": 2025,
+  "venue": "Nature Computational Science",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "5f3a197b9597f7f950db5244",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2307.00771v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2307.00771v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2307.00771",
+  "source_sha256": "b175746969c76afdaa3a7719db42241ce726ad1ac788587ae494832e32b47b57",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A hardware-software co-design for spiking neural networks",
+    "research_problem": "A hardware-software co-design for neural networks",
+    "research_question": "A hardware-software co-design for neural networks",
+    "motivation": "to improve the energy efficiency of neuromorphic hardware",
+    "novelty": "Zero-shot multimodal events learning capability",
+    "key_insight": "A hardware-software co-design",
+    "methodology": "hardware-software co-design",
+    "key_findings": "A hardware-software co-design for zero-shot multimodal events learning"
+  }
+}

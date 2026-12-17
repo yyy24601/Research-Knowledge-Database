@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2605.10025",
+  "doi": "10.1109/bigdata66926.2025.11402504",
+  "title": "Medical Incident Causal Factors and Preventive Measures Generation Using Tag-based Example Selection in Few-shot Learning",
+  "year": 2025,
+  "venue": "IEEE International Conference on Big Data (BigData)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "69abb4784f864c9e6bb49564",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2605.10025v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.10025v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.10025",
+  "source_sha256": "1b6b815a18fdee4f926e330a751d9ff8f6d399cf42c7faef24cadafd5349bfcb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A tag-based few-shot example selection method for large language models",
+    "motivation": "To improve the reliability of large language models",
+    "conclusion": "A tag-based few-shot example selection method for large language models",
+    "key_insight": "Tag-based few-shot example selection method",
+    "methodology": "Tag-based few-shot example selection"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2305.16332",
+  "doi": "10.1007/s12369-025-01214-9",
+  "title": "Continual Learning through Human-Robot Interaction: Human Perceptions of a Continual Learning Robot in Repeated Interactions",
+  "year": 2025,
+  "venue": "International Journal of Social Robotics",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "642671efa3db35826508cdfa",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2305.16332v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.16332v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.16332",
+  "source_sha256": "a6dfe9a02f19547c97f39c0b7cb6e7d68a00d68648e86912f245f5689effd197",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A system that integrates continual learning models for object recognition with a Fetch mobile manipulator robot",
+    "motivation": "to understand human perceptions of continual learning robots",
+    "research_gap": "A system that integrates continual learning models for object recognition with a Fetch mobile manipulator robot",
+    "key_insight": "A system that integrates continual learning models for object recognition with a Fetch mobile manipulator robot",
+    "methodology": "A system that integrates continual learning models for object recognition with a Fetch mobile manipulator robot"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2404.16000",
+  "doi": "10.1038/s41597-025-04866-4",
+  "title": "A comprehensive and easy-to-use multi-domain multi-task medical imaging meta-dataset",
+  "year": 2025,
+  "venue": "Scientific Data",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "69d77ba18aa5576c2ab7430d",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2404.16000v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.16000v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.16000",
+  "source_sha256": "401fa3408bdc45eefd9ecbbc5b43ae570d3f2b30f330668c4797e42871c3700e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel meta-dataset for medical imaging that is standardized to the same format and is easily usable in machine learning.",
+    "research_problem": "Medical Imaging Meta-Dataset",
+    "motivation": "to address the main challenge of machine learning",
+    "novelty": "The Medical Imaging Meta-Dataset (MedIMeta) is a novel multi-domain, multi-task meta-dataset.",
+    "conclusion": "The Medical Imaging Meta-Dataset (MedIMeta) is a novel multi-domain, multi-task meta-dataset.",
+    "key_insight": "Medical Imaging Meta-Dataset",
+    "contributions": "Medical Imaging Meta-Dataset"
+  }
+}

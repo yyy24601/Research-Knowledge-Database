@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2508.09508",
+  "doi": null,
+  "title": "SMART-OC: A Real-time Time-risk Optimal Replanning Algorithm for Dynamic Obstacles and Spatio-temporally Varying Currents",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "6464534d14016ff520e54491",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2508.09508v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.09508v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.09508",
+  "source_sha256": "d3bdde6f8d3c2828d00bae5900ba9399365719a11f1881908b5a12fb07662e48",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel algorithm for real-time time-risk optimal replanning in dynamic environments.",
+    "research_problem": "Self-Morphing Adaptive Replanning Tree for dynamic Obstacles and Currents",
+    "motivation": "To improve the navigational performance of Unmanned Surface Vehicles",
+    "key_insight": "Self-Morphing Adaptive Replanning Tree for dynamic Obstacles and Currents",
+    "contributions": "Self-Morphing Adaptive Replanning Tree for dynamic Obstacles and Currents",
+    "methodology": "Self-Morphing Adaptive Replanning Tree for dynamic Obstacles and Currents"
+  }
+}

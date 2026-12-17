@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2409.06013",
+  "doi": null,
+  "title": "Improved Visually Prompted Keyword Localisation in Real Low-Resource Settings",
+  "year": 2025,
+  "venue": "International Conference on Speech Technology and Human-Computer Dialogue (SpeD)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "634e6230457e675671428ebb",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2409.06013v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.06013v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.06013",
+  "source_sha256": "212e2eb0c8e987f71ad80db7d87833ab25f74b156213c29fbc2897400aea4a42",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A few-shot learning scheme to mine pairs automatically without transcriptions.",
+    "research_problem": "Visually prompted keyword localisation",
+    "research_question": "a few-shot learning scheme to mine pairs automatically without transcriptions",
+    "motivation": "a few-shot learning scheme",
+    "novelty": "a few-shot learning scheme to mine pairs automatically without transcriptions",
+    "conclusion": "A few-shot learning scheme to mine pairs automatically without transcriptions",
+    "key_insight": "a few-shot learning scheme to mine pairs automatically without transcriptions",
+    "contributions": "A few-shot learning scheme to mine pairs automatically without transcriptions",
+    "methodology": "few-shot learning scheme",
+    "key_findings": "a small drop in performance compared to using ground truth pairs"
+  }
+}

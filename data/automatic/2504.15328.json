@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2504.15328",
+  "doi": null,
+  "title": "Bayesian Federated Learning for Continual Training",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "6560120919ec70ab2ce5e9c1",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2504.15328v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.15328v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.15328",
+  "source_sha256": "0858d0677c51f4ce3158e04792bb5ad0c6a8fc940154e8604c7afc814b832b31",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A continuous Bayesian framework for continuous learning of radar data.",
+    "research_problem": "Continuous Bayesian Federated Learning",
+    "motivation": "A continuous Bayesian framework for distributed learning",
+    "novelty": "A continual Bayesian update framework for human sensing with radar data collected over several days",
+    "contributions": "Continuous Bayesian updates in distributed learning",
+    "methodology": "Continuous Bayesian Federation Learning",
+    "key_findings": "A continual Bayesian update framework for human sensing with radar data collected over several days"
+  }
+}

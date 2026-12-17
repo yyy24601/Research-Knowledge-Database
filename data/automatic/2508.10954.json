@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2508.10954",
+  "doi": null,
+  "title": "UniPrompt-CL: Efficient Single-Inference Continual Learning for Medical Image Classification",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "parameter-efficient"
+  ],
+  "paper_id": "6424edfd2f7ee7ad0f7fbc6e",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2508.10954v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.10954v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.10954",
+  "source_sha256": "1c40f7fc35f9b33820fe0d29f93745fc3729b49134e33797ec91df34540ec258",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "UniPrompt-CL is a rehearsal-free domain-incremental learning framework for medical image classification"
+  }
+}

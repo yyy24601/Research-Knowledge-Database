@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2501.04832",
+  "doi": null,
+  "title": "ActPC-Geom: Towards Scalable Online Neural-Symbolic Learning via Accelerating Active Predictive Coding with Information Geometry & Diverse Cognitive Mechanisms",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "online-learning"
+  ],
+  "paper_id": "62cb8e10c9b16dc4de2ab071",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2501.04832v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.04832v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.04832",
+  "source_sha256": "db2fb8a3793cf49bfb936d32c07d9c54da01afde9b77864c797bbaf317e866ae",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A novel approach to accelerate Active Predictive Coding in neural networks",
+    "motivation": "Achieve active predictive code development",
+    "conclusion": "A novel architecture for Active Predictive Coding",
+    "key_findings": "A novel architecture for Active Predictive Coding"
+  }
+}
