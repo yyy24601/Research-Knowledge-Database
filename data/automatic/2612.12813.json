@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2612.12813",
+  "doi": null,
+  "title": "SDVIFusion: Visible-Only Infrared-Visible Image Fusion for Scalable Downstream Tasks",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "e35e8450099b9ef45e723984",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2612.12813v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.12813v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.12813",
+  "source_sha256": "249d5257d91d8024ac405d94efe9bbdffdb536e1ed949260ee3cf99fd9e9b2b6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "SDVIFusion is a lightweight infrared-visible image fusion method for missing infrared modality and scalable downstream task adaptation."
+  }
+}

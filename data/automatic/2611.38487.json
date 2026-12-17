@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2611.38487",
+  "doi": null,
+  "title": "The geometry of forgetting and plasticity in continual learning: A boundary-anchored three-protocol analysis framework",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "continual-learning",
+    "representation-learning"
+  ],
+  "paper_id": "f4a400d23dba4432b583c9b2",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2611.38487v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.38487v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.38487",
+  "source_sha256": "85bc542be30e1756fad4a45dd405813d3eaee3d0064f6e49c85a755d6a6f4169",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A boundary-anchored three-protocol analysis framework for continuous learning evaluation.",
+    "research_question": "A boundary-anchored three-protocol analysis framework",
+    "motivation": "A boundary-anchored three-protocol analysis framework",
+    "novelty": "A boundary-anchored three-protocol analysis framework",
+    "key_insight": "A boundary-anchored three-protocol analysis framework",
+    "contributions": "A boundary-anchored three-protocol analysis framework",
+    "methodology": "A boundary-anchored three-protocol analysis framework",
+    "key_findings": "Continuous Learning Universally perturbs Representational Geometry"
+  }
+}

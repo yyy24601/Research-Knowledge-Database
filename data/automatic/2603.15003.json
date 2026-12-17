@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2603.15003",
+  "doi": null,
+  "title": "Edit2Interp: Adapting Image Foundation Models from Spatial Editing to Video Frame Interpolation with Few-Shot Learning",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "few-shot-learning",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "f4863566838e441525069619",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2603.15003v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.15003v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.15003",
+  "source_sha256": "9cc1f1c5a9809afbcae7c39c70fdfa6164da5f9da544b166d193cacd5b5fe9e5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Image editing models can be adapted for video frame interpolation by leveraging spatial and temporal reasoning.",
+    "research_problem": "Image editing models possess untapped potential for temporal tasks",
+    "motivation": "to unlock temporal synthesis capabilities",
+    "key_insight": "Image editing models possess untapped potential for temporal tasks",
+    "contributions": "Image editing models possess untapped potential for temporal tasks",
+    "key_findings": "Image editing models possess untapped potential for temporal tasks"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2605.14364",
+  "doi": null,
+  "title": "MoRe: Modular Representations for Continual Representation Learning on Sequential Data",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "modular",
+    "representation",
+    "representation-learning"
+  ],
+  "paper_id": "e357b54994eab656f7368efa",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2605.14364v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.14364v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.14364",
+  "source_sha256": "5a574813449f9db56028f01a3f9b32c7a66da4254d5d00edc50186b1627017ee",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "MoRe may serve as a principled foundation for continual learning",
+    "key_findings": "MoRe may serve as a principled foundation for continual learning"
+  }
+}

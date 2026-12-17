@@ -1,0 +1,36 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/jiot.2024.3510553",
+  "title": "FCLLM-DT: Enpowering Federated Continual Learning With Large Language Models for Digital-Twin-Based Industrial IoT",
+  "year": 2025,
+  "venue": "IEEE Internet of Things Journal",
+  "ccf": "C",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "foundation-model"
+  ],
+  "paper_id": "dc711a117dcaf33f737b00df",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://www.semanticscholar.org/paper/718e693c63fdd4776e7a07ee658e9ca8209ee573",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/718e693c63fdd4776e7a07ee658e9ca8209ee573",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "718e693c63fdd4776e7a07ee658e9ca8209ee573",
+  "source_sha256": "ad1eb49388a47c291ea4610095b69059bf999a997cfe59efe1ff60772a4e8c7f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new approach to improve the accuracy of bearing fault diagnosis and the accuracy of bearing fault diagnosis in the Industrial Internet of Things (IIoT).",
+    "research_problem": "Fault diagnosis in the Industrial Internet of Things",
+    "research_question": "A physical model of bearing for fixing abnormal sensor data",
+    "conclusion": "We propose a new approach to improve the accuracy of bearing fault diagnosis and the accuracy of bearing fault diagnosis.",
+    "research_gap": "Achieving accuracy of bearing fault diagnosis",
+    "contributions": "The FCLLM-DT scheme",
+    "key_findings": "Achieving accuracy of bearing fault diagnosis and safeguarding data privacy"
+  }
+}

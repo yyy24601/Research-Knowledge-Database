@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2601.02071",
+  "doi": null,
+  "title": "FormuLLA: A Large Language Model Approach to Generating Novel 3D Printable Formulations",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "f4b4eec107fc23b776045137",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2601.02071v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.02071v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.02071",
+  "source_sha256": "4053c28c571c89c35a15f66f8bfb5b338041922a8fb7c69b5e9f4e0057df5c69",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a large language model for recommending excipients for pharmaceutical formulations.",
+    "research_problem": "LLMs for formulation development",
+    "motivation": "to accelerate formulation and process development",
+    "novelty": "Llama2 was best suited for recommending excipients for FDM formulations",
+    "conclusion": "We demonstrate that Llama2 is best suited for recommending excipients for FDM formulations.",
+    "research_gap": "A large language model for formulation prediction",
+    "contributions": "Aiming to improve formulation and process development",
+    "key_findings": "Llama2 is best suited for recommending excipients for FDM formulations"
+  }
+}

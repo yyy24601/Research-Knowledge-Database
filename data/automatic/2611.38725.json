@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2611.38725",
+  "doi": null,
+  "title": "Compatibility-Conditioned Policy Preservation for Continual Vision-Language-Action Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "foundation-model",
+    "model-compression"
+  ],
+  "paper_id": "f38b196d8262ee531911449d",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2611.38725v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.38725v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.38725",
+  "source_sha256": "485a54fe94be9f4e125086f74799044008676dc0f335393846271b81d6c5ba34",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel method for preserving policy in continuous learning of vision-language-action models.",
+    "motivation": "to improve policy preservation and overall continual learning performance",
+    "key_insight": "Compatibility-Conditioned Policy Preservation",
+    "contributions": "Compatibility-Conditioned Policy Preservation",
+    "key_findings": "C2P2 improves policy preservation and overall continual learning performance"
+  }
+}

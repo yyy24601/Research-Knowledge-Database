@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2611.04885",
+  "doi": null,
+  "title": "DLER: Dual-Logit Experience Replay for Online Continual Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "f4dc25c5170ec7927d88423e",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2611.04885v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.04885v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.04885",
+  "source_sha256": "f7237a7393f16a2acaed428259614ba14145cc7e8da93f49ea04b3220e91bae3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Dual-Logit Experience Replay (DLER) is a novel approach to rehearsal-based neural networks.",
+    "research_problem": "Dual-Logit Experience Replay",
+    "research_question": "Dual-Logit Experience Replay",
+    "motivation": "To improve the learning of neural networks",
+    "novelty": "Dual-Logit Experience Replay",
+    "conclusion": "Dual-Logit Experience Replay (DLER) is an efficient and effective method for minimizing the probability of a correct class being incorrectly predicted.",
+    "research_gap": "Dual-Logit Experience Replay",
+    "key_insight": "Dual-Logit Experience Replay",
+    "contributions": "Dual-Logit Experience Replay",
+    "methodology": "Dual-Logit Experience Replay",
+    "key_findings": "Dual-Logit Experience Replay"
+  }
+}

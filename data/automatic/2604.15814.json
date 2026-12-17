@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2604.15814",
+  "doi": null,
+  "title": "Continual Hand-Eye Calibration for Open-world Robotic Manipulation",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "uncertainty"
+  ],
+  "paper_id": "f26d1a128c57f3ddf799e31d",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2604.15814v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.15814v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.15814",
+  "source_sha256": "ee32fd61c2d8925d5fa0cdf495e26faf71238a37ac5dfd9e54299774974d12a0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A continual hand-eye calibration framework for robotic manipulation.",
+    "research_problem": "A continual hand-eye calibration framework",
+    "research_question": "A continual hand-eye calibration framework",
+    "motivation": "A continual hand-eye calibration framework",
+    "novelty": "A continual hand-eye calibration framework",
+    "key_insight": "A continual hand-eye calibration framework",
+    "contributions": "A continual hand-eye calibration framework",
+    "methodology": "Spatial-Aware Replay Strategy",
+    "key_findings": "A continual hand-eye calibration framework"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2507.17226",
+  "doi": null,
+  "title": "A \"watch your replay videos\" reflection assignment on comparing programming without versus with generative AI: learning about programming, critical AI use and limitations, and reflection",
+  "year": 2026,
+  "venue": "Proceedings of the 57th ACM Technical Symposium on Computer Science Education V.1",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "replay"
+  ],
+  "paper_id": "f38ed4f644e079222829bcbe",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2507.17226v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.17226v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.17226",
+  "source_sha256": "c1416d129fdb1ba513ffacbbe2c15c6207ea30758bf4dcc92403af9b17a92c58",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A comparative video reflection assignment adapting the Describe, Examine, then Articulate Learning framework.",
+    "research_problem": "generative AI is disrupting computing education",
+    "motivation": "to help students understand how AI changes their programming process",
+    "novelty": "Describe, Examine, then Articulate Learning",
+    "conclusion": "Learning with generative AI can improve learning",
+    "key_insight": "Describe, Examine, then Articulate Learning",
+    "methodology": "Describe, Examine, then Articulate Learning",
+    "key_findings": "Learning to slow down and understand before writing or generating code"
+  }
+}

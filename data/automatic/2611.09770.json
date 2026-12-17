@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2611.09770",
+  "doi": null,
+  "title": "ROSE: Risk-Aware Orthogonal Subspace Navigation for Lifelong Knowledge Editing in Multimodal Large Language Models",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "ea451f5583dfabf7dd6b775a",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2611.09770v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.09770v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.09770",
+  "source_sha256": "d33dd218703d864377fc9e5c593a74f48a00ab02f6f4894dd95b759372bd84c6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose textbfROSE, a textbfRisk-aware textbfOrthogonal textbfSub"
+  }
+}

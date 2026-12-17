@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2609.11585",
+  "doi": null,
+  "title": "Heterogeneously Integrated Efficient and Widely Tunable Lasers at 795 nm for Rubidium-Based Quantum Technologies",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "e332285cb44e3795e207b7bf",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2609.11585v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.11585v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.11585",
+  "source_sha256": "0f8b1c12f34da08bd57fcc1a033991f8771ce5054b33750f45ef5d66bdc1bf1b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Photonic integration of lasers",
+    "motivation": "Scaling quantum processors and optical atomic clocks",
+    "novelty": "We demonstrate extended-cavity single-mode lasers using this integration approach",
+    "contributions": "We demonstrate a wafer-scalable integrated laser toolkit"
+  }
+}

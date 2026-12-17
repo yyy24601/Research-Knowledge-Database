@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2509.25590",
+  "doi": null,
+  "title": "MetaChest: Generalized few-shot learning of pathologies from chest X-rays",
+  "year": 2026,
+  "venue": "Visual Computing for Industry, Biomedicine, and Art",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "f3b488464f20aea9a4dcace8",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2509.25590v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.25590v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.25590",
+  "source_sha256": "565150873cd8f5c7ef613ca8ae615dcb3744a58d2c882dc1f71208bee55f147e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve classification performance",
+    "conclusion": "We demonstrate that transfer learning improves classification performance",
+    "key_findings": "MetaChest improves classification performance"
+  }
+}

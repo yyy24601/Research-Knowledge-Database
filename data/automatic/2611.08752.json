@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2611.08752",
+  "doi": null,
+  "title": "AttentionSwitch: Jailbreak Defense for LLMs via Joint Learning of Sparse Attention-Head Selection and Scaling",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "compression"
+  ],
+  "paper_id": "f34a39962b17afb432092229",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2611.08752v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.08752v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.08752",
+  "source_sha256": "f3792bb22f24e7f0dd0bd0b17b53579281c2bcb4e33e4b1e0d9c7c5b2f12577a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "AttentionSwitch is a jailbreak defense that jointly optimizes intervention sites and strengths within a frozen LLM.",
+    "novelty": "AttentionSwitch outperforms existing defenses",
+    "conclusion": "AttentionSwitch outperforms existing defenses",
+    "key_findings": "AttentionSwitch outperforms existing defenses"
+  }
+}

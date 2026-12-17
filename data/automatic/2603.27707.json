@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2603.27707",
+  "doi": null,
+  "title": "Low-Rank Adaptation Reduces Catastrophic Forgetting in Sequential Transformer Encoder Fine-Tuning: Controlled Empirical Evidence and Frozen-Backbone Representation Probes",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "parameter-efficient",
+    "parameter-efficient-adaptation",
+    "representation",
+    "transferability-estimation"
+  ],
+  "paper_id": "e3e045a0745b046027208fab",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2603.27707v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.27707v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.27707",
+  "source_sha256": "651145e172d10b62c4c142e6e2b4c572fb7b74616e2765ee54093b326ad2b40d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A controlled empirical study of Low-Rank Adaptation in sequential transformer encoder fine-tuning",
+    "motivation": "A controlled empirical study of Low-Rank Adaptation in sequential transformer encoder fine-tuning",
+    "conclusion": "We propose a frozen-backbone explanation of its robustness in sequential encoder fine-tuning",
+    "research_gap": "A controlled empirical study of Low-Rank Adaptation in sequential transformer encoder fine-tuning",
+    "key_insight": "A frozen-backbone explanation of the robustness of parameter-efficient updates",
+    "contributions": "A controlled empirical study of Low-Rank Adaptation in sequential transformer encoder fine-tuning"
+  }
+}

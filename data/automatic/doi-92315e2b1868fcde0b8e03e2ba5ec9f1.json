@@ -1,0 +1,32 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1080/15376516.2026.2773725",
+  "title": "MCF-DILI: a multimodal contrastive few-shot framework for drug-induced liver injury risk prediction.",
+  "year": 2026,
+  "venue": "Toxicology Mechanisms and Methods",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "representation-learning"
+  ],
+  "paper_id": "cb7debd605724ff3a870dd73",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://www.semanticscholar.org/paper/c58c667760baff1544b317e226281f6e3a68497b",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/c58c667760baff1544b317e226281f6e3a68497b",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "c58c667760baff1544b317e226281f6e3a68497b",
+  "source_sha256": "e941b15848f9e49b04ffb350a253cc5317f900deecd04513111f55f8b0a77bb8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "MCF-DILI is a novel multimodal learning framework for drug-induced liver injury prediction.",
+    "motivation": "A novel multimodal learning framework for drug-induced liver injury",
+    "key_findings": "A novel multimodal learning framework for drug-induced liver injury"
+  }
+}

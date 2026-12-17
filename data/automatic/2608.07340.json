@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2608.07340",
+  "doi": "10.1145/3767308.3834907",
+  "title": "H2AL: Hyperbolic Hierarchy-aware Aggregative Learning for Registration-based Few-shot Medical Image Segmentation",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "self-supervised-learning"
+  ],
+  "paper_id": "e3df9b2e41e29b491bf95117",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2608.07340v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.07340v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.07340",
+  "source_sha256": "21fd2fb02aedb021f695f14b654f286781ef18b8411b9caaa1cc3178483bb8b2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a Hyperbolic Hierarchy-aware Aggregative Learning framework for registration-based Few-shot medical image segmentation.",
+    "motivation": "to overcome the challenge of hierarchical representations",
+    "conclusion": "We propose a Hyperbolic Hierarchy-aware Aggregative Learning framework for RFMIS"
+  }
+}

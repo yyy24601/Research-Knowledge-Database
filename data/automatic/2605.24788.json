@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2605.24788",
+  "doi": null,
+  "title": "XL-HD: Extended Learning in Hyperdimensional Computing via Deterministic Projections for In-Memory Accelerators",
+  "year": 2026,
+  "venue": "Proceedings of the ACM/IEEE International Symposium on Low Power Electronics and Design",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "f25a635dbe84631940fe54e5",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2605.24788v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.24788v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.24788",
+  "source_sha256": "397f2248121a52ff4fdec35a61816833db5c7f0cca195b1132e2661d46ac6f9b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "XL-HD is a fully learnable HDC framework for in-memory acceleration within edge computing systems."
+  }
+}

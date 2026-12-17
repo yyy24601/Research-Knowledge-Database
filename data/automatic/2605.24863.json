@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2605.24863",
+  "doi": null,
+  "title": "Rethinking Continual Learning for Speech and Audio: A Representation-Centric Taxonomy and Open Problems",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "representation"
+  ],
+  "paper_id": "f47ccf3f684b35dea9c94367",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2605.24863v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.24863v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.24863",
+  "source_sha256": "f7144547413034bafacf8306e3ee81095fe1cf32a415c970c7efab7cab672179",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A taxonomy of continuous representations in speech foundation models.",
+    "research_problem": "A taxonomy that organizes continual learning for speech",
+    "motivation": "to explore the complexity of continuous representations",
+    "contributions": "A taxonomy that organizes continual learning for speech"
+  }
+}

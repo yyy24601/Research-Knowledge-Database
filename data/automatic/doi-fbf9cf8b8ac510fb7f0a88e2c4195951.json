@@ -1,0 +1,39 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/jiot.2025.3535628",
+  "title": "Federated Continual Learning Based on Weakly Supervised Diffusion Models for Disease Diagnosis",
+  "year": 2025,
+  "venue": "IEEE Internet of Things Journal",
+  "ccf": "C",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "d4b92583651ff6c1c70ac364",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://www.semanticscholar.org/paper/dd679eb6d6f4ccc2079a625621544b5c091f5e90",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/dd679eb6d6f4ccc2079a625621544b5c091f5e90",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "dd679eb6d6f4ccc2079a625621544b5c091f5e90",
+  "source_sha256": "9996a8a83daa9c3aadbf8f539854f92359d62811a12d9619d0edd06503bf12c6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel federated continual learning framework for disease diagnosis.",
+    "research_problem": "federated continual learning framework for disease diagnosis",
+    "research_question": "federated continual learning framework for disease diagnosis",
+    "motivation": "to improve diagnostic accuracy and increase the efficiency of healthcare systems",
+    "novelty": "federated continual learning framework for disease diagnosis",
+    "conclusion": "We propose a novel federated continual learning framework for disease diagnosis (FCL4DD)",
+    "research_gap": "federated continual learning framework for disease diagnosis",
+    "key_insight": "federated continual learning framework for disease diagnosis",
+    "contributions": "federated continual learning framework for disease diagnosis",
+    "methodology": "federated continual learning framework for disease diagnosis",
+    "key_findings": "a 4.85% accuracy improvement over the second-best method"
+  }
+}

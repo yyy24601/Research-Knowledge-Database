@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2512.11261",
+  "doi": null,
+  "title": "Leveraging LLMs for Title and Abstract Screening for Systematic Review: A Cost-Effective Dynamic Few-Shot Learning Approach",
+  "year": 2026,
+  "venue": "Journal of Healthcare Informatics Research",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "f3674170779f59a7c9e9a94f",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2512.11261v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.11261v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.11261",
+  "source_sha256": "53f47cb86a4ac8440ad9adf083ceea4f01e69e60aa3c2e93454a4b2963f9d4f7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A dynamic few-shot learning approach to improve the efficiency and performance of large language models in title and abstract screening.",
+    "research_question": "A two-stage dynamic few-shot learning approach",
+    "motivation": "to improve the efficiency and performance of large language models",
+    "novelty": "A two-stage dynamic few-shot learning approach to improve the efficiency and performance of large language models",
+    "conclusion": "A two-stage dynamic few-shot learning approach to improve the efficiency and performance of large language models",
+    "methodology": "A two-stage dynamic few-shot learning (DFSL) approach",
+    "key_findings": "A dynamic few-shot learning approach to improve the efficiency and performance of large language models"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/lsp.2025.3545955",
+  "title": "Low-Resource Speech Recognition of Radiotelephony Communications Based on Continuous Learning of In-Domain and Out-of-Domain Knowledge",
+  "year": 2025,
+  "venue": "IEEE Signal Processing Letters",
+  "ccf": "C",
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "ef1ddcd810dcba095c577b1c",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://www.semanticscholar.org/paper/d377f941ff87572dff86526e583f8620f4263a2c",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/d377f941ff87572dff86526e583f8620f4263a2c",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "d377f941ff87572dff86526e583f8620f4263a2c",
+  "source_sha256": "f14bf0b35298ec3913ff0abadef0a8f9db17a7f7d1dd3ba2724c9a3f418270d9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a continuous learning approach for end-to-end automatic speech recognition in air traffic control.",
+    "research_problem": "Continuous learning for ASR",
+    "research_question": "A continuous learning approach for end-to-end ASR",
+    "motivation": "to maintain performance in both new and original tasks",
+    "key_insight": "Knowledge distillation-based method combined with stochastic encoder-layer fine-tuning",
+    "contributions": "Knowledge distillation-based method combined with stochastic encoder-layer fine-tuning",
+    "methodology": "Knowledge distillation-based method combined with stochastic encoder-layer fine-tuning"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2605.06160",
+  "doi": null,
+  "title": "Beyond Forgetting in Continual Medical Image Segmentation: A Comprehensive Benchmark Study",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "e2fb46fb454c3e578a17df89",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2605.06160v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.06160v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.06160",
+  "source_sha256": "8b875fcb6d482d34a2d32d7904fa4aa26919d39c007c28c1434080866776cd8b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A benchmark study of continual medical image segmentation.",
+    "research_problem": "Continuous medical image segmentation",
+    "research_question": "Continual medical image segmentation",
+    "conclusion": "We present a benchmark study of continual medical image segmentation.",
+    "contributions": "Benchmark study of continual medical image segmentation",
+    "key_findings": "The evaluation framework for continual medical image segmentation is a benchmark study"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2609.04827",
+  "doi": null,
+  "title": "Weather-Conditioned Depth Anything",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "f251bc25e8e30ee12ad7c5d8",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2609.04827v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.04827v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.04827",
+  "source_sha256": "76df87a0c3b0611364fb7b994f2080ceb96b628c32b58bddfdf3d3906ceb71a8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Weather-Conditioned Depth Anything",
+    "research_question": "Weather-Conditioned Depth Anything",
+    "motivation": "to improve depth estimation",
+    "novelty": "The DA-W framework explicitly disentangles style from content for weather-robust depth estimation",
+    "conclusion": "We present Weather-Conditioned Depth Anything (DA-W)",
+    "research_gap": "Weather-Conditioned Depth Anything",
+    "key_insight": "Weather-Conditioned Depth Anything",
+    "contributions": "Weather-Conditioned Depth Anything",
+    "methodology": "Weather-Conditioned Depth Anything",
+    "key_findings": "Weather-Conditioned Depth Anything"
+  }
+}

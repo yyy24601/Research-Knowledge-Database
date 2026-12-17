@@ -1,0 +1,41 @@
+{
+  "arxiv_id": "2605.12789",
+  "doi": null,
+  "title": "Lifelong Learning in Vision-Language Models: Enhanced EWC with Cross-Modal Knowledge Retention",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "foundation-model",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "f4e46781f83bf88002016eca",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2605.12789v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.12789v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.12789",
+  "source_sha256": "44d854ddbd14d769b3a5cc136d823279e1a5708ffa2a2a271f4650d224ee7b2d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A comprehensive continual learning framework for language-vision models that combines enhanced Elastic Weight Consolidation with parameter-efficient fine-tuning techniques.",
+    "research_problem": "A comprehensive continual learning framework for large language-vision models",
+    "research_question": "A comprehensive continual learning framework for large language-vision models",
+    "motivation": "A comprehensive continual learning framework for language-vision models",
+    "novelty": "A comprehensive continual learning framework for language-vision models",
+    "conclusion": "A comprehensive continual learning framework for language-vision models",
+    "research_gap": "A comprehensive continual learning framework for language-vision models",
+    "key_insight": "A comprehensive continual learning framework for large language-vision models",
+    "contributions": "A comprehensive continual learning framework for language-vision models",
+    "methodology": "A comprehensive continual learning framework for large language-vision models",
+    "key_findings": "A comprehensive continual learning framework for language-vision models"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2601.13844",
+  "doi": null,
+  "title": "Optimal L2 Regularization in High-dimensional Continual Linear Regression",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "regularization"
+  ],
+  "paper_id": "ea30d936fae29770da6feeeb",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2601.13844v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.13844v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.13844",
+  "source_sha256": "32fe7c26fdd27c7707153aab102ee16d54b903bc4f7506b95cafc14c5f6f7d9c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "generalization in an overparameterized continual linear regression setting",
+    "research_question": "generalization in an overparameterized continual linear regression setting"
+  }
+}

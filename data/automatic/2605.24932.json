@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2605.24932",
+  "doi": null,
+  "title": "X-Edit: Exact, Explicit, and Explainable Null-Space Editing for Medical Vision Transformers",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "f4004138fe6a1c1f949f03e2",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2605.24932v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.24932v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.24932",
+  "source_sha256": "9ea490716ccead2d57ab3bf524cfa40f92f1193aa757d577a746947d24efabe2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "X-Edit is an efficient null-space model editing framework that is both theoretically grounded and interpretable.",
+    "motivation": "X-Edit is an efficient null-space model editing framework",
+    "conclusion": "X-Edit effectively suppresses catastrophic forgetting while achieving superior edit success rates",
+    "key_findings": "X-Edit effectively suppresses catastrophic forgetting while achieving superior edit success rates"
+  }
+}

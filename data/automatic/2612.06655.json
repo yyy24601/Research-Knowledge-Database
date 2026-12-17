@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2612.06655",
+  "doi": null,
+  "title": "High-Throughput Elastic and Thermodynamic Property Prediction for Binary Alloys via Machine-Learned Moment Tensor Potentials Trained on the AFLOW Database",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "f3208bed1389149f49e5c2b9",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2612.06655v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.06655v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.06655",
+  "source_sha256": "b6861b38663b2774557b6b2a3d3fc64e225d6fe54556ed4d9c793604b507dc7a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Machine learned interatomic potentials",
+    "research_question": "Machine learned interatomic potentials",
+    "motivation": "to train machine learned interatomic potentials",
+    "research_gap": "AFLOW Automatic Elastic Library",
+    "key_insight": "Machine learned interatomic potentials",
+    "contributions": "Machine learned interatomic potentials",
+    "methodology": "Machine learned interatomic potentials"
+  }
+}

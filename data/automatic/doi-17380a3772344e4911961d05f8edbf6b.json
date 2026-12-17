@@ -1,0 +1,29 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/lsp.2024.3482171",
+  "title": "Learning Noise Adapters for Incremental Speech Enhancement",
+  "year": 2024,
+  "venue": "IEEE Signal Processing Letters",
+  "ccf": "C",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "01e4f3277dec966487109811",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://www.semanticscholar.org/paper/b310a371e154b3085adf009e307f9ce97605fd99",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/b310a371e154b3085adf009e307f9ce97605fd99",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "b310a371e154b3085adf009e307f9ce97605fd99",
+  "source_sha256": "4a9c16c9a0bfa83e2145d44d00d904ee4c36a5cfcf1a9c5056931d9f12f1985a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Learning Noise Adapters (LNA) is a novel approach to the problem of incremental speech enhancement."
+  }
+}

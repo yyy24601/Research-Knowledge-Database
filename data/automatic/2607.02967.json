@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2607.02967",
+  "doi": null,
+  "title": "Rank-Order N-of-M Codes for Sparse Distributed Memory: Disentangling Representation and Learning Effects in Noise Robustness Against Contemporary Neuromorphic Architectures",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "compression",
+    "representation"
+  ],
+  "paper_id": "ea4167888ea83b533430315f",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2607.02967v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.02967v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.02967",
+  "source_sha256": "9f0de12758e039dd02710c3e4f76a31d04f1d532775d9c947d75d400e021e842",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel rank-order N-of-M encoding architecture for memory-augmented AI systems.",
+    "research_problem": "Rank-order N-of-M encoding",
+    "motivation": "A new design question",
+    "key_insight": "Rank-order N-of-M encoding",
+    "methodology": "Rank-order N-of-M encoding"
+  }
+}
