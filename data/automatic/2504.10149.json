@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2504.10149",
+  "doi": null,
+  "title": "BoTTA: Benchmarking on-device Test Time Adaptation",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "00e80cc5be2c2bac2835b68b",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2504.10149v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.10149v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.10149",
+  "source_sha256": "f8d4b9f1007f1bf5a5d901af2e5721f002baf138f478fe9fbb354aac64334ae8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to evaluate state-of-the-art TTA methods under practical constraints on mobile and edge devices"
+  }
+}

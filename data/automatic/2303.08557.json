@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2303.08557",
+  "doi": null,
+  "title": "Deep Learning for Cross-Domain Few-Shot Visual Recognition: A Survey",
+  "year": 2025,
+  "venue": "CSUR",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "052b570748c038ccfb0aeb7c",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2303.08557v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.08557v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.08557",
+  "source_sha256": "cd592ccf830179ceef6d36075b2ce4a964b2ea75b42c57fdb6620c1aa9c12c9b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Cross-domain Few-shot Learning",
+    "research_question": "Cross-domain Few-shot Learning",
+    "motivation": "to provide a comprehensive review of Cross-domain Few-shot Learning",
+    "novelty": "Cross-domain Few-shot Learning",
+    "conclusion": "Cross-domain Few-shot Learning",
+    "research_gap": "Cross-domain Few-shot Learning",
+    "key_insight": "Cross-domain Few-shot Learning",
+    "contributions": "Cross-domain Few-shot Learning",
+    "methodology": "Cross-domain Few-shot Learning",
+    "key_findings": "Cross-domain Few-shot Learning",
+    "future_work": "Cross-domain Few-shot Learning"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2502.11681",
+  "doi": null,
+  "title": "RIDE: Enhancing Large Language Model Alignment through Restyled In-Context Learning Demonstration Exemplars",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "064d8f992549aa0491d65791",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2502.11681v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.11681v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.11681",
+  "source_sha256": "719590092aac8fe621e4e4e05d5ab2cccdf8df974bfb7aee1c7c805e7ac0dfca",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A low-cost, in-context learning method to enhance LLM alignment.",
+    "research_problem": "A low-cost, tuning-free method using in-context learning to enhance LLM alignment",
+    "motivation": "Low-cost, tuning-free method to enhance LLM alignment",
+    "novelty": "A low-cost, tuning-free method using in-context learning to enhance LLM alignment",
+    "conclusion": "We propose a low-cost, tuning-free method using in-context learning to enhance LLM alignment.",
+    "key_insight": "A low-cost, tuning-free method using in-context learning to enhance LLM alignment",
+    "contributions": "A low-cost, tuning-free method to enhance LLM alignment",
+    "methodology": "A low-cost, tuning-free method using in-context learning",
+    "key_findings": "We propose a low-cost, tuning-free method using in-context learning to enhance LLM alignment"
+  }
+}

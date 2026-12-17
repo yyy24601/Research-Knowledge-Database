@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2604.19737",
+  "doi": null,
+  "title": "Safe Continual Reinforcement Learning in Non-stationary Environments",
+  "year": 2026,
+  "venue": "European Journal of Control",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "ff6b0b51798524ad8440d769",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2604.19737v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.19737v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.19737",
+  "source_sha256": "15a47cc715b06bfd72ffcb7947c725fabd580c4bba57535e65a5fa63dc78ebcb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "safe continual reinforcement learning",
+    "research_question": "The study of safe continual reinforcement learning",
+    "motivation": "to explore safety-critical continual adaptation",
+    "novelty": "A systematic study of safe continual reinforcement learning",
+    "key_insight": "Safe continual reinforcement learning",
+    "methodology": "A safe continual reinforcement learning algorithm"
+  }
+}

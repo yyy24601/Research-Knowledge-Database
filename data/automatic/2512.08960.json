@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2512.08960",
+  "doi": null,
+  "title": "Resolving Conflicts in Lifelong Learning via Aligning Updates in Subspaces",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "040e0dd29df29d7e3136a4bf",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2512.08960v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.08960v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.08960",
+  "source_sha256": "7fa43d955ec30ce82f2b633cbc4691de5309aba2388587e824412b5d86aa72be",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a framework for parameter stability LoRA that addresses the problem of catastrophic forgetting.",
+    "research_question": "We propose PS-LoRA (Parameter Stability LoRA)",
+    "motivation": "to address catastrophic forgetting",
+    "conclusion": "We propose PS-LoRA (Parameter Stability LoRA)"
+  }
+}

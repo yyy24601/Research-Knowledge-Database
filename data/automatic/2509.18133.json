@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2509.18133",
+  "doi": null,
+  "title": "Self-Evolving LLMs via Continual Instruction Tuning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "04d42a1782fb2a7c5f87dcad",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2509.18133v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.18133v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.18133",
+  "source_sha256": "ecb15d67c7b77b18dfce99d45810d588aca3b07c0a6d581975afd5af4c12676e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "MoE-CL is a parameter-efficient adversarial mixture-of-experts framework for continuous instruction tuning of large language models.",
+    "motivation": "to improve continuous instruction tuning of large language models"
+  }
+}

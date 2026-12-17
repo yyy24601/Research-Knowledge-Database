@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2602.04881",
+  "doi": null,
+  "title": "Contrastive Continual Learning for Model Adaptability in Internet of Things",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "RRL",
+    "continual-learning",
+    "representation-learning",
+    "self-supervised-learning"
+  ],
+  "paper_id": "ff81295fb80e57804c01fb00",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2602.04881v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.04881v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.04881",
+  "source_sha256": "f4c1b871a05e602d55eb438eb8a8869b042d6df063a48228a1bc28aa50f7d163",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel approach to convergent, self-supervised learning for IoT.",
+    "research_problem": "Continual learning for IoT",
+    "research_question": "A review of the use of emphcontrastive continual learning (CCL) for IoT",
+    "motivation": "to improve IoT application utility",
+    "novelty": "A novel approach to convergent learning for IoT",
+    "contributions": "A review of the use of emphcontrastive continual learning (CCL) for IoT",
+    "key_findings": "A novel model-based continual learning framework for IoT"
+  }
+}

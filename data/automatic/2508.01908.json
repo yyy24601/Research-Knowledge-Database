@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2508.01908",
+  "doi": null,
+  "title": "Revisiting Replay and Gradient Alignment for Continual Pre-Training of Large Language Models",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "foundation-model",
+    "gradient-conflict",
+    "replay"
+  ],
+  "paper_id": "04b11dcb95d8cc4f8161a703",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2508.01908v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.01908v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.01908",
+  "source_sha256": "190bd7b9d8ba8263887341357cfa5aecdfe03b9bab47b35451e5b170d91146be",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new approach to continuous learning that addresses the distribution shifts in the continual learning literature.",
+    "research_problem": "Experience replay and gradient alignment",
+    "motivation": "to improve continuous learning",
+    "novelty": "We propose a more efficient and resource-conserving approach to training large language models.",
+    "research_gap": "We propose a more efficient and resource-conserving approach to training large language models",
+    "key_insight": "Experience replay and gradient alignment",
+    "contributions": "Experience replay and gradient alignment lead to more stable learning without forgetting",
+    "methodology": "Experience replay and gradient alignment"
+  }
+}

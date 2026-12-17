@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2612.16519",
+  "doi": null,
+  "title": "Dissecting In-Context Continual Learning Under Passive and Active Non-Stationarity",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "continual-learning",
+    "transfer-learning"
+  ],
+  "paper_id": "fface8635531bbb4213842c4",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2612.16519v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.16519v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.16519",
+  "source_sha256": "a3e70589f9da87a04eb6ef9d5745088432700598c53a9eeeee9e3a47cab9873c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We evaluate 20 large language models on non-stationary bandit, exogenous repeated rock-paper-scissors, and endogenous RPS."
+  }
+}

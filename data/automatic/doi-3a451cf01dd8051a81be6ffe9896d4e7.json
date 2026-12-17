@@ -1,0 +1,31 @@
+{
+  "arxiv_id": null,
+  "doi": "10.21203/rs.3.rs-10172669/v1",
+  "title": "Who Suffers Most? Determinants of Catastrophic Health Expenditure in Somalia and Implications for Universal Health Coverage",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "ffe0f58fe32c261c5e614bd1",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://doi.org/10.21203/rs.3.rs-10172669/v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.21203/rs.3.rs-10172669/v1",
+  "source_provider": "crossref",
+  "source_identifier": "10.21203/rs.3.rs-10172669/v1",
+  "source_sha256": "12f37904eb0869f9802c41f6ffe5024cb4ae2a1f5b3046ae3d8b8bc9e26de96b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Out of pocket payments increase poverty headcount",
+    "research_question": "Impact of catastrophic health expenditure and impoverishing health expenditure on Somalia's emerging universal health coverage framework",
+    "motivation": "Impact of catastrophic health expenditure and impoverishing health expenditure on Somalia",
+    "contributions": "Impact of catastrophic health expenditure and impoverishing health expenditure on Somalia"
+  }
+}

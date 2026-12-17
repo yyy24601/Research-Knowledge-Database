@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2505.22696",
+  "doi": null,
+  "title": "When Does Neuroevolution Outcompete Reinforcement Learning in Transfer Learning Tasks?",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "transfer",
+    "transfer-learning"
+  ],
+  "paper_id": "044c412e2bc04e0c2725ecd2",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2505.22696v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.22696v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.22696",
+  "source_sha256": "794fd16fe46924e43e5f10a5392598a74f8f823489c0a16fe321444d21006045",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We investigate the transfer learning capabilities of neuroevolution.",
+    "research_question": "We investigate an understudied dimension of Neuroevolution: its transfer learning capabilities",
+    "motivation": "To explore the transfer learning capabilities of neuroevolution",
+    "contributions": "We investigate an understudied dimension of neuroevolution: its transfer learning capabilities",
+    "key_findings": "We investigate an understudied dimension of Neuroevolution: its transfer learning capabilities."
+  }
+}

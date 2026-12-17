@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2508.06995",
+  "doi": null,
+  "title": "S2-UniSeg: Fast Universal Agglomerative Pooling for Scalable Segment Anything without Supervision",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "03fe99a0a970e95d25122c1a",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2508.06995v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.06995v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.06995",
+  "source_sha256": "11008bfd4ed713f83669368003cff8b122102590a1d8c9bcb06c8f279c6b167a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve image segmentation performance",
+    "novelty": "S2-UniSeg outperforms the SOTA UnSAM model",
+    "conclusion": "Scalable Self-Supervised Universal Segmentation (S2-UniSeg) outperforms the SOTA UnSAM model",
+    "key_insight": "Scalable Self-Supervised Universal Segmentation",
+    "methodology": "Fast Universal Agglomerative Pooling"
+  }
+}

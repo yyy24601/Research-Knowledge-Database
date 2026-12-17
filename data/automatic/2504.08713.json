@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2504.08713",
+  "doi": null,
+  "title": "ProtoECGNet: Case-Based Interpretable Deep Learning for Multi-Label ECG Classification with Contrastive Learning",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "0493cbb25dceebff7d6ba0f1",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2504.08713v5",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.08713v5",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.08713",
+  "source_sha256": "cf2b80dffb0fe85f9ddd2b0c4d2cff7489e1e6609ba9e48ed4e971376fb986d5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "ProtoECGNet is a prototype-based deep learning model for multi-label electrocardiogram classification."
+  }
+}

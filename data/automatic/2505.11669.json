@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2505.11669",
+  "doi": null,
+  "title": "OT Score: An OT based Confidence Score for Prototype-Assisted Source Free Unsupervised Domain Adaptation",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "domain-adaptation",
+    "prototype-learning"
+  ],
+  "paper_id": "0238669e53673fc38341e4a8",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2505.11669v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.11669v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.11669",
+  "source_sha256": "8cb791adaa88849ef6d21cd72b3c4901e41259d9713f52f20c695ea292c02db8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new confidence metric for source-free unsupervised domain adaptation using source class-mean features.",
+    "research_problem": "Optimal Transport (OT) score",
+    "research_question": "Optimal Transport (OT) score",
+    "motivation": "Optimal Transport (OT) score",
+    "conclusion": "Optimal Transport score outperforms existing confidence scores",
+    "research_gap": "Optimal Transport (OT) score",
+    "key_findings": "Optimal Transport score outperforms existing confidence scores"
+  }
+}

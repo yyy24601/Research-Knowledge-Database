@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2506.19847",
+  "doi": null,
+  "title": "Orthogonal Finetuning Made Scalable",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "028b489a79edd6f76431f978",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2506.19847v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.19847v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.19847",
+  "source_sha256": "86729f15caaf36a966dee60c075afb637515c38290437b6d129d4c5ac83ef971",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose OFTv2, an input-centric reformulation that uses matrix-vector multiplications to reduce computational cost to quadratic.",
+    "conclusion": "We propose OFTv2 to overcome the core computational bottleneck in OFT"
+  }
+}

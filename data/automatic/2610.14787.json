@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2610.14787",
+  "doi": null,
+  "title": "Formalizing Forgetting: Theory of Forgetting for Online Continual Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "continual-learning",
+    "transferability-estimation"
+  ],
+  "paper_id": "ffe4e5c5289bf73ce535370e",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2610.14787v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.14787v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.14787",
+  "source_sha256": "9f97371034c32a3efaa0ba56aac50b06945ce16f5a2f1d988f9f2816a25b19b6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "The theoretical understanding of forgetting in OCL",
+    "novelty": "upper bounds on the expected final forgetting",
+    "conclusion": "We derive explicit upper bounds on the expected final forgetting",
+    "contributions": "We derive explicit upper bounds on the expected final forgetting",
+    "key_findings": "We derive explicit upper bounds on the expected final forgetting"
+  }
+}

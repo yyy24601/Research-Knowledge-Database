@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2506.23738",
+  "doi": null,
+  "title": "More Efficient Real-Valued Gray-Box Optimization through Incremental Distribution Estimation in RV-GOMEA",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "03b246c9e6f603c07e9e5dce",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2506.23738v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.23738v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.23738",
+  "source_sha256": "406b5140fa62dfb0de5f9c4da8140d99d7f4d295de6757e02d29f25227696b06",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose an incremental distribution estimation method for a Gaussian-based optimization model that can be applied to a wide range of benchmark problems.",
+    "research_problem": "We propose an incremental distribution estimation for the GOMEA family of EAs",
+    "motivation": "to improve efficiency of RV-GOMEA",
+    "novelty": "We find that incremental distribution estimation can lead to efficiency enhancements of RV-GOMEA.",
+    "conclusion": "We find that incremental distribution estimation can lead to efficiency enhancements of RV-GOMEA.",
+    "research_gap": "We find that incremental distribution estimation can lead to efficiency enhancements of RV-GOMEA.",
+    "key_insight": "A new generation of GOMEA can be optimized using incremental distribution estimation.",
+    "contributions": "We find that incremental distribution estimation can lead to efficiency enhancements of RV-GOMEA",
+    "key_findings": "We find that incremental distribution estimation can lead to efficiency enhancements of RV-GOMEA"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2512.11588",
+  "doi": null,
+  "title": "AI Benchmark Democratization and Carpentry",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "000eb7dbd2f3a58f91c93a60",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2512.11588v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.11588v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.11588",
+  "source_sha256": "cbac4a9388bacc863aaa89fcdd5220bf8991a48bbc4a52be0ea3d070ebc85ea5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_gap": "lack of benchmark design expertise"
+  }
+}

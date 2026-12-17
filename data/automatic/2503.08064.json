@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2503.08064",
+  "doi": null,
+  "title": "Continual Learning for Multiple Modalities",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "05b8a32b02989fa6bfa1fc5a",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2503.08064v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.08064v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.08064",
+  "source_sha256": "a5667f24ec3b94695290f2b954f8bb804821802238505e1c78192ca4f07693be",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A novel continual learning framework that accommodates multiple modalities",
+    "motivation": "A novel continual learning framework that accommodates multiple modalities",
+    "novelty": "A novel continual learning framework that accommodates multiple modalities",
+    "research_gap": "A novel continual learning framework that accommodates multiple modalities",
+    "key_insight": "A novel continual learning framework that accommodates multiple modalities",
+    "contributions": "A novel continual learning framework that accommodates multiple modalities",
+    "methodology": "A novel continual learning framework that accommodates multiple modalities"
+  }
+}

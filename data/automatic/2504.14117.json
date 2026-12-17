@@ -1,0 +1,42 @@
+{
+  "arxiv_id": "2504.14117",
+  "doi": null,
+  "title": "PEFT A2Z: Parameter-Efficient Fine-Tuning Survey for Large Language and Vision Models",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "domain-adaptation",
+    "federated-learning",
+    "foundation-model",
+    "parameter-efficient",
+    "survey"
+  ],
+  "paper_id": "03e61ee156e05c12f11ac91f",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2504.14117v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.14117v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.14117",
+  "source_sha256": "42dc108ca17c92d721932a3148b2aeafcaff1d58d44bdc746a70f7b7acc58acd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Parameter-Efficient Fine-Tuning",
+    "research_question": "Parameter-Efficient Fine-Tuning",
+    "motivation": "Parameter-Efficient Fine-Tuning",
+    "novelty": "Parameter-Efficient Fine-Tuning",
+    "research_gap": "Parameter-Efficient Fine-Tuning",
+    "key_insight": "Parameter-Efficient Fine-Tuning",
+    "contributions": "Parameter-Efficient Fine-Tuning",
+    "methodology": "Parameter-Efficient Fine-Tuning",
+    "key_findings": "Parameter-Efficient Fine-Tuning"
+  }
+}

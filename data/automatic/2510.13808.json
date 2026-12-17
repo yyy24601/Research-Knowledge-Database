@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2510.13808",
+  "doi": null,
+  "title": "VisCoP: Visual Probing for Video Domain Adaptation of Vision Language Models",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "domain-adaptation",
+    "foundation-model"
+  ],
+  "paper_id": "000e0c80db1dead84568a8b2",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2510.13808v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.13808v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.13808",
+  "source_sha256": "b6acace242f505b56db8b15e6c0d987ae9edb8bb219540139e820fbbd78f0ad4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Visual probing improves the performance of large vision language models by minimizing the need for updates to pretrained model components.",
+    "motivation": "to improve the performance of large vision language models",
+    "novelty": "VisCoP outperforms existing domain adaptation strategies",
+    "key_findings": "VisCoP outperforms existing domain adaptation strategies"
+  }
+}

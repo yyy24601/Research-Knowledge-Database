@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2502.20347",
+  "doi": null,
+  "title": "Modeling Driver Behavior in Speed Advisory Systems: Koopman-based Approach with Online Update",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "04cef0c6acd5b072b5760560",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2502.20347v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.20347v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.20347",
+  "source_sha256": "48f78c56ff5576beaa64dafca4e2632271cd9d7d6da3a192cbea51f3fd9da1bd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel approach to driver behavior modeling using a Koopman-based method with online updates.",
+    "methodology": "A Koopman-based method with online updates"
+  }
+}

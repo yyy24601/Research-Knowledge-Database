@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2511.09736",
+  "doi": null,
+  "title": "Data Heterogeneity and Forgotten Labels in Split Federated Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "01b8618ca50089fad6148052",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2511.09736v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.09736v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.09736",
+  "source_sha256": "23c9e7ac43124ad1a5676e7ba2fed9fcc5f2c4d7455c4fb362e92324283bb941",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel mitigation method inspired by multi-head neural networks",
+    "research_question": "We investigate the phenomenon of catastrophic forgetting in Split Federated Learning in the presence of data heterogeneity.",
+    "motivation": "to investigate catastrophic forgetting in Split Federated Learning",
+    "key_insight": "A novel mitigation method inspired by multi-head neural networks",
+    "contributions": "A novel mitigation method inspired by multi-head neural networks",
+    "methodology": "A novel mitigation method inspired by multi-head neural networks"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2508.05732",
+  "doi": null,
+  "title": "Generalized Few-Shot Out-of-Distribution Detection",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "01cfef51bc82ec768ebd4cb8",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2508.05732v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.05732v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.05732",
+  "source_sha256": "44b4461788fd29fe3c2c6d3fa8a8dee08030f9b259aed4652a2e6c061501c9bb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Few-shot Out-of-Distribution detection",
+    "research_question": "A Generalized Few-shot OOD Detection framework",
+    "motivation": "to address the problem of insufficient generalization capability for the open world",
+    "key_insight": "Generalized Few-shot OOD Detection",
+    "contributions": "A Generalized Few-shot OOD Detection framework"
+  }
+}

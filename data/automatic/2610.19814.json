@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2610.19814",
+  "doi": null,
+  "title": "When Does Depth Help? Understanding Layerwise Inference in Tabular Foundation Models",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "ffdfe69f18003df827159d75",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2610.19814v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.19814v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.19814",
+  "source_sha256": "076019438444b83b81fb88be3252cda2d715bf566cf92a15543b67d4f8f44b53",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To explore the influence of deep learning on the predictive performance of transformer-based tabular foundation models."
+  }
+}

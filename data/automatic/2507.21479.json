@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2507.21479",
+  "doi": null,
+  "title": "Capacity-Constrained Continual Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "00df2139d7572db2090c8b08",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2507.21479v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.21479v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.21479",
+  "source_sha256": "f6bd0a07c1676f145ab92f3869d801e0d460bb808a8913b99224da9632cabd01",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "capacity-constrained linear-quadratic-Gaussian sequential prediction problem",
+    "research_question": "A simple yet relevant continual learning problem",
+    "motivation": "To shed some light on this question",
+    "novelty": "A solution to the capacity-constrained linear-quadratic-Gaussian sequential prediction problem",
+    "conclusion": "A solution to the capacity-constrained linear-quadratic-Gaussian sequential prediction problem",
+    "research_gap": "A simple yet relevant continual learning problem",
+    "contributions": "A systematic theoretical study of learning under capacity constraints",
+    "methodology": "A solution to the capacity-constrained linear-quadratic-Gaussian sequential prediction problem",
+    "key_findings": "A solution to the capacity-constrained linear-quadratic-Gaussian sequential prediction problem"
+  }
+}

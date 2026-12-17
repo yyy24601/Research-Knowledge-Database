@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2505.21891",
+  "doi": null,
+  "title": "TIEboard: A Digital Educational Tool for Kids Geometric Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "01f0279779d9532ecf245ae6",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2505.21891v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.21891v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.21891",
+  "source_sha256": "ac32fdf35b5e82fbbf205d8f974460da60f2b64872392fcae3706a5190292f08",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "TIEboard is an interactive device to promote early geometry learning.",
+    "motivation": "to promote early geometric learning"
+  }
+}

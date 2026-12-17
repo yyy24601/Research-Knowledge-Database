@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2604.10549",
+  "doi": null,
+  "title": "Failure Ontology: A Lifelong Learning Framework for Blind Spot Detection and Resilience Design",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "ff469eb49096a6bd5287a7eb",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2604.10549v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.10549v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.10549",
+  "source_sha256": "7cbc059c8dba7ed32a3a7d20523fa54f2910623408744dc2137e918cf5f087e7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A formal framework for detecting, classifying, and remediating Ontological Blind Spots.",
+    "motivation": "to help people acquire knowledge and skills more efficiently",
+    "novelty": "Failure Ontology achieves higher sample efficiency than success-based learning",
+    "conclusion": "Failure Ontology achieves higher sample efficiency than success-based learning"
+  }
+}

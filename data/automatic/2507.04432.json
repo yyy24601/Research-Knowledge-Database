@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2507.04432",
+  "doi": null,
+  "title": "Reconstructing Biological Pathways by Applying Selective Incremental Learning to (Very) Small Language Models",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "02ac6b99c1ad71c26dedf3aa",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2507.04432v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.04432v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.04432",
+  "source_sha256": "ee09e0107a1ad50033b1e78d7b393dfa5da24b95b3a69d413dd4b33d80d721c7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a small, domain-specific, active learning scheme for molecular interactions to fill gaps in our current understanding of intracellular pathways.",
+    "research_question": "A very small LM based on a Bidirectional Encoder Representations from Transformers architecture",
+    "motivation": "to fill gaps in our current understanding of intracellular pathways",
+    "contributions": "A very small LM",
+    "methodology": "A very small LM"
+  }
+}

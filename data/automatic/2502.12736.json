@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2502.12736",
+  "doi": null,
+  "title": "Cross-Domain Continual Learning for Edge Intelligence in Wireless ISAC Networks",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "01e2327e25c7395615c362c2",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2502.12736v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.12736v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.12736",
+  "source_sha256": "63770e8bb95663896c2c2aa4b298d292fb8f85f07136bbde232211f358c90d0d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to develop edge intelligence"
+  }
+}

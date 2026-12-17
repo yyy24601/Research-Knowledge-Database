@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2510.00467",
+  "doi": null,
+  "title": "Rehearsal-free and Task-free Online Continual Learning With Contrastive Prompt",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "parameter-efficient",
+    "replay"
+  ],
+  "paper_id": "025cbfb2d77180d2a405d7d8",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2510.00467v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.00467v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.00467",
+  "source_sha256": "bdcddbe6b7971ae79dd3a9d59c057da3fb0518243b031350994fba6f890ba3a2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel method for addressing catastrophic forgetting in continuous learning.",
+    "novelty": "integrating prompt learning with an NCM classifier",
+    "conclusion": "Integrated prompt learning with an NCM classifier",
+    "contributions": "Integrated prompt learning with an NCM classifier",
+    "methodology": "integrating prompt learning with an NCM classifier"
+  }
+}

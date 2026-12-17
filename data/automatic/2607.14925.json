@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2607.14925",
+  "doi": null,
+  "title": "DD4AO control law for RISTRETTO: robustness, real-time performance, and on-sky validation with PAPYRUS",
+  "year": 2026,
+  "venue": "Adaptive Optics Systems X",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "ff9d5a585571ed57686438af",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2607.14925v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.14925v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.14925",
+  "source_sha256": "898dbb36f591b632825082a830ca4b7ede42a457ac6058551bc5f0b0aaacbbcf",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "contributions": "DD4AO is a robust on-sky control solution"
+  }
+}

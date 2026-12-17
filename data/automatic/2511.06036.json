@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2511.06036",
+  "doi": null,
+  "title": "Towards Human-AI-Robot Collaboration and AI-Agent based Digital Twins for Parkinson's Disease Management: Review and Outlook",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "03a5a34df8f18a88759bc799",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2511.06036v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.06036v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.06036",
+  "source_sha256": "c86661df6c500405f3d227233cfc604c0bb2efbf7df443354d3b9958ee931808",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A closed-loop sensor-AI-robot framework for Parkinson's disease screening, monitoring, and management",
+    "research_problem": "A closed-loop sensor-AI-robot framework",
+    "research_question": "PD screening, diagnosis, and disease progression modeling",
+    "motivation": "to unify research streams",
+    "key_insight": "A closed-loop sensor-AI-robot framework",
+    "contributions": "A closed-loop sensor-AI-robot framework",
+    "methodology": "A closed-loop sensor-AI-robot framework",
+    "key_findings": "A closed-loop sensor-AI-robot framework"
+  }
+}

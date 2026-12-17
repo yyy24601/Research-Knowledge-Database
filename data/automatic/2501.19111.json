@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2501.19111",
+  "doi": null,
+  "title": "A Benchmark for Incremental Micro-expression Recognition",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "00b5f1d1e5d4bc2d9420db06",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2501.19111v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.19111v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.19111",
+  "source_sha256": "6cdd2593bd4ee32a8cf4da9af05ed7e2ac1764b846efec3cecb30b99e97c5bdc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose an incremental learning setting for micro-expression recognition.",
+    "research_problem": "incremental micro-expression recognition",
+    "research_question": "The first benchmark specifically designed for incremental micro-expression recognition",
+    "novelty": "The benchmark lays the groundwork for advancing incremental micro-expression recognition research.",
+    "conclusion": "We provide the first benchmark specifically designed for incremental micro-expression recognition",
+    "contributions": "The first benchmark specifically designed for incremental micro-expression recognition",
+    "methodology": "A benchmark for incremental micro-expression recognition",
+    "key_findings": "A benchmark for incremental micro-expression recognition"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2507.22772",
+  "doi": null,
+  "title": "Empirical Evaluation of Concept Drift in ML-Based Android Malware Detection",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "01b594f455f67d3007993823",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2507.22772v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.22772v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.22772",
+  "source_sha256": "2a154af3345bdc13505f746cad5e633f8cd1deddf69b89d0c5dc1f0c01599eab",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A study of concept drift on Android malware detection.",
+    "research_question": "Impact of concept drift on Android malware detection",
+    "motivation": "to evaluate the impact of concept drift on Android malware detection",
+    "novelty": "The impact of concept drift on Android malware detection",
+    "conclusion": "Impact of concept drift on Android malware detection",
+    "contributions": "Impact of concept drift on Android malware detection",
+    "methodology": "A few-shot learning",
+    "key_findings": "concept drift is widespread and significantly affects model performance"
+  }
+}
