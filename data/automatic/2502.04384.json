@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2502.04384",
+  "doi": null,
+  "title": "Enhancing Reasoning to Adapt Large Language Models for Domain-Specific Applications",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "9b0da46ff877815efb0abcc1",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2502.04384v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.04384v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.04384",
+  "source_sha256": "0b570d9c86b9e1a50fe00f715c7ee0b4dee854a97ca33e324e2bcdba514c91ed",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A novel Neuro-inspired Large Language Model Reasoning Network architecture"
+  }
+}

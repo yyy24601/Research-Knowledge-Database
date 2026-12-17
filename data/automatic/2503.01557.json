@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2503.01557",
+  "doi": null,
+  "title": "MoCFL: Mobile Cluster Federated Learning Framework for Highly Dynamic Network",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "9ae16562915de263d86f8c36",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2503.01557v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.01557v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.01557",
+  "source_sha256": "eb0de768c8d9c7b7ac47cc0d03a13d54d6afc8ebdf2689f4d1dd1ad99d0e8013",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A mobile cluster federated learning framework that improves robustness and accuracy in dynamically changing mobile environments.",
+    "research_problem": "Mobile cluster federated learning framework",
+    "research_question": "A mobile cluster federated learning framework",
+    "motivation": "to improve the robustness of existing federated learning strategies",
+    "novelty": "A mobile cluster federated learning framework",
+    "key_insight": "Mobile cluster federated learning framework",
+    "methodology": "A mobile cluster federated learning framework",
+    "key_findings": "A mobile cluster federated learning framework"
+  }
+}

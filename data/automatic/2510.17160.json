@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2510.17160",
+  "doi": null,
+  "title": "Learning After Model Deployment",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "a21e273bb4c43783b113874a",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2510.17160v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.17160v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.17160",
+  "source_sha256": "d8d9f0d2c6ce6cc6d458e9c9509a476c64052c1bc6f1b4ac34a6cc9460b9a771",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Autonomous Learning after Model Deployment",
+    "motivation": "to improve the quality of learning",
+    "novelty": "In ALMD, the detection of novel samples is dynamic",
+    "key_insight": "Autonomous Learning after Model Deployment",
+    "contributions": "Autonomous Learning after Model Deployment",
+    "methodology": "AUTONOMOUS LEARNING after Model Deployment"
+  }
+}

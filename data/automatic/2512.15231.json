@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2512.15231",
+  "doi": null,
+  "title": "CangLing-KnowFlow: A Unified Knowledge-and-Flow-fused Agent for Comprehensive Remote Sensing Applications",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "9c410a4e9e642013e2c21528",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2512.15231v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.15231v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.15231",
+  "source_sha256": "f1498d990df00033de875fbc23b8c5d7850b62a6dcf2219f958ac9aa2743c586",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the efficiency and effectiveness of remote sensing systems",
+    "conclusion": "CangLing-KnowFlow is a robust, efficient, and scalable automated solution for complex Earth observation challenges by leveraging expert knowledge into adaptive and verifiable procedures (Flow).",
+    "contributions": "CangLing-KnowFlow is a robust, efficient, and scalable automated solution for complex Earth observation challenges by leveraging expert knowledge into adaptive and verifiable procedures (Flow).",
+    "key_findings": "CangLing-KnowFlow is a robust, efficient, and scalable automated solution for complex EO challenges"
+  }
+}

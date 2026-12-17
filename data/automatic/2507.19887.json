@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2507.19887",
+  "doi": null,
+  "title": "CLoRA: Parameter-Efficient Continual Learning with Low-Rank Adaptation",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "parameter-efficient"
+  ],
+  "paper_id": "9a3ba81365f580a082cfc9de",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2507.19887v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.19887v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.19887",
+  "source_sha256": "e6ed561e95a58b261ad470a46131929fd4f1fba1b3bcb7f4e3aadb471a2c2b3c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We explore the applicability of Low-Rank Adaptation (LoRA) for continuous learning in resource-constrained environments.",
+    "research_question": "The applicability of Low-Rank Adaptation",
+    "motivation": "to improve continuous learning"
+  }
+}

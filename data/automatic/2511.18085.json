@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2511.18085",
+  "doi": null,
+  "title": "Continually Evolving Skill Knowledge in Vision Language Action Model",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "9d14765b34443a6db2c60c9c",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2511.18085v5",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.18085v5",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.18085",
+  "source_sha256": "fe474e2bcd833669ad2acf4c75e1c32e4f2a062e76f331cbdc7017f8ce52a865",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Stellar VLA is a knowledge-driven CIL framework without parameter growth.",
+    "conclusion": "Stellar VLA is a knowledge-driven CIL framework without parameter growth"
+  }
+}

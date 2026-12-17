@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2504.10214",
+  "doi": null,
+  "title": "Exploiting Stability-Plasticity Asymmetry in Pretrained Detectors for Incremental Object Detection",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "9fbf02360621d9ecff55f47a",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2504.10214v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.10214v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.10214",
+  "source_sha256": "5b224bdc2ff43b1cb4ffd818761abe8e2c0b6a36003c4b1d520aca08adca3257",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "We revisit PTMIOD from a component-wise stability-plasticity perspective",
+    "research_question": "We revisit PTMIOD from a component-wise stability-plasticity perspective",
+    "motivation": "To improve model-based incremental object detection",
+    "methodology": "Pretrained model-based incremental object detection"
+  }
+}

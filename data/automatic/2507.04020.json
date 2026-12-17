@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2507.04020",
+  "doi": null,
+  "title": "Exploring Kolmogorov-Arnold Network Expansions in Vision Transformers for Mitigating Catastrophic Forgetting in Continual Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "modular"
+  ],
+  "paper_id": "9923787e1f1adb9f4d9c2bda",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2507.04020v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.04020v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.04020",
+  "source_sha256": "f6d551348b2283d74ff1e3a3b813cd29a3ad418eda97e04b27b46bdc309f8a74",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel integration of Kolmogorov-Arnold Networks into vision transformers to mitigate catastrophic forgetting",
+    "research_question": "Efficacy of KAN-based ViTs in CL scenarios",
+    "motivation": "to improve the performance of vision transformers",
+    "novelty": "KAN-based ViTs significantly mitigate catastrophic forgetting",
+    "conclusion": "KAN-based ViTs significantly mitigate catastrophic forgetting",
+    "key_findings": "KAN-based ViTs significantly mitigate catastrophic forgetting"
+  }
+}

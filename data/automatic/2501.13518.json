@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2501.13518",
+  "doi": "10.1177/10692509241308069",
+  "title": "Text-driven Online Action Detection",
+  "year": 2025,
+  "venue": "Integrated Computer-Aided Engineering",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "9d2c5ad86f25ace9370edb51",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2501.13518v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.13518v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.13518",
+  "source_sha256": "88d0dc86817f93cecee1125b8b7dcaba2a46125c7c1ecb4a719fbd6401f69642",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "key_findings": "TOAD achieves 82.46% mAP on the THUMOS14 dataset"
+  }
+}

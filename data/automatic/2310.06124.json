@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2310.06124",
+  "doi": null,
+  "title": "Parameter-efficient Multi-Task and Multi-Domain Learning using Factorized Tensor Networks",
+  "year": 2025,
+  "venue": "IEEE Open Journal of Signal Processing",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "99867296f174d05b6ef75ead",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2310.06124v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2310.06124v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2310.06124",
+  "source_sha256": "d77ebee469397a7f7e7ca2fc90b9a4049ad6c2318a286bfeae7f04c375457559",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A factorized tensor network with a minimal number of additional parameters.",
+    "research_problem": "A factorized tensor network",
+    "research_question": "A factorized tensor network",
+    "novelty": "A factorized tensor network",
+    "research_gap": "A factorized tensor network",
+    "contributions": "A factorized tensor network",
+    "key_findings": "A factorized tensor network"
+  }
+}

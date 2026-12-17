@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2512.02441",
+  "doi": null,
+  "title": "Basis-Oriented Low-rank Transfer for Few-Shot and Test-Time Adaptation",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "meta-learning"
+  ],
+  "paper_id": "9b7cb4452291eb2d88145123",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2512.02441v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.02441v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.02441",
+  "source_sha256": "3a9212a6dbcf04def785a649ca089c37af928c86b6edcca28bf1edde74540bf4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a framework that reuses existing fine-tuned models to unseen tasks by rescaling them to a task-informed orthogonal subspace.",
+    "research_question": "The question of how to transfer large pre-trained models to unseen tasks",
+    "motivation": "To train pre-trained models to unseen tasks",
+    "key_findings": "We propose BOLT (Basis-Oriented Low-rank Transfer)"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2511.12938",
+  "doi": null,
+  "title": "ProtoAnomalyNCD: Prototype Learning for Multi-class Novel Anomaly Discovery in Industrial Scenarios",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "9eac95daebf85a75de3215eb",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2511.12938v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.12938v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.12938",
+  "source_sha256": "45fc29651874db70219ad561baed986cd0bce972edddcbea6ea133dc4b5dbe88",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To address the challenges of finding and classifying multiple anomaly types"
+  }
+}

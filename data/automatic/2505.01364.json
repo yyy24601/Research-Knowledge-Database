@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2505.01364",
+  "doi": null,
+  "title": "Monitoring morphometric drift in lifelong learning segmentation of the spinal cord",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "9cb22412c6aa83afd6e50f30",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2505.01364v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.01364v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.01364",
+  "source_sha256": "dc2063175a438a33bfeb048f8c65ed915193ab28342154a881b6e9bc02535db9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A lifelong learning framework to automatically monitor the morphometric drift of a spinal cord segmentation model.",
+    "research_problem": "A lifelong learning framework to automatically monitor the morphometric drift of a spinal cord segmentation model",
+    "motivation": "A lifelong learning framework to monitor morphometric drift",
+    "novelty": "A lifelong learning framework to automatically monitor the morphometric drift",
+    "research_gap": "A lifelong learning framework to automatically monitor the morphometric drift",
+    "contributions": "A lifelong learning framework to monitor morphometric drift",
+    "key_findings": "A lifelong learning framework to automatically monitor morphometric drift"
+  }
+}

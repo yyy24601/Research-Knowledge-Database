@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2509.10490",
+  "doi": null,
+  "title": "Distributed Gossip-GAN for Low-overhead CSI Feedback Training in FDD mMIMO-OFDM Systems",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "99575430ea8714f44cfb7842",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2509.10490v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.10490v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.10490",
+  "source_sha256": "5b68c35195c16b8c4f9927f8014620fd38543d0ce0fdf0b7c3127f30d7d742e2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To solve the above challenging problems",
+    "research_gap": "rely heavily on large-scale data collected through the base station"
+  }
+}

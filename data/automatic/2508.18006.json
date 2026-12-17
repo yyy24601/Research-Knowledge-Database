@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2508.18006",
+  "doi": "10.1109/mlsp62443.2025.11204217",
+  "title": "Unseen Speaker and Language Adaptation for Lightweight Text-To-Speech with Adapters",
+  "year": 2025,
+  "venue": "MLSP",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "9f9951ac2b07560c27d4c805",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2508.18006v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.18006v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.18006",
+  "source_sha256": "32d399c02e0af7715af4cc1c52a2cf5197d55c75971cb8cfa083f027b857abeb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A paper on cross-lingual TTS synthesis through the lens of adapters",
+    "motivation": "Aim to learn language-specific and speaker-specific information",
+    "novelty": "METHODS OF SELECTING LANGUAGE-SPECIFIC AND LANGUAGE-SPECIFIC LANGUAGE INFORMATION",
+    "conclusion": "Adapters improve cross-lingual TTS synthesis",
+    "contributions": "Adapters in cross-lingual TTS synthesis",
+    "key_findings": "Adapters improve cross-lingual TTS synthesis"
+  }
+}

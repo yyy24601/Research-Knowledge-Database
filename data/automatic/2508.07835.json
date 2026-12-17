@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2508.07835",
+  "doi": null,
+  "title": "Effortless Vision-Language Model Specialization in Histopathology without Annotation",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "a29056e3e6c1c2e61e19d73a",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2508.07835v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.07835v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.07835",
+  "source_sha256": "deaa77519b52b06bdd9c2a60f3b8276c4ff33d1da1bed58813a6aa9362448a19",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Annotation-free adaptation of Vision-Language Models",
+    "research_question": "A promising pathway for adapting Vision-Language Models to new histopathology tasks",
+    "motivation": "to improve the performance of vision-language models",
+    "novelty": "Achieving annotation-free adaptation of Vision-Language Models",
+    "conclusion": "Annotation-free adaptation of Vision-Language Models to new histopathology tasks",
+    "key_insight": "Annotation-free adaptation of Vision-Language Models",
+    "contributions": "Annotation-free adaptation of Vision-Language Models",
+    "methodology": "Pretraining on domain- and task-relevant image-caption pairs",
+    "key_findings": "Annotation-free adaptation of Vision-Language Models"
+  }
+}

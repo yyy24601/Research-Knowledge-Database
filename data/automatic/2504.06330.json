@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2504.06330",
+  "doi": null,
+  "title": "Analyzing the Impact of Low-Rank Adaptation for Cross-Domain Few-Shot Object Detection in Aerial Images",
+  "year": 2025,
+  "venue": "33rd European Signal Processing Conference (EUSIPCO)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "a238b9388429dab72a74c37a",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2504.06330v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.06330v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.06330",
+  "source_sha256": "4a0e01ecafbd0d86bad5d0422e70bca249b1c27b44cc53c0f8e346eef48a7b30",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Low-Rank Adaptation (LoRA) improves performance in low-shot settings, while full fine-tuning remains more effective in higher-shot configurations.",
+    "research_problem": "Few-shot object detection",
+    "novelty": "Low-Rank Adaptation (LoRA) improves performance in low-shot settings",
+    "conclusion": "Low-Rank Adaptation improves performance in low-shot settings",
+    "key_findings": "Low-Rank Adaptation improves performance in low-shot settings"
+  }
+}

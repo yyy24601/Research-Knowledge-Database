@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2503.19939",
+  "doi": "10.1109/access.2025.3551146",
+  "title": "Continual Learning With Quasi-Newton Methods",
+  "year": 2025,
+  "venue": "IEEE Access",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "9ff2b8de34f4215b361992aa",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2503.19939v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.19939v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.19939",
+  "source_sha256": "293ce5dfaeb0d59c544f62582d4b276e47ce94a12b331a07c3ed4993ad2145e1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Continual Learning with Sampled Quasi-Newton (CSQN) is a robust continuous learning method for continuous learning.",
+    "research_question": "Continual Learning with Sampled Quasi-Newton",
+    "motivation": "Continual Learning with Sampled Quasi-Newton",
+    "novelty": "Continual Learning with Sampled Quasi-Newton",
+    "conclusion": "Continual Learning with Sampled Quasi-Newton (CSQN)",
+    "research_gap": "Continual Learning with Sampled Quasi-Newton",
+    "key_insight": "Continual Learning with Sampled Quasi-Newton",
+    "contributions": "Continual Learning with Sampled Quasi-Newton",
+    "methodology": "Continual Learning with Sampled Quasi-Newton",
+    "key_findings": "Continual Learning with Sampled Quasi-Newton"
+  }
+}

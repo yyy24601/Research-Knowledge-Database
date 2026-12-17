@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2512.12297",
+  "doi": null,
+  "title": "F5-TTS-RO: Extending F5-TTS to Romanian TTS via Lightweight Input Adaptation",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "9cc4aa86da630f6f1d1bf53e",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2512.12297v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.12297v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.12297",
+  "source_sha256": "b760365d9ba3a039c1e4c22b8f6bdccdaf3f5142495a9e4684e5b6b9cd83d869",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A lightweight input-level adapter for the F5-TTS model",
+    "contributions": "A lightweight input-level adapter for the F5-TTS model"
+  }
+}

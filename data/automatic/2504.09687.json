@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2504.09687",
+  "doi": null,
+  "title": "Domain-Adaptive Continued Pre-Training of Small Language Models",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "domain-adaptation",
+    "foundation-model"
+  ],
+  "paper_id": "9eaa825fbee32fb1a881fc4d",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2504.09687v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.09687v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.09687",
+  "source_sha256": "2111562ce8879e02c473f9365cb0c4642cf145a8db8664962277f21af5b751d5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A pre-training approach for domain adaptation of small language models.",
+    "motivation": "to improve domain-specific adaptation of small language models",
+    "novelty": "A resource-efficient alternative to training models from scratch",
+    "conclusion": "A promising path for domain-specific adaptation of small language models",
+    "key_insight": "A promising path for domain adaptation with limited computational resources",
+    "contributions": "a promising path for domain-specific adaptation of small language models",
+    "methodology": "Preprocessing and training methods",
+    "key_findings": "A promising path for domain-specific adaptation of small language models"
+  }
+}

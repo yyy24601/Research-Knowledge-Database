@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2503.03582",
+  "doi": null,
+  "title": "Scaling Crowdsourced Election Monitoring: Construction and Evaluation of Classification Models for Multilingual and Cross-Domain Classification Settings",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "few-shot-learning",
+    "transferability-estimation"
+  ],
+  "paper_id": "a0658dc8d6dda6f7af12a366",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2503.03582v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.03582v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.03582",
+  "source_sha256": "3d5257b7af83020ab7aacd67e4a90afe929bf969babb91f8a05b82781f986074",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a two-step classification approach of informativeness detection and information type classification.",
+    "motivation": "Scaling crowdsourced election monitoring",
+    "methodology": "A two-step classification approach of crowdsourced election monitoring"
+  }
+}

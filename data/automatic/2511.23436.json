@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2511.23436",
+  "doi": null,
+  "title": "Towards Continuous Intelligence Growth: Self-Training, Continual Learning, and Dual-Scale Memory in SuperIntelliAgent",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "9942a31eff69c64bef7cc582",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2511.23436v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.23436v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.23436",
+  "source_sha256": "ec41f9dbd66a399d7771f03c6e5d667dcd04a9d162b6145cbf6651bfb7eb37d7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a self-supervised learning framework that combines a trainable small diffusion model with a large language model to enable continual intelligence growth through self-supervised interaction.",
+    "motivation": "to enable continual intelligence growth",
+    "conclusion": "We propose a framework that couples a trainable learner with a reasoning-capable verifier to enable continual intelligence growth through self-supervised interaction."
+  }
+}

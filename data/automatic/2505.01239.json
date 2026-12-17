@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2505.01239",
+  "doi": "10.1109/cbms65348.2025.00083",
+  "title": "Can Foundation Models Really Segment Tumors? A Benchmarking Odyssey in Lung CT Imaging",
+  "year": 2025,
+  "venue": "IEEE 38th International Symposium on Computer-Based Medical Systems (CBMS)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "a02cebd056955bbbd209e7e2",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2505.01239v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.01239v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.01239",
+  "source_sha256": "3270047d8fdd5c7c9ceb4dbc788789c59f31be07ac1dae7303d3ea95cf38d91c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Accurate lung tumor segmentation",
+    "research_question": "A comprehensive benchmarking analysis of deep learning-based segmentation models",
+    "motivation": "to improve clinical workflows and patient outcomes",
+    "novelty": "A comprehensive benchmarking analysis of deep learning-based segmentation models",
+    "conclusion": "A comprehensive benchmarking analysis of deep learning-based segmentation models",
+    "research_gap": "A comprehensive benchmarking analysis of deep learning-based segmentation models",
+    "key_insight": "A comprehensive benchmarking analysis of deep learning-based segmentation models",
+    "contributions": "A comprehensive benchmarking analysis of deep learning-based segmentation models",
+    "methodology": "Deep learning-based segmentation models",
+    "key_findings": "A comprehensive benchmarking analysis of deep learning-based segmentation models"
+  }
+}

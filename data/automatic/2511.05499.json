@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2511.05499",
+  "doi": null,
+  "title": "Weightless Neural Networks for Continuously Trainable Personalized Recommendation Systems",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "a078ec94cf30348a048f7f10",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2511.05499v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.05499v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.05499",
+  "source_sha256": "f85f48c10235d445e258830a941513c428f23a0ca48b03829488a6139bbee012",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A weightless neural network-based recommendation system for per-user data.",
+    "research_question": "A comparison of weightless neural networks and standard collaborative filtering",
+    "motivation": "to improve the accuracy of recommendation algorithms"
+  }
+}

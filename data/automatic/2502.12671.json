@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2502.12671",
+  "doi": null,
+  "title": "Baichuan-M1: Pushing the Medical Capability of Large Language Models",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "9c760a3a132a64478b628264",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2502.12671v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.12671v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.12671",
+  "source_sha256": "1ee76b1b80172e2b77fafbf7b763d8c73c0cfaa09d0b1fd1fff4e3542920419d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Baichuan-M1 is a series of large language models specifically optimized for medical applications.",
+    "motivation": "to bridge this gap"
+  }
+}

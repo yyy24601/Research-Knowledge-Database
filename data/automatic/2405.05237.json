@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2405.05237",
+  "doi": null,
+  "title": "EVA-X: A Foundation Model for General Chest X-ray Analysis with Self-supervised Learning",
+  "year": 2025,
+  "venue": "npj Digital Medicine",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "9a8c5cb2832c26cdc004a335",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2405.05237v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.05237v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.05237",
+  "source_sha256": "be2891a021a03c552f70a5add07c3ac4612b50d7fd6ea04786b315ee4fc56d0c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the quality of X-ray images",
+    "research_gap": "Insufficient annotation data and varying levels of annotation"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2508.12031",
+  "doi": null,
+  "title": "Learning Wisdom from Errors: Promoting LLM's Continual Relation Learning through Exploiting Error Cases",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "9c179373ed64c02bf628bdf1",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2508.12031v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.12031v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.12031",
+  "source_sha256": "920c3dba3bc0fb2dc1128deb21aa806b8b71b4436cca145b10ab3af122f1bdaf",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel instruction-based contrastive tuning strategy for Large Language Models in CRE",
+    "motivation": "to improve the performance of Continuous Relation Extraction",
+    "novelty": "A novel instruction-based contrastive tuning strategy for Large Language Models in CRE",
+    "key_insight": "A novel instruction-based contrastive tuning strategy for Large Language Models",
+    "contributions": "A novel instruction-based contrastive tuning strategy for Large Language Models",
+    "methodology": "Instruction-based contrastive tuning"
+  }
+}

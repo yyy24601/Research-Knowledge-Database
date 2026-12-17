@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2511.06313",
+  "doi": null,
+  "title": "Precision-Scalable Microscaling Datapaths with Optimized Reduction Tree for Efficient NPU Integration",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "9e0c2a1fbd8fc5dbc175fdc0",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2511.06313v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.06313v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.06313",
+  "source_sha256": "98a0477bb1a3ce6cd55d3b1902cf522e96d32ea0fd7991b85f205241b75c3d16",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A hybrid precision-scalable reduction tree for MX MACs",
+    "motivation": "to address the critical trade-off between integer accumulation and controlled accuracy relaxation",
+    "research_gap": "FP32 accumulation suffers from quantization losses and costly normalization",
+    "key_insight": "A hybrid precision-scalable reduction tree for MX MACs",
+    "contributions": "A hybrid precision-scalable reduction tree for MX MACs",
+    "methodology": "A hybrid precision-scalable reduction tree for MX MACs"
+  }
+}
