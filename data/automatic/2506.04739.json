@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2506.04739",
+  "doi": null,
+  "title": "Lifelong Evolution: Collaborative Learning between Large and Small Language Models for Continuous Emergent Fake News Detection",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "264f13cda6d76bf4b8f25254",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2506.04739v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.04739v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.04739",
+  "source_sha256": "dbe8e7d0f66f65d3dc0932a9e05692f2121911ff2d0da69b9e56fdad696afac1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel Continuous Collaborative Emergent Fake News Detection framework to address the challenges of large language models and their generalization power.",
+    "research_problem": "Continuous Collaborative Emergent Fake News Detection",
+    "research_question": "We propose a novel Continuous Collaborative Emergent Fake News Detection framework to address these challenges",
+    "motivation": "A novel Continuous Collaborative Emergent Fake News Detection framework",
+    "novelty": "A novel Continuous Collaborative Emergent Fake News Detection framework",
+    "conclusion": "We propose a novel Continuous Collaborative Emergent Fake News Detection framework to address these challenges.",
+    "research_gap": "A novel Continuous Collaborative Emergent Fake News Detection framework",
+    "key_insight": "A novel Continuous Collaborative Emergent Fake News Detection framework",
+    "contributions": "Continuous Collaborative Emergent Fake News Detection",
+    "methodology": "Continuous Collaborative Emergent Fake News Detection",
+    "key_findings": "Continuous Collaborative Emergent Fake News Detection"
+  }
+}

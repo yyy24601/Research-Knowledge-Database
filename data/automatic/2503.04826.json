@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2503.04826",
+  "doi": null,
+  "title": "Rethinking Few-Shot Medical Image Segmentation by SAM2: A Training-Free Framework with Augmentative Prompting and Dynamic Matching",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "2ee4e45e77c11d4451d63395",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2503.04826v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.04826v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.04826",
+  "source_sha256": "31a6b544feff220d1f3aacfcac3ef81081168e3c96a051dfe4429aabbc0345b1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel approach to segmentation of 3D medical images using Segment Anything Model 2 (SAM2)",
+    "research_problem": "A novel approach that leverages the Segment Anything Model 2 (SAM2)",
+    "research_question": "A novel approach that leverages the Segment Anything Model 2 (SAM2)",
+    "motivation": "A novel approach to 3D medical image segmentation",
+    "research_gap": "A novel approach that leverages the Segment Anything Model 2 (SAM2)",
+    "key_insight": "A novel approach that leverages the Segment Anything Model 2 (SAM2)",
+    "contributions": "A novel approach that leverages the Segment Anything Model 2 (SAM2)",
+    "methodology": "Segment Anything Model 2",
+    "key_findings": "A novel approach that leverages the Segment Anything Model 2 (SAM2)"
+  }
+}

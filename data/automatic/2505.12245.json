@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2505.12245",
+  "doi": null,
+  "title": "AFCL: Analytic Federated Continual Learning for Spatio-Temporal Invariance of Non-IID Data",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "2a6a2c69b3bfad1f278a3eb7",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2505.12245v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.12245v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.12245",
+  "source_sha256": "de93d066afec77821f38832763b44d07fec10e7113ee719090cdc3e5a707e1e5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a gradient-free method for federated continuous learning that achieves spatio-temporal invariance of non-IID data.",
+    "research_problem": "A gradient-free method for Federated Continual Learning",
+    "motivation": "A gradient-free method for Federated Continual Learning",
+    "novelty": "A gradient-free method for federated continuous learning",
+    "conclusion": "We propose a gradient-free method, Analytic Federated Continual Learning (AFCL), by deriving analytical solutions from frozen extracted features.",
+    "research_gap": "A gradient-free method for Federated Continual Learning",
+    "key_insight": "Analytic Federated Continual Learning",
+    "contributions": "A gradient-free method for federated continuous learning",
+    "methodology": "A gradient-free method",
+    "key_findings": "We propose a gradient-free method, Analytic Federated Continual Learning (AFCL), by deriving analytical solutions from frozen extracted features."
+  }
+}

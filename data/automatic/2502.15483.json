@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2502.15483",
+  "doi": null,
+  "title": "MoMa: A Modular Deep Learning Framework for Material Property Prediction",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "modular"
+  ],
+  "paper_id": "26807d5af7bf3a0a8fd51d7a",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2502.15483v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.15483v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.15483",
+  "source_sha256": "2e2519814458fb763667450096f37b198436d6263853c4a619d4dd6bce01802c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A modular framework for materials that trains specialized modules across a wide range of tasks and adaptively composes synergistic modules tailored to each downstream scenario.",
+    "motivation": "to advance materials discovery",
+    "novelty": "14% average improvement over the strongest baseline",
+    "key_findings": "14% average improvement over the strongest baseline"
+  }
+}

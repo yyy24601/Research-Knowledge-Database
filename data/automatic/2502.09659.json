@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2502.09659",
+  "doi": null,
+  "title": "Cancer Vaccine Adjuvant Name Recognition from Biomedical Literature using Large Language Models",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "2a289a11fffdb85f0622019f",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2502.09659v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.09659v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.09659",
+  "source_sha256": "1ef6dded1e1e864d87421d9577c06897cebc1377b70be6657ef5d9457bf83d1a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Large Language Models (LLMs) can be used to automatically identify adjuvant names from cancer vaccine studies.",
+    "research_problem": "Large Language Models (LLMs) for automatic recognition of vaccine adjuvant names",
+    "research_question": "Identify adjuvant names from cancer vaccine studies",
+    "motivation": "To improve cancer vaccine development",
+    "novelty": "Large Language Models (LLMs) excel at identifying adjuvant names",
+    "conclusion": "Large Language Models excel at identifying adjuvant names",
+    "research_gap": "Large Language Models (LLMs) excel at identifying adjuvant names",
+    "contributions": "Large Language Models (LLMs) excel at identifying adjuvant names",
+    "key_findings": "Large Language Models excel at identifying adjuvant names",
+    "future_work": "Large Language Models (LLMs) can be used to identify adjuvant names from cancer vaccine studies."
+  }
+}

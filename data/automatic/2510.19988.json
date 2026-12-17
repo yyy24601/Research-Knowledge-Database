@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2510.19988",
+  "doi": null,
+  "title": "LLM-Augmented Symbolic NLU System for More Reliable Continuous Causal Statement Interpretation",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "2ad56aac9553142150835aa8",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2510.19988v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.19988v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.19988",
+  "source_sha256": "a59cf7784452ac75d3af5f064b5b9973447ce1f9c1ce36830449eb97fffa0e0c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A hybrid approach to natural language understanding.",
+    "research_problem": "A hybrid approach to natural language understanding",
+    "research_question": "A hybrid approach to natural language understanding",
+    "motivation": "A hybrid approach to natural language understanding",
+    "novelty": "A hybrid approach to natural language understanding",
+    "conclusion": "A hybrid approach to natural language understanding",
+    "research_gap": "A hybrid approach to natural language understanding",
+    "key_insight": "A hybrid approach to natural language understanding",
+    "contributions": "A hybrid approach to natural language understanding",
+    "key_findings": "A hybrid approach to natural language understanding"
+  }
+}

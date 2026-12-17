@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2505.18039",
+  "doi": null,
+  "title": "Clip4Retrofit: Enabling Real-Time Image Labeling on Edge Devices via Cross-Architecture CLIP Distillation",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "2be717907ff5709d7c457522",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2505.18039v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.18039v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.18039",
+  "source_sha256": "8e6a52073ae6c6bfc47de8b09881ff5cd69164d18ee5b8136f646eaca701304b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_gap": "computational complexity and large memory footprint",
+    "key_findings": "A novel model distillation framework for real-time image labeling and object identification on edge devices"
+  }
+}

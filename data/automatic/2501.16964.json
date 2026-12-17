@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2501.16964",
+  "doi": "10.1007/978-981-97-7737-2_15",
+  "title": "Few Edges Are Enough: Few-Shot Network Attack Detection with Graph Neural Networks",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "self-supervised-learning"
+  ],
+  "paper_id": "2dd82c436afac168e3132aa4",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2501.16964v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.16964v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.16964",
+  "source_sha256": "050ac0cc24ec120a60737098084256fff67df7c81456c474cde6a64db043e069",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A GNN-based architecture trained with SSL and Few-Shot Learning to detect false positive anomalies and actual attacks.",
+    "research_problem": "Few Edges Are Enough",
+    "research_question": "Few Edges Are Enough",
+    "motivation": "A GNN-based architecture trained with SSL and Few-Shot Learning",
+    "novelty": "Few Edges Are Enough",
+    "conclusion": "Few Edges Are Enough",
+    "key_insight": "Few Edges Are Enough",
+    "contributions": "Few Edges Are Enough",
+    "methodology": "Few Edges Are Enough",
+    "key_findings": "Few Edges Are Enough"
+  }
+}

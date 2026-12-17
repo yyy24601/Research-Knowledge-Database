@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2511.18396",
+  "doi": null,
+  "title": "Exploring Weak-to-Strong Generalization for CLIP-based Classification",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "2b5f9f08f81bbde817bf95d5",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2511.18396v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.18396v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.18396",
+  "source_sha256": "dc819aab91a7d15bd0e33639e130531d2fc27f1bc4240c17fae5a6e4e0a7ad03",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "weak-to-strong generalization for CLIP-based classification",
+    "research_question": "We explore weak-to-strong generalization for CLIP-based classification",
+    "motivation": "to enhance the classification capabilities of the CLIP model",
+    "key_insight": "weak-to-strong generalization",
+    "contributions": "We explore weak-to-strong generalization for CLIP-based classification"
+  }
+}

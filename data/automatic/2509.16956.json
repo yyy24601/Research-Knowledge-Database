@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2509.16956",
+  "doi": null,
+  "title": "VidCLearn: A Continual Learning Approach for Text-to-Video Generation",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "27dce7380e82e470e63ff00a",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2509.16956v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.16956v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.16956",
+  "source_sha256": "6c6fcf6ccb1541a3f6dd0ccfaa048e9dbd49e677cd23c84dc8720dbdd391b2f7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to address static knowledge"
+  }
+}

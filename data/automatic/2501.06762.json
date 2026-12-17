@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2501.06762",
+  "doi": null,
+  "title": "Improving the adaptive and continuous learning capabilities of artificial neural networks: Lessons from multi-neuromodulatory dynamics",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "2e2f2d2ce0e06d1ceed569f2",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2501.06762v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.06762v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.06762",
+  "source_sha256": "0cdd45028a0a3256d8beeafd13f18f8334cbc12c1c662b7d7b670708f52d2007",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel architecture for neuromodulation-aware learning rules.",
+    "motivation": "to bridge the gap between biological and artificial learning",
+    "novelty": "The architecture of multi-neuromodulatory dynamics",
+    "conclusion": "We propose a novel architecture for neuromodulation-aware learning rules"
+  }
+}

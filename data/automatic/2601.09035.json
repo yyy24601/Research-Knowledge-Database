@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2601.09035",
+  "doi": null,
+  "title": "A Decompilation-Driven Framework for Malware Detection with Large Language Models",
+  "year": 2025,
+  "venue": "IEEE 16th Annual Information Technology, Electronics and Mobile Communication Conference (IEMCON)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "2e219adf93d419b549ec395d",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2601.09035v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.09035v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.09035",
+  "source_sha256": "cdd0013e11ffd8671427daccf9e7ea651bdbc5dd141bcaa853fe172d260e505b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A pipeline that decompiles Windows executable into a C code using Ghidra disassembler",
+    "motivation": "A new frontier for cybersecurity research",
+    "research_gap": "A pipeline that decompiles Windows executable into a C code using Ghidra disassembler",
+    "key_insight": "A pipeline that decompiles Windows executable into a C code using Ghidra disassembler",
+    "contributions": "A new frontier for cybersecurity research"
+  }
+}

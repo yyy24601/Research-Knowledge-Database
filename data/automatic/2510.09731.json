@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2510.09731",
+  "doi": null,
+  "title": "Multi Camera Connected Vision System with Multi View Analytics: A Comprehensive Survey",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "survey"
+  ],
+  "paper_id": "2aedfcc7e99b8e9157fcf6a7",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2510.09731v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.09731v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.09731",
+  "source_sha256": "fbda0e0e6b4c0e78a481b44c33545d2a41ef46e34b6d8d973cd6d96206e9c6e7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A comprehensive and integrated review of MVMC.",
+    "research_problem": "enhancing the robustness, efficiency, and adaptability of Connected Vision Systems",
+    "research_question": "integrating multi-view multi-camera data into a single framework",
+    "motivation": "to better understand the critical components of Connected Vision Systems",
+    "novelty": "A comprehensive and integrated review of MVMC",
+    "research_gap": "A comprehensive and integrated review of MVMC",
+    "key_insight": "a comprehensive and integrated review of MVMC",
+    "contributions": "A comprehensive and integrated review of MVMC",
+    "methodology": "A comprehensive and integrated review of MVMC",
+    "key_findings": "A comprehensive and integrated review of Connected Vision Systems",
+    "future_work": "A comprehensive and integrated review of Connected Vision Systems"
+  }
+}

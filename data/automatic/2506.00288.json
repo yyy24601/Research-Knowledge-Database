@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2506.00288",
+  "doi": null,
+  "title": "Emergent Abilities of Large Language Models under Continued Pretraining for Language Adaptation",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "2d8a1f4e3565f51e8be340c4",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2506.00288v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.00288v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.00288",
+  "source_sha256": "19122c84bce06f5b901b1632bb7d60c994ea152d523670ba53a5d4cfd4f222ae",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a language-agnostic benchmark for in-context learning to mitigate the need for English in continued pretraining.",
+    "research_problem": "We introduce curriculum learning and exponential moving average of weights as effective alternatives to mitigate the need for English",
+    "research_question": "We introduce curriculum learning and exponential moving average of weights as effective alternatives to mitigate the need for English",
+    "motivation": "to improve language model performance",
+    "novelty": "We introduce curriculum learning and exponential moving average of weights as effective alternatives to mitigate the need for English.",
+    "conclusion": "We introduce curriculum learning and exponential moving average of weights as effective alternatives to mitigate the need for English.",
+    "key_insight": "We introduce curriculum learning and exponential moving average of weights as effective alternatives to mitigate the need for English",
+    "contributions": "We introduce curriculum learning and exponential moving average of weights as effective alternatives to mitigate the need for English",
+    "methodology": "curriculum learning and exponential moving average of weights",
+    "key_findings": "We introduce curriculum learning and exponential moving average of weights as effective alternatives to mitigate the need for English"
+  }
+}

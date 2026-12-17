@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2511.13760",
+  "doi": null,
+  "title": "MoETTA: Test-Time Adaptation Under Mixed Distribution Shifts with MoE-LayerNorm",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "299922d56056736c8596508b",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2511.13760v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.13760v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.13760",
+  "source_sha256": "bb1b1b8f6e04dcec806666b4147116b69501c5a5980eda56aa53bb1b41df953f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose MoETTA, a novel entropy-based test-time adaptation framework that integrates the Mixture-of-Experts architecture.",
+    "motivation": "To address the challenge of real-world heterogeneous mixed distribution shifts",
+    "key_findings": "MoETTA consistently outperforms strong baselines"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2511.09487",
+  "doi": null,
+  "title": "PDAC: Efficient Coreset Selection for Continual Learning via Probability Density Awareness",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "2637223397921d640c4fc6b2",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2511.09487v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.09487v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.09487",
+  "source_sha256": "5e667d626ab57bad894348ef9a25fb03587430f2ef8b35a94fd996706cb18b1f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a more efficient selection logic and scheme for coreset construction.",
+    "research_problem": "A more efficient selection logic and scheme for coreset construction",
+    "research_question": "We propose the Probability Density-Aware Coreset method",
+    "novelty": "We propose Probability Density-Aware Coreset (PDAC) method",
+    "conclusion": "We propose Probability Density-Aware Coreset (PDAC) method to optimize the selection of coresets for stream-based learning.",
+    "research_gap": "We propose Probability Density-Aware Coreset (PDAC) method",
+    "key_insight": "A more efficient selection logic and scheme for coreset construction",
+    "contributions": "A more efficient selection logic and scheme for coreset construction",
+    "methodology": "A more efficient selection logic and scheme for coreset construction",
+    "key_findings": "We propose Probability Density-Aware Coreset (PDAC) method"
+  }
+}

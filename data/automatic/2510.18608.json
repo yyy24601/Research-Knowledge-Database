@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2510.18608",
+  "doi": "10.5281/zenodo.17629900",
+  "title": "A Compositional Paradigm for Foundation Models: Towards Smarter Robotic Agents",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "2d0fd3de4af4c69608f0a4ca",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2510.18608v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.18608v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.18608",
+  "source_sha256": "2de5fc2bd84c998caf6a477e364b04e995df0204b3de91492e828930c50a59c8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A framework for continuous learning and compositionality for the development of smart AI solutions.",
+    "research_problem": "Continual Learning and Compositionality",
+    "research_question": "Continual Learning and Compositionality",
+    "novelty": "Continual Learning and Compositionality",
+    "conclusion": "Continual Learning and Compositionality",
+    "key_insight": "Continual Learning and Compositionality",
+    "contributions": "Continual Learning and Compositionality",
+    "methodology": "Continual Learning and Compositionality",
+    "key_findings": "Continual Learning and Compositionality principles"
+  }
+}

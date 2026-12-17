@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2508.13256",
+  "doi": null,
+  "title": "CardAIc-Agents: A Multimodal Framework with Hierarchical Adaptation for Cardiac Care Support",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "24977bc97e250df64b24365b",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2508.13256v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.13256v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.13256",
+  "source_sha256": "56efbc855c4e6fe6295c49740b104c9d8f5b32b2645e5c757fd8029602c72ead",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the clinical application of AI agents",
+    "conclusion": "CardAIc-Agents can be used to improve the accuracy and performance of clinical models",
+    "key_findings": "CardAIc-Agents can be used to improve the accuracy and performance of CardAIc-Agents"
+  }
+}

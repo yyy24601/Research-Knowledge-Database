@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2512.20312",
+  "doi": null,
+  "title": "TableGPT-R1: Advancing Tabular Reasoning Through Reinforcement Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "2949ed55dc6cb95eedfa2b7e",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2512.20312v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.20312v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.20312",
+  "source_sha256": "eeb9dae19681b36501e77fe2ee23b4215f7f157f3ebb942766a356775f0fc7d1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a specialized tabular model built on a systematic RL framework.",
+    "key_findings": "We propose a specialized tabular model built on a systematic RL framework."
+  }
+}

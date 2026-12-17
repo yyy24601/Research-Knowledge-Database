@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2411.14975",
+  "doi": null,
+  "title": "Exploring Foundation Models Fine-Tuning for Cytology Classification",
+  "year": 2025,
+  "venue": "IEEE 22nd International Symposium on Biomedical Imaging (ISBI)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "27d55b863a4a570c3bed5634",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2411.14975v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2411.14975v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2411.14975",
+  "source_sha256": "c9124d352013bdf26731caf086154c5f75e8c53095870eeb0ada329e206013b6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We evaluate foundation models for cytological classification.",
+    "motivation": "to improve cytological classification",
+    "research_gap": "We evaluate five foundation models across four cytological classification datasets.",
+    "methodology": "We evaluate five foundation models across four cytological classification datasets.",
+    "key_findings": "We evaluate five foundation models across four cytological classification datasets."
+  }
+}

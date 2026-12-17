@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2507.07808",
+  "doi": "10.1007/978-3-032-06096-9_1",
+  "title": "Bridging Logic and Learning: Decoding Temporal Logic Embeddings via Transformers",
+  "year": 2025,
+  "venue": "Lecture Notes in Computer Science",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "2a3d0db1af3f5d77a7de332b",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2507.07808v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.07808v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.07808",
+  "source_sha256": "ca186a07db396e7d5d2d2f7eaaa433c54801be7be71f84875bfdcf7159445997",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to invert semantic embeddings of Signal Temporal Logic formulae",
+    "methodology": "Transformer-based decoder-only model"
+  }
+}

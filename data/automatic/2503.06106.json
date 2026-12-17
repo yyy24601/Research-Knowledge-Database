@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2503.06106",
+  "doi": null,
+  "title": "Vision-aware Multimodal Prompt Tuning for Uploadable Multi-source Few-shot Domain Adaptation",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "domain-adaptation",
+    "few-shot-learning"
+  ],
+  "paper_id": "2e01b3daf7eb19dcfdb8aec3",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2503.06106v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.06106v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.06106",
+  "source_sha256": "d61b036d0226a5b6cead5d71c8d28371ef113e42e6058d28dd4a7b401ccac29e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A vision-aware multimodal prompt tuning framework is proposed for the UMFDA.",
+    "research_problem": "A vision-aware multimodal prompt tuning framework",
+    "research_question": "A vision-aware multimodal prompt tuning framework",
+    "motivation": "A vision-aware multimodal prompt tuning framework",
+    "novelty": "A vision-aware multimodal prompt tuning framework",
+    "conclusion": "A vision-aware multimodal prompt tuning framework",
+    "research_gap": "A vision-aware multimodal prompt tuning framework",
+    "key_insight": "A vision-aware multimodal prompt tuning framework",
+    "contributions": "A vision-aware multimodal prompt tuning framework",
+    "methodology": "A vision-aware multimodal prompt tuning framework",
+    "key_findings": "A vision-aware multimodal prompt tuning framework"
+  }
+}

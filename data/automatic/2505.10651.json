@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2505.10651",
+  "doi": null,
+  "title": "Evolution imposes an inductive bias that alters and accelerates learning dynamics",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "online-learning"
+  ],
+  "paper_id": "27c20d4c5495cf379f1f87b3",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2505.10651v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.10651v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.10651",
+  "source_sha256": "9d5b4643e1f9a03762c324492da0a2a6839c2be0bc1950410d17f1d9d4d8d748",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Evolutionarily conditioning neural networks shows unique and latent learning dynamics.",
+    "research_problem": "Evolutionarily conditioning neural networks",
+    "research_question": "Evolutionarily conditioning artificial neural networks",
+    "motivation": "Evolutionarily conditioning neural networks",
+    "novelty": "Evolutionarily conditioned neural networks show signs of unique and latent learning dynamics",
+    "conclusion": "Evolutionarily conditioned neural networks show signs of unique and latent learning dynamics",
+    "research_gap": "Evolutionarily conditioned neural networks",
+    "key_insight": "Evolutionarily conditioning neural networks",
+    "contributions": "Evolutionarily Conditioning Artificial Neural Networks",
+    "methodology": "Evolutionarily conditioning neural networks"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2507.10938",
+  "doi": null,
+  "title": "Graph-Aggregated Prototype Learning for Remote Sensing Semantic Change Detection",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "multi-task-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "29f1dcb945d1eb5d8251f767",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2507.10938v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.10938v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.10938",
+  "source_sha256": "239b7183d99e2c70bfb9538a2b1212e0c3753ae7d6ca91e5efdfa2acff24f90a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A multi-task joint optimization method for semantic change detection.",
+    "research_question": "A multi-task joint optimization method for semantic change detection",
+    "motivation": "A multi-task joint optimization method for semantic change detection",
+    "novelty": "A Multi-Task Joint Optimization Method for Remote Sensing Semantic Change Detection",
+    "research_gap": "A Multi-Task Joint Optimization Method for Remote Sensing Semantic Change Detection",
+    "key_insight": "Graph-Aggregated Prototype Learning for Remote Sensing Semantic Change Detection",
+    "contributions": "Graph-Aggregated Prototype Learning for Remote Sensing Semantic Change Detection",
+    "key_findings": "A novel multi-task joint optimization method for semantic change detection"
+  }
+}

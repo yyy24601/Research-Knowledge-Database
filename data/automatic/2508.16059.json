@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2508.16059",
+  "doi": "10.1145/3746252.3760803",
+  "title": "Integrating Time Series into LLMs via Multi-layer Steerable Embedding Fusion for Enhanced Forecasting",
+  "year": 2025,
+  "venue": "Proceedings of the 34th ACM International Conference on Information and Knowledge Management",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "2511fa51929774b793890f9a",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2508.16059v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.16059v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.16059",
+  "source_sha256": "b3cd8b0facfd685071685205520eeb78d5677fe54e70773fbec1ba701977be94",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Multi-layer Steerable Embedding Fusion",
+    "research_question": "We propose the Multi-layer Steerable Embedding Fusion (MSEF)",
+    "motivation": "to improve the performance of large language models",
+    "novelty": "Multi-layer Steerable Embedding Fusion",
+    "conclusion": "We propose the Multi-layer Steerable Embedding Fusion (MSEF)",
+    "research_gap": "Multi-layer Steerable Embedding Fusion",
+    "key_insight": "Multi-layer Steerable Embedding Fusion",
+    "contributions": "Multi-layer Steerable Embedding Fusion",
+    "methodology": "Multi-layer Steerable Embedding Fusion",
+    "key_findings": "Multi-layer Steerable Embedding Fusion"
+  }
+}

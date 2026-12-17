@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2511.18079",
+  "doi": null,
+  "title": "Noise-Adaptive Quantum Circuit Mapping for Multi-Chip NISQ Systems via Deep Reinforcement Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "2d0c96b13ea6fc6b7039b8f9",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2511.18079v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.18079v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.18079",
+  "source_sha256": "0646a45037c6d5cd2cd420d8d1ab9dc1d1159a37c89addac77790c79c63f10f3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A deep reinforcement learning framework for near-term noisy intermediate-scale quantum computing applications.",
+    "conclusion": "DeepQMap achieves mean circuit fidelity of $0.920 pm 0.023$"
+  }
+}

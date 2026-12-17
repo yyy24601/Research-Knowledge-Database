@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2504.17215",
+  "doi": null,
+  "title": "Perturbed Gradient Descent via Convex Quadratic Approximation for Nonconvex Bilevel Optimization",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "2f32801783758acb66be8af5",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2504.17215v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.17215v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.17215",
+  "source_sha256": "be95e8d624503631020c52a22e9036e613580791b0c956386f110e82c8a2b515",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a gradient-based gradient-based method for bilevel optimization.",
+    "research_problem": "A gradient-based method for bilevel optimization",
+    "research_question": "We propose a gradient-based method for bilevel optimization",
+    "motivation": "A gradient-based method for bilevel optimization",
+    "novelty": "We propose a gradient-based method for bilevel optimization with a continuous-time dynamic.",
+    "conclusion": "We propose a gradient-based method for bilevel optimization",
+    "research_gap": "We propose a gradient-based method for bilevel optimization",
+    "key_insight": "A gradient-based method for bilevel optimization",
+    "contributions": "We propose a gradient-based method for bilevel optimization",
+    "methodology": "A gradient-based method",
+    "key_findings": "We propose a gradient-based method for bilevel optimization"
+  }
+}

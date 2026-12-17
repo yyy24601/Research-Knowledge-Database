@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2512.25000",
+  "doi": null,
+  "title": "Bi-C2R: Bidirectional Continual Compatible Representation for Re-indexing Free Lifelong Person Re-identification",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "representation"
+  ],
+  "paper_id": "2d4b7777f3c740bbe27bc730",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2512.25000v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.25000v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.25000",
+  "source_sha256": "7054f9233585f2d91c5571d29fda0c6bf1aba4631fd18c77cc0002cbda278e50",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Bidirectional Continuous Compatible Representation",
+    "motivation": "to improve the performance of lifelong person re-identification",
+    "novelty": "Bidirectional Continuous Compatible Representation",
+    "key_insight": "Bidirectional Continuous Compatible Representation",
+    "contributions": "Bidirectional Continuous Compatible Representation",
+    "methodology": "Bidirectional Continuous Compatible Representation",
+    "key_findings": "Bidirectional Continuous Compatible Representation"
+  }
+}

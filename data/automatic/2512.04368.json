@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2512.04368",
+  "doi": null,
+  "title": "AutoGuard: A Self-Healing Proactive Security Layer for DevSecOps Pipelines Using Reinforcement Learning",
+  "year": 2025,
+  "venue": "1st IEEE Uttar Pradesh Section Women in Engineering International Conference on Electrical Electronics and Computer Engineering (UPWIECON)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "2a3a3fbce5836dbe97685020",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2512.04368v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.04368v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.04368",
+  "source_sha256": "0e1cb1595d0cfe85a142ec105f6c34eb3fe5be9b15453f68276336eb0f1f8e85",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Reinforcement Learning-powered self-healing security framework for DevSecOps",
+    "conclusion": "AutoGuard improves threat detection accuracy by 22%, reduces mean time torecovery by 38% and increases overall resilience to incidents as compared to traditional methods.",
+    "methodology": "Reinforcement learning (RL)-powered self-healing security framework"
+  }
+}

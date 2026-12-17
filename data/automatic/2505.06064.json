@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2505.06064",
+  "doi": null,
+  "title": "Context Informed Incremental Learning Improves Myoelectric Control Performance in Virtual Reality Object Manipulation Tasks",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "25bc7606945c87d4f51a0b76",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2505.06064v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.06064v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.06064",
+  "source_sha256": "469c74e1efcb219e72039a01dfea0eab376b5e524844275baebcd8f23fb611ad",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A contextualized adaptation to electromyography-based gesture recognition improves user experience and usability in real-world applications.",
+    "research_problem": "CIIL-based adaptation to improve user experience and usability of electromyography-based gesture recognition",
+    "motivation": "to improve user experience and usability of electromyography-based gesture recognition systems for practical, goal-oriented applications",
+    "novelty": "CIIL-based approach improves task success rates and efficiency, but also reduces perceived workload by 7.1 %",
+    "conclusion": "Improve user experience and usability of electromyography-based gesture recognition systems",
+    "research_gap": "CIIL-based adaptation to improve user experience and usability of electromyography-based gesture recognition systems",
+    "contributions": "Improve user experience and usability of electromyography-based gesture recognition systems",
+    "key_findings": "Improved task success rates and efficiency"
+  }
+}

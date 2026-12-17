@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2512.05672",
+  "doi": null,
+  "title": "InverseCrafter: Efficient Video ReCapture as a Latent Domain Inverse Problem",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "2cbd55a13f26206a80fc9b10",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2512.05672v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.05672v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.05672",
+  "source_sha256": "77b6ad09fb36eef342b337937abfebf01110023dacf868d5da4eed619db8ac68",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "InverseCrafter is a novel video generation framework that eliminates the need for any annotated 4D training data.",
+    "motivation": "To address this challenge"
+  }
+}

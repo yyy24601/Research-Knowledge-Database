@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2403.05175",
+  "doi": "10.1016/b978-0-443-15754-7.00073-0",
+  "title": "Continual Learning and Catastrophic Forgetting",
+  "year": 2025,
+  "venue": "Learning and Memory: A Comprehensive Reference",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "2dcc960ddce40b4ec5b5fa9f",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2403.05175v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.05175v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.05175",
+  "source_sha256": "0ce18c1ade93e6442c8c6ed313b8851d3e9016e42ba8c6f0fdd1cb55d003d6c4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A book chapter on continuous learning.",
+    "motivation": "to provide a framework for deep learning"
+  }
+}

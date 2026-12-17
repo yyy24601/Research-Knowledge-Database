@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2508.01531",
+  "doi": null,
+  "title": "Revisiting Gossip Protocols: A Vision for Emergent Coordination in Agentic Multi-Agent Systems",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "2e6b4ae85470c3b2b943fe06",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2508.01531v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.01531v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.01531",
+  "source_sha256": "227087293020fb548def9dff348c9cb3cc3a8623ae44725f3c3269e69888b320",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "The gap between existing agent-to-agent architectures and gossip protocols",
+    "motivation": "To explore the need for a new framework for distributed agents",
+    "key_findings": "The gap between existing agent-to-agent architectures and gossip protocols"
+  }
+}

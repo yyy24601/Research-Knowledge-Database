@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2505.18604",
+  "doi": null,
+  "title": "Exemplar-Free Continual Learning for State Space Models",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "29accfa1c03db7e0721ec312",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2505.18604v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.18604v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.18604",
+  "source_sha256": "7f9d9fb11cd36423e6fafc63de303c000089a818dc6412ada592fe0148e9bd1e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To address catastrophic forgetting"
+  }
+}

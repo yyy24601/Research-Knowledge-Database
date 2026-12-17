@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2505.20240",
+  "doi": null,
+  "title": "Hierarchical Bayesian estimation for continual learning during model-informed precision dosing",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "24461991871a4a7b0cc0e13c",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2505.20240v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.20240v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.20240",
+  "source_sha256": "11e96245ae1527110bf5a29c70d6170342a01b720d16ce12540f7754eac56b56",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A hierarchical Bayesian estimation problem for model informed precision dosing.",
+    "research_problem": "Model informed precision dosing",
+    "research_question": "A hierarchical Bayesian estimation problem",
+    "novelty": "A single inner nested particle filter",
+    "research_gap": "A hierarchical Bayesian estimation problem",
+    "key_insight": "A hierarchical Bayesian estimation problem",
+    "contributions": "A Hierarchical Bayesian Estimation Problem for Model Informed Precision Dosing",
+    "methodology": "A Metropolis-Hastings algorithm adapted to the hierarchical setting"
+  }
+}

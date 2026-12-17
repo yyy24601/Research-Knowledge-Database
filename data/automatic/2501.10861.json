@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2501.10861",
+  "doi": null,
+  "title": "Dynamic Continual Learning: Harnessing Parameter Uncertainty for Improved Network Adaptation",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "uncertainty"
+  ],
+  "paper_id": "2cf24a93e853c2de39becac3",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2501.10861v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.10861v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.10861",
+  "source_sha256": "13f5fd6b8a4bd364021fc6ba92903932f75185025c4109324106c45da8387921",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A Bayesian Moment Propagation framework",
+    "contributions": "Improved Continual Learning performance for Average Test Accuracy and Backward Transfer"
+  }
+}

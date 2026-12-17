@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2504.05571",
+  "doi": null,
+  "title": "Knowledge-Instruct: Effective Continual Pre-training from Limited Data using Instructions",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "2bcb390bee44b1eedb6c2e5d",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2504.05571v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.05571v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.05571",
+  "source_sha256": "982e1cd714fbfa230a07aa7e10db71940a467c13fa3769a67e52f26cc44a9242",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Knowledge-Instruct is a novel approach to inject knowledge from limited corpora through pure instruction-tuning.",
+    "motivation": "to integrate knowledge from limited corpora"
+  }
+}

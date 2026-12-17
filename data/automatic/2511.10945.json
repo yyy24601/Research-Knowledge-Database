@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2511.10945",
+  "doi": null,
+  "title": "Divide, Conquer and Unite: Hierarchical Style-Recalibrated Prototype Alignment for Federated Medical Segmentation",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "domain-adaptation",
+    "prototype-learning"
+  ],
+  "paper_id": "24cfcf8eb9b87c426c3c57e7",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2511.10945v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.10945v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.10945",
+  "source_sha256": "3b4641c776f52c9910fcf1a25b114c05495aef4c83e4b715c4a480eb9e7d5b0e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to bridge feature representation gaps",
+    "contributions": "A novel approach to bridge feature representation gaps"
+  }
+}

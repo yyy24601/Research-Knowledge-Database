@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2506.07501",
+  "doi": null,
+  "title": "Graph-of-Causal Evolution: Challenging Chain-of-Model for Reasoning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "2bdbbb2ada9674bf1c8d1797",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2506.07501v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.07501v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.07501",
+  "source_sha256": "01c41841945348d0aadf45c23ddcb06a7a386458af94b63646724044e63371e7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the design of the chain-of-model",
+    "novelty": "The ability to self-evolve is improved",
+    "conclusion": "A graph of causal evolution",
+    "research_gap": "The design of CoM",
+    "key_insight": "graph of causal evolution",
+    "contributions": "graph of causal evolution",
+    "methodology": "graph of causal evolution",
+    "future_work": "Graph of causal evolution"
+  }
+}

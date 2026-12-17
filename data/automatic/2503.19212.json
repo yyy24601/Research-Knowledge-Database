@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2503.19212",
+  "doi": null,
+  "title": "Continual Reinforcement Learning for HVAC Systems Control: Integrating Hypernetworks and Transfer Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "transfer",
+    "transfer-learning"
+  ],
+  "paper_id": "25fab88c867edbd36f6ecf0f",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2503.19212v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.19212v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.19212",
+  "source_sha256": "9fe9eabc2c5e030681e654a199fc5d107341f565fef40b96c1bdce864b766fc0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the efficiency of HVAC systems"
+  }
+}

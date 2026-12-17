@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2504.03793",
+  "doi": null,
+  "title": "Outlook Towards Deployable Continual Learning for Particle Accelerators",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "2e53723038c33f1d7454aa41",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2504.03793v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.03793v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.03793",
+  "source_sha256": "7bbdc8409df76ba369a1558f509a335df34ec9f57b236207c4cf8ff46a36cb11",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A review of existing applications of Machine Learning in particle accelerators.",
+    "research_problem": "Continuous learning for particle accelerators",
+    "research_question": "A review of existing continual learning techniques and their potential applications to address data distribution drifts in particle accelerators",
+    "novelty": "A review of existing continual learning techniques and their potential applications to address data distribution drifts in particle accelerators",
+    "conclusion": "We identify the opportunities and challenges in applying continual learning for particle accelerators",
+    "contributions": "Continuous learning can allow maintenance of ML model performance with distribution drifts",
+    "key_findings": "Continuous learning can allow maintenance of ML model performance with distribution drifts"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2506.19320",
+  "doi": null,
+  "title": "Continual Retinal Vision-Language Pre-training upon Incremental Imaging Modalities",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "2723809d31973b78d06cc924",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2506.19320v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.19320v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.19320",
+  "source_sha256": "5a96c23dd5060ff58675cf4c1e9828b07b14d53c93d7120ee93b4acfb243a62b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "RetCoP is a continual vision-language pre-training framework in the fundus domain.",
+    "motivation": "to address the need for continual pre-training",
+    "novelty": "RetCoP outperforms all the compared methods",
+    "conclusion": "RetCoP outperforms all the compared methods",
+    "key_findings": "RetCoP outperforms all the compared methods"
+  }
+}

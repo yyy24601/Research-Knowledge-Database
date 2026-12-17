@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2501.14224",
+  "doi": null,
+  "title": "Top Ten Challenges Towards Agentic Neural Graph Databases",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "2b8d6d4fa500a2f8b455c447",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2501.14224v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.14224v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.14224",
+  "source_sha256": "f22d7fb3481827b9d5445254a1c2bc4c54e7b9d135fa43554a5ea14195d052fc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel approach to Graph Neural Networks (NGDBs) that addresses the challenges of integrating GNNs into graph databases.",
+    "research_problem": "Agentic Neural Graph Databases",
+    "research_question": "Agentic Neural Graph Databases",
+    "motivation": "To improve the performance of graph databases",
+    "novelty": "Agentic Neural Graph Databases",
+    "conclusion": "Agentic Neural Graph Databases",
+    "research_gap": "Agentic Neural Graph Databases",
+    "key_insight": "Agentic Neural Graph Databases",
+    "contributions": "Agentic Neural Graph Databases",
+    "methodology": "Agentic Neural Graph Databases",
+    "key_findings": "Agentic Neural Graph Databases"
+  }
+}
