@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2507.12880",
+  "doi": null,
+  "title": "T3MAL: Test-Time Fast Adaptation for Robust Multi-Scale Information Diffusion Prediction",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "d02e7e3ba7a82e0eaca8efc6",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2507.12880v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.12880v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.12880",
+  "source_sha256": "eb7237e97de1092ee22cda9d544a1b39c82c77efd851445d5e37f64e1247b73f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a robust test-time training framework for multi-scale diffusion prediction.",
+    "research_question": "The novel challenge of distribution shifts within information diffusion prediction",
+    "motivation": "To address the novel challenge of distribution shifts within IDP tasks",
+    "novelty": "T3MAL enables fast and accurate test-time adaptation",
+    "conclusion": "We propose a robust test-time training framework for multi-scale diffusion prediction",
+    "key_findings": "We propose a robust test-time training framework for multi-scale diffusion prediction"
+  }
+}

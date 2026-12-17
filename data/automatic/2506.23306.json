@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2506.23306",
+  "doi": null,
+  "title": "GATSim: Urban Mobility Simulation with Generative Agents",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "d4482db44781edef8400ba5a",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2506.23306v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.23306v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.23306",
+  "source_sha256": "f0c419c3afd2c4a50ad05477dea06d20e0d76b2bd43b9c52a018b07b88e3c71c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "GATSim is a novel framework that leverages recent advances in large language models and AI agent technologies to simulate urban mobility using generative agents with dedicated cognitive structures."
+  }
+}

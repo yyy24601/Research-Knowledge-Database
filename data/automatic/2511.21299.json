@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2511.21299",
+  "doi": null,
+  "title": "Discovery and recovery of crystalline materials with property-conditioned transformers",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "d276043a77ba157b101e8415",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2511.21299v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.21299v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.21299",
+  "source_sha256": "e5ae69d4446e37c647c6afd8fcf78e4c82b95f72cdc83faf7370f5998b8c8db6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "CrystaLLM- integrates continuous property representations directly into the transformer's attention mechanism",
+    "key_findings": "CrystaLLM- integrates continuous property representations directly into the transformer's attention mechanism"
+  }
+}

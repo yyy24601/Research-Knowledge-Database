@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2502.15813",
+  "doi": null,
+  "title": "Stock Price Prediction Using a Hybrid LSTM-GNN Model: Integrating Time-Series and Graph-Based Analysis",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "cf9233d0144cb3634bdba50a",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2502.15813v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.15813v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.15813",
+  "source_sha256": "6dcdea8d939bddcde0f1f7fb314d40a4c57bab344744c1250c430a94efb34223",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel hybrid model that integrates long-short-term memory networks and Graph Neural Networks to significantly enhance the accuracy of stock market predictions."
+  }
+}

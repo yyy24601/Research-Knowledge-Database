@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2504.14556",
+  "doi": null,
+  "title": "LLM-Enabled In-Context Learning for Data Collection Scheduling in UAV-assisted Sensor Networks",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "d284e92aa8dc89725c8d2873",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2504.14556v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.14556v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.14556",
+  "source_sha256": "6dd24bac9cc824bf2d013f0fc42b2b3ccb279f2c72908d5a8cf3263101011267",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel method for intelligent scheduling and control in UASNETs is proposed.",
+    "research_problem": "In-Context Learning (ICL)-Data Collection Scheduling",
+    "research_question": "In-Context Learning (ICL)-Data Collection Scheduling",
+    "motivation": "A promising direction for intelligent scheduling and control in UASNETs",
+    "novelty": "In-Context Learning (ICL)-Data Collection Scheduling",
+    "conclusion": "A promising direction for intelligent scheduling and control in UASNETs",
+    "key_insight": "In-Context Learning (ICL)-Data Collection Scheduling",
+    "contributions": "In-Context Learning-Data Collection Scheduling",
+    "methodology": "In-Context Learning (ICL)-Data Collection Scheduling",
+    "key_findings": "In-Context Learning-Data Collection Scheduling"
+  }
+}

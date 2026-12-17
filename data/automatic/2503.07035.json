@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2503.07035",
+  "doi": null,
+  "title": "Universal Incremental Learning: Mitigating Confusion from Inter- and Intra-task Distribution Randomness",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "d1166629c7472f03d3b9adcf",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2503.07035v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.07035v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.07035",
+  "source_sha256": "7c69f7e41ab5b0ecf69c02430f9e69f286239429f5a6394e97f3a31e84ad7642",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a framework for Universal Incremental Learning (UIL) that addresses both inter-task and intra-task distribution randomness.",
+    "research_question": "We propose MiCo, a simple yet effective framework for Universal Incremental Learning",
+    "novelty": "We propose MiCo, a simple yet effective framework for Universal Incremental Learning",
+    "conclusion": "We propose MiCo, a simple yet effective framework for Universal Incremental Learning.",
+    "research_gap": "We propose MiCo, a simple yet effective framework for Universal Incremental Learning",
+    "contributions": "We propose MiCo, a simple yet effective framework for Universal Incremental Learning",
+    "key_findings": "We propose MiCo, a simple yet effective framework for Universal Incremental Learning"
+  }
+}

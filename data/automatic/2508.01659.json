@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2508.01659",
+  "doi": null,
+  "title": "From Contrast to Commonality: Audio Commonality Captioning for Enhanced Audio-Text Cross-modal Understanding in Multimodal LLMs",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "d224e4e6237a2565834592d1",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2508.01659v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.01659v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.01659",
+  "source_sha256": "4ca50874ae496d1b1d529318971c644766895ce7ce43042c847b3fc2e9d8e7ba",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel alternative to Audio Commonality Captioning that improves audio-text cross-modal understanding in multimodal LLMs.",
+    "motivation": "A better balance between generalization and task-specific performance in Multimodal LLMs",
+    "conclusion": "A commonality captioning approach that improves audio-text understanding",
+    "key_findings": "Audio Commonality Captioning (ACC) improves audio-text understanding"
+  }
+}

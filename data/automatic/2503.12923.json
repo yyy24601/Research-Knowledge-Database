@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2503.12923",
+  "doi": null,
+  "title": "Lifelong Reinforcement Learning with Similarity-Driven Weighting by Large Models",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "transferability-estimation"
+  ],
+  "paper_id": "d0b813ac65a5c23d8f7db39c",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2503.12923v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.12923v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.12923",
+  "source_sha256": "123301dddf3caf5e0591701df487775c3fd99f7f6e9b2068dcb280c597d4a00b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "SDW significantly outperforms existing lifelong reinforcement learning methods",
+    "conclusion": "SDW significantly outperforms existing lifelong reinforcement learning methods"
+  }
+}

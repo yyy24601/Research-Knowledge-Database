@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2509.00251",
+  "doi": null,
+  "title": "Instruction-Level Weight Shaping: A Framework for Self-Improving AI Agents",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "cea50c353cee1bec03fe30c8",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2509.00251v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.00251v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.00251",
+  "source_sha256": "60600c4f125abc76ff83ba88a731180f14c2c7442b41dc32a892af9397b4af55",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Instruction-Level Weight Shaping",
+    "research_question": "Instruction-Level Weight Shaping",
+    "motivation": "Instruction-Level Weight Shaping",
+    "novelty": "Instruction-Level Weight Shaping",
+    "conclusion": "Instruction-Level Weight Shaping",
+    "key_insight": "Instruction-Level Weight Shaping",
+    "contributions": "Instruction-Level Weight Shaping",
+    "methodology": "Instruction-Level Weight Shaping"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2510.17947",
+  "doi": null,
+  "title": "PLAGUE: Plug-and-play framework for Lifelong Adaptive Generation of Multi-turn Exploits",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "d4c27f65c1183e1f44d049df",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2510.17947v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.17947v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.17947",
+  "source_sha256": "0740eeacb5b4b0337b23ddf569c571fe97d2fb6bf29a3d6e5d6745b7acc15e55",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to address model vulnerability",
+    "conclusion": "PLAGUE is a plug-and-play framework for designing multi-turn attacks"
+  }
+}

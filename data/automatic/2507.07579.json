@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2507.07579",
+  "doi": null,
+  "title": "NexViTAD: Few-shot Unsupervised Cross-Domain Defect Detection via Vision Foundation Models and Multi-Task Learning",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "multi-task-learning"
+  ],
+  "paper_id": "d3b58e1bd3d963f193f8bbae",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2507.07579v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.07579v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.07579",
+  "source_sha256": "ef3230678a0f8c8f1dd52b4b32d685acdf508e45ebc53124a61064e1d337c973",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A few-shot cross-domain anomaly detection",
+    "contributions": "A transformative advance in cross-domain anomaly detection"
+  }
+}

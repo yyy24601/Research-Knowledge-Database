@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2503.08325",
+  "doi": null,
+  "title": "Prototype-based Heterogeneous Federated Learning for Blade Icing Detection in Wind Turbines with Class Imbalanced Data",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "federated-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "d65d971be04d974517030af3",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2503.08325v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.08325v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.08325",
+  "source_sha256": "59fac9ab0396159224c46ce2bd71a8367480b229fea42d27b3d59afbbc974ec0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Detecting wind turbine blade icing",
+    "research_question": "Detecting wind turbine blade icing",
+    "motivation": "To enhance data privacy in detecting wind turbine blade icing"
+  }
+}

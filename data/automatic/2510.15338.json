@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2510.15338",
+  "doi": null,
+  "title": "Proto-Former: Unified Facial Landmark Detection by Prototype Transformer",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "gradient-conflict",
+    "prototype-learning"
+  ],
+  "paper_id": "d2604f0bcf79a991b77cadd9",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2510.15338v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.15338v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.15338",
+  "source_sha256": "d5ffc44337459943f9c4cb5727b95912683d5512ab33b869759842808d6af09c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_gap": "Proto-Former overcomes the limitations of single-dataset training"
+  }
+}

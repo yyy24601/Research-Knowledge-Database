@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2506.19567",
+  "doi": null,
+  "title": "FAF: A Feature-Adaptive Framework for Few-Shot Time Series Forecasting",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "meta-learning"
+  ],
+  "paper_id": "d34db3de5aefafc7b4ea6b51",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2506.19567v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.19567v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.19567",
+  "source_sha256": "d6133b54c6beab8d8bcc68198e5569b07c85bb8cf2b1f58b0255781f9d20c6c7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A meta-learning framework for time series forecasting.",
+    "research_problem": "Feature-Adaptive Time Series Forecasting Framework",
+    "research_question": "Feature-Adaptive Time Series Forecasting Framework",
+    "motivation": "Feature-Adaptive Time Series Forecasting Framework",
+    "novelty": "Feature-Adaptive Time Series Forecasting Framework",
+    "conclusion": "Feature-Adaptive Time Series Forecasting Framework",
+    "research_gap": "Feature-Adaptive Time Series Forecasting Framework",
+    "key_insight": "Feature-Adaptive Time Series Forecasting Framework",
+    "contributions": "Feature-Adaptive Time Series Forecasting Framework",
+    "methodology": "Feature-Adaptive Time Series Forecasting Framework"
+  }
+}

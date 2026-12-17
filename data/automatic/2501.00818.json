@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2501.00818",
+  "doi": null,
+  "title": "SPARNet: Continual Test-Time Adaptation via Sample Partitioning Strategy and Anti-Forgetting Regularization",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "regularization"
+  ],
+  "paper_id": "d28a20fd628cded899673553",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2501.00818v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.00818v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.00818",
+  "source_sha256": "4f0b63e929d9a5517629e5c87f4f50d4bad9cc40dc0d8debbd3b6638e89dc18d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new framework for continuous TTA adaptation.",
+    "research_question": "A new framework named SPARNet",
+    "motivation": "to improve model performance"
+  }
+}

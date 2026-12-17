@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2502.16735",
+  "doi": null,
+  "title": "Least Squares based Estimation of Thevenin Equivalent in Noisy Distribution Grid",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "d5d73d59e3dd4d06d73e66cf",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2502.16735v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.16735v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.16735",
+  "source_sha256": "fc6f3227a242be125f506a887a8e08f091410e960697d673cef54cc70c059c08",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel method for estimating Thevenin equivalent circuits in real-time.",
+    "conclusion": "Thevenin equivalent circuit being seen at each node in distribution grids"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2511.19846",
+  "doi": null,
+  "title": "Face, Whole-Person, and Object Classification in a Unified Space Via The Interleaved Multi-Domain Identity Curriculum",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "d655ac76dda2c6cd8e16c73f",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2511.19846v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.19846v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.19846",
+  "source_sha256": "2cfb82673a74d46e838b6fc73f5a9c0dc7cb76a0ef8380be5e620df71b58ca3c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "We create models that perform four tasks in a single embedding space without incurring substantial catastrophic forgetting",
+    "motivation": "to improve the accuracy of foundation models",
+    "novelty": "We create models that perform four tasks in a single embedding space without incurring substantial catastrophic forgetting",
+    "conclusion": "We create models that perform four tasks in a single embedding space without incurring substantial catastrophic forgetting",
+    "key_insight": "Interleaved Multi-Domain Identity Curriculum",
+    "contributions": "We create models that perform four tasks in a single embedding space without incurring substantial catastrophic forgetting",
+    "methodology": "Interleaved Multi-Domain Identity Curriculum",
+    "key_findings": "We create models that perform four tasks in a single embedding space without incurring substantial catastrophic forgetting"
+  }
+}

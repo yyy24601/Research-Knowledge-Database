@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2509.13196",
+  "doi": "10.1109/fllm67465.2025.11391015",
+  "title": "The Few-shot Dilemma: Over-prompting Large Language Models",
+  "year": 2025,
+  "venue": "3rd International Conference on Foundation and Large Language Models (FLLM)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "d5b18bd50c3a2e2458cd99e2",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2509.13196v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.13196v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.13196",
+  "source_sha256": "af80c51a78deda1d0c2094b63686a59a33cae09d303946aeb9d9e8ff048f6d70",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A few-shot dilemma",
+    "motivation": "To investigate the over-prompting problem in Large Language Models",
+    "novelty": "A few-shot learning framework that leverages three standard few-shot selection methods",
+    "research_gap": "A few-shot dilemma",
+    "key_insight": "A few-shot dilemma",
+    "contributions": "A few-shot dilemma",
+    "methodology": "A prompting framework that leverages three standard few-shot selection methods",
+    "key_findings": "A few-shot dilemma"
+  }
+}

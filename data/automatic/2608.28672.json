@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2608.28672",
+  "doi": null,
+  "title": "FrameScope: Temporal Data Valuation for Stream Active Learning in Autonomous Vehicle Systems",
+  "year": 2025,
+  "venue": "Proceedings of the Tenth ACM/IEEE Symposium on Edge Computing",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "d1c142abefb1b71ce17c3bba",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2608.28672v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.28672v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.28672",
+  "source_sha256": "057f890120f57f1fafcdae0dd9552420065af38d4960c11003e993654b915716",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "FrameScope is a temporal data valuation framework for continuous learning in autonomous vehicles.",
+    "motivation": "A temporal data valuation framework for continuous learning in autonomous vehicles",
+    "novelty": "FrameScope is a temporal data valuation framework for continuous learning in autonomous vehicles.",
+    "conclusion": "FrameScope is a temporal data valuation framework for continuous learning in autonomous vehicles."
+  }
+}

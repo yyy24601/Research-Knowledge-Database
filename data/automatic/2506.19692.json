@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2506.19692",
+  "doi": null,
+  "title": "Leveraging Lightweight Generators for Memory Efficient Continual Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "d4d4b82d49b480a4c62991a4",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2506.19692v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.19692v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.19692",
+  "source_sha256": "3f83b735f08367a94fa7401b728e54d0d3bdfac2d08923220870b4078571bf0d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a lightweight generator based on Singular Value Decomposition to enhance existing continual learning algorithms.",
+    "research_problem": "A lightweight generator based on Singular Value Decomposition",
+    "motivation": "Aim to decrease required memory for memory-based continual learning algorithms",
+    "novelty": "A lightweight generator based on Singular Value Decomposition",
+    "conclusion": "A lightweight generator based on Singular Value Decomposition to enhance existing continual learning methods",
+    "key_insight": "A lightweight generator based on Singular Value Decomposition",
+    "contributions": "A lightweight generator based on Singular Value Decomposition",
+    "methodology": "A-GEM and Experience Replay",
+    "key_findings": "A-GEM and Experience Replay"
+  }
+}

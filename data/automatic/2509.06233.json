@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2509.06233",
+  "doi": null,
+  "title": "O$^3$Afford: One-Shot 3D Object-to-Object Affordance Grounding for Generalizable Robotic Manipulation",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "ce9c23f55bc5815af56eda84",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2509.06233v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.06233v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.06233",
+  "source_sha256": "8fa8ae31e84f49b49bfb0bb44d8409b8ad652dc9848ca69dc18cce12852b3a94",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve robotic manipulation"
+  }
+}

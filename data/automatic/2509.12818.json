@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2509.12818",
+  "doi": null,
+  "title": "Data Scaling Laws for Radiology Foundation Models",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "cd7760b9de642df1a33abe77",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2509.12818v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.12818v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.12818",
+  "source_sha256": "9c0bee61cb1d52ccb42997b905bd22ef9dc8b3efa6f601a3e14df9d761bc7729",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Continuous pretraining of two major encoder paradigms, MedImageInsight (MI2) and RAD-DINO, on chest x-rays from a single institution, utilizing UniCL and a single",
+    "research_problem": "Continuous pretraining of two vision encoders",
+    "research_question": "Continuous pretraining of two vision encoders, MedImageInsight (MI2) and RAD-DINO",
+    "motivation": "to improve the performance of foundation vision encoders",
+    "conclusion": "Continuous pretraining of two vision encoders improves performance",
+    "research_gap": "primarily focused on tasks related to radiology findings",
+    "key_insight": "Continuous pretraining of two vision encoders",
+    "contributions": "Continuous pretraining of two vision encoders",
+    "methodology": "Continuous pretraining of two vision encoders, MedImageInsight (MI2) and RAD-DINO",
+    "key_findings": "Continuous pretraining of two vision encoders, MedImageInsight (MI2) and RAD-DINO"
+  }
+}

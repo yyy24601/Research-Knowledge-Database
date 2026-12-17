@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2509.07622",
+  "doi": null,
+  "title": "MaLei at MultiClinSUM: Summarisation of Clinical Documents using Perspective-Aware Iterative Self-Prompting with LLMs",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "cff790c34f7298ee59dd77c4",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2509.07622v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.07622v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.07622",
+  "source_sha256": "24f29923646fc6e655519a0a27094bf0780d93e0d9c630ee7cdcae8ea995efed",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A perspective-aware ISP for clinical case summaries",
+    "research_problem": "A perspective-aware ISP for clinical report summarization",
+    "research_question": "A perspective-aware ISP for clinical report summarization",
+    "motivation": "to improve communication between patients and clinicians",
+    "conclusion": "A perspective-aware ISP for clinical case summaries",
+    "research_gap": "A perspective-aware ISP for clinical report summarization",
+    "contributions": "Perspective-aware ISP can be deployed for clinical report summarization and support better communication between patients and clinicians"
+  }
+}

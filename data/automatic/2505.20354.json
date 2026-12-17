@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2505.20354",
+  "doi": null,
+  "title": "Rethinking Text-based Protein Understanding: Retrieval or LLM?",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "d13523151d8dafddf0d96ad9",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2505.20354v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.20354v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.20354",
+  "source_sha256": "096ade3bbeff0865afb692a7636aa9c339ff2bc3eb9c129f4400ccf25d28fce7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel evaluation framework based on biological entities for protein-to-text generation.",
+    "research_question": "A novel evaluation framework based on biological entities",
+    "motivation": "to improve the performance of protein-to-text models",
+    "novelty": "A novel evaluation framework based on biological entities",
+    "key_insight": "A novel evaluation framework based on biological entities",
+    "contributions": "A novel evaluation framework based on biological entities",
+    "key_findings": "A novel evaluation framework based on biological entities"
+  }
+}

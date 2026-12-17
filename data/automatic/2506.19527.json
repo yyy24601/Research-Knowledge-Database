@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2506.19527",
+  "doi": null,
+  "title": "KnowMap: Efficient Knowledge-Driven Task Adaptation for LLMs",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "d311e5a3501e8d6fa41da87d",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2506.19527v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.19527v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.19527",
+  "source_sha256": "a0c88fa52f8ba38359b1637e5dd88200a66f0fd1480fac3aa0145f9457f1cad4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel approach to integrating environmental and experiential knowledge into large language models.",
+    "motivation": "To improve LLM task-adapting",
+    "key_findings": "17.71% improvement for the performance of gpt-4-turbo model"
+  }
+}

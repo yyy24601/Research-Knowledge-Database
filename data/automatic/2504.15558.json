@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2504.15558",
+  "doi": null,
+  "title": "Dynamical mean-field analysis of adaptive Langevin diffusions: Replica-symmetric fixed point and empirical Bayes",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "d63ce4b9b7ec02885dc0b6ce",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2504.15558v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.15558v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.15558",
+  "source_sha256": "c42cab8901e58e0427e49d3ae495badbb7367b8d5d33566e105b0938bb1711ec",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A Langevin trajectory for posterior sampling",
+    "key_insight": "A dynamical proof that the replica-symmetric limit for the free energy is exact"
+  }
+}

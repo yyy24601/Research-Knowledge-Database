@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2405.18653",
+  "doi": null,
+  "title": "Recent Advances of Foundation Language Models-based Continual Learning: A Survey",
+  "year": 2025,
+  "venue": "CSUR",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "survey"
+  ],
+  "paper_id": "cf1cfd5bb8a441b36fe9d061",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2405.18653v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.18653v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.18653",
+  "source_sha256": "c32b4ae2302feb98b16e30f4ca47ca2e47afc54e4db5daf864ec09559edeb25a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A systematic review of existing literature on continual learning-based approaches applied to foundation language models.",
+    "motivation": "to describe the current literature on continual learning",
+    "novelty": "LMs can not emulate human-like continuous learning due to catastrophic forgetting",
+    "conclusion": "We analyze the literature on continual learning-based approaches applied to foundation language models.",
+    "research_gap": "systematic taxonomy of existing approaches and a comparison of their performance"
+  }
+}

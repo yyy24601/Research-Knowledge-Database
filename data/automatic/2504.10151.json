@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2504.10151",
+  "doi": null,
+  "title": "Continual learning for rotating machinery fault diagnosis with cross-domain environmental and operational variations",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "d5bc65ae01f62c4b20183601",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2504.10151v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.10151v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.10151",
+  "source_sha256": "02aa8d0ac63b46914fa32b144f751ba9b6108728bce719501b724e384cb26b31",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A continuous deep learning approach that addresses four second-order challenges: catastrophic forgetting, lack of plasticity, forward transfer, and backward transfer.",
+    "key_findings": "High average domain accuracy (up to 88.96%)"
+  }
+}

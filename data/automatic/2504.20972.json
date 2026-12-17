@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2504.20972",
+  "doi": null,
+  "title": "SetKE: Knowledge Editing for Knowledge Elements Overlap",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "d6520d0a5417d0f394998a69",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2504.20972v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.20972v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.20972",
+  "source_sha256": "2b4a65d0e68f2a5655de4f0e7374f4dcfa112ea61b011ca05824cecaf2b60db9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the performance of LLMs",
+    "novelty": "SetKE outperforms existing methods in KEO scenarios on mainstream LLMs"
+  }
+}

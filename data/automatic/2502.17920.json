@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2502.17920",
+  "doi": null,
+  "title": "C-LoRA: Continual Low-Rank Adaptation for Pre-trained Visual Models",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model",
+    "parameter-efficient"
+  ],
+  "paper_id": "d182167acac6895d5c174cc5",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2502.17920v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.17920v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.17920",
+  "source_sha256": "e6f907f7d79ed61de831b542a85743788865f71cf5b7fc69c065f725ca3ca6cc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Continual Low-Rank Adaptation",
+    "research_question": "Continual Low-Rank Adaptation",
+    "motivation": "Continual Low-Rank Adaptation",
+    "novelty": "Continual Low-Rank Adaptation",
+    "conclusion": "Continual Low-Rank Adaptation",
+    "research_gap": "Continual Low-Rank Adaptation",
+    "key_insight": "Continual Low-Rank Adaptation",
+    "contributions": "Continual Low-Rank Adaptation",
+    "methodology": "Continual Low-Rank Adaptation",
+    "key_findings": "Continual Low-Rank Adaptation"
+  }
+}

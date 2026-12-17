@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2602.17680",
+  "doi": null,
+  "title": "BioBridge: Bridging Proteins and Language for Enhanced Biological Reasoning with LLMs",
+  "year": 2025,
+  "venue": "IEEE International Conference on Bioinformatics and Biomedicine (BIBM)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "cfdde2cff3c3c6c9aad2ff4c",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2602.17680v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.17680v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.17680",
+  "source_sha256": "f221641ced8542828ee61f79e5648fedd65e21a43db3c5933a9038f33ac36017",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "BioBridge is a domain-adaptive continual pretraining framework for protein understanding.",
+    "motivation": "BioBridge is a domain-adaptive continual pretraining framework for protein understanding",
+    "novelty": "BioBridge is a domain-adaptive continual pretraining framework for protein understanding",
+    "conclusion": "BioBridge is a domain-adaptive continual pretraining framework for protein understanding",
+    "key_findings": "BioBridge is a domain-adaptive continual pretraining framework for protein understanding"
+  }
+}

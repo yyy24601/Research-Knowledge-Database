@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2508.16832",
+  "doi": null,
+  "title": "Out of Distribution Detection for Efficient Continual Learning in Quality Prediction for Arc Welding",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "d2e4d20d73cc5d353bb30b64",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2508.16832v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.16832v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.16832",
+  "source_sha256": "7f04a56520465c72106b33f7b35f5f17933f6ddf180d2c18777cf0fcfefca14f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We extend the VQ-VAE Transformer architecture to provide a reliable out-of-distribution detection mechanism for fusion welding processes.",
+    "research_problem": "VQ-VAE Transformer architecture",
+    "research_question": "Weld quality prediction in dynamic manufacturing processes",
+    "research_gap": "Weld quality prediction in dynamic manufacturing processes",
+    "key_insight": "VQ-VAE Transformer architecture",
+    "methodology": "VQ-VAE Transformer architecture"
+  }
+}

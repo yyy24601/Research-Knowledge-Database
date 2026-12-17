@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2505.10677",
+  "doi": null,
+  "title": "A Conformal Predictive Measure for Assessing Catastrophic Forgetting",
+  "year": 2025,
+  "venue": "International Conference on Advanced Machine Learning and Data Science (AMLDS)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "cf4038a8b73a4e290840ab7d",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2505.10677v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.10677v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.10677",
+  "source_sha256": "51ade96bbcb29073fbe201b6a99dfff8d5a1143beb53d2e93f9a2bf7b8208509",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new conformal prediction confidence factor (CPCF) is proposed to quantify catastrophic forgetting in continuous learning.",
+    "research_problem": "A novel methodology for assessing catastrophic forgetting in continual learning",
+    "research_question": "A novel methodology for assessing catastrophic forgetting in continual learning",
+    "motivation": "A novel methodology for assessing catastrophic forgetting in continual learning",
+    "novelty": "A novel methodology for assessing catastrophic forgetting in continual learning.",
+    "conclusion": "A novel methodology for assessing catastrophic forgetting in continual learning.",
+    "key_insight": "A novel methodology for assessing catastrophic forgetting in continual learning",
+    "contributions": "A novel methodology for assessing catastrophic forgetting in continual learning",
+    "methodology": "Conformal Prediction Confidence Factor",
+    "key_findings": "A novel methodology for assessing catastrophic forgetting in continual learning"
+  }
+}

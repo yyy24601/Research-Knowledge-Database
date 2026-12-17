@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2509.09935",
+  "doi": null,
+  "title": "SCoDA: Self-supervised Continual Domain Adaptation",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "d548c2e365dab26f9232e585",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2509.09935v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.09935v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.09935",
+  "source_sha256": "2982c3ff04f8a7081bd6005dac838ce4884b056a9d9ec40ebde9e5270f142194",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Self-supervised Continual Domain Adaptation",
+    "research_question": "Self-supervised Continual Domain Adaptation",
+    "motivation": "Self-supervised Continual Domain Adaptation",
+    "novelty": "Self-supervised Continual Domain Adaptation",
+    "conclusion": "Self-supervised Continual Domain Adaptation",
+    "research_gap": "Self-supervised Continual Domain Adaptation",
+    "key_insight": "Self-supervised Continual Domain Adaptation",
+    "contributions": "Self-supervised Continual Domain Adaptation",
+    "methodology": "Self-supervised Continual Domain Adaptation",
+    "key_findings": "Self-supervised Continual Domain Adaptation"
+  }
+}

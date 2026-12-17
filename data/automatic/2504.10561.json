@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2504.10561",
+  "doi": null,
+  "title": "Self-Controlled Dynamic Expansion Model for Continual Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "modular"
+  ],
+  "paper_id": "d11d1ee336a2534bb15ffdaf",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2504.10561v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.10561v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.10561",
+  "source_sha256": "299d8dd6a592a49431641be365f8803c70dde52e3897db0b316c9196585988e1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A self-controlled dynamic expansion model for continuous learning.",
+    "research_problem": "Self-Controlled Dynamic Expansion Model",
+    "research_question": "Self-Controlled Dynamic Expansion Model",
+    "motivation": "to improve model efficacy in continual learning",
+    "novelty": "Self-Controlled Dynamic Expansion Model",
+    "conclusion": "Self-Controlled Dynamic Expansion Model",
+    "research_gap": "Self-Controlled Dynamic Expansion Model",
+    "key_insight": "Self-Controlled Dynamic Expansion Model",
+    "contributions": "Self-Controlled Dynamic Expansion Model",
+    "methodology": "Self-Controlled Dynamic Expansion Model",
+    "key_findings": "Self-Controlled Dynamic Expansion Model"
+  }
+}

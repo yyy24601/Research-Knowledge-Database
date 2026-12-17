@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2509.26082",
+  "doi": null,
+  "title": "Evolutionary Continuous Adaptive RL-Powered Co-Design for Humanoid Chin-Up Performance",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "d5c7a1e872aabcd3c54e5b16",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2509.26082v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.26082v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.26082",
+  "source_sha256": "02becf87d6dc060c656162f5de2a3f8aecffadc9c28575f422f1f731b319f380",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A framework for continuous policy adaptation in robot co-design.",
+    "research_problem": "Evolutionary Continuous Adaptive RL-based Co-Design",
+    "motivation": "to maximize robot design and control",
+    "novelty": "EA-CoRL achieves higher fitness score and broader design space exploration",
+    "conclusion": "EA-CoRL achieves higher fitness score and broader design space exploration",
+    "research_gap": "A framework for continuous policy adaptation in robot co-design",
+    "key_insight": "Evolutionary Continuous Adaptive RL-based Co-Design",
+    "contributions": "Evolutionary Continuous Adaptive RL-based Co-Design",
+    "key_findings": "EA-CoRL achieves higher fitness score and broader design space exploration"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2511.17668",
+  "doi": null,
+  "title": "MedPEFT-CL: Dual-Phase Parameter-Efficient Continual Learning with Medical Semantic Adapter and Bidirectional Memory Consolidation",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "parameter-efficient",
+    "regularization"
+  ],
+  "paper_id": "d2cab203246ccde56c16d85c",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2511.17668v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.17668v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.17668",
+  "source_sha256": "98486b4c66926c116c2cd15ea86be1eef706af745cb6cc9fc28767b46cf4f57a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to address both efficient learning of new tasks and preservation of previous knowledge",
+    "novelty": "A parameter-efficient continual learning framework based on CLIPSeg",
+    "research_gap": "A parameter-efficient continual learning framework based on CLIPSeg"
+  }
+}

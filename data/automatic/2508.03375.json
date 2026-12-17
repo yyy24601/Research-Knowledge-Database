@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2508.03375",
+  "doi": null,
+  "title": "GaitAdapt: Continual Learning for Evolving Gait Recognition",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "d672516a80452929e74cf745",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2508.03375v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.03375v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.03375",
+  "source_sha256": "086c63e4125f0254266c472e33389f32fdeafc0deb7774346dbdfa4bcc1d788b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To improve gait recognition capabilities over time"
+  }
+}

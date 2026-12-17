@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2512.13428",
+  "doi": null,
+  "title": "A Domain-Adapted Lightweight Ensemble for Resource-Efficient Few-Shot Plant Disease Classification",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "domain-adaptation",
+    "few-shot-learning"
+  ],
+  "paper_id": "d19ce7eacc908a2055be7502",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2512.13428v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.13428v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.13428",
+  "source_sha256": "6f1898d64e9239ddccd37c4f1ff473b7e8f286990c42e627df4364de82fb97ca",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A few-shot learning framework for plant leaf diseases",
+    "research_problem": "Accurate and timely identification of plant leaf diseases",
+    "research_question": "Accurate and timely identification of plant leaf diseases",
+    "motivation": "Accurate and timely identification of plant leaf diseases",
+    "conclusion": "A few-shot learning approach for plant leaf diseases",
+    "research_gap": "A few-shot learning approach",
+    "key_insight": "A few-shot learning approach",
+    "contributions": "A few-shot learning approach for plant leaf diseases",
+    "methodology": "A few-shot learning approach",
+    "key_findings": "A few-shot learning framework for plant disease diagnosis"
+  }
+}
