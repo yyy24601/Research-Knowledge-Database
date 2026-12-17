@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2507.04683",
+  "doi": null,
+  "title": "Recovering Plasticity of Neural Networks via Soft Weight Rescaling",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "1752152e5b2cc80f8c34d604",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2507.04683v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.04683v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.04683",
+  "source_sha256": "9e1ba9eed6b6dc501a63159d5ba008524e7d302393e089fd0bf2f2d9d9b4ca65",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose Soft Weight Rescaling (SWR) to prevent unbounded weight growth without losing information.",
+    "research_question": "We propose Soft Weight Rescaling (SWR)"
+  }
+}

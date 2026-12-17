@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2508.15805",
+  "doi": null,
+  "title": "ALAS: Autonomous Learning Agent for Self-Updating Language Models",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "1726567a21b72a4efa1cdc27",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2508.15805v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.15805v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.15805",
+  "source_sha256": "9d8b0b612c3f679881d52ac195543facfc213ac4caade2c17e6bffca9b757561",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "ALAS achieves 90% accuracy on knowledge-updated queries without manual dataset curation",
+    "conclusion": "ALAS achieves 90% accuracy on knowledge-updated queries without manual dataset curation",
+    "contributions": "ALAS self-improves a model on rapidly evolving domains",
+    "key_findings": "ALAS achieves 90% accuracy on knowledge-updated queries without manual dataset curation"
+  }
+}

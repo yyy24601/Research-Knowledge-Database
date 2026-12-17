@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2501.00725",
+  "doi": null,
+  "title": "Automatic Construction of Pattern Classifiers Capable of Continuous Incremental Learning and Unlearning Tasks Based on Compact-Sized Probabilistic Neural Network",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "13b3240ecb3dd1d3d0c95fe8",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2501.00725v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.00725v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.00725",
+  "source_sha256": "c7f6f6f10994d142742701e4e9df229eb5484bc93e41acc3b4d03a71e9b2ff80",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A novel approach to pattern classification"
+  }
+}

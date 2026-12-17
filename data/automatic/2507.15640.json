@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2507.15640",
+  "doi": null,
+  "title": "Data Mixing Agent: Learning to Re-weight Domains for Continual Pre-training",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "1919920717d5744b6b56dfdd",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2507.15640v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.15640v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.15640",
+  "source_sha256": "fae1898cf7b0175492ab73a97f61b7df260ce1c0effba8b8c0875d71dddc5c60",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a framework that learns to re-weight domains without retraining.",
+    "motivation": "to improve large language models"
+  }
+}

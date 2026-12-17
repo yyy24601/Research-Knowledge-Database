@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2512.20291",
+  "doi": null,
+  "title": "Mixture-of-Experts with Gradient Conflict-Driven Subspace Topology Pruning for Emergent Modularity",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "compression",
+    "gradient-conflict",
+    "modular"
+  ],
+  "paper_id": "1a3175d375b4c0db9db605dc",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2512.20291v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.20291v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.20291",
+  "source_sha256": "666c7dadc3ced1a62b2ad61b94156158fa82074b4f3cfc170067ec923b8e801a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "CDSP-MoE is a framework for dynamic expert instantiation in a shared physical subspace.",
+    "motivation": "to improve parameter efficiency"
+  }
+}

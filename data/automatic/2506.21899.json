@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2506.21899",
+  "doi": null,
+  "title": "Advancements and Challenges in Continual Reinforcement Learning: A Comprehensive Review",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "0ffded324fcb8325d0dbefc2",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2506.21899v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.21899v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.21899",
+  "source_sha256": "3ebd41dfb882d7c7ed57a8a6e9a1a5ec279b31328d3a98ffd97a931c8e4278df",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A review of the RL learning paradigm.",
+    "motivation": "to provide a comprehensive overview of the RL learning paradigm",
+    "novelty": "RL agents can acquire and retain useful and reusable knowledge seamlessly",
+    "conclusion": "The paper delves into fundamental aspects of continual reinforcement learning",
+    "contributions": "RL agents to acquire and retain useful and reusable knowledge seamlessly",
+    "key_findings": "RL agents can acquire and retain useful and reusable knowledge seamlessly"
+  }
+}

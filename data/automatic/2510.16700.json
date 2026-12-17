@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2510.16700",
+  "doi": null,
+  "title": "Zero- and One-Shot Data Augmentation for Sentence-Level Dysarthric Speech Recognition in Constrained Scenarios",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "1980e8c1131faaa0651ec368",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2510.16700v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.16700v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.16700",
+  "source_sha256": "4414bd25164abdbc158fa07aa73768629ac159c169ab73ecf7c19ccc7b7601dc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel text-matching data synthesis strategy for dysarthric speech recognition.",
+    "research_question": "The wide-ranging variability in pronunciation among dysarthric speakers",
+    "motivation": "to improve the performance of dysarthria speech recognition",
+    "novelty": "A novel text-matching data synthesis strategy",
+    "conclusion": "A novel text-matching data synthesis strategy",
+    "contributions": "Improves the performance of dysarthric speech recognition",
+    "methodology": "text-matching data synthesis",
+    "key_findings": "A novel text-matching data synthesis strategy"
+  }
+}

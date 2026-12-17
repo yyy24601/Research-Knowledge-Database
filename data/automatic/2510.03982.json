@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2510.03982",
+  "doi": null,
+  "title": "Data-driven Practical Stabilization of Nonlinear Systems via Chain Policies: Sample Complexity and Incremental Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "13fcdc78b63c3609ba63c5b0",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2510.03982v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.03982v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.03982",
+  "source_sha256": "f00939396f6b2214e805173d26a77f87a0af22037b4c5f532a4011dbba34fa03",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "We only assume the system to be locally Lipschitz"
+  }
+}

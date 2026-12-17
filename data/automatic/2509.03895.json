@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2509.03895",
+  "doi": null,
+  "title": "Attn-Adapter: Attention Is All You Need for Online Few-shot Learner of Vision-Language Model",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "131c4fafaa8b470a7f820305",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2509.03895v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.03895v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.03895",
+  "source_sha256": "960b20d966166693766578037a10a7aa9e58afb0e4730f48d01f1e089fd70b54",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To overcome computationally intensive offline fine-tuning using prompt learning"
+  }
+}

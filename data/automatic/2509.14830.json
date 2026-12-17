@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2509.14830",
+  "doi": null,
+  "title": "ProtoMedX: Towards Explainable Multi-Modal Prototype Learning for Bone Health Classification",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "1a2ab8596ef6c0b5d5ac1978",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2509.14830v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.14830v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.14830",
+  "source_sha256": "622de6d9bac94839f6a6b8134a9ae8eb94b37caf717e046b6b0ed387c4c3c5b1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the accuracy of DEXA/X-ray vision"
+  }
+}

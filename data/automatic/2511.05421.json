@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2511.05421",
+  "doi": null,
+  "title": "Sharing the Learned Knowledge-base to Estimate Convolutional Filter Parameters for Continual Image Restoration",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "16dbffebcd70a3b763773ce9",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2511.05421v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.05421v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.05421",
+  "source_sha256": "636d45721c50be4214bdc73e11ca1125ce7c085219a9ab2d9a7c55dd4c710b11",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to adapt knowledge from previous restoration tasks",
+    "novelty": "Adapting knowledge from previous restoration tasks without touching the main backbone architecture",
+    "research_gap": "Regularization-based methods are unsuitable for restoration",
+    "methodology": "A simple modification of the convolution layer"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2503.05405",
+  "doi": "10.1145/3706598.3713603",
+  "title": "Continual Human-in-the-Loop Optimization",
+  "year": 2025,
+  "venue": "Proceedings of the  CHI Conference on Human Factors in Computing Systems",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "bayesian-learning"
+  ],
+  "paper_id": "13a976a64817e2a73d74fb43",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2503.05405v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.05405v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.05405",
+  "source_sha256": "c1550b44233320033f778bbfd33bc6a1ebe40cbc85ff33eff306eef1d32ad6b8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Continual Human-in-the-Loop Optimization",
+    "research_question": "Continual Human-in-the-Loop Optimization",
+    "motivation": "Continual Human-in-the-Loop Optimization",
+    "novelty": "Continual Human-in-the-Loop Optimization",
+    "conclusion": "Continual Human-in-the-Loop Optimization",
+    "key_insight": "Continual Human-in-the-Loop Optimization",
+    "contributions": "Continual Human-in-the-Loop Optimization",
+    "methodology": "Continual Human-in-the-Loop Optimization",
+    "key_findings": "Continual Human-in-the-Loop Optimization"
+  }
+}

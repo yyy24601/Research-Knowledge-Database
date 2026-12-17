@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2511.05078",
+  "doi": null,
+  "title": "Reasoning-Guided Claim Normalization for Noisy Multilingual Social Media Posts",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "19b869edfb2ccbd93de50c6d",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2511.05078v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.05078v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.05078",
+  "source_sha256": "9545f4668e8ecc0883b16821e7417d2f4c39d79a1be889b8353964596eb64fb9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a system for multilingual claim normalization for multilingual misinformation detection.",
+    "contributions": "Normalization for multilingual misinformation detection"
+  }
+}

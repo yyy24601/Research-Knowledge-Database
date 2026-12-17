@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2512.10637",
+  "doi": "10.1109/icctech66294.2025.00028",
+  "title": "Adaptive Intrusion Detection System Leveraging Dynamic Neural Models with Adversarial Learning for 5G/6G Networks",
+  "year": 2025,
+  "venue": "4th International Conference on Computer Technologies (ICCTech)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "1789e481b6d060bd66aafacd",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2512.10637v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.10637v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.10637",
+  "source_sha256": "7d0573ad93115f34995c9d0c04eb29b8949b6dd783a74cfd35a7c0748cc9ce21",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A framework for adversarial training and dynamic neural networks in 5G/6G networks",
+    "motivation": "A framework for detecting threats in 5G/6G networks",
+    "contributions": "A framework for detecting and responding to threats in 5G/6G networks"
+  }
+}

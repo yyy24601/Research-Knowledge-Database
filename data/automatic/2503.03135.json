@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2503.03135",
+  "doi": null,
+  "title": "Bridging Molecular Graphs and Large Language Models",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "13673815ef0a3608d0db7543",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2503.03135v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.03135v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.03135",
+  "source_sha256": "698ff33a3105e78288e9ef5b28d08a859f91120d3ae9d4d4b214e2664a8d33e1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Graph2Token is an efficient solution that aligns graph tokens to LLM tokens.",
+    "motivation": "To bridge the gap between large language models and molecular structures",
+    "conclusion": "Graph2Token is an efficient solution that aligns graph tokens to LLM tokens."
+  }
+}

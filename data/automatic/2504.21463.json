@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2504.21463",
+  "doi": null,
+  "title": "RWKV-X: A Linear Complexity Hybrid Language Model",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "18205be015c7142254cd0546",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2504.21463v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.21463v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.21463",
+  "source_sha256": "4c348c3ae2651758dc5ff885d2636b4712fc41f1585a083be53e3ffde604eb70",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the efficiency of RWKV for short-range modeling"
+  }
+}

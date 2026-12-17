@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2511.15704",
+  "doi": null,
+  "title": "In-N-On: Scaling Egocentric Manipulation with in-the-wild and on-task Data",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "domain-adaptation",
+    "few-shot-learning"
+  ],
+  "paper_id": "0fcb14673b6086dca6dae3a7",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2511.15704v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.15704v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.15704",
+  "source_sha256": "8da9f83060b18f24d094f7e2b3e5d6b6db7b6165ba416dc705010c2e449e5ab3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to learn a large egocentric language-conditioned flow matching policy",
+    "contributions": "Scalable recipe for collecting and using egocentric data"
+  }
+}

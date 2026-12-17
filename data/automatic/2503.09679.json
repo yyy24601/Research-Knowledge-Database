@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2503.09679",
+  "doi": null,
+  "title": "DRESS: Disentangled Representation-based Self-Supervised Meta-Learning for Diverse Tasks",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "meta-learning"
+  ],
+  "paper_id": "10ba1d7f28b4f6ef569d3269",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2503.09679v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.09679v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.09679",
+  "source_sha256": "439080031236081b27358144eb34244148a660de978207512f1a5aefdea8c231",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "meta-learning fails to stand out in few-shot learning experiments",
+    "motivation": "to reinvigorate interest in meta-learning for solving few-shot learning tasks",
+    "contributions": "meta-learning fails to stand out in few-shot learning experiments"
+  }
+}

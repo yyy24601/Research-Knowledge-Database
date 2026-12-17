@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2511.18987",
+  "doi": null,
+  "title": "Dynamic Mixture of Experts Against Severe Distribution Shifts",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "modular"
+  ],
+  "paper_id": "143638d4dd776a9bf5cf41b2",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2511.18987v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.18987v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.18987",
+  "source_sha256": "02412ef109352bb99ee8d6f1dea8c4bc0fe97fbd44c51211c9255a64b4b45129",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A dynamic mixture-of-experts architecture for continuous and reinforcement learning.",
+    "motivation": "to evaluate a DynamicMoE approach for continual and reinforcement learning environments",
+    "novelty": "Unlike neural networks, biological brains maintain plasticity through capacity growth"
+  }
+}

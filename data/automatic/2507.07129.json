@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2507.07129",
+  "doi": null,
+  "title": "Growing Transformers: Modular Composition and Layer-wise Expansion on a Frozen Substrate",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "modular"
+  ],
+  "paper_id": "0f7ab2879f11ba3f0306d20c",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2507.07129v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.07129v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.07129",
+  "source_sha256": "0143fc1e86885c703eb5b6323c20d786441a875feebf88092b80bd60d88f4af9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A constrained training regime for decoder-only Transformers.",
+    "research_problem": "A constrained training regime for decoder-only Transformers",
+    "motivation": "To demonstrate the viability of a constrained training regime for decoder-only Transformers.",
+    "novelty": "A constrained training regime for decoder-only Transformers",
+    "conclusion": "A constrained training regime for decoder-only Transformers",
+    "research_gap": "A constrained training regime for decoder-only Transformers",
+    "key_insight": "A constrained training regime for decoder-only Transformers",
+    "methodology": "A constrained training regime for decoder-only Transformers",
+    "key_findings": "A constrained training regime for decoder-only Transformers"
+  }
+}

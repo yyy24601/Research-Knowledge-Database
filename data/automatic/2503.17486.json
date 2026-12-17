@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2503.17486",
+  "doi": null,
+  "title": "ProtoGS: Efficient and High-Quality Rendering with 3D Gaussian Prototypes",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "159142d4a84d3fc9558970ac",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2503.17486v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.17486v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.17486",
+  "source_sha256": "4450be669f2792e0c09085487f92548eebe7b1f16178b5b61080831aecb43de1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "ProtoGS is a novel Gaussian prototype learning method for 3D rendering.",
+    "conclusion": "ProtoGS outperforms existing methods",
+    "key_findings": "ProtoGS outperforms existing methods"
+  }
+}

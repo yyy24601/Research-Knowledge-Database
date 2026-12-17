@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2508.04368",
+  "doi": null,
+  "title": "Continual Multiple Instance Learning for Hematologic Disease Diagnosis",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "19c09e0e53fc937b0e823d2b",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2508.04368v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.04368v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.04368",
+  "source_sha256": "1263bbca3f1449aa4dae5eb5b8e7536add06ce7652dc456d148c1ef322e82df8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel continuous learning method for multiple instance learning.",
+    "research_problem": "Continuous learning for multiple instance learning",
+    "research_question": "We propose the first continual learning method tailored specifically to multiple instance learning (MIL)",
+    "motivation": "to train models without catastrophic forgetting",
+    "novelty": "We propose the first continual learning method tailored specifically to multiple instance learning (MIL)",
+    "conclusion": "We propose the first continual learning method tailored specifically to multiple instance learning",
+    "research_gap": "state-of-the-art methods",
+    "contributions": "Continuous learning for multiple instance learning",
+    "key_findings": "We propose the first continual learning method tailored specifically to multiple instance learning"
+  }
+}

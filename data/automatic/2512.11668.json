@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2512.11668",
+  "doi": null,
+  "title": "Bridging Streaming Continual Learning via In-Context Large Tabular Models",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "10a8a4cf8be9f67302cf6418",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2512.11668v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.11668v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.11668",
+  "source_sha256": "166bafee27fccfe05de3eba2333807cc8c654abb51b2ec9aba6ee555dd8883fa",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a bridge between Streaming Continual Learning and Streaming Stream Learning."
+  }
+}

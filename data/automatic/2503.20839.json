@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2503.20839",
+  "doi": null,
+  "title": "TAR: Teacher-Aligned Representations via Contrastive Learning for Quadrupedal Locomotion",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "representation"
+  ],
+  "paper_id": "19467950b6bab4041d562129",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2503.20839v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.20839v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.20839",
+  "source_sha256": "6797ab6ff739cd98544392d238c5f82339843403da29350c3ff4a97cc7a41438",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose Teacher-Aligned Representations via Contrastive Learning (TAR) to bridge the gap between privileged information and self-supervised contrastive learning to bridge the gap in adaptive locomotion.",
+    "research_problem": "Teacher-Aligned Representations via Contrastive Learning",
+    "research_question": "We propose Teacher-Aligned Representations via Contrastive Learning (TAR)",
+    "motivation": "to bridge the gap between privileged information and self-supervised contrastive learning",
+    "conclusion": "We propose Teacher-Aligned Representations via Contrastive Learning (TAR)",
+    "key_insight": "Teacher-Aligned Representations via Contrastive Learning",
+    "contributions": "Teacher-Aligned Representations via Contrastive Learning",
+    "methodology": "Teacher-Aligned Representations via Contrastive Learning",
+    "key_findings": "TAR bridges the gap between privileged information and self-supervised contrastive learning"
+  }
+}

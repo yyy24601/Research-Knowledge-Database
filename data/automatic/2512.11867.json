@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2512.11867",
+  "doi": null,
+  "title": "On the Dangers of Bootstrapping Generation for Continual Learning and Beyond",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "167ed679c769e4d3be2ec2f1",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2512.11867v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.11867v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.11867",
+  "source_sha256": "fd6fe8eed83b5cb3027c9f9560c79a75e4b2f55b2b8717038892f79df445837d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new approach to the problem of continuous learning by examining the effects of repeated training on synthetic data.",
+    "research_problem": "Synthetic data in continual learning",
+    "research_question": "The consequences of repeated training on synthetic data for training models",
+    "motivation": "To investigate the consequences of repeated training on synthetic data for training models.",
+    "contributions": "The use of synthetic data in continual learning"
+  }
+}

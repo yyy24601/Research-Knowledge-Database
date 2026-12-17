@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2506.08983",
+  "doi": null,
+  "title": "Online Learning Control Strategies for Industrial Processes with Application for Loosening and Conditioning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "0effe6d82dc4db61d6233562",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2506.08983v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.08983v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.08983",
+  "source_sha256": "b19ad48af92520e54439b88a7eef4240f066cf37b56c7c4f9d1b2212a2c365b1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel adaptive Koopman Model Predictive Control framework",
+    "research_question": "A novel adaptive Koopman Model Predictive Control framework",
+    "motivation": "A novel adaptive Koopman Model Predictive Control framework",
+    "novelty": "A novel adaptive Koopman Model Predictive Control framework",
+    "conclusion": "A novel adaptive Koopman Model Predictive Control framework",
+    "research_gap": "A novel adaptive Koopman Model Predictive Control framework",
+    "key_insight": "A novel adaptive Koopman Model Predictive Control framework",
+    "contributions": "A novel adaptive Koopman Model Predictive Control framework",
+    "methodology": "A novel adaptive Koopman Model Predictive Control framework",
+    "key_findings": "A novel adaptive Koopman Model Predictive Control framework"
+  }
+}

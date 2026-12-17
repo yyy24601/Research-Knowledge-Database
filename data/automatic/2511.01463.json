@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2511.01463",
+  "doi": null,
+  "title": "HMVLM: Human Motion-Vision-Lanuage Model via MoE LoRA",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "168c390521f5725c81741268",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2511.01463v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.01463v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.01463",
+  "source_sha256": "0b64c74430e1a8ee6a09c65854436525282be52a0e6f92c172d8b9e94cc10c65",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Human Motion-Vision-Language Model",
+    "motivation": "to address the modality gap between human motion and text",
+    "conclusion": "We propose the Human Motion-Vision-Language Model (HMVLM)",
+    "key_insight": "Human Motion-Vision-Language Model",
+    "contributions": "Human Motion-Vision-Language Model",
+    "methodology": "Human Motion-Vision-Language Model",
+    "key_findings": "We propose the Human Motion-Vision-Language Model (HMVLM)"
+  }
+}

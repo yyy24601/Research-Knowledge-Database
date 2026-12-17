@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2504.02322",
+  "doi": null,
+  "title": "Distributed Log-driven Anomaly Detection System based on Evolving Decision Making",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "1a2e85166efc35f93eec3b5d",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2504.02322v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.02322v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.02322",
+  "source_sha256": "95a8fb0e9af4139b4b39687e0246a7aec35b64a63993f83878be1148d92f93e9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve cybersecurity defenses"
+  }
+}

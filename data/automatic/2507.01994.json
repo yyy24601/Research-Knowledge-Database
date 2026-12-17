@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2507.01994",
+  "doi": null,
+  "title": "Curated Collaborative AI Edge with Network Data Analytics for B5G/6G Radio Access Networks",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "0f8d9adc7ca9df680de78ca7",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2507.01994v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.01994v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.01994",
+  "source_sha256": "6df6a22d2e630b7c20f35fac03d340963d35fb203ad73be55ad90bb67ab7d875",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel approach to minimizing energy consumption and operational costs in 5G networks.",
+    "motivation": "to reduce operational costs",
+    "novelty": "A novel approach to minimizing energy consumption and operational costs in 5G networks",
+    "research_gap": "RAN split options do not fully harness data potential",
+    "contributions": "Enhanced efficiency and cost-effectiveness",
+    "methodology": "Curated Collaborative Learning (CCL) framework"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2502.00633",
+  "doi": null,
+  "title": "Lipschitz Lifelong Monte Carlo Tree Search for Mastering Non-Stationary Tasks",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "1348f099a718787f3cac6868",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2502.00633v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.00633v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.00633",
+  "source_sha256": "cefb69bd37f94341fcc93f94897c484bc6355263bd33913fbd05890e2f1aadd0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "LiZero for lifelong planning using MCTS",
+    "research_question": "LiZero for Lipschitz lifelong planning using MCTS",
+    "motivation": "A novel concept of adaptive UCT",
+    "research_gap": "A novel concept of adaptive UCT",
+    "key_insight": "LiZero for Lipschitz lifelong planning using MCTS",
+    "contributions": "LiZero for lifelong planning using MCTS",
+    "methodology": "LiZero for Lipschitz lifelong planning using MCTS"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2502.21321",
+  "doi": null,
+  "title": "LLM Post-Training: A Deep Dive into Reasoning Large Language Models",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "113b6e9cad633199d8763414",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2502.21321v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.21321v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.21321",
+  "source_sha256": "f66b7c9707e9dab198ff15859ffe5c5fbda41fecd97280c586be179f87950ea4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A systematic exploration of post-training methods in large language models.",
+    "research_question": "A systematic exploration of post-training methodologies",
+    "motivation": "to achieve further breakthroughs",
+    "conclusion": "A systematic exploration of post-training methodologies",
+    "contributions": "A systematic exploration of post-training methodologies",
+    "key_findings": "A systematic exploration of post-training methodologies",
+    "future_work": "A systematic exploration of post-training methodologies"
+  }
+}

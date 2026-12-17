@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2505.13308",
+  "doi": null,
+  "title": "Seek in the Dark: Reasoning via Test-Time Instance-Level Policy Gradient in Latent Space",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "1048cc7961e1070742b85cac",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2505.13308v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.13308v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.13308",
+  "source_sha256": "3fc72a8fa5e921b789a84f039fe9dcbecb480a9de5ce8fa00dda5b5c3b33218b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A novel framework for enhancing reasoning capabilities of Large Language Models"
+  }
+}

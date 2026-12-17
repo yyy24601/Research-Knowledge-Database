@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2501.18128",
+  "doi": null,
+  "title": "Unraveling the Capabilities of Language Models in News Summarization",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "1a0a416d1a9b3f80f09e24b3",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2501.18128v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.18128v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.18128",
+  "source_sha256": "c4a83eb98963b3c154462f1815e2332dc41b1329aca81e5355c98b963f87a836",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A comprehensive benchmarking of 20 language models for the news summarization task.",
+    "research_problem": "A comprehensive benchmarking of 20 recent language models for the news summarization task.",
+    "motivation": "to evaluate language models for news summarization",
+    "contributions": "A comprehensive benchmarking of 20 recent language models",
+    "key_findings": "A comprehensive benchmarking of 20 recent language models"
+  }
+}

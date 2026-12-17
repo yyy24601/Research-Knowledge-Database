@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2502.14762",
+  "doi": null,
+  "title": "Unlocking [CLS] Features for Continual Post-Training",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "10ee66285d6fc51876cf653a",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2502.14762v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.14762v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.14762",
+  "source_sha256": "a1853a9866005a92d8aceb76aad8ccac0d1b6e1ea689c6b2bdf527b0ebd72105",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to achieve state-of-the-art performance",
+    "novelty": "8 times fewer parameters",
+    "research_gap": "8 times fewer parameters compared to prior methods",
+    "key_findings": "8 times fewer parameters compared to prior methods"
+  }
+}

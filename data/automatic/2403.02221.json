@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2403.02221",
+  "doi": null,
+  "title": "TPLLM: A Traffic Prediction Framework Based on Pretrained Large Language Models",
+  "year": 2025,
+  "venue": "Applied Soft Computing",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "0f9a772b7e4747185aac1f51",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2403.02221v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.02221v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.02221",
+  "source_sha256": "b82487f05f36d83f4666e4d9aaebe8f83768867bdd7525f9ea879844f626d512",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We introduce TPLLM, a novel traffic prediction framework leveraging large language models.",
+    "motivation": "To develop a novel traffic prediction framework leveraging Large Language Models",
+    "conclusion": "We introduce TPLLM, a novel traffic prediction framework leveraging Large Language Models."
+  }
+}

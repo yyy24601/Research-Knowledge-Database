@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2506.17339",
+  "doi": null,
+  "title": "AI is the Strategy: From Agentic AI to Autonomous Business Models onto Strategy in the Age of AI",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "14b8be6f4dba0ef355f35e76",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2506.17339v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.17339v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.17339",
+  "source_sha256": "4c0b431c6589e0f74ccc5e4355c8e89a873a53e91db98c6cf8e2f91350ac9128",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new paradigm for management in the age of agentic AI.",
+    "research_question": "The evolution from augmented to autonomous business models",
+    "key_findings": "The evolution from augmented to autonomous business models"
+  }
+}
