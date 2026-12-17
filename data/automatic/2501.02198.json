@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2501.02198",
+  "doi": null,
+  "title": "Fresh-CL: Feature Realignment through Experts on Hypersphere in Continual Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "modular"
+  ],
+  "paper_id": "363806286625b2941880dd52",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2501.02198v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.02198v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.02198",
+  "source_sha256": "f54988d0eb7012720c152c0b5a5c2787ecae78740cd8421c58232faeeba8b287",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a dynamic extension of ETF through mixture of experts to improve feature representation in continuous learning scenarios.",
+    "research_problem": "Feature Realignment through Experts on hyperSpHere in Continual Learning",
+    "research_question": "We propose a dynamic extension of ETF through mixture of experts to enhance feature representation in continual learning scenarios",
+    "motivation": "Feature Realignment through Experts on hyperSpHere in Continual Learning",
+    "novelty": "Feature Realignment through Experts on hyperSpHere in Continual Learning",
+    "conclusion": "We propose a dynamic extension of ETF through mixture of experts to enhance feature representation in continual learning scenarios.",
+    "key_insight": "Feature Realignment through Experts on hyperSpHere in Continual Learning",
+    "contributions": "Feature Realignment through Experts on hyperSpHere in Continual Learning",
+    "methodology": "Feature Realignment through Experts on hyperSpHere in Continual Learning",
+    "key_findings": "2% improvement in accuracy compared to the strongest baseline"
+  }
+}

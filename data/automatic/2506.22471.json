@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2506.22471",
+  "doi": null,
+  "title": "Continual Learning for Wireless Channel Prediction",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "37c17e7be2b68f29d8e489a9",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2506.22471v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.22471v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.22471",
+  "source_sha256": "eedcca273be7a9f4c50de25a0af3b02293552f40be96c8abf07f3b37e8efdae5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A continuous-learning problem in 3GPP urban micro scenarios.",
+    "research_problem": "Continuous-learning channel-prediction",
+    "motivation": "to improve channel-prediction"
+  }
+}

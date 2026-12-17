@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2510.10719",
+  "doi": null,
+  "title": "SS-DPPN: A self-supervised dual-path foundation model for the generalizable cardiac audio representation",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "39b8acce9d55d3672381d02c",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2510.10719v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.10719v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.10719",
+  "source_sha256": "2f77890b06be7df5248faa30c3e4b1ffb01a07e4eba44d11ae1b123420b97609",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Self-Supervised Dual-Path Prototypical Network",
+    "motivation": "A foundation model for cardiac audio representation and classification",
+    "conclusion": "Self-Supervised Dual-Path Prototypical Network",
+    "key_insight": "Self-Supervised Dual-Path Prototypical Network",
+    "contributions": "Self-Supervised Dual-Path Prototypical Network",
+    "methodology": "Self-Supervised Dual-Path Prototypical Network"
+  }
+}

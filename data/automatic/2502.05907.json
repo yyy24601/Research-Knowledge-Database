@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2502.05907",
+  "doi": null,
+  "title": "EvolvingAgent: Curriculum Self-evolving Agent with Continual World Model for Long-Horizon Tasks",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "32c8794fdba5667638faee96",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2502.05907v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.05907v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.05907",
+  "source_sha256": "2c0da6d7e0c5a5f38e1517239884d10de235cc973e888fd4b5188edf303a1d4d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Completing Long-Horizon tasks in open-ended worlds",
+    "motivation": "to improve long-horizon tasks",
+    "key_findings": "a continual World Model"
+  }
+}

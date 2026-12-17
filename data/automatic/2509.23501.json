@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2509.23501",
+  "doi": null,
+  "title": "The Impact of Role Design in In-Context Learning for Large Language Models",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "345d3153b0b3c8e16d9414e9",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2509.23501v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.23501v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.23501",
+  "source_sha256": "d9ce5ff2f9e207adfc77fed2dad6a57fc336c2ebba8aefd047f1f2c22d0d5052",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A study of the role-based prompt structure in a few-shot and zero-shot learning scenario.",
+    "research_problem": "A study of the impact of role configurations in zero-shot and few-shot learning scenarios",
+    "research_question": "The impact of role configurations in zero-shot and few-shot learning scenarios",
+    "motivation": "to improve LLM performance",
+    "novelty": "A study of the impact of role configurations in zero-shot and few-shot learning scenarios",
+    "conclusion": "The role-based prompt structuring can enhance LLM performance",
+    "key_insight": "A study of role-based prompt structuring in a few-shot and zero-shot learning scenario.",
+    "contributions": "The impact of role configurations in prompts",
+    "methodology": "Role-based prompt structuring",
+    "key_findings": "The role-based prompt structuring of Large Language Models"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2510.06274",
+  "doi": null,
+  "title": "Bridging Reasoning to Learning: Unmasking Illusions using Complexity Out of Distribution Generalization",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "31f6927b09d1a773c04d0a6d",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2510.06274v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.06274v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.06274",
+  "source_sha256": "082526e24e587b0518265fbe876acb2c191300e7258db2bd223dfe8d8b284bcb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Complexity Out of Distribution (Complexity OoD) generalization is a framework and problem setting to define and measure reasoning ability.",
+    "research_problem": "Complexity Out of Distribution",
+    "research_question": "Complexity Out of Distribution",
+    "motivation": "Complexity Out of Distribution (Complexity OoD) generalization",
+    "novelty": "Complexity Out of Distribution",
+    "conclusion": "Complexity Out of Distribution (Complexity OoD) generalization",
+    "key_insight": "Complexity Out of Distribution",
+    "contributions": "Complexity Out of Distribution",
+    "methodology": "Complexity Out of Distribution",
+    "key_findings": "Complexity Out of Distribution (Complexity OoD) generalization"
+  }
+}

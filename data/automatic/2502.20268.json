@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2502.20268",
+  "doi": null,
+  "title": "Large Language Models as Attribution Regularizers for Efficient Model Training",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "39b530212d69adb90d0c1326",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2502.20268v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.20268v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.20268",
+  "source_sha256": "a1faea00007bfbc3e0eb718c24bb2cced78cc20d60bff731d1c402ee38a52327",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve learning efficiency and model robustness",
+    "conclusion": "We propose attribution-matching regularization for training small networks.",
+    "research_gap": "We propose attribution-matching regularization for LLMs.",
+    "contributions": "We propose attribution-matching regularization for training small networks."
+  }
+}

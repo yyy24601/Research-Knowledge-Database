@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2506.09800",
+  "doi": null,
+  "title": "Reinforced Refinement with Self-Aware Expansion for End-to-End Autonomous Driving",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "modular"
+  ],
+  "paper_id": "3271a8f675b637dfbb58154f",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2506.09800v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.09800v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.09800",
+  "source_sha256": "4958d3df2a5836f31bcd087550e83068a7c0ff3fe24a912116833ff42ec97fdd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Reinforced Refinement with Self-aware Expansion (R2SE) is a novel learning pipeline that constantly refines hard domain while maintaining generalizable driving policy for model-agnostic end-",
+    "research_problem": "Reinforced Refinement with Self-aware Expansion",
+    "research_question": "Reinforced Refinement with Self-aware Expansion",
+    "motivation": "Reinforced Refinement with Self-aware Expansion",
+    "novelty": "Reinforced Refinement with Self-aware Expansion",
+    "conclusion": "Reinforced Refinement with Self-aware Expansion",
+    "research_gap": "Reinforced Refinement with Self-aware Expansion",
+    "key_insight": "Reinforced Refinement with Self-aware Expansion",
+    "contributions": "Reinforced Refinement with Self-aware Expansion",
+    "methodology": "Reinforced Refinement with Self-aware Expansion",
+    "key_findings": "Reinforced Refinement with Self-aware Expansion"
+  }
+}

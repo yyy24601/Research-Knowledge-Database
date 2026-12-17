@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2506.18789",
+  "doi": null,
+  "title": "Shift Happens: Mixture of Experts based Continual Adaptation in Federated Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "modular"
+  ],
+  "paper_id": "35c2ca6dff7b5a6e9158d08b",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2506.18789v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.18789v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.18789",
+  "source_sha256": "3aca70ebc931815dd8e25185da9c673669d0b73018fd8b734a6744f2cc120413",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A scalable, privacy-preserving middleware solution for Federated Learning"
+  }
+}

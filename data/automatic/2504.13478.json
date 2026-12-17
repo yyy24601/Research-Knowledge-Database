@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2504.13478",
+  "doi": null,
+  "title": "Safety Monitoring for Learning-Enabled Cyber-Physical Systems in Out-of-Distribution Scenarios",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "3a14207f57f65b552a402c07",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2504.13478v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.13478v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.13478",
+  "source_sha256": "a2c69c2602f9c1184d12f078509da272185de91a26738979f886557730ac1a1f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel combination of adaptive conformal prediction and incremental learning for safety monitoring.",
+    "research_problem": "A novel combination of adaptive conformal prediction and incremental learning for safety monitoring",
+    "motivation": "To monitor the safety of learning-enabled cyber-physical systems",
+    "novelty": "We achieve high recall and timeliness while reducing loss in precision",
+    "research_gap": "A novel combination of adaptive conformal prediction and incremental learning for safety monitoring",
+    "key_insight": "A novel combination of adaptive conformal prediction and incremental learning for safety monitoring",
+    "contributions": "We achieve high recall and timeliness while reducing loss in precision",
+    "methodology": "A novel combination of adaptive conformal prediction and incremental learning"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2512.01258",
+  "doi": null,
+  "title": "Efficient Hyperparameter Search for Non-Stationary Model Training",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "31bc81511972465c4d25f985",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2512.01258v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.01258v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.01258",
+  "source_sha256": "88efd2ead93082ef8e4c18f918ccb53f6e9134438a76753c3a0a0b7e712a847e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a two-stage paradigm to reduce the cost of hyperparameter search for optimal configurations.",
+    "research_problem": "A two-stage paradigm to reduce the cost of model training for recommendation and advertising systems",
+    "research_question": "A two-stage paradigm to reduce the cost of model training for recommendation and advertising systems",
+    "motivation": "to reduce the cost of model training",
+    "novelty": "A two-stage paradigm to reduce the cost of model training for recommendation and advertising systems",
+    "research_gap": "A two-stage paradigm to reduce the cost of model training for recommendation and advertising systems",
+    "key_insight": "A two-stage paradigm to reduce the cost of model training for recommendation and advertising systems",
+    "contributions": "A two-stage paradigm to reduce the cost of model training for recommendation and advertising systems",
+    "methodology": "A two-stage paradigm to reduce the cost of model training for recommendation and advertising systems",
+    "key_findings": "A two-stage paradigm to reduce the cost of model training for recommendation and advertising systems"
+  }
+}

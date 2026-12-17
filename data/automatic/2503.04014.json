@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2503.04014",
+  "doi": null,
+  "title": "Dexterous Grasping with Real-World Robotic Reinforcement Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "390f3fb8f0d24448b3772d3c",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2503.04014v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.04014v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.04014",
+  "source_sha256": "9cd2a022a677db0e264c5523635da93c7313383231b9239a42b9b08c54adad35",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Dexterous grasping in the real world",
+    "motivation": "To train robots in real-world environments to acquire dexterous grasping skills"
+  }
+}

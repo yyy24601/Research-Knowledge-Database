@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2508.04665",
+  "doi": null,
+  "title": "Perch 2.0: The Bittern Lesson for Bioacoustics",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "33345596932a4d9c1e7bf30f",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2508.04665v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.04665v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.04665",
+  "source_sha256": "d803fc2f2964a37a0e959d3c8253a4426bd59a67a9ae05f5f6bdcb93c4cf3eb1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel avian species classification model for bioacoustics.",
+    "research_problem": "a robust pre-training task for bioacoustics",
+    "motivation": "to improve the performance of the model",
+    "novelty": "a robust pre-training task for bioacoustics",
+    "key_insight": "a robust pre-training task for bioacoustics",
+    "methodology": "a novel source-prediction training criterion",
+    "key_findings": "a robust pre-training task for bioacoustics"
+  }
+}

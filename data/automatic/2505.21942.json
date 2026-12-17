@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2505.21942",
+  "doi": null,
+  "title": "Continual Learning Beyond Experience Rehearsal and Full Model Surrogates",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "3825e1be7e651642b6bf8fc5",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2505.21942v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.21942v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.21942",
+  "source_sha256": "29f5d249615961b5cdd1fc9da0c3d48a1c2d77051a999d173c9f6c4688b39ca8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "SPARC is a scalable, task-agnostic, task-agnostic, task-agnostic, task-agnostic, task-agnostic, task-agnos",
+    "motivation": "to address a significant challenge for deep neural networks",
+    "conclusion": "SPARC is a practical and scalable solution for continuous learning under stringent efficiency constraints."
+  }
+}

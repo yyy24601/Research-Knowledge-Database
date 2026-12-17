@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2502.15634",
+  "doi": null,
+  "title": "Sparks of cognitive flexibility: self-guided context inference for flexible stimulus-response mapping by attentional routing",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "modular"
+  ],
+  "paper_id": "32f00d04981a94070d3e3094",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2502.15634v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.15634v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.15634",
+  "source_sha256": "1663c567806422c796c7da84a35b2d62f8b5394055b42be6576326abbcca843c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "methodology": "We propose the Wisconsin Neural Network (WiNN)"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2508.16512",
+  "doi": null,
+  "title": "Seeing Clearly, Forgetting Deeply: Revisiting Fine-Tuned Video Generators for Driving Simulation",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "3a7c5b9a1318d98bbc8796ec",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2508.16512v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.16512v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.16512",
+  "source_sha256": "5491638ed78de749c4ba9059a9c9763adaf11c63ff2bf263056b72b0a7cbd174",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new approach to fine-tuning video generation for structured driving.",
+    "research_problem": "Visual quality and dynamic understanding objectives may degrade",
+    "motivation": "to improve visual quality and temporal coherence",
+    "novelty": "Visual fidelity improves, spatial accuracy in modeling dynamic elements may degrade",
+    "research_gap": "spatial accuracy in modeling dynamic elements may degrade",
+    "key_insight": "Fine-tuning video generation",
+    "contributions": "Visual quality improves, spatial accuracy may degrade"
+  }
+}

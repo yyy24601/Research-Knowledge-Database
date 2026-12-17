@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2603.19624",
+  "doi": "10.1109/icaiet65052.2025.11211231",
+  "title": "Continual Learning for Food Category Classification Dataset: Enhancing Model Adaptability and Performance",
+  "year": 2025,
+  "venue": "International Conference on Artificial intelligence and Emerging Technologies (ICAIET)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "3672c7b082fcddd3a1926c38",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2603.19624v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.19624v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.19624",
+  "source_sha256": "9c7acdf2ed04e1dfd5975a1a7d525a022bb69a2aca3ec14f988af495b6974976",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A continuous learning framework for text-guided food classification",
+    "research_problem": "A continual learning framework for text-guided food classification",
+    "research_question": "A continual learning framework for text-guided food classification",
+    "conclusion": "A continual learning framework for text-guided food classification",
+    "key_insight": "A continual learning framework for text-guided food classification",
+    "contributions": "A continual learning framework for text-guided food classification",
+    "key_findings": "A continual learning framework for text-guided food classification"
+  }
+}

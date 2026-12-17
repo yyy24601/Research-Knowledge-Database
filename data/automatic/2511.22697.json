@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2511.22697",
+  "doi": null,
+  "title": "Mechanistic Finetuning of Vision-Language-Action Models via Few-Shot Demonstrations",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "3744e9a2433832c7dab621c9",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2511.22697v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.22697v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.22697",
+  "source_sha256": "79263bdbae0107f3799f59ee6851391b74dd98a812ca1e1b15e991d4ae8abeb0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel approach to finetuning vision-language action models for robotics.",
+    "motivation": "To improve the performance of vision-language action models",
+    "novelty": "Robotic Steering outperforms LoRA",
+    "conclusion": "Robotic Steering outperforms LoRA in a wide range of robotic tasks",
+    "key_findings": "Robotic Steering outperforms LoRA"
+  }
+}

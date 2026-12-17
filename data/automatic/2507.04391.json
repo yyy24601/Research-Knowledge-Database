@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2507.04391",
+  "doi": null,
+  "title": "Does Learning Mathematical Problem-Solving Generalize to Broader Reasoning?",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "37fccfe38348d2280926b2b4",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2507.04391v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.04391v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.04391",
+  "source_sha256": "27bb8f15e0324629b668022508a72f8120015788ac3600390d4e791943e94ef0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "A meta-analysis of the generalization potential of various MPS training approaches",
+    "key_insight": "A meta-analysis of the generalization potential of various MPS training approaches"
+  }
+}

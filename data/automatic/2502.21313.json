@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2502.21313",
+  "doi": null,
+  "title": "Unsupervised Parameter Efficient Source-free Post-pretraining",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "32773a1427ae8ccb9c94a9cd",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2502.21313v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.21313v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.21313",
+  "source_sha256": "4304abb4d807aa6953c90f9aace63a1e1487ff9944524cd64aa97270b0b6c1a2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Adapting a base model from a source domain to a target domain",
+    "research_question": "Adapting a base model from a source domain to a target domain",
+    "motivation": "To address the challenge of adapting a base model from a source domain to a target domain"
+  }
+}

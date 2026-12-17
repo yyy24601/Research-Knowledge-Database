@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2511.02241",
+  "doi": null,
+  "title": "Structural Plasticity as Active Inference: A Biologically-Inspired Architecture for Homeostatic Control",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "39ba3da5f4257b08803cf01d",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2511.02241v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.02241v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.02241",
+  "source_sha256": "7888e593f60404f68fd8a55ec6916be55da149b7634c8e703c75b1d8c39fd0cf",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel computational model for supervised learning that combines synaptic plasticity and synaptic weights.",
+    "research_problem": "Structurally Adaptive Predictive Inference Network",
+    "research_question": "The Structurally Adaptive Predictive Inference Network (SAPIN)",
+    "motivation": "A novel computational model inspired by active inference and the morphological plasticity observed in biological neural cultures",
+    "key_insight": "Structurally Adaptive Predictive Inference Network",
+    "contributions": "Structurally Adaptive Predictive Inference Network",
+    "methodology": "Structurally Adaptive Predictive Inference Network",
+    "key_findings": "A stable balancing policy"
+  }
+}

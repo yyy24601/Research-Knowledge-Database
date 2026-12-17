@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2506.08434",
+  "doi": null,
+  "title": "Attention-based Learning for 3D Informative Path Planning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "38ce5e54d6b995999bfdcc5c",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2506.08434v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.08434v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.08434",
+  "source_sha256": "6800a4e4f33ad5dd5a393e0f833852afbb4ba2377da47735163fc9e9ad517012",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "adaptive informative path planning",
+    "research_question": "A deep reinforcement learning approach to address the adaptive informative path planning problem in 3D space",
+    "motivation": "Attention-based deep reinforcement learning",
+    "key_insight": "Attention-based deep reinforcement learning",
+    "contributions": "Attention-based deep reinforcement learning",
+    "methodology": "Attention-based deep reinforcement learning"
+  }
+}

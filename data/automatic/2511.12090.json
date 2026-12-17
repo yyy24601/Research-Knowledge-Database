@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2511.12090",
+  "doi": null,
+  "title": "Teaching Prompts to Coordinate: Hierarchical Layer-Grouped Prompt Tuning for Continual Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "parameter-efficient"
+  ],
+  "paper_id": "364c6ec11d2f6441965e7f8b",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2511.12090v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.12090v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.12090",
+  "source_sha256": "219cdc67599cffa107fafd71a7ade2c1b2b5d92a06cc9ce88795ae804edef083",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel hierarchical layer-grouped prompt tuning method for continual learning.",
+    "research_problem": "A novel hierarchical layer-grouped prompt tuning method for continual learning",
+    "research_question": "A novel hierarchical layer-grouped prompt tuning method for continual learning",
+    "motivation": "to improve model stability",
+    "novelty": "A novel hierarchical layer-grouped prompt tuning method for continual learning",
+    "key_insight": "A novel hierarchical layer-grouped prompt tuning method for continual learning",
+    "methodology": "A novel hierarchical layer-grouped prompt tuning method for continual learning",
+    "key_findings": "A novel hierarchical layer-grouped prompt tuning method for continual learning"
+  }
+}

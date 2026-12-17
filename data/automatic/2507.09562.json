@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2507.09562",
+  "doi": null,
+  "title": "Prompt Engineering in Segment Anything Model: Methodologies, Applications, and Emerging Challenges",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "meta-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "35b24bde0bad9df306e65d5e",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2507.09562v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.09562v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.09562",
+  "source_sha256": "bb9b729a0b9d1b7d05316a8e4a5aa621718dffc5277113b6da3ef78b49879d31",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A systematic review of prompt engineering techniques developed for the Segment Anything Model.",
+    "research_problem": "A systematic review of prompt engineering techniques developed for Segment Anything Model",
+    "research_question": "A systematic review of prompt engineering techniques developed for Segment Anything Model",
+    "motivation": "A systematic review of prompt engineering techniques developed for Segment Anything Model",
+    "novelty": "A systematic review of prompt engineering techniques developed for Segment Anything Model",
+    "conclusion": "A systematic review of prompt engineering techniques developed for Segment Anything Model",
+    "research_gap": "A systematic review of prompt engineering techniques developed for Segment Anything Model",
+    "contributions": "A systematic review of prompt engineering techniques developed for Segment Anything Model",
+    "methodology": "A systematic review of prompt engineering techniques developed for Segment Anything Model",
+    "key_findings": "A systematic review of prompt engineering techniques developed for Segment Anything Model"
+  }
+}

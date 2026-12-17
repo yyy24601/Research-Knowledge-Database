@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2505.22404",
+  "doi": null,
+  "title": "Efficient Precision-Scalable Hardware for Microscaling (MX) Processing in Robotics Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "324bdfaf8d8c08203f71eb3a",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2505.22404v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.22404v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.22404",
+  "source_sha256": "4bc2bdfb33b0f95211c8b102b15fb952335f52fdfc76fc96d65689b7fbcfdf56",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A Precision Scaling Arithmetic Unit",
+    "motivation": "to improve the efficiency of robotics continuous learning",
+    "contributions": "A Precision-Scaling Arithmetic Unit",
+    "key_findings": "A Precision Scaling Arithmetic Unit"
+  }
+}

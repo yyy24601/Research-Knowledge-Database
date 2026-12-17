@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2602.05937",
+  "doi": null,
+  "title": "Multi-Scale Global-Instance Prompt Tuning for Continual Test-time Adaptation in Medical Image Segmentation",
+  "year": 2025,
+  "venue": "IEEE International Conference on Bioinformatics and Biomedicine (BIBM)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "33874de5ee24eeeaa685b0ca",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2602.05937v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.05937v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.05937",
+  "source_sha256": "a29938a0d8e5cfe2ddff1f54e7725ea70d96a231122b19d31289605db7c14315",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Multi-scale Global-Instance Prompt Tuning",
+    "research_question": "Multi-scale Global-Instance Prompt Tuning",
+    "motivation": "to overcome the limitations of existing CTTA methods",
+    "novelty": "Multi-scale Global-Instance Prompt Tuning",
+    "research_gap": "Multi-scale Global-Instance Prompt Tuning",
+    "key_insight": "Multi-scale Global-Instance Prompt Tuning",
+    "contributions": "Multi-scale Global-Instance Prompt Tuning",
+    "methodology": "Multi-scale Global-Instance Prompt Tuning",
+    "key_findings": "Multi-scale Global-Instance Prompt Tuning"
+  }
+}

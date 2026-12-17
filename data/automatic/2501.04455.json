@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2501.04455",
+  "doi": null,
+  "title": "Hidden Entity Detection from GitHub Leveraging Large Language Models",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "3a5b70debb901fb4c01fb5ab",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2501.04455v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.04455v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.04455",
+  "source_sha256": "2dae20cadc2f6f37ece13fe3d447e5dae991a5044a0efa0a29b3970f837f6eb8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A study of the potential of Large Language Models (LLMs) to automate entity detection in GitHub repositories.",
+    "research_question": "Using Large Language Models to detect datasets and software within textual content from GitHub repositories",
+    "motivation": "to explore the potential of advanced language models for automated entity detection",
+    "novelty": "Using Large Language Models to detect software within textual content from GitHub repositories",
+    "conclusion": "Using Large Language Models to detect datasets and software within textual content from GitHub repositories",
+    "key_insight": "Using Large Language Models to detect software within textual content from GitHub repositories",
+    "contributions": "A study of the potential of Large Language Models for automated entity detection",
+    "key_findings": "Using Large Language Models to detect software within GitHub repositories"
+  }
+}

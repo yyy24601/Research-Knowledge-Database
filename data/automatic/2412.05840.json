@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2412.05840",
+  "doi": null,
+  "title": "LVP-CLIP:Revisiting CLIP for Continual Learning with Label Vector Pool",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "foundation-model"
+  ],
+  "paper_id": "3719c251c97280b0a08e1186",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2412.05840v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2412.05840v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2412.05840",
+  "source_sha256": "988f4ff016e58fc900b333855940d5eb537e15aea61289f8b199dd0a2dac26b3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new approach to continuous learning that uses CLIP as a training image as a task-order invariant.",
+    "research_question": "We present three variations of Label Vector Pool (LVP) learning algorithms and evaluate their performance on class and domain incremental learning tasks.",
+    "novelty": "We propose a new approach to continuous learning that uses CLIP's high dimensional feature space and cross-modality feature matching.",
+    "conclusion": "We propose a new approach to continuous learning that uses CLIP's high dimensional feature space and cross-modality feature matching.",
+    "research_gap": "We propose a new approach to continuous learning that uses CLIP's high dimensional feature space and cross-modality feature matching.",
+    "key_insight": "We propose a new approach to continuous learning that uses CLIP's high dimensional feature space and cross-modality feature matching.",
+    "key_findings": "We propose a new approach to continuous learning that uses CLIP's high dimensional feature space and cross-modality feature matching."
+  }
+}

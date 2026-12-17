@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2505.08585",
+  "doi": null,
+  "title": "A Large-scale Benchmark on Geological Fault Delineation Models: Domain Shift, Training Dynamics, Generalizability, Evaluation and Inferential Behavior",
+  "year": 2025,
+  "venue": "IEEE Access",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "33a2915c87c36931c09a644e",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2505.08585v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.08585v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.08585",
+  "source_sha256": "7e934696fdbe5fc913654fbfb10a227a242c3cd3441e7cbb543e3944e1428291",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to provide guidelines for domain shift strategies in seismic interpretation",
+    "novelty": "We provide guidelines for domain shift strategies in seismic interpretation",
+    "conclusion": "We provide guidelines for domain shift strategies in seismic interpretation",
+    "contributions": "We provide guidelines for domain shift strategies in seismic interpretation",
+    "key_findings": "We provide guidelines for domain shift strategies in seismic interpretation"
+  }
+}

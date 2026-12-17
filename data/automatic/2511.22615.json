@@ -1,0 +1,42 @@
+{
+  "arxiv_id": "2511.22615",
+  "doi": null,
+  "title": "Stable-Drift: A Patient-Aware Latent Drift Replay Method for Stabilizing Representations in Continual Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "continual-learning",
+    "domain-adaptation",
+    "replay",
+    "representation"
+  ],
+  "paper_id": "31bd8a54a3c8061a08fe4e95",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2511.22615v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.22615v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.22615",
+  "source_sha256": "e152dd29126c15ad989d8f535f2e913e53e2d7214b611680d619801eba0d6d2b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a latent drift-guided replay method that quantifies and replays samples with high representational instability.",
+    "research_problem": "Latent drift-guided replay",
+    "research_question": "Latent drift-guided replay",
+    "motivation": "to improve the performance of deep learning models",
+    "novelty": "Latent drift-guided replay",
+    "conclusion": "Latent drift-guided replay method significantly reduces catastrophic forgetting",
+    "key_insight": "Latent drift-guided replay",
+    "contributions": "Latent drift-guided replay",
+    "methodology": "Latent drift-guided replay",
+    "key_findings": "Latent drift-guided replay"
+  }
+}

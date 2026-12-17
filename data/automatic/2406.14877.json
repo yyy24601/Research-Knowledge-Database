@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2406.14877",
+  "doi": null,
+  "title": "Sports Intelligence: Assessing the Sports Understanding Capabilities of Language Models through Question Answering from Text to Video",
+  "year": 2025,
+  "venue": "Electronics",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "31e0ca93991b8a36c674c6d7",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2406.14877v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.14877v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.14877",
+  "source_sha256": "3d6c92c69045f5009e5126c4e783e47ff4fc7300f0779fec315d7a25218eb50a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We evaluate mainstream large language models for various sports tasks to bridge the gap in multimodal sports understanding benchmarking.",
+    "research_problem": "A benchmark for multimodal sports understanding",
+    "research_question": "A benchmark based on a comprehensive overview of existing sports datasets",
+    "novelty": "A benchmark based on a comprehensive overview of existing sports datasets",
+    "key_insight": "A benchmark based on a comprehensive overview of existing sports datasets",
+    "contributions": "We extensively evaluated mainstream large language models for various sports tasks.",
+    "methodology": "A benchmark based on a comprehensive overview of existing sports datasets",
+    "key_findings": "We extensively evaluated mainstream large language models for various sports tasks.",
+    "future_work": "A benchmark based on a comprehensive overview of existing sports datasets"
+  }
+}

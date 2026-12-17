@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2510.20377",
+  "doi": null,
+  "title": "IKnow: Instruction-Knowledge-Aware Continual Pretraining for Effective Domain Adaptation",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "38131a17396481f5905e6673",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2510.20377v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.20377v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.20377",
+  "source_sha256": "0c4d1d83b56261103b782ca381578338d5d8c835717dc88aae0122e0a41ff28f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Instruction-Knowledge-Aware Continual Adaptation",
+    "research_question": "We propose Instruction-Knowledge-Aware Continual Adaptation (IKnow)",
+    "motivation": "to improve instruction-following capability and semantic representations",
+    "conclusion": "We propose Instruction-Knowledge-Aware Continual Adaptation (IKnow)",
+    "key_insight": "Instruction-Knowledge-Aware Continual Adaptation",
+    "contributions": "Instruction-Knowledge-Aware Continual Adaptation",
+    "methodology": "Instruction-Knowledge-Aware Continual Adaptation",
+    "key_findings": "We propose Instruction-Knowledge-Aware Continual Adaptation (IKnow)"
+  }
+}

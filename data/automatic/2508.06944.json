@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2508.06944",
+  "doi": null,
+  "title": "AMFT: Aligning LLM Reasoners by Meta-Learning the Optimal Imitation-Exploration Balance",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "meta-learning",
+    "parameter-efficient"
+  ],
+  "paper_id": "32aeccf6ae1f792e25db9f3c",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2508.06944v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.06944v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.06944",
+  "source_sha256": "ae81a482c65c0df0071c1d6e68cfd26d425d55ab4506cb0f41ffbf70e2301583",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Adaptive Meta Fine-Tuning",
+    "research_question": "Adaptive Meta Fine-Tuning",
+    "key_insight": "Adaptive Meta Fine-Tuning",
+    "contributions": "Adaptive Meta Fine-Tuning",
+    "methodology": "Adaptive Meta Fine-Tuning"
+  }
+}

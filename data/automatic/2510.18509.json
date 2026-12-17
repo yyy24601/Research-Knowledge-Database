@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2510.18509",
+  "doi": null,
+  "title": "VAPU: System for Autonomous Legacy Code Modernization",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "3a346f8f48e52a5e829ef8c2",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2510.18509v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.18509v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.18509",
+  "source_sha256": "cd2ff3500fbe2652109e7e019096eb9488e5403e3612c4295551e2a1328244fc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A solution for the modernization of legacy applications",
+    "research_question": "A solution for the modernization of legacy applications",
+    "motivation": "To provide a cost-effective solution to update legacy applications autonomously",
+    "novelty": "A solution for modernization of legacy applications",
+    "research_gap": "A solution for modernization of legacy applications",
+    "key_insight": "A solution for the modernization of legacy applications",
+    "contributions": "A solution for the modernization of legacy applications",
+    "methodology": "A multi-agent system",
+    "key_findings": "A solution for modernization of legacy applications"
+  }
+}

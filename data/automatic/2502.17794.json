@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2502.17794",
+  "doi": null,
+  "title": "PVBF: A Framework for Mitigating Parameter Variation Imbalance in Online Continual Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "33b53f3fb0e6ed395012052c",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2502.17794v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.17794v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.17794",
+  "source_sha256": "113044a04aa7b0d1d77c07eb9d5466abbabb1bfd7c0a12be46495c4397d35f59",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Parameter variation imbalance is a critical factor contributing to prediction bias in ER-based OCL.",
+    "research_problem": "Parameter Variation Balancing Framework",
+    "research_question": "Parameter Variation Balancing Framework",
+    "motivation": "Parameter Variation Balancing Framework",
+    "novelty": "Parameter Variation Balancing Framework",
+    "conclusion": "Parameter Variation Balancing Framework (PVBF) significantly reduces prediction bias and improves OCL performance",
+    "research_gap": "Parameter Variation Balancing Framework",
+    "key_insight": "Parameter Variation Balancing Framework",
+    "contributions": "Parameter Variation Balancing Framework",
+    "methodology": "Parameter Variation Balancing Framework",
+    "key_findings": "Parameter Variation Balancing Framework"
+  }
+}

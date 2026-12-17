@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2509.24892",
+  "doi": null,
+  "title": "JuggleRL: Mastering Ball Juggling with a Quadrotor via Deep Reinforcement Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "3a5767b3f8811f6a25d9988b",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2509.24892v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.24892v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.24892",
+  "source_sha256": "91822e4eafe1caa5078a4acffc530a3f7a68b0740a9ce6b3495661f0a3a744ea",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "JuggleRL is the first reinforcement learning-based system for aerial juggling."
+  }
+}

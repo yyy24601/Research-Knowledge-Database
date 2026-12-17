@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2511.19141",
+  "doi": "10.18429/jacow-napac2025-mop011",
+  "title": "Automated RF Phase Adjustment for Beam Stabilization in the Fermilab Linac",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "34896d10c8d24696694937e6",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2511.19141v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.19141v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.19141",
+  "source_sha256": "ec4c801955772c69fe2519838a7f697861464423c4c362512bcf3c8c3cbccf7f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A machine learning-based classification approach for beam phase drift correction.",
+    "research_problem": "A robust system for autonomous phase adjustments",
+    "research_question": "A robust system for autonomous phase adjustments",
+    "motivation": "A robust system for autonomous phase adjustments",
+    "novelty": "A robust system for autonomous phase adjustments",
+    "conclusion": "A robust system for autonomous phase adjustments",
+    "key_insight": "A robust system for autonomous phase adjustments",
+    "contributions": "A robust system for autonomous phase adjustments",
+    "methodology": "A prototype-based classification approach"
+  }
+}

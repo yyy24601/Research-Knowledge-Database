@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2501.01083",
+  "doi": null,
+  "title": "iCNN-LSTM: A batch-based incremental ransomware detection system using Sysmon",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "396452ec11d9bc4e5215f65c",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2501.01083v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.01083v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.01083",
+  "source_sha256": "12c5108b6bc7b9e61c3777f9cc9c2e763e630a85894fd59e2673e472539652bd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel detection system that integrates Convolutional Neural Networks and Long Short-Term Memory networks.",
+    "conclusion": "A novel detection system that integrates Convolutional Neural Networks and Long Short-Term Memory networks",
+    "contributions": "A novel detection system that integrates Convolutional Neural Networks and Long Short-Term Memory networks",
+    "key_findings": "A novel detection system that integrates Convolutional Neural Networks and Long Short-Term Memory networks"
+  }
+}

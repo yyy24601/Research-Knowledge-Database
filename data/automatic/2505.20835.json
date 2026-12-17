@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2505.20835",
+  "doi": null,
+  "title": "ECC-SNN: Cost-Effective Edge-Cloud Collaboration for Spiking Neural Networks",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "31d44572648a2d5bbc517365",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2505.20835v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.20835v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.20835",
+  "source_sha256": "c826a678e5eb73511edcfac5d87a96be00108fbee9af6e5dce744ee8d6bc1f5f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to offload more computational workload from the cloud to the edge"
+  }
+}

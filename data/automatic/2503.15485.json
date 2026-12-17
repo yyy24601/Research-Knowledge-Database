@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2503.15485",
+  "doi": null,
+  "title": "TULIP: Towards Unified Language-Image Pretraining",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "363737b94ed999e6c937fbb2",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2503.15485v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.15485v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.15485",
+  "source_sha256": "69d3faffe4751d2defce578918809b3675564a59b9cdd96fb219a6f6b5dede7d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "TULIP is an open-source, drop-in replacement for existing CLIP-like models.",
+    "motivation": "to improve vision-language models",
+    "conclusion": "TULIP is an open-source, drop-in replacement for existing CLIP-like models"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2504.04251",
+  "doi": null,
+  "title": "Tratto: A Neuro-Symbolic Approach to Deriving Axiomatic Test Oracles",
+  "year": 2025,
+  "venue": "Proceedings of the ACM on Software Engineering",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "325566374a80c67f380190df",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2504.04251v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.04251v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.04251",
+  "source_sha256": "cb1b0150b179a1180cfabf20414e8a1d84225c78bb6ddecf0042976d22078db3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A neuro-symbolic approach to generating axiomatic oracles.",
+    "research_question": "a neuro-symbolic approach that generates assertions that can serve as axiomatic oracles",
+    "motivation": "A neuro-symbolic approach that generates assertions that can serve as axiomatic oracles",
+    "conclusion": "Tratto outperforms the state-of-the-art axiomatic oracle generation approaches",
+    "key_findings": "Tratto outperforms the state-of-the-art axiomatic oracle generation approaches"
+  }
+}

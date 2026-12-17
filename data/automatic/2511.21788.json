@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2511.21788",
+  "doi": null,
+  "title": "Code Refactoring with LLM: A Comprehensive Evaluation With Few-Shot Settings",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "335bba472b12a22697951a74",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2511.21788v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.21788v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.21788",
+  "source_sha256": "0afb2a34a7f42e2ac287a9b035626588faea5560276bc181cd6ee90fcb2dbf0c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A Large Language Models-based framework for multilingual code refactoring.",
+    "research_question": "The impact of prompt engineering and instruction fine-tuning on refactoring effectiveness",
+    "motivation": "to develop a large language model"
+  }
+}
