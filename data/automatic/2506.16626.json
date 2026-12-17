@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2506.16626",
+  "doi": null,
+  "title": "Few-Shot Learning-Based Cyber Incident Detection with Augmented Context Intelligence",
+  "year": 2025,
+  "venue": "IEEE 49th Annual Computers, Software, and Applications Conference (COMPSAC)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "ec219ff856199e071033effe",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2506.16626v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.16626v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.16626",
+  "source_sha256": "117a72fc72b1dd43e4de0a26dbd692e906499cba68907f0c8f87e8f0f7ad043d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A few-shot learning-based attack detection with improved data context intelligence.",
+    "research_problem": "A few-shot learning-based attack detection with improved data context intelligence",
+    "research_question": "A few-shot learning-based attack detection with improved data context intelligence",
+    "motivation": "A few-shot learning-based attack detection with improved data context intelligence",
+    "novelty": "A few-shot learning-based attack detection with improved data context intelligence",
+    "conclusion": "A few-shot learning-based attack detection with improved data context intelligence",
+    "research_gap": "A few-shot learning-based attack detection with improved data context intelligence",
+    "key_insight": "A few-shot learning-based attack detection with improved data context intelligence",
+    "contributions": "A few-shot learning-based attack detection with improved data context intelligence",
+    "methodology": "A few-shot learning-based attack detection with improved data context intelligence",
+    "key_findings": "A few-shot learning-based attack detection with improved data context intelligence"
+  }
+}

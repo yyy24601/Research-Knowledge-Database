@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2506.14474",
+  "doi": null,
+  "title": "LexiMark: Robust Watermarking via Lexical Substitutions to Enhance Membership Verification of an LLM's Textual Training Data",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "f30c1251db60210dfff0f97c",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2506.14474v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.14474v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.14474",
+  "source_sha256": "24447e8d153a8d371cf89b5962724d5ccdcf9c307b2022dd00c9d20fbbaaf17c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To improve the memorization capabilities of large language models"
+  }
+}

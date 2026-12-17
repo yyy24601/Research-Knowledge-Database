@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2506.12303",
+  "doi": null,
+  "title": "SPIRE: Conditional Personalization for Federated Diffusion Generative Models",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "ee9b0341a04da63a26e3b1a6",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2506.12303v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.12303v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.12303",
+  "source_sha256": "c76ea9516f8277e6de09125ca72949e44010a6d5fcbdb46a52a8682b36a749b1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "We propose Shared Backbone Personal Identity Representation Embeddings (SPIRE)",
+    "research_question": "We propose Shared Backbone Personal Identity Representation Embeddings (SPIRE)",
+    "motivation": "We propose Shared Backbone Personal Identity Representation Embeddings (SPIRE)",
+    "conclusion": "We propose Shared Backbone Personal Identity Representation Embeddings (SPIRE)",
+    "key_insight": "Shared Backbone Personal Identity Representation Embeddings",
+    "contributions": "Shared Backbone Personal Identity Representation Embeddings",
+    "methodology": "Shared Backbone Personal Identity Representation Embeddings",
+    "key_findings": "We propose Shared Backbone Personal Identity Representation Embeddings (SPIRE)"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2511.02092",
+  "doi": null,
+  "title": "Uncertainty Guided Online Ensemble for Non-stationary Data Streams in Fusion Science",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "online-learning",
+    "uncertainty"
+  ],
+  "paper_id": "ed90762138d4cb23d0c5541e",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2511.02092v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.02092v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.02092",
+  "source_sha256": "4367f975fdbf6fc7d7163008716c82eaee9a3551a769d4b28d1c6b90c4080a1a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A new uncertainty guided online ensemble method for machine learning",
+    "motivation": "To improve machine learning performance",
+    "key_insight": "A uncertainty guided online ensemble method to further improve the performance of machine learning"
+  }
+}

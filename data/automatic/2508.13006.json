@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2508.13006",
+  "doi": null,
+  "title": "Monte Carlo Functional Regularisation for Continual Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "f31f64f7075e69efb72377b8",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2508.13006v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.13006v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.13006",
+  "source_sha256": "ddaa5fa170cb993a035ed2bf0b555bf3c8b64c0e39a62232cf98c99d04a744f1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A functional regularisation framework for continuous learning.",
+    "motivation": "to improve the performance of continuous learning",
+    "conclusion": "MCFRCL is a functional regularisation framework"
+  }
+}

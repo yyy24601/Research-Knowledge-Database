@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2504.04795",
+  "doi": null,
+  "title": "Embodied Perception for Test-time Grasping Detection Adaptation with Knowledge Infusion",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "ef59e46c304681ab672af386",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2504.04795v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.04795v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.04795",
+  "source_sha256": "b8299fa118f1ba0ed475b66ae868424526f3bda303045b29d6f7e0930b5bdf5f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A framework for embodied test-time adaptation for grasp detection that exploits the robot's exploratory capabilities.",
+    "research_problem": "A framework for grasp detection that exploits the robot's exploratory capabilities",
+    "research_question": "A framework for grasp detection that exploits the robot's exploratory capabilities",
+    "novelty": "embodied test-time adaptation framework for grasp detection",
+    "key_insight": "embodied test-time adaptation framework for grasp detection",
+    "contributions": "embodied test-time adaptation framework for grasp detection",
+    "methodology": "embodied test-time adaptation framework for grasp detection",
+    "key_findings": "embodied test-time adaptation framework for grasp detection"
+  }
+}

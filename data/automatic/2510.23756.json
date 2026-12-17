@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2510.23756",
+  "doi": null,
+  "title": "Explaining Robustness to Catastrophic Forgetting Through Incremental Concept Formation",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "f0a0b980aa6be52afaaf60ed",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2510.23756v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.23756v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.23756",
+  "source_sha256": "c74fedfee414150df1a393e37dd741d7536078c829c729ac0cb7acb2034ae917",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a hierarchical concept formation model that demonstrates robustness to catastrophic forgetting in visual domains.",
+    "research_question": "Catastrophic forgetting remains a central challenge in continual learning",
+    "motivation": "To test three hypotheses regarding the factors that contribute to such stability",
+    "conclusion": "We propose a hierarchical concept formation model that demonstrates robustness to catastrophic forgetting in visual domains.",
+    "contributions": "Cobweb/4V provides insight into mechanisms that can mitigate catastrophic forgetting"
+  }
+}

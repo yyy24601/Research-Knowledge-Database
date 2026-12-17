@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2506.06694",
+  "doi": null,
+  "title": "Breaking Data Silos: Towards Open and Scalable Mobility Foundation Models via Generative Continual Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "foundation-model"
+  ],
+  "paper_id": "ecddff39d91a6f4b71beb9de",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2506.06694v6",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.06694v6",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.06694",
+  "source_sha256": "fa5d57737cf400871d7fb3c05a14b8e24194bc210368b1b405e84de79dad24d2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to foster collaborative and decentralized mobility science",
+    "novelty": "MoveGCL achieves performance parity with joint training",
+    "conclusion": "MoveGCL achieves performance parity with joint training",
+    "key_findings": "MoveGCL achieves performance parity with joint training"
+  }
+}

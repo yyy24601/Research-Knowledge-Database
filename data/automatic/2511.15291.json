@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2511.15291",
+  "doi": null,
+  "title": "MAPROC at AHaSIS Shared Task: Few-Shot and Sentence Transformer for Sentiment Analysis of Arabic Hotel Reviews",
+  "year": 2025,
+  "venue": "Proceedings of the Shared Task on Sentiment Analysis on Arabic Dialects in the Hospitality Domain: A Multi-Dialect Benchmark",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "ee6f37978f40d40f780185bb",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2511.15291v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.15291v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.15291",
+  "source_sha256": "109057a106d76a3284a99d76ee23e080026d16ca92a3175da925f3ab64231152",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A few-shot learning framework for sentiment analysis of Arabic dialects in the hospitality domain.",
+    "research_problem": "A few-shot learning technique for sentiment analysis of Arabic dialects",
+    "motivation": "A few-shot learning technique",
+    "novelty": "A few-shot learning technique for sentiment analysis of Arabic dialects",
+    "conclusion": "A few-shot learning technique for sentiment analysis of Arabic dialects",
+    "key_insight": "A few-shot learning technique for sentiment analysis of Arabic dialects",
+    "contributions": "A few-shot learning technique for sentiment analysis of Arabic dialects",
+    "methodology": "A few-shot learning technique",
+    "key_findings": "A few-shot learning framework"
+  }
+}

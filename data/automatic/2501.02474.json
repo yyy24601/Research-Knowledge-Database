@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2501.02474",
+  "doi": null,
+  "title": "Generalization-Enhanced Few-Shot Object Detection in Remote Sensing",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "edb46d2a3e97070d532f1796",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2501.02474v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.02474v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.02474",
+  "source_sha256": "ff56a01af2224720cc8d795cfaf3cc9502de2a5396fbc37e6c1b31f5615a38b4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Generalization-Enhanced Few-Shot Object Detection",
+    "motivation": "to improve the generalization capability in remote sensing FSOD tasks",
+    "conclusion": "We propose the Generalization-Enhanced Few-Shot Object Detection model to improve the generalization capability in remote sensing FSOD tasks.",
+    "key_insight": "Generalization-Enhanced Few-Shot Object Detection",
+    "contributions": "Generalization-Enhanced Few-Shot Object Detection",
+    "methodology": "Generalization-Enhanced Few-Shot Object Detection",
+    "key_findings": "We propose the Generalization-Enhanced Few-Shot Object Detection model to improve the generalization capability in remote sensing FSOD tasks."
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2504.21239",
+  "doi": null,
+  "title": "Memorization and Knowledge Injection in Gated LLMs",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "f28ba6c84d73e8d530a97723",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2504.21239v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.21239v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.21239",
+  "source_sha256": "207319a2fbbbac437ace98a1c58b01d0a402468718f610b586018a657693d740",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A continuous learning framework for large language models",
+    "research_problem": "Memory Embedded in Gated LLMs",
+    "research_question": "Memory Embedded in Gated LLMs",
+    "motivation": "to improve the quality of learning",
+    "novelty": "Memory Embedded in Gated LLMs",
+    "conclusion": "Memory Embedded in Gated LLMs",
+    "key_insight": "Memory Embedded in Gated LLMs",
+    "contributions": "Memory Embedded in Gated LLMs",
+    "methodology": "Memory Embedded in Gated LLMs",
+    "key_findings": "Memory Embedded in Gated LLMs"
+  }
+}

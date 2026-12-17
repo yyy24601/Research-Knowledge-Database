@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2505.11404",
+  "doi": null,
+  "title": "Patho-R1: A Multimodal Reinforcement Learning-Based Pathology Expert Reasoner",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "modular"
+  ],
+  "paper_id": "f01ca14bac39c0d264698252",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2505.11404v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.11404v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.11404",
+  "source_sha256": "66f41c85a3f13ab6dde7fe556caa73f2f91dfbded9afe5a5155c798d0e445c0d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Patho-R1 is a multimodal RL-based pathology Reasoner trained on a cluster of image-text pairs.",
+    "research_problem": "Pathology remains a more challenging subdomain",
+    "conclusion": "Patho-R1 achieves robust performance across a wide range of pathology-related tasks"
+  }
+}

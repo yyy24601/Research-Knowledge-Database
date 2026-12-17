@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2507.02901",
+  "doi": null,
+  "title": "Online Continual Learning via Spiking Neural Networks with Sleep Enhanced Latent Replay",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "eba66603aa0b8036d76516ba",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2507.02901v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.02901v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.02901",
+  "source_sha256": "2c4407c68b7ded06fc686dea64ccf3438686f52def174728124564017145310b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel online continual learning approach incorporating a sleep enhanced latent replay scheme with spiking neural networks.",
+    "research_problem": "A novel online continual learning approach",
+    "motivation": "A novel online continual learning approach",
+    "research_gap": "A novel online continual learning approach"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2503.09658",
+  "doi": null,
+  "title": "Understanding Endogenous Data Drift in Adaptive Models with Recourse-Seeking Users",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "ed54261c6463f71525fc8e2d",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2503.09658v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.09658v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.09658",
+  "source_sha256": "4fa87502ef11b81b3f2b0e093e967ed051ae2b459f69f9b9f909c13bc1f91529",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose two methods to mitigate recourse costs and improve model robustness.",
+    "motivation": "to mitigate the challenges of user recourse behavior",
+    "conclusion": "We propose two methods to mitigate recourse cost and improve model robustness.",
+    "methodology": "Fair-top-k and Dynamic Continual Learning"
+  }
+}

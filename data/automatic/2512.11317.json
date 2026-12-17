@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2512.11317",
+  "doi": null,
+  "title": "Condensation-Concatenation Framework for Dynamic Graph Continual Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "f28a6be11c835618071060d9",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2512.11317v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.11317v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.11317",
+  "source_sha256": "8396612a962c5eca2128475b33d388002e9861115552eeaa0c4ca9f35f0d911d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Condensation-Concatenation-based Continual Learning",
+    "motivation": "to address catastrophic forgetting in graph neural networks",
+    "novelty": "Condensation-Concatenation-based Continual Learning",
+    "key_insight": "Condensation-Concatenation-based Continual Learning",
+    "contributions": "Condensation-Concatenation-based Continual Learning",
+    "methodology": "Condensation-Concatenation-based Continual Learning",
+    "key_findings": "Condensation-Concatenation-based Continual Learning"
+  }
+}

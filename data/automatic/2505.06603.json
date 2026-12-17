@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2505.06603",
+  "doi": null,
+  "title": "ReplayCAD: Generative Diffusion Replay for Continual Anomaly Detection",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "replay"
+  ],
+  "paper_id": "eb7c757a60530c11a3970b1b",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2505.06603v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.06603v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.06603",
+  "source_sha256": "2833a3bb8e4c757c6e54d1b66b0da0fe36d65960c280ae8c8efb63d035cb52e3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to overcome catastrophic forgetting"
+  }
+}

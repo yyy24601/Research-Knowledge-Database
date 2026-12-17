@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2511.12113",
+  "doi": null,
+  "title": "MetaGDPO: Alleviating Catastrophic Forgetting with Metacognitive Knowledge through Group Direct Preference Optimization",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "f09dce0a9a62e2aba50c5eb4",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2511.12113v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.12113v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.12113",
+  "source_sha256": "8a021c8e10513c661b2fe6717fe532e19ee5cd96ae5cb2fe5e57e28f926378af",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to address the problem of catastrophic forgetting",
+    "contributions": "Improves reasoning performance on smaller models"
+  }
+}

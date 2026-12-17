@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2508.17941",
+  "doi": null,
+  "title": "Digital Twin Assisted Proactive Management in Zero Touch Networks",
+  "year": 2025,
+  "venue": "IEEE Future Networks World Forum (FNWF)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "eee6a4c36f5c011d2a2c309e",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2508.17941v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.17941v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.17941",
+  "source_sha256": "0a863ae79a87959b66b5adf2696b4389088c34bf86a4831b2f724ef7857c0760",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel architecture for Zero Touch Network management that integrates DT and Q-learning to predict new network state.",
+    "research_problem": "DT-assisted ZTN management",
+    "research_question": "DT-assisted ZTN management",
+    "motivation": "A novel architecture for Zero Touch Network management",
+    "novelty": "DT-assisted ZTN achieves better performance than the other techniques",
+    "conclusion": "DT-assisted ZTN achieves better performance than the other techniques",
+    "contributions": "DT-assisted ZTN management achieves better performance than the other techniques",
+    "key_findings": "A DT-assisted Zero Touch Network management architecture"
+  }
+}

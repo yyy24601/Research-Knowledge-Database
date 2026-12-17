@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2504.19856",
+  "doi": null,
+  "title": "Efficient Domain-adaptive Continual Pretraining for the Process Industry in the German Language",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "efb09f729ce57086ed81634e",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2504.19856v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.19856v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.19856",
+  "source_sha256": "0a92c4bdb4f7d84919045d096428a201472b327fab3bef8e0a5a9567976836af",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A state-of-the-art approach to augment target data with domain-related and in-domain texts.",
+    "research_problem": "Domain-adaptive continual pretraining",
+    "motivation": "A cost-effective solution for low-resource industries",
+    "novelty": "A cost-effective solution for low-resource industries",
+    "conclusion": "A cost-effective solution for low-resource industries",
+    "research_gap": "A state-of-the-art approach to domain-adaptive continual pretraining",
+    "key_findings": "A cost-effective solution for low-resource industries"
+  }
+}

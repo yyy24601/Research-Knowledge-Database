@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2503.18040",
+  "doi": null,
+  "title": "A Meta-Fusion Architecture for Few-Shot Classification of Spike Waveforms in High-Bandwidth Brain-Machine Interfacing",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "meta-learning"
+  ],
+  "paper_id": "f304090db8a5180cfe9a316d",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2503.18040v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.18040v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.18040",
+  "source_sha256": "3ae7d1037ace81e4a4b9bb778e418b01e069e5fc1d6db42f66301a5706581d9b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A few-shot spike sorting framework with variable network model size that requires minimal training and supervision.",
+    "research_problem": "A few-shot spike sorting framework with variable network model size",
+    "research_question": "A few-shot spike sorting framework with variable network model size",
+    "motivation": "A few-shot spike sorting framework with variable network model size",
+    "novelty": "A few-shot spike sorting framework with variable network model size that requires minimal training and supervision",
+    "conclusion": "A few-shot spike sorting framework with variable network model size that requires minimal training and supervision",
+    "research_gap": "A few-shot spike sorting framework with variable network model size",
+    "key_insight": "A few-shot spike sorting framework with variable network model size",
+    "contributions": "A few-shot spike sorting framework with variable network model size that requires minimal training and supervision",
+    "methodology": "Attention mechanism and dilated convolutional neural networks",
+    "key_findings": "A few-shot spike sorting framework with variable network model size that requires minimal training and supervision"
+  }
+}

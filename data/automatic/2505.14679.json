@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2505.14679",
+  "doi": null,
+  "title": "UltraEdit: Training-, Subject-, and Memory-Free Lifelong Editing in Language Models",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "ee9f2681eab4e3f594fab103",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2505.14679v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.14679v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.14679",
+  "source_sha256": "c2b5557d3a2fbd273e392711b5bc15e23a3a61f6b8ccf6bb669c8d1c1455fdd5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to bridge the gap",
+    "conclusion": "UltraEdit achieves superior performance across diverse model editing scenarios",
+    "key_findings": "UltraEdit achieves superior performance across diverse model editing scenarios"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2507.02364",
+  "doi": "10.1109/access.2026.3709398",
+  "title": "QFFN-BERT: An Empirical Study of Depth, Performance, and Data Efficiency in Hybrid Quantum-Classical Transformers",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "f1a92df26a00aefecdbc4dcb",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2507.02364v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.02364v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.02364",
+  "source_sha256": "9682463cb9d63c68977ba88ba3bc331a0d45a2c6f0c12f8c1f17711a339a08ea",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We introduce a hybrid quantum-classical transformer with a feedforward network (FFN) module and a residual connection.",
+    "research_problem": "Parameterized quantum circuits (PQCs)",
+    "research_question": "The trade-offs between PQC depth, expressibility, and trainability",
+    "methodology": "Parameterized quantum circuits (PQCs)"
+  }
+}

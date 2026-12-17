@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2504.16423",
+  "doi": null,
+  "title": "Advancing Radar Hand Gesture Recognition: A Hybrid Spectrum Synthetic Framework Merging Simulation with Neural Networks",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "eda5a37c4366bfcd19c05bd9",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2504.16423v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.16423v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.16423",
+  "source_sha256": "79cc5698f9c8e55f9cf6b709769bbc4edeadf9d986709d073727dd20477c1a40",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel hybrid spectrum synthetic framework leveraging visual hand gesture data.",
+    "research_problem": "A novel hybrid spectrum synthetic framework leveraging visual hand gesture data",
+    "research_question": "A novel hybrid spectrum synthetic framework leveraging visual hand gesture data",
+    "motivation": "to overcome two key challenges",
+    "key_insight": "A novel hybrid spectrum synthetic framework leveraging visual hand gesture data",
+    "contributions": "a novel hybrid spectrum synthetic framework leveraging visual hand gesture data",
+    "methodology": "A novel hybrid spectrum synthetic framework leveraging visual hand gesture data"
+  }
+}

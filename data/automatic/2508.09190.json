@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2508.09190",
+  "doi": null,
+  "title": "Multi-Level Safety Continual Projection for Fine-Tuned Large Language Models without Retraining",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "ec5c41252f0652a9531ae96e",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2508.09190v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.09190v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.09190",
+  "source_sha256": "223ec49b65cb4428d278d16a16e736e20004d5d60d8ea79a1ff73b8d25d067ee",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Multi-Level Safety Continual Projection",
+    "research_question": "We propose Multi-Level Safety Continual Projection (MSCP)",
+    "conclusion": "We propose Multi-Level Safety Continual Projection (MSCP)",
+    "research_gap": "We propose Multi-Level Safety Continual Projection (MSCP)",
+    "key_insight": "Multi-Level Safety Continual Projection",
+    "contributions": "Multi-Level Safety Continual Projection",
+    "key_findings": "We propose Multi-Level Safety Continual Projection (MSCP)"
+  }
+}

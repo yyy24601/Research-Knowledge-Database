@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2510.19895",
+  "doi": null,
+  "title": "Large Language Model enabled Mathematical Modeling",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "ec0502ff90adcfafb5bd49f0",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2510.19895v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.19895v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.19895",
+  "source_sha256": "7fe2e98589098c62c553d97db0027861cdce9b992c23cd7d0b1e6f5d0da74e71",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A large language model with reinforcement learning and optimization modeling is a promising alternative to traditional optimization methods.",
+    "research_problem": "Large Language Models (LLMs) and optimization modeling",
+    "research_question": "This research investigates the potential of Large Language Models (LLMs) with optimization modeling",
+    "motivation": "to bridge the formulation gap",
+    "novelty": "Cost-efficient and high-performing model trained with reinforcement learning",
+    "contributions": "A viable alternative to Large Language Models",
+    "key_findings": "A cost-efficient and high-performing model trained with reinforcement learning"
+  }
+}

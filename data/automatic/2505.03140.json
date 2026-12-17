@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2505.03140",
+  "doi": "10.3233/faia251031",
+  "title": "HMAE: Self-Supervised Few-Shot Learning for Quantum Spin Systems",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "transfer-learning"
+  ],
+  "paper_id": "edce195e49266dffcd43791e",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2505.03140v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.03140v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.03140",
+  "source_sha256": "9dbaeb44e1d9e418c7969900f154a0b7ca02beb8a43214864baa93148a696129",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Quantum machine learning for spin and molecular systems",
+    "motivation": "to address critical challenges of scarce labeled data and computationally expensive simulations"
+  }
+}

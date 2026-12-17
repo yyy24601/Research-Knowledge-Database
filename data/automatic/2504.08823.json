@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2504.08823",
+  "doi": null,
+  "title": "FM-LoRA: Factorized Low-Rank Meta-Prompting for Continual Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "continual-learning",
+    "parameter-efficient",
+    "transferability-estimation"
+  ],
+  "paper_id": "ef91e77eae55836d6c9d8c96",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2504.08823v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.08823v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.08823",
+  "source_sha256": "62b261dfebb34310e445fd01a67527c1710eb91117056e0eb8dadecae2646c47",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to address the long-lasting challenge of leveraging pre-trained models for sequential tasks"
+  }
+}

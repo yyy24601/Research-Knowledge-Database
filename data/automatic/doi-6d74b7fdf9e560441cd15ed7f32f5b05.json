@@ -1,0 +1,35 @@
+{
+  "arxiv_id": null,
+  "doi": "10.2147/ijwh.s630801",
+  "title": "Umbilical Vein Elastic Fiber Deficiency as an Emerging Risk Factor for Catastrophic Umbilical Cord Hemorrhage: A Case Report",
+  "year": 2026,
+  "venue": "International Journal of Women's Health",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "1d4477aec29dfcee4ca8f10d",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://www.semanticscholar.org/paper/886cd4429f780e6d74ea43e09896b1c55cb2704a",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/886cd4429f780e6d74ea43e09896b1c55cb2704a",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "886cd4429f780e6d74ea43e09896b1c55cb2704a",
+  "source_sha256": "68d3bf966d9523295ed6fc36d19c88b38c1a6fccd9bb4ec6431e1f233db6d8cd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A breech neonate who died from umbilical cord hemorrhage was a breech neonate with a nuchal cord. Histochemical staining of the umbilical vein wall indicated",
+    "research_question": "A breech neonate who died from umbilical cord hemorrhage",
+    "motivation": "to describe a breech neonate who died from umbilical cord hemorrhage",
+    "novelty": "A breech neonate who died from umbilical cord hemorrhage",
+    "conclusion": "A breech neonate who died from umbilical cord hemorrhage",
+    "research_gap": "a lack of elastic fibers in the umbilical vein wall",
+    "contributions": "A breech neonate who died from umbilical cord hemorrhage",
+    "key_findings": "A breech neonate who died from umbilical cord hemorrhage"
+  }
+}

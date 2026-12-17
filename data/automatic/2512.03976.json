@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2512.03976",
+  "doi": null,
+  "title": "Adapting Large Language Models to Low-Resource Tibetan: A Two-Stage Continual and Supervised Fine-Tuning Study",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "efa238fd887d99082740ad7d",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2512.03976v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.03976v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.03976",
+  "source_sha256": "fa124276601d94a6300f8c68def178a142c91ced9f1663674f032e248f2b6c73",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A two-stage adaptation of Qwen2.5-3B to Tibetan.",
+    "research_problem": "Adapting large language models to low-resource languages",
+    "motivation": "Continual Pretraining (CPT) constructs a Tibetan semantic manifold while Supervised Fine-Tuning (SFT) sharpens task alignment with minimal representational disruption",
+    "novelty": "A two-stage adaptation of Qwen2.5-3B to Tibetan",
+    "conclusion": "Continual Pretraining (CPT) constructs a Tibetan semantic manifold while Supervised Fine-Tuning (SFT) sharpens task alignment with minimal representational disruption",
+    "research_gap": "Continual Pretraining (CPT) constructs a Tibetan semantic manifold while Supervised Fine-Tuning (SFT) sharpens task alignment with minimal representational disruption",
+    "key_insight": "Continual Pretraining (CPT) constructs a Tibetan semantic manifold while Supervised Fine-Tuning (SFT) sharpens task alignment with minimal representational disruption",
+    "contributions": "Continual Pretraining (CPT) constructs a Tibetan semantic manifold while Supervised Fine-Tuning (SFT) sharpens task alignment with minimal representational disruption",
+    "key_findings": "Continual Pretraining (CPT) constructs a Tibetan semantic manifold while Supervised Fine-Tuning (SFT) sharpens task alignment with minimal representational disruption"
+  }
+}

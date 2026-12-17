@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2512.24645",
+  "doi": "10.1145/3746027.3756869",
+  "title": "AudioFab: Building A General and Intelligent Audio Factory through Tool Learning",
+  "year": 2025,
+  "venue": "Proceedings of the 33rd ACM International Conference on Multimedia",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "f1cb746a45c694816e937c84",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2512.24645v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.24645v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.24645",
+  "source_sha256": "34db2d839bf9a45bc9d38dda18194c6f824fd0a491bcee14b7814a6c389e08c4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to address these limitations",
+    "research_gap": "existing audio agent frameworks"
+  }
+}

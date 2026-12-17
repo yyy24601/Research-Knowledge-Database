@@ -1,0 +1,41 @@
+{
+  "arxiv_id": "2511.20732",
+  "doi": null,
+  "title": "Prompt-Aware Adaptive Elastic Weight Consolidation for Continual Learning in Medical Vision-Language Models",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "foundation-model",
+    "parameter-efficient",
+    "regularization"
+  ],
+  "paper_id": "eef5263a04085b42c61d11d9",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2511.20732v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.20732v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.20732",
+  "source_sha256": "7b11dd181fa8834b17f440d3009b06799c03a7c995801c711cc67d315416afd6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Prompt- Aware Adaptive Elastic Weight Consolidation (PA-EWC) addresses catastrophic forgetting through prompt-guided parameter specialization.",
+    "research_problem": "Prompt- Aware Adaptive Elastic Weight Consolidation",
+    "research_question": "Prompt- Aware Adaptive Elastic Weight Consolidation",
+    "motivation": "To address catastrophic forgetting",
+    "novelty": "Prompt- Aware Adaptive Elastic Weight Consolidation",
+    "conclusion": "Prompt- Aware Adaptive Elastic Weight Consolidation (PA-EWC) addresses catastrophic forgetting",
+    "key_insight": "Prompt- Aware Adaptive Elastic Weight Consolidation",
+    "contributions": "Prompt- Aware Adaptive Elastic Weight Consolidation",
+    "methodology": "Prompt- Aware Adaptive Elastic Weight Consolidation",
+    "key_findings": "Prompt- Aware Adaptive Elastic Weight Consolidation"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2508.20029",
+  "doi": null,
+  "title": "Segmentation Assisted Incremental Test Time Adaptation in an Open World",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "efdd0babce7e94d78beb5f6d",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2508.20029v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.20029v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.20029",
+  "source_sha256": "4c40624fece681d3c63c938be44ce8d86f2dca0c10bd35a102c2c858e1937139",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Incremental Test Time Adaptation of Vision Language Models",
+    "motivation": "to improve the performance of Vision Language Models"
+  }
+}

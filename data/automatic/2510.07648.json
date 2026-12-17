@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2510.07648",
+  "doi": null,
+  "title": "Failure Modes of Always-On Inter-Cluster Repulsion in Replay-Based Continual Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "f0a70fe6a9d57bc282626bcb",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2510.07648v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.07648v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.07648",
+  "source_sha256": "0934812c62a3cf29ddd0b746c16ace04e1764e8d92d9d9d3c0070cbfbebe8731",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A preliminary form of Cluster-Aware Replay",
+    "research_question": "A preliminary form of Cluster-Aware Replay",
+    "motivation": "A new form of continuous learning",
+    "novelty": "A preliminary form of Cluster-Aware Replay",
+    "key_insight": "A preliminary form of Cluster-Aware Replay",
+    "methodology": "A preliminary form of Cluster-Aware Replay",
+    "key_findings": "A preliminary form of Cluster-Aware Replay"
+  }
+}
