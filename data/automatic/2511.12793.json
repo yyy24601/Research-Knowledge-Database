@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2511.12793",
+  "doi": null,
+  "title": "Neuro-Logic Lifelong Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "ca3d72b0dfbf9b0337fa7c24",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2511.12793v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.12793v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.12793",
+  "source_sha256": "a9c02aecc943f365aabdaffbcbd85e9173bff6c0325f9a6d485099ae7b5a4e85",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a compositional framework for lifelong learning ILP.",
+    "research_problem": "Solving Inductive Logic Programming (ILP) problems with neural networks",
+    "motivation": "To explore lifelong learning ILP",
+    "key_insight": "A compositional framework for lifelong learning ILP"
+  }
+}

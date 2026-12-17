@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2509.14544",
+  "doi": null,
+  "title": "Association and Consolidation: Evolutionary Memory-Enhanced Incremental Multi-View Clustering",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "regularization"
+  ],
+  "paper_id": "c63c1bdfe8a970b14f5d5f73",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2509.14544v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.14544v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.14544",
+  "source_sha256": "f228f4bd0b1cd6048a88c05b2aefe5197a4d011378bd9ad4fcd55c4a5216f8f6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Evolutionary Memory-Enhanced Incremental Multi-View Clustering",
+    "motivation": "to achieve stable clustering results while addressing the stability-plasticity dilemma",
+    "novelty": "Evolutionary Memory-Enhanced Incremental Multi-View Clustering",
+    "key_insight": "Evolutionary Memory-Enhanced Incremental Multi-View Clustering",
+    "contributions": "Evolutionary Memory-Enhanced Incremental Multi-View Clustering",
+    "methodology": "Evolutionary Memory-Enhanced Incremental Multi-View Clustering",
+    "key_findings": "Evolutionary Memory-Enhanced Incremental Multi-View Clustering"
+  }
+}

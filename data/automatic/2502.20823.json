@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2502.20823",
+  "doi": null,
+  "title": "Can We Simplify Slide-level Fine-tuning of Pathology Foundation Models?",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "c6ac053ddf48d94733a34482",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2502.20823v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.20823v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.20823",
+  "source_sha256": "a3e7cfb7d573a5621d78880b792078eb0245ff6a3463a2ec7d1efebc42a6d493",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A nonlinear mapping strategy combining mean pooling and a multilayer perceptron, SiMLP, can effectively adapt foundation models to slide-level tasks without complex MIL-based learning.",
+    "motivation": "to improve the quality of histopathological image analysis",
+    "novelty": "SiMLP can effectively adapt foundation models to slide-level tasks without complex MIL-based learning"
+  }
+}

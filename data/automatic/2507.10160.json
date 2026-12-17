@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2507.10160",
+  "doi": null,
+  "title": "Domain Borders Are There to Be Crossed With Federated Few-Shot Adaptation",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "domain-adaptation",
+    "few-shot-learning"
+  ],
+  "paper_id": "c8a5015e079f337bd4bf892f",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2507.10160v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.10160v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.10160",
+  "source_sha256": "360e9e9fd8eb01563ceeec88450303bef82e23a967c610bc9b642424c92ee9a4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a scalable, efficient, and scalable Federated Learning framework for real-world client adaptation in industrial settings.",
+    "research_problem": "The practical implementation of Federated Learning",
+    "motivation": "to address the challenge of domain shift",
+    "novelty": "The framework is optimized for real-world client adaptation in industrial settings.",
+    "conclusion": "We extend a pre-trained source model to handle target domain adaptation",
+    "key_findings": "The framework is efficient and scalable"
+  }
+}

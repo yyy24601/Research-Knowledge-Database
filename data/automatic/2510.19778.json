@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2510.19778",
+  "doi": null,
+  "title": "GaLLoP: Gradient-based Sparse Learning on Low-Magnitude Parameters",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "compression"
+  ],
+  "paper_id": "c538e994e1320276c2b686dc",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2510.19778v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.19778v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.19778",
+  "source_sha256": "653ab207ffdfa922ed2a6e15773867d7d20e09a6cd24d66428b3efc8f1e69d43",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "GaLLoP: Gradient-based Sparse Learning on Low-Magnitude Parameters",
+    "motivation": "to optimize sparse adaptation"
+  }
+}

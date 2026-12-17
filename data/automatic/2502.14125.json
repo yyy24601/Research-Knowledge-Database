@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2502.14125",
+  "doi": null,
+  "title": "Modular Prompt Learning Improves Vision-Language Models",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model",
+    "modular",
+    "parameter-efficient"
+  ],
+  "paper_id": "c8da61e42a7be2ee8d451af8",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2502.14125v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.14125v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.14125",
+  "source_sha256": "a17ada0a84a7f4aa24046dfecf4fdbc63392ebe9b4afbd026d8b2dc8443757d0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve pre-trained models"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "arxiv_id": "2502.12176",
+  "doi": null,
+  "title": "Ten Challenging Problems in Federated Foundation Models",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "federated-learning",
+    "foundation-model"
+  ],
+  "paper_id": "ca93336b79282ce22ef1ac2e",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2502.12176v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.12176v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.12176",
+  "source_sha256": "146635813f6b1efa995eecc31c8010114396cd980b887ba1a73b0b341e5b8eed",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A comprehensive summary of the ten challenging problems inherent in Federated Foundation Models.",
+    "research_problem": "The ten challenging problems inherent in FedFMs",
+    "research_question": "The ten challenging problems inherent in FedFMs",
+    "motivation": "to explore the fundamentals of Federated Foundation Models",
+    "novelty": "A comprehensive summary of the ten challenging problems inherent in Federated Foundation Models",
+    "conclusion": "A comprehensive summary of the ten challenging problems inherent in Federated Foundation Models",
+    "key_insight": "A comprehensive summary of the ten challenging problems inherent in Federated Foundation Models",
+    "contributions": "A comprehensive summary of the ten challenging problems inherent in Federated Foundation Models",
+    "methodology": "A comprehensive summary of the ten challenging problems inherent in FedFMs",
+    "key_findings": "A comprehensive summary of the ten challenging problems inherent in Federated Foundation Models",
+    "future_work": "A comprehensive summary of the ten challenging problems inherent in Federated Foundation Models"
+  }
+}

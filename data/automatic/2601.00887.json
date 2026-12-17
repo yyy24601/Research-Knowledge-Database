@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2601.00887",
+  "doi": null,
+  "title": "VideoCuRL: Video Curriculum Reinforcement Learning with Orthogonal Difficulty Decomposition",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "cd1eca28f49161aca3b8160f",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2601.00887v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.00887v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.00887",
+  "source_sha256": "08d23671a9d0895af6a3b806a18d14ca4da8275439d7eed55cdde636c1e9a15f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "VideoCuRL is a novel framework that decomposes difficulty into two orthogonal challenges in video understanding",
+    "novelty": "VideoCuRL eliminates the prohibitive inference overhead of generation-based curricula",
+    "conclusion": "VideoCuRL is a novel framework that decomposes difficulty into these two axes"
+  }
+}

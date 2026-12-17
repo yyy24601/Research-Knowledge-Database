@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2508.00194",
+  "doi": null,
+  "title": "Audio Prototypical Network For Controllable Music Recommendation",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "c853bd395550c1753174046c",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2508.00194v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.00194v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.00194",
+  "source_sha256": "80f2f46604b74d2f14ad4a49c7d0412da213dfef0d661039c57700f110c4ef08",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel audio prototypical recommendation network for controllable music recommendation.",
+    "research_problem": "A prototypical music recommendation network",
+    "research_question": "A prototypical music recommendation network",
+    "motivation": "to provide a novel and interpretable recommendation model",
+    "novelty": "A novel audio prototypical recommendation network",
+    "conclusion": "We propose an audio prototypical network for controllable music recommendation.",
+    "key_insight": "A prototypical network for controllable music recommendation",
+    "contributions": "A prototypical network for controllable music recommendation",
+    "methodology": "A prototypical network for controllable music recommendation",
+    "key_findings": "A novel audio prototypical recommendation network"
+  }
+}

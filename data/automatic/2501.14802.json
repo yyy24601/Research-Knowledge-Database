@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2501.14802",
+  "doi": null,
+  "title": "DNN-Powered MLOps Pipeline Optimization for Large Language Models: A Framework for Automated Deployment and Resource Management",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "c6a6ee4ba57a2485d1115dd5",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2501.14802v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.14802v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.14802",
+  "source_sha256": "310d2d424dd207fd44da78f617f4ae3ee13bcf4068947319b2e4a3c1726c1ff8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel framework that leverages Deep Neural Networks to optimize MLOps pipelines specifically for large language models.",
+    "motivation": "A novel framework that leverages Deep Neural Networks to optimize MLOps pipelines specifically for LLMs",
+    "conclusion": "A novel framework that leverages Deep Neural Networks to optimize MLOps pipelines specifically for large language models.",
+    "contributions": "A novel framework that leverages Deep Neural Networks to optimize MLOps pipelines specifically for large-scale language models",
+    "key_findings": "A novel framework that leverages Deep Neural Networks to optimize MLOps pipelines specifically for large language models"
+  }
+}

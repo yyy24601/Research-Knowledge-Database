@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2511.22238",
+  "doi": null,
+  "title": "MLATC: Fast Hierarchical Topological Mapping from 3D LiDAR Point Clouds Based on Adaptive Resonance Theory",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "c55c8b4a6a6aabad58e9cfb3",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2511.22238v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.22238v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.22238",
+  "source_sha256": "108dc3d1cb445aa0f92643e99411c9c0101fba3ca867f4b5f58882808b32e69b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a hierarchical extension to the ATC-DT architecture that accelerates topological map building in large-scale environments.",
+    "research_problem": "Building global topological maps from 3D LiDAR point clouds",
+    "research_question": "A hierarchical extension called Multi-Layer ATC",
+    "motivation": "A hierarchical extension to ATC-DT",
+    "novelty": "A hierarchical extension to ATC-DT",
+    "research_gap": "A hierarchical extension to ATC-DT"
+  }
+}

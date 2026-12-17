@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2501.00907",
+  "doi": null,
+  "title": "U-GIFT: Uncertainty-Guided Firewall for Toxic Speech in Few-Shot Scenario",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "bayesian-learning",
+    "few-shot-learning"
+  ],
+  "paper_id": "c355e23df132880f67d50258",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2501.00907v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.00907v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.00907",
+  "source_sha256": "9abea81ef7959522c4a4917e9a15c03d33a96053f06850aaa4affc954609750a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To address the need for automated content moderation in cyberspace",
+    "novelty": "U-GIFT significantly outperforms competitive baselines in few-shot detection scenarios",
+    "research_gap": "Previously proposed detection methods often rely on large annotated datasets",
+    "key_findings": "U-GIFT significantly outperforms competitive baselines in few-shot detection scenarios"
+  }
+}

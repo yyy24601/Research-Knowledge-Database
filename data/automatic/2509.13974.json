@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2509.13974",
+  "doi": null,
+  "title": "Personalization on a Budget: Minimally-Labeled Continual Learning for Resource-Efficient Seizure Detection",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "c60674c52c42a2721d05be0a",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2509.13974v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.13974v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.13974",
+  "source_sha256": "50ab764b69a2f7e1f663b05ac93a679b71fe265c6192c5c7de85c4894681e959",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A continuous learning framework for epilepsy detection that enables robust and personalized seizure detection without degrading past knowledge.",
+    "research_problem": "Seizure detection remains challenging",
+    "motivation": "A continual learning framework for epilepsy detection",
+    "research_gap": "A continual learning framework for seizure detection",
+    "contributions": "EpiSMART enables robust and personalized seizure detection"
+  }
+}

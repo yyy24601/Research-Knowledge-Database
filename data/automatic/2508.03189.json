@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2508.03189",
+  "doi": null,
+  "title": "Unifying Locality of KANs and Feature Drift Compensation Projection for Data-free Replay based Continual Face Forgery Detection",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "replay",
+    "representation"
+  ],
+  "paper_id": "c3e39183484a8fd00d4a8178",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2508.03189v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.03189v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.03189",
+  "source_sha256": "1471de9dad5a5ea28a5c31545400c69d4bd7aa40ff459c0548166934e7856e2b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Continual Face Forgery Detection",
+    "research_question": "A KAN-based Continual Face Forgery Detection framework",
+    "motivation": "A KAN-based Continual Face Forgery Detection framework",
+    "novelty": "a KAN-based Continual Face Forgery Detection framework",
+    "research_gap": "Continual Face Forgery Detection",
+    "key_insight": "Continual Face Forgery Detection",
+    "contributions": "Continual Face Forgery Detection",
+    "methodology": "Continual Face Forgery Detection",
+    "key_findings": "Continual Face Forgery Detection"
+  }
+}

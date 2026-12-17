@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2508.11831",
+  "doi": null,
+  "title": "When Does Language Transfer Help? Sequential Fine-Tuning for Cross-Lingual Euphemism Detection",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "transfer"
+  ],
+  "paper_id": "ccd6df4f05949010d1fb7a13",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2508.11831v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.11831v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.11831",
+  "source_sha256": "b57efac5008de14ac19cafadff7595d6fe46fa85a495379f40e718f017f648da",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "euphemism detection across five languages",
+    "contributions": "XLM-R and mBERT",
+    "key_findings": "Sequential fine-tuning improves euphemism detection in multilingual models"
+  }
+}

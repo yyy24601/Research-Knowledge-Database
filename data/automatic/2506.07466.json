@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2506.07466",
+  "doi": null,
+  "title": "Capturing User Interests from Data Streams for Continual Sequential Recommendation",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "c8c58dfef03dc71c0df84de8",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2506.07466v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.07466v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.07466",
+  "source_sha256": "3af635322653fdc3af5388425fff109885305031669ef7cd351849e3b9f33820",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Continual Sequential Transformer for Recommendation",
+    "research_problem": "Continual Sequential Transformer for Recommendation",
+    "research_question": "Continual Sequential Transformer for Recommendation",
+    "motivation": "Continual Sequential Transformer for Recommendation",
+    "novelty": "Continual Sequential Transformer for Recommendation",
+    "conclusion": "Continual Sequential Transformer for Recommendation",
+    "research_gap": "Continual Sequential Transformer for Recommendation",
+    "key_insight": "Continual Sequential Transformer for Recommendation",
+    "contributions": "Continual Sequential Transformer for Recommendation",
+    "methodology": "Continual Sequential Transformer for Recommendation",
+    "key_findings": "Continual Sequential Transformer for Recommendation"
+  }
+}

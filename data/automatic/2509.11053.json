@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2509.11053",
+  "doi": null,
+  "title": "An Advanced Convolutional Neural Network for Bearing Fault Diagnosis under Limited Data",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "c540a80758a8be61bbaf53ca",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2509.11053v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.11053v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.11053",
+  "source_sha256": "9333c4ab4d227bdf555268b9f13d16e60a632da40096ceff21efbe7d942b8cbf",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose an advanced data augmentation and contrastive fourier convolution framework for bearing fault diagnosis under limited data.",
+    "research_problem": "A novel data augmentation and contrastive fourier convolution framework for bearing fault diagnosis under limited data",
+    "research_question": "A novel data augmentation and contrastive fourier convolution framework for bearing fault diagnosis under limited data",
+    "motivation": "to improve the accuracy of bearing fault diagnosis",
+    "novelty": "A novel conditional consistent latent representation and reconstruction generative adversarial network",
+    "conclusion": "We propose an advanced data augmentation and contrastive fourier convolution framework for bearing fault diagnosis under limited data.",
+    "research_gap": "A novel conditional consistent latent representation and reconstruction generative adversarial network",
+    "key_insight": "A novel conditional consistent latent representation and reconstruction generative adversarial network",
+    "contributions": "A promising solution for bearing fault diagnosis under limited data",
+    "methodology": "A novel conditional consistent latent representation and reconstruction generative adversarial network"
+  }
+}

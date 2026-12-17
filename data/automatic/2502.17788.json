@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2502.17788",
+  "doi": null,
+  "title": "On-device edge learning for IoT data streams: a survey",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "meta-learning",
+    "survey"
+  ],
+  "paper_id": "c7d590ffa04e034c1dd56fa6",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2502.17788v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.17788v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.17788",
+  "source_sha256": "ccce5da9aee0d6503af9502606626e516881bc66cd2a90a65961e5149747ec7d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Continuous learning methods for on-device training",
+    "motivation": "to explore the challenges of continual learning methods for on-device training"
+  }
+}

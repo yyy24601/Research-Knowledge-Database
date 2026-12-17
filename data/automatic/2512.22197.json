@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2512.22197",
+  "doi": null,
+  "title": "Quadrant Segmentation VLM with Few-Shot Adaptation and OCT Learning-based Explainability Methods for Diabetic Retinopathy",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "c3c96bc5cce4ef31ec1d57c0",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2512.22197v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.22197v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.22197",
+  "source_sha256": "7cdf6858444a66e981fd5aaecf534f915b6bdf5ee6851dcfdd2548b2306711d0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve patient outcomes",
+    "methodology": "VLM with few-shot learning"
+  }
+}

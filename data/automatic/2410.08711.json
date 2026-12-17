@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2410.08711",
+  "doi": null,
+  "title": "On-Chip Learning via Transformer In-Context Learning",
+  "year": 2025,
+  "venue": "IEEE 7th International Conference on Artificial Intelligence Circuits and Systems (AICAS)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "cc36f7d11cea43e9e2ae4014",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2410.08711v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2410.08711v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2410.08711",
+  "source_sha256": "f96492dda2c4d98994dca33f2423d1631b0c6187ba0ad3d938325d90cbbab3b1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to learn the input context"
+  }
+}

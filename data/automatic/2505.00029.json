@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2505.00029",
+  "doi": null,
+  "title": "Keep the General, Inject the Specific: Structured Dialogue Fine-Tuning for Knowledge Injection without Catastrophic Forgetting",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "c5fdee0c38bab620ca6ea42c",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2505.00029v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.00029v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.00029",
+  "source_sha256": "1872a7a386a0b68043998feb8f78f2f0f91ec08a7ff8be041a890326ae133fa2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Structured Dialogue Fine-Tuning",
+    "research_question": "Structured Dialogue Fine-Tuning",
+    "novelty": "Structured Dialogue Fine-Tuning",
+    "conclusion": "Structured Dialogue Fine-Tuning (SDFT)",
+    "research_gap": "Structured Dialogue Fine-Tuning",
+    "key_insight": "Structured Dialogue Fine-Tuning",
+    "contributions": "Structured Dialogue Fine-Tuning",
+    "methodology": "Structured Dialogue Fine-Tuning",
+    "key_findings": "Structured Dialogue Fine-Tuning (SDFT)"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2511.23366",
+  "doi": null,
+  "title": "Agentic AI Framework for Smart Inventory Replenishment",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "c886c13094b57c1690fe9f14",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2511.23366v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.23366v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.23366",
+  "source_sha256": "00ce28b5ce21654df3f42e1dc7fb46331289e19293962b7dff7edab9834a3dc5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A model for forecasting demand and inventory management in retail.",
+    "research_problem": "A model for forecasting the demand and identifying high-potential products",
+    "motivation": "to improve product mix turnover",
+    "contributions": "A model for forecasting the demand and identifying high-potential products"
+  }
+}

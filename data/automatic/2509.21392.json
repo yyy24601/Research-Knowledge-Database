@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2509.21392",
+  "doi": null,
+  "title": "Dynamic Dual-level Defense Routing for Continual Adversarial Training",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "modular"
+  ],
+  "paper_id": "ccc6059e812e03e10575b36c",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2509.21392v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.21392v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.21392",
+  "source_sha256": "81cf1eb0ebe9cc0c29d838af2e0b149eb89530d21857a4497f60ec14ef7580e7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Dual-level Defense Routing",
+    "motivation": "A novel framework for continuous adversarial training",
+    "novelty": "Dual-level Defense Routing",
+    "key_insight": "Dual-level Defense Routing",
+    "contributions": "Dual-level Defense Routing",
+    "methodology": "Dual-level Defense Routing",
+    "key_findings": "Dual-level Defense Routing"
+  }
+}

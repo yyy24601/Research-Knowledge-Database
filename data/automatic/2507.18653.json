@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2507.18653",
+  "doi": null,
+  "title": "Adapt, But Don't Forget: Fine-Tuning and Contrastive Routing for Lane Detection under Distribution Shift",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "modular"
+  ],
+  "paper_id": "c46cd244a33261a6b4406fad",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2507.18653v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.18653v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.18653",
+  "source_sha256": "63f8e07b86f565cc65af96bab2351ba320b5e059e64a97a0d9a18db30b9644bc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a supervised contrastive learning framework for lane detection that enables parameter-efficient adaptation to target distributions.",
+    "motivation": "to improve the accuracy of lane detection models",
+    "methodology": "A supervised contrastive learning model"
+  }
+}

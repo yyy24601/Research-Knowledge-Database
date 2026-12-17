@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2512.07726",
+  "doi": null,
+  "title": "Multi-Generator Continual Learning for Robust Delay Prediction in 6G",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "c34a0471d7bb7e4bdea88c40",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2512.07726v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.07726v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.07726",
+  "source_sha256": "d33a4e333ac06111cbc59aa07e1a646d7396dfeb124090de29d6b3f912c4f6d5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel approach to catastrophic forgetting of OWD prediction model using machine learning.",
+    "research_problem": "catastrophic forgetting of OWD prediction model",
+    "motivation": "to achieve a balance between stability and plasticity",
+    "novelty": "A novel approach to catastrophic forgetting of OWD prediction model",
+    "methodology": "A novel approach to catastrophic forgetting of OWD prediction model",
+    "key_findings": "a novel approach to catastrophic forgetting of OWD prediction model"
+  }
+}

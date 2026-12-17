@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2511.17017",
+  "doi": null,
+  "title": "Continuous Resilience in Cyber-Physical Systems of Systems: Extending Architectural Models through Adaptive Coordination and Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "ca4087f0f727f2f50f8f7511",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2511.17017v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.17017v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.17017",
+  "source_sha256": "a37a2bb80ffee120811abc77622b6416e2f856afc6538b90c31b7671f8730c7b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to provide a methodological basis for the next generation of adaptive and resilient cyber-physical systems of systems",
+    "conclusion": "Adaptive Coordination Layer (ACL) and Adaptation & Learning Layer (AL)"
+  }
+}

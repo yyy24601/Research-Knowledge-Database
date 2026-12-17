@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2508.09510",
+  "doi": null,
+  "title": "Enhancing Memory Recall in LLMs with Gauss-Tin: A Hybrid Instructional and Gaussian Replay Approach",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "replay"
+  ],
+  "paper_id": "cd5c4d6efa8b547108c20b5f",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2508.09510v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.09510v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.09510",
+  "source_sha256": "0e7a019430789dc46104df4da1c0865274c2f769adb54f15041ee9b5841cd135",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Gauss-Tin is a novel approach to improve retention of large language models.",
+    "motivation": "to improve LLMs' retention capabilities",
+    "conclusion": "Gauss-Tin is an effective strategy for mitigating catastrophic forgetting in Large Language Models",
+    "key_findings": "Gauss-Tin is an effective strategy for mitigating catastrophic forgetting in Large Language Models"
+  }
+}

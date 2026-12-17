@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2509.24219",
+  "doi": null,
+  "title": "ViReSkill: Vision-Grounded Replanning with Skill Memory for LLM-Based Planning in Lifelong Robot Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "cbc8464418edf2b201b96dc5",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2509.24219v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.24219v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.24219",
+  "source_sha256": "f6ea54d8a9193b7c12d22cd8296d1880136baf5cb3949554ce6e3abe8336764b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A framework for sim-to-real generalization",
+    "key_findings": "ViReSkill outperforms conventional baselines in task success rate"
+  }
+}

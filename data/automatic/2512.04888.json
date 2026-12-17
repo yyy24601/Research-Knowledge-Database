@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2512.04888",
+  "doi": null,
+  "title": "ZeBROD: Zero-Retraining Based Recognition and Object Detection Framework",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "c8427f373c6187489d7a1a9f",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2512.04888v5",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.04888v5",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.04888",
+  "source_sha256": "0c1c56b9002966f5e8af6bb8f4f9e7061c58c40420e18855f29e4eddcba7df84",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A method for object detection that addresses the problem of catastrophic forgetting.",
+    "research_problem": "Zero-Retraining Based Recognition and Object Detection",
+    "motivation": "to address the issue of catastrophic forgetting",
+    "novelty": "Zero-Retraining Based Recognition and Object Detection",
+    "conclusion": "Zero-Retraining Based Recognition and Object Detection (ZeBROD) achieves encouraging accuracy, whether for detecting new or existing products",
+    "research_gap": "Zero-Retraining Based Recognition and Object Detection",
+    "key_insight": "Zero-Retraining Based Recognition and Object Detection",
+    "contributions": "Zero-Retraining Based Recognition and Object Detection",
+    "methodology": "Zero-Retraining Based Recognition and Object Detection",
+    "key_findings": "A case study conducted in a retail store with 140 products"
+  }
+}

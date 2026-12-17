@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2512.22029",
+  "doi": null,
+  "title": "LibContinual: A Comprehensive Library towards Realistic Continual Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "c56f3ca2a1adb4ebb880a463",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2512.22029v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.22029v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.22029",
+  "source_sha256": "9c624ed97b81da8781cf02db85fc8a98a171e0449f715b2ec3087902d158c636",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to address a fundamental challenge in Continual Learning"
+  }
+}

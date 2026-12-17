@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2509.08255",
+  "doi": null,
+  "title": "Mitigating Catastrophic Forgetting in Large Language Models with Forgetting-aware Pruning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "compression",
+    "foundation-model"
+  ],
+  "paper_id": "c6bce4d95f85dfcfbae8b33a",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2509.08255v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.08255v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.08255",
+  "source_sha256": "02234be0092241dba6999deccdffd45a99e6c3e237355128bb013caa51397c9c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Forgetting-Aware Pruning Metric",
+    "research_question": "Forgetting-Aware Pruning Metric",
+    "motivation": "To balance CF and downstream task performance",
+    "conclusion": "Forgetting-Aware Pruning Metric",
+    "key_insight": "Forgetting-Aware Pruning Metric",
+    "contributions": "Forgetting-Aware Pruning Metric",
+    "methodology": "Forgetting-Aware Pruning Metric",
+    "key_findings": "Forgetting-Aware Pruning Metric"
+  }
+}

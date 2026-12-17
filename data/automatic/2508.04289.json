@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2508.04289",
+  "doi": null,
+  "title": "Method-Based Reasoning for Large Language Models: Extraction, Reuse, and Continuous Improvement",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "c3b17b71988e88e5ae1da20f",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2508.04289v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.04289v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.04289",
+  "source_sha256": "a79256225ea74685f4ce2c492b82d7691945129912dcd91a7f149079438bbc1b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A method-based model that enhances large language models",
+    "research_question": "A method-based model that enhances large language models",
+    "motivation": "A method-based model that enhances large language models",
+    "conclusion": "A method-based model that enhances large language models",
+    "research_gap": "A method-based model that enhances large language models",
+    "key_insight": "A method-based model that enhances large language models",
+    "contributions": "A method-based model that enhances large language models",
+    "methodology": "A method-based model that enhances large language models",
+    "key_findings": "A method-based model that enhances large language models"
+  }
+}

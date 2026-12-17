@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2510.02631",
+  "doi": null,
+  "title": "Deep Generative Continual Learning using Functional LoRA: FunLoRA",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "parameter-efficient"
+  ],
+  "paper_id": "ca88112c9aeafeeca372ea64",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2510.02631v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.02631v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.02631",
+  "source_sha256": "f0a7a68dbc95c7901a67e3b013d2a3311488d7e1ce04e6b720ac3fd0c13d1146",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Continual adaptation of deep generative models",
+    "motivation": "to mitigate catastrophic forgetting",
+    "novelty": "Parameter-efficient fine-tuning",
+    "contributions": "A novel and more expressive conditioning mechanism for deep generative models based on low rank adaptation"
+  }
+}

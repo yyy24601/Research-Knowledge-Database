@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2501.05559",
+  "doi": null,
+  "title": "Forget About It: Mitigating Forgetting Without Replay or Auxiliary Objectives",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "replay"
+  ],
+  "paper_id": "c74d0b8c57e328e614ed1e77",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2501.05559v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.05559v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.05559",
+  "source_sha256": "e8a3041253f64ccedcceb03c342bbf384d9ee823e46166e3c181ca8350048c23",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "key_insight": "Sequential Fine-tuning with Averaging"
+  }
+}

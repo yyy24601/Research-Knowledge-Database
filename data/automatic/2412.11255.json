@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2412.11255",
+  "doi": "10.1145/3706468.3706531",
+  "title": "Do Tutors Learn from Equity Training and Can Generative AI Assess It?",
+  "year": 2025,
+  "venue": "Proceedings of the 15th International Learning Analytics and Knowledge Conference",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "c7cbfe34a25e1005e83b2e15",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2412.11255v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2412.11255v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2412.11255",
+  "source_sha256": "d325be3de70da28f94c5b56ca4b62b5599abb802de99ac0efb08718c14f4e7cd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Using large language models to evaluate tutor performance",
+    "motivation": "Learning to improve tutors' skills",
+    "future_work": "Using GPT-4o and GPT-4-turbo to evaluate tutor performance in an online lesson"
+  }
+}

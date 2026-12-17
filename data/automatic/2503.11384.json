@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2503.11384",
+  "doi": null,
+  "title": "Optimizing Large Language Models for Detecting Symptoms of Comorbid Depression or Anxiety in Chronic Diseases: Insights from Patient Messages",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "c4916bc77562e714c02de504",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2503.11384v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.11384v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.11384",
+  "source_sha256": "cb8a9a88d94c1f6f9f03335b680f35e21271275c21c0e154fbcfacbfc4030b59",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel approach to detecting comorbid depression and anxiety in patients with diabetes.",
+    "research_question": "Detecting comorbid depression or anxiety",
+    "motivation": "to improve mental health care for patients with chronic diseases",
+    "contributions": "Evaluation of large language models",
+    "key_findings": "3 out of 5 LLMs demonstrated excellent performance (over 90% of F-1 and accuracy)"
+  }
+}

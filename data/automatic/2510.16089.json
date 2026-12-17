@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2510.16089",
+  "doi": null,
+  "title": "STABLE: Gated Continual Learning for Large Language Models",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "foundation-model"
+  ],
+  "paper_id": "cba9902192670346a196d19a",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2510.16089v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.16089v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.16089",
+  "source_sha256": "b11430e16eb03aeb1a734a3541a7d678b9244710633cc0bfea79c031b5f7769b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "Gating reduces forgetting while preserving adaptability",
+    "key_findings": "Gating effectively mitigates forgetting while preserving adaptability"
+  }
+}

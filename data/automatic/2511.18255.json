@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2511.18255",
+  "doi": null,
+  "title": "Sequence-Adaptive Video Prediction in Continuous Streams using Diffusion Noise Optimization",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "c6f0b3fd118e6488ae90356c",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2511.18255v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.18255v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.18255",
+  "source_sha256": "1b2843683feac5374f6ec84728704a390e31f58d926498b247002030f3360bd4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a continuous adaptation method for diffusion-based video prediction models.",
+    "motivation": "to improve their predictions"
+  }
+}

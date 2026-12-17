@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2503.09365",
+  "doi": null,
+  "title": "Membership Inference Attacks fueled by Few-Short Learning to detect privacy leakage tackling data integrity",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "c5d0ede8c02a6b5afc888deb",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2503.09365v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.09365v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.09365",
+  "source_sha256": "3b83d9abb7db6f62b08952a186fb9591799ba0eaf263b241de5e03d48e3c05ca",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A Few-Shot Learning based MIA",
+    "motivation": "to evaluate the privacy leakage of a deep learning model",
+    "research_gap": "State-of-the-art attacks achieve a significant privacy leakage",
+    "key_findings": "Few-Shot Learning techniques"
+  }
+}

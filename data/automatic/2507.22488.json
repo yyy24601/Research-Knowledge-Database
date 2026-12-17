@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2507.22488",
+  "doi": null,
+  "title": "Proto-EVFL: Enhanced Vertical Federated Learning via Dual Prototype with Extremely Unaligned Data",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "c8b052c2b50b6342efb1a3c2",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2507.22488v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.22488v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.22488",
+  "source_sha256": "4a9b7546e1c736bac174b5b74dbc76cdd3b491958ba004933652354c297d8b5d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Proto-EVFL is a bi-level optimization framework for vertical federated learning.",
+    "motivation": "to address class-imbalanced problems",
+    "novelty": "Proto-EVFL has a convergence rate of 1/sqrt T",
+    "conclusion": "Proto-EVFL has a convergence rate of 1/sqrt T",
+    "key_findings": "Proto-EVFL outperforms baselines by at least 6.97%"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2508.10741",
+  "doi": null,
+  "title": "Forgery Guided Learning Strategy with Dual Perception Network for Deepfake Cross-domain Detection",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "cb6daecdfee813fc7edf0eb5",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2508.10741v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.10741v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.10741",
+  "source_sha256": "3d1bcf04c198e4f4fd4539f843be2c3fb339c02a916b0588b00fa1cc771eb6d7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "Forgery Guided Learning (FGL) strategy",
+    "motivation": "to address the emergence of deepfake technology"
+  }
+}
