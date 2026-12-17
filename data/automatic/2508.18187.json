@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2508.18187",
+  "doi": null,
+  "title": "BRAIN: Bias-Mitigation Continual Learning Approach to Vision-Brain Understanding",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "6ab3b1b0c7fe58d6ff005513",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2508.18187v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.18187v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.18187",
+  "source_sha256": "1cc2d6dbfc95ea61cb9a45f6e96987ce87e1bb23e879feb1ebbfce5e5b8056f6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new bias-mitigation continuous learning approach to address the problem of memory decay.",
+    "research_problem": "A new vision-learning approach to address memory decay",
+    "research_question": "A new vision-learning approach to address memory decay",
+    "motivation": "To address memory decay",
+    "novelty": "A new Bias-Mitigation Continual Learning approach to address memory decay",
+    "research_gap": "A new vision-learning approach to address memory decay",
+    "key_insight": "A new Bias-Mitigation Continual Learning (BRAIN) approach to address memory decay",
+    "contributions": "A new vision-learning approach to address memory decay",
+    "methodology": "A new Bias-Mitigation Continual Learning (BRAIN) approach to address the compounding bias in brain signals"
+  }
+}

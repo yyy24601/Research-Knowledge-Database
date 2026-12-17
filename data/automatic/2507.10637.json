@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2507.10637",
+  "doi": null,
+  "title": "A Simple Baseline for Stable and Plastic Neural Networks",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "72146565d7572ca34cf616f3",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2507.10637v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.10637v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.10637",
+  "source_sha256": "ae15a393fdd3502b6f671e33ee7f0044fb0009608259be14324f67c24e6a9665",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "RDBP is a low-overhead baseline for continuous learning in computer vision.",
+    "research_problem": "Continual learning in computer vision",
+    "research_question": "Continual learning in computer vision"
+  }
+}

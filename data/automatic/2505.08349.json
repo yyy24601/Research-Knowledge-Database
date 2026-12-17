@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2505.08349",
+  "doi": null,
+  "title": "FAD: Frequency Adaptation and Diversion for Cross-domain Few-shot Learning",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "748d0cad0101f7255c0c23a1",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2505.08349v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.08349v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.08349",
+  "source_sha256": "ea4581f6057ee3c8319b20f6b6605ef21db3a34d0d1082ad24f4edd3eae6abdb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Frequency Adaptation and Diversion (FAD) is a frequency-aware framework that explicitly models and modulates spectral components.",
+    "research_problem": "Frequency Adaptation and Diversion",
+    "research_question": "Frequency Adaptation and Diversion",
+    "motivation": "to improve generalization in Cross-domain few-shot learning",
+    "novelty": "Frequency Adaptation and Diversion",
+    "conclusion": "Frequency Adaptation and Diversion (FAD) is a frequency-aware framework that explicitly models and modulates spectral components.",
+    "research_gap": "uniform spatial adaptation may overlook these spectral distinctions",
+    "key_insight": "Frequency Adaptation and Diversion",
+    "contributions": "Frequency Adaptation and Diversion",
+    "methodology": "Frequency Adaptation and Diversion",
+    "key_findings": "Frequency Adaptation and Diversion"
+  }
+}

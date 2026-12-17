@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2505.17330",
+  "doi": null,
+  "title": "FS-DAG: Few Shot Domain Adapting Graph Networks for Visually Rich Document Understanding",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "domain-adaptation",
+    "few-shot-learning"
+  ],
+  "paper_id": "6f818b3ba505dbbe978048cd",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2505.17330v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.17330v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.17330",
+  "source_sha256": "f3db386a34881ec4c634bc7e9bbb3d7fb08ec0c758e45f311a57f296fde705d7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Few Shot Domain Adapting Graph (FS-DAG) is a scalable and efficient model architecture for visual rich document understanding (VRDU) in few-shot settings.",
+    "research_problem": "Few Shot Domain Adapting Graph",
+    "motivation": "to improve the performance of a few-shot domain adapted graph",
+    "key_insight": "Few Shot Domain Adapting Graph",
+    "contributions": "Few Shot Domain Adapting Graph",
+    "methodology": "Few Shot Domain Adapting Graph",
+    "key_findings": "Few Shot Domain Adapting Graph"
+  }
+}

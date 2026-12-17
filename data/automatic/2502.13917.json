@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2502.13917",
+  "doi": null,
+  "title": "TESS 2: A Large-Scale Generalist Diffusion Language Model",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "6ebf680afd4e861e36ab9fac",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2502.13917v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.13917v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.13917",
+  "source_sha256": "e8fcdb3fe87a6590ab616473057be475ebbfdbf743960bbf9b32e31ec6635b4e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to train instruction-following diffusion models"
+  }
+}

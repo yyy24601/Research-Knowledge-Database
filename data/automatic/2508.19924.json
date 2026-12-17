@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2508.19924",
+  "doi": null,
+  "title": "FlowletFormer: Network Behavioral Semantic Aware Pre-training Model for Traffic Classification",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "7078443f40b22370ad2830a5",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2508.19924v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.19924v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.19924",
+  "source_sha256": "218cb31b17b81ea09fdd3d64472a732e969012aa4e2d9b4a6ccb5deff789109c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "FlowletFormer is a BERT-based pre-training model for network traffic classification."
+  }
+}

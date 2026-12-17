@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2503.20897",
+  "doi": null,
+  "title": "Domain-Agnostic Feature Modulation for Semi-Supervised Domain Generalization",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "domain-generalization",
+    "prototype-learning"
+  ],
+  "paper_id": "70abc4db809445e6457e379e",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2503.20897v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.20897v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.20897",
+  "source_sha256": "9fa384f56a4bc93e7833dac42ef6f6f2894bc1d8eb2919907396aa9bfa2f548a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "domain-label agnostic SSDG",
+    "research_question": "domain-label agnostic SSDG",
+    "motivation": "to improve model generalization",
+    "research_gap": "Domain labels for unlabeled data are not available during training",
+    "methodology": "Domain labels for unlabeled data"
+  }
+}

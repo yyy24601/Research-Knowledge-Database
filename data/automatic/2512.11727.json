@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2512.11727",
+  "doi": null,
+  "title": "ECCO: Leveraging Cross-Camera Correlations for Efficient Live Video Continuous Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "7251469eca227e8c61f975d4",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2512.11727v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.11727v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.11727",
+  "source_sha256": "a8ca2068bbda09d7ef3d1d785024f3ffb130c2abf3e640256c68f1a65fe96857",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "ECCO is a new video analytics framework designed for resource-efficient continuous learning.",
+    "motivation": "ECCO is a new video analytics framework designed for resource-efficient continuous learning"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2503.17238",
+  "doi": null,
+  "title": "Slide-Level Prompt Learning with Vision Language Models for Few-Shot Multiple Instance Learning in Histopathology",
+  "year": 2025,
+  "venue": "IEEE 22nd International Symposium on Biomedical Imaging (ISBI)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "6e513dc3f1b56252d69e5030",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2503.17238v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.17238v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.17238",
+  "source_sha256": "8d7da51e270ac6541355ed83927a263c42ba72d71c7a3594740e3e8ca07a5844",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Few-shot classification in histopathology whole slide images",
+    "research_question": "A challenge of few-shot classification in histopathology whole slide images",
+    "key_insight": "A foundational vision-language model for local tissue types",
+    "methodology": "VLM-based multiple instance learning"
+  }
+}

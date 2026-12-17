@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2503.21213",
+  "doi": null,
+  "title": "Resource-Efficient Federated Fine-Tuning Large Language Models for Heterogeneous Data",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "federated-learning",
+    "foundation-model"
+  ],
+  "paper_id": "71844f10be6622fbbfe9ffef",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2503.21213v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.21213v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.21213",
+  "source_sha256": "6ac4d3a29c4a5173e773e3bf0dc49fae5bee207865ab0e734a2cb1155397a6fb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the performance of FedLoRA"
+  }
+}

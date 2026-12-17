@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2509.01980",
+  "doi": null,
+  "title": "Hybrid Autonomy Framework for a Future Mars Science Helicopter",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "6f6dc253b5def88264725562",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2509.01980v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.01980v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.01980",
+  "source_sha256": "24a078ed28e0aa45b59eb8d3a2dc472e5a5f1ed8f0f145e1cda9743f2b1b3d3b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A deterministic high-level control framework for autonomous exploration",
+    "research_problem": "A Mars Science Helicopter",
+    "research_question": "A Mars Science Helicopter",
+    "motivation": "A deterministic high-level control framework for aerial exploration",
+    "novelty": "A deterministic high-level control framework for aerial exploration",
+    "conclusion": "A deterministic high-level control framework for aerial exploration",
+    "key_insight": "A Mars Science Helicopter",
+    "contributions": "A deterministic high-level control framework for aerial exploration",
+    "methodology": "A deterministic high-level control framework for aerial exploration",
+    "key_findings": "A deterministic high-level control framework for aerial exploration"
+  }
+}

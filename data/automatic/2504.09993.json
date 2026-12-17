@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2504.09993",
+  "doi": null,
+  "title": "AimTS: Augmented Series and Image Contrastive Learning for Time Series Classification",
+  "year": 2025,
+  "venue": "IEEE 41st International Conference on Data Engineering (ICDE)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "718ed01d87f1764e69a8cd56",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2504.09993v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.09993v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.09993",
+  "source_sha256": "9f26bb57f83d04906b13dc720383cdac175e91a951aa09920f5ddc7acbb1f297",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a two-level prototype-based contrastive learning method to learn generalizable representations from multi-source time series data.",
+    "research_problem": "Augmented Series and Image Contrastive Learning for Time Series Classification",
+    "research_question": "We propose Augmented Series and Image Contrastive Learning for Time Series Classification (AimTS)",
+    "motivation": "To solve the problem of time series classification.",
+    "key_insight": "Augmented Series and Image Contrastive Learning for Time Series Classification",
+    "contributions": "Augmented Series and Image Contrastive Learning for Time Series Classification",
+    "methodology": "Augmented Series and Image Contrastive Learning for Time Series Classification"
+  }
+}

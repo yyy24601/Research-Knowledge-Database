@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2501.14625",
+  "doi": null,
+  "title": "Accelerated Preference Elicitation with LLM-Based Proxies",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "72a13f6a09299923009124fb",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2501.14625v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.14625v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.14625",
+  "source_sha256": "23f223b439c1fe37ee28ff9713484521199abcb1feeea34bda0743e4e192c47e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "methodology": "LLM-based proxy designs"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2504.04981",
+  "doi": null,
+  "title": "TestDG: Test-time Domain Generalization for Continual Test-time Adaptation",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "710d1f8aa5c944579adedbb5",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2504.04981v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.04981v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.04981",
+  "source_sha256": "bcbff1c0708791a7a9f931213911af8812a2219ad7d439ebf6579ea65bf02dcf",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Continuous test-time adaptation",
+    "research_question": "A novel online test-time domain generalization framework for CTTA",
+    "motivation": "to learn features invariant to both current and previous test domains",
+    "novelty": "A novel online test-time domain generalization framework for CTTA",
+    "key_insight": "A novel online test-time domain generalization framework for CTTA",
+    "contributions": "A novel online test-time domain generalization framework for CTTA",
+    "key_findings": "A novel online test-time domain generalization framework for CTTA"
+  }
+}

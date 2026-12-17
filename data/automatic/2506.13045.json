@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2506.13045",
+  "doi": null,
+  "title": "Continual Learning for Generative AI: From LLMs to MLLMs and Beyond",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "744512f712cbbf2372cf6066",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2506.13045v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.13045v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.13045",
+  "source_sha256": "4b2f1b78235126393e982bb52203d57e39cf0f4e38be3f2b3607d040523ef727",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Continuous learning in generative AI models",
+    "motivation": "to improve the adaptability and scalability of generative AI in real-world applications",
+    "key_findings": "Continuous learning in generative models"
+  }
+}

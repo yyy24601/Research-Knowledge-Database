@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2510.12245",
+  "doi": null,
+  "title": "MoRA: On-the-fly Molecule-aware Low-Rank Adaptation Framework for LLM-based Multi-Modal Molecular Assistant",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "7100ca316516dc2f727a4ee3",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2510.12245v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.12245v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.12245",
+  "source_sha256": "2a401f73cf3cf7abaa207def57ca46f8f545e169516bcb360e776bbaf91ea8e9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel instance-specific parameter space alignment approach for each molecular graph.",
+    "research_problem": "Molecule-aware Low-Rank Adaptation",
+    "research_question": "Molecule-aware Low-Rank Adaptation",
+    "novelty": "Molecule-aware Low-Rank Adaptation",
+    "research_gap": "Molecule-aware Low-Rank Adaptation",
+    "key_insight": "Molecule-aware Low-Rank Adaptation",
+    "contributions": "Molecule-aware Low-Rank Adaptation",
+    "methodology": "Molecule-aware Low-Rank Adaptation",
+    "key_findings": "Molecule-aware Low-Rank Adaptation"
+  }
+}

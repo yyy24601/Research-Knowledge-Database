@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2507.13107",
+  "doi": null,
+  "title": "R^2MoE: Redundancy-Removal Mixture of Experts for Lifelong Concept Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "modular"
+  ],
+  "paper_id": "727766af82cf61c5618457c0",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2507.13107v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.13107v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.13107",
+  "source_sha256": "717c0aae63a3676511c0b1b5737c1c8fc46de33d25ffe610947cfb2cf21a6c06",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Redundancy-Removal Mixture of Experts",
+    "research_question": "Redundancy-Removal Mixture of Experts",
+    "motivation": "Parameter-efficient framework for continuous visual concept learning",
+    "novelty": "Redundancy-Removal Mixture of Experts",
+    "conclusion": "Redundancy-Removal Mixture of Experts",
+    "research_gap": "Redundancy-Removal Mixture of Experts",
+    "key_insight": "Redundancy-Removal Mixture of Experts",
+    "contributions": "Redundancy-Removal Mixture of Experts",
+    "methodology": "Redundancy-Removal Mixture of Experts",
+    "key_findings": "Redundancy-Removal Mixture of Experts"
+  }
+}

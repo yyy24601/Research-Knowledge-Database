@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2510.19957",
+  "doi": null,
+  "title": "A new wave of vehicle insurance fraud fueled by generative AI",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "6e3aba605c6cf87040ea427c",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2510.19957v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.19957v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.19957",
+  "source_sha256": "b4267a377046a578f615073c42ca22830546d77b36c6a66033295864ee234d6c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "UVeye layered solution for vehicle fraud",
+    "research_problem": "UVeye layered solution for vehicle fraud",
+    "motivation": "to combat insurance fraud",
+    "novelty": "UVeye layered solution for vehicle fraud",
+    "conclusion": "UVeye layered solution for vehicle fraud",
+    "key_insight": "UVeye layered solution for vehicle fraud",
+    "contributions": "UVeye layered solution for vehicle fraud",
+    "methodology": "UVeye layered solution for vehicle fraud",
+    "key_findings": "UVeye layered solution for vehicle fraud"
+  }
+}

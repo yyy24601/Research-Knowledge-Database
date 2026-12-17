@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2508.01158",
+  "doi": null,
+  "title": "H2C: Hippocampal Circuit-inspired Continual Learning for Lifelong Trajectory Prediction in Autonomous Driving",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "6d02936911b7f5f54c82b1dd",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2508.01158v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.01158v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.01158",
+  "source_sha256": "667345dd1cc46d81030a2bbac862a54d78890d0dfaf1cce1da1f12a71903fb84",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a hippocampal circuit-inspired continual learning method for trajectory prediction across varying scenarios.",
+    "motivation": "to improve the performance of deep learning"
+  }
+}

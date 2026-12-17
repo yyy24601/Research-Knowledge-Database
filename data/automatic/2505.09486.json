@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2505.09486",
+  "doi": null,
+  "title": "Preserving Plasticity in Continual Learning with Adaptive Linearity Injection",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "6b7852f124a9b160f286fa9e",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2505.09486v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.09486v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.09486",
+  "source_sha256": "98118305629dafd3e49d5a476eabcdac6c460c4b273c80589c9b92a74a7a2ebb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose Adaptive Linearization (AdaLin) to mitigate plasticity loss in deep neural networks."
+  }
+}

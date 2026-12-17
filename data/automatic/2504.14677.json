@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2504.14677",
+  "doi": null,
+  "title": "Evaluating Temporal Plasticity in Foundation Time Series Models for Incremental Fine-tuning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "73a5e9d6f0eb7abc152a76cb",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2504.14677v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.14677v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.14677",
+  "source_sha256": "4dc8568712c809283894cfa3a7b5a42405dbd238fc68b4bb74ec200e7d7879ed",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A comprehensive study of foundation time series models' temporal plasticity.",
+    "research_problem": "A comprehensive study investigating the temporal plasticity of time series foundation models",
+    "research_question": "Whether the time series foundation models can be optimized for continuous learning",
+    "motivation": "to develop time series foundation models with robust continuous learning capabilities",
+    "conclusion": "A comprehensive study of foundation time series models' temporal plasticity",
+    "key_insight": "A novel continual learning framework",
+    "contributions": "A comprehensive study of foundation time series models' temporal plasticity",
+    "methodology": "A novel continual learning framework",
+    "key_findings": "A new continuous learning framework"
+  }
+}

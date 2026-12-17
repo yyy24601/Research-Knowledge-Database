@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2509.12965",
+  "doi": "10.1007/978-3-032-04630-7_34",
+  "title": "ICDAR 2025 Competition on FEw-Shot Text line segmentation of ancient handwritten documents (FEST)",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "7463af0fb3195fc5a616d83d",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2509.12965v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.12965v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.12965",
+  "source_sha256": "459cb980c15425bd3bdcee00f29a5babea5a4bd0901ef11d0af4a42e29baa2d7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A competition to develop novel text line segmentation methods for handwritten documents.",
+    "research_problem": "Segmenting text lines in historical handwritten documents",
+    "research_question": "Segmenting text lines in historical handwritten documents",
+    "key_insight": "Few-Shot Text Line Segmentation of Ancient Handwritten Documents",
+    "contributions": "Few-Shot Text Line Segmentation of Ancient Handwritten Documents",
+    "methodology": "Few-Shot Text Line Segmentation of Ancient Handwritten Documents",
+    "key_findings": "Few-Shot Text Line Segmentation of Ancient Handwritten Documents (FEST) Competition"
+  }
+}

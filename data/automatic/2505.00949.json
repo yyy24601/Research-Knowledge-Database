@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2505.00949",
+  "doi": null,
+  "title": "Llama-Nemotron: Efficient Reasoning Models",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "749dedc5ed0634e3b976d41c",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2505.00949v5",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.00949v5",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.00949",
+  "source_sha256": "233bd2d20a55b3ec8a9277f7ffda47be044e7ffe6ba7157ed7ea1b58fa06bb6c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to support open research and facilitate model development"
+  }
+}

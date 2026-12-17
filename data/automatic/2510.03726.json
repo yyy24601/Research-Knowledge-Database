@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2510.03726",
+  "doi": null,
+  "title": "Personalized federated prototype learning in mixed heterogeneous data scenarios",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "7455831036f24eb76e51d5d2",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2510.03726v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.03726v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.03726",
+  "source_sha256": "9349658992b3567bea5007c8bcb7a5cd14efe22d987bc03a7751f81b46c3ef3c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel approach to federated learning in mixed heterogeneous scenarios.",
+    "research_problem": "PFPL in mixed heterogeneous scenarios",
+    "research_question": "PFPL in mixed heterogeneous scenarios",
+    "motivation": "PFPL in mixed heterogeneous scenarios",
+    "novelty": "PFPL in mixed heterogeneous scenarios",
+    "conclusion": "PFPL in mixed heterogeneous scenarios",
+    "research_gap": "PFPL in mixed heterogeneous scenarios",
+    "contributions": "PFPL in mixed heterogeneous scenarios",
+    "key_findings": "PFPL in mixed heterogeneous scenarios"
+  }
+}

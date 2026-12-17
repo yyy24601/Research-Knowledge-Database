@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2508.18953",
+  "doi": null,
+  "title": "Novel Approaches to Artificial Intelligence Development Based on the Nearest Neighbor Method",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "6f04d11d58b6ba8ddedd37a7",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2508.18953v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.18953v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.18953",
+  "source_sha256": "9e0bd0fe4a6265827e1b641f9a73b2cfffa5eba04c1da369c4e645ca05e6fa40",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new approach to neural networks with hierarchical clustering structures",
+    "research_problem": "A new approach based on the nearest neighbors method with hierarchical clustering structures",
+    "research_question": "A method for accelerating nearest neighbor searches",
+    "motivation": "A new approach to neural networks",
+    "key_insight": "k-nearest neighbors algorithm",
+    "contributions": "A novel approach based on the nearest neighbors method with hierarchical clustering structures",
+    "methodology": "k-nearest neighbors algorithm",
+    "key_findings": "A novel approach based on the nearest neighbors method with hierarchical clustering structures"
+  }
+}

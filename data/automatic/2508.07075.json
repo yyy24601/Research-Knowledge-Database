@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2508.07075",
+  "doi": null,
+  "title": "Surgical Knowledge Rewrite in Compact LLMs: An 'Unlearn-then-Learn' Strategy with ($IA^3$) for Localized Factual Modulation and Catastrophic Forgetting Mitigation",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "706d5784a6088cc20b64c0ab",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2508.07075v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.07075v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.07075",
+  "source_sha256": "e7c889a3da0457b48da49361c8a7566865f413abcfc2caf72f3e1d2e8d216a06",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel \"unlearn-then-learn\" strategy for precise knowledge editing in large language models.",
+    "research_problem": "A novel \"unlearn-then-learn\" strategy for precise knowledge editing in Large Language Models",
+    "research_question": "A novel \"unlearn-then-learn\" strategy for precise knowledge editing in Large Language Models",
+    "motivation": "A novel \"unlearn-then-learn\" strategy for precise knowledge editing in large language models",
+    "novelty": "A novel \"unlearn-then-learn\" strategy for precise knowledge editing in large language models",
+    "conclusion": "A novel \"unlearn-then-learn\" strategy for precise knowledge editing in large language models",
+    "key_insight": "A novel \"unlearn-then-learn\" strategy for precise knowledge editing in large language models",
+    "contributions": "A novel \"unlearn-then-learn\" strategy for precise knowledge editing in large language models",
+    "methodology": "A novel \"unlearn-then-learn\" strategy for precise knowledge editing in Large Language Models",
+    "key_findings": "A novel \"unlearn-then-learn\" strategy for precise knowledge editing in Large Language Models"
+  }
+}

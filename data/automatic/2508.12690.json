@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2508.12690",
+  "doi": null,
+  "title": "TTA-DAME: Test-Time Adaptation with Domain Augmentation and Model Ensemble for Dynamic Driving Conditions",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "6c7030d5e799890898066331",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2508.12690v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.12690v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.12690",
+  "source_sha256": "686ef1d96f214b05ea1c97ef819d0008a3799dcda50e02895aa5d1043abab7d5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A method for test-time adaptation to weather domains.",
+    "motivation": "to address dynamic domain shifts"
+  }
+}

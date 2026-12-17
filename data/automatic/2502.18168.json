@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2502.18168",
+  "doi": null,
+  "title": "SECURA: Sigmoid-Enhanced CUR Decomposition with Uninterrupted Retention and Low-Rank Adaptation in Large Language Models",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model",
+    "parameter-efficient"
+  ],
+  "paper_id": "6b6f2daa9892562074c99e36",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2502.18168v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.18168v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.18168",
+  "source_sha256": "ee6b31f59bb756fcfa6ea7c0dbd876273d3599038cdeb723f21968dc88d1abaf",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "SECURA: Sigmoid-Enhanced CUR Decomposition LoRA",
+    "research_question": "SECURA: Sigmoid-Enhanced CUR Decomposition LoRA",
+    "motivation": "to mitigate catastrophic forgetting while improving fine-tuning performance",
+    "novelty": "SECURA: Sigmoid-Enhanced CUR Decomposition LoRA",
+    "research_gap": "SECURA: Sigmoid-Enhanced CUR Decomposition LoRA",
+    "key_insight": "SECURA: Sigmoid-Enhanced CUR Decomposition LoRA",
+    "contributions": "SECURA: Sigmoid-Enhanced CUR Decomposition LoRA",
+    "key_findings": "SECURA: Sigmoid-Enhanced CUR Decomposition LoRA"
+  }
+}

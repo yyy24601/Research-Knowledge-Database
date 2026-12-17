@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2502.19922",
+  "doi": null,
+  "title": "Incremental Learning with Repetition via Pseudo-Feature Projection",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "6cf828d51de819ba37f8bfe9",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2502.19922v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.19922v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.19922",
+  "source_sha256": "fec2a75dbe01bb235862c4eea10ea9ac269a0f1e29f76495d768e5d68a34b8bc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to better represent real-world inference use-cases",
+    "novelty": "A novel method (Horde)",
+    "key_insight": "A novel method (Horde)",
+    "methodology": "A novel method (Horde)",
+    "key_findings": "A novel method (Horde)"
+  }
+}

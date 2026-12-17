@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2512.19725",
+  "doi": null,
+  "title": "Out-of-Distribution Detection for Continual Learning: Design Principles and Benchmarking",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "7182dc6badce370aa7798e2c",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2512.19725v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.19725v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.19725",
+  "source_sha256": "bd942128338ee2623b93bf52604482e9cc5e68b00b093f30bdd764013b1ecf58",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Achieving robust, efficient, and adaptive AI systems",
+    "research_question": "ability to remain reliable and adaptive over time",
+    "motivation": "to develop robust, efficient, and adaptive AI systems"
+  }
+}

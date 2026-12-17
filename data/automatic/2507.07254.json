@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2507.07254",
+  "doi": null,
+  "title": "Label-Efficient Chest X-ray Diagnosis via Partial CLIP Adaptation",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "735841769f965517e7e03c36",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2507.07254v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.07254v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.07254",
+  "source_sha256": "d73f17884fbdfca14634fdf2a206b1a2f73c9a1ad170830707cdd81f1a08ee75",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel label-efficient approach for chest X-ray diagnosis.",
+    "research_problem": "label-efficient strategy for chest X-ray diagnosis",
+    "motivation": "to improve AUC score",
+    "novelty": "label-efficient strategy for chest X-ray diagnosis",
+    "conclusion": "A label-efficient strategy for chest X-ray diagnosis",
+    "key_insight": "label-efficient strategy for chest X-ray diagnosis",
+    "methodology": "CLIP ViT-B/32 model",
+    "key_findings": "label-efficient strategy for chest X-ray diagnosis"
+  }
+}

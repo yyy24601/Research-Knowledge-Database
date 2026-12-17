@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2510.13580",
+  "doi": null,
+  "title": "Sparse Subnetwork Enhancement for Underrepresented Languages in Large Language Models",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "compression",
+    "foundation-model"
+  ],
+  "paper_id": "6ceb280258df1c9bf0780f95",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2510.13580v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.13580v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.13580",
+  "source_sha256": "83ab44d1d6505fbcfebfbdbea93cadfd43466263827c69ac0fd0f1159091acfd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To improve language performance in underrepresented languages"
+  }
+}

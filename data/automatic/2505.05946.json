@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2505.05946",
+  "doi": null,
+  "title": "Full-Parameter Continual Pretraining of Gemma2: Insights into Fluency and Domain Knowledge",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "6a67130d1b1dcb221bd2927d",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2505.05946v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.05946v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.05946",
+  "source_sha256": "967d86ef9e707e2f0337a734e8d815c96ba3e42aab26227685c1e2a920bd0065",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Evaluating language understanding benchmarks",
+    "motivation": "to improve the linguistic fluency of large language models",
+    "novelty": "EWC mitigates catastrophic forgetting of the model's existing domain knowledge",
+    "research_gap": "Enhanced linguistic fluency and domain knowledge in continual learning with large language models"
+  }
+}

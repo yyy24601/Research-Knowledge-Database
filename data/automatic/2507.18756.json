@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2507.18756",
+  "doi": null,
+  "title": "Exploitation Over Exploration: Unmasking the Bias in Linear Bandit Recommender Offline Evaluation",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "6c1ef983ace0480c025e8cb3",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2507.18756v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.18756v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.18756",
+  "source_sha256": "6b42a46bc6a8221eaf1d51914a75af1b04fc974d77e281798df5d78885620dab",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A rigorous evaluation of linear bandits is required to accurately assess their exploration behavior.",
+    "research_problem": "Offline evaluation of multi-Armed Bandit algorithms",
+    "motivation": "Exploration-exploration trade-off",
+    "conclusion": "Exploration-exploration trade-off is central to multi-armed bandits",
+    "research_gap": "Offline evaluation of multi-Armed Bandit algorithms",
+    "key_insight": "Exploration-exploitation trade-off",
+    "contributions": "Offline evaluation of multi-Armed Bandit algorithms",
+    "methodology": "Offline evaluation of multi-Armed Bandit algorithms",
+    "key_findings": "Offline evaluation of several linear MABs"
+  }
+}

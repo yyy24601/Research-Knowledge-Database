@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2503.12193",
+  "doi": null,
+  "title": "S2IL: Structurally Stable Incremental Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "6adec0750e83ca289c0b0c66",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2503.12193v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.12193v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.12193",
+  "source_sha256": "caf118d69cf79a988f109830d85e641c5e83459914c9b9861052bd87e8caaad6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Structurally Stable Incremental Learning",
+    "research_question": "Structurally Stable Incremental Learning",
+    "motivation": "to improve the performance of Class Incremental Learning",
+    "conclusion": "We propose Structurally Stable Incremental Learning(S22IL)",
+    "key_insight": "Structurally Stable Incremental Learning",
+    "contributions": "Structurally Stable Incremental Learning",
+    "methodology": "Structurally Stable Incremental Learning",
+    "key_findings": "Structurally Stable Incremental Learning"
+  }
+}

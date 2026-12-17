@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2501.12751",
+  "doi": null,
+  "title": "Patent Figure Classification using Large Vision-language Models",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "6e85cc3958be49af9b4d0bfc",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2501.12751v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.12751v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.12751",
+  "source_sha256": "94041648b51230aa033ba77384051b53feac98f0a5183cccac3f5d521c86fdeb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel tournament-style classification strategy based on vision-language models for patent figure classification.",
+    "motivation": "to explore the efficacy of large vision-language models in patent figure classification",
+    "contributions": "A novel tournament-style classification strategy"
+  }
+}

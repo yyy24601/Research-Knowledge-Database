@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2501.12121",
+  "doi": null,
+  "title": "Learning Dynamic Representations via An Optimally-Weighted Maximum Mean Discrepancy Optimization Framework for Continual Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "representation"
+  ],
+  "paper_id": "7256127390d1b007d1380428",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2501.12121v5",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.12121v5",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.12121",
+  "source_sha256": "f307e467169460e19818f15b7e3bf9eb821bb0f8f0ebad724a96420f4fc5cb81",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "We address network forgetting"
+  }
+}

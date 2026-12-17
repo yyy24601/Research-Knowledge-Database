@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2501.08605",
+  "doi": null,
+  "title": "PACF: Prototype Augmented Compact Features for Improving Domain Adaptive Object Detection",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "domain-adaptation",
+    "prototype-learning"
+  ],
+  "paper_id": "7495ce3d3a8090d55aa93856",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2501.08605v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.08605v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.08605",
+  "source_sha256": "7c837bcaa4a900ac8458de76d0ef93ffbf6f510774381315286a693407924849",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose the Prototype Augmented Compact Features framework to regularize the distribution of intra-class features.",
+    "research_problem": "Prototype Augmented Compact Features",
+    "research_question": "We propose the Prototype Augmented Compact Features framework to regularize the distribution of intra-class features",
+    "motivation": "to improve object detection performance",
+    "novelty": "A more compact cross-domain feature space",
+    "conclusion": "We propose the Prototype Augmented Compact Features framework to regularize the distribution of intra-class features.",
+    "research_gap": "The Prototype Augmented Compact Features framework",
+    "key_insight": "Prototype Augmented Compact Features",
+    "contributions": "Prototype Augmented Compact Features",
+    "methodology": "Prototype Augmented Compact Features",
+    "key_findings": "We propose the Prototype Augmented Compact Features framework to regularize the distribution of intra-class features"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2501.06859",
+  "doi": null,
+  "title": "A Comprehensive Evaluation of Large Language Models on Mental Illnesses in Arabic Context",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "6dada6051b330d3aa3bbe207",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2501.06859v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.06859v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.06859",
+  "source_sha256": "cb132ba8e71a0b73f99eca93e0924e2f1d5e8ac754967a606f15177504f4f7d3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A comprehensive review of 8 large language models on diverse mental health datasets.",
+    "research_problem": "A comprehensive review of 8 large language models",
+    "research_question": "The impact of prompt design, language configuration, and few-shot prompting on diagnostic performance",
+    "novelty": "A comprehensive review of 8 LLMs on diverse mental health datasets",
+    "conclusion": "The importance of prompt design, language configuration, and few-shot prompting on diagnostic performance",
+    "key_insight": "A comprehensive review of 8 large language models",
+    "key_findings": "A comprehensive review of 8 LLMs, including general multi-lingual models, and bi-lingual ones, on diverse mental health datasets"
+  }
+}

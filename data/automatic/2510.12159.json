@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2510.12159",
+  "doi": "10.1109/ivcnz67716.2025.11281863",
+  "title": "DPL: Spatial-Conditioned Diffusion Prototype Enhancement for One-Shot Medical Segmentation",
+  "year": 2025,
+  "venue": "40th International Conference on Image and Vision Computing New Zealand (IVCNZ)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "6c48c1ccaddb0e5f8e552b5e",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2510.12159v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.12159v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.12159",
+  "source_sha256": "6fb3da8349ebdecba36e3b79495e8895fed6d0d11ac3da8aff4f962211afada6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Diffusion Prototype Learning (DPL) is a novel framework for one-shot medical image segmentation.",
+    "conclusion": "Diffusion Prototype Learning (DPL)"
+  }
+}

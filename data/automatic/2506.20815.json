@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2506.20815",
+  "doi": null,
+  "title": "Dynamic Context-Aware Prompt Recommendation for Domain-Specific AI Applications",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "734f88f8f44c15a4e4876682",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2506.20815v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.20815v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.20815",
+  "source_sha256": "f74d8d028f453eee76fe1d6db67c99382b49a911fac38588c462035cbaab6929",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A dynamic context-aware prompt recommendation system for domain-specific AI applications.",
+    "research_problem": "A dynamic context-aware prompt recommendation system for domain-specific AI applications",
+    "research_question": "A dynamic context-aware prompt recommendation system for domain-specific AI applications",
+    "motivation": "A dynamic context-aware prompt recommendation system for domain-specific AI applications",
+    "novelty": "A dynamic context-aware prompt recommendation system for domain-specific AI applications",
+    "conclusion": "A dynamic context-aware prompt recommendation system for domain-specific AI applications",
+    "key_insight": "A dynamic context-aware prompt recommendation system for domain-specific AI applications",
+    "contributions": "A dynamic context-aware prompt recommendation system for domain-specific AI applications",
+    "methodology": "A dynamic context-aware prompt recommendation system for domain-specific AI applications",
+    "key_findings": "A dynamic context-aware prompt recommendation system for domain-specific AI applications"
+  }
+}

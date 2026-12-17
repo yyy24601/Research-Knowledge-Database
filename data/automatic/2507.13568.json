@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2507.13568",
+  "doi": null,
+  "title": "LoRA-Loop: Closing the Synthetic Replay Cycle for Continual VLM Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "parameter-efficient",
+    "replay"
+  ],
+  "paper_id": "6c25f3f903f6c83f98476554",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2507.13568v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.13568v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.13568",
+  "source_sha256": "59310d2e0be17c2797576342465e001fd47c3b0b480ea9b6dbcea114398aa5f2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To improve continuous learning in vision-language models",
+    "key_insight": "LoRA-enhanced synthetic-replay framework"
+  }
+}
