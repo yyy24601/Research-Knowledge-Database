@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2609.05094",
+  "doi": null,
+  "title": "ProCA: Progressive Contrastive Alignment for Robust EEG Visual Decoding",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "de5400786f8c7970e10789dd",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2609.05094v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.05094v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.05094",
+  "source_sha256": "cba76f6115e5956fb09d8e7aa9915e1aaf0a36164744477ece06cb10f2045a3a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Robust EEG decoding remains challenging",
+    "motivation": "A framework for adaptive neural-semantic alignment",
+    "conclusion": "ProCA improves neural-semantic alignment",
+    "key_findings": "ProCA improves neural-semantic alignment"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2609.34007",
+  "doi": null,
+  "title": "EHRAdapt: Adapting Pretrained Language Models to Electronic Health Records with Semantic Priors for Rare Clinical Events",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "ddbb264f7757064bd82ea792",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2609.34007v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.34007v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.34007",
+  "source_sha256": "ae0d18bb515d969ad71e6b562eb538bb606ab79716b4f6c2593e6623f3a550fd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "EHRAdapt improves rare-disease discrimination",
+    "contributions": "EHRAdapt improves rare-disease discrimination"
+  }
+}

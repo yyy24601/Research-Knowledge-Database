@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2604.14815",
+  "doi": null,
+  "title": "Continued Pretraining of FinBERT on Finnish Histopathological Reports: Train-Time Signals and Proxy Downstream Correlations",
+  "year": 2026,
+  "venue": "Applied Computing and Intelligence",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "dfc9937db819d2b037e40b00",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2604.14815v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.14815v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.14815",
+  "source_sha256": "f2a9127c001b6e62d01ca995a64f016920a394f279b0cb6d35f1f2d32d4634ad",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A study of continuous pretraining of a Finnish BERT transformer model on a histopathological dataset.",
+    "research_problem": "A study of continuous pretraining of a Finnish BERT transformer model on a Finnish histopathological dataset",
+    "research_question": "A study on continuous pretraining of a Finnish BERT transformer model on a Finnish histopathological dataset",
+    "motivation": "To investigate the influence of continued pretraining on classification gains in Finnish healthcare data.",
+    "novelty": "A study of continuous pretraining of a Finnish BERT transformer model on a histopathological dataset",
+    "conclusion": "A study of continuous pretraining of a Finnish BERT transformer model on a histopathological dataset",
+    "research_gap": "A study of continuous pretraining of a Finnish BERT transformer model on a Finnish histopathological dataset",
+    "key_insight": "A study of continuous pretraining of a Finnish BERT transformer model on a histopathological dataset",
+    "contributions": "A study of continuous pretraining of a Finnish BERT transformer model on a histopathological dataset",
+    "methodology": "A supervised learning approach for classification tasks where a lack of labeled data is an issue",
+    "key_findings": "A study of continuous pretraining of a Finnish BERT transformer model on a histopathological dataset"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2608.02553",
+  "doi": null,
+  "title": "A Taxonomy of Cognitive Capability Gaps in Generative and Agentic AI",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "dc94ddc81ff558ea761f0503",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2608.02553v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.02553v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.02553",
+  "source_sha256": "0fe1543d7cba5642a6b4ed4e8a6a8ce02edf823fcf546fa8ce2d5693fa69940f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A taxonomy-driven survey of the major cognitive capability gaps that constrain the development of Cognitive AI.",
+    "research_problem": "A taxonomy-driven survey of the major cognitive capability gaps that constrain the development of Cognitive AI",
+    "research_question": "A taxonomy-driven survey of the major cognitive capability gaps that constrain the development of Cognitive AI",
+    "motivation": "A taxonomy-driven survey of the major cognitive capability gaps that constrain the development of Cognitive AI",
+    "novelty": "A taxonomy-driven survey of the major cognitive capability gaps that constrain the development of Cognitive AI",
+    "conclusion": "A taxonomy-driven survey of the major cognitive capability gaps that constrain the development of Cognitive AI",
+    "research_gap": "A taxonomy-driven survey of the major cognitive capability gaps that constrain the development of Cognitive AI",
+    "key_insight": "Adaptive Cognitive Intelligence Architecture",
+    "contributions": "A taxonomy-driven survey of the major cognitive capability gaps that constrain the development of Cognitive AI",
+    "methodology": "A taxonomy-driven survey of the major cognitive capability gaps that constrain the development of Cognitive AI",
+    "key_findings": "A taxonomy-driven survey of the major cognitive capability gaps that constrain the development of Cognitive AI"
+  }
+}

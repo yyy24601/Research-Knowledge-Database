@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2611.19862",
+  "doi": null,
+  "title": "Bioformer-RetroMAE: retrieval-oriented pretraining of a compact biomedical language model for literature search",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "e27432f10a366c1af28b8a5c",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2611.19862v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.19862v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.19862",
+  "source_sha256": "905260cea46e1fcc2623a15b2e85f51aa9fd4cf7a9349c461804fc419a221abe",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Bioformer-RetroMAE is a biomedical encoder that improves mean average precision and Recall@100 without changing model size or inference cost.",
+    "motivation": "Bioformer-RetroMAE improves biomedical retrieval",
+    "contributions": "Bioformer-RetroMAE improves biomedical retrieval"
+  }
+}

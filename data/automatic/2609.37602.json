@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2609.37602",
+  "doi": null,
+  "title": "When to Adapt: Multi-Signal Domain Shift Detection for Efficient Training-Free Adaptation in Open-Vocabulary Segmentation",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "dd0e5c5d578f0225de123601",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2609.37602v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.37602v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.37602",
+  "source_sha256": "ce56df15d2b8e1dfc64fdcfeafe0efae13babb9e41515c575fbfb4f4f9bd4957",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve training-free domain adaptation",
+    "methodology": "Multi-signal domain shift detection method"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2506.20743",
+  "doi": null,
+  "title": "A Survey of AI for Materials Science: Foundation Models, LLM Agents, Datasets, and Tools",
+  "year": 2026,
+  "venue": "CSUR",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "domain-generalization",
+    "foundation-model",
+    "survey"
+  ],
+  "paper_id": "dc1dd784614574a3b8f225fd",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2506.20743v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.20743v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.20743",
+  "source_sha256": "2526e13f69ea0dcd16355c2f0965823b3f135a868d5d12bd51d69717e3506b2b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A comprehensive overview of foundation models, agentic systems, and computational tools supporting this growing field.",
+    "motivation": "to catalyze a transformative shift in materials science"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2604.18225",
+  "doi": null,
+  "title": "Is SAM3 ready for pathology segmentation?",
+  "year": 2026,
+  "venue": "IEEE International Conference on Image Processing (ICIP)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "domain-adaptation",
+    "few-shot-learning"
+  ],
+  "paper_id": "dde6b778bb9b790a71b85ff7",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2604.18225v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.18225v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.18225",
+  "source_sha256": "1938fd1b7c31c24c97088a049d2d858a6efd5221c282d45fa009faeb6b564419",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A systematic evaluation protocol for SAM3's ability to segment pathological images.",
+    "motivation": "To explore the capability space of Segment Anything Model 3 (SAM3)",
+    "novelty": "SAM3 lacks robustness against visual prompt noise",
+    "research_gap": "SAM3 lacks robustness against visual prompt noise",
+    "key_insight": "Segment Anything Model 3 (SAM3)",
+    "contributions": "A systematic evaluation protocol",
+    "methodology": "Segment Anything Model 3 (SAM3)",
+    "key_findings": "A systematic evaluation protocol"
+  }
+}

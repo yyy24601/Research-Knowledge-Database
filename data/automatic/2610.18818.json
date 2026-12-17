@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2610.18818",
+  "doi": null,
+  "title": "Back-Translation Still Matters: Leveraging Monolingual Data for Low-Resource Machine Translation with LLMs",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "e182a09190a535bf464a6994",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2610.18818v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.18818v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.18818",
+  "source_sha256": "7c74f710380e14cc7cfe61976a9e914573c868c4eb675423d585db74f013b9bb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a pre-LLM era technique of back-translation (BT) for machine translation of low-resource monolingual texts.",
+    "research_problem": "A more effective use of low-resource monolingual data",
+    "motivation": "A more effective use of low-resource monolingual data",
+    "contributions": "Back-translation improves translation into low-resource language by 16 to 173% XCOMET-XXL"
+  }
+}

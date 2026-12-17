@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2604.14375",
+  "doi": null,
+  "title": "Modular Continual Learning via Zero-Leakage Reconstruction Routing and Autonomous Task Discovery",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "modular"
+  ],
+  "paper_id": "e0f9e855c199ce07043ce376",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2604.14375v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.14375v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.14375",
+  "source_sha256": "0ccf795c90331884082530626abd1dcbee6b13702ffc161a3a16361983383323",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A silicon-native modular architecture that achieves structural parameter isolation",
+    "contributions": "A silicon-native modular architecture that achieves structural parameter isolation"
+  }
+}

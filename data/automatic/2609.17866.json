@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2609.17866",
+  "doi": null,
+  "title": "Uncertainty-Aware Continual Learning for Open-World Intent Discovery Under an evolving Label Space",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "continual-learning",
+    "uncertainty",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "e24ac7637f58a4379b92bc37",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2609.17866v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.17866v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.17866",
+  "source_sha256": "3a7e5c6a1933304cd07e3ff4375d0cd38ee1190a8aa10480abe276e67c780cbf",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Continuous new intent discovery under an evolving label space",
+    "motivation": "A probabilistic framework for continual new intent discovery",
+    "research_gap": "A probabilistic framework for continual new intent discovery",
+    "contributions": "A probabilistic framework for continual new intent discovery",
+    "methodology": "A probabilistic framework for continual new intent discovery",
+    "key_findings": "A probabilistic framework for continual new intent discovery"
+  }
+}

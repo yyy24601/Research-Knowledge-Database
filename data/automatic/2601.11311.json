@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2601.11311",
+  "doi": null,
+  "title": "FORESTLLM: Large Language Models Make Random Forest Great on Few-shot Tabular Learning",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "dbaa6e954a35f17a7bf94901",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2601.11311v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.11311v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.11311",
+  "source_sha256": "aacf116294d799583155a73406e5dac4d45978afb8966e928c3fc1f55535bfa2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To overcome these limitations",
+    "conclusion": "FORESTLLM achieves state-of-the-art performance"
+  }
+}

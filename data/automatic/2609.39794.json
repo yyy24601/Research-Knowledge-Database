@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2609.39794",
+  "doi": null,
+  "title": "Inline Memory Meets Reusable Skills: Memory-centric Framework for Vision-Language-Action Model",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "domain-adaptation",
+    "foundation-model"
+  ],
+  "paper_id": "e12e3a75bb864c30a344b5a1",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2609.39794v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.39794v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.39794",
+  "source_sha256": "a6c1227ced88f15823ac33227567689dcd9416e1417373e4df9c5c3cb0b0d901",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "Optimus-R enables data-efficient skill learning while mitigating catastrophic forgetting",
+    "conclusion": "Optimus-R enables data-efficient skill learning while mitigating catastrophic forgetting",
+    "key_findings": "Optimus-R enables data-efficient skill learning while mitigating catastrophic forgetting"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2604.16197",
+  "doi": null,
+  "title": "Sketching the Readout of Large Language Models for Scalable Data Attribution and Valuation",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "dddff03269e26574f5011740",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2604.16197v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.16197v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.16197",
+  "source_sha256": "f08cf15c9647563e33a416a2a5c797385d0135e586063d83ec53978e34747529",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "RISE is a novel gradient-based method for large language models."
+  }
+}

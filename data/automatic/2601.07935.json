@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2601.07935",
+  "doi": null,
+  "title": "Towards Specialized Generalists: A Multi-Task MoE-LoRA Framework for Domain-Specific LLM Adaptation",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "RRL",
+    "domain-adaptation",
+    "expert-routing",
+    "parameter-efficient",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "e2bf2c7d71b6e5bbd016bcf6",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2601.07935v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.07935v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.07935",
+  "source_sha256": "063d411faefdfc45050a8c9f61707bf615c01a4405508420d799cc4cb5e2cee2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Adapting Large Language Models to specialized fields such as medicine",
+    "motivation": "to enable efficient multi-task domain adaptation",
+    "research_gap": "A novel framework that integrates Mixture-of-Experts with Low-Rank Adaptation"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2605.17367",
+  "doi": null,
+  "title": "Bridging Data Trials and Task Barriers: A Unified Framework for Sketch Biometric Identification",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "df466756ddc7446b092bd383",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2605.17367v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.17367v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.17367",
+  "source_sha256": "77cc69ccf91221f66a451fda3c37d56fe6cfddaa218c71f991121b6c6a9c4bdf",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel yet practical setting for sketch biometric identification.",
+    "research_question": "A unified framework for sketch biometric identification",
+    "motivation": "A unified framework for sketch biometric identification",
+    "novelty": "A unified framework for sketch biometric identification",
+    "conclusion": "A unified framework for sketch biometric identification",
+    "research_gap": "A unified framework for sketch biometric identification",
+    "key_insight": "A unified framework for sketch biometric identification",
+    "contributions": "A unified framework for sketch biometric identification",
+    "methodology": "A unified framework for sketch biometric identification",
+    "key_findings": "A unified framework for sketch biometric identification"
+  }
+}

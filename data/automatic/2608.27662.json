@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2608.27662",
+  "doi": null,
+  "title": "Unsupervised Continual Learning with Growing Self-Organizing Maps and Synthetic Replay",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "continual-learning",
+    "covariance-estimation",
+    "replay"
+  ],
+  "paper_id": "dc4a7a778e43fee593a86723",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2608.27662v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.27662v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.27662",
+  "source_sha256": "7397a333f62d9e4e82a2707b5d92954199d0ab0aba4ec4bd1a4cc8f93c45f247",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "generative continual learning framework",
+    "research_question": "A generative continual learning framework based on growing self-organizing maps",
+    "motivation": "generative continual learning framework",
+    "novelty": "generative continual learning framework",
+    "conclusion": "A generative continual learning framework based on growing self-organizing maps",
+    "key_insight": "generative continual learning framework",
+    "contributions": "generative continual learning framework",
+    "methodology": "generative continual learning framework",
+    "key_findings": "A generative continual learning framework based on growing self-organizing maps"
+  }
+}

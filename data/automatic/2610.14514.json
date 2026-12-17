@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2610.14514",
+  "doi": null,
+  "title": "Compositional Concepts Erasing: Disentangling Object-Style via Domain Manifold Unlearning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "defee8e6c8688b920692ef5b",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2610.14514v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.14514v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.14514",
+  "source_sha256": "67dc09e6634732649abe924e3ada8f847651261f7df723836888b68f784b18e0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Domain Manifold Unlearning (DMU) is a lightweight estimating representation of an object, which significantly mitigates catastrophic forgetting."
+  }
+}

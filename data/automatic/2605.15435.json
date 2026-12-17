@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2605.15435",
+  "doi": null,
+  "title": "On the Stability of Growth in Structural Plasticity: Forward-Active yet Backward-Starved",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "dbf92f5ea2e63e226a9a8c60",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2605.15435v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.15435v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.15435",
+  "source_sha256": "4d1912f3ffbdda2c39fec3964efeae49c97d15e38d9f6e0af2a65899db1471b6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel architecture for deep learning that can be adapted by pruning existing hidden units or growing new ones.",
+    "motivation": "to evaluate the architecture of a model",
+    "novelty": "textscGrow reaches competitive final architectures despite weaker trajectory-level performance",
+    "methodology": "pruning existing hidden units or growing new ones"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2607.07719",
+  "doi": null,
+  "title": "ReCoLoRA: Spectrum-Aware Recursive Consolidation for Continual LLM Fine-Tuning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "parameter-efficient",
+    "parameter-efficient-adaptation",
+    "regularization"
+  ],
+  "paper_id": "dd111018a010cc86a80d4750",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2607.07719v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.07719v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.07719",
+  "source_sha256": "e661ff86a65fc80bc5733fa4e77f66b1f7e37bf291e669c65640afebdced9c29",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "ReCoLoRA is a spectrum-aware framework for continual fine-tuning.",
+    "motivation": "Recursive Consolidation of Low-Rank Adapters",
+    "research_gap": "Parameter-efficient fine-tuning",
+    "contributions": "Recursive Consolidation of Low-Rank Adapters"
+  }
+}

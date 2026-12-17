@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2511.03911",
+  "doi": null,
+  "title": "DecoHD: Decomposed Hyperdimensional Classification under Extreme Memory Budgets",
+  "year": 2026,
+  "venue": "Design, Automation &amp;amp; Test in Europe Conference (DATE)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "deae31cd1013d5a3a31ecb7f",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2511.03911v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.03911v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.03911",
+  "source_sha256": "d284e42392cf0cfed867276e73d0e35369ee27e22c067e0ac5f491f2f53ecb2c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "DecoHD learns directly in a decomposed HDC parameterization"
+  }
+}

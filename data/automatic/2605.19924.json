@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2605.19924",
+  "doi": null,
+  "title": "RoHIL: Robust Human-in-the-Loop Robotic Reinforcement Learning Against Illumination Variations",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "dce5ea907118cec5cf614330",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2605.19924v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.19924v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.19924",
+  "source_sha256": "a0e3b716a997387c2ca8879e2a2e893c4060e34cf2b61715de6d3035346a5a08",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to close the cross-domain gap",
+    "contributions": "RoHIL substantially improves shifted-light performance where standard HIL-RL collapses"
+  }
+}

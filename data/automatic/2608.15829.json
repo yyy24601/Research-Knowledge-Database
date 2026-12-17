@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2608.15829",
+  "doi": null,
+  "title": "Topologically Protected Learning from Exceptional Point Braiding: Toward Braid Programming",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "e1aead7583eefdc67f8c841c",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2608.15829v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.15829v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.15829",
+  "source_sha256": "e1ce21d93f2186b11f36148ebdc349dd3048a3feb8a6314154a5b168812fbca8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a topological learning framework based on exceptional point braiding in a non-Hermitian Bogoliubov-de Gennes Hamiltonian.",
+    "research_problem": "Topological learning based on exceptional point braiding",
+    "research_question": "We present a framework for topological learning based on exceptional point braiding in a non-Hermitian Bogoliubov-de Gennes Hamiltonian",
+    "motivation": "A topologically protected neuromorphic computation",
+    "novelty": "We present a framework for topological learning based on exceptional point braiding in a non-Hermitian Bogoliubov-de Gennes Hamiltonian",
+    "conclusion": "We present a framework for topological learning based on exceptional point braiding in a non-Hermitian Bogoliubov-de Gennes Hamiltonian",
+    "key_insight": "A framework for topological learning based on exceptional point braiding in a non-Hermitian Bogoliubov-de Gennes Hamiltonian",
+    "methodology": "A closed algebraic equation for the EP super-surface",
+    "key_findings": "We present a framework for topological learning based on exceptional point braiding in a non-Hermitian Bogoliubov-de Gennes Hamiltonian"
+  }
+}

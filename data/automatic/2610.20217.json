@@ -1,0 +1,41 @@
+{
+  "arxiv_id": "2610.20217",
+  "doi": null,
+  "title": "Continual pretraining Prostate MRI ViT Encoder for task alignment",
+  "year": 2026,
+  "venue": "IEEE 23rd International Symposium on Biomedical Imaging (ISBI)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "foundation-model",
+    "parameter-efficient-adaptation",
+    "representation-similarity"
+  ],
+  "paper_id": "dd16b84b6622d6a60d9a3773",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2610.20217v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.20217v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.20217",
+  "source_sha256": "34526791373364bcc261cf91ac5cd7729ed4d079d4457c85cd71a7041ae4f6f1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a continuous pretraining approach for a prostate segmentation task to improve task alignment and downstream performance.",
+    "research_problem": "Continuous pretraining of a pre-trained ViT encoder",
+    "research_question": "We explore continual pretraining",
+    "motivation": "To improve task alignment and downstream performance",
+    "novelty": "We propose a continuous pretraining strategy for a pre-training ViT encoder to improve task alignment and downstream performance.",
+    "conclusion": "We propose a continuous pretraining strategy for a pre-training ViT encoder to improve task alignment and downstream performance.",
+    "research_gap": "We propose a continuous pretraining strategy for a pre-trained ViT encoder to improve task alignment and downstream performance.",
+    "key_insight": "Continuous pretraining of a pre-trained ViT encoder",
+    "contributions": "Continuous pretraining of a pre-trained ViT encoder",
+    "key_findings": "We propose a continuous pretraining strategy for a pre-training ViT encoder to improve task alignment and downstream performance."
+  }
+}

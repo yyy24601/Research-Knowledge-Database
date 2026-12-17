@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2608.09185",
+  "doi": null,
+  "title": "SiriusDeliver: Automating Data Warehouse Delivery at Tencent",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "e0c4cb1e6fc3499408478699",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2608.09185v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.09185v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.09185",
+  "source_sha256": "13ce41d28a95e8dcfc5164f2954d0093ba7710158efce4cdc0832bdacc3aef19",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve delivery success and automation efficiency",
+    "novelty": "SiriusDeliver improves delivery success and automation efficiency over representative baselines",
+    "conclusion": "SiriusDeliver improves delivery success and automation efficiency over representative baselines",
+    "contributions": "SiriusDeliver improves delivery success and automation efficiency over representative baselines",
+    "key_findings": "87.2% end-to-end success rate and 73.5% autonomous submission rate"
+  }
+}

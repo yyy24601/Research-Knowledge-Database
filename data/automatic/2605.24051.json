@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2605.24051",
+  "doi": null,
+  "title": "Memento: Personalized RAG-Style Long-Retention Data Scaling for META Ads Recommendation",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "dbe0328f83dd51f21b8a7034",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2605.24051v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.24051v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.24051",
+  "source_sha256": "577ae87031b00049a9735e61ce22ff828817cca101ad3bddce335117a032492f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "Memento achieves 5-10$times$ resource efficiency over linear scaling",
+    "novelty": "Memento achieves 5-10$times$ resource efficiency over linear scaling",
+    "conclusion": "Memento achieves 5-10$times$ resource efficiency over linear scaling",
+    "key_findings": "Memento achieves 5-10$times$ resource efficiency over linear scaling"
+  }
+}

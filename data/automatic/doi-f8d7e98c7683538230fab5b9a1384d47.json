@@ -1,0 +1,34 @@
+{
+  "arxiv_id": null,
+  "doi": "10.21872/annual2026_15962",
+  "title": "Prototype Deployment of UOT-DETR: Unbalanced Optimal Transport Transformer for Dense Small Object Detection Enabling Reliable Wood-Chip Size Estimation and Autonomous Quality Control in Industrial Manufacturing",
+  "year": 2026,
+  "venue": "IISE Annual Conference & Expo",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "distribution-alignment",
+    "prototype-learning"
+  ],
+  "paper_id": "dde7e2fc2c8b9da91afca0a5",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://doi.org/10.21872/annual2026_15962",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.21872/annual2026_15962",
+  "source_provider": "crossref",
+  "source_identifier": "10.21872/annual2026_15962",
+  "source_sha256": "f10e42ca1b15a504c4606358c1c1056d6614314dade64aa0f739a3525a614da1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A transformer-based vision framework for real-time visual inspection of wood chip geometry.",
+    "research_problem": "Unbalanced Optimal Transport Detection Transformer",
+    "key_insight": "Unbalanced Optimal Transport Detection Transformer",
+    "contributions": "Unbalanced Optimal Transport Detection Transformer (UOT-DETR)",
+    "methodology": "A transformer-based vision framework"
+  }
+}

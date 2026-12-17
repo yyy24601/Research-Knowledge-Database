@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2609.02507",
+  "doi": null,
+  "title": "Rethinking the Teacher-Student Framework for Test-Time Adaptation",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "deb11b7d77d2b8df50bfdba5",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2609.02507v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.02507v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.02507",
+  "source_sha256": "f1e7e98cced0365d5dd24ea299874c526857daf0c100e8f5936cd01f32d775eb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose an intransigent teacher that does not update its weights.",
+    "motivation": "to mitigate error accumulation"
+  }
+}

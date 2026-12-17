@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2611.24093",
+  "doi": null,
+  "title": "UCLIR: Unsupervised Continual Learning using Independent Representations",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "continual-learning",
+    "meta-learning",
+    "representation"
+  ],
+  "paper_id": "e25ce26eb4ef5c0742ea6fa0",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2611.24093v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.24093v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.24093",
+  "source_sha256": "4d36cf5b04f136e7dbc7a83363e7adb20b376835037cbcc2bc4b99241e8f1793",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new method for continuous learning that learns only locally correlated parameter updates within a specific representation.",
+    "contributions": "Learning is naturally localized while inter-area updates remain less task-dependent"
+  }
+}

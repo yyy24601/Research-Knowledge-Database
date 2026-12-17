@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2606.26711",
+  "doi": null,
+  "title": "Mask to Concept: Auto-Promptable SAM3 via Efficient Test-Time Concept Embedding Search for Few-Shot Annotation",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "df32fe8306a4852f03d25037",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2606.26711v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.26711v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.26711",
+  "source_sha256": "a9fcf26ae5fdb66c9aef1421ea3be0af53722bdc40361b86ad4beb67fb899702",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve image annotation",
+    "conclusion": "Mask to Concept (M2C)"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2605.04522",
+  "doi": null,
+  "title": "DAO-enabled decentralized physical AI: A new paradigm for human-machine collaboration",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "e28580da11123b69bf7211ec",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2605.04522v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.04522v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.04522",
+  "source_sha256": "511094ab2d154280c5c0f4f8b2c9831abcb4ad77c974d35777c7d3bb4da3aeca",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "DAO-enabled decentralized physical AI",
+    "motivation": "to preserve human autonomy",
+    "key_insight": "DAO-enabled decentralized physical AI",
+    "contributions": "DAO-enabled decentralized physical AI",
+    "methodology": "DAO-enabled decentralized physical AI"
+  }
+}
