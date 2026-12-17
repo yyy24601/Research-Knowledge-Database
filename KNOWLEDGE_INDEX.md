@@ -2,7 +2,7 @@
 
 Machine candidates are not reviewed. Missing fields are unknown.
 
-Distinct cards: 5033; focus-topic candidates: 5023; intersection candidates: 631; minimum screening fields: 836.
+Distinct cards: 5038; focus-topic candidates: 5028; intersection candidates: 631; minimum screening fields: 836.
 
 [Detailed progress and field coverage](data/progress.json)
 
@@ -4926,6 +4926,7 @@ Distinct cards: 5033; focus-topic candidates: 5023; intersection candidates: 631
 | Fusion of a Pre-trained Domain-Shift Branch and a Linear Probe for Cross-Domain Few-Shot Classification with Frozen Foundation Models under Unknown Target Domains | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://doi.org/10.21203/rs.3.rs-11795552/v1) |
 | A fuzzy-enhanced broad learning framework with minority-class ensemble for ECG arrhythmia classification | abstract | machine_candidate_unreviewed | 11 | [Abstract](https://doi.org/10.1088/2057-1976/aeb67b) |
 | NAPP: Noise-Adaptive Prototype Perturbation for Few-Shot Learning | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://openalex.org/W7160276526) |
+| MCPST: A Multiphase Consensus and Spatio–Temporal Learning for Few-Shot Traffic Forecasting via Physical Dynamics | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://openalex.org/W7163667360) |
 | Cross-FCL: Toward a Cross-Edge Federated Continual Learning Framework in Mobile Edge Computing Systems | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://www.semanticscholar.org/paper/5ca9acf7dd4cf5bd6e2d149fd26eae30956030b7) |
 | Learning from Students: Online Contrastive Distillation Network for General Continual Learning | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://doi.org/10.24963/ijcai.2022/446) |
 | Rainbow Keywords: Efficient Incremental Learning for Online Spoken Keyword Spotting | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://openalex.org/W4224329471) |
@@ -4968,6 +4969,7 @@ Distinct cards: 5033; focus-topic candidates: 5023; intersection candidates: 631
 | Reliability-gated prototype adaptation for gas recognition under long-term sensor drift | abstract | machine_candidate_unreviewed | 11 | [Abstract](https://doi.org/10.1117/12.3135863) |
 | Few-shot Keyword-incremental Learning Using Compositional Information | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://openalex.org/W4408356032) |
 | Loci: Federated Continual Learning of Heterogeneous Tasks at Edge | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://www.semanticscholar.org/paper/f3997836d4a2b1722e728058bd7ecd2bce22dd84) |
+| Federated continual learning meets digital twins: A survey on methods, intersections and perspectives | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://openalex.org/W7138878781) |
 | Lifelong Learning MOS Prediction for Synthetic Speech Quality Evaluation | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://www.semanticscholar.org/paper/d968f217cfc9c9906388e2f2600f39e6f560f8c1) |
 | Prototype-Enhanced Graph Prompt Learning for Few-Shot Node Classification | abstract | machine_candidate_unreviewed | 11 | [Abstract](https://openalex.org/W7147674591) |
 | Spatiotemporal Deep Learning for Forecasting Seagrass Habitat Loss | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://doi.org/10.22541/essoar.15013946/v1) |
@@ -4989,10 +4991,12 @@ Distinct cards: 5033; focus-topic candidates: 5023; intersection candidates: 631
 | Hybrid epistemic uncertainty modeling for open-world gas turbine fault diagnosis based on sine-focal evidential deep learning and scalable prototype learning | abstract | machine_candidate_unreviewed | 11 | [Abstract](https://doi.org/10.1088/1361-6501/aecd11) |
 | Personalized Federated Class-Incremental Learning through Critical Parameter Transfer | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://openalex.org/W4408347217) |
 | Few-Shot Class-Incremental Audio Classification With Adaptive Mitigation of Forgetting and Overfitting | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://openalex.org/W4394564382) |
+| Semantic Diffusion Alignment for Few-Shot Classification | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://openalex.org/W7252288402) |
 | Toward Training Recurrent Neural Networks for Lifelong Learning | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://doi.org/10.1162/neco_a_01246) |
 | An Investigation of the Combination of Rehearsal and Knowledge Distillation in Continual Learning for Spoken Language Understanding | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://www.semanticscholar.org/paper/2802090f23e01cc1341a767daf825c6256341a0f) |
 | Region-Based Optimization in Continual Learning for Audio Deepfake Detection | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://doi.org/10.1609/aaai.v39i22.34535) |
 | Few-Shot Keyword-Incremental Learning with Total Calibration | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://openalex.org/W4402112528) |
+| Towards Reliable Prediction: A Bayesian Continual Learning Approach for Clinical Time-Series Data | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://openalex.org/W4413887328) |
 | Progressive Continual Learning for Spoken Keyword Spotting | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://openalex.org/W4221159370) |
 | General Federated Class-Incremental Learning With Lightweight Generative Replay | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://openalex.org/W4401070315) |
 | Learnable Fractional-Gradient Phase Tokenization and Few-Shot Prototypical Networks for Cross-Subject sEMG Gesture Recognition | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://doi.org/10.1088/2631-8695/aecc2c) |
@@ -5040,4 +5044,5 @@ Distinct cards: 5033; focus-topic candidates: 5023; intersection candidates: 631
 | Continual Audio-Visual Sound Separation | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://openalex.org/W4415796831) |
 | FedUP: Uncertainty-Aware Personalized Federated Learning via Probabilistic Prototypes | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://doi.org/10.24963/ijcai.2026/171) |
 | Continual Learning for Multi-Dialect Acoustic Models | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://openalex.org/W3091787298) |
+| Quantum-Inspired Feature Disentanglement with Adaptive Diffusion for Cross-Domain Few-Shot Hyperspectral Image Classification | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://openalex.org/W7252191290) |
 | Prototype Deployment of UOT-DETR: Unbalanced Optimal Transport Transformer for Dense Small Object Detection Enabling Reliable Wood-Chip Size Estimation and Autonomous Quality Control in Industrial Manufacturing | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://doi.org/10.21872/annual2026_15962) |

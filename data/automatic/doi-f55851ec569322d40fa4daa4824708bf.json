@@ -1,0 +1,39 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/tip.2026.3761541",
+  "title": "Quantum-Inspired Feature Disentanglement with Adaptive Diffusion for Cross-Domain Few-Shot Hyperspectral Image Classification",
+  "year": 2026,
+  "venue": "IEEE Transactions on Image Processing",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "self-supervised-learning"
+  ],
+  "paper_id": "12cee6680c07f9d33d43b4ec",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://openalex.org/W7252191290",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7252191290",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7252191290",
+  "source_sha256": "8b7ac6cbead004e702f08a9f331156ae2a232493da5cba93b94854f2d04c2dda",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a quantum-inspired feature disentanglement with adaptive diffusion framework that jointly optimizes domain adaptability, prototype robustness, and feature separability.",
+    "research_problem": "We propose a novel quantum-inspired feature disentanglement with adaptive diffusion framework that jointly optimizes domain adaptability, prototype robustness, and feature separability.",
+    "research_question": "We propose a novel quantum-inspired feature disentanglement with adaptive diffusion framework that jointly optimizes domain adaptability, prototype robustness, and feature separability.",
+    "motivation": "to learn cross-domain transferable features",
+    "novelty": "We propose a novel quantum-inspired feature disentanglement with adaptive diffusion framework that jointly optimizes domain adaptability, prototype robustness, and feature separability.",
+    "conclusion": "We propose a novel quantum-inspired feature disentanglement with adaptive diffusion framework that jointly optimizes domain adaptability, prototype robustness, and feature separability.",
+    "key_insight": "We propose a novel quantum-inspired feature disentanglement with adaptive diffusion framework that jointly optimizes domain adaptability, prototype robustness, and feature separability.",
+    "contributions": "Quantum-inspired feature disentanglement with adaptive diffusion",
+    "methodology": "We propose a novel quantum-inspired feature disentanglement with adaptive diffusion framework that jointly optimizes domain adaptability, prototype robustness, and feature separability.",
+    "key_findings": "We propose a novel quantum-inspired feature disentanglement with adaptive diffusion framework that jointly optimizes domain adaptability, prototype robustness, and feature separability."
+  }
+}

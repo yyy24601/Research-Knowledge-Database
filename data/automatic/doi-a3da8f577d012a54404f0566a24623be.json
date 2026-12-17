@@ -1,0 +1,36 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/jbhi.2025.3598718",
+  "title": "Towards Reliable Prediction: A Bayesian Continual Learning Approach for Clinical Time-Series Data",
+  "year": 2026,
+  "venue": "IEEE Journal of Biomedical and Health Informatics",
+  "ccf": "C",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "69b012b49e08f47925d8ef8f",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://openalex.org/W4413887328",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W4413887328",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W4413887328",
+  "source_sha256": "447b26458f664ac0b416174db215807292216cc59f553225808aaab9e4380e12",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose Continual Bayesian Long Short Term Memory (C-BLSTM) for continuous learning of domain incremental learning.",
+    "research_problem": "Continual Bayesian Long Short Term Memory",
+    "motivation": "We propose Continual Bayesian Long Short Term Memory (C-BLSTM) for continuous learning of domain incremental learning.",
+    "conclusion": "We propose Continual Bayesian Long Short Term Memory (C-BLSTM) for continuous learning of domain incremental learning.",
+    "key_insight": "Continual Bayesian Long Short Term Memory",
+    "contributions": "Continual Bayesian Long Short Term Memory",
+    "methodology": "Continual Bayesian Long Short Term Memory",
+    "key_findings": "We propose Continual Bayesian Long Short Term Memory (C-BLSTM) for continuous learning of domain incremental learning."
+  }
+}

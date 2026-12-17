@@ -1,0 +1,33 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1016/j.neucom.2026.133366",
+  "title": "Federated continual learning meets digital twins: A survey on methods, intersections and perspectives",
+  "year": 2026,
+  "venue": "Neurocomputing",
+  "ccf": "C",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "survey"
+  ],
+  "paper_id": "5f0abe734e3d76a1f73a1c53",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://openalex.org/W7138878781",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7138878781",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7138878781",
+  "source_sha256": "e4b212b45ee365e4eb9800b96ac7270fdea6596539a00242e0b46a993fb75da4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A structured and comprehensive analysis of the three paradigms of federated learning, continuous learning, and digital twins.",
+    "research_question": "Whether these paradigms are a good fit for real-world applications",
+    "motivation": "to explore their potential in real-world applications",
+    "contributions": "A structured and comprehensive analysis of these three paradigms"
+  }
+}

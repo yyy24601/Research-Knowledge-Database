@@ -1,0 +1,37 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/tip.2026.3761531",
+  "title": "Semantic Diffusion Alignment for Few-Shot Classification",
+  "year": 2026,
+  "venue": "IEEE Transactions on Image Processing",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "3d1aec83ec1bd9ef84592b0d",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://openalex.org/W7252288402",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7252288402",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7252288402",
+  "source_sha256": "da805a1d0661accffe4e109be9cce7aee2393820a3bfca299469a065aba1a97d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose Multi-level Semantic-Guided Diffusion Alignment (MGDA) to improve class prototype construction under limited supervision.",
+    "research_problem": "Multi-level Semantic-Guided Diffusion Alignment",
+    "motivation": "to improve class prototype construction under limited supervision",
+    "novelty": "Multi-level Semantic-Guided Diffusion Alignment",
+    "conclusion": "Multi-level Semantic-Guided Diffusion Alignment",
+    "key_insight": "Multi-level Semantic-Guided Diffusion Alignment",
+    "contributions": "Multi-level Semantic-Guided Diffusion Alignment",
+    "methodology": "Multi-level Semantic-Guided Diffusion Alignment",
+    "key_findings": "Multi-level Semantic-Guided Diffusion Alignment"
+  }
+}

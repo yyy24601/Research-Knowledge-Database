@@ -1,0 +1,30 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/jiot.2026.3700641",
+  "title": "MCPST: A Multiphase Consensus and Spatio–Temporal Learning for Few-Shot Traffic Forecasting via Physical Dynamics",
+  "year": 2026,
+  "venue": "IEEE Internet of Things Journal",
+  "ccf": "C",
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "graph-learning"
+  ],
+  "paper_id": "6bc0ccdd45ce499664fccbe4",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://openalex.org/W7163667360",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7163667360",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7163667360",
+  "source_sha256": "8fd891517525bc53c22a4c13100985bc2764d17a6009a659aefb5e814edcb612",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to reconceptualize traffic prediction as a multi-phase consensus learning problem"
+  }
+}
