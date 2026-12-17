@@ -1,0 +1,32 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1007/978-3-032-37682-4_14",
+  "title": "Local Intrinsic Dimensionality of Ground Motion for Early Detection of Catastrophic Slope Failure",
+  "year": 2026,
+  "venue": "Lecture Notes in Computer Science",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "4d43ab4a40e5115a2ea0c5e7",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://www.semanticscholar.org/paper/252ef3a8f7670be796e425fe1aba3b8a97a3b3a6",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/252ef3a8f7670be796e425fe1aba3b8a97a3b3a6",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "252ef3a8f7670be796e425fe1aba3b8a97a3b3a6",
+  "source_sha256": "b7f4d2456d8bffeddb2b03bad5d3db48615aac7250326bc67d7fe9822bf7ade8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel unsupervised framework for robust failure detection in landslide monitoring networks.",
+    "research_problem": "Local Intrinsic Dimensionality (LID)",
+    "motivation": "to improve geohazard mitigation",
+    "key_insight": "A novel unsupervised framework called spatiotemporal LID",
+    "key_findings": "A novel unsupervised framework for robust failure detection in landslide monitoring networks"
+  }
+}

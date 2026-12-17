@@ -1,0 +1,35 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1016/j.jvscit.2026.102357",
+  "title": "Tracheoinnominate fistula in patients with bovine arches: An under-reported risk factor for a catastrophic complication",
+  "year": 2026,
+  "venue": "Journal of Vascular Surgery Cases, Innovations and Techniques",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "8cfd81db2d602fb8eb2b079f",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://www.semanticscholar.org/paper/a47512effa2d7986919ceefbb2744c18b45776b2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/a47512effa2d7986919ceefbb2744c18b45776b2",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "a47512effa2d7986919ceefbb2744c18b45776b2",
+  "source_sha256": "95fc57d828dc78488048eed66a87f252137fd967289059ebeeed2861a63d92e4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A case series of tracheoinnominate fistulas associated with high-riding innominate arteries and bovine arch anatomy.",
+    "research_problem": "Anatomic variants associated with a high-riding innominate artery and tracheoinnominate fistula",
+    "novelty": "A case series of tracheoinnominate fistulas associated with high-riding innominate arteries and bovine arch anatomy.",
+    "conclusion": "A case series of tracheoinnominate fistulas associated with high-riding innominate arteries and bovine arch anatomy.",
+    "key_insight": "Anatomic variants associated with a high-riding innominate artery and tracheostomy",
+    "contributions": "A case series of tracheoinnominate fistulas associated with high-riding innominate arteries and bovine arch anatomy.",
+    "methodology": "A case series of tracheoinnominate fistulas associated with high-riding innominate arteries and bovine arch anatomy.",
+    "key_findings": "A case series of tracheoinnominate fistulas associated with high-riding innominate arteries and bovine arch anatomy."
+  }
+}

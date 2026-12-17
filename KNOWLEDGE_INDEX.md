@@ -2,7 +2,7 @@
 
 Machine candidates are not reviewed. Missing fields are unknown.
 
-Distinct cards: 6608; focus-topic candidates: 6598; intersection candidates: 631; minimum screening fields: 1076.
+Distinct cards: 6613; focus-topic candidates: 6603; intersection candidates: 631; minimum screening fields: 1076.
 
 [Detailed progress and field coverage](data/progress.json)
 
@@ -6450,6 +6450,7 @@ Distinct cards: 6608; focus-topic candidates: 6598; intersection candidates: 631
 | Dual-Memory Multi-Modal Learning for Continual Spoken Keyword Spotting with Confidence Selection and Diversity Enhancement | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://www.semanticscholar.org/paper/c718a9c97bf63104aeebf33feb2dfc69a58e25c9) |
 | Fusion of a Pre-trained Domain-Shift Branch and a Linear Probe for Cross-Domain Few-Shot Classification with Frozen Foundation Models under Unknown Target Domains | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://doi.org/10.21203/rs.3.rs-11795552/v1) |
 | Learning Order Matters in Class-Incremental Learning for Sound Localization and Detection | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://www.semanticscholar.org/paper/b0d7d768de9acf50680ed3f7bb29c682bddaa6c9) |
+| Tracheoinnominate fistula in patients with bovine arches: An under-reported risk factor for a catastrophic complication | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://www.semanticscholar.org/paper/a47512effa2d7986919ceefbb2744c18b45776b2) |
 | A fuzzy-enhanced broad learning framework with minority-class ensemble for ECG arrhythmia classification | abstract | machine_candidate_unreviewed | 11 | [Abstract](https://doi.org/10.1088/2057-1976/aeb67b) |
 | NAPP: Noise-Adaptive Prototype Perturbation for Few-Shot Learning | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://openalex.org/W7160276526) |
 | MCPST: A Multiphase Consensus and Spatio–Temporal Learning for Few-Shot Traffic Forecasting via Physical Dynamics | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://openalex.org/W7163667360) |
@@ -6506,9 +6507,11 @@ Distinct cards: 6608; focus-topic candidates: 6598; intersection candidates: 631
 | Lifelong Learning MOS Prediction for Synthetic Speech Quality Evaluation | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://www.semanticscholar.org/paper/d968f217cfc9c9906388e2f2600f39e6f560f8c1) |
 | Prototype-Enhanced Graph Prompt Learning for Few-Shot Node Classification | abstract | machine_candidate_unreviewed | 11 | [Abstract](https://openalex.org/W7147674591) |
 | Spatiotemporal Deep Learning for Forecasting Seagrass Habitat Loss | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://doi.org/10.22541/essoar.15013946/v1) |
+| Local Intrinsic Dimensionality of Ground Motion for Early Detection of Catastrophic Slope Failure | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://www.semanticscholar.org/paper/252ef3a8f7670be796e425fe1aba3b8a97a3b3a6) |
 | Few-Shot Non-Intrusive Load Monitoring via Pre-Trained Feature Prototypical Network | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://doi.org/10.3390/en19246023) |
 | Privacy-Preserving Federated Class-Incremental Learning | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://www.semanticscholar.org/paper/4ad12bfb80debbc7acab1fbb876ff47341a93f17) |
 | Federated Continual Learning for Text Classification via Selective Inter-client Transfer | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://openalex.org/W4385573545) |
+| From catastrophic health expenditures to the cost of unmet needs: New metrics for pharmaceutical access in vulnerable populations. | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://www.semanticscholar.org/paper/48d3e5b9c36459d8b15d05f6580ba14564d28cfc) |
 | ColonelAdaptAI a prototype guided perturbation learning framework for stable continual neural network adaptation | abstract | machine_candidate_unreviewed | 4 | [Abstract](https://www.semanticscholar.org/paper/280e0c5f239c0c2946e1c87e826246c56bc9b59c) |
 | Learning with Selective Forgetting | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://doi.org/10.24963/ijcai.2021/137) |
 | Real-world Cross-modal Retrieval via Sequential Learning | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://openalex.org/W3035516727) |
@@ -6530,6 +6533,7 @@ Distinct cards: 6608; focus-topic candidates: 6598; intersection candidates: 631
 | Fully Few-shot Class-incremental Audio Classification Using Expandable Dual-embedding Extractor | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://openalex.org/W4402111586) |
 | Who Pays for Chronic Disease Medicines? Socioeconomic Inequality in Catastrophic and Impoverishing Out-of-Pocket Spending on Medicines in Honduras, 2023–2024 | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://doi.org/10.3390/ijerph23111431) |
 | Two-Stage Textual Knowledge Distillation for End-to-End Spoken Language Understanding | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://openalex.org/W3162646066) |
+| CLAIM: Mitigating Catastrophic Forgetting in Continual Instruction Fine-Tuning Large Language Models | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://www.semanticscholar.org/paper/864f4f5af1e0d934623c73fd5f6a43e7a396eb2a) |
 | MCF-DILI: a multimodal contrastive few-shot framework for drug-induced liver injury risk prediction. | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://www.semanticscholar.org/paper/c58c667760baff1544b317e226281f6e3a68497b) |
 | Hybrid epistemic uncertainty modeling for open-world gas turbine fault diagnosis based on sine-focal evidential deep learning and scalable prototype learning | abstract | machine_candidate_unreviewed | 11 | [Abstract](https://doi.org/10.1088/1361-6501/aecd11) |
 | Personalized Federated Class-Incremental Learning through Critical Parameter Transfer | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://openalex.org/W4408347217) |
@@ -6562,6 +6566,7 @@ Distinct cards: 6608; focus-topic candidates: 6598; intersection candidates: 631
 | Lightweight Automatic Modulation Classification by Combining Characteristic Function Distances and Trigonometric Reconstruction in a Generating-element Space | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://doi.org/10.26636/jtit.2026.4.2837) |
 | Dynamic Shear Band Propagation and Catastrophic Failure Criteria for Submarine Slopes Subjected to Progressive Externally Imposed Softening | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://doi.org/10.3390/jmse14191851) |
 | James Hutton and the origin of salt rocks: implications for the catastrophic v. uniformitarian controversy in the Messinian salinity crisis debate | abstract | machine_candidate_unreviewed | 7 | [Abstract](https://doi.org/10.1144/gslspecpub2025-125) |
+| Socioeconomic inequalities in catastrophic expenditures for hypertension management in the Greater Accra Region of Ghana. | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://www.semanticscholar.org/paper/17ed8540919fef2d68ebe3c827555ecf07e95dd6) |
 | Adapting UMA to spin-polarized AQCat25 without catastrophic forgetting with task-gated LoRA | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://doi.org/10.26434/chemrxiv.15010987/v1) |
 | Domain-Incremental Learning for Audio Classification | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://openalex.org/W4408345623) |
 | Adaptive Federated Class-Incremental Learning for Privacy-Preserving Edge Intelligence | abstract | machine_candidate_unreviewed | 9 | [Abstract](https://www.semanticscholar.org/paper/48fd81aedfe164bbce88479a875b575b06a1d978) |

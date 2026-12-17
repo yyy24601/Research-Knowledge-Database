@@ -1,0 +1,33 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1080/08037051.2026.2744456",
+  "title": "Socioeconomic inequalities in catastrophic expenditures for hypertension management in the Greater Accra Region of Ghana.",
+  "year": 2026,
+  "venue": "Blood Pressure",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "973d2232ad6addb26b795ae3",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://www.semanticscholar.org/paper/17ed8540919fef2d68ebe3c827555ecf07e95dd6",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/17ed8540919fef2d68ebe3c827555ecf07e95dd6",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "17ed8540919fef2d68ebe3c827555ecf07e95dd6",
+  "source_sha256": "5ee2d7e387701e687a9a5b248aed6b02006464bf2be78bced252b66dcf5a4f4a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We used data from our catastrophic health expenditure survey (CHE) in Ghana. We found that socioeconomic status remains a key contributor to CHE inequality in Ghana's hypertension care.",
+    "research_problem": "socio-economic inequalities in Ghana's catastrophic health expenditure on hypertension management",
+    "research_question": "socioeconomic inequalities in Ghana's catastrophic health expenditure on hypertension management",
+    "motivation": "socioeconomic inequalities in Ghana's catastrophic health expenditure on hypertension management",
+    "contributions": "socioeconomic inequalities in Ghana's catastrophic health expenditure on hypertension management",
+    "key_findings": "socioeconomic inequalities in Ghana's catastrophic health expenditure on hypertension management"
+  }
+}

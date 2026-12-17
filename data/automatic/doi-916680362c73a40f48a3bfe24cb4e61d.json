@@ -1,0 +1,29 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/tcds.2026.3674105",
+  "title": "CLAIM: Mitigating Catastrophic Forgetting in Continual Instruction Fine-Tuning Large Language Models",
+  "year": 2026,
+  "venue": "IEEE Transactions on Cognitive and Developmental Systems",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "ad2290df2a975d96cdc3e887",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://www.semanticscholar.org/paper/864f4f5af1e0d934623c73fd5f6a43e7a396eb2a",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/864f4f5af1e0d934623c73fd5f6a43e7a396eb2a",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "864f4f5af1e0d934623c73fd5f6a43e7a396eb2a",
+  "source_sha256": "5d1754441aaabeb9094ab6cfededc6ea070787fa73902053e7c26067ee373294",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to counter both catastrophic forgetting and hallucination"
+  }
+}
