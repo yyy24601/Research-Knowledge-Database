@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2508.07126",
+  "doi": null,
+  "title": "Pref-GUIDE: Continual Policy Learning from Real-Time Human Feedback via Preference-Based Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "98a15bb3cfdfb4c64501cd00",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2508.07126v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.07126v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.07126",
+  "source_sha256": "00e551b8710e9499e50cb3b0f9affd7f566e502776f81840de6eb14beef82273",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To improve reward model learning for continual policy training",
+    "conclusion": "Pref-GUIDE improves reward model learning for continual policy training"
+  }
+}

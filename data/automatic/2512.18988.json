@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2512.18988",
+  "doi": null,
+  "title": "DTCCL: Disengagement-Triggered Contrastive Continual Learning for Autonomous Bus Planners",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "9112f40058bbe2dfc251b9f4",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2512.18988v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.18988v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.18988",
+  "source_sha256": "903d8a6fcbbab09be9a7b2062ed46ea9e631df7e2bb38d430bf77d1c175061b1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Disengagement-Triggered Contrastive Continual Learning (DTCCL) improves planning performance by 48.6 percent compared with direct retraining.",
+    "research_problem": "Disengagement-Triggered Contrastive Continual Learning",
+    "research_question": "Disengagement-Triggered Contrastive Continual Learning",
+    "motivation": "to improve planning policies",
+    "research_gap": "Disengagement-Triggered Contrastive Continual Learning",
+    "key_insight": "Disengagement-Triggered Contrastive Continual Learning",
+    "contributions": "Disengagement-Triggered Contrastive Continual Learning",
+    "methodology": "Disengagement-Triggered Contrastive Continual Learning"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2505.22769",
+  "doi": null,
+  "title": "MAC-Gaze: Motion-Aware Continual Calibration for Mobile Gaze Tracking",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "uncertainty"
+  ],
+  "paper_id": "956ce2921e75ba3b5f1e1a0a",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2505.22769v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.22769v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.22769",
+  "source_sha256": "ccb39ab4796272dd62dd7b14727736dc8f95724469680b6bc2088b70d3a46951",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "MAC-Gaze provides a robust solution for maintaining accuracy as users naturally change their postures and device orientations."
+  }
+}

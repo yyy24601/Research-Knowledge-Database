@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2512.04256",
+  "doi": null,
+  "title": "On the Role and Impact of GenAI Tools in Software Engineering Education",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "932c1e4f5d302b470ec9e039",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2512.04256v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.04256v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.04256",
+  "source_sha256": "eccac59a3d4ec1f7ede5e3be419f4960a8ed2c0c7fd701105043410fe904038d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A survey of undergraduate students using generative AI tools.",
+    "research_question": "What are the benefits and challenges of GenAI?",
+    "motivation": "to explore the benefits, challenges, and educational expectations of GenAI tools",
+    "novelty": "Using GenAI tools, undergraduate students report benefits, challenges, and educational expectations.",
+    "contributions": "reshaping software engineering education",
+    "key_findings": "The use of GenAI tools is reshaping software engineering education in nuanced ways."
+  }
+}

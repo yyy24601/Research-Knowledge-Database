@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2506.07055",
+  "doi": null,
+  "title": "A Layered Self-Supervised Knowledge Distillation Framework for Efficient Multimodal Learning on the Edge",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "924f83dcf609413fc10acb8e",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2506.07055v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.07055v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.07055",
+  "source_sha256": "dd28268bd2bb8e32e1cb2bd5e5e3d0c8d296bf9cfe1997e597c598a21cb66905",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We introduce Layered Self-Supervised Knowledge Distillation framework for training compact deep learning models.",
+    "motivation": "to train compact deep learning models",
+    "novelty": "LSSKD framework for training compact deep learning models",
+    "conclusion": "We introduce Layered Self-Supervised Knowledge Distillation framework for training compact deep learning models",
+    "key_insight": "Layered Self-Supervised Knowledge Distillation",
+    "contributions": "LSSKD framework for training compact deep learning models",
+    "methodology": "Layered Self-Supervised Knowledge Distillation",
+    "key_findings": "We introduce Layered Self-Supervised Knowledge Distillation framework for training compact deep learning models"
+  }
+}

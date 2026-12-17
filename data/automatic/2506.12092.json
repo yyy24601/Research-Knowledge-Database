@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2506.12092",
+  "doi": null,
+  "title": "Enhancing Traffic Accident Classifications: Application of NLP Methods for City Safety",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "931a32a27c43ccbbd35376a1",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2506.12092v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.12092v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.12092",
+  "source_sha256": "fb79ff05cc0f72b49477382e20c8100794149c28ef59ed6e4fd7847f23f97499",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A comprehensive understanding of traffic accidents in Munich",
+    "research_question": "A comprehensive understanding of traffic accidents in Munich",
+    "motivation": "A comprehensive understanding of traffic accidents",
+    "novelty": "A comprehensive understanding of traffic accidents in Munich",
+    "key_insight": "A comprehensive understanding of traffic accidents in Munich",
+    "contributions": "A comprehensive understanding of traffic accidents",
+    "methodology": "A comprehensive understanding of traffic accidents"
+  }
+}

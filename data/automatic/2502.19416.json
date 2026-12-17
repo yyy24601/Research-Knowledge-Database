@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2502.19416",
+  "doi": null,
+  "title": "Norm Growth and Stability Challenges in Localized Sequential Knowledge Editing",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "8fb81ac4d78c9f34f3809771",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2502.19416v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.19416v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.19416",
+  "source_sha256": "7f672a28fd97c8d768ec799de276aabf3e5152e378bf98e369cd9cf698a13804",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "The influence of localized updates to large language models",
+    "research_question": "The impact of localized updates to large language models",
+    "motivation": "to investigate the impact of localized updates to large language models",
+    "novelty": "The Frobenius norm of the updated matrix invariably increases with successive updates.",
+    "conclusion": "The Frobenius norm of the updated matrix invariably increases with successive updates.",
+    "key_insight": "The Frobenius norm of the updated matrix invariably increases with successive updates",
+    "contributions": "The influence of localized updates on large language models",
+    "key_findings": "The Frobenius norm of the updated matrix invariably increases with successive updates"
+  }
+}

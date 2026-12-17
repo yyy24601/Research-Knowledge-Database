@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2509.02418",
+  "doi": null,
+  "title": "Learnable Loss Geometries with Mirror Descent for Scalable and Convergent Meta-Learning",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "meta-learning"
+  ],
+  "paper_id": "90bc2e338decbd17104d2aec",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2509.02418v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.02418v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.02418",
+  "source_sha256": "719a4f5e11b9f192cd77d88ce0a57ae30ac6f782994a839379b3a0f2e223090e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel method for meta-learning that achieves a rapid per-task convergence.",
+    "research_question": "A novel method for meta-learning",
+    "motivation": "to learn a task with limited data"
+  }
+}

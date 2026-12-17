@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2508.12235",
+  "doi": null,
+  "title": "CC-Time: Cross-Model and Cross-Modality Time Series Forecasting",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "919f6357cd0f0e606914d185",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2508.12235v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.12235v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.12235",
+  "source_sha256": "279162997bac970d64910a82f6ffc2cd596ea06f72706840d7e1d6e7b93f8d64",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to address the need for language models for time series forecasting"
+  }
+}

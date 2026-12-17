@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2508.10655",
+  "doi": null,
+  "title": "Serial Over Parallel: Learning Continual Unification for Multi-Modal Visual Object Tracking and Benchmarking",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "964169c5eda0ae413da9345e",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2508.10655v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.10655v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.10655",
+  "source_sha256": "1ac1bca96da0598c0cae41662979d64ae25119608aa35a217ae0722016760113",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A unified benchmark is introduced to bridge the inconsistency between training and testing.",
+    "motivation": "to bridge the inconsistency"
+  }
+}

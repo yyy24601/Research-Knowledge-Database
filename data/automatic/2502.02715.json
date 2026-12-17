@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2502.02715",
+  "doi": null,
+  "title": "An Analysis of LLM Fine-Tuning and Few-Shot Learning for Flaky Test Detection and Classification",
+  "year": 2025,
+  "venue": "IEEE Conference on Software Testing, Verification and Validation (ICST)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "958b9256c3bad65e257b4b33",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2502.02715v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.02715v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.02715",
+  "source_sha256": "1bb13dc0225db12a4520b810101ff38541b85468f42f09396aca88795205e70c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We evaluate the viability of fine-tuning and FSL in flaky test detection and classification.",
+    "research_problem": "Flaky test detection and classification",
+    "motivation": "to improve the accuracy of flaky test detection and classification",
+    "conclusion": "Viability of both fine-tuning and few-shot learning in flaky test detection and classification",
+    "key_insight": "Flaky test detection and classification",
+    "contributions": "Viability of fine-tuning and FSL in flaky test detection and classification",
+    "key_findings": "FSL provides a cost-effective approach with competitive accuracy"
+  }
+}

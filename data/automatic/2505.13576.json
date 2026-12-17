@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2505.13576",
+  "doi": null,
+  "title": "FlexFed: Mitigating Catastrophic Forgetting in Heterogeneous Federated Learning in Pervasive Computing Environments",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "94ff3e069beaa19808f1c39a",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2505.13576v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.13576v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.13576",
+  "source_sha256": "b42b439ae178477155eeaa5e62dfb11b0fc4a112180ee45467573cd22ab106a6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "FlexFed is a novel approach to federated learning in pervasive computing environments.",
+    "research_problem": "CF in har environments",
+    "motivation": "to tackle catastrophic forgetting",
+    "key_findings": "FlexFed mitigates catastrophic forgetting in FL"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2512.12277",
+  "doi": null,
+  "title": "Feature Aggregation for Efficient Continual Learning of Complex Facial Expressions",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "93b2345d6889df18c436cc26",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2512.12277v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.12277v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.12277",
+  "source_sha256": "ab37c97b5b9bc966596e3fedaa4b47c799e2407cb4699c5b7b480cd35861cfbe",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a hybrid framework for facial expression recognition that mitigates catastrophic forgetting.",
+    "research_problem": "A hybrid framework for facial expression recognition",
+    "research_question": "We propose a hybrid framework for Facial Expression Recognition in a continual learning setting that mitigates catastrophic forgetting",
+    "motivation": "to improve the ability to recognize and adapt to human emotions",
+    "novelty": "A hybrid framework for facial expression recognition that mitigates catastrophic forgetting",
+    "conclusion": "We propose a hybrid framework for facial expression recognition in a continual learning setting that mitigates catastrophic forgetting.",
+    "key_insight": "A hybrid framework for facial expression recognition",
+    "contributions": "A hybrid framework for facial expression recognition",
+    "methodology": "A hybrid framework for facial expression recognition",
+    "key_findings": "We propose a hybrid framework for facial expression recognition in a continual learning setting that mitigates catastrophic forgetting."
+  }
+}

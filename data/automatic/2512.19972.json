@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2512.19972",
+  "doi": "10.1109/tnse.2025.3572362",
+  "title": "Rethinking Knowledge Distillation in Collaborative Machine Learning: Memory, Knowledge, and Their Interactions",
+  "year": 2025,
+  "venue": "Published in IEEE TNSE",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "domain-adaptation",
+    "multi-task-learning",
+    "regularization"
+  ],
+  "paper_id": "978f5805305f02d62b15f4eb",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2512.19972v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.19972v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.19972",
+  "source_sha256": "eb25da64eed141be8956512d30e5a04a2e294b4308d5decf390684ae0e77d261",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A comprehensive review of knowledge distillation in collaborative learning.",
+    "research_problem": "Knowledge distillation in collaborative learning",
+    "research_question": "Knowledge distillation in collaborative learning",
+    "motivation": "to bridge this gap",
+    "novelty": "A comprehensive review of knowledge distillation in collaborative learning",
+    "contributions": "Knowledge Distillation in Collaborative Learning",
+    "key_findings": "A comprehensive review of knowledge distillation in collaborative learning"
+  }
+}

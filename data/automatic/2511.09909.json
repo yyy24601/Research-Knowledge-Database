@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2511.09909",
+  "doi": null,
+  "title": "Simulating Distribution Dynamics: Liquid Temporal Feature Evolution for Single-Domain Generalized Object Detection",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "95a9e0cfe06c109c51d5a1f9",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2511.09909v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.09909v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.09909",
+  "source_sha256": "993dbbea60f6d7d9c59226250e5199f4266903aeecf3f4d8aaf23367e35be9ce",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new method, Liquid Temporal Feature Evolution, which combines Gaussian noise injection and multi-scale Gaussian blurring to capture the progressive evolution of features from the source domain to simulated la",
+    "research_problem": "Liquid Temporal Feature Evolution",
+    "research_question": "Liquid Temporal Feature Evolution",
+    "novelty": "Liquid Temporal Feature Evolution",
+    "conclusion": "Liquid Temporal Feature Evolution",
+    "research_gap": "Liquid Temporal Feature Evolution",
+    "key_insight": "Liquid Temporal Feature Evolution",
+    "contributions": "Liquid Temporal Feature Evolution",
+    "methodology": "Liquid Temporal Feature Evolution",
+    "key_findings": "Liquid Temporal Feature Evolution"
+  }
+}

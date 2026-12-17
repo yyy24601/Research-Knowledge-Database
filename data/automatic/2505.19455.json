@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2505.19455",
+  "doi": null,
+  "title": "MM-Prompt: Cross-Modal Prompt Tuning for Continual Visual Question Answering",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "9550a61698ad2e88cb039b0e",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2505.19455v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.19455v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.19455",
+  "source_sha256": "94d5911298677da61c8db9115824c6c401a1eb6331bdc5f2ab44c75a18fb0c5f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "MM-Prompt is a novel framework for incorporating cross-modal prompt query and cross-modal prompt recovery."
+  }
+}

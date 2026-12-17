@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2503.23859",
+  "doi": null,
+  "title": "radio-llava: Advancing Vision-Language Models for Radio Astronomical Source Analysis",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "92fd5b319a633658ffbbeaf8",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2503.23859v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.23859v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.23859",
+  "source_sha256": "c42683100279d19088faad8d9bba695c1b25de140b69ea31ec8058c0720604b6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel vision-language model for radio astronomy.",
+    "research_problem": "A novel vision-language model for radio astronomy",
+    "motivation": "A growing demand for AI assistants for radio astronomy",
+    "novelty": "A small-scale Vision-Language Model",
+    "conclusion": "We propose a small-scale Vision-Language Model (LLaVA) for radio astronomy.",
+    "research_gap": "A novel vision-only model for radio astronomy",
+    "contributions": "A novel vision-language model for radio astronomy",
+    "methodology": "A small-scale Vision-Language Model"
+  }
+}

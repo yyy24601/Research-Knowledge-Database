@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2510.10694",
+  "doi": null,
+  "title": "Digital Twin-enabled Multi-generation Control Co-Design with Deep Reinforcement Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "90ac83ab0ce51a7a6dd4f360",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2510.10694v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.10694v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.10694",
+  "source_sha256": "e2efed37bf7fd5e618dc3181bd2b747a2c88fc832abb428859870bff8ec5dd9b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A framework for control co-design",
+    "contributions": "DT-enabled CCD framework"
+  }
+}

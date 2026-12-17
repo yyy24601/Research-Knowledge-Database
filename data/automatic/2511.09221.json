@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2511.09221",
+  "doi": null,
+  "title": "Learning Binary Autoencoder-Based Codes with Progressive Training",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "90ea0aa7dcfc79a3597ddcca",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2511.09221v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.09221v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.09221",
+  "source_sha256": "2eb9ee681b8a697908434e80b81dd2f21050ddcac5ae32d08f5656d623bbb2ee",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A simplified two stage training procedure for autoencoder architectures",
+    "research_problem": "enforcing binary codewords within differentiable AE architectures",
+    "research_question": "enforcing binary codewords within differentiable AE architectures",
+    "motivation": "A simplified two stage training procedure",
+    "novelty": "A simplified two stage training procedure",
+    "conclusion": "A simplified two stage training procedure",
+    "research_gap": "a simplified two stage training procedure",
+    "contributions": "A simplified two stage training procedure",
+    "key_findings": "A simplified two stage training procedure"
+  }
+}

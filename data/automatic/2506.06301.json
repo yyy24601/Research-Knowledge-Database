@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2506.06301",
+  "doi": null,
+  "title": "Large Language Models and Their Applications in Roadway Safety and Mobility Enhancement: A Comprehensive Review",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "93f7f32b9b88b6f3c98bc343",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2506.06301v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.06301v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.06301",
+  "source_sha256": "e917df942973726d0cf7c3dedb539707f2e65036c9c1e2bf1f94600bd0f10923",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A review of the application and customization of Large Language Models for roadway safety and mobility.",
+    "research_problem": "Roadway safety and mobility remain critical challenges for modern transportation systems",
+    "research_question": "A review of the application and customization of Large Language Models for enhancing roadway safety and mobility",
+    "novelty": "A comprehensive review of the application and customization of Large Language Models for enhancing roadway safety and mobility.",
+    "conclusion": "A comprehensive review of the application and customization of Large Language Models for enhancing roadway safety and mobility.",
+    "contributions": "A comprehensive review of the application and customization of Large Language Models for enhancing roadway safety and mobility",
+    "methodology": "A review of the application and customization of Large Language Models for enhancing roadway safety and mobility",
+    "key_findings": "A review of the application and customization of Large Language Models for enhancing roadway safety and mobility",
+    "future_work": "A review of the application and customization of Large Language Models for roadway safety and mobility"
+  }
+}

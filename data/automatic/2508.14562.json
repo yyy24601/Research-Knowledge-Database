@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2508.14562",
+  "doi": null,
+  "title": "Locality-aware Concept Bottleneck Model",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "97d1d2300183bf802928ff82",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2508.14562v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.14562v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.14562",
+  "source_sha256": "bee9a8e82561388e232df7135c05af54c688a16e4b53574fdc30c929b801844d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Locality-aware Concept Bottleneck Model (LCBM) is a framework for identifying concepts in the image.",
+    "research_problem": "Locality-aware Concept Bottleneck Model",
+    "research_question": "Locality-aware Concept Bottleneck Model",
+    "motivation": "Locality-aware Concept Bottleneck Model",
+    "novelty": "Locality-aware Concept Bottleneck Model (LCBM)",
+    "research_gap": "Locality-aware Concept Bottleneck Model",
+    "key_insight": "Locality-aware Concept Bottleneck Model",
+    "contributions": "Locality-aware Concept Bottleneck Model",
+    "methodology": "Locality-aware Concept Bottleneck Model",
+    "key_findings": "Locality-aware Concept Bottleneck Model (LCBM)"
+  }
+}

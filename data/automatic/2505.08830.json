@@ -1,0 +1,41 @@
+{
+  "arxiv_id": "2505.08830",
+  "doi": null,
+  "title": "Federated Large Language Models: Feasibility, Robustness, Security and Future Directions",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "federated-learning",
+    "few-shot-learning"
+  ],
+  "paper_id": "959d6b319d0f8b3748d7a1c6",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2505.08830v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.08830v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.08830",
+  "source_sha256": "649e5133ca24451d6dc019e1fb85bdbe96a7c29d1a1ebff8042509a8c3b48483",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A comprehensive review of the latest advances in Federated Large Language Models (FLLM) and LLM.",
+    "research_problem": "a comprehensive review of the latest advancements in FLLM",
+    "research_question": "A comprehensive review of the latest advancements in FLLM",
+    "motivation": "to explore the challenges of the integration of FLLM and LLM",
+    "novelty": "A comprehensive review of the latest advancements in FLLM",
+    "conclusion": "A comprehensive review of the latest advancements in FLLM",
+    "research_gap": "A comprehensive review of the latest advancements in FLLM",
+    "key_insight": "A comprehensive review of the latest advancements in FLLM",
+    "contributions": "A comprehensive review of the latest advancements in FLLM",
+    "methodology": "A comprehensive review of the latest advancements in FLLM",
+    "key_findings": "A comprehensive review of the latest advances in FLLM",
+    "future_work": "A comprehensive review of the latest advancements in FLLM"
+  }
+}

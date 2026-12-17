@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2506.18364",
+  "doi": null,
+  "title": "Spatial frequency information fusion network for few-shot learning",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "931208bfb6f6e043ecdf2c20",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2506.18364v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.18364v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.18364",
+  "source_sha256": "aa9b59d38623ee4c44bb2b80df5f961ad0954f6782f68be76e65ba1bc9c1232c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "SFIFNet with innovative data preprocessing",
+    "novelty": "SFIFNet with innovative data preprocessing",
+    "conclusion": "SFIFNet with innovative data preprocessing",
+    "contributions": "SFIFNet with innovative data preprocessing",
+    "key_findings": "SFIFNet with innovative data preprocessing"
+  }
+}

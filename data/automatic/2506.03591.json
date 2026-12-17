@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2506.03591",
+  "doi": null,
+  "title": "Mitigating Task Objective Conflicts for Continual Learning in Unified Multimodal Models",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "973bb27ad01e7be7a9e7ad6c",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2506.03591v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.03591v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.03591",
+  "source_sha256": "7a6ec0a028e35623f33dabbab0808499f7825a0e8afc59c47aab77a737c7f98b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a selective decoupling framework based on a textbfTask-textbfAware textbfMixture-textb",
+    "research_problem": "We propose a selective decoupling framework based on a textbfTask-textbfAware textbfMixture-textb",
+    "research_question": "We propose UniDecouple, a selective decoupling framework based on a textbfTask-textbfAware textbfMix",
+    "motivation": "To improve knowledge preservation and task adaptation in continual learning",
+    "novelty": "A selective decoupling framework based on a textbfTask-textbfAware textbfMixture-textbfo",
+    "conclusion": "We propose a selective decoupling framework based on a textbfTask-textbfAware textbfMixture-textb",
+    "research_gap": "A selective decoupling framework based on a textbfTask-textbfAware textbfMixture-textbfo",
+    "contributions": "We propose a selective decoupling framework based on a textbfTask-textbfAware textbfMixture-textb",
+    "key_findings": "We propose UniDecouple, a selective decoupling framework based on a textbfTask-textbfAware textbfMix"
+  }
+}

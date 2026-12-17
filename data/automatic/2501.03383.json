@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2501.03383",
+  "doi": null,
+  "title": "The Artificial Scientist -- in-transit Machine Learning of Plasma Simulations",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "946597f053df8d2923a7ad0a",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2501.03383v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.03383v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.03383",
+  "source_sha256": "faffe8a7cb111b14b5925f39f3f141c0bb6fd8a1737a7b7db1ba4c68402a6b19",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "streamed simulation data to a machine-learning framework",
+    "motivation": "to build scientific understanding",
+    "contributions": "streamed data to a machine-learning framework",
+    "methodology": "streamed data to a machine-learning framework"
+  }
+}

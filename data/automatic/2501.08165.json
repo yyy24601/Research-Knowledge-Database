@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2501.08165",
+  "doi": null,
+  "title": "I Can Find You in Seconds! Leveraging Large Language Models for Code Authorship Attribution",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "91f596096aa14ff4fa15d981",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2501.08165v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.08165v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.08165",
+  "source_sha256": "80c5c36549aa2a93671a6f18e1d6d6c2cab7e015c9907d9950d9d58adfabab5d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a tournament-style approach for large-scale attribution of source code authorship across languages.",
+    "research_problem": "A tournament-style approach for large-scale attribution",
+    "motivation": "to improve the accuracy of source code authorship attribution",
+    "novelty": "A tournament-style approach for large-scale attribution",
+    "conclusion": "We propose a tournament-style approach for large-scale attribution",
+    "research_gap": "A tournament-style approach for large-scale attribution",
+    "key_insight": "A tournament-style approach for large-scale attribution",
+    "contributions": "A tournament-style approach for large-scale attribution",
+    "methodology": "A tournament-style approach for large-scale attribution",
+    "key_findings": "We propose a tournament-style approach for large-scale attribution"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2503.07669",
+  "doi": null,
+  "title": "WECAR: An End-Edge Collaborative Inference and Training Framework for WiFi-Based Continuous Human Activity Recognition",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "98259169eae805c3b8da8424",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2503.07669v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.07669v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.07669",
+  "source_sha256": "8f8b66a11d55708842645d394ce320e512bab59051dd5fc93615fd89834cdcda",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "WECAR is a collaborative inference and training framework for WiFi-based continuous HAR",
+    "conclusion": "WECAR is a collaborative inference and training framework for WiFi-based continuous HAR",
+    "key_findings": "WECAR outperforms state-of-the-art methods in performance and parameter efficiency"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2509.01512",
+  "doi": null,
+  "title": "Unsupervised Identification and Replay-based Detection (UIRD) for New Category Anomaly Detection in ECG Signal",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "replay"
+  ],
+  "paper_id": "933c3f35a2276a5a531737d3",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2509.01512v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.01512v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.01512",
+  "source_sha256": "2b88ea832238e8c2855ced67d3df2ddd7c5ea57305c456493d80e8bc3319bb06",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A pseudo-replay based semi-supervised continual learning framework for anomaly detection.",
+    "research_question": "A pseudo-replay based semi-supervised continual learning framework",
+    "motivation": "to enhance the performance of anomaly detection while addressing storage limitations",
+    "novelty": "A pseudo-replay based semi-supervised continual learning framework",
+    "conclusion": "We propose a pseudo-replay based semi-supervised continual learning framework to enhance the performance of anomaly detection while addressing storage limitations",
+    "key_insight": "pseudo-replay based semi-supervised continual learning framework",
+    "methodology": "pseudo-replay based semi-supervised continual learning framework",
+    "key_findings": "A pseudo-replay based semi-supervised continual learning framework"
+  }
+}

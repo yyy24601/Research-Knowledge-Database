@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2501.04961",
+  "doi": null,
+  "title": "Demystifying Domain-adaptive Post-training for Financial LLMs",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "9476740c3ede7f935a188c60",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2501.04961v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.04961v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.04961",
+  "source_sha256": "aecfaac6e1ce6e292a54ab3a96c4ce7d5f5f2d0beddb1f53a037c16fc2cf2bad",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to address the challenges of domain-adaptive post-training of large language models",
+    "novelty": "FinCap, FinRec, FinTrain, FinEval"
+  }
+}

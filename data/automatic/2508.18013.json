@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2508.18013",
+  "doi": null,
+  "title": "Towards Continual Visual Anomaly Detection in the Medical Domain",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "982193832a916bf757199c5f",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2508.18013v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.18013v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.18013",
+  "source_sha256": "09892eb210820866fde0afe5fe22a4355c95f0bcc2618dd3cb5044e37060794b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A Continual Learning (CL) model for adaptive VAD in medical imaging.",
+    "research_question": "Continual Learning (CL) for adaptive VAD in medical imaging",
+    "motivation": "to improve VAD performance",
+    "novelty": "a forgetting value less than 1%"
+  }
+}

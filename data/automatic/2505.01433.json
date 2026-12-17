@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2505.01433",
+  "doi": null,
+  "title": "Enhancing TCR-Peptide Interaction Prediction with Pretrained Language Models and Molecular Representations",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "95dc5243e5744a420af16127",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2505.01433v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.01433v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.01433",
+  "source_sha256": "32726f33896afdd9e78c9b6c4600ce7c85051824ee631d5d966cb3aea26fff5e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to advance TCR-pMHC binding prediction"
+  }
+}

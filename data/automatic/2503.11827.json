@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2503.11827",
+  "doi": null,
+  "title": "Bridging the LLM Accessibility Divide? Performance, Fairness, and Cost of Closed versus Open LLMs for Automated Essay Scoring",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "969453bc1a0495ecc51072cd",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2503.11827v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.11827v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.11827",
+  "source_sha256": "dbb507fe4bbe146128acdd5d595b5f886028d678771bc97eb3cfb24f39a7a191",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We compare open-source closed language models to GPT-4 for few-shot learning-based assessment of human generated essays.",
+    "motivation": "Open LLMs can bridge accessibility divides while maintaining competitive performance and fairness.",
+    "conclusion": "We show that open LLMs can effectively bridge accessibility divides while maintaining competitive performance and fairness."
+  }
+}

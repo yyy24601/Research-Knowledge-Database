@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2508.17772",
+  "doi": null,
+  "title": "A Comprehensive Incremental and Ensemble Learning Approach for Forecasting Individual Electric Vehicle Charging Parameters",
+  "year": 2025,
+  "venue": "International Journal of Electrical Power &amp; Energy Systems",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "9551f492c8b0c626f087d3aa",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2508.17772v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.17772v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.17772",
+  "source_sha256": "c034c50ce79e02646006156d0fb7c6ca2bf2549bf23b68e3639927d0a0afbb1e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve forecast accuracy"
+  }
+}

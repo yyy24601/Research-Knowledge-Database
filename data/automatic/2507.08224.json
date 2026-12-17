@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2507.08224",
+  "doi": null,
+  "title": "Making VLMs More Robot-Friendly: Self-Critical Distillation of Low-Level Procedural Reasoning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "regularization"
+  ],
+  "paper_id": "98c79381985d3b94a9060b01",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2507.08224v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.08224v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.08224",
+  "source_sha256": "9023d88be0dcf79d2aeca7dbd472375ae224a68a012edc6949016debde0c5b3d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "SelfReVision improves performance over weak base VLMs",
+    "conclusion": "SelfReVision improves vision-language procedural planning",
+    "key_findings": "SelfReVision improves performance over weak base VLMs"
+  }
+}

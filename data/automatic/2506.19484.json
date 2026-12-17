@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2506.19484",
+  "doi": null,
+  "title": "Dialogic Pedagogy for Large Language Models: Aligning Conversational AI with Proven Theories of Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "941f1dd855b34a4fa171030a",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2506.19484v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.19484v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.19484",
+  "source_sha256": "d4df5558fff2bec9fe612d4991d1e31cd0ae499bb67844981a7016323b125660",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "We map educational theories to LLM capabilities, and propose practical strategies to better align LLM interactions with sound pedagogy",
+    "methodology": "A review of large language models in education",
+    "key_findings": "A review of the LLM-based dialogue in higher education"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2508.15612",
+  "doi": null,
+  "title": "Continual Neural Topic Model",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "91cd5af712490fed64b8fc27",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2508.15612v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.15612v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.15612",
+  "source_sha256": "8c93894d323bdea676e5839c25849866928012dc4cd1701994c6df022d78faef",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Continual Neural Topic Model",
+    "research_question": "Continual Neural Topic Model",
+    "motivation": "to learn a new task without forgetting what was previously learned",
+    "novelty": "Continual Neural Topic Model",
+    "conclusion": "Continual Neural Topic Model",
+    "research_gap": "Continual Neural Topic Model",
+    "key_insight": "Continual Neural Topic Model",
+    "contributions": "Continual Neural Topic Model",
+    "methodology": "Continual Neural Topic Model",
+    "key_findings": "Continual Neural Topic Model"
+  }
+}

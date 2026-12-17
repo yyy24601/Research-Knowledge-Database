@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2501.04588",
+  "doi": null,
+  "title": "Federated-Continual Dynamic Segmentation of Histopathology guided by Barlow Continuity",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "9128d643c3855ca45129af4f",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2501.04588v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.04588v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.04588",
+  "source_sha256": "50a63128cb6048c5c6dae8fa7924cfa5e73d127ec7a1fdbe92504db82c3a53e4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to jointly alleviate client drift and catastrophic forgetting",
+    "contributions": "Dynamic Learning by establishing spatio-temporal shift-invariance"
+  }
+}

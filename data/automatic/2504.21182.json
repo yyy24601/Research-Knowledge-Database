@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2504.21182",
+  "doi": null,
+  "title": "Federated One-Shot Learning with Data Privacy and Objective-Hiding",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "federated-learning",
+    "few-shot-learning"
+  ],
+  "paper_id": "97f03cfb2542b9fc32b0e2aa",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2504.21182v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.21182v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.21182",
+  "source_sha256": "cd625004db09ae5cfc1cb73abea0662797d92cc63dc4eb8cd870779c8945bcf7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel approach to safeguarding privacy in federated learning.",
+    "research_question": "Privacy in federated learning",
+    "motivation": "to provide strong information-theoretic privacy guarantees",
+    "novelty": "A novel approach that addresses both concerns simultaneously",
+    "key_insight": "A novel approach that addresses both concerns simultaneously",
+    "contributions": "A novel approach that addresses both concerns simultaneously",
+    "key_findings": "A novel approach that addresses both concerns simultaneously"
+  }
+}

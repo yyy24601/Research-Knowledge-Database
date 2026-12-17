@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2502.19866",
+  "doi": null,
+  "title": "LMHLD: A Large-scale Multi-source High-resolution Landslide Dataset for Landslide Detection based on Deep Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "multi-task-learning"
+  ],
+  "paper_id": "97b3cad1bc4aa1c2c22c9794",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2502.19866v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.19866v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.19866",
+  "source_sha256": "e5b5e1adb5760283dd79468b81f86faaab79ff14ee4b45dd732a84e29d06ec3f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Large-scale Multi-source High-resolution Landslide Dataset",
+    "research_question": "Large-scale Multi-source High-resolution Landslide Dataset",
+    "motivation": "to develop a benchmark dataset for landslide detection",
+    "novelty": "Large-scale Multi-source High-resolution Landslide Dataset",
+    "research_gap": "Large-scale Multi-source High-resolution Landslide Dataset",
+    "key_insight": "Large-scale Multi-source High-resolution Landslide Dataset",
+    "contributions": "Large-scale Multi-source High-resolution Landslide Dataset for Landslide Detection",
+    "methodology": "Large-scale Multi-source High-resolution Landslide Dataset",
+    "key_findings": "Large-scale Multi-source High-resolution Landslide Dataset"
+  }
+}

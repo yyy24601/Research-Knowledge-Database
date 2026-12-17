@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2507.17088",
+  "doi": "10.3233/faia251319",
+  "title": "FedVLM: Scalable Personalized Vision-Language Models through Federated Learning",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "9834f6b644778657b5a28cc0",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2507.17088v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.17088v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.17088",
+  "source_sha256": "fa2d219b5346d4ceeadcc9bc6c0fe147630aa0e7b01d3fba8193c3ad146321b4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "FedVLM is a federated LoRA fine-tuning framework that enables decentralized adaptation of vision-language models while preserving model privacy and reducing reliance on centralized training.",
+    "motivation": "to improve local adaptation",
+    "conclusion": "FedVLM provides a scalable and efficient solution for fine-tuning Vision-language models in federated settings, advancing personalized adaptation in distributed learning scenarios.",
+    "research_gap": "federated LoRA fine-tuning framework",
+    "key_findings": "FedVLM provides a scalable and efficient solution for fine-tuning Vision-language models in federated settings, advancing personalized adaptation in distributed learning scenarios."
+  }
+}

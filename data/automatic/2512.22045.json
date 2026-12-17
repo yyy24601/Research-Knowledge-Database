@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2512.22045",
+  "doi": null,
+  "title": "Learning continually with representational drift",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "representation"
+  ],
+  "paper_id": "90b1c25bd5d32647d1a2b8e6",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2512.22045v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.22045v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.22045",
+  "source_sha256": "8436ed0da1b7185ba535656c7ac53db2171ac5dc162d8ad82f51f46d1ffe3cea",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose that representational drift is a byproduct rather than a solution to incremental learning.",
+    "research_problem": "Representational drift in continual learning",
+    "motivation": "to inform artificial systems",
+    "contributions": "drift is a byproduct rather than a solution to incremental learning"
+  }
+}
