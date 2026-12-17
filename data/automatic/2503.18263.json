@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2503.18263",
+  "doi": null,
+  "title": "PNN: A Novel Progressive Neural Network for Fault Classification in Rotating Machinery under Small Dataset Constraint",
+  "year": 2025,
+  "venue": "Results in Engineering",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "transfer-learning"
+  ],
+  "paper_id": "84d0a12fd91a7c16353e87d0",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2503.18263v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.18263v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.18263",
+  "source_sha256": "1baa837ecb54b0d1236cb098312912b4a6883e6b165c92e1101e9d61f256ad44",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel progressive neural network architecture for fault detection in rotating machinery",
+    "research_problem": "Fault detection in rotating machinery",
+    "research_question": "A novel progressive neural network architecture designed to address the complexity of Fault detection in rotating machinery",
+    "motivation": "to address the need for extensive fault datasets",
+    "conclusion": "A novel progressive neural network architecture designed to address the complexity of fault detection in rotating machinery",
+    "key_insight": "progressive neural network architecture",
+    "contributions": "A novel progressive neural network architecture",
+    "key_findings": "A novel progressive neural network architecture designed to address the complexity of fault detection in rotating machinery"
+  }
+}

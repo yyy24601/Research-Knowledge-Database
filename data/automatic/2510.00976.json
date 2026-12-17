@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2510.00976",
+  "doi": null,
+  "title": "Adaptive Federated Few-Shot Rare-Disease Diagnosis with Energy-Aware Secure Aggregation",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "meta-learning"
+  ],
+  "paper_id": "7ed57bd8502d39f1b2a032b6",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2510.00976v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.00976v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.00976",
+  "source_sha256": "a9971b845a9ff463ac6c5585152b93b149894990364784d9ac4b598abc74528c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Adaptive Federated Few-Shot Rare-Disease Diagnosis (AFFR) framework is a practical framework for federated diagnosis of rare conditions.",
+    "motivation": "Adaptive Federated Few-Shot Rare-Disease Diagnosis",
+    "conclusion": "Adaptive Federated Few-Shot Rare-Disease Diagnosis",
+    "key_insight": "Adaptive Federated Few-Shot Rare-Disease Diagnosis",
+    "contributions": "Adaptive Federated Few-Shot Rare-Disease Diagnosis",
+    "methodology": "Adaptive Federated Few-Shot Rare-Disease Diagnosis"
+  }
+}

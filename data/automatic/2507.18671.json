@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2507.18671",
+  "doi": null,
+  "title": "Innovator: Scientific Continued Pretraining with Fine-grained MoE Upcycling",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "8294f2915e1aa231784ccc41",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2507.18671v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.18671v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.18671",
+  "source_sha256": "3a177e2f516a52bef0e959191420e7549ff01823bb3f27fe8443d5226d374095",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To improve general knowledge"
+  }
+}

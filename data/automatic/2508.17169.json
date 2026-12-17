@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2508.17169",
+  "doi": null,
+  "title": "ONG: Orthogonal Natural Gradient Descent",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "7f3c1b0d2f83aa9d759e2568",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2508.17169v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.17169v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.17169",
+  "source_sha256": "7ce3af1ef97f8798cf97f233b47f7e2969f3f93d836efe9b888a12877c34c49d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A method for continuous learning with a natural gradient.",
+    "research_problem": "A naive combination of natural gradients and orthogonal projections",
+    "research_question": "A naive combination of natural gradients and orthogonal projections",
+    "motivation": "A naive combination of natural gradients and orthogonal projections",
+    "conclusion": "We propose incorporating the natural gradient into OGD and present textbfONG (Orthogonal Natural Gradient Descent).",
+    "research_gap": "A naive combination of natural gradients and orthogonal projections",
+    "key_insight": "incorporating the natural gradient into OGD",
+    "contributions": "incorporating the natural gradient into OGD",
+    "methodology": "incorporating the natural gradient into OGD",
+    "future_work": "incorporating the natural gradient into OGD"
+  }
+}

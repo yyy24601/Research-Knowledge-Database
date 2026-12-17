@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2509.21606",
+  "doi": null,
+  "title": "Task-Agnostic Federated Continual Learning via Replay-Free Gradient Projection",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "84fc10d4ce48cf13361f136a",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2509.21606v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.21606v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.21606",
+  "source_sha256": "6419a6f692aa2cd5a8e88cfcd4751982124eccdadf9747556461771a6f705703",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "FedProTIP is a federated continuous learning framework that maintains shared task-specific feature subspaces across clients.",
+    "motivation": "A collaborative model training framework"
+  }
+}

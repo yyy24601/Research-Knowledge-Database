@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2511.01847",
+  "doi": null,
+  "title": "Bridging Lifelong and Multi-Task Representation Learning via Algorithm and Complexity Measure",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "meta-learning",
+    "multi-task-learning",
+    "representation"
+  ],
+  "paper_id": "842c7ac81a2afeaccb666267",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2511.01847v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.01847v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.01847",
+  "source_sha256": "e01bf9a38edac5517bb2780499bacaf801b05c41ada0f65fa5e5a6207e042d66",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A generalized framework of lifelong representation learning",
+    "research_question": "A generalized framework of lifelong representation learning",
+    "motivation": "A generalized framework of lifelong representation learning",
+    "novelty": "A generalized framework of lifelong representation learning",
+    "conclusion": "A generalized framework of lifelong representation learning",
+    "research_gap": "A generalized framework of lifelong representation learning",
+    "key_insight": "A generalized framework of lifelong representation learning",
+    "contributions": "A generalized framework of lifelong representation learning"
+  }
+}

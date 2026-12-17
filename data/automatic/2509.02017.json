@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2509.02017",
+  "doi": null,
+  "title": "Empowering Large Language Model for Sequential Recommendation via Multimodal Embeddings and Semantic IDs",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "85a07c8aba518d572ca193cc",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2509.02017v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.02017v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.02017",
+  "source_sha256": "31f7e40f52bd76855feda088b1ef8d40d1cac9996d589ab8a228eeee4596fa1e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to mitigate embedding collapse and catastrophic forgetting"
+  }
+}

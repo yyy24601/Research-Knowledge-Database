@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2507.07539",
+  "doi": null,
+  "title": "CEA-LIST at CheckThat! 2025: Evaluating LLMs as Detectors of Bias and Opinion in Text",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "846fd2f684ccd69538146f3b",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2507.07539v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.07539v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.07539",
+  "source_sha256": "1e765467849e027e172bebf9dd9d84b04fa2e33ea2b04f03497f814128e8d258",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A competitive approach to multilingual subjectivity detection using large language models with few-shot prompting.",
+    "research_problem": "A competitive approach to multilingual subjectivity detection using large language models with few-shot prompting.",
+    "motivation": "A competitive approach to multilingual subjectivity detection using large language models with few-shot prompting",
+    "novelty": "A competitive approach to multilingual subjectivity detection using large language models with few-shot prompting.",
+    "conclusion": "A competitive approach to multilingual subjectivity detection using large language models with few-shot prompting.",
+    "research_gap": "A competitive approach to multilingual subjectivity detection using large language models with few-shot prompting",
+    "key_insight": "A competitive approach to multilingual subjectivity detection using large language models with few-shot prompting.",
+    "contributions": "A competitive approach to multilingual subjectivity detection using large language models with few-shot prompting",
+    "methodology": "A competitive approach to multilingual subjectivity detection using large language models with few-shot prompting",
+    "key_findings": "A competitive approach to multilingual subjectivity detection using large language models with few-shot prompting"
+  }
+}

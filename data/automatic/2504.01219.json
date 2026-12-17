@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2504.01219",
+  "doi": null,
+  "title": "Gradient-Free Continual Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "86dad293a12fb04c1118308a",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2504.01219v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.01219v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.01219",
+  "source_sha256": "b6a16d646cf979fc548cbe280256acac711e7d4be1ca49e12c3adaa1f1268781",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "EvoCL matches or exceeds standard performance under strict memory constraints",
+    "conclusion": "EvoCL matches or exceeds standard performance under strict memory constraints"
+  }
+}

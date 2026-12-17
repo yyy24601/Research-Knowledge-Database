@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2511.18851",
+  "doi": null,
+  "title": "Robust Long-term Test-Time Adaptation for 3D Human Pose Estimation through Motion Discretization",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "85b5e27ed1d6f4649aa93ad0",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2511.18851v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.18851v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.18851",
+  "source_sha256": "8468bd36efc545e47f5c9218e227e1e8f4fd70c9ce8c09ffbda9deb4ae33bd57",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Online test-time adaptation for 3D human pose estimation",
+    "motivation": "to mitigate the train-test domain gap",
+    "research_gap": "A novel solution that highlights the use of motion discretization",
+    "key_insight": "A novel solution that highlights the use of motion discretization",
+    "contributions": "A novel solution that highlights the use of motion discretization",
+    "methodology": "A novel solution that highlights the use of motion discretization"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2503.09349",
+  "doi": null,
+  "title": "Performance Modeling for Correlation-based Neural Decoding of Auditory Attention to Speech",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "874b907223def58f66fc9852",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2503.09349v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.09349v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.09349",
+  "source_sha256": "8c399e74f574b19c02e7428d49ef5b7f7cbf55d5c22bb2d26dd00e902e201601",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel method to model the trade-off between temporal resolution and AAD accuracy using labeled correlations from only a single decision window length.",
+    "research_problem": "A novel method to model the trade-off between temporal resolution and AAD accuracy",
+    "research_question": "A novel method to model the trade-off between temporal resolution and AAD accuracy",
+    "motivation": "A novel method to model the trade-off between temporal resolution and AAD accuracy",
+    "novelty": "We propose a novel method to model the trade-off between temporal resolution and AAD accuracy across different window lengths.",
+    "conclusion": "We propose a novel method to model the trade-off between temporal resolution and AAD accuracy across different window lengths.",
+    "key_insight": "A novel method to model the trade-off between temporal resolution and AAD accuracy",
+    "contributions": "A novel method to model the trade-off between temporal resolution and AAD accuracy",
+    "methodology": "A novel method to model the trade-off between temporal resolution and AAD accuracy",
+    "key_findings": "We propose a novel method to model the trade-off between temporal resolution and AAD accuracy across multiple window lengths."
+  }
+}

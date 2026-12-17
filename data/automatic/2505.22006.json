@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2505.22006",
+  "doi": null,
+  "title": "Efficiently Enhancing General Agents With Hierarchical-categorical Memory",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "87376d11e0b0dbf33835db09",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2505.22006v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.22006v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.22006",
+  "source_sha256": "02f2f28c2e4ff33ddf82dee9fee98584a8aeba8a6edf036d9e03174c0c7ed637",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "EHC is a general agent capable of learning without parameter updates.",
+    "novelty": "EHC is a general agent capable of learning without parameter updates.",
+    "conclusion": "EHC is a general agent capable of learning without parameter updates.",
+    "key_findings": "EHC is a general agent capable of learning without parameter updates."
+  }
+}

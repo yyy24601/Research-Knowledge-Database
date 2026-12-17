@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2504.10767",
+  "doi": null,
+  "title": "Adaptive Synaptogenesis Implemented on a Nanomagnetic Platform",
+  "year": 2025,
+  "venue": "Physical Review Applied",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "804a2f74296116d4f2f5cda5",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2504.10767v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.10767v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.10767",
+  "source_sha256": "4cfee623421e2eca9e7c16e1b577bf4183845bc5c42c5a4f55bd9a97363cd0ec",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose adaptive synaptogenesis for edge computing, and propose a novel architecture for adaptive synaptogenesis.",
+    "research_question": "A novel adaptive synaptogenesis algorithm",
+    "motivation": "to improve the human brain's learning"
+  }
+}

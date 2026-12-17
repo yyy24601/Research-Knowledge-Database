@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2511.18468",
+  "doi": null,
+  "title": "SloMo-Fast: Slow-Momentum and Fast-Adaptive Teachers for Source-Free Continual Test-Time Adaptation",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "7facbd2a28c5810f8a5444f5",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2511.18468v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.18468v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.18468",
+  "source_sha256": "4ffd7816b761a8b5ce4faefc6eddd73a91640ed6110fdadf9579abd57d028042",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Continual Test-Time Adaptation",
+    "research_question": "Continual Test-Time Adaptation",
+    "motivation": "to address the challenges of Continual Test-Time Adaptation",
+    "research_gap": "Continual Test-Time Adaptation"
+  }
+}

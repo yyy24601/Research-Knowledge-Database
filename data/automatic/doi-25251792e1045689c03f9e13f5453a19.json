@@ -1,0 +1,36 @@
+{
+  "arxiv_id": null,
+  "doi": "10.21595/jve.2025.25101",
+  "title": "A multi-scale convolutional Siamese network for few-shot fault diagnosis of unmanned aerial vehicle rotor",
+  "year": 2025,
+  "venue": "Journal of Vibroengineering",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "metric-learning"
+  ],
+  "paper_id": "82445635120274103a43f34d",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://doi.org/10.21595/jve.2025.25101",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.21595/jve.2025.25101",
+  "source_provider": "crossref",
+  "source_identifier": "10.21595/jve.2025.25101",
+  "source_sha256": "562d80a61aadb9f6f14dd3343eafd64b570af2e2480cf4292ad53af73136daf2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel deep metric learning method for UAV rotor fault diagnosis.",
+    "research_problem": "Few-shot learning problem in UAV rotor fault diagnosis",
+    "research_question": "A novel deep metric learning method for UAV rotor fault diagnosis",
+    "motivation": "A novel deep metric learning method for UAV rotor fault diagnosis",
+    "conclusion": "A novel deep metric learning method for UAV rotor fault diagnosis",
+    "contributions": "A novel deep metric learning method for UAV rotor fault diagnosis",
+    "key_findings": "A novel deep metric learning method for UAV rotor fault diagnosis"
+  }
+}

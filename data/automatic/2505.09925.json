@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2505.09925",
+  "doi": null,
+  "title": "Reinforced Interactive Continual Learning via Real-time Noisy Human Feedback",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "834d03e9cc6c5587a277eafb",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2505.09925v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.09925v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.09925",
+  "source_sha256": "f5d3851b08237b005bc48a93236fca75245ed754f71557d23a20373fe4dd9cdd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a Reinforced interactive Continuous Learning framework leveraging Large Language Models to learn new skills from real-time human feedback.",
+    "research_problem": "A Reinforced interactive Continual Learning paradigm",
+    "research_question": "A Reinforced interactive Continual Learning paradigm",
+    "motivation": "A Reinforced interactive continual learning paradigm",
+    "novelty": "A Reinforced interactive Continual Learning framework leveraging Large Language Models",
+    "contributions": "A Reinforced interactive Continual Learning paradigm",
+    "key_findings": "A Reinforced interactive Continual Learning framework leveraging Large Language Models"
+  }
+}

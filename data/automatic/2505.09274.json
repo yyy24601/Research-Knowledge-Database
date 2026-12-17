@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2505.09274",
+  "doi": null,
+  "title": "Recent Advances in Medical Imaging Segmentation: A Survey",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "domain-adaptation",
+    "few-shot-learning"
+  ],
+  "paper_id": "80f8f7f2cc3e08912027deaf",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2505.09274v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.09274v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.09274",
+  "source_sha256": "f05af8e4d8d0d4eecfb60513ab27fd9e36b36ff29231f5000479a56cc80f19c7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A comprehensive overview of cutting-edge advancements in medical image segmentation.",
+    "research_question": "achieving robust generalization and domain adaptation",
+    "motivation": "to explore cutting-edge advancements in medical image segmentation",
+    "contributions": "This survey explores cutting-edge advancements in medical image segmentation",
+    "future_work": "Generative AI, Few-Shot Learning, Foundation Models, and Universal Models"
+  }
+}

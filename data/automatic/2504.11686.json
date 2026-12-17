@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2504.11686",
+  "doi": null,
+  "title": "Can GPT tell us why these images are synthesized? Empowering Multimodal Large Language Models for Forensics",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "7e5654c41adf0e6c41d0ac71",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2504.11686v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.11686v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.11686",
+  "source_sha256": "5aa70d4312ba7f628fbabd245641c43b658f181cddd11709139e9771f9253d90",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "We investigate the application of multimodal Large Language Models in forgery detection",
+    "motivation": "to improve forgery detection"
+  }
+}

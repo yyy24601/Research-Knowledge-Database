@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2503.02147",
+  "doi": null,
+  "title": "Frankenstein Optimizer: Harnessing the Potential by Revisiting Optimization Tricks",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "few-shot-learning",
+    "representation-similarity"
+  ],
+  "paper_id": "8119e36fa06604a65819730d",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2503.02147v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.02147v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.02147",
+  "source_sha256": "60ed3a2f133032e0e3da2248e15b02f0bf3cdf313b5c27fea3bd8c6bb1912770",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Frankenstein optimizer combines adaptive algorithms' advantages to achieve a more generalization performance.",
+    "motivation": "to improve the performance of adaptive algorithms",
+    "conclusion": "Frankenstein optimizes neural network training dynamics and generalization performance"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2512.06008",
+  "doi": null,
+  "title": "Semantic Temporal Single-photon LiDAR",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "7ffc81304c022310ee0de4b7",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2512.06008v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.06008v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.06008",
+  "source_sha256": "b2544186123ef1a30735ef8a1f7694ab1a7ba32d47c49196a004705ad648ddb9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve target recognition"
+  }
+}

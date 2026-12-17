@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2509.23316",
+  "doi": null,
+  "title": "C3-OWD: A Curriculum Cross-modal Contrastive Learning Framework for Open-World Detection",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "869232ff8f0b5e6240acefa4",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2509.23316v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.23316v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.23316",
+  "source_sha256": "7a16a54e455856f9c2d5ee5135e1aef6a8dd06571d6b926d9b43528a0d65973e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A curriculum cross-modal contrastive learning framework that unifies both strengths.",
+    "motivation": "to improve robustness and diversity"
+  }
+}

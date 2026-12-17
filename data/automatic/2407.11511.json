@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2407.11511",
+  "doi": null,
+  "title": "Multi-Step Reasoning with Large Language Models, a Survey",
+  "year": 2025,
+  "venue": "CSUR",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "85c3230b4e8879e654e92947",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2407.11511v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.11511v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.11511",
+  "source_sha256": "68d7dfbe7bd80fb6d40a20afe08bd149c96b351d0f6fc9ffc451acfbd6a88d66",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A taxonomy of multi-step reasoning approaches.",
+    "research_question": "Whether LLMs can solve grade school math word problems",
+    "motivation": "to provide a taxonomy of multi-step reasoning"
+  }
+}

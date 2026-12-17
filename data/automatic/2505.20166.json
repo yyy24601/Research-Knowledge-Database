@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2505.20166",
+  "doi": null,
+  "title": "From Alignment to Advancement: Bootstrapping Audio-Language Alignment with Synthetic Data",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "838a3c6f235f2d6dcc73b104",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2505.20166v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.20166v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.20166",
+  "source_sha256": "85f6327ade1e42b39399cc0688e0b20da3a2f3e3e4f5248118d48fa3dbc07c5f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A data generation framework that produces contrastive-like training data",
+    "research_question": "A data generation framework that produces contrastive-like training data",
+    "motivation": "A data generation framework for audio-language alignment",
+    "novelty": "A data generation framework that produces contrastive-like training data",
+    "research_gap": "A data generation framework that produces contrastive-like training data",
+    "key_insight": "A data generation framework that produces contrastive-like training data",
+    "contributions": "A data generation framework that produces contrastive-like training data",
+    "methodology": "A data generation framework that produces contrastive-like training data"
+  }
+}

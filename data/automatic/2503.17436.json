@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2503.17436",
+  "doi": null,
+  "title": "On-Device Federated Continual Learning on RISC-V-based Ultra-Low-Power SoC for Intelligent Nano-Drone Swarms",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "86e53eca6ab750f9e02307f3",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2503.17436v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.17436v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.17436",
+  "source_sha256": "0cd1939131dcb7fce6dd3d28d002b8538249fa42c5c1d3f5053063afcdbf03f9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a regularization-based On-Device Federated Continual Learning algorithm for nano-drones performing face recognition tasks.",
+    "research_problem": "RISC-V-based architectures",
+    "research_question": "A regularization-based On-Device Federated Continual Learning algorithm",
+    "motivation": "To improve the classification accuracy of face recognition tasks",
+    "novelty": "We improve the classification accuracy by 24% over naive fine-tuning",
+    "conclusion": "We improve the classification accuracy by 24% over naive fine-tuning",
+    "research_gap": "RISC-V-based architectures",
+    "key_insight": "RISC-V-based architectures",
+    "contributions": "RISC-V-based On-Device Federated Continual Learning algorithm",
+    "methodology": "RISC-V-based architectures",
+    "key_findings": "We improve the classification accuracy by 24% over naive fine-tuning"
+  }
+}

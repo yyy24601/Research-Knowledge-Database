@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2504.03720",
+  "doi": null,
+  "title": "TransNet: Transfer Knowledge for Few-shot Knowledge Graph Completion",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "meta-learning",
+    "transfer-learning"
+  ],
+  "paper_id": "7e846eaacb81246ad27ffed1",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2504.03720v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.03720v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.03720",
+  "source_sha256": "ddc470664d0cabf52bdd7d5d71570c402ac9b37ad14a88bf7e4b8be8469d2021",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Few-shot KG completion",
+    "motivation": "to improve knowledge graph performance",
+    "novelty": "TransNet can generalize effectively to new, unseen relations",
+    "conclusion": "Transfer learning-based few-shot KG completion method",
+    "research_gap": "Few-shot KG completion",
+    "key_insight": "transfer learning-based few-shot KG completion method",
+    "contributions": "Transfer learning-based few-shot KG completion",
+    "key_findings": "Transfer learning-based few-shot KG completion method"
+  }
+}

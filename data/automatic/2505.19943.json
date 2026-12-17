@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2505.19943",
+  "doi": null,
+  "title": "Sparse Tuning Enhances Plasticity in PTM-based Continual Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "compression",
+    "continual-learning"
+  ],
+  "paper_id": "802edf1cc9d6a27c1f37c3e5",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2505.19943v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.19943v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.19943",
+  "source_sha256": "231d72a0ddac441f58b76199876ba00cff693979bc1ea3350e5be0a36e464cc6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Mutual Information-guided Sparse Tuning",
+    "research_question": "We propose Mutual Information-guided Sparse Tuning (MIST)",
+    "conclusion": "We propose Mutual Information-guided Sparse Tuning (MIST)",
+    "key_insight": "Mutual Information-guided Sparse Tuning",
+    "contributions": "Mutual Information-guided Sparse Tuning",
+    "methodology": "Mutual Information-guided Sparse Tuning",
+    "key_findings": "We propose Mutual Information-guided Sparse Tuning (MIST)"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2503.01669",
+  "doi": null,
+  "title": "An Efficient Continual Learning Framework for Multivariate Time Series Prediction Tasks with Application to Vehicle State Estimation",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "865d5b901fb6224304759c7a",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2503.01669v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.01669v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.01669",
+  "source_sha256": "88f1dc3f1ff1b670a8eaeafa6377c352141f8e92cc312669bd370fb516b23a7f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "EM-ReSeleCT is an improved approach designed to handle continual learning in multivariate environments.",
+    "conclusion": "EM-ReSeleCT is an improved approach designed to handle continual learning in multivariate environments."
+  }
+}

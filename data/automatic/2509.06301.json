@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2509.06301",
+  "doi": null,
+  "title": "Learning From Software Failures: A Case Study at a National Space Research Center",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "85a11a7fcc9f30a4eb976a21",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2509.06301v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.06301v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.06301",
+  "source_sha256": "e8e8f12a4bc62295035454079d8b3dd9ff70d85a16894321146798a3aeef2f90",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A case study of software engineers learning from failures.",
+    "research_problem": "A case study of software engineers learning from failures",
+    "motivation": "To deepen understanding of how engineers learn from failures",
+    "novelty": "A case study of software engineers learning from failures.",
+    "key_insight": "A case study of software engineers learning from failures.",
+    "methodology": "A case study of software engineers at a national space research center."
+  }
+}

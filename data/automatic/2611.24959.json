@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2611.24959",
+  "doi": "10.1007/s13042-025-02572-6",
+  "title": "ICARE: cross-domain text classification with incremental class-aware representation and distillation learning",
+  "year": 2025,
+  "venue": "International Journal of Machine Learning and Cybernetics",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "model-compression",
+    "regularization",
+    "representation",
+    "representation-learning"
+  ],
+  "paper_id": "80574fd6132b69f9ad57c937",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2611.24959v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.24959v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.24959",
+  "source_sha256": "547686a000dd379ed48ac55d4ef4b21057e92f2d937fca2df53e482d72ebaab9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the adaptability and performance of NLI systems"
+  }
+}

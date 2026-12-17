@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2507.19975",
+  "doi": "10.1038/s42256-025-01050-6",
+  "title": "A roadmap for AI in robotics",
+  "year": 2025,
+  "venue": "Nature Machine Intelligence",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "86d1c8cd97365254696ed239",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2507.19975v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.19975v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.19975",
+  "source_sha256": "15571b4ba18746c0de87b2c08ddcc410ed03c992d2e282985370f0bd73122b3f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A short- and medium-term research roadmap",
+    "research_problem": "A short- and medium-term research roadmap",
+    "research_question": "The primary long-term challenges",
+    "contributions": "A short- and medium-term research roadmap",
+    "methodology": "A short- and medium-term research roadmap",
+    "key_findings": "A short- and medium-term research roadmap"
+  }
+}

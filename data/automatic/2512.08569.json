@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2512.08569",
+  "doi": null,
+  "title": "Instance-Aware Test-Time Segmentation for Continual Domain Shifts",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "7fa031dc79d2fec9c7c69b07",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2512.08569v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.08569v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.08569",
+  "source_sha256": "a3e75bc733e89b7f3958c9e34a0b60b17092743f87e8e7ee4b6ce45e22a8fc3c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel adaptive method for semantic segmentation under evolving domains.",
+    "research_problem": "Continual Test-Time Adaptation",
+    "novelty": "A novel approach to Continual Test-Time Adaptation",
+    "key_insight": "Continual Test-Time Adaptation",
+    "contributions": "A novel method for semantic segmentation",
+    "methodology": "Continual Test-Time Adaptation"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2512.18462",
+  "doi": null,
+  "title": "Mitigating Spurious Correlations in NLI via LLM-Synthesized Counterfactuals and Dynamic Balanced Sampling",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "847adb0fe847444bd1fd7b51",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2512.18462v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.18462v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.18462",
+  "source_sha256": "9192299783dd5ed4befbb032798cefc4eb1a6c0eec436157628b855bfb8f01ff",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose an automated, scalable pipeline to address the problem of naive fine-tuning.",
+    "research_problem": "A pipeline to address these limitations",
+    "research_question": "We propose an automated, scalable pipeline to address these limitations.",
+    "motivation": "A pipeline to improve consistency on a challenging benchmark",
+    "novelty": "A pipeline to address these limitations",
+    "conclusion": "We propose an automated, scalable pipeline to address these limitations.",
+    "research_gap": "A pipeline to address these limitations",
+    "key_insight": "A pipeline to address these limitations",
+    "contributions": "A scalable pipeline to address these limitations",
+    "methodology": "A pipeline to address these limitations",
+    "key_findings": "A pipeline to address these limitations"
+  }
+}

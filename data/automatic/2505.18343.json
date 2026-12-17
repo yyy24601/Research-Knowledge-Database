@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2505.18343",
+  "doi": null,
+  "title": "Model Editing with Graph-Based External Memory",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "828e6119ad10913eae3ca118",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2505.18343v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.18343v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.18343",
+  "source_sha256": "4d3d531373ca10ab45c04baaa0aef662f63c8d5d9fd90cd1d301a5f75ec061dc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "HYPE (HYperbolic Parameter Editing)",
+    "research_question": "HYPE (HYperbolic Parameter Editing)",
+    "motivation": "HYPE (HYperbolic Parameter Editing)",
+    "novelty": "HYPE significantly enhances edit stability, factual accuracy, and multi-hop reasoning",
+    "research_gap": "HYPE (HYperbolic Parameter Editing)",
+    "contributions": "HYPE (HYperbolic Parameter Editing)",
+    "key_findings": "HYPE significantly enhances edit stability, factual accuracy, and multi-hop reasoning"
+  }
+}

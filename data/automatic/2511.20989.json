@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2511.20989",
+  "doi": null,
+  "title": "RefOnce: Distilling References into a Prototype Memory for Referring Camouflaged Object Detection",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "81a966d1f132108762739b31",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2511.20989v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.20989v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.20989",
+  "source_sha256": "613abe5a1f7455af431395b330943715da9d911d97e3f9eb68a6696dd0b38fc7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A method for Ref-COD without mandatory reference images.",
+    "research_problem": "Ref-COD without mandatory references",
+    "research_question": "A method for Ref-COD without mandatory references",
+    "novelty": "A simple, efficient path to Ref-COD without mandatory references",
+    "contributions": "A simple, efficient path to Ref-COD without mandatory references"
+  }
+}

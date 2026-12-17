@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2508.18313",
+  "doi": null,
+  "title": "ProtoEHR: Hierarchical Prototype Learning for EHR-based Healthcare Predictions",
+  "year": 2025,
+  "venue": "Proceedings of the 34th ACM International Conference on Information and Knowledge Management",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "86379694221605a3ecf80580",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2508.18313v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.18313v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.18313",
+  "source_sha256": "63e59cd9b493ce6b397514d3db0e8f30c90c56105f01aee074c687201281c064",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to enhance healthcare prediction"
+  }
+}

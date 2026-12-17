@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2501.05496",
+  "doi": "10.1609/aaai.v39i21.34464",
+  "title": "FedSA: A Unified Representation Learning via Semantic Anchors for Prototype-based Federated Learning",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "federated-learning",
+    "prototype-learning",
+    "self-supervised-learning"
+  ],
+  "paper_id": "844f771093e1f3d65a995bb9",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2501.05496v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.05496v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.05496",
+  "source_sha256": "e4e8b78cd39653773688cda57c60c9f1ad4fba0227f2b15f590eb93efe4c1c92",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel framework to decouple the generation of prototypes from local representation learning.",
+    "motivation": "To break the vicious cycle of representation inconsistency, classifier divergence, and skewed prototype alignment",
+    "research_gap": "A novel framework for federated learning",
+    "key_insight": "Federated Learning via Semantic Anchors",
+    "contributions": "A novel framework to decouple the generation of prototypes from local representation learning",
+    "methodology": "A novel framework called Federated Learning via Semantic Anchors"
+  }
+}

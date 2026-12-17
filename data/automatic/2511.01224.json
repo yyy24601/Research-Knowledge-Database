@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2511.01224",
+  "doi": null,
+  "title": "Embodiment Transfer Learning for Vision-Language-Action Models",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model",
+    "transfer"
+  ],
+  "paper_id": "7f2f7214587f8204586067b7",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2511.01224v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.01224v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.01224",
+  "source_sha256": "c93169fe3d117e11043198ce3ca4d62b2d8ed99785f381416b3236baa5945dcf",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the performance of vision-language-action models",
+    "research_gap": "state-of-the-art autoregressive VLAs struggle with multi-robot collaboration"
+  }
+}

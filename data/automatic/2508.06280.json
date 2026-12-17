@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2508.06280",
+  "doi": null,
+  "title": "A Study on Regularization-Based Continual Learning Methods for Indic ASR",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "regularization"
+  ],
+  "paper_id": "85a4e0f4ec327b46da829326",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2508.06280v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.06280v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.06280",
+  "source_sha256": "5d8b2f4f7d9295a7d16a117dc99e78f34f73a52f3764963ed066013df92735f3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Continual Learning for Automatic Speech Recognition on Indian Languages",
+    "research_problem": "Continual Learning for Automatic Speech Recognition on Indian languages",
+    "research_question": "Continual Learning for Automatic Speech Recognition on Indian languages",
+    "motivation": "Continual Learning for Automatic Speech Recognition",
+    "novelty": "Continual Learning for ASR on Indian languages",
+    "conclusion": "Continual Learning for ASR on Indian languages",
+    "contributions": "Continual Learning for Automatic Speech Recognition on Indian Languages",
+    "key_findings": "Continual Learning for Automatic Speech Recognition on Indian Languages"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2511.04803",
+  "doi": null,
+  "title": "Data Efficiency and Transfer Robustness in Biomedical Image Segmentation: A Study of Redundancy and Forgetting with Cellpose",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "transfer"
+  ],
+  "paper_id": "872c42d525f00b3e7eda4cc4",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2511.04803v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.04803v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.04803",
+  "source_sha256": "9dfe0d6c5f0eded7aa47a2e9dc67518b6ece4c34268e6b83c4e3a3ae0ee2117a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a simple dataset quantization strategy for constructing compact yet diverse training subsets.",
+    "research_problem": "Biomedical image segmentation models",
+    "research_question": "The extent of training data redundancy and the impact of cross domain transfer on model retention",
+    "motivation": "to improve training efficiency",
+    "novelty": "A systematic empirical analysis of two critical challenges in biomedical image segmentation",
+    "conclusion": "We propose a simple dataset quantization strategy for constructing compact yet diverse training subsets.",
+    "research_gap": "A systematic empirical analysis of two critical challenges",
+    "contributions": "A systematic empirical analysis of two critical challenges in biomedical image segmentation",
+    "methodology": "A simple dataset quantization strategy for constructing compact yet diverse training subsets",
+    "key_findings": "A systematic empirical analysis of two critical challenges"
+  }
+}

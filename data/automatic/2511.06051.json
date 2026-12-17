@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2511.06051",
+  "doi": null,
+  "title": "Efficient Hate Speech Detection: A Three-Layer LoRA-Tuned BERTweet Framework",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "80a8cacc657a0c64a883e498",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2511.06051v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.06051v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.06051",
+  "source_sha256": "2dbe817efef8b98ff6369148564ec5df50f149939b08e3f6489a98643af826e3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A computationally efficient hate speech detection system"
+  }
+}

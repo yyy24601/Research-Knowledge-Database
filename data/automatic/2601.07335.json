@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2601.07335",
+  "doi": null,
+  "title": "Reconstruction Guided Few-shot Network For Remote Sensing Image Classification",
+  "year": 2025,
+  "venue": "IEEE India Geoscience and Remote Sensing Symposium (InGARSS)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "representation-learning"
+  ],
+  "paper_id": "812311fcc72556a85e186c28",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2601.07335v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.07335v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.07335",
+  "source_sha256": "23747cee70d7f6019dfb5fca8e6dad3b8a553e63bbf5cd40ccdea7bcb2a838bd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Few-shot remote sensing image classification",
+    "motivation": "A reconstruction-guided few-shot network",
+    "methodology": "reconstruction-guided few-shot network"
+  }
+}

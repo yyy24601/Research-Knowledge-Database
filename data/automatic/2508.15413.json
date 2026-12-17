@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2508.15413",
+  "doi": null,
+  "title": "Bridging Generalization and Personalization in Human Activity Recognition via On-Device Few-Shot Learning",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "824fdebd04f8f8cd5ad1608d",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2508.15413v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.15413v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.15413",
+  "source_sha256": "365949d520a76b7406524c04b45482bf4868f19b224977c9f85031bd3933930f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "few-shot on-device learning bridges generalization and personalization in human activity recognition",
+    "motivation": "to bridge generalization and personalization in human activity recognition",
+    "novelty": "Few-shot on-device learning bridges generalization and personalization in HAR",
+    "key_insight": "Few-shot on-device learning",
+    "contributions": "Few-shot on-device learning bridges generalization and personalization in human activity recognition",
+    "methodology": "few-shot on-device learning",
+    "key_findings": "Few-shot on-device learning bridges generalization and personalization in human activity recognition"
+  }
+}

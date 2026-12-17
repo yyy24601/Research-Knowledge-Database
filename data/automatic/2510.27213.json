@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2510.27213",
+  "doi": null,
+  "title": "Privacy-Aware Continual Self-Supervised Learning on Multi-Window Chest Computed Tomography for Domain-Shift Robustness",
+  "year": 2025,
+  "venue": "Bioengineering",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "851b94cd6e44d1cb42b16309",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2510.27213v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.27213v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.27213",
+  "source_sha256": "57ee6be2d89aea436aba7d2ac9d18db10950c297f4b738698ede8a62690c886e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel continual self-supervised learning framework for simultaneous learning diverse features from multi-window-obtained chest computed tomography images and ensuring data privacy.",
+    "methodology": "Continuous self-supervised learning"
+  }
+}

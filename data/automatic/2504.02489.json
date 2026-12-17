@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2504.02489",
+  "doi": null,
+  "title": "The Self-Learning Agent with a Progressive Neural Network Integrated Transformer",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "81c9052b6c4c945d130c8b5e",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2504.02489v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.02489v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.02489",
+  "source_sha256": "4a9ee1297655e2b6cc1a0b856cf04c43a9cbbcd250a6c2ce5d0a94108ff2da72",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "contributions": "A Self-Learning Agent",
+    "key_findings": "LLaMA 3.2 with a Progressive Neural Network"
+  }
+}

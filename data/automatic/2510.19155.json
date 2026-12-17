@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2510.19155",
+  "doi": null,
+  "title": "VeFA: Vector-Based Feature Space Adaptation for Robust Model Fine-Tuning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "828c1afef5ac8c9be49f2e1f",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2510.19155v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.19155v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.19155",
+  "source_sha256": "a4924e40609eb82ecd03ae0311692ffa21eb78b759ba96f5063b628cb12e1aa2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "We propose Vector-based Feature Adaptation (VeFA)",
+    "novelty": "Vector-based Feature Adaptation",
+    "research_gap": "We propose Vector-based Feature Adaptation (VeFA)",
+    "key_insight": "Vector-based Feature Adaptation",
+    "contributions": "Vector-based Feature Adaptation",
+    "methodology": "Vector-based Feature Adaptation"
+  }
+}
