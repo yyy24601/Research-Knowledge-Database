@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2605.30260",
+  "doi": null,
+  "title": "How LoRA Remembers? A Parametric Memory Law for LLM Finetuning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "parameter-efficient",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "ee3eeee5f13472abc49fe571",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2605.30260v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.30260v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.30260",
+  "source_sha256": "53d34922f41494b3ff04e80aec985bb49d6dd6c4fe3cff553defe98c6ef8678d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to bridge the gap"
+  }
+}

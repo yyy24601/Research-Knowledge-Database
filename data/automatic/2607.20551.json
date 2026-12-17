@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2607.20551",
+  "doi": null,
+  "title": "SenCos-GEM: SENet-Calibrated and Law-of-Cosines-Constrained Geometry-Enhanced Molecular Representation for Property Prediction",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "representation",
+    "self-supervised-learning",
+    "transfer-learning",
+    "uncertainty"
+  ],
+  "paper_id": "ebaa34fa2500c3aeb57e0ef6",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2607.20551v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.20551v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.20551",
+  "source_sha256": "d034fce5224bdc93b5fbb8bd1eb51144495802f3b66c07687c81d15ff9f5e924",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve molecular representation learning",
+    "conclusion": "SenCos-GEM represents a significant breakthrough in accurate molecular property prediction",
+    "contributions": "SenCos-GEM represents a significant breakthrough in accurate molecular property prediction"
+  }
+}

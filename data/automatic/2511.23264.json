@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2511.23264",
+  "doi": null,
+  "title": "BanglaSentNet: An Explainable Hybrid Deep Learning Framework for Multi-Aspect Sentiment Analysis with Cross-Domain Transfer Learning",
+  "year": 2026,
+  "venue": "SN Computer Science",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "domain-generalization",
+    "few-shot-learning"
+  ],
+  "paper_id": "ef3cd1ad9ddcd63c3f38b645",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2511.23264v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.23264v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.23264",
+  "source_sha256": "d54187d17d5d6b682940dfd2d9a66f39bfd2c9280a0201078161b784aabce2fe",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "BanglaSentNet is an explainable hybrid deep learning framework for Bangla sentiment analysis.",
+    "motivation": "to provide practical applications"
+  }
+}

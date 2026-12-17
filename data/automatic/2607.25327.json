@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2607.25327",
+  "doi": null,
+  "title": "Belief-Aware Influence and Trust (BAIT): Shaping Human Belief During Repeated Human-Robot Interaction",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "f082f50b8b19fc280863d1fc",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2607.25327v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.25327v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.25327",
+  "source_sha256": "738b576e564cc4416c77cf0d3922699f8a83b8f2dafe0eae4c3c736729aaa175",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a belief-aware model predictive path integrator that optimizes human-robot interaction and human-robot interaction through unpredictability and a strict constraint.",
+    "research_problem": "Repeated human-robot interaction",
+    "research_question": "Belief- Aware Influence and Trust",
+    "motivation": "to optimize human-robot interaction",
+    "novelty": "Optimizes the trade-off between long-horizon influence and human trust",
+    "conclusion": "Optimizes the trade-off between long-horizon influence and human trust",
+    "key_insight": "Belief- Aware Influence and Trust",
+    "contributions": "Belief- Aware Influence and Trust",
+    "methodology": "Belief-Aware Influence and Trust",
+    "key_findings": "Optimizes the trade-off between long-horizon influence and human trust"
+  }
+}

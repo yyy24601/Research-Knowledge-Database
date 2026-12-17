@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2607.10406",
+  "doi": null,
+  "title": "TVT-PAPD: Pathology-Aware Prototype Distillation for Self-Supervised Whole Slide Image Classification",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "prototype-learning",
+    "self-supervised-learning"
+  ],
+  "paper_id": "ee2675d920a6ac1de0cd1b9d",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2607.10406v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.10406v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.10406",
+  "source_sha256": "1b7301ff24a7c763d3c2f91252eb3259677f37599564c263375c1be24e9b5719",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel pathology-aware feature learning framework that integrates a Tiny Vision Transformer with a Pathology-Aware Prototype Distillation module.",
+    "research_problem": "A self-supervised pathology representation learning framework",
+    "research_question": "A self-supervised pathology representation learning framework",
+    "motivation": "To improve pathology-aware feature learning",
+    "research_gap": "A self-supervised pathology representation learning framework",
+    "key_insight": "A self-supervised pathology representation learning framework",
+    "contributions": "A self-supervised pathology representation learning framework",
+    "methodology": "Tiny Vision Transformer with Pathology-Aware Prototype Distillation"
+  }
+}

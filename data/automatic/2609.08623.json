@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2609.08623",
+  "doi": null,
+  "title": "Navigating the Latent Manifold: Proactive Concept Drift Adaptation for Resilient NIDS",
+  "year": 2026,
+  "venue": "Proceedings of the  ACM SIGSAC Conference on Computer and Communications Security",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "ebd40d57ff9622c7192da93f",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2609.08623v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.08623v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.08623",
+  "source_sha256": "c44eaef4117a0ffce9bda7330ce33735907c3a7e354228378b59f69baee07e26",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel NIDS for drift-adaptive detection.",
+    "motivation": "A novel NIDS for drift-adaptive detection",
+    "conclusion": "We propose DriftXpert, a novel NIDS for drift-adaptive detection.",
+    "key_findings": "We propose DriftXpert, a novel NIDS for drift-adaptive detection."
+  }
+}

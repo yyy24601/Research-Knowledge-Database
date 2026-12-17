@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2609.36580",
+  "doi": null,
+  "title": "SafeCoEvo: Co-Evolving Safety Harnesses and Guards for LLM Agents at Test-Time",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "ea5284708ba5e8f9f596788f",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2609.36580v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.36580v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.36580",
+  "source_sha256": "9460cf88b15ece32359cfecca273cd24eecd06e0802e8109d8af47fd878c65f7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve safety and task utility"
+  }
+}

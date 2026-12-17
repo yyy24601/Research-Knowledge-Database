@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2611.04219",
+  "doi": null,
+  "title": "Reliability-Role Collaborative Learning for Semi-Supervised Cardiac Image Segmentation",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "prototype-learning",
+    "self-supervised-learning"
+  ],
+  "paper_id": "ec56087a61b541b7fb49fd57",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2611.04219v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.04219v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.04219",
+  "source_sha256": "f64a3f37b48940a40d9b9f43eac5875ab4d83efbbab92d8417b844e04f802af5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose R2CL, a framework for semi-supervised cardiac image segmentation.",
+    "motivation": "to exploit abundant unlabeled images together with limited annotations",
+    "novelty": "Reliability-Role Collaborative Learning",
+    "key_findings": "Reliability-Role Collaborative Learning"
+  }
+}

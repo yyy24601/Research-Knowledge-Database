@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2610.15012",
+  "doi": null,
+  "title": "CowCare: A Unified Visual Framework for Viewpoint-Robust Cattle Tracking and Spatiotemporal Heat-Stress Analysis",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "f0eb34795eafbc28fe602e93",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2610.15012v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.15012v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.15012",
+  "source_sha256": "ee224afb185dc270036f6c3af014342da2dcc47b8294e259ff0936aea3582ba5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A unified framework for automated livestock health monitoring.",
+    "motivation": "A robust end-to-end framework for automated livestock health monitoring",
+    "conclusion": "CowCare is a robust end-to-end framework for automated livestock health monitoring",
+    "key_findings": "CowCare is a robust end-to-end framework for automated livestock health monitoring"
+  }
+}

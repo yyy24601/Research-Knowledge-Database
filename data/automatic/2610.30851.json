@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2610.30851",
+  "doi": null,
+  "title": "ADAPT for Science: A Multi-Agent System for Self-Evolving Scientific Optimization",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "f125a7933d2b4c0cdc683826",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2610.30851v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.30851v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.30851",
+  "source_sha256": "89ecb3af1e6b711a90a7f8922c2b94ff1fca088732fa88a46cb29c68534c4775",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "ADAPT for Science achieves a mean loss of 0.204 +/- 0.101",
+    "key_findings": "ADAPT achieves a mean loss of 0.204 +/- 0.101"
+  }
+}

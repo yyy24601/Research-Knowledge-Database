@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2609.33898",
+  "doi": null,
+  "title": "No Free Efficiency: Revisiting the Trade-off Between Training Efficiency and Model Vulnerability",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "f11cd5c2e75ce85b4316ac70",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2609.33898v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.33898v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.33898",
+  "source_sha256": "7aee2c93771812f579782158b9ba15c85a98aadbd871c594f4c1f8b0c6f63181",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "efficiency-oriented training increases susceptibility to adversarial and privacy attacks",
+    "research_question": "Is efficiency achieved at the expense of model robustness and security?",
+    "novelty": "Efficiency-oriented training increases susceptibility to adversarial and privacy attacks",
+    "key_insight": "efficiency-oriented training increases susceptibility to adversarial and privacy attacks",
+    "contributions": "efficiency-oriented training increases susceptibility to adversarial and privacy attacks",
+    "key_findings": "efficiency-oriented training increases susceptibility to adversarial and privacy attacks"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2502.06842",
+  "doi": null,
+  "title": "Agentic AI for Scaling Diagnosis and Care in Neurodegenerative Disease",
+  "year": 2026,
+  "venue": "Nature Aging",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "eeed0e539a1aea164c588e7e",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2502.06842v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.06842v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.06842",
+  "source_sha256": "2ee90b9ceb93afa26061c3bb1acba90de04990cf01e611db26882ebfbd7d526a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A comprehensive roadmap for responsible design and integration of agentic AI systems into Alzheimer's disease and related dementias.",
+    "research_problem": "Alzheimer's disease and related dementias",
+    "motivation": "to improve clinician capabilities"
+  }
+}

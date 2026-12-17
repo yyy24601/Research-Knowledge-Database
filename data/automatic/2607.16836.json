@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2607.16836",
+  "doi": null,
+  "title": "Beyond Storage: State as a Runtime Control Problem in Parallel and Distributed Systems",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "ef0428d7e92a30a14121b1a8",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2607.16836v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.16836v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.16836",
+  "source_sha256": "17b5828a658ec670f1fa7e8563b3d66369141ae95d746bdd7c55007532c3f636",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We analyze the decision-making process for shard migration and identify the state-based state-reuse mechanisms.",
+    "research_question": "We conduct a comparative analysis of the migration of state across requests.",
+    "motivation": "A recurring problem in distributed runtimes",
+    "novelty": "A reload can beat recomputation",
+    "key_insight": "A reload can beat recomputation"
+  }
+}

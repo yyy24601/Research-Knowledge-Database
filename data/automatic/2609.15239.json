@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2609.15239",
+  "doi": null,
+  "title": "ProtoGuide: Prototype-Driven Guidance for Class-Conditional Graph Generation",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "graph-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "ee9d95cbcff747ea11bf232d",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2609.15239v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.15239v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.15239",
+  "source_sha256": "f5893feffe0ed889d6db81ec12f26c5fd8071352eaeec783ba24bf76eaaf3511",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "ProtoGuide is a backbone-agnostic framework that retargets a discrete graph denoiser with a gradient.",
+    "motivation": "A backbone-agnostic framework for classification",
+    "novelty": "ProtoGuide improves macro classification accuracy",
+    "conclusion": "ProtoGuide improves macro classification accuracy",
+    "contributions": "ProtoGuide improves macro classification accuracy",
+    "key_findings": "ProtoGuide improves macro classification accuracy"
+  }
+}

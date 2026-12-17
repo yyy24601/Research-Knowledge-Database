@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2603.29133",
+  "doi": null,
+  "title": "Dual-Imbalance Continual Learning for Real-World Food Recognition",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "continual-learning",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "f1395743466c4390a5f79588",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2603.29133v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.29133v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.29133",
+  "source_sha256": "78ec832417b6c319d7125f024ea215906582d2f07d96af053f222a8b637fe151",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "DIME is a dual-imbalance-aware Adapter Merging framework for continual food recognition.",
+    "motivation": "to improve continuous food recognition",
+    "conclusion": "DIME is a Dual-Imbalance-aware Adapter Merging framework for continual food recognition"
+  }
+}

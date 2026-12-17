@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2612.05443",
+  "doi": null,
+  "title": "Source-Free Cross-Domain Continual Learning via Orthogonal Sharpness-Aware Vision Language Models",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "foundation-model"
+  ],
+  "paper_id": "f02d16e861b089fec5bc61d0",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2612.05443v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.05443v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.05443",
+  "source_sha256": "b624d9724383d789c19c1b687353dcd437a422570a3f44166cc9e80e276606aa",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel task-specific differential LoRA expert is learned on top of a frozen CLIP backbone.",
+    "research_question": "A task-specific differential LoRA expert per task",
+    "conclusion": "A novel task-specific differential LoRA expert is learned on top of a frozen CLIP backbone.",
+    "key_insight": "orthogonal sharpness-aware vision-language model",
+    "contributions": "A novel task-specific differential LoRA expert",
+    "key_findings": "A task-specific differential LoRA expert per task"
+  }
+}

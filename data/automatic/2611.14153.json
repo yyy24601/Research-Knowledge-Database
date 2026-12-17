@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2611.14153",
+  "doi": null,
+  "title": "Unipolar Neuron Networks Trained by Recirculation for Reward-Based Continual Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "f07852a1229fd0b64ab6ca23",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2611.14153v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.14153v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.14153",
+  "source_sha256": "cf13bb9ab9b8f6d948a648dee31088f5543880e726ffc978fad0fff946b6fd03",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A network of unpolar neurons and a learning rule for it.",
+    "research_problem": "A network of Unipolar Neurons and a Learning Rule for It",
+    "research_question": "A network of Unipolar Neurons and a Learning Rule for It",
+    "motivation": "A network of neurons",
+    "novelty": "A network of neurons that learns from reward alone, with a rule called recirculation",
+    "conclusion": "A network of unpolar neurons and a learning rule for it",
+    "key_insight": "A network of Unipolar Neurons and a Learning Rule for It",
+    "contributions": "A network of Unipolar Neurons and a Learning Rule for It",
+    "methodology": "A network of Unipolar Neurons and a Learning Rule for It",
+    "key_findings": "A network of neurons that learns from reward alone, with a rule called recirculation"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2608.09146",
+  "doi": null,
+  "title": "Multi-Submap Implicit Neural SLAM with Local-to-Global Loop Closure for Large-Scale Scene Reconstruction",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "ef63853b8401d67370a0cb6b",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2608.09146v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.09146v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.09146",
+  "source_sha256": "3b40b95a58f2facda98b7e958d2c5a9b3007e3b1a82652865d54fee0052526ca",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A robust, large-scale neural SLAM system with a multi-submap architecture and a dual-tier loop closure mechanism.",
+    "research_problem": "A robust, large-scale neural SLAM system",
+    "research_question": "A robust, large-scale neural SLAM system",
+    "motivation": "A robust, large-scale neural SLAM system",
+    "key_insight": "A robust, large-scale neural SLAM system",
+    "contributions": "A robust, large-scale neural SLAM system",
+    "methodology": "A robust, large-scale neural SLAM system",
+    "key_findings": "A robust, large-scale neural SLAM system"
+  }
+}

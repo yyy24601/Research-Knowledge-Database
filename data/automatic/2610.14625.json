@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2610.14625",
+  "doi": null,
+  "title": "From Existing Methods to New Research Ideas: Two Perspectives on Recursive Self-Improvement",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "f1ae0019c472af21d5a132a5",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2610.14625v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.14625v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.14625",
+  "source_sha256": "d0e689953ddaf135c7e30c2cc3c71bda2ba48f4e26d928dc1a6a611728331908",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We explore how existing RSI methods can inform new research ideas.",
+    "motivation": "to inform new research ideas",
+    "conclusion": "We explore how existing RSI methods draw on traditional deep learning",
+    "contributions": "a way to AI systems that participate in their own continued development",
+    "key_findings": "We explore how existing RSI methods draw on traditional deep learning"
+  }
+}

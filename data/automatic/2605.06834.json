@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2605.06834",
+  "doi": null,
+  "title": "Attribution-Based Neuron Utility for Plasticity Restoration in Deep Networks",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "ec83280e7bbb4e581acce321",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2605.06834v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.06834v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.06834",
+  "source_sha256": "e82fcfa3de6f4ab35ffed4106f582a39636e7b0f7aac2201a427828b15bc5712",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "We introduce gradient times difference from reference (GXD)",
+    "motivation": "To improve the effectiveness of adaptive resetting",
+    "key_insight": "gradient times difference from reference"
+  }
+}

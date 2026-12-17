@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2606.19680",
+  "doi": null,
+  "title": "ImProNCDE: Impulse-Corrected Neural Controlled Differential Equations with Prototype Learning for Longitudinal Prognosis Prediction",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "f1e62f23a22ff342ae0d2449",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2606.19680v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.19680v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.19680",
+  "source_sha256": "88989f8cecc99945a3bc7a1e9ca3c7bbac98f4a68823ac440e185f5f85e8723e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "Prototype-guided Trajectory Stabilizer",
+    "novelty": "ImProNCDE outperforms existing SOTA methods focusing on sequence modeling",
+    "conclusion": "ImProNCDE outperforms existing SOTA methods focusing on sequence modeling",
+    "research_gap": "neural controlled differential equations",
+    "key_findings": "ImProNCDE outperforms existing SOTA methods focusing on sequence modeling"
+  }
+}

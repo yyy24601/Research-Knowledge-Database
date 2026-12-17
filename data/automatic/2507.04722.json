@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2507.04722",
+  "doi": null,
+  "title": "LumiCRS: Asymmetric Contrastive Prototype Learning for Long-Tail Conversational Recommender Systems",
+  "year": 2026,
+  "venue": "Applied Soft Computing",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "ecdc482e1e95b9ab59a77fdf",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2507.04722v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.04722v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.04722",
+  "source_sha256": "26dbfcc3b4efba319931c976b2303d39ed1f515b5a8f653f57faef237f331cd0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "The long-tail distribution of dialogue data",
+    "motivation": "to improve recommendation accuracy, diversity, and fairness",
+    "contributions": "LumiCRS improves recommendation accuracy, diversity, and fairness",
+    "key_findings": "A multi-layer framework that mitigates long-tail imbalance"
+  }
+}

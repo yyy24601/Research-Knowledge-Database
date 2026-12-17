@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2602.22884",
+  "doi": null,
+  "title": "Unsupervised Continual Learning for Amortized Bayesian Inference",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "edb185aec0205fa20027d53b",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2602.22884v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.22884v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.22884",
+  "source_sha256": "d3083d151b1cf5341ae2de6b34b3943e0403f8b2d35778fa271fdc2e6fdb5cea",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A continual learning framework for amortized Bayesian inference",
+    "key_insight": "A continual learning framework for Amortized Bayesian Inference",
+    "methodology": "A continual learning framework for Amortized Bayesian Inference"
+  }
+}

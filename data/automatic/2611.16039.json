@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2611.16039",
+  "doi": null,
+  "title": "Improved Elastic Weight Consolidation as an Optimization Constraint for Continual Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "regularization"
+  ],
+  "paper_id": "edba25fb4d87187a8017aa47",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2611.16039v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.16039v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.16039",
+  "source_sha256": "2d434e688209aa79ffd4518f7d927fd0f2deb11703c299dbd8a521f58b916600",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new formulation of Continual Learning as an Optimization Constraint (CLOC) that penalizes changes to parameter that mattered for earlier tasks.",
+    "motivation": "To reduce catastrophic forgetting",
+    "key_insight": "Continual Learning as an Optimization Constraint",
+    "methodology": "Continual Learning as an Optimization Constraint",
+    "key_findings": "Elastic Weight Consolidation's empirical Fisher"
+  }
+}

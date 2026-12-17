@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2610.27942",
+  "doi": null,
+  "title": "APRIL: Ambiguity-Aware Expert Routing for Respiratory Sound Domain-Incremental Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "continual-learning",
+    "domain-adaptation",
+    "domain-il",
+    "modular"
+  ],
+  "paper_id": "f16779e9ba6abf8480f26049",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2610.27942v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.27942v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.27942",
+  "source_sha256": "741c12b4a0f54fe3b584c547797fc7ea9f2d57316539130cf04f047f8ac20c68",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "APRIL is a domain-incremental framework for continuous respiratory sound classification.",
+    "motivation": "APRIL is a reliable and privacy-preserving paradigm for RSC",
+    "novelty": "APRIL is a reliable and privacy-preserving paradigm for continuous respiratory sound classification",
+    "conclusion": "APRIL is a reliable and privacy-preserving paradigm for RSC"
+  }
+}

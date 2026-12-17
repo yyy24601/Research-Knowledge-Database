@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2509.24674",
+  "doi": null,
+  "title": "Advancing Zero-Shot Open-Set Speech Deepfake Source Tracing",
+  "year": 2026,
+  "venue": "Odyssey",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "f0e3aa4a76cf5b70a95a2c09",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2509.24674v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.24674v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.24674",
+  "source_sha256": "459c91e22050a57cf0d852dd873f9b48926f38b3397e7c79bfcad30e802b786a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Zero-shot source tracing",
+    "motivation": "A novel zero-shot source tracing framework inspired by speaker verification",
+    "contributions": "Zero-shot source tracing"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2608.20038",
+  "doi": null,
+  "title": "An Inclusive and Lightweight Approach to Federated Continual Learning for Cultural Heritage",
+  "year": 2026,
+  "venue": "IEEE International Conference on Cyber Humanities (IEEE-CH)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "edaa98f6e4673ce8108d21ed",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2608.20038v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.20038v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.20038",
+  "source_sha256": "ccfce3593a8f410cc1c08a17dbc0378365e886e124ececbe6a504eb1c701f4f3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose FedCurv-DR, a lightweight, regularisation-based FCL strategy for continuous learning in cultural heritage.",
+    "research_question": "We propose FedCurv-DR, a lightweight, regularisation-based FCL strategy.",
+    "motivation": "A lightweight, regularisation-based FCL strategy",
+    "novelty": "A lightweight, regularisation-based FCL strategy",
+    "conclusion": "We propose FedCurv-DR, a lightweight, regularisation-based FCL strategy.",
+    "research_gap": "A lightweight, regularisation-based FCL strategy",
+    "key_findings": "We propose FedCurv-DR, a lightweight, regularisation-based FCL strategy."
+  }
+}

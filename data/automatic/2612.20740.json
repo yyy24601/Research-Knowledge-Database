@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2612.20740",
+  "doi": null,
+  "title": "Test-Time Training for Pretrained LLMs: An Empirical Study of Limited Fast-Weight Utilization",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "f0ae481d4ce6f1bed793da06",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2612.20740v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.20740v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.20740",
+  "source_sha256": "aa93ea76691ad730c8277ae2e00a7e23d3c8c753ebb2584cb4f8c3a3123a14e4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "In-Place TTT can alter model performance without disrupting the computation they already encode",
+    "motivation": "To understand how In-Place TTT can alter model performance without disrupting the computation they already encode",
+    "novelty": "In-Place TTT progressively limits how strongly fast-weight updates alter model performance",
+    "contributions": "In-Place TTT can alter model performance without disrupting the computation they already encode"
+  }
+}

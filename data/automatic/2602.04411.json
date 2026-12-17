@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2602.04411",
+  "doi": null,
+  "title": "Self-evolving Embodied AI",
+  "year": 2026,
+  "venue": "National Science Review",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "eddee46d6a3ec9ecf01d2282",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2602.04411v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.04411v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.04411",
+  "source_sha256": "d8661b3fb913359da14b9e6aad4c29bac9763e97a7958b1597bacb5248910dbc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Self-evolving embodied AI is a new paradigm in embodied artificial intelligence.",
+    "research_problem": "Self-evolving embodied AI",
+    "research_question": "Self-evolving embodied AI",
+    "motivation": "to achieve continually adaptive intelligence through software-hardware co-evolution",
+    "novelty": "Self-evolving embodied AI",
+    "conclusion": "Self-evolving embodied AI",
+    "key_insight": "Self-evolving embodied AI",
+    "contributions": "Self-evolving embodied AI",
+    "methodology": "Self-evolving embodied AI",
+    "key_findings": "Self-evolving embodied AI",
+    "future_work": "Self-evolving embodied AI"
+  }
+}

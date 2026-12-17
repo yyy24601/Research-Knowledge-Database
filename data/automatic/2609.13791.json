@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2609.13791",
+  "doi": null,
+  "title": "Restore What Matters: Lessons from Joint Restoration and Recognition",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "ef6c4d35e52a412644122ac4",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2609.13791v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.13791v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.13791",
+  "source_sha256": "f106a4686c365fc94e845132f97347b5a29ede9c6dac61b921b6f8215ffe3a1a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Joint Restoration-for-Recognition",
+    "research_question": "Joint Restoration-for-Recognition",
+    "motivation": "Joint Restoration-for-Recognition",
+    "novelty": "Joint Restoration-for-Recognition",
+    "key_insight": "Joint Restoration-for-Recognition",
+    "contributions": "Joint Restoration-for-Recognition",
+    "methodology": "Joint Restoration-for-Recognition",
+    "key_findings": "Joint Restoration-for-Recognition"
+  }
+}

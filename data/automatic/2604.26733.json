@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2604.26733",
+  "doi": null,
+  "title": "FutureWorld: A Live Reinforcement Learning Environment for Predictive Agents with Real-World Outcome Rewards",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "f15e4fdbc71e0fa9585dfd85",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2604.26733v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.26733v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.26733",
+  "source_sha256": "6c401b99b36278c574a843c993431ee63066124c317487a8bfda4343bbf81dca",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To leverage the advantages of future prediction"
+  }
+}
