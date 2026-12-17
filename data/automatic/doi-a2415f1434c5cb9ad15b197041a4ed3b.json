@@ -1,0 +1,33 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/tpami.2026.3693671",
+  "title": "Mitigate Catastrophic Remembering via Continual Self-Paced Dual-Knowledge Purification for Noisy Lifelong Person Re-Identification",
+  "year": 2026,
+  "venue": "TPAMI",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "cacb54bd3dc61961e998cf60",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://www.semanticscholar.org/paper/c69c931d30c551bc8044052148d142ff65b8e790",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/c69c931d30c551bc8044052148d142ff65b8e790",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "c69c931d30c551bc8044052148d142ff65b8e790",
+  "source_sha256": "465ad6739ef227f8838fc477df0326391b724d58ef2a9b8e6bdbcd7d37406c2b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "Continual Self-Paced Dual-Knowledge Purification",
+    "motivation": "to address the catastrophic forgetting of erroneous knowledge",
+    "research_gap": "Continual Self-Paced Dual-Knowledge Purification (CSDP) method to address catastrophic forgetting of erroneous knowledge",
+    "key_insight": "Continual Self-Paced Dual-Knowledge Purification",
+    "contributions": "Continual Self-Paced Dual-Knowledge Purification",
+    "methodology": "Continual Self-Paced Dual-Knowledge Purification"
+  }
+}
