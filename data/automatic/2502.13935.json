@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2502.13935",
+  "doi": null,
+  "title": "Foundations of a Developmental Design Paradigm for Integrated Continual Learning, Deliberative Behavior, and Comprehensibility",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "c0d19193c6d29966b186e15d",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2502.13935v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.13935v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.13935",
+  "source_sha256": "a4ca74358c4a677e942371ed54169c79c52a1a7c8429e0c13906fc958eec84ca",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel learning approach fueled by evolutionary developmental biology that overcomes key limitations of current methods."
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2509.23077",
+  "doi": null,
+  "title": "CLAD-Net: Continual Activity Recognition in Multi-Sensor Wearable Systems",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "afc6cd410336270652970134",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2509.23077v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.23077v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.23077",
+  "source_sha256": "5949fb4bf3e806357ae8a338d2319601e8e6a9f2ca85bc3f55c2e3e713953371",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A framework for continuous learning with attention and distillation.",
+    "motivation": "to improve the performance of wearable sensors",
+    "research_gap": "Scarcity and inconsistency of labeled data"
+  }
+}

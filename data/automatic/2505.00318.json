@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2505.00318",
+  "doi": null,
+  "title": "FedEMA: Federated Exponential Moving Averaging with Negative Entropy Regularizer in Autonomous Driving",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "federated-learning",
+    "regularization"
+  ],
+  "paper_id": "c0da8aeb1ec7c9a6b15749ff",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2505.00318v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.00318v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.00318",
+  "source_sha256": "84f7087c3b8a2ef19f937daffdeb564172b51b59a662794f51bab9062b61b64a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel framework for generalizing street scene semantic understanding.",
+    "research_problem": "A novel framework for generalization of autonomous driving models",
+    "research_question": "A novel framework that addresses this challenge",
+    "motivation": "A novel framework for generalization of AD models",
+    "key_insight": "Federated Exponential Moving Average",
+    "contributions": "A novel framework for generalizing AD models through distributed learning",
+    "key_findings": "A novel framework for generalizing AD models through distributed learning"
+  }
+}

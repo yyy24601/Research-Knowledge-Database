@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2508.13404",
+  "doi": null,
+  "title": "TASER: Table Agents for Schema-guided Extraction and Recommendation",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "be65bdaf9c5ba5cc48c5e553",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2508.13404v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.13404v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.13404",
+  "source_sha256": "1b1cd320f9ccde9247c9c5214a7816981f9f4ee47b1be53ea4debd5150b9d7e6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "TASER is a continuous learning agentic table extraction system"
+  }
+}

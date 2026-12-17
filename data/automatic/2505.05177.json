@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2505.05177",
+  "doi": null,
+  "title": "MARK: Memory Augmented Refinement of Knowledge",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "c042df4db5fb0a8aeac9771d",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2505.05177v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.05177v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.05177",
+  "source_sha256": "21dac7b79f5ac24735021c5bd1bd52cf55c04c4cd373b911ec09c1c90a7d860c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A Memory-Augmented Refinement of Knowledge framework is developed to improve large language models.",
+    "research_problem": "Memory-Augmented Refinement of Knowledge",
+    "research_question": "The Memory-Augmented Refinement of Knowledge (MARK) framework",
+    "novelty": "MARK enhances LLMs in multiple ways",
+    "conclusion": "MARK enhances LLMs in multiple ways",
+    "research_gap": "proprietary insights are absent from public datasets",
+    "key_insight": "Memory-Augmented Refinement of Knowledge",
+    "contributions": "Memory-Augmented Refinement of Knowledge",
+    "methodology": "Memory-Augmented Refinement of Knowledge",
+    "key_findings": "MARK enhances LLMs in multiple ways"
+  }
+}

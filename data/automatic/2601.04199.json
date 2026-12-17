@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2601.04199",
+  "doi": null,
+  "title": "The Forgotten Shield: Safety Grafting in Parameter-Space for Medical MLLMs",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "ae819741dd7ba9ba39dadc67",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2601.04199v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.04199v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.04199",
+  "source_sha256": "81880a09afaa26e6c05b89d2ced27de4ddadc858d700320c7a9d6454e9aa4d89",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Safety of Medical Multimodal Large Language Models",
+    "research_question": "A novel \"Parameter-Space Intervention\" approach for efficient safety re-alignment",
+    "motivation": "to improve the safety of current SOTA Medical MLLMs",
+    "novelty": "A novel parameter-space intervention approach for efficient safety re-alignment of SOTA Medical MLLMs",
+    "research_gap": "A novel parameter-space intervention approach for efficient safety re-alignment",
+    "contributions": "A novel parameter-space intervention approach for efficient safety re-alignment"
+  }
+}

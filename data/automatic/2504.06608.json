@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2504.06608",
+  "doi": null,
+  "title": "A Cross-Domain Few-Shot Learning Method Based on Domain Knowledge Mapping",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "domain-adaptation",
+    "few-shot-learning"
+  ],
+  "paper_id": "c1065ca7170c7ec3449d069a",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2504.06608v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.06608v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.06608",
+  "source_sha256": "b40020e4f507d609f386282147eaac31bb8c39ebfef25079be10c98cdf6c5c90",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A cross-domain few-shot learning approach based on domain knowledge mapping",
+    "research_question": "A cross-domain few-shot learning approach based on domain knowledge mapping",
+    "conclusion": "A cross-domain few-shot learning approach based on domain knowledge mapping",
+    "key_findings": "A cross-domain few-shot learning approach based on domain knowledge mapping"
+  }
+}

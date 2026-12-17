@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2511.19396",
+  "doi": null,
+  "title": "Real-Time Object Tracking with On-Device Deep Learning for Adaptive Beamforming in Dynamic Acoustic Environments",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "b07320c4df2eaa48a06e0d23",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2511.19396v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.19396v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.19396",
+  "source_sha256": "d9fb2ab8820d8adc8b06f06cc37caa4d2214f115c19628d00a4b77a4897cb73e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "key_insight": "A system that integrates deep learning-based tracking with beamforming",
+    "contributions": "A system that integrates deep learning-based tracking with beamforming",
+    "methodology": "A deep learning-based tracking system"
+  }
+}

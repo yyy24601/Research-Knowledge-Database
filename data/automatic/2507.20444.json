@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2507.20444",
+  "doi": null,
+  "title": "Enhancing QoS in Edge Computing through Federated Layering Techniques: A Pathway to Resilient AI Lifelong Learning Systems",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "af7535b632fcf3980b1fa449",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2507.20444v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.20444v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.20444",
+  "source_sha256": "d9bdf7cf999e73acaacdd072f6688e7085e3686068fe5e51a5d67a230d1848b1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "methodology": "federated layering-based small model collaborative mechanism"
+  }
+}

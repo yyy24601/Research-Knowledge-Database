@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2507.23642",
+  "doi": "10.1007/978-3-032-12840-9_18",
+  "title": "Efficient Masked Attention Transformer for Few-Shot Classification and Segmentation",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "bde479177e6fc2191e79c068",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2507.23642v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.23642v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.23642",
+  "source_sha256": "51320e20dd894f88e3478fb6c2d8fdd686755a99686dd1c2557c7fab77ce9853",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Efficient Masked Attention Transformer improves classification and segmentation accuracy, especially for small objects.",
+    "research_problem": "Efficient Masked Attention Transformer",
+    "research_question": "Efficient Masked Attention Transformer",
+    "motivation": "Efficient Masked Attention Transformer",
+    "conclusion": "Efficient Masked Attention Transformer",
+    "key_insight": "Efficient Masked Attention Transformer",
+    "contributions": "Efficient Masked Attention Transformer",
+    "key_findings": "Efficient Masked Attention Transformer"
+  }
+}

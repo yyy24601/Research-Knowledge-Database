@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2506.18533",
+  "doi": null,
+  "title": "Geometry-aware Distance Measure for Diverse Hierarchical Structures in Hyperbolic Spaces",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "bf7a716b9c6bff5de1f3fa16",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2506.18533v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.18533v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.18533",
+  "source_sha256": "e1a070630b373e815c5b89e797e0991a2440710f21cad2785c9fc80a6c0652bc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A geometry-aware distance measure in hyperbolic spaces",
+    "motivation": "A geometry-aware distance measure in hyperbolic spaces",
+    "key_insight": "A geometry-aware distance measure in hyperbolic spaces",
+    "contributions": "A geometry-aware distance measure in hyperbolic spaces",
+    "methodology": "A geometry-aware distance measure in hyperbolic spaces"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2511.08620",
+  "doi": null,
+  "title": "Learn More, Forget Less: A Gradient-Aware Data Selection Approach for LLM",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "c0b5f89b62fe817acd6e3e72",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2511.08620v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.08620v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.08620",
+  "source_sha256": "8138b9fdb0e42187a595d13e15c219e6eae357803075b101e1befd8f9c61f813",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a self-adaptive gradient-aware data selection approach for supervised fine-tuning of large language models.",
+    "research_problem": "self-adaptive gradient-aware data selection approach",
+    "motivation": "to improve the performance of large language models",
+    "key_insight": "gradient-aware data selection approach",
+    "contributions": "Self-adaptive gradient-aware data selection approach",
+    "methodology": "self-adaptive gradient-aware data selection approach"
+  }
+}

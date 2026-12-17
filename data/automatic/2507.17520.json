@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2507.17520",
+  "doi": null,
+  "title": "InstructVLA: Vision-Language-Action Instruction Tuning from Understanding to Manipulation",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "acf9883e2fbb48f4f2fee582",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2507.17520v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.17520v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.17520",
+  "source_sha256": "a697d44acc96c5af177f4b4058a7388293c0a24dcba36dc027906eb9e9448c11",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To bridge the gap between vision-language-action and policy learning",
+    "novelty": "InstructVLA preserves the flexible reasoning of large vision-language models while delivering leading manipulation performance with the help of embodied reasoning",
+    "key_findings": "InstructVLA improves on in-domain SimplerEnv tasks"
+  }
+}

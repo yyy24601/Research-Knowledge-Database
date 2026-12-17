@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2512.18386",
+  "doi": null,
+  "title": "RecurGS: Interactive Scene Modeling via Discrete-State Recurrent Gaussian Fusion",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "c0dce676015782f1ac94a730",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2512.18386v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.18386v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.18386",
+  "source_sha256": "13ba1312ad48732b539c08e5820c79c81d82f1da234d3beaa08ab20a55b47ab0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "RecurGS provides high-quality reconstructions with substantially improved update efficiency",
+    "key_findings": "RecurGS provides high-quality reconstructions with substantially improved update efficiency"
+  }
+}

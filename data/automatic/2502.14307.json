@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2502.14307",
+  "doi": null,
+  "title": "μRL: Discovering Transient Execution Vulnerabilities Using Reinforcement Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "c0ed6dce3707572be5baf626",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2502.14307v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.14307v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.14307",
+  "source_sha256": "86cf87293f87e15245ad7d565189c5121c4c9c4c854205cec10419736087bd4a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a reinforcement learning approach to the challenge of discovering microarchitectural vulnerabilities in modern processors.",
+    "motivation": "to address the challenges of discovering microarchitectural vulnerabilities"
+  }
+}

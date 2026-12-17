@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2503.02050",
+  "doi": null,
+  "title": "DYNEMO-SLAM: Dynamic Entity and Motion-Aware 3D Scene Graph SLAM",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "aee2ab415f24c989794e6a03",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2503.02050v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.02050v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.02050",
+  "source_sha256": "977e80e6fb1341ee716302434b1ebfdaa2e65ef506e12711ec142a4481f941db",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A novel 3D scene graph-based SLAM framework",
+    "methodology": "A 3D Scene graph-based SLAM framework"
+  }
+}

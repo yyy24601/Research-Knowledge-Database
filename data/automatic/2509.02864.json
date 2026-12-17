@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2509.02864",
+  "doi": null,
+  "title": "A-SEA3L-QA: A Fully Automated Self-Evolving, Adversarial Workflow for Arabic Long-Context Question-Answer Generation",
+  "year": 2025,
+  "venue": "Proceedings of The Third Arabic Natural Language Processing Conference",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "ad97fa705ab080c513fa7257",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2509.02864v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.02864v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.02864",
+  "source_sha256": "467c085f19aaecf9df61752d1d15cb70603bb2a76691efb63da5147388fff63c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the long-context comprehension capabilities of Arabic Large Vision Language Models"
+  }
+}

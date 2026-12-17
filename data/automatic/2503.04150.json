@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2503.04150",
+  "doi": null,
+  "title": "Temporal Alignment of LLMs through Cycle Encoding for Long-Range Time Representations",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "representation"
+  ],
+  "paper_id": "b04de3019055651a9311b930",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2503.04150v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.04150v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.04150",
+  "source_sha256": "fa3797c43ce0d64065c7a90f376431e1a3fdbae71f499321e6cb16c32285bb48",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A method for addressing long-time span misalignment in a yearly setting.",
+    "research_problem": "The LLM's long-time span misalignment",
+    "research_question": "The long-time span misalignment issue",
+    "contributions": "The effectiveness of our proposal",
+    "key_findings": "The sexagenary year expression is a more uniform distribution in yearly granularity."
+  }
+}

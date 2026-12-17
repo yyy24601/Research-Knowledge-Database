@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2511.15393",
+  "doi": null,
+  "title": "EVA-Net: Interpretable Anomaly Detection for Brain Health via Learning Continuous Aging Prototypes from One-Class EEG Cohorts",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "information-theory",
+    "prototype-learning"
+  ],
+  "paper_id": "afb25b1cc3002b2523888680",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2511.15393v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.15393v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.15393",
+  "source_sha256": "4e459e2ef78a684a42c23fc090345d4b58c3668ad91172d1030a2b0cd652e658",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A novel framework for healthcare intelligence using imperfect medical data",
+    "novelty": "EVA-Net is an interpretable framework for healthcare intelligence using imperfect medical data."
+  }
+}

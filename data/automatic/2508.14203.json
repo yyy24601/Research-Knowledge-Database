@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2508.14203",
+  "doi": null,
+  "title": "A Survey on Video Anomaly Detection via Deep Learning: Human, Vehicle, and Environment",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "survey"
+  ],
+  "paper_id": "c0b1aa0dfed4268d4f9bbb8d",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2508.14203v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.14203v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.14203",
+  "source_sha256": "fa9f5b5121adda284c9b41a3cf780872c44ee6d4a9d54f895b5cf1b6346c563f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A comprehensive overview of video anomaly detection",
+    "research_question": "A comprehensive perspective on VAD",
+    "novelty": "A comprehensive perspective on VAD",
+    "conclusion": "A comprehensive perspective on VAD",
+    "research_gap": "A comprehensive perspective on VAD",
+    "contributions": "A comprehensive perspective on VAD",
+    "methodology": "A comprehensive perspective on VAD",
+    "key_findings": "A comprehensive perspective on VAD"
+  }
+}

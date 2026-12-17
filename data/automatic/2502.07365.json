@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2502.07365",
+  "doi": null,
+  "title": "LongReD: Mitigating Short-Text Degradation of Long-Context Large Language Models via Restoration Distillation",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model",
+    "regularization"
+  ],
+  "paper_id": "c057ff27734946e7902dbdf1",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2502.07365v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.07365v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.07365",
+  "source_sha256": "a2c8b6ac696f7b3e82f854c81c342425cec36f905545e2c2df5b13ec709dc6eb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Long Context Pre-training with Restoration Distillation",
+    "research_question": "Long Context Pre-training with Restoration Distillation",
+    "motivation": "Long Context Pre-training with Restoration Distillation",
+    "novelty": "Long Context Pre-training with Restoration Distillation",
+    "conclusion": "Long Context Pre-training with Restoration Distillation",
+    "research_gap": "Long Context Pre-training with Restoration Distillation",
+    "key_insight": "Long Context Pre-training with Restoration Distillation",
+    "contributions": "Long Context Pre-training with Restoration Distillation",
+    "methodology": "Long Context Pre-training with Restoration Distillation",
+    "key_findings": "Long Context Pre-training with Restoration Distillation"
+  }
+}

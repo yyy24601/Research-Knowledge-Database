@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2505.20006",
+  "doi": null,
+  "title": "Mixture of LoRA Experts for Low-Resourced Multi-Accent Automatic Speech Recognition",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "modular",
+    "parameter-efficient"
+  ],
+  "paper_id": "c0fc000ea37fd07905f41680",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2505.20006v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.20006v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.20006",
+  "source_sha256": "c5208fbe85d2a2328a88bb539fbbf490c2c023146fb80b956c03b99c9d2d9108",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose Mixture of Accent-Specific LoRAs (MAS-LoRA) for non-native multi-accent ASR.",
+    "motivation": "To improve the robustness of Automatic Speech Recognition systems against non-native speech",
+    "novelty": "MAS-LoRA shows less catastrophic forgetting",
+    "key_findings": "MAS-LoRA improves Word Error Rate"
+  }
+}

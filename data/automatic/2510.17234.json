@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2510.17234",
+  "doi": null,
+  "title": "Taming Modality Entanglement in Continual Audio-Visual Segmentation",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "ad56e73cebc7296fe657ae87",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2510.17234v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.17234v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.17234",
+  "source_sha256": "26e6a07e2039975cafb4cbdf2479d7ae2bf7d63517c09eebe4464b8da540e33e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel Continual Audio-Visual Segmentation task aims to continuously segment new classes guided by audio.",
+    "research_problem": "Continual Audio-Visual Segmentation",
+    "research_question": "Continual Audio-Visual Segmentation",
+    "motivation": "Continual Audio-Visual Segmentation",
+    "novelty": "Continual Audio-Visual Segmentation",
+    "conclusion": "Continual Audio-Visual Segmentation (CAVS) task",
+    "research_gap": "Continual Audio-Visual Segmentation",
+    "key_insight": "Continual Audio-Visual Segmentation",
+    "contributions": "Continual Audio-Visual Segmentation",
+    "methodology": "Collision-based Multi-modal Rehearsal",
+    "key_findings": "Continual Audio-Visual Segmentation (CAVS) task"
+  }
+}

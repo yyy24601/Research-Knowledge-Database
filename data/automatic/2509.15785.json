@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2509.15785",
+  "doi": null,
+  "title": "CBPNet: A Continual Backpropagation Prompt Network for Alleviating Plasticity Loss on Edge Devices",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "c0b7def5011710e33a274a1d",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2509.15785v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.15785v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.15785",
+  "source_sha256": "f59ed73efefcefbfd439f9ef603b40690a0a3c6c8a5ea55096569361821d4696",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a Continual Backpropagation Prompt Network (CBPNet) that improves model learning vitality by reintroducing underutilized parameter parameters.",
+    "research_question": "We propose the Continual Backpropagation Prompt Network (CBPNet)",
+    "motivation": "to meet the demands of applications like robotics and autonomous driving",
+    "novelty": "Continual Backpropagation Prompt Network",
+    "conclusion": "We propose the Continual Backpropagation Prompt Network (CBPNet)",
+    "key_insight": "Continual Backpropagation Prompt Network",
+    "contributions": "Continual Backpropagation Prompt Network",
+    "methodology": "Continual Backpropagation Prompt Network",
+    "key_findings": "Continual Backpropagation Prompt Network"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2505.12318",
+  "doi": null,
+  "title": "Task-agnostic Low-rank Residual Adaptation for Efficient Federated Continual Fine-Tuning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "federated-learning",
+    "parameter-efficient"
+  ],
+  "paper_id": "c286fa85caa08f1b815a4d1e",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2505.12318v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.12318v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.12318",
+  "source_sha256": "592a41be1c69336f4ae641fe8ba756e807b7ea834c8189efc753d513397fb0c0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel approach for efficient federated parameter-efficient fine-tuning.",
+    "research_problem": "Federated Task-agnostic Low-rank Residual Adaptation",
+    "motivation": "To address the challenges of federated learning",
+    "key_insight": "Federated Task-agnostic Low-rank Residual Adaptation",
+    "key_findings": "Theoretical analysis of the convergence and aggregation behavior of Fed-TaLoRA"
+  }
+}

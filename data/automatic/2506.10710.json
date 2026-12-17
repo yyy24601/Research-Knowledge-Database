@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2506.10710",
+  "doi": null,
+  "title": "Continual Hyperbolic Learning of Instances and Classes",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "adf5d17e66049bc5865b9f6a",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2506.10710v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.10710v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.10710",
+  "source_sha256": "4a477f9a01d4a128c9e7ac04bebc8f76a0888eb6a32ddef96a2beec107c9bc50",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to model hierarchical relationships",
+    "research_gap": "A continual learning algorithm that leverages hyperbolic space",
+    "key_findings": "HyperCLIC operates effectively at multiple granularities with improved hierarchical generalization"
+  }
+}

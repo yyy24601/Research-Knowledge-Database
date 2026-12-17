@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2508.19573",
+  "doi": null,
+  "title": "Diverse Normal Prototypes-Guided Contrastive Reconstruction for Medical Anomaly Detection",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "domain-adaptation",
+    "prototype-learning"
+  ],
+  "paper_id": "c1042518e26745a5cd7f932a",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2508.19573v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.19573v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.19573",
+  "source_sha256": "a663e57e39bbd950e480e6956505a72f116807d3e28e9fb1914b501f0d7971ce",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A unified framework for anomaly detection in medical images.",
+    "research_problem": "Anomaly detection in medical images",
+    "motivation": "Anomaly detection in medical images",
+    "novelty": "Improved representation quality and anomaly localization"
+  }
+}

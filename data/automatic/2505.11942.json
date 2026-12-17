@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2505.11942",
+  "doi": null,
+  "title": "LifelongAgentBench: Evaluating LLM Agents as Lifelong Learners",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "bdaaff546a6e42f08abf651f",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2505.11942v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.11942v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.11942",
+  "source_sha256": "5d421b91875217c2303640ad78bd76c5be405b5a0da97cc1e1e0bd762c063333",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A unified benchmark for lifelong learning of large language model agents.",
+    "motivation": "to improve lifelong learning"
+  }
+}

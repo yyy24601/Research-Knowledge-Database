@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2506.05702",
+  "doi": null,
+  "title": "Action-Adaptive Continual Learning: Enabling Policy Generalization under Dynamic Action Spaces",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "bc835f7f0ed8511134965073",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2506.05702v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.05702v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.05702",
+  "source_sha256": "1d979e2b8563eaccbe856981fb9a02ca4d9009ff7a696f1e941071c35796a160",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Continual Learning with Dynamic Capabilities",
+    "motivation": "A new and realistic problem",
+    "novelty": "A Action-Adaptive Continual Learning framework",
+    "key_insight": "Action-Adaptive Continual Learning framework",
+    "methodology": "Action-Adaptive Continual Learning framework",
+    "key_findings": "A framework for Continual Learning with Dynamic Capabilities"
+  }
+}

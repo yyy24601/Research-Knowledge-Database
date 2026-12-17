@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2509.00544",
+  "doi": null,
+  "title": "When Thinking Backfires: Mechanistic Insights Into Reasoning-Induced Misalignment",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "b13ba0a995afdb13db202700",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2509.00544v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.00544v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.00544",
+  "source_sha256": "f557745d330d702768c1f7397ee49b326c1930e3b46b182c44ce2408de79b886",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To provide a mechanistic explanation of Reasoning-Induced Misalignment"
+  }
+}

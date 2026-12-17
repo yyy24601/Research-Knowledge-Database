@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2508.11425",
+  "doi": null,
+  "title": "Tapas Are Free! Training-Free Adaptation of Programmatic Agents via LLM-Guided Program Synthesis in Dynamic Environments",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "b118181b4494737ba9012c4c",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2508.11425v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.11425v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.11425",
+  "source_sha256": "5b962b6e55262e29c1f694351c1a84a61aabc8291a38f560eb36ef4f396a1387",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "TAPA is a novel framework that positions large language models as intelligent moderators of the symbolic action space.",
+    "motivation": "to promote a paradigm shift for autonomous system design in evolving environments"
+  }
+}

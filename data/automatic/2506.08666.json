@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2506.08666",
+  "doi": null,
+  "title": "LLaVA-c: Continual Improved Visual Instruction Tuning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "multi-task-learning"
+  ],
+  "paper_id": "beaa2e89fc767867cb57736a",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2506.08666v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.08666v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.08666",
+  "source_sha256": "7dd7add8aa008fbe8d8e5489c583a493d1ef639d1c52b7169343d9aa6b4d63e5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "LLaVA-c consistently enhances standard benchmark performance and preserves general capabilities",
+    "conclusion": "LLaVA-c consistently enhances standard benchmark performance and preserves general capabilities",
+    "key_findings": "LLaVA-c consistently enhances standard benchmark performance and preserves general capabilities"
+  }
+}

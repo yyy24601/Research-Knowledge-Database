@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2503.10503",
+  "doi": null,
+  "title": "Sample Compression for Self Certified Continual Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "compression",
+    "continual-learning"
+  ],
+  "paper_id": "bd53711c46aab19bef89885c",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2503.10503v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.10503v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.10503",
+  "source_sha256": "d355b1ddf63bdefce892fae7bdc6d3cc0358fb3216e2e01996bfae5ba9ce52aa",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We introduce Continual Pick-to-Learn (CoP2L) to improve continuous learning.",
+    "research_problem": "Continual Pick-to-Learn",
+    "research_question": "We introduce Continual Pick-to-Learn (CoP2L)",
+    "motivation": "Continual Pick-to-Learn",
+    "novelty": "We introduce Continual Pick-to-Learn (CoP2L)",
+    "conclusion": "We introduce Continual Pick-to-Learn (CoP2L)",
+    "research_gap": "Continual Pick-to-Learn",
+    "key_insight": "Continual Pick-to-Learn",
+    "contributions": "Continual Pick-to-Learn",
+    "methodology": "Continual Pick-to-Learn",
+    "key_findings": "Continual Pick-to-Learn"
+  }
+}

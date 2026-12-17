@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2507.02103",
+  "doi": null,
+  "title": "What Neuroscience Can Teach AI About Learning in Continuously Changing Environments",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "b145d2cdee29697a6943ab9b",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2507.02103v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.02103v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.02103",
+  "source_sha256": "803941d02daf4b22ec1ef731f020cae6c58a59b44bed12b116b7218ed4affd69",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A Perspective on Continuous and In-Context Learning in AI",
+    "research_question": "Can AI learn from neuroscience?",
+    "motivation": "to explore the neuroscience of learning",
+    "contributions": "Can AI learn from neuroscience?"
+  }
+}

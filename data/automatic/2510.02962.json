@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2510.02962",
+  "doi": null,
+  "title": "Leave No TRACE: Black-box Detection of Copyrighted Dataset Usage in Large Language Models via Watermarking",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "bf3da5531cb50d20dfbc2311",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2510.02962v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.02962v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.02962",
+  "source_sha256": "660d3537547ed891d554829096b5ccfa58daf2b835ad640f31b9136b861199b1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve downstream performance"
+  }
+}

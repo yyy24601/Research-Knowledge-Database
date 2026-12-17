@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2512.08320",
+  "doi": "10.1109/raid67961.2025.00028",
+  "title": "Developing a Strong CPS Defender: An Evolutionary Approach",
+  "year": 2025,
+  "venue": "28th International Symposium on Research in Attacks, Intrusions and Defenses (RAID)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "c246b9a341d2989dc3efbaf7",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2512.08320v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.08320v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.08320",
+  "source_sha256": "e74d288ce302d76e20a6cc1a53258fa70d0fe3237e1f4274ab286d3eea984d2a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Evo-Defender is an evolutionary framework that iteratively strengthens CPS defenses through a dynamic adversary-defender interaction.",
+    "motivation": "to improve CPS defenses",
+    "conclusion": "Evo-Defender improves CPS defenses through dynamic adversary-defender interaction"
+  }
+}

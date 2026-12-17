@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2511.06202",
+  "doi": null,
+  "title": "ExpReS-VLA: Specializing Vision-Language-Action Models Through Experience Replay and Retrieval",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model",
+    "replay"
+  ],
+  "paper_id": "bf494a153b9f04f3834fe427",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2511.06202v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.06202v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.06202",
+  "source_sha256": "ec5f99a99e506bc8988cb7f203d27265d0e0bb8399f5a5fd9b83e7b967b1d028",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "EXPierence replayed, REtrieval augmented, Specialized VLA",
+    "research_question": "We present EXPierence replayed, REtrieval augmented, Specialized VLA (ExpReS-VLA)",
+    "motivation": "to improve on-device performance",
+    "conclusion": "We present EXPierence replayed, REtrieval augmented, Specialized VLA (ExpReS-VLA)",
+    "key_insight": "EXPierence replayed, REtrieval augmented, Specialized VLA",
+    "contributions": "EXPierence replayed, REtrieval augmented, Specialized VLA",
+    "methodology": "EXPierence replayed, REtrieval augmented, Specialized VLA",
+    "key_findings": "ExpReS-VLA improves spatial reasoning and long-horizon tasks over baseline OpenVLA"
+  }
+}

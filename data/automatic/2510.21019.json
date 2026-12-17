@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2510.21019",
+  "doi": null,
+  "title": "More Than Memory Savings: Zeroth-Order Optimization Mitigates Forgetting in Continual Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "bf4ca96026a8e2fea3765e0d",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2510.21019v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.21019v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.21019",
+  "source_sha256": "0700ed44d160687ef025af33ffea41984f4365419c56305b91cbf6d2a200a8b9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose ZO-FC, a simple but effective solution for continual learning.",
+    "research_problem": "ZO optimization for continual learning",
+    "research_question": "ZO optimization for continual learning",
+    "motivation": "To address the plasticity-stability-efficiency trilemma",
+    "novelty": "ZO optimization enhances stability but often undermines plasticity",
+    "conclusion": "ZO optimization enhances stability but often undermines plasticity",
+    "key_insight": "ZO optimization for continual learning",
+    "contributions": "ZO optimization for continual learning",
+    "key_findings": "ZO optimization enhances stability but often undermines plasticity"
+  }
+}

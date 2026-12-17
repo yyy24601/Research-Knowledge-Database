@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2503.13298",
+  "doi": null,
+  "title": "From Few-Shot Optimal Control to Few-Shot Learning",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "c1aa394d8bd09c44a11dcf17",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2503.13298v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.13298v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.13298",
+  "source_sha256": "9bc631598c3daa1b7d3f0f29b7a8ff7469d1b43a57782bad44ebfe89e88eb5b6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Nonlinear optimal control problems",
+    "conclusion": "A method for achieving rapid convergence with minimal iterations",
+    "key_findings": "A method for achieving rapid convergence with minimal iterations"
+  }
+}
