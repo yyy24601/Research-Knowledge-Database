@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2612.24633",
+  "doi": "10.1109/ijcnn64981.2025.11228872",
+  "title": "SCProtoNet: Spatial and Channel Reconstruction Prototype Network for Real Time instance Segmentation",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "e9efea946381495695b3283d",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2612.24633v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.24633v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.24633",
+  "source_sha256": "f8613dba4f61337544167b2444e03a5fe22b4f8b55c25c5dc96095be78023539",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A novel instance segmentation framework"
+  }
+}

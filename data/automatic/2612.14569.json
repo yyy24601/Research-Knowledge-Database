@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2612.14569",
+  "doi": null,
+  "title": "Dynamic Discriminative Residual Experts for Continual Adversarial Defense",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "expert-routing",
+    "modular"
+  ],
+  "paper_id": "e9ba38d3608c7365f96bd3af",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2612.14569v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.14569v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.14569",
+  "source_sha256": "ec1f191f42e0396a69bd7fc5b485ee8f310c99c307fc4d81addf24e5de768507",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A parameter-efficient mixture-of-experts approach for continual adversarial defense",
+    "motivation": "A parameter-efficient mixture-of-experts approach for continual adversarial defense",
+    "novelty": "A parameter-efficient mixture-of-experts approach for continual adversarial defense",
+    "research_gap": "A parameter-efficient mixture-of-experts approach for continual adversarial defense",
+    "key_insight": "Dynamic Discriminative Residual Expert",
+    "methodology": "A parameter-efficient mixture-of-experts approach for continual adversarial defense"
+  }
+}

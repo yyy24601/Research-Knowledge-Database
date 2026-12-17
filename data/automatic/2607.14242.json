@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2607.14242",
+  "doi": null,
+  "title": "Implicit Reasoning Steering via Concept Chaining",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "e4eb746e05031d90bc573182",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2607.14242v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.14242v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.14242",
+  "source_sha256": "690e1cc1ed686b26cec2e48af1f4864941817187098153e6dd6cbf77c796c306",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We study the effect of natural-looking text on model predictions.",
+    "motivation": "To investigate implicit reasoning steering."
+  }
+}

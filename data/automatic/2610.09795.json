@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2610.09795",
+  "doi": null,
+  "title": "MIRROR: From Imitation to Internalization in LLM Personalization",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "distribution-alignment"
+  ],
+  "paper_id": "e8b4a3a177ba28a8af6ae22f",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2610.09795v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.09795v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.09795",
+  "source_sha256": "316066f4a1a7be3f70b68c918cd4be366c8d7e6a1a0217a569b309b5f81c4c88",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel self-distillation framework that shifts LLM personalization from imitation to preference internalization."
+  }
+}

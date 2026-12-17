@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2601.07855",
+  "doi": null,
+  "title": "RoAD Benchmark: How LiDAR Models Fail under Coupled Domain Shifts and Label Evolution",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "e6163505c65dfab0c010441a",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2601.07855v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.07855v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.07855",
+  "source_sha256": "ff40cb95c0ac666ebccd93b2aa9863ab1e0c9e08a0fbab62d5c738fe63ae4980",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Robust Autonomous Driving under Dataset Shifts",
+    "key_insight": "Robust Autonomous Driving under Dataset Shifts",
+    "contributions": "Robust Autonomous Driving under Dataset Shifts",
+    "methodology": "textbfRobust Autonomous Driving under Dataset Shifts (RoAD)"
+  }
+}

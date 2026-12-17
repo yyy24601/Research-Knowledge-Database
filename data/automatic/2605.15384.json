@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2605.15384",
+  "doi": null,
+  "title": "Is One Score Enough? Rethinking the Evaluation of Sequentially Evolving LLM Memory",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "transfer-learning"
+  ],
+  "paper_id": "e536517bad3163b0a6d0076d",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2605.15384v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.15384v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.15384",
+  "source_sha256": "fdda5255424a5f5d39d6e5a107d45c18ab4ce9c566697e5dfa72db4c3656ca59",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "SeqMem-Eval is a diagnostic evaluation framework for sequentially evolving large language models.",
+    "motivation": "SeqMem-Eval is a diagnostic evaluation framework for sequentially evolving LLM memory.",
+    "novelty": "SeqMem-Eval is a diagnostic evaluation framework for sequentially evolving LLM memory.",
+    "conclusion": "SeqMem-Eval is a diagnostic evaluation framework for sequentially evolving LLM memory."
+  }
+}

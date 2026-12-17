@@ -1,0 +1,35 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1145/3767308.3835171",
+  "title": "Bridging the Knowledge Gap in Federated Prompt Learning via Text-Guided Feature Augmentation",
+  "year": 2026,
+  "venue": "ACM International Conference on Multimedia (ACM MM)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "b6b7f5ed1195828f7296c589",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://www.semanticscholar.org/paper/cb97911533104c43b0bd901d8bc15454a4b00621",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/cb97911533104c43b0bd901d8bc15454a4b00621",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "cb97911533104c43b0bd901d8bc15454a4b00621",
+  "source_sha256": "888c1701ac5f976b1c06000ec7ddb4d1c4cf35bc9b43c93f09f30dd09cdaa556",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel framework for federated prompt learning via text-guided Augmentation.",
+    "research_problem": "Federated prompt learning via Text-Guided Augmentation",
+    "research_question": "We propose Federated prompt learning via Text-Guided Augmentation (FedTGA)",
+    "motivation": "To tackle this challenge",
+    "conclusion": "We propose Federated prompt learning via Text-Guided Augmentation (FedTGA)",
+    "key_insight": "Federated prompt learning via Text-Guided Augmentation",
+    "key_findings": "We propose Federated prompt learning via Text-Guided Augmentation (FedTGA)"
+  }
+}

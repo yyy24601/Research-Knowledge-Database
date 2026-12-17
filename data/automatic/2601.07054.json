@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2601.07054",
+  "doi": null,
+  "title": "Fine-Tuning vs. RAG for Multi-Hop Question Answering with Novel Knowledge",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "e43d3e4bc471c9c1393ee1b6",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2601.07054v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.07054v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.07054",
+  "source_sha256": "fdcb811f5b43ac397b0e3b9f4c92645844311879ed9bb4f6c73eef48e1b4cc37",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To evaluate the effectiveness of knowledge injection mechanisms for multi-hop question answering.",
+    "methodology": "Unsupervised fine-tuning, supervised fine-tuning, and retrieval-augmented generation"
+  }
+}

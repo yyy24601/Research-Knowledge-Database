@@ -1,0 +1,31 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1016/j.burns.2026.107926",
+  "title": "Medical response framework for catastrophic burn and radiation mass casualties after a potential Ukraine nuclear event.",
+  "year": 2026,
+  "venue": "Burns",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "7d6f159520cbf8f75f6bc6c2",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://www.semanticscholar.org/paper/6fe5d3bea23a23c7bf89c12b41fa640b93218fe8",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/6fe5d3bea23a23c7bf89c12b41fa640b93218fe8",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "6fe5d3bea23a23c7bf89c12b41fa640b93218fe8",
+  "source_sha256": "5d92d5c051a811fb85d0124281d8d7de1abb5400e523132818df1448c7ffa0b9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Burn Blast Injury Working Group",
+    "research_question": "Burn Blast Injury Working Group",
+    "key_insight": "Burn Blast Injury Working Group",
+    "methodology": "Burn Blast Injury Working Group"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2605.17729",
+  "doi": null,
+  "title": "Domain Incremental Learning for Pandemic-Resilient Chest X-Ray Analysis",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "domain-il"
+  ],
+  "paper_id": "e6a236a2b0223a3914f8b1ee",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2605.17729v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.17729v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.17729",
+  "source_sha256": "04c085d63cd7a536cc5ab07fb9bcbcceb262c2acf00ee46a82eb83005095f5fd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A domain-incremental continual learning method for pneumonia detection",
+    "research_problem": "A replay-based domain-incremental continual learning method",
+    "research_question": "A replay-based domain-incremental continual learning method",
+    "motivation": "A method to improve pneumonia detection across clinical domains",
+    "novelty": "A replay-based domain-incremental continual learning method",
+    "conclusion": "A replay-based domain-incremental continual learning method",
+    "research_gap": "A replay-based domain-incremental continual learning method",
+    "key_insight": "A replay-based domain-incremental continual learning method",
+    "contributions": "A replay-based domain-incremental continual learning method",
+    "methodology": "A replay-based domain-incremental continual learning",
+    "key_findings": "A replay-based domain-incremental continual learning method"
+  }
+}

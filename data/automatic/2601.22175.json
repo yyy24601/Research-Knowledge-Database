@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2601.22175",
+  "doi": null,
+  "title": "An innovating approach to teaching applied to database design. Improvement of Action Learning in Lifelong Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "e9622b2262b868393fe0eb88",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2601.22175v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.22175v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.22175",
+  "source_sha256": "cddbf867f7563be2adbea9986c6b4b1f463187840b286ab56680e78297823cb4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Action Learning is a training method for employees of the University of Angers, private and public Companies to design database, on projects financed by professional structures."
+  }
+}

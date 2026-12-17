@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2604.25376",
+  "doi": null,
+  "title": "CoRE: Concept-Reasoning Expansion for Continual Brain Lesion Segmentation",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "expert-routing",
+    "modular"
+  ],
+  "paper_id": "e89c0238116486e8ce8ae284",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2604.25376v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.25376v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.25376",
+  "source_sha256": "f91c08007e97926bf65d85b6dc0bf0855fdc52e71100b65bd4d9b8228f2e8964",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A conceptual-reasoning extension framework for brain lesion segmentation in MRI.",
+    "motivation": "to improve the accuracy of brain imaging"
+  }
+}

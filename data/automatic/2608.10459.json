@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2608.10459",
+  "doi": null,
+  "title": "MD-ProTector: Positioning Multiple Data-Driven Prototypes for LLM-Generated Text Detection",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "domain-generalization",
+    "prototype-learning"
+  ],
+  "paper_id": "e74fb6c7c5df5c5abfdf1810",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2608.10459v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.10459v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.10459",
+  "source_sha256": "bbf73c66debf50691ffce56f01a1eecfac236ea5069128e28500fdc04b6a9fa2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "MD-ProTector provides a novel encoder-based method for detecting LLM-generated content.",
+    "motivation": "MD-ProTector provides a novel approach to classification of LLM-generated content."
+  }
+}

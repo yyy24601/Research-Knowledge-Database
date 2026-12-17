@@ -1,0 +1,41 @@
+{
+  "arxiv_id": "2604.14259",
+  "doi": null,
+  "title": "Continual Learning for fMRI-Based Brain Disorder Diagnosis via Functional Connectivity Matrices Generative Replay",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "continual-learning",
+    "model-compression",
+    "replay"
+  ],
+  "paper_id": "e623994dfe44e0a4401328bb",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2604.14259v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.14259v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.14259",
+  "source_sha256": "7f6dd5006fb7a9371f504ccc61c29b93d0a0c6b6c6d0f48b681fa527ee2d29ec",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A generative framework for fMRI-based diagnosis.",
+    "research_problem": "Continuous Learning for FMRI-based Diagnosis",
+    "research_question": "fMRI-based diagnosis across heterogeneous clinical sites",
+    "motivation": "to improve data augmentation quality",
+    "novelty": "A structure-aware variational autoencoder that synthesizes realistic functional connectivity matrices for both patient and control groups",
+    "conclusion": "A continual learning framework for fMRI-based diagnosis",
+    "research_gap": "generative model for fMRI-based diagnosis",
+    "key_insight": "Continuous Learning for FMRI-based Diagnosis",
+    "contributions": "Continuous learning framework for fMRI-based diagnosis",
+    "key_findings": "Continuous Learning for FMRI-Based Diagnosis"
+  }
+}

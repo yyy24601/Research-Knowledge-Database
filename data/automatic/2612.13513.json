@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2612.13513",
+  "doi": null,
+  "title": "Adaptive Behavioral Foundation Models: Continual Training from Reward-Free Experience",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "e951da74bd2703d41d37f10f",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2612.13513v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.13513v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.13513",
+  "source_sha256": "73419034a32f7fe5fcd5bf2263ee40091be96cf368a31fd50dc0ffd5f5a6f2d8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "AdaBFM is a reinforcement learning model for continuous training under unseen dynamics.",
+    "research_problem": "AdaBFM adapts to unseen dynamics",
+    "motivation": "AdaBFM is a memory-based approach to learning for continuous training."
+  }
+}

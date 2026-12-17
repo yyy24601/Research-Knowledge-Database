@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2605.13381",
+  "doi": null,
+  "title": "Backbone is All You Need: Assessing Vulnerabilities of Frozen Foundation Models in Synthetic Image Forensics",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "e97d24a71c4fbb215631a6c3",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2605.13381v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.13381v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.13381",
+  "source_sha256": "2510541d063af98eacc3d7799f2bacf3e8cc77b5bac1c69524e61e8aab206b26",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To demonstrate that backbone knowledge alone is sufficient to undermine detector reliability",
+    "key_insight": "Surrogate Iterative Adversarial Attack"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2607.26073",
+  "doi": null,
+  "title": "Guess Where You Go: Generative Next Point-of-Interest Recommendation in Amap",
+  "year": 2026,
+  "venue": "Proceedings of the 20th ACM Conference on Recommender Systems",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "e4710c23842d13bb4e26e8a6",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2607.26073v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.26073v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.26073",
+  "source_sha256": "ec5d763a2a666834550055a2b40d354566fc8792e2fd538b1778596e41922693",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Gwhere is an end-to-end industrial framework that integrates semantic identifier generation with LLM-based generative next POI recommendation.",
+    "conclusion": "Gwhere integrates semantic identifier generation with LLM-based generative next POI recommendation"
+  }
+}

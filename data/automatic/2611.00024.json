@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2611.00024",
+  "doi": null,
+  "title": "Covariance-aware Scoring: A Geometric Correction for Vision-Language Test-Time Adaptation",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "e698a52ea748a35fa089c28c",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2611.00024v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.00024v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.00024",
+  "source_sha256": "bb224b27b6b76779f0c1ed1546009373818e76a3573a9d0478de2d26fa18f973",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "Covariance-aware scoring for TTA",
+    "novelty": "CARe improves adaptation accuracy over its base cosine scoring",
+    "research_gap": "Covariance-aware scoring for TTA",
+    "contributions": "CARe improves adaptation accuracy",
+    "key_findings": "CARe improves adaptation accuracy over its base cosine scoring"
+  }
+}

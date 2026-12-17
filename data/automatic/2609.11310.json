@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2609.11310",
+  "doi": null,
+  "title": "Your Model Already Knows Don't Teach It, Learn to Ask It: Soft Prompting for Few-Shot Adaptation of Vision-Language Models",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "e5ea5b15238ac3dd5786e2a4",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2609.11310v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.11310v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.11310",
+  "source_sha256": "b6c2053c65323c9b012b0fa571ac3a515391e004a7f4ce05814904ee90127a9b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Soft prompting improves visual-language-action detection accuracy by minimizing the number of tokens and minimizing the number of tokens.",
+    "research_problem": "Few-shot object detection",
+    "research_question": "A third option: soft prompting",
+    "motivation": "To improve the performance of vision-language models",
+    "novelty": "Soft prompting leaves pretrained performance unchanged",
+    "conclusion": "Soft prompting improves visual-language-action policy",
+    "key_findings": "Soft prompting improves visual-language-action policy"
+  }
+}

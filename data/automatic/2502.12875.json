@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2502.12875",
+  "doi": null,
+  "title": "A Survey on DRL based UAV Communications and Networking: DRL Fundamentals, Applications and Implementations",
+  "year": 2026,
+  "venue": "IEEE Communications Surveys &amp; Tutorials",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "survey"
+  ],
+  "paper_id": "e7c9eb2a74f001b89b091037",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2502.12875v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.12875v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.12875",
+  "source_sha256": "8b76c21eda0f4349ad2236f509182b5d194efa7644bfaa42b3edeb7d46f5d4b7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A comprehensive review of deep reinforcement learning (DRL) for solving mathematical optimization problems in UAV communications and networking."
+  }
+}

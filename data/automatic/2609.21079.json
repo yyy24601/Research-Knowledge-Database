@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2609.21079",
+  "doi": null,
+  "title": "DLB: Distributed Load Balancing at Scale for Generative AI Inference",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "e7ff3f49897f3334704a940e",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2609.21079v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.21079v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.21079",
+  "source_sha256": "453d21a012e22d5005d8d31e25ea38f24ed1e2bab0b9aea7132beaf5778a5915",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel load balancing system for large-scale, heterogeneous workloads.",
+    "motivation": "A novel load balancing system",
+    "novelty": "DLB, the Distributed Load Balancer",
+    "contributions": "DLB, the Distributed Load Balancer",
+    "key_findings": "A novel load balancing algorithm for large-scale, heterogeneous workloads"
+  }
+}

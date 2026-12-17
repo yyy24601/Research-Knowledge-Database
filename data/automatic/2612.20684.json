@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2612.20684",
+  "doi": null,
+  "title": "TerraWorld: A Conditional Generative Foundation Model for Sparse-to-Continuous Earth Observation",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "compression",
+    "foundation-model"
+  ],
+  "paper_id": "e46e5bfdb60d3f3df38baecb",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2612.20684v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.20684v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.20684",
+  "source_sha256": "8d0b271fccad0227c8033ae98f4185d7518ce215140d9b91e120fa28b4c77af3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A generative foundation model for EO generation",
+    "research_question": "A generative foundation model for EO generation",
+    "motivation": "A generative foundation model for EO generation",
+    "contributions": "TerraWorld improves peak signal-to-noise ratio by 1.50 dB"
+  }
+}

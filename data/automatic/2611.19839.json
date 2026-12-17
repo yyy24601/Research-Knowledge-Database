@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2611.19839",
+  "doi": null,
+  "title": "Passable for Whom? Few-Shot Learning for Personal Calibration of Sidewalk Accessibility Perception for Human-Centered Autonomous Driving",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "e69ee569b90e39a8f7faacf4",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2611.19839v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.19839v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.19839",
+  "source_sha256": "fae491e4365c4403ca0c3cc910302a82883416f5f88ffe5975377f79f327cb4c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve accessibility perception"
+  }
+}

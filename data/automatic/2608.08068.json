@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2608.08068",
+  "doi": null,
+  "title": "NeuroGuard: Neural Gradient Update Aware of Representation Damage",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "model-compression",
+    "representation"
+  ],
+  "paper_id": "e49472952b775cc9bbd8d6f6",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2608.08068v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.08068v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.08068",
+  "source_sha256": "0bb887c5f545a035b605533aa974274d43203899616e35af18df7cb9a4c236c5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "contributions": "NeuroGuard improves over DGR in every setting"
+  }
+}

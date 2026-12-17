@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2604.13353",
+  "doi": "10.1109/eucnc/6gsummit68295.2026.11577467",
+  "title": "Cross-Domain Query Translation for Network Troubleshooting: A Multi-Agent LLM Framework with Privacy Preservation and Self-Reflection",
+  "year": 2026,
+  "venue": "Joint European Conference on Networks and Communications &amp;amp; 6G Summit (EuCNC/6G Summit)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "e74c2dafa766ebc9957ec445",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2604.13353v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.13353v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.13353",
+  "source_sha256": "940e09eb14dffb29d71a2a2dd978dd552658b80a87eea0e64a38960765d89651",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "methodology": "A hierarchical multi-agent LLM architecture"
+  }
+}

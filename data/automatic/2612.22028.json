@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2612.22028",
+  "doi": null,
+  "title": "No Labels, Some Problems: Continual Adaptation in Data Streams with Label Proportions",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "e7c37e37ae49f6b2e49e71aa",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2612.22028v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.22028v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.22028",
+  "source_sha256": "5088206536e7198abea23a8bbce00359d3fd58c623bb8af99e8af65e8adefb1b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Learning from Label Proportions",
+    "motivation": "To improve learning from label proportions",
+    "contributions": "Learning from Label Proportions",
+    "methodology": "Learning from Label Proportions"
+  }
+}

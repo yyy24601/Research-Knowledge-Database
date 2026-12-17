@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2612.11386",
+  "doi": null,
+  "title": "Conservative Reliability Assessment of Safety-Critical Software that Continually Learns from Experience",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "e5642f3a3ab27ae6eea84fc8",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2612.11386v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.11386v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.11386",
+  "source_sha256": "96e680d4a890ea42bf9c35d3cfbffa35a1eb04b991a3b8389c62a701242c14c3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A fundamental reliability assessment challenge",
+    "motivation": "to provide a reliable assessment of software",
+    "key_insight": "conservative software reliability claims",
+    "contributions": "conservative software reliability claims"
+  }
+}

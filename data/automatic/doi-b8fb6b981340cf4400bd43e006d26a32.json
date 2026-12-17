@@ -1,0 +1,30 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/icitisee73069.2026.11804242",
+  "title": "Continual Learning in Deep Neural Networks: Addressing Catastrophic Forgetting through Modern Approaches",
+  "year": 2026,
+  "venue": "10th International Conference on Information Technology, Information Systems and Electrical Engineering (ICITISEE)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "7e0fa14eaacde1da50bcbf8d",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://www.semanticscholar.org/paper/0295c233594735459bd7a2d952aba1e28f3e0d93",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/0295c233594735459bd7a2d952aba1e28f3e0d93",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "0295c233594735459bd7a2d952aba1e28f3e0d93",
+  "source_sha256": "09918fb0f989b1527b19bed263f75c6a2891f7c677725956462fba137c1e4f5a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A comparison of Continual Learning methods on domain-incremental tasks.",
+    "research_question": "The performance of a Continual Learning framework under different task similarities, backbones, and sequence lengths"
+  }
+}

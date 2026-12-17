@@ -1,0 +1,32 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1002/ccr3.73911",
+  "title": "Successful Thromboembolectomy for PTE in an Adolescent Patient With Catastrophic APS and SLE",
+  "year": 2026,
+  "venue": "Clinical Case Reports",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "9fd8e7e7a8c328e116014f34",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://www.semanticscholar.org/paper/62c2698781d903f20f0e7268949e67ab725645da",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/62c2698781d903f20f0e7268949e67ab725645da",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "62c2698781d903f20f0e7268949e67ab725645da",
+  "source_sha256": "a82bbe221ac8088fb4a18ad0026d6854b6b4e23d5cd1b7fd18dae037088d747c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A 14yearold with antiphospholipid syndrome and lupus anticoagulant, improper switching from warfarin and lowdose aspirin to rivaroxaban led to lifethreatening recurrent",
+    "novelty": "DOACs are contraindicated in highrisk APS",
+    "key_insight": "DOACs are contraindicated in highrisk APS",
+    "contributions": "DOACs are contraindicated in highrisk APS",
+    "key_findings": "DOACs are contraindicated in highrisk APS"
+  }
+}

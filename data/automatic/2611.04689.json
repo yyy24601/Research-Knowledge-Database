@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2611.04689",
+  "doi": null,
+  "title": "Uncertainty-Aware Prototype Learning for Open-Set Test-Time Adaptation",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "prototype-learning",
+    "self-supervised-learning"
+  ],
+  "paper_id": "e5060f37b2c596d71e1639c6",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2611.04689v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.04689v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.04689",
+  "source_sha256": "04cd9bc7d8ae8d60648df954ace9980594af30bfeec9b30daf4a35b321f472f0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Uncertainty-Aware Prototype Learning for Open-Set Test-Time Adaptation",
+    "motivation": "To improve open-set test-time adaptation",
+    "novelty": "Uncertainty-Aware Prototype Learning for Open-Set Test-Time Adaptation",
+    "conclusion": "Uncertainty-Aware Prototype Learning for Open-Set Test-Time Adaptation",
+    "key_insight": "Uncertainty-Aware Prototype Learning for Open-Set Test-Time Adaptation",
+    "contributions": "Uncertainty-Aware Prototype Learning for Open-Set Test-Time Adaptation",
+    "methodology": "Uncertainty-Aware Prototype Learning for Open-Set Test-Time Adaptation",
+    "key_findings": "Uncertainty-Aware Prototype Learning for Open-Set Test-Time Adaptation"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2602.19022",
+  "doi": null,
+  "title": "An interpretable framework using foundation models for fish sex identification",
+  "year": 2026,
+  "venue": "Computers and Electronics in Agriculture",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "e79a73810fef16fd5923490e",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2602.19022v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.19022v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.19022",
+  "source_sha256": "523850ee90601d4ce394489b896173e05719c0f7630208d66da5ef1beb4be36d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Accurate sex identification in fish",
+    "motivation": "to optimize breeding and management strategies in aquaculture",
+    "research_gap": "Accurate sex identification in fish"
+  }
+}

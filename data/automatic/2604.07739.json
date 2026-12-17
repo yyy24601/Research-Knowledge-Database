@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2604.07739",
+  "doi": null,
+  "title": "Efficient Dataset Selection for Continual Adaptation of Generative Recommenders",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "e6020bb6239e6be6d3acdbb2",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2604.07739v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.07739v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.07739",
+  "source_sha256": "f7d3bef2abc4d28710dd3c16781add40dcd8e6de09d53649bb16dd8ec58a4fb3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Data curation improves downstream model performance while preserving robustness to drift."
+  }
+}

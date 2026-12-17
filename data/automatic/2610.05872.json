@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2610.05872",
+  "doi": null,
+  "title": "Off-Policy Merging Beats On-Policy Self-Distillation for Continual Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "continual-learning",
+    "model-merging",
+    "regularization"
+  ],
+  "paper_id": "e60860b1cbaa5a40a9448c40",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://arxiv.org/abs/2610.05872v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.05872v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.05872",
+  "source_sha256": "e9b929941646d31ff44ad51046756b8fc3a2b1c7d9d58f600db47b5dd4e6b46d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We show that off-policy merging beats on-policy training for continual learning on RL-trained models.",
+    "motivation": "to bridge the gap between on-policy training and continuous learning",
+    "novelty": "We show that off-policy merging beats on-policy training for continual learning on RL-trained models",
+    "contributions": "We show that off-policy merging beats on-policy training for continual learning on RL-trained models",
+    "key_findings": "We show that off-policy merging beats on-policy training for continual learning on RL-trained models"
+  }
+}

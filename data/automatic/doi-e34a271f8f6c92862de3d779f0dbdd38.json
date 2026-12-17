@@ -1,0 +1,34 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/tcds.2026.3692632",
+  "title": "Scalable and Efficient Continual Learning From Demonstration via a Hypernetwork-Generated Stable Dynamics Model",
+  "year": 2026,
+  "venue": "IEEE Transactions on Cognitive and Developmental Systems",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "e40186b4ef6a5bbd82f87d0e",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://www.semanticscholar.org/paper/39122150e18c4bd2751416e6e55f99fd62c303a4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/39122150e18c4bd2751416e6e55f99fd62c303a4",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "39122150e18c4bd2751416e6e55f99fd62c303a4",
+  "source_sha256": "9db08b2c67abb27247b19ad40bef366f044097cbbda93ba69874b5ff3fd69cbd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Stochastic hypernetwork regularization of a stable dynamic model for continuous learning without degrading performance on real-world tasks.",
+    "motivation": "Stochastic hypernetwork regularization is a key to achieving stable, continual learning.",
+    "novelty": "Stochastic hypernetwork regularization improves stability and accuracy of continuous learning.",
+    "research_gap": "We propose a stable, continual LfD model that provides a superior stability-accuracy trade-off compared to current stable-LfD methods.",
+    "contributions": "Stochastic hypernetwork regularization improves scalability and scalability of continuous LfD",
+    "key_findings": "Stochastic hypernetwork regularization with a single, uniformly-sampled task embedding"
+  }
+}
