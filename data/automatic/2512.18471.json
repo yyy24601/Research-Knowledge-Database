@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2512.18471",
+  "doi": null,
+  "title": "The Urysohn Ladder: Recursive Metric Contraction for Scalable Continual Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "fa4ec6ed1a270ea6158601aa",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2512.18471v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.18471v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.18471",
+  "source_sha256": "133f43b80afb8d82b32c045d4c19f1098a33d42b1392f0bcc2e2c17e4f7db1e2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "contributions": "Continual learning via scaffold amortization",
+    "methodology": "recursively collapse validated metric neighborhoods into compact tokens"
+  }
+}

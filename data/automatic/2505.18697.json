@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2505.18697",
+  "doi": null,
+  "title": "Can LLMs Alleviate Catastrophic Forgetting in Graph Continual Learning? A Systematic Study",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "fc681c12baeae7e5df297016",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2505.18697v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.18697v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.18697",
+  "source_sha256": "db43eab97b826dca6616ebb47fc23a0efdc68fe8cc32cb30f116950d03cf9a39",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "catastrophic forgetting in graph machine learning",
+    "motivation": "to address catastrophic forgetting in graph machine learning",
+    "contributions": "Large language models can mitigate catastrophic forgetting in graph machine learning"
+  }
+}

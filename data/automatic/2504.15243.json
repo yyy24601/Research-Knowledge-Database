@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2504.15243",
+  "doi": null,
+  "title": "Single-loop Algorithms for Stochastic Non-convex Optimization with Weakly-Convex Constraints",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "f9d0fc05fc448aab802537b4",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2504.15243v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.15243v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.15243",
+  "source_sha256": "9f5d98d2cac837b9e0385787f04adb74ab05ea8f0faaff26b9bdbd4b923dc702",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A single-loop penalty-based stochastic algorithm for constrained optimization with multiple functional inequality constraints.",
+    "research_problem": "A novel single-loop penalty-based stochastic algorithm",
+    "motivation": "A single-loop penalty-based stochastic algorithm",
+    "novelty": "A single-loop penalty-based stochastic algorithm",
+    "conclusion": "A single-loop penalty-based stochastic algorithm for constrained optimization",
+    "research_gap": "A novel single-loop penalty-based stochastic algorithm",
+    "key_insight": "A single-loop penalty-based stochastic algorithm",
+    "contributions": "A single-loop penalty-based stochastic algorithm",
+    "methodology": "A single-loop penalty-based stochastic algorithm",
+    "key_findings": "A single-loop penalty-based stochastic algorithm"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2507.04106",
+  "doi": null,
+  "title": "Addressing The Devastating Effects Of Single-Task Data Poisoning In Exemplar-Free Continual Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "f57567398721210ec5ceaf78",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2507.04106v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.04106v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.04106",
+  "source_sha256": "f0e050011d074cbd156b3ac4b93b30fc304db12f36eceb96c5ce4c16338992bf",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel approach to data poisoning in continuous learning.",
+    "research_problem": "Data poisoning in continual learning",
+    "motivation": "to address the overlooked security concerns related to data poisoning in continual learning"
+  }
+}

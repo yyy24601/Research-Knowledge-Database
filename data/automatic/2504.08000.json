@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2504.08000",
+  "doi": null,
+  "title": "Neuron-level Balance between Stability and Plasticity in Deep Reinforcement Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "f57487ec284e015bb2180cc1",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2504.08000v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.08000v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.08000",
+  "source_sha256": "ebaeb7b692d576d3ae2992f95a2da450a1346b66652b732602b601c182bd1af4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Neuron-level Balance between Stability and Plasticity",
+    "motivation": "To overcome this limitation",
+    "novelty": "NBSP significantly outperforms existing approaches in balancing stability and plasticity",
+    "conclusion": "NBSP significantly outperforms existing approaches in balancing stability and plasticity",
+    "key_insight": "Neuron-level Balance between Stability and Plasticity",
+    "contributions": "Neuron-level Balance between Stability and Plasticity",
+    "methodology": "Neuron-level Balance between Stability and Plasticity",
+    "key_findings": "NBSP significantly outperforms existing approaches in balancing stability and plasticity"
+  }
+}

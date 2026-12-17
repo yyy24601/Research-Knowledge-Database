@@ -1,0 +1,36 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1080/17686733.2025.2594955",
+  "title": "The use of Prototypical and Siamese Networks in the determination of lower extremity injuries in professional football players with thermographic data",
+  "year": 2025,
+  "venue": "Quantitative InfraRed Thermography Journal",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "metric-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "d19fac9ec9eb08e42e013c3e",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://www.semanticscholar.org/paper/a9567fa7e812e0f07ce4ef63d1ae6adb02d759ad",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/a9567fa7e812e0f07ce4ef63d1ae6adb02d759ad",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "a9567fa7e812e0f07ce4ef63d1ae6adb02d759ad",
+  "source_sha256": "0345ef50c122631a09e585c4c0cef26cca8c3615a85a8f9bdd11d971b3757d50",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Therapeographical Imaging and Deep metric Learning for Classification of Lower Extremity Injuries",
+    "research_question": "The applicability of deep learning models for classifying lower extremity injuries in professional football players",
+    "motivation": "to improve the accuracy of thermographic imaging",
+    "research_gap": "Achieving an accuracy of 97.78%",
+    "key_insight": "Deep learning models for classifying lower extremity injuries",
+    "methodology": "The Prototypical Network and the Siamese Network",
+    "key_findings": "The Prototypical Network and the Siamese Network models are capable of accurate injury detection"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2512.21743",
+  "doi": null,
+  "title": "Dynamic Feedback Engines: Layer-Wise Control for Self-Regulating Continual Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "f6c3ee67e5543cb8171e9d64",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2512.21743v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.21743v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.21743",
+  "source_sha256": "d7e16f38cb8929fca4cd386c0d5a04006b0b83b76aa27592afaa2060d51a6841",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "entropy-aware continual learning",
+    "motivation": "entropy-aware continual learning",
+    "novelty": "entropy-aware continual learning method",
+    "research_gap": "entropy-aware continual learning",
+    "key_insight": "entropy-aware continual learning",
+    "contributions": "entropy-aware continual learning",
+    "methodology": "entropy-aware continual learning"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2503.15089",
+  "doi": "10.14428/esann/2025.es2025-141",
+  "title": "Continual Contrastive Learning on Tabular Data with Out of Distribution",
+  "year": 2025,
+  "venue": "ESANN  proceesdings",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "f4774b05f2a5964c4c871c4b",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2503.15089v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.15089v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.15089",
+  "source_sha256": "0202db80774cc46c86016b637c6b47ce1f25e417eda7747c0b11ec7deb34a93a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Tabular Continual Contrastive Learning (TCCL) is a novel framework designed to address out-of-distribution prediction challenges in tabular data processing.",
+    "research_problem": "Tabular Continual Contrastive Learning",
+    "research_question": "Tabular Continual Contrastive Learning",
+    "novelty": "Tabular Continual Contrastive Learning",
+    "research_gap": "Tabular Continual Contrastive Learning",
+    "key_insight": "Tabular Continual Contrastive Learning",
+    "contributions": "Tabular Continual Contrastive Learning",
+    "methodology": "Tabular Continual Contrastive Learning",
+    "key_findings": "Tabular Continual Contrastive Learning"
+  }
+}

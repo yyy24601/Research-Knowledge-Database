@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2504.00150",
+  "doi": null,
+  "title": "Few-Shot Generation of Brain Tumors for Secure and Fair Data Sharing",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "federated-learning",
+    "few-shot-learning"
+  ],
+  "paper_id": "f3c17865e0da00c38f67a741",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2504.00150v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.00150v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.00150",
+  "source_sha256": "69bcf880937a1e91eb29b8d6252ce5351ed72531c8fdc21076ff223616ef617a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A few-shot generative model for brain tumor segmentation",
+    "research_problem": "A few-shot generative model to synthesize brain tumor images while fully preserving privacy",
+    "research_question": "A few-shot generative model to synthesize brain tumor images while fully preserving privacy",
+    "motivation": "To synthesize brain tumor images while fully preserving privacy",
+    "conclusion": "A few-shot generative model to synthesize brain tumor images while fully preserving privacy",
+    "key_insight": "Decentralized few-shot generative model",
+    "methodology": "Decentralized few-shot generative model"
+  }
+}

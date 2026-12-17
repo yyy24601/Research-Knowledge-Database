@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2509.01434",
+  "doi": null,
+  "title": "LiFeChain: Lightweight Blockchain for Secure and Efficient Federated Lifelong Learning in IoT",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "f7828c5119515d606b40b2a6",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2509.01434v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.01434v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.01434",
+  "source_sha256": "741df98c92e0ea74dbdc47bfad9686e8121e56e47a979ea80937b5e1179c408a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to address the single point of failure",
+    "key_findings": "LiFeChain effectively mitigates long-term attacks"
+  }
+}

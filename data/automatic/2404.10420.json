@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2404.10420",
+  "doi": null,
+  "title": "AudioProtoPNet: An interpretable deep learning model for bird sound classification",
+  "year": 2025,
+  "venue": "Ecological Informatics",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "f87acd563119d3fd1106c093",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2404.10420v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.10420v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.10420",
+  "source_sha256": "21e6671dc16a02bc1c5c5dad0e5e591cd39ef3f83e3db7947902248cf81c023d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel deep learning model for multi-label bird sound classification.",
+    "research_problem": "A novel deep learning model for multi-label bird sound classification",
+    "research_question": "A novel deep learning model for multi-label bird sound classification",
+    "motivation": "A novel deep learning model for multi-label bird sound classification",
+    "novelty": "A novel deep learning model for multi-label bird sound classification",
+    "conclusion": "A novel deep learning model for multi-label bird sound classification",
+    "research_gap": "A novel deep learning model for multi-label bird sound classification",
+    "key_insight": "A novel deep learning model for multi-label bird sound classification",
+    "contributions": "A novel deep learning model for multi-label bird sound classification",
+    "methodology": "A novel deep learning model for multi-label bird sound classification",
+    "key_findings": "A novel deep learning model for multi-label bird sound classification"
+  }
+}

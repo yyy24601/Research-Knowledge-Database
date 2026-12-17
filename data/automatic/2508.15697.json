@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2508.15697",
+  "doi": null,
+  "title": "Investigation of D-Wave quantum annealing for training Restricted Boltzmann Machines and mitigating catastrophic forgetting",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "fa1fdebf1a7653b47c5649dc",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2508.15697v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.15697v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.15697",
+  "source_sha256": "cbddd601cc3a2f40a87eab1b18f894f0ef09f1b63b7f594b81cc48c14100cbac",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel hybrid sampling approach is proposed to benefit from the modest differences between the sampling performances of the D-Wave quantum annealer and the classical Markov Chain Monte Carlo sampling.",
+    "research_gap": "No improvements in RBM trainability",
+    "key_insight": "A novel hybrid sampling approach",
+    "methodology": "D-Wave quantum annealer"
+  }
+}

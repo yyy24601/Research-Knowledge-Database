@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2504.18012",
+  "doi": null,
+  "title": "Memory Reviving, Continuing Learning and Beyond: Evaluation of Pre-trained Encoders and Decoders for Multimodal Machine Translation",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "fbdbe464b50c44b9929df3e0",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2504.18012v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.18012v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.18012",
+  "source_sha256": "400c96ba8b53572a1a5729375c50e6b978a7ceed867cb20f5fec324f7725d6ef",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve translation quality",
+    "methodology": "Pre-trained encoders and decoders in multimodal translation models"
+  }
+}

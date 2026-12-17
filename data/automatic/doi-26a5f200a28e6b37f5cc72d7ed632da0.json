@@ -1,0 +1,30 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/tnse.2025.3544614",
+  "title": "Knowledge Efficient Federated Continual Learning for Industrial Edge Systems",
+  "year": 2025,
+  "venue": "IEEE Transactions on Network Science and Engineering",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "31ad909a75432a0fd5b9e6b9",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://www.semanticscholar.org/paper/8aee45e3fd24986bcc9a700ad6225fa2ad109e6e",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/8aee45e3fd24986bcc9a700ad6225fa2ad109e6e",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "8aee45e3fd24986bcc9a700ad6225fa2ad109e6e",
+  "source_sha256": "e45e0897140691b3c940ab106891e03becf43bf53aaef02e1f0e08ea496e9fb2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose MeCo, a novel federated continual learning method for industrial edge systems.",
+    "motivation": "to bridge the gap between federated learning and continuous learning"
+  }
+}

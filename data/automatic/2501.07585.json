@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2501.07585",
+  "doi": null,
+  "title": "Multi-task Domain Adaptation for Computation Offloading in Edge-intelligence Networks",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "domain-adaptation",
+    "multi-task-learning"
+  ],
+  "paper_id": "f6b83261156c5321d06220de",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2501.07585v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.07585v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.07585",
+  "source_sha256": "bd281297285a7b51c3170ea3940c60be4b5b93f5ef3b5a646254427f8f859235",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Multi-Task Domain Adaptation",
+    "conclusion": "A new approach to multi-access edge computing (MEC)",
+    "key_insight": "Multi-Task Domain Adaptation",
+    "contributions": "Multi-Task Domain Adaptation",
+    "methodology": "Multi-Task Domain Adaptation",
+    "key_findings": "A new approach to multi-access edge computing"
+  }
+}

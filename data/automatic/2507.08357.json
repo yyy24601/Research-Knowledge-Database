@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2507.08357",
+  "doi": null,
+  "title": "Cycle Context Verification for In-Context Medical Image Segmentation",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "f50053393fc3ffcff0c54416",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2507.08357v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.08357v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.08357",
+  "source_sha256": "bd8f4c6b8a8818386067baa49c2f7fa7962385b41dac57fa873162d40e051d9e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel framework for improving universal medical image segmentation.",
+    "motivation": "to improve universal medical image segmentation",
+    "conclusion": "Cycle Context Verification (CCV)"
+  }
+}

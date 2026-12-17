@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2508.00450",
+  "doi": null,
+  "title": "When Relevance Meets Novelty: Dual-Stable Periodic Optimization for Serendipitous Recommendation",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "f9ba085039c7e10de8f7118f",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2508.00450v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.00450v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.00450",
+  "source_sha256": "ab220970ad1e82b42e73921479a316b55f27fac2963cd5cde901eb7559e0ac7a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Co-Evolutionary Alignment (CoEA) is a novel method for achieving dynamic closed-loop optimization.",
+    "research_gap": "We propose the Co-Evolutionary Alignment method"
+  }
+}

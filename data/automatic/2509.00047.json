@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2509.00047",
+  "doi": null,
+  "title": "Teaching AI to Remember: Insights from Brain-Inspired Replay in Continual Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "f8e29b45dcd421a84ba61e8c",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2509.00047v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.00047v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.00047",
+  "source_sha256": "5c338d6720a1945d9f567a8e48f0935fe1543adcd9562bc95df42539f0b84531",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We investigate the effectiveness of internal replay in a class-incremental setting.",
+    "research_problem": "Internal replay mitigates forgetting",
+    "research_question": "The internal replay mechanism proposed bycitepbrain_inspired_replay1",
+    "motivation": "To explore the effectiveness of internal replay in continuous learning",
+    "novelty": "Internal replay mitigates forgetting, but at the cost of reduced initial task accuracy",
+    "conclusion": "Internal replay mitigates forgetting, but at the cost of reduced initial task accuracy",
+    "contributions": "Internal replay mitigates forgetting",
+    "key_findings": "Internal replay mitigates forgetting, especially when paired with Synaptic Intelligence"
+  }
+}

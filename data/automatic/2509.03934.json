@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2509.03934",
+  "doi": null,
+  "title": "SelfAug: Mitigating Catastrophic Forgetting in Retrieval-Augmented Generation via Distribution Self-Alignment",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "f9cd1cac4ce3cd9fba5ebca3",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2509.03934v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.03934v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.03934",
+  "source_sha256": "7c9170ff89c752d735d16d08b877587f6cea9d115e6b7aac3215a6790415f0f7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve downstream learning"
+  }
+}

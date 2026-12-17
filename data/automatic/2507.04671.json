@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2507.04671",
+  "doi": null,
+  "title": "DANCE: Resource-Efficient Neural Architecture Search with Data-Aware and Continuous Adaptation",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "f3ef8054b5bc6511778ede9d",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2507.04671v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.04671v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.04671",
+  "source_sha256": "501b329d294df0e3105564917ea86eb5880353cbb5ac706c2bb34dc8d30906aa",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "DANCE is a neural architecture search method that improves architecture design accuracy and performance."
+  }
+}

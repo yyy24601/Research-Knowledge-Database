@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2502.09097",
+  "doi": null,
+  "title": "A Hybrid Transformer Model for Fake News Detection: Leveraging Bayesian Optimization and Bidirectional Recurrent Unit",
+  "year": 2025,
+  "venue": "8th International Symposium on Big Data and Applied Statistics (ISBDAS)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "f8c617f52e51f287259d06e8",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2502.09097v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.09097v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.09097",
+  "source_sha256": "631a44addd5d1de9e17ee3f461fb0f8d08f586a6efe444e96f4a60b7122a7131",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To improve the detection capability of fake news."
+  }
+}

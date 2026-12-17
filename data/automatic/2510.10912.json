@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2510.10912",
+  "doi": null,
+  "title": "More than A Point: Capturing Uncertainty with Adaptive Affordance Heatmaps for Spatial Grounding in Robotic Tasks",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "uncertainty"
+  ],
+  "paper_id": "c0ca0d6ba5b46f230831b08f",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://www.semanticscholar.org/paper/bec688797441fa64d4f0717b0f952fdf8bbcb9da",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/bec688797441fa64d4f0717b0f952fdf8bbcb9da",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "bec688797441fa64d4f0717b0f952fdf8bbcb9da",
+  "source_sha256": "f2630b8ad13716855d1b5a5a95c3da8d72c17cc4a52c9b9b1ec22441863567d0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "RoboMAP is a language-conditioned intermediate interface between spatial reasoning and downstream modules",
+    "key_findings": "RoboMAP achieves 82% success rate using heatmap-guided segmentation and grasp proposal"
+  }
+}

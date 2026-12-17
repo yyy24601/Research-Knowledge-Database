@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2508.03724",
+  "doi": null,
+  "title": "From Waveforms to Pixels: A Survey on Audio-Visual Segmentation",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "faf12c09bb65d38c072311f5",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2508.03724v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.03724v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.03724",
+  "source_sha256": "b0dd5a96ed2a808971b184c8fe380d6356bac9ae2624d22b9c96e44ee362dca0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A comprehensive overview of the AVS field.",
+    "research_question": "A comprehensive overview of the AVS field",
+    "motivation": "A comprehensive overview of the AVS field",
+    "novelty": "A comprehensive overview of the AVS field",
+    "conclusion": "A comprehensive overview of the AVS field",
+    "research_gap": "A comprehensive overview of the AVS field",
+    "key_insight": "A comprehensive overview of the AVS field",
+    "contributions": "A comprehensive overview of the AVS field",
+    "key_findings": "A comprehensive overview of the AVS field"
+  }
+}

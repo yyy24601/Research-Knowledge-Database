@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2512.16301",
+  "doi": null,
+  "title": "Adaptation of Agentic AI: A Survey of Post-Training, Memory, and Skills",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "survey"
+  ],
+  "paper_id": "f44f8728f5c2bf8d6be88365",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2512.16301v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.16301v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.16301",
+  "source_sha256": "63eac74b46da78e8b4896ebb023a8549e0de9ce1144aa2a91ad2769915b9afdc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A four-paradigm framework for assessing the evolution of large language model agents.",
+    "research_problem": "A four-paradigm framework spanning agent adaptation and tool adaptation",
+    "research_question": "A four-paradigm framework spanning agent adaptation and tool adaptation",
+    "motivation": "to explore the evolution of large language model agents",
+    "novelty": "A four-paradigm framework spanning agent adaptation and tool adaptation",
+    "key_insight": "A four-paradigm framework spanning agent adaptation and tool adaptation",
+    "contributions": "A four-paradigm framework spanning agent adaptation and tool adaptation",
+    "methodology": "A four-paradigm framework spanning agent adaptation and tool adaptation",
+    "key_findings": "A four-paradigm framework spanning agent adaptation and tool adaptation"
+  }
+}

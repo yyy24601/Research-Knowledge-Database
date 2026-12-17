@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2508.12643",
+  "doi": null,
+  "title": "Learn Faster and Remember More: Balancing Exploration and Exploitation for Continual Test-time Adaptation",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "f52015d1c1c9d7e5e7279d3b",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2508.12643v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.12643v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.12643",
+  "source_sha256": "d30ee115a206f7efae68c21a35cef7eb4174fb02db23d63d5c3271847ed2c5d8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A mean teacher framework for Continual Test-Time Adaptation",
+    "research_problem": "Continual Test-Time Adaptation",
+    "research_question": "balancing exploration and exploitation in CTTA",
+    "motivation": "to improve the quality of learning",
+    "key_insight": "Continual Test-Time Adaptation"
+  }
+}

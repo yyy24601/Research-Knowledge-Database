@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2509.16591",
+  "doi": null,
+  "title": "Heterogeneous Adaptive Policy Optimization: Tailoring Optimization to Every Token's Nature",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "fc097198dff605d18c68e60b",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2509.16591v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.16591v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.16591",
+  "source_sha256": "908fdb67efc613a9da651b61a480162db95f87799d9ea6a1fc5bec9ebe25da94",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Heterogeneous Adaptive Policy Optimization",
+    "research_question": "Heterogeneous Adaptive Policy Optimization",
+    "motivation": "to fully leverage the potential of entropy",
+    "novelty": "Heterogeneous Adaptive Policy Optimization",
+    "conclusion": "Heterogeneous Adaptive Policy Optimization",
+    "key_insight": "Heterogeneous Adaptive Policy Optimization",
+    "contributions": "Heterogeneous Adaptive Policy Optimization",
+    "methodology": "Heterogeneous Adaptive Policy Optimization",
+    "key_findings": "Heterogeneous Adaptive Policy Optimization"
+  }
+}

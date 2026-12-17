@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2512.13676",
+  "doi": null,
+  "title": "Towards Effective Model Editing for LLM Personalization",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "f8dfb6c6f3771c36c581137f",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2512.13676v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.13676v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.13676",
+  "source_sha256": "47d17e59bda3779f4f66247b49557f1b165ecd30c9fff4bc00c21386c4d2e708",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a framework that applies localized edits guided by clustered preference representations to personalization."
+  }
+}

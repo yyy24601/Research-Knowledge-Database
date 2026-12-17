@@ -1,0 +1,36 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1117/12.3072469",
+  "title": "Continual test-time dynamic speech recognition via adaptive threshold",
+  "year": 2025,
+  "venue": "Second International Conference on Computing, Machine Learning, and Data Science (CMLDS )",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "a050671bfd7df3996d61262f",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://www.semanticscholar.org/paper/c9ec5f29e5862909dc7a648386a6e5df39d7227f",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/c9ec5f29e5862909dc7a648386a6e5df39d7227f",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "c9ec5f29e5862909dc7a648386a6e5df39d7227f",
+  "source_sha256": "7cd55ba331fb0795e052789b180ca0fd272e769ac3c786afb80efb6cd5a9d395",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Continual Test-Time Dynamic Speech Recognition via Adaptive Threshold",
+    "research_question": "Continual Test-Time Dynamic Speech Recognition via Adaptive Threshold",
+    "motivation": "to overcome the continuous changing data domains with adaptive thresholds at inference time",
+    "novelty": "Continual Test-Time Dynamic Speech Recognition via Adaptive Threshold",
+    "research_gap": "Continual Test-Time Dynamic Speech Recognition via Adaptive Threshold",
+    "key_insight": "Continual Test-Time Dynamic Speech Recognition via Adaptive Threshold",
+    "contributions": "Continual Test-Time Dynamic Speech Recognition via Adaptive Threshold",
+    "methodology": "Continual Test-Time Dynamic Speech Recognition via Adaptive Threshold",
+    "key_findings": "Continual Test-Time Dynamic Speech Recognition via Adaptive Threshold"
+  }
+}

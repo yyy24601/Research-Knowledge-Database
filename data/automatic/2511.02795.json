@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2511.02795",
+  "doi": null,
+  "title": "Can LLMs subtract numbers?",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "f6646572c8dcbae589682ee8",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2511.02795v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.02795v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.02795",
+  "source_sha256": "6822289c52750707361e73e123a77239e17d5af285ae774a58eaf638ed38332b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We evaluate eight pretrained large language models on addition and subtraction problems. We find that subtraction accuracy lags behind addition by a wide margin. We further test well-known techniques such as few-shot prompting and instruction",
+    "research_problem": "Subtraction in large language models",
+    "research_question": "Subtraction in large language models",
+    "motivation": "A systematic study of subtraction in large language models",
+    "novelty": "Subtraction accuracy lags behind addition by a wide margin",
+    "conclusion": "We present a systematic study of subtraction in large language models.",
+    "research_gap": "A systematic study of subtraction in large language models",
+    "key_insight": "We present a systematic study of subtraction in large language models",
+    "contributions": "A systematic study of subtraction in large language models",
+    "methodology": "We present a systematic study of subtraction in large language models",
+    "key_findings": "Subtraction accuracy lags behind addition by a wide margin"
+  }
+}

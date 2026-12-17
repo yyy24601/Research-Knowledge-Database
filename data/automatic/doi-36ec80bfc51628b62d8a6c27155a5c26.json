@@ -1,0 +1,33 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1016/j.wasman.2025.114976",
+  "title": "Federated continual learning for vision-based plastic classification in recycling.",
+  "year": 2025,
+  "venue": "Waste Management",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "740dacf3fcab1b470a05bda1",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://www.semanticscholar.org/paper/6522c54c0765d8c0d572960e7a6b935b5946f8f6",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/6522c54c0765d8c0d572960e7a6b935b5946f8f6",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "6522c54c0765d8c0d572960e7a6b935b5946f8f6",
+  "source_sha256": "8694e7af002e6f5c57fabe0ed5622dc4f74a1c73af6e568b4042acb8278870f0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Accurate classification of plastic types",
+    "research_question": "Accurate classification of plastic types",
+    "motivation": "To improve the accuracy of plastic classification",
+    "research_gap": "Accurate classification of plastic types",
+    "contributions": "A novel image dataset containing six major plastic types"
+  }
+}

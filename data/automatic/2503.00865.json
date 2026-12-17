@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2503.00865",
+  "doi": null,
+  "title": "Babel: Open Multilingual Large Language Models Serving Over 90% of Global Speakers",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "fa2e2408d53515d755859cf8",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2503.00865v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.00865v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.00865",
+  "source_sha256": "45e94fcdc6f762da92e090c805242a7252ddd435458c0e9d5f517b4ab826edf9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to address this disparity",
+    "novelty": "Babel-9B-Chat sets a new standard for open multilingual LLMs",
+    "contributions": "Babel achieves remarkable performance"
+  }
+}

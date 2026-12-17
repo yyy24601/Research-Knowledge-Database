@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2505.15596",
+  "doi": null,
+  "title": "Exploring LLM-Generated Feedback for Economics Essays: How Teaching Assistants Evaluate and Envision Its Use",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "f565c59892f97479170aa1e0",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2505.15596v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.15596v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.15596",
+  "source_sha256": "6a9f10d588617cdd99d1d8b7df56f3e07d3cd1251ec28ae1b85ee06612ddcd27",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A project to develop a feedback engine for teaching assistants to generate feedback on short essays.",
+    "motivation": "to provide feedback to human instructors",
+    "novelty": "A foundational college Economics class",
+    "contributions": "A study of the use of AI feedback as suggestions to enhance and enhance human instructors' feedback provision",
+    "methodology": "A LLM-powered feedback engine",
+    "key_findings": "A new feedback engine for grading"
+  }
+}

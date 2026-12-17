@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2510.14702",
+  "doi": null,
+  "title": "Cognitive-Aligned Spatio-Temporal Large Language Models For Next Point-of-Interest Prediction",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "f94755727ae0ee9407e9fd57",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2510.14702v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.14702v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.14702",
+  "source_sha256": "6f0892f5a933046b5dd7c34b9c3ead096c78ae235878d24a79451e7ce5052597",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "CoAST is a framework for incorporating world knowledge, spatio-temporal trajectory patterns, profiles, and situational information.",
+    "motivation": "CoAST (Cognitive-Aligned Spatial-Temporal LLMs)",
+    "novelty": "CoAST (Cognitive-Aligned Spatial-Temporal LLMs)",
+    "conclusion": "CoAST (Cognitive-Aligned Spatial-Temporal LLMs)",
+    "key_findings": "CoAST (Cognitive-Aligned Spatial-Temporal LLMs)"
+  }
+}

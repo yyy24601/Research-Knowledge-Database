@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2501.12254",
+  "doi": null,
+  "title": "Memory Storyboard: Leveraging Temporal Segmentation for Streaming Self-Supervised Learning from Egocentric Videos",
+  "year": 2025,
+  "venue": "CoLLAs",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "f741f54bfef547482a3a9104",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2501.12254v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.12254v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.12254",
+  "source_sha256": "92be05132a1b5d56cf62d6ea4787a5f647e274f1dfc51e35d12326cd58a4e701",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a two-tier memory hierarchy for streamed self-supervised learning from real-world egocentric video streams.",
+    "motivation": "to explore a more realistic learning substrate",
+    "contributions": "A novel learning substrate",
+    "methodology": "A two-tier memory hierarchy"
+  }
+}

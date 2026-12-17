@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2501.08878",
+  "doi": null,
+  "title": "Incrementally Learning Multiple Diverse Data Domains via Multi-Source Dynamic Expansion Model",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "modular"
+  ],
+  "paper_id": "fae21d6177bf36ea4a4e7751",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2501.08878v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.08878v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.08878",
+  "source_sha256": "42594759ac921229148486700f951aa39a16859c501998c70efb8af3eb05a522",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel method for accelerating task learning.",
+    "key_insight": "Multi-Source Dynamic Expansion Model",
+    "methodology": "Multi-Source Dynamic Expansion Model"
+  }
+}

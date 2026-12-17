@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2505.00063",
+  "doi": null,
+  "title": "GDI-Bench: A Benchmark for General Document Intelligence with Vision and Reasoning Decoupling",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "f479b77d98eaf6ba2150fbc5",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2505.00063v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.00063v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.00063",
+  "source_sha256": "5f90ae6870d1be6a0770c5e6b6e5adcb8850a4509183c4681285add2af49e1f8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve multimodal large language models"
+  }
+}

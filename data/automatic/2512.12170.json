@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2512.12170",
+  "doi": null,
+  "title": "Large and Small Model Collaboration for Air Interface",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "f52ad1749266ab31151f8632",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2512.12170v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.12170v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.12170",
+  "source_sha256": "a5aa1a5c610b1ef63e90b4807c2e09897bf14474f0494271860965949d3b608c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a collaborative framework for air interface for CSI feedback.",
+    "research_problem": "a collaborative framework for air interface",
+    "research_question": "We establish a collaborative framework for air interface",
+    "conclusion": "We propose a collaborative framework for air interface for CSI feedback.",
+    "key_insight": "We establish a collaborative framework for air interface",
+    "contributions": "a collaborative framework for air interface",
+    "methodology": "collaborative framework for air interface",
+    "key_findings": "We propose a collaborative framework for air interface"
+  }
+}

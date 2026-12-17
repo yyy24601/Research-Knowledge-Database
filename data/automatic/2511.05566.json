@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2511.05566",
+  "doi": null,
+  "title": "Efficient Online Continual Learning in Sensor-Based Human Activity Recognition",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "f46762c6d60571b01de3c5a0",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2511.05566v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.05566v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.05566",
+  "source_sha256": "e8689b7ff3cb8f3428a6e87daa195351ab7c5c2d6f65b5d7c198eca8a9bab7ee",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "PTRN-HAR is the first successful application of pre-trained model-based OCL to sensor-based HAR.",
+    "motivation": "to address the need for continuous learning for sensor-based HAR",
+    "novelty": "Pre-trained model-based OCL to sensor-based HAR",
+    "research_gap": "Pre-trained model-based OCL approaches for sensor-based HAR",
+    "methodology": "Pre-trained model-based OCL"
+  }
+}

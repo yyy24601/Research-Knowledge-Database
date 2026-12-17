@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2504.12503",
+  "doi": null,
+  "title": "Continual Learning Strategies for 3D Engineering Regression Problems: A Benchmarking Study",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "f6851bce5aa779f0b4308aa3",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2504.12503v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.12503v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.12503",
+  "source_sha256": "4ceb98c624687c271889c9a4a6a2566f337bae33901f71b19f778fcd3b28193d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "We apply CL methods to representative regression tasks to evaluate their ability to address forgetting and improve generalization.",
+    "key_findings": "Improve generalization and generalization"
+  }
+}

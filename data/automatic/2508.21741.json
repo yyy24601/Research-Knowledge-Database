@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2508.21741",
+  "doi": null,
+  "title": "Not All Parameters Are Created Equal: Smart Isolation Boosts Fine-Tuning Performance",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "fbf4ea3281695fc401bc9e3b",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2508.21741v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.21741v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.21741",
+  "source_sha256": "f0fb539fc67fe8daa1389de88002abba4c44041892dc55351acba3584f219eda",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel emphCore Parameter Isolation Fine-Tuning framework for supervising large language models.",
+    "research_problem": "We propose a novel emphCore Parameter Isolation Fine-Tuning (CPI-FT) framework",
+    "research_question": "We propose a novel emphCore Parameter Isolation Fine-Tuning (CPI-FT) framework",
+    "motivation": "A novel emphCore Parameter Isolation Fine-Tuning framework",
+    "conclusion": "We propose a novel emphCore Parameter Isolation Fine-Tuning (CPI-FT) framework that effectively alleviates task interference and forgetting.",
+    "research_gap": "We propose a novel emphCore Parameter Isolation Fine-Tuning (CPI-FT) framework",
+    "contributions": "A novel emphCore Parameter Isolation Fine-Tuning framework",
+    "key_findings": "We propose a novel emphCore Parameter Isolation Fine-Tuning (CPI-FT) framework"
+  }
+}
