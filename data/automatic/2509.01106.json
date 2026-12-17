@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2509.01106",
+  "doi": null,
+  "title": "Robix: A Unified Model for Robot Interaction, Reasoning and Planning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "8771c3b5f9be35a7d46654e5",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2509.01106v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.01106v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.01106",
+  "source_sha256": "611b5029be73dcef8463f3e5c0819547c632365ca819b56f50fe4feb8f682021",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "Robix integrates robot reasoning, task planning, and natural language interaction",
+    "contributions": "Robix integrates robot reasoning, task planning, and natural language interaction",
+    "key_findings": "Robix outperforms both open-source and commercial baselines"
+  }
+}

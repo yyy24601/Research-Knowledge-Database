@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2504.01990",
+  "doi": null,
+  "title": "Advances and Challenges in Foundation Agents: From Brain-Inspired Intelligence to Evolutionary, Collaborative, and Safe Systems",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "8cd89ad6ee6312da668ef8d2",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2504.01990v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.01990v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.01990",
+  "source_sha256": "0e307c9d74b48c199d17b9f67f0a631951fce2f872a7b7fbb20f5ccf7971c37f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A comprehensive overview of intelligent agents in modular, brain-inspired architectures.",
+    "research_question": "The modular foundation of intelligent agents",
+    "motivation": "to explore the modular architectures of intelligent agents",
+    "key_findings": "A comprehensive overview, a framework for intelligent agents"
+  }
+}

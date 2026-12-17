@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2504.12339",
+  "doi": null,
+  "title": "GOAT-TTS: Expressive and Realistic Speech Generation via A Dual-Branch LLM",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "8935a01d2dbb0461015924be",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2504.12339v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.12339v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.12339",
+  "source_sha256": "67a71d74b47d71bc669540a2c9a0d4f4a7e308806df2d711305ec3aa9281eb80",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel dual-branch ArchiTecture (GOAT-TTS) architecture for text-to-speech generation.",
+    "research_problem": "A novel dual-branch ArchiTecture (GOAT-TTS)",
+    "research_question": "A novel dual-branch ArchiTecture (GOAT-TTS)",
+    "motivation": "A novel dual-branch ArchiTecture (GOAT-TTS) architecture optimized for text-to-speech generation",
+    "novelty": "A novel dual-branch ArchiTecture (GOAT-TTS) architecture optimized via a novel dual-branch ArchiTecture (GOAT-TTS)",
+    "conclusion": "A novel dual-branch ArchiTecture (GOAT-TTS) architecture optimized for text-to-speech generation",
+    "key_insight": "A novel dual-branch ArchiTecture (GOAT-TTS)",
+    "contributions": "A novel dual-branch ArchiTecture (GOAT-TTS)",
+    "methodology": "A novel dual-branch ArchiTecture (GOAT-TTS)",
+    "key_findings": "A novel dual-branch ArchiTecture (GOAT-TTS) architecture optimized for text-to-speech generation"
+  }
+}

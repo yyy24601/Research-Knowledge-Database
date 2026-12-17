@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2505.18101",
+  "doi": null,
+  "title": "Dynamic Dual Buffer with Divide-and-Conquer Strategy for Online Continual Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "8b1aa27297e96b79174cee59",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2505.18101v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.18101v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.18101",
+  "source_sha256": "703b7d0a7e34c9e4855da8658c271b8c849d63f236655a8cf76e396e76f624c0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A novel framework, Online Dynamic Expandable Dual Memory",
+    "motivation": "To address catastrophic forgetting",
+    "key_insight": "Online Dynamic Expandable Dual Memory",
+    "contributions": "A novel framework, Online Dynamic Expandable Dual Memory",
+    "methodology": "Online Dynamic Expandable Dual Memory"
+  }
+}

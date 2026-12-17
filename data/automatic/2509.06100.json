@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2509.06100",
+  "doi": null,
+  "title": "Orthogonal Low-rank Adaptation in Lie Groups for Continual Learning of Large Language Models",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "continual-learning",
+    "foundation-model",
+    "multi-task-learning",
+    "parameter-efficient"
+  ],
+  "paper_id": "8c93a66d616fd67df23fb255",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2509.06100v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.06100v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.06100",
+  "source_sha256": "c650988a57dfa00c51ec8a9115b78cc2db2e6d0dc68811831eee59477058690d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Lie group based fine-tuning framework",
+    "motivation": "to improve the performance of large language models",
+    "contributions": "a principled paradigm for continual learning in large language models",
+    "methodology": "Lie group based fine-tuning framework"
+  }
+}

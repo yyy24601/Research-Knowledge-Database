@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2511.11118",
+  "doi": null,
+  "title": "Improving Continual Learning of Knowledge Graph Embeddings via Informed Initialization",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "89c56b09d5ce49e158a2a283",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2511.11118v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.11118v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.11118",
+  "source_sha256": "8b390adec5c1b0e9129e6a69b2d61761ecb9b8383e829e0293ac36603269f377",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel informed embedding initialization strategy that can be seamlessly integrated into existing continual learning methods for KGEs, that enhances the acquisition of new knowledge while reducing catastrophic forgetting.",
+    "research_problem": "Knowledge Graph Embeddings (KGEs) are frequently updated",
+    "research_question": "A novel informed embedding initialization strategy",
+    "motivation": "to improve the acquisition of new knowledge while reducing catastrophic forgetting",
+    "novelty": "A novel informed embedding initialization strategy",
+    "key_insight": "A novel informed embedding initialization strategy",
+    "contributions": "Improves the acquisition of new knowledge while reducing catastrophic forgetting",
+    "methodology": "A novel informed embedding initialization strategy",
+    "key_findings": "A novel informed embedding initialization strategy"
+  }
+}

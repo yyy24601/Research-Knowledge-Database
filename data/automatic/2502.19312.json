@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2502.19312",
+  "doi": null,
+  "title": "FSPO: Few-Shot Optimization of Synthetic Preferences Personalizes to Real Users",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "meta-learning"
+  ],
+  "paper_id": "8c956cbd5bd4a130795bb091",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2502.19312v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.19312v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.19312",
+  "source_sha256": "6bea0cf0a4f11763750edbfa062038c4b1c0bce64d9404091214a328e08908a2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose few-shot preference optimization (FSPO) for LLM personalization.",
+    "research_problem": "few-shot preference optimization",
+    "research_question": "We propose few-shot preference optimization (FSPO)",
+    "novelty": "Few-shot preference optimization",
+    "key_insight": "few-shot preference optimization",
+    "contributions": "few-shot preference optimization",
+    "methodology": "few-shot preference optimization"
+  }
+}

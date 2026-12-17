@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2503.01066",
+  "doi": null,
+  "title": "Alchemist: Towards the Design of Efficient Online Continual Learning System",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "887537b6e456f46645f9b1d4",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2503.01066v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.01066v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.01066",
+  "source_sha256": "7a55393797ab92f20d989f920a8c0f2ba443c7d9c056627337bd4b6d39e95a4d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To improve training throughput"
+  }
+}

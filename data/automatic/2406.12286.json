@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2406.12286",
+  "doi": null,
+  "title": "VIRL: Volume-Informed Representation Learning towards Few-shot Manufacturability Estimation",
+  "year": 2025,
+  "venue": "Journal of Intelligent Manufacturing",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "8a5283883dbc36fc002d3d5b",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2406.12286v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.12286v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.12286",
+  "source_sha256": "973dde1f1a12e3416d613ad3a76dd690144c84d14e6a68e2d8ffbd4e5ff81bc0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "key_insight": "Volume-Informed Representation Learning",
+    "key_findings": "Improved generalizability with limited data and superior performance with larger datasets"
+  }
+}

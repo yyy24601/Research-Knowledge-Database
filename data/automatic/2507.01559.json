@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2507.01559",
+  "doi": null,
+  "title": "How Weight Resampling and Optimizers Shape the Dynamics of Continual Learning and Forgetting in Neural Networks",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "continual-learning",
+    "transfer-learning"
+  ],
+  "paper_id": "89b5b285e7501da7eb739a77",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2507.01559v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.01559v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.01559",
+  "source_sha256": "19a61f82a53b30a7b427251220c2efb6c5302e1cf1c94d76ecced97fbe38ea92",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to investigate the dynamics of learning and forgetting"
+  }
+}

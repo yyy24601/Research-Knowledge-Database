@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2503.16022",
+  "doi": null,
+  "title": "Corrective In-Context Learning: Evaluating Self-Correction in Large Language Models",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "89a53e66e12a7dbe5e4f6292",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2503.16022v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.16022v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.16022",
+  "source_sha256": "afb988170a5ffc05df95a63e684723836aeb11cc71fb78876f8461d9ffa44a20",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose corrective in-context learning (CICL) to improve the performance of large language models.",
+    "research_question": "We propose corrective in-context learning (CICL)",
+    "motivation": "To improve the performance of ICL",
+    "novelty": "CICL consistently underperforms standard ICL",
+    "conclusion": "We propose corrective in-context learning (CICL) to improve the performance of large language models.",
+    "research_gap": "CICL consistently underperforms standard ICL",
+    "key_insight": "Corrective in-context learning",
+    "contributions": "Improve the performance of ICL",
+    "key_findings": "We propose corrective in-context learning (CICL)"
+  }
+}

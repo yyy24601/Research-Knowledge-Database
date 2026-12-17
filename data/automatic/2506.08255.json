@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2506.08255",
+  "doi": null,
+  "title": "SHIELD: Secure Hypernetworks for Incremental Expansion Learning Defense",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "modular"
+  ],
+  "paper_id": "8c67c436a87811b404e67cb4",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2506.08255v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.08255v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.08255",
+  "source_sha256": "b037f068414def2516137fe3721132b5ecc6f6c3f350a97c71ccef6d6db70742",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Continual learning under adversarial conditions",
+    "research_question": "Continual learning under adversarial conditions",
+    "motivation": "A novel framework for continuous learning in adversarial settings"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2511.13762",
+  "doi": null,
+  "title": "Gene Incremental Learning for Single-Cell Transcriptomics",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "8f29a8303624afaa21831c50",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2511.13762v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.13762v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.13762",
+  "source_sha256": "32b6f79df7b48ceab3c4ad8f9a071494221b7c0d0e9c22ee69c128eae521f2e9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a pipeline for gene incremental learning in single-cell transcriptomics.",
+    "motivation": "to overcome the holistic nature of tokens in language",
+    "novelty": "The forgetting problem also exists in gene incremental learning",
+    "methodology": "A type of token, gene, for a large-scale biological dataset",
+    "key_findings": "The forgetting problem also exists in gene incremental learning"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2508.09174",
+  "doi": null,
+  "title": "FedMP: Tackling Medical Feature Heterogeneity in Federated Learning from a Manifold Perspective",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "8cb3d3ccfc3de5306008c16a",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2508.09174v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.09174v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.09174",
+  "source_sha256": "95d958c41a04c4d2eab7ff4a769a7c828c9a60c803376774bff3e9a80d132a58",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve Federated Learning under non-IID scenarios",
+    "novelty": "FedMP outperforms existing FL algorithms",
+    "key_findings": "FedMP outperforms existing FL algorithms"
+  }
+}

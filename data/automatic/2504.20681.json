@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2504.20681",
+  "doi": null,
+  "title": "Data Encryption Battlefield: A Deep Dive into the Dynamic Confrontations in Ransomware Attacks",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "8df1b5f33417de4092c51861",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2504.20681v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.20681v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.20681",
+  "source_sha256": "b6567d816e77081c6ee3928e826afe57c0cf09557ec0331be07e10d96b525702",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A robust empirical evaluation of machine learning algorithms to counter sophisticated ransomware strategies.",
+    "research_problem": "Aiming to counter sophisticated ransomware strategies",
+    "research_question": "A dataset of 11,928 files",
+    "motivation": "Aim to counter sophisticated ransomware strategies",
+    "key_insight": "A novel incremental machine learning algorithm for detecting file encryption activities",
+    "methodology": "Online incremental machine learning algorithms"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2502.15922",
+  "doi": null,
+  "title": "On the Design of Safe Continual RL Methods for Control of Nonlinear Systems",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "88b8b43f58274173509a1fea",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2502.15922v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.15922v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.15922",
+  "source_sha256": "9d6e19dd2f37988d4c601ecdaa855c5d1cffbb3e85bec3672c56efb0b4482db9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We study the intersection of safe and continual RL.",
+    "research_problem": "We study the intersection of safe and continual RL",
+    "research_question": "We study the intersection of safe and continual RL",
+    "conclusion": "We study the intersection of safe and continual RL.",
+    "research_gap": "We study the intersection of safe and continual RL",
+    "key_insight": "We study the intersection of safe and continual RL",
+    "contributions": "We study the intersection of safe and continual RL",
+    "methodology": "Continuous reinforcement learning algorithms"
+  }
+}

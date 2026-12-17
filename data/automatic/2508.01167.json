@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2508.01167",
+  "doi": null,
+  "title": "T2S: Tokenized Skill Scaling for Lifelong Imitation Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "8cd49baaf231ab949aabe7e8",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2508.01167v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.01167v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.01167",
+  "source_sha256": "e995ddcd4ff5f92cebe9977ad45f802b9f8b920e96eda0d19a3924c61310eca0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Tokenized Skill Scaling (T2S) is a unified framework for lifelong imitation learning.",
+    "novelty": "Tokenized Skill Scaling (T2S)",
+    "conclusion": "Tokenized Skill Scaling (T2S) improves model scalability",
+    "key_findings": "Tokenized Skill Scaling (T2S)"
+  }
+}

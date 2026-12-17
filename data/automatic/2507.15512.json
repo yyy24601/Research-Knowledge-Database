@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2507.15512",
+  "doi": null,
+  "title": "Step-level Verifier-guided Hybrid Test-Time Scaling for Large Language Models",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "8935a50ff39e895a97b7f394",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2507.15512v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.15512v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.15512",
+  "source_sha256": "42a58c4aa4329c4034f69cd01aeb3c4287bdd88c78780fc8a7b098c543e2fd33",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel inference paradigm incorporating training-free TTS methods at a fine granularity.",
+    "research_problem": "Hybrid Test-Time Scaling",
+    "research_question": "We focus on training-free TTS methods for reasoning",
+    "motivation": "to introduce a novel inference paradigm",
+    "conclusion": "We introduce a novel inference paradigm called Hybrid Test-Time Scaling.",
+    "contributions": "Hybrid Test-Time Scaling",
+    "methodology": "Conditional Step-level Self-refinement",
+    "key_findings": "We propose a novel inference paradigm called Hybrid Test-Time Scaling"
+  }
+}

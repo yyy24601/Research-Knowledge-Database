@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2510.14506",
+  "doi": null,
+  "title": "SETI Post-Detection Protocols: Progress Towards a New Version",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "8a0b6ca6ce30f761b27a938d",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2510.14506v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.14506v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.14506",
+  "source_sha256": "431cabfc53f64d477faa673fd60708d99a2347c1cb9df657648c7b2336169c0e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A Revised Declaration of Principles",
+    "research_question": "The IAA SETI Committee",
+    "motivation": "to remain relevant and effective in a rapidly changing world"
+  }
+}

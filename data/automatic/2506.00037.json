@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2506.00037",
+  "doi": null,
+  "title": "Query Drift Compensation: Enabling Compatibility in Continual Learning of Retrieval Embedding Models",
+  "year": 2025,
+  "venue": "CoLLAs",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "8824934bc442135adb7e79ab",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2506.00037v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.00037v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.00037",
+  "source_sha256": "f96485a9ff6ca6f8f0d964b5ef716c5c1d275d4a04be81b8c416083836ea5365",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve performance without re-indexing",
+    "contributions": "Improves performance without re-indexing"
+  }
+}

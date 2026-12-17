@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2510.17338",
+  "doi": null,
+  "title": "Nearest-Class Mean and Logits Agreement for Wildlife Open-Set Recognition",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "898ff9c5853ca5a14669105e",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2510.17338v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.17338v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.17338",
+  "source_sha256": "6fcfd9ebb27285d38d852f633dceb86cefdbc7cb2f625c8080c8aabc2d503e8a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to model the closed-set distribution",
+    "methodology": "Post-processing OSR method"
+  }
+}

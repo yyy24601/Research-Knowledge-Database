@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2508.09418",
+  "doi": null,
+  "title": "Domain-Generalization to Improve Learning in Meta-Learning Algorithms",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "domain-generalization",
+    "few-shot-learning",
+    "meta-learning"
+  ],
+  "paper_id": "8b89423b6d3b1f2d1f85401d",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2508.09418v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.09418v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.09418",
+  "source_sha256": "230a781a9ba652e230a8a7c91607531d026c32d5a617d0d1f049bff1bdf48838",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Domain Generalization Sharpness-Aware Minimization Model-Agnostic Meta-Learning",
+    "research_question": "Domain Generalization Sharpness-Aware Minimization Model-Agnostic Meta-Learning",
+    "key_insight": "Domain Generalization Sharpness-Aware Minimization Model-Agnostic Meta-Learning"
+  }
+}

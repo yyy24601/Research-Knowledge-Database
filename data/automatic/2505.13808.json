@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2505.13808",
+  "doi": null,
+  "title": "RAG/LLM Augmented Switching Driven Polymorphic Metaheuristic Framework",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "8bc96d1ef512ed3b2641c811",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2505.13808v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.13808v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.13808",
+  "source_sha256": "6d9e5c1bf69c64f6537a85af8b67797a4a9b5711bd03de81b9674404cde97e55",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "The Polymorphic Metaheuristic Framework (PMF)",
+    "motivation": "to improve optimization efficiency"
+  }
+}

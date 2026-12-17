@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2504.19840",
+  "doi": null,
+  "title": "Optimizing the Charging of Open Quantum Batteries using Long Short-Term Memory-Driven Reinforcement Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "8aabc3bb33680641cf93b1fd",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2504.19840v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.19840v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.19840",
+  "source_sha256": "95903c1f317f806b5d374a741f6d65d8ff14f77e9506dec3ab6a8e323576fc2f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A reinforcement learning charging strategy is proposed to overcome the limitations of static charging protocols.",
+    "research_problem": "RL-optimized charging strategy",
+    "research_question": "The charging process of a quantum battery",
+    "motivation": "to overcome the limitations of static charging protocols",
+    "novelty": "A reinforcement learning charging strategy",
+    "key_insight": "Reinforcement learning (RL) charging strategy",
+    "contributions": "A reinforcement learning charging strategy",
+    "methodology": "A reinforcement learning (RL) charging strategy",
+    "key_findings": "A reinforcement learning charging strategy"
+  }
+}

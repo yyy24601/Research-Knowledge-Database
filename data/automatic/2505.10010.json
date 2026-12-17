@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2505.10010",
+  "doi": null,
+  "title": "ImagineBench: Evaluating Reinforcement Learning with Large Language Model Rollouts",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "8c416e9ed0f87b12a21cd9a0",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2505.10010v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.10010v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.10010",
+  "source_sha256": "c7d60c486d9147e115014a8fe3717f253b2901aa9fef6e39d9b8dae9cc06f924",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve offline RL algorithms",
+    "research_gap": "A central challenge in reinforcement learning"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2412.04255",
+  "doi": "10.1109/tec.2025.3556100",
+  "title": "Model-Agnostic Meta-Learning for Fault Diagnosis of Induction Motors in Data-Scarce Environments with Varying Operating Conditions and Electric Drive Noise",
+  "year": 2025,
+  "venue": "IEEE Transactions on Energy Conversion",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "8dfd756d92dc5000a1674767",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2412.04255v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2412.04255v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2412.04255",
+  "source_sha256": "e3fa4d9e423dc6f41c6de9cc2a015219393cbac0a077a4c4afc94b5f71bb7a1c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A meta-learning approach to mechanical fault detection in induction motors.",
+    "research_problem": "Reliable mechanical fault detection with limited data",
+    "motivation": "to improve the accuracy of fault detection",
+    "conclusion": "The proposed meta-learning approach outperforms other sophisticated techniques, providing enhanced generalization and quicker adaptation.",
+    "key_findings": "A meta-learning approach to mechanical fault detection"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2501.13669",
+  "doi": null,
+  "title": "How to Alleviate Catastrophic Forgetting in LLMs Finetuning? Hierarchical Layer-Wise and Element-Wise Regularization",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "regularization"
+  ],
+  "paper_id": "88182fd4054fd87178ac1465",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2501.13669v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.13669v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.13669",
+  "source_sha256": "4b0fd7080cff4dba305de1cdb39dfc884e1611695b364817bf72fa9e1ae95b22",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to mitigate catastrophic forgetting",
+    "key_findings": "The method mitigates catastrophic forgetting while enhancing model adaptability"
+  }
+}

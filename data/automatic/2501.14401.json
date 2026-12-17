@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2501.14401",
+  "doi": null,
+  "title": "Semantic-Anchored, Class Variance-Optimized Clustering for Robust Semi-Supervised Few-Shot Learning",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "8f161210ee257b96aef1efee",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2501.14401v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.14401v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.14401",
+  "source_sha256": "5e22e1b53039703cf53d613e94c7629e3aedb29040dbe66093ac56098ad16196",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the representation learned by the model",
+    "methodology": "A class-variance optimized clustering coupled with a cluster separation tuner"
+  }
+}

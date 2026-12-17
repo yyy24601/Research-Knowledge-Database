@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2502.06828",
+  "doi": null,
+  "title": "Fine-Tuning Strategies for Continual Online EEG Motor Imagery Decoding: Insights from a Large-Scale Longitudinal Study",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "8bbfaf559793dfc79dcbe47d",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2502.06828v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.06828v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.06828",
+  "source_sha256": "0df80baa8341c951b7bfa3f64ee7f79ab4615530d14e01b80f00e3dfad8d385d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a continuous fine-tuning strategy for deep learning in longitudinal electroencephalography motor imagery decoding.",
+    "research_problem": "A study of continual fine-tuning strategies for deep learning in longitudinal electroencephalography motor imagery decoding",
+    "motivation": "to improve neural decoding performance",
+    "conclusion": "The results provide valuable insights and recommendations for future research in longitudinal online motor imagery decoding.",
+    "key_insight": "A domain adaptation strategy for improving BCI performance in real-world applications",
+    "contributions": "The authors propose a new approach to decoding longitudinal motor imagery in a causal setting.",
+    "methodology": "A large user group and multiple sessions per participant",
+    "future_work": "Integrated test-time adaptation"
+  }
+}

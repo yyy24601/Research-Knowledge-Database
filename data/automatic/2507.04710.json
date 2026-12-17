@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2507.04710",
+  "doi": null,
+  "title": "Geometric-Guided Few-Shot Dental Landmark Detection with Human-Centric Foundation Model",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "8f5438cacc2b67b3e59224f8",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2507.04710v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.04710v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.04710",
+  "source_sha256": "8ca72c29c1217ca3ec886aab29c4f3cd733de56c1f5da49f7af426c495fc9392",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve dental diagnostics"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2505.22635",
+  "doi": null,
+  "title": "Learning Composable Chains-of-Thought",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "RRL",
+    "model-merging",
+    "multi-task-learning"
+  ],
+  "paper_id": "8e49eb306a2f65e8a588ccc8",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2505.22635v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.22635v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.22635",
+  "source_sha256": "0017d92324b0cff23bc92d75fed9d936d94d1f1cb357bee5c7485aab2736dbf7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Composable CoT data for large language models",
+    "motivation": "To train large language models to reason",
+    "novelty": "Learning large language models on Composable CoT data leads to limited generalization",
+    "key_insight": "Composable CoT data can be used to train large language models to reason",
+    "contributions": "Learning large language models on Composable CoT data for compositional reasoning",
+    "methodology": "Training LLMs on Composable CoT data",
+    "key_findings": "Learning large language models on Composable CoT data leads to limited generalization"
+  }
+}

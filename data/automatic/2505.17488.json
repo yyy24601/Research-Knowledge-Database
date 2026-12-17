@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2505.17488",
+  "doi": null,
+  "title": "ExARNN: An Environment-Driven Adaptive RNN for Learning Non-Stationary Power Dynamics",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "8c8cc94dcfc54ccb7ef2789d",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2505.17488v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.17488v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.17488",
+  "source_sha256": "444ee7c91419b3511c13cc2921c341943f0cf82ab948ff68e066f7b67c161a52",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel framework for integrating external data to continuously adjust the parameters of a base RNN.",
+    "research_question": "The External Adaptive RNN",
+    "motivation": "Accurately capturing non-stationary power system dynamics",
+    "key_findings": "ExARNN's superiority over established baseline models"
+  }
+}
