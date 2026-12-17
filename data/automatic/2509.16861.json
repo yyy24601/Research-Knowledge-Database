@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2509.16861",
+  "doi": null,
+  "title": "AdaptiveGuard: Towards Adaptive Runtime Safety for LLM-Powered Software",
+  "year": 2025,
+  "venue": "40th IEEE/ACM International Conference on Automated Software Engineering (ASE)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "4cf07376897961aa4df586f1",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2509.16861v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.16861v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.16861",
+  "source_sha256": "3bcb0c3adb5ddf1727b2cd964bf752b8070aed55ad5880b12c769158ca2de0fc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to develop an adaptive guardrail that adapts dynamically to emerging threats"
+  }
+}

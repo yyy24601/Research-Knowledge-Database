@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2504.14492",
+  "doi": null,
+  "title": "FairSteer: Inference Time Debiasing for LLMs with Dynamic Activation Steering",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "4cd5591ebbc4e777cd50b8f2",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2504.14492v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.14492v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.14492",
+  "source_sha256": "2b68b47c42b78a8928b4f40615a83e471937294af1c5260411c8e4338ece8e2a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "FairSteer is a novel inference-time debiasing framework without requiring custom prompt design or model retraining.",
+    "motivation": "Motivated by the linear representation hypothesis"
+  }
+}

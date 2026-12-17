@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2512.22777",
+  "doi": null,
+  "title": "Adapting, Fast and Slow: On Few-Shot Transportability of Compositions",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "domain-adaptation",
+    "few-shot-learning"
+  ],
+  "paper_id": "4ef02ce035211b62fa0ff94a",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2512.22777v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.22777v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.22777",
+  "source_sha256": "f05933133491da18934962c41e7f750857cd06a80e64477906a56c8902a1511e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "methodology": "supervised domain adaptation scheme"
+  }
+}

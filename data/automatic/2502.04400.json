@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2502.04400",
+  "doi": null,
+  "title": "Adaptive Prototype Knowledge Transfer for Federated Learning with Mixed Modalities and Heterogeneous Tasks",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "federated-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "4f173dd2dbfb17d9f9e3716e",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2502.04400v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.04400v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.04400",
+  "source_sha256": "ee09749811b1bf057d3122952118929d153c2b762a4839b357103e3186345b6c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose an Adaptive prototype-based Multimodal Federated Learning framework for mixed modalities to address the aforementioned issues.",
+    "research_question": "We propose an Adaptive prototype-based Multimodal Federated Learning framework for mixed modalities to address the aforementioned issues.",
+    "motivation": "AproMFL is a novel approach to multimodal multimodal learning with mixed modalities.",
+    "novelty": "AproMFL transfers knowledge through adaptively-constructed prototypes without unified labels.",
+    "conclusion": "We propose an Adaptive prototype-based Multimodal Federated Learning framework for mixed modalities to address the aforementioned issues.",
+    "key_insight": "Adaptive prototype-based Multimodal Federated Learning",
+    "key_findings": "We propose an Adaptive prototype-based Multimodal Federated Learning framework for mixed modalities to address the aforementioned issues."
+  }
+}

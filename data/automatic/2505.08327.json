@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2505.08327",
+  "doi": null,
+  "title": "Low-Complexity Inference in Continual Learning via Compressed Knowledge Transfer",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "compression",
+    "continual-learning",
+    "transfer"
+  ],
+  "paper_id": "4f2ec9334aa19f6d4df005b4",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2505.08327v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.08327v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.08327",
+  "source_sha256": "4dd434ab82bec167d0cfba210a8a339d32e44c67f7852d4022a69afbea666868",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose pruning and knowledge distillation for class-incremental learning.",
+    "research_question": "We explore model compression techniques, including pruning and knowledge distillation",
+    "novelty": "A better trade-off between accuracy and inference complexity",
+    "conclusion": "We propose two efficient frameworks for class-incremental learning",
+    "research_gap": "A framework for class-incremental learning",
+    "key_insight": "pruning and knowledge distillation",
+    "contributions": "Learning with a large pre-trained model",
+    "methodology": "Pruning and knowledge distillation",
+    "key_findings": "We propose two efficient frameworks for class-incremental learning"
+  }
+}

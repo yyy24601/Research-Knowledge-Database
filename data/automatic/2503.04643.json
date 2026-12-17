@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2503.04643",
+  "doi": null,
+  "title": "Adaptive Prototype Learning for Multimodal Cancer Survival Analysis",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "5203c2f65985be93504dd03a",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2503.04643v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.04643v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.04643",
+  "source_sha256": "8a24b433e3c7f17eb7e706313ed11a2c0b25df1e66de3f464bb16bcfd37a3a39",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Adaptive Prototype Learning (APL) is a novel and effective approach for multimodal cancer survival analysis."
+  }
+}

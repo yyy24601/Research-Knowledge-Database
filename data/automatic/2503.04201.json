@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2503.04201",
+  "doi": null,
+  "title": "Knowledge-Decoupled Synergetic Learning: An MLLM based Collaborative Approach to Few-shot Multimodal Dialogue Intention Recognition",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "multi-task-learning"
+  ],
+  "paper_id": "52be2a2ddc0712b13cd481d5",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2503.04201v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.04201v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.04201",
+  "source_sha256": "8c9abc186198b395a38539a31e50a163a633d160a04cfb20d67a6f31b401825a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose Knowledge-Decoupled Synergetic Learning (KDSL) to address the problem of knowledge interference in multi-task learning.",
+    "research_problem": "Knowledge-Decoupled Synergetic Learning",
+    "research_question": "Knowledge-Decoupled Synergetic Learning",
+    "motivation": "to address the challenge of multi-task learning",
+    "novelty": "Knowledge-Decoupled Synergetic Learning",
+    "research_gap": "Knowledge-Decoupled Synergetic Learning",
+    "key_insight": "Knowledge-Decoupled Synergetic Learning",
+    "contributions": "Knowledge-Decoupled Synergetic Learning",
+    "methodology": "Knowledge-Decoupled Synergetic Learning",
+    "key_findings": "Knowledge-Decoupled Synergetic Learning"
+  }
+}

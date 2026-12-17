@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2509.07946",
+  "doi": "10.3389/frai.2025.1683960",
+  "title": "Bringing Multi-Modal Multi-Task Federated Foundation Models to Education Domain: Prospects and Challenges",
+  "year": 2025,
+  "venue": "Frontiers in Artificial Intelligence",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "5207586c341cfb7dddeba8f6",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2509.07946v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.07946v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.07946",
+  "source_sha256": "a9e746ae85c77cf552d726a21a6c5b1a58bd2739aa6b39c205d0bfbc8673d5d0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "M3T Federated Foundation Models for education",
+    "research_question": "M3T FedFMs for education",
+    "motivation": "to explore the potential of M3T FedFMs for education",
+    "key_insight": "M3T Federated Foundation Models",
+    "contributions": "M3T FedFMs for education",
+    "methodology": "M3T Federated Foundation Models",
+    "future_work": "M3T Federated Foundation Models for Education"
+  }
+}

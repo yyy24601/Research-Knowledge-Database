@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2510.10262",
+  "doi": null,
+  "title": "Enhancing the Cross-Size Generalization for Solving Vehicle Routing Problems via Continual Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "modular"
+  ],
+  "paper_id": "51cfbac81cac9b1f879a0dad",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2510.10262v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.10262v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.10262",
+  "source_sha256": "43de191da854c25f5fbe5daaac685b9f9f2359e1d87d4bfefe37b4049fa1659d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A continuous learning framework for deep learning for vehicle routing problems.",
+    "motivation": "to achieve decent and efficient solutions",
+    "key_insight": "Continuous learning based framework",
+    "methodology": "Continuous learning based framework"
+  }
+}

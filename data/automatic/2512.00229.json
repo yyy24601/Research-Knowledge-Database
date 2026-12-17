@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2512.00229",
+  "doi": null,
+  "title": "TIE: A Training-Inversion-Exclusion Framework for Visually Interpretable and Uncertainty-Guided Out-of-Distribution Detection",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "52800a5263707813589dd532",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2512.00229v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.00229v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.00229",
+  "source_sha256": "5995188e3ca75d4aa7d96f7d975728c9e5fa74d5fb128aa7b5ed5e873bd609c7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A framework for visual interpretation and uncertainty-guided anomaly detection",
+    "research_question": "A framework for visual interpretation and uncertainty-guided anomaly detection",
+    "motivation": "To improve the accuracy of deep neural networks",
+    "novelty": "A training-inversion-exclusion framework for visual interpretation and uncertainty-guided anomaly detection",
+    "research_gap": "A training-inversion-exclusion framework for uncertainty-guided anomaly detection"
+  }
+}

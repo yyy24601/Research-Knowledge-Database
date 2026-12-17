@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2502.12598",
+  "doi": null,
+  "title": "Bring Your Own Knowledge: A Survey of Methods for LLM Knowledge Expansion",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "modular",
+    "survey"
+  ],
+  "paper_id": "541296b736826b003e775eb6",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2502.12598v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.12598v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.12598",
+  "source_sha256": "4adc46e1800ee6541f343c280328fdb02576a3b650f75ef8637c251a41d8e73d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A survey of state-of-the-art methods for expanding the knowledge of large language models.",
+    "research_problem": "Adapting large language models to new and diverse knowledge",
+    "research_question": "Adapting large language models to new and diverse knowledge",
+    "motivation": "to expand the knowledge of large language models",
+    "conclusion": "Adapting large language models to new and diverse knowledge",
+    "key_insight": "Adapting large language models to new and diverse knowledge",
+    "contributions": "A guide for researchers and practitioners"
+  }
+}

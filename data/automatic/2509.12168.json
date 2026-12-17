@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2509.12168",
+  "doi": null,
+  "title": "RAGs to Riches: RAG-like Few-shot Learning for Large Language Model Role-playing",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "5306e19d9e606e8ef1609d31",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2509.12168v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.12168v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.12168",
+  "source_sha256": "0db0a3f2fc4f7b8872e14a23b1527f48791c5445d0cee0a3bd5e125fae4dca61",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new prompting framework for LLM role-playing.",
+    "research_problem": "Role-playing Large language models",
+    "motivation": "to improve the quality of LLM role-playing"
+  }
+}

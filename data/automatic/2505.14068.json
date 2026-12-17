@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2505.14068",
+  "doi": null,
+  "title": "Place Recognition Meet Multiple Modalitie: A Comprehensive Review, Current Challenges and Future Directions",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "50f3b2529ea52cedc36abda3",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2505.14068v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.14068v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.14068",
+  "source_sha256": "8bc18be60db3f4a119805cd706090a3b3b83ecc04df966b52a1072be9334d39c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A comprehensive review of recent advances in place recognition.",
+    "research_question": "We review recent advances in place recognition",
+    "motivation": "to explore the latest advancements in place recognition",
+    "novelty": "A comprehensive review of recent advances in place recognition",
+    "conclusion": "We review recent advances in place recognition",
+    "key_insight": "Convolutional Neural Network (CNN)-based approaches",
+    "contributions": "A comprehensive review of recent advances in place recognition",
+    "key_findings": "A comprehensive review of recent advances in place recognition"
+  }
+}

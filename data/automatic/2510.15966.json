@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2510.15966",
+  "doi": null,
+  "title": "PISA: A Pragmatic Psych-Inspired Unified Memory System for Enhanced AI Agency",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "53f37a06c81971f5a38cf38d",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2510.15966v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.15966v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.15966",
+  "source_sha256": "21fd790715b847d59414e925535402325f234e143fe79853ee5279bde6a8cae0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve memory adaptability and long-term knowledge retention"
+  }
+}

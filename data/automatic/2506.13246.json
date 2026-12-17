@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2506.13246",
+  "doi": null,
+  "title": "On Immutable Memory Systems for Artificial Agents: A Blockchain-Indexed Automata-Theoretic Framework Using ECDH-Keyed Merkle Chains",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "4d5cdafe4a7cf3808381a6cd",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2506.13246v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.13246v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.13246",
+  "source_sha256": "16bacc69147ea3f1821fb0c68ed1418e5e03a354d4ff5933b490b11fac96a9bc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A formalised architecture for synthetic agents"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2502.20677",
+  "doi": null,
+  "title": "FoCTTA: Low-Memory Continual Test-Time Adaptation with Focus",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "4f58fe84c5a780b27c746f93",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2502.20677v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.20677v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.20677",
+  "source_sha256": "7c5d564b10eeb7909c8bb62a1cdb6ccac610ec8ac531ac704cca9f9912faa441",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We present FoCTTA, a low-memory CTTA strategy.",
+    "motivation": "To improve the intelligence of deep learning enabled IoT applications",
+    "novelty": "FoCTTA, a low-memory CTTA strategy, eliminates the need for large batch sizes, and improves the accuracy by 3.6%, 3.6%, and 0.2%, respectively, on CIFAR10-",
+    "research_gap": "A low-memory CTTA strategy",
+    "contributions": "FoCTTA, a low-memory CTTA strategy"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2502.20124",
+  "doi": null,
+  "title": "Exploring Open-world Continual Learning with Knowns-Unknowns Knowledge Transfer",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "transfer"
+  ],
+  "paper_id": "4fded7d62a473c386864e550",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2502.20124v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.20124v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.20124",
+  "source_sha256": "a874e701dfab2b4f69cd9423c0ea65c8e161203a46e12fe18845cd6488add04b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel open-world continuous learning framework that integrates nonlinear random projection and distribution-aware prototypes to construct an adaptive knowledge space.",
+    "research_problem": "Open-World Continual Learning",
+    "motivation": "to explore potential challenges in Open-World Continual Learning",
+    "conclusion": "We propose textbfHoliTrans (Holistic Knowns-Unknowns Knowledge Transfer) (Holistic Knowns-Unknowns Knowledge Transfer) (Holistic Known",
+    "key_insight": "Holistic Knowns-Unknowns Knowledge Transfer",
+    "key_findings": "We propose textbfHoliTrans (Holistic Knowns-Unknowns Knowledge Transfer)"
+  }
+}

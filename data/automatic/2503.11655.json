@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2503.11655",
+  "doi": "10.1109/mis.2025.3614967",
+  "title": "Explainable Sentiment Analysis with DeepSeek-R1: Performance, Efficiency, and Few-Shot Learning",
+  "year": 2025,
+  "venue": "IEEE Intelligent Systems",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "4e95f9b91dba144917a538a4",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2503.11655v5",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.11655v5",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.11655",
+  "source_sha256": "4384bcfe7a37aaf7ddb96b0f6375da2b338ddb4b10c468ee1c2a15846d523804",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A comprehensive evaluation of DeepSeek-R1 against OpenAI's GPT-4o and GPT-4o-mini.",
+    "research_problem": "A comprehensive evaluation of DeepSeek-R1",
+    "research_question": "A comprehensive evaluation of DeepSeek-R1",
+    "motivation": "A comprehensive evaluation of DeepSeek-R1",
+    "novelty": "A comprehensive evaluation of DeepSeek-R1",
+    "research_gap": "A comprehensive evaluation of DeepSeek-R1",
+    "key_insight": "A comprehensive evaluation of DeepSeek-R1"
+  }
+}

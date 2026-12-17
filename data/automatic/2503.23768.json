@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2503.23768",
+  "doi": null,
+  "title": "Texture or Semantics? Vision-Language Models Get Lost in Font Recognition",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "4cf55344fe073e36e6ee5c81",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2503.23768v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.23768v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.23768",
+  "source_sha256": "fead8027876d631dce71f324513c93d1b2c36ee4bbb4cc491244672bf59dd998",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel benchmark dataset for font recognition.",
+    "research_question": "Does modern Vision-Language Models possess the capability to recognize fonts?",
+    "motivation": "To investigate the limitations of VLMs in capturing semantic features.",
+    "conclusion": "The Font Recognition Benchmark (FRB) is a compact and well-structured dataset comprising 15 commonly used fonts.",
+    "key_findings": "The Font Recognition Benchmark (FRB) is a compact and well-structured dataset comprising 15 commonly used fonts."
+  }
+}

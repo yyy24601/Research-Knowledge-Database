@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2506.11336",
+  "doi": null,
+  "title": "The Sample Complexity of Parameter-Free Stochastic Convex Optimization",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "4e5ed50cc00beb7766675801",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2506.11336v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.11336v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.11336",
+  "source_sha256": "2f3e79c7c39e44e03db1d21ac4289972b501ee863d83004f542b69ea83956b34",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the quality of stochastic convex optimization",
+    "methodology": "A reliable model selection method"
+  }
+}

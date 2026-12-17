@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2510.01513",
+  "doi": null,
+  "title": "From Videos to Indexed Knowledge Graphs -- Framework to Marry Methods for Multimodal Content Analysis and Understanding",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "543c0ebf6226bd61eb04e1c8",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2510.01513v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.01513v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.01513",
+  "source_sha256": "a79cd4be47ea7bcc6b8f3239ab6e96b07c282d8045d1b64377581bbbc5e02136",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a framework for prototyping pipelines for multi-modal content analysis.",
+    "research_problem": "A framework for prototyping pipelines for multi-modal content analysis",
+    "research_question": "A framework for prototyping pipelines for multi-modal content analysis",
+    "motivation": "A framework for prototyping pipelines for multi-modal content analysis",
+    "novelty": "A framework for prototyping pipelines for multi-modal content analysis",
+    "contributions": "A framework for prototyping pipelines for multi-modal content analysis",
+    "key_findings": "A framework for prototyping pipelines for multi-modal content analysis"
+  }
+}

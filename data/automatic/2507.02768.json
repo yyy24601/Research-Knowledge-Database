@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2507.02768",
+  "doi": null,
+  "title": "DeSTA2.5-Audio: Toward General-Purpose Large Audio Language Model with Self-Generated Cross-Modal Alignment",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "53c8a588d2b19aa734f5d35c",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2507.02768v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.02768v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.02768",
+  "source_sha256": "5dee52f2c7b87cbc91ef337b92527f895d6d4345c829db6d6a0843ef72faf5ed",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "balancing knowledge retention and audio perception",
+    "motivation": "to build robust, general-purpose LALMs",
+    "key_insight": "Self-generated cross-modal alignment strategy"
+  }
+}

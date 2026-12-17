@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2511.17983",
+  "doi": null,
+  "title": "An Adaptive Resonance Theory-based Topological Clustering Algorithm with a Self-Adjusting Vigilance Parameter",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "4d0cee2c3fa8e368de711e8a",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2511.17983v5",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.17983v5",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.17983",
+  "source_sha256": "0e66fc1dc477963649f9ccb098be591b1450bd6fc13b645dbdc47e2cd178f38e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A topological clustering algorithm that adapts to distributional shifts and maintains previously learned cluster structures.",
+    "research_problem": "Clustering in stationary and nonstationary settings",
+    "motivation": "to improve clustering performance",
+    "novelty": "A diversity-driven adaptation mechanism",
+    "research_gap": "adaptive resonance theory (ART)-based topological clustering algorithm",
+    "key_insight": "Adaptive Resonance Theory (ART)",
+    "contributions": "Adaptive Resonance Theory (ART)-based topological clustering algorithm",
+    "methodology": "adaptive resonance theory (ART)-based topological clustering algorithm",
+    "key_findings": "A diversity-driven adaptation mechanism that maintains cluster stability and continuity in dynamic environments"
+  }
+}

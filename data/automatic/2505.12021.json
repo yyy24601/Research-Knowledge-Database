@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2505.12021",
+  "doi": null,
+  "title": "Cross-Model Transfer of Task Vectors via Few-Shot Orthogonal Alignment",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "model-merging",
+    "transferability-estimation"
+  ],
+  "paper_id": "51cef35fff33cf16429ffe52",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2505.12021v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.12021v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.12021",
+  "source_sha256": "cccbc9acb0628cd314c8899ef00d082b386f51c64fc7ac359c8584d0114dd4fa",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A method based on few-shot orthogonal alignment",
+    "motivation": "to improve transfer accuracy",
+    "novelty": "Few-shot orthogonal alignment",
+    "research_gap": "Few-shot orthogonal alignment",
+    "key_insight": "Few-shot orthogonal alignment",
+    "contributions": "Few-shot orthogonal alignment",
+    "methodology": "few-shot orthogonal alignment",
+    "key_findings": "Few-shot orthogonal alignment"
+  }
+}

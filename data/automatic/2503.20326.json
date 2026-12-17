@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2503.20326",
+  "doi": null,
+  "title": "Modality-Agnostic Brain Lesion Segmentation with Privacy-aware Continual Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "4e6ebf51b88a151f553e987b",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2503.20326v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.20326v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.20326",
+  "source_sha256": "d0c8072dc6b584081557a48b776bf9272d738609a19ca5e7b44cd5aac38ef44c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "methodology": "A privacy-aware continual learning framework"
+  }
+}

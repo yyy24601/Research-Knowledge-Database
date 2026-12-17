@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2601.09718",
+  "doi": null,
+  "title": "StatLLaMA: Multi-Stage training for domain-optimized statistical large language models",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "50b6e98a869180adbf05612e",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2601.09718v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.09718v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.09718",
+  "source_sha256": "53b991d7fcecdf943565935388aa24ca0e129efbfb0bfdb85c3903cd27bde123",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A framework for domain-specific training of large language models for statistics.",
+    "research_problem": "domain-specific large language model",
+    "motivation": "resource-efficient statistical LLMs",
+    "novelty": "LLaMA-3.2-3B-Instruct enables effective domain specialization",
+    "conclusion": "LLaMA-3.2-3B-Instruct enables effective domain specialization",
+    "key_insight": "LLaMA-3.2-3B-Instruct",
+    "contributions": "LLaMA-3.2-3B-Instruct enables effective domain specialization",
+    "methodology": "LLaMA-3.2-3B-Instruct",
+    "key_findings": "LLaMA-3.2-3B-Instruct enables effective domain specialization"
+  }
+}

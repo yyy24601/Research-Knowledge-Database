@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2509.17183",
+  "doi": null,
+  "title": "LifeAlign: Lifelong Alignment for Large Language Models with Memory-Augmented Focalized Preference Optimization",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "4ee7f044b5bf18160bb124f2",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2509.17183v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.17183v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.17183",
+  "source_sha256": "f80050448f3b1ecd1c4bc4e2e4fbfda97eaf86cebcd1936d97ab5afc590ac626",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve human preference alignment"
+  }
+}

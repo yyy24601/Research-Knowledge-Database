@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2502.17483",
+  "doi": null,
+  "title": "ConSense: Continually Sensing Human Activity with WiFi via Growing and Picking",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "537ac08b94a88014774dc61e",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2502.17483v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.17483v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.17483",
+  "source_sha256": "c75c99ac02c07ffdca0a32f41d4479536e173b28dfc7a41206cadd025c365f34",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "ConSense is a lightweight and fast-adapted incremental learning framework for WiFi-based HAR.",
+    "research_gap": "exemplar-free class incremental learning framework for WiFi-based HAR"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2507.20997",
+  "doi": null,
+  "title": "Modular Delta Merging with Orthogonal Constraints: A Scalable Framework for Continual and Reversible Model Composition",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "model-merging",
+    "modular"
+  ],
+  "paper_id": "4dd02efad9f1e7372ac556dd",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2507.20997v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.20997v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.20997",
+  "source_sha256": "b7ef71ccc51d99ac86ae5f3ec2037e5e9d4bd412f3f17073dfc1a062592b7972",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Modular Delta Merging with Orthogonal Constraints",
+    "research_question": "We propose Modular Delta Merging with Orthogonal Constraints (MDM-OC)",
+    "motivation": "to improve the quality of machine learning",
+    "novelty": "Modular Delta Merging with Orthogonal Constraints",
+    "conclusion": "We propose Modular Delta Merging with Orthogonal Constraints (MDM-OC)",
+    "key_insight": "Modular Delta Merging with Orthogonal Constraints",
+    "contributions": "Modular Delta Merging with Orthogonal Constraints",
+    "methodology": "Modular Delta Merging with Orthogonal Constraints",
+    "key_findings": "We propose Modular Delta Merging with Orthogonal Constraints (MDM-OC)"
+  }
+}

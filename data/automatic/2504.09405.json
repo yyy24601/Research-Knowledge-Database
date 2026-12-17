@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2504.09405",
+  "doi": null,
+  "title": "Tin-Tin: Towards Tiny Learning on Tiny Devices with Integer-based Neural Network Training",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "4d50f9d643a02b22db93ff2b",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2504.09405v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.09405v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.09405",
+  "source_sha256": "dde32239559a0cddfcb451f55cbd6338a417bd59aeb6d9d8be7b8ebc511673e7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "energy efficiency and optimized memory utilization",
+    "novelty": "Tin-Tin addresses the unique demands of tiny MCUs",
+    "conclusion": "Tin-Tin addresses the unique demands of tiny MCUs",
+    "key_findings": "Tin-Tin addresses the unique demands of tiny MCUs"
+  }
+}

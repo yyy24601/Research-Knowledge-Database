@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2512.12146",
+  "doi": null,
+  "title": "Open Horizons: Evaluating Deep Models in the Wild",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "50e41e93a510fdb61d71ebf3",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2512.12146v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.12146v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.12146",
+  "source_sha256": "8e8bafefbd0741b67b837eae5160c7cecb5d503ef55827dc98d42a3108655610",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A controlled evaluation of open-set recognition and few-shot class-incremental learning on CIFAR-10.",
+    "research_problem": "A controlled evaluation of open-set recognition and few-shot class-incremental learning on CIFAR-10",
+    "research_question": "A controlled evaluation of open-set recognition and few-shot class-incremental learning on CIFAR-10",
+    "motivation": "A controlled evaluation of open-world deployment",
+    "novelty": "A controlled evaluation of open-set recognition and few-shot class-incremental learning on CIFAR-10.",
+    "conclusion": "We present a unified experimental study spanning open-set recognition and few-shot class-incremental learning on CIFAR-10.",
+    "key_insight": "A controlled evaluation of open-set recognition and few-shot class-incremental learning on CIFAR-10",
+    "contributions": "A controlled evaluation of open-world deployment models",
+    "methodology": "A controlled evaluation of open-set recognition and few-shot class-incremental learning on CIFAR-10",
+    "key_findings": "A controlled evaluation of open-set recognition and few-shot class-incremental learning on CIFAR-10"
+  }
+}

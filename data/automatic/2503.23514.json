@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2503.23514",
+  "doi": null,
+  "title": "If an LLM Were a Character, Would It Know Its Own Story? Evaluating Lifelong Learning in LLMs",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "516fbc0b89473a20e6fec26a",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2503.23514v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.23514v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.23514",
+  "source_sha256": "ae1fa855187254a2545cd0e3c07b0e26b30b7031cc7f4630c172609d36de5013",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "LIFESTATE-BENCH is a benchmark designed to assess lifelong learning in large language models.",
+    "motivation": "to assess lifelong learning in large language models"
+  }
+}

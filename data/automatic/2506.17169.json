@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2506.17169",
+  "doi": null,
+  "title": "Continual Learning with Columnar Spiking Neural Networks",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "53f4bdefb01cc65f5bd67826",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2506.17169v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.17169v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.17169",
+  "source_sha256": "c854590e4032c346145b1fea343eaa84b080dca8dc0b0e01d159b1bb65a22217",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose columnar-organized spiking neural networks with local learning rules for continual learning and catastrophic forgetting.",
+    "research_question": "We propose columnar-organized spiking neural networks with local learning rules for continual learning and catastrophic forgetting.",
+    "motivation": "A neural network with local learning rules for continual learning and catastrophic forgetting",
+    "conclusion": "We propose columnar-organized spiking neural networks with local learning rules for continual learning and catastrophic forgetting.",
+    "contributions": "CoLaNET adapts to new tasks"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2505.00986",
+  "doi": null,
+  "title": "EmbodiTTA: Resource-Efficient Test-Time Adaptation for Embodied Visual Systems",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "513ac442b9e70a85a640e7ef",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2505.00986v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.00986v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.00986",
+  "source_sha256": "63c75064bb11f52431ebbc2c25c82d18bf6cfe0c8cd51291f3e3a07c4a9bf7a3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the performance of test-time adaptation"
+  }
+}

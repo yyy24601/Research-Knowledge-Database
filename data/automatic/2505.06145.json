@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2505.06145",
+  "doi": null,
+  "title": "Towards Robust Few-Shot Text Classification Using Transformer Architectures and Dual Loss Strategies",
+  "year": 2025,
+  "venue": "IEEE 7th International Conference on Communications, Information System and Computer Engineering (CISCE)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "522c44b6165adf373ea42364",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2505.06145v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.06145v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.06145",
+  "source_sha256": "65445a57f16a87970cd2f091d4ca2da402d60284a4608d2bfb678e6c844e2659",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel strategy for few-shot classification of text features.",
+    "motivation": "A strategy to improve the classification performance of Transformer-based models",
+    "contributions": "Improve the classification performance of Transformer-based models"
+  }
+}

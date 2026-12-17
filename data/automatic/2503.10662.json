@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2503.10662",
+  "doi": null,
+  "title": "Evaluation of the Automated Labeling Method for Taxonomic Nomenclature Through Prompt-Optimized Large Language Model",
+  "year": 2025,
+  "venue": "IEEE International Conference on Industry 4.0, Artificial Intelligence, and Communications Technology (IAICT)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "4e93d2805e41552f24f8e98c",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2503.10662v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.10662v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.10662",
+  "source_sha256": "befb26ba2636cef63a9b131c2687ed00845679b9bde094e37dd256ad92331ced",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel classification method for species name labeling",
+    "research_problem": "automatic species name labeling",
+    "research_question": "evaluating the feasibility of automatic species name labeling using large language model",
+    "novelty": "Achieved high accuracy in Morphology, Geography, and People categories",
+    "conclusion": "We evaluate the feasibility of automatic species name labeling using large language model",
+    "key_insight": "automatic species name labeling using large language model",
+    "contributions": "automatic species name labeling",
+    "methodology": "automatic species name labeling using large language model",
+    "key_findings": "Aiming to improve accuracy in classification accuracy",
+    "future_work": "Enhanced classification accuracy in Morphology, Geography, and People categories"
+  }
+}

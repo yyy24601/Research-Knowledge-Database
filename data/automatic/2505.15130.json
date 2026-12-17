@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2505.15130",
+  "doi": null,
+  "title": "Few-Shot Adversarial Low-Rank Fine-Tuning of Vision-Language Models",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "4f64f1d361703791c80a689d",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2505.15130v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.15130v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.15130",
+  "source_sha256": "bd0c946f873b62eb36685c873a3efcc656a6461d3cea75409388bb73d42f71c9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "AdvCLIP-LoRA is a practical approach for robust adaptation of vision-language models in resource-constrained settings.",
+    "motivation": "AdvCLIP-LoRA is a practical approach for robust adaptation of Vision-Language Models in resource-constrained settings.",
+    "novelty": "AdvCLIP-LoRA is the first method designed to enhance the adversarial robustness of Vision-Language Models fine-tuned with LoRA in few-shot settings.",
+    "conclusion": "AdvCLIP-LoRA is the first method designed to enhance the adversarial robustness of Vision-Language Models fine-tuned with LoRA in few-shot settings."
+  }
+}

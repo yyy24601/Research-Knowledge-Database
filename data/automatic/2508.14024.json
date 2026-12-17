@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2508.14024",
+  "doi": null,
+  "title": "UNICON: UNIfied CONtinual Learning for Medical Foundational Models",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "4d23eebb2795575ada58d3f4",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2508.14024v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.14024v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.14024",
+  "source_sha256": "6927902602ef43c8f849efb18ef6b6db74acd46e14b3b109453f0747039e5ff7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "UNIfied CONtinual Learning for Medical Foundational Models",
+    "research_question": "UNIfied CONtinual Learning for Medical Foundational Models",
+    "motivation": "UNIFIED CONTINUAL Learning for Medical Foundational Models",
+    "novelty": "UNIfied CONtinual Learning for Medical Foundational Models",
+    "conclusion": "UNIfied CONtinual Learning for Medical Foundational Models",
+    "research_gap": "UNIfied CONtinual Learning for Medical Foundational Models",
+    "key_insight": "UNIfied CONtinual Learning for Medical Foundational Models",
+    "contributions": "UNIfied CONtinual Learning for Medical Foundational Models",
+    "methodology": "UNIfied CONtinual Learning for Medical Foundational Models",
+    "key_findings": "UNIfied CONtinual Learning for Medical Foundational Models"
+  }
+}

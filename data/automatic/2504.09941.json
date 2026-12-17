@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2504.09941",
+  "doi": null,
+  "title": "FedRecon: Missing Modality Reconstruction in Heterogeneous Distributed Environments",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "4c70e69eff02f4450d21f204",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2504.09941v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.09941v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.09941",
+  "source_sha256": "e686bd2db905d81929c070045ba9cbc78c99c1a6e21d87da9d3a9825ce47fe1f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to address fundamental challenges for effective federated learning"
+  }
+}

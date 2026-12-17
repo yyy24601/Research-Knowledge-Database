@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2511.20431",
+  "doi": null,
+  "title": "BRIC: Bridging Kinematic Plans and Physical Control at Test Time",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "4ee268236b3d3d4c52f82c13",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2511.20431v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.20431v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.20431",
+  "source_sha256": "f1027e5c2d5086dc70263aab03c40d4ad02963c9a2c974d5c11efc3da53821d5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel test-time adaptation framework for motion generation.",
+    "motivation": "to achieve state-of-the-art performance across diverse environments",
+    "conclusion": "BRIC is a novel test-time adaptation framework that enables long-term human motion generation"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2502.17167",
+  "doi": null,
+  "title": "A Novel Multiple Access Scheme for Heterogeneous Wireless Communications using Symmetry-aware Continual Deep Reinforcement Learning",
+  "year": 2025,
+  "venue": "IEEE Transactions on Machine Learning in Communications and Networking",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "4e589de24971f71e69953007",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2502.17167v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.17167v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.17167",
+  "source_sha256": "bba3434c2dc09ce914d4993190d1bf32b3ef9a4de4224b2302bb8edaaca80879",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel approach to enhance intelligent Medium Access Control protocols, leveraging Continual Learning to enhance intelligent agent throughput while ensuring fairness.",
+    "motivation": "to improve the efficiency of medium access control protocols"
+  }
+}

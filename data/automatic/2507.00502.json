@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2507.00502",
+  "doi": null,
+  "title": "Shared & Domain Self-Adaptive Experts with Frequency-Aware Discrimination for Continual Test-Time Adaptation",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "modular"
+  ],
+  "paper_id": "51326ee4d779a957256c5806",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2507.00502v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.00502v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.00502",
+  "source_sha256": "5385ea1f9b4036551c17938c55751189539a5bcf2ab358ca6a64de2e6d74837d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A frequency-aware shared and self-adaptive expert framework for Continual Test-Time Adaptation",
+    "research_problem": "Continual Test-Time Adaptation",
+    "research_question": "Continual Test-Time Adaptation (CTTA) task",
+    "novelty": "A frequency-aware shared and self-adaptive expert framework",
+    "conclusion": "A frequency-aware shared and self-adaptive expert framework",
+    "research_gap": "Continual Test-Time Adaptation",
+    "key_insight": "frequency-aware shared and self-adaptive expert framework",
+    "contributions": "Continual Test-Time Adaptation",
+    "methodology": "A frequency-aware shared and self-adaptive expert framework",
+    "key_findings": "A frequency-aware shared and self-adaptive expert framework"
+  }
+}

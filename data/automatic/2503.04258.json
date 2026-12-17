@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2503.04258",
+  "doi": null,
+  "title": "TAIL: Text-Audio Incremental Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "4e0a607bef27e748b734ce05",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2503.04258v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.04258v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.04258",
+  "source_sha256": "9c5a0cb0609686741a24d3532ff2db04e0186d0e71a10f9a893c2b1340cb5b27",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Text-Audio Incremental Learning (TAIL) task for text-audio retrieval",
+    "research_question": "PTAT, Prompt Tuning for Audio-Text incremental learning",
+    "motivation": "to address the limitations of text-audio incremental learning",
+    "novelty": "PTAT, Prompt Tuning for Audio-Text incremental learning",
+    "contributions": "PTAT, Prompt Tuning for Audio-Text incremental learning",
+    "key_findings": "PTAT, Prompt Tuning for Audio-Text incremental learning"
+  }
+}

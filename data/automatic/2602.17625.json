@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2602.17625",
+  "doi": null,
+  "title": "Catastrophic Forgetting Resilient One-Shot Incremental Federated Learning",
+  "year": 2025,
+  "venue": "IEEE International Conference on Big Data (BigData)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "4e049a6b963179f0ef42e73b",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2602.17625v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.17625v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.17625",
+  "source_sha256": "90619edd9d2eb88789f01c6d10c086cb828670cb579a11f526029d35c7f082b1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "One-Shot Incremental Federated Learning (OSI-FL) addresses the dual challenges of communication overhead and catastrophic forgetting.",
+    "research_problem": "One-Shot Incremental Federated Learning",
+    "research_question": "One-Shot Incremental Federated Learning",
+    "motivation": "To improve the privacy of big-data learning",
+    "novelty": "One-Shot Incremental Federated Learning",
+    "conclusion": "One-Shot Incremental Federated Learning (OSI-FL) overcomes communication overhead and catastrophic forgetting",
+    "research_gap": "A framework for federated learning that addresses both communication overhead and catastrophic forgetting",
+    "key_insight": "One-Shot Incremental Federated Learning",
+    "contributions": "One-Shot Incremental Federated Learning",
+    "methodology": "One-Shot Incremental Federated Learning",
+    "key_findings": "One-Shot Incremental Federated Learning"
+  }
+}

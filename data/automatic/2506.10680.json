@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2506.10680",
+  "doi": null,
+  "title": "SatSOM: Saturation Self-Organizing Maps for Continual Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "4ec17daa3fc6ad6883a67ce9",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2506.10680v5",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.10680v5",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.10680",
+  "source_sha256": "1bacd7c52e36cc3b82a0a0b8bd726205fbcdc6f7f89151f140d4f779e36047bc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve knowledge retention",
+    "contributions": "Saturation Self-Organizing Maps"
+  }
+}

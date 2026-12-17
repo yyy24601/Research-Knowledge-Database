@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2504.04517",
+  "doi": null,
+  "title": "Enhance Then Search: An Augmentation-Search Strategy with Foundation Models for Cross-Domain Few-Shot Object Detection",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "domain-generalization",
+    "few-shot-learning"
+  ],
+  "paper_id": "4fd6260632a7795e8b37f862",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2504.04517v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.04517v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.04517",
+  "source_sha256": "817acfe7ae993a65bbbf18e00471cc9aa2bf1025039286b7c2fff5d537dff44f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "The cross-domain few-shot object detection task",
+    "motivation": "to improve the performance of foundation models"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2502.01216",
+  "doi": null,
+  "title": "Exploring Few-Shot Defect Segmentation in General Industrial Scenarios with Metric Learning and Vision Foundation Models",
+  "year": 2025,
+  "venue": "Optics &amp; Laser Technology",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "meta-learning"
+  ],
+  "paper_id": "4da8cc9a1c06b67138217621",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2502.01216v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.01216v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.01216",
+  "source_sha256": "a8f662dcc3306986c0619bd2b22889078cfbf975141681c919ae593a33c6903d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel efficient few-shot defect segmentation method based on feature matching and Segment Anything models.",
+    "research_problem": "few-shot semantic segmentation",
+    "research_question": "A benchmark for few-shot defect segmentation",
+    "motivation": "to address the gap in industrial defect segmentation",
+    "novelty": "A novel efficient FDS method based on feature matching and Segment Anything models",
+    "conclusion": "We propose a novel efficient FDS method based on feature matching and Segment Anything (SAM2) models.",
+    "research_gap": "A novel efficient few-shot defect segmentation method based on feature matching and Segment Anything (SAM2)",
+    "key_insight": "A novel efficient few-shot defect segmentation method based on feature matching and Segment Anything (SAM2)",
+    "contributions": "A novel efficient few-shot defect segmentation method based on feature matching and Segment Anything (SAM2)",
+    "methodology": "A novel efficient FDS method based on feature matching and Segment Anything (SAM) models",
+    "key_findings": "A novel efficient FDS method based on feature matching and Segment Anything models"
+  }
+}
