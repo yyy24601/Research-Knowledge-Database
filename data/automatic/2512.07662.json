@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2512.07662",
+  "doi": null,
+  "title": "Neural Compress-and-Forward for the Primitive Diamond Relay Channel",
+  "year": 2025,
+  "venue": "59th Asilomar Conference on Signals, Systems, and Computers",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "74f5ec0d5397608659bf6c9b",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2512.07662v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.07662v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.07662",
+  "source_sha256": "89703f4782dc239493539f33387804967233b8be84e5ca34bf55aebe00517a7f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A neural compression scheme for two relays",
+    "research_question": "A neural compression scheme for the diamond relay channel",
+    "motivation": "To extend the theory of compression to multi-relay systems",
+    "novelty": "A neural compression scheme that can scale to multi-relay systems",
+    "methodology": "Learning-based quantizers at the relays"
+  }
+}

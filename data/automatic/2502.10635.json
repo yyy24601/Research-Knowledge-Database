@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2502.10635",
+  "doi": null,
+  "title": "Privacy Preservation through Practical Machine Unlearning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "7d26ea349ac23e28886cf03c",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2502.10635v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.10635v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.10635",
+  "source_sha256": "8dbf0c39007d6270c8d21c8ef6b20a1060749f12869edd32477cda0abf14f917",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A review of methods for machine learning to address privacy concerns.",
+    "motivation": "to address privacy concerns"
+  }
+}

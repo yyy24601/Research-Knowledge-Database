@@ -2,7 +2,7 @@
   "providers": {
     "arxiv": {
       "failures": 0,
-      "next_allowed": 1797523113.915023,
+      "next_allowed": 1797524208.6476588,
       "last_result": "ok"
     },
     "semantic_scholar": {
@@ -12,7 +12,7 @@
     },
     "crossref": {
       "failures": 0,
-      "next_allowed": 1797523828.7728274,
+      "next_allowed": 1797524149.4301767,
       "last_result": "ok"
     },
     "openalex": {

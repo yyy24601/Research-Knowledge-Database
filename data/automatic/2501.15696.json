@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2501.15696",
+  "doi": null,
+  "title": "Random Walk Guided Hyperbolic Graph Distillation",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "regularization"
+  ],
+  "paper_id": "7ae959f9c0d54cd73a76bcf6",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2501.15696v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.15696v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.15696",
+  "source_sha256": "7db641d8914dceb95ffb382d4673108d61b4bd700774f9af6220074c96a9a1f9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Hyperbolic Graph Distillation with Random Walks Optimization",
+    "research_problem": "Hyperbolic Graph Distillation with Random Walks Optimization",
+    "research_question": "Hyperbolic Graph Distillation with Random Walks Optimization",
+    "novelty": "Hyperbolic Graph Distillation with Random Walks Optimization",
+    "conclusion": "Hyperbolic Graph Distillation with Random Walks Optimization",
+    "research_gap": "Hyperbolic Graph Distillation with Random Walks Optimization",
+    "key_insight": "Hyperbolic Graph Distillation with Random Walks Optimization",
+    "contributions": "Hyperbolic Graph Distillation with Random Walks Optimization",
+    "methodology": "Hyperbolic Graph Distillation with Random Walks Optimization",
+    "key_findings": "Hyperbolic Graph Distillation with Random Walks Optimization"
+  }
+}

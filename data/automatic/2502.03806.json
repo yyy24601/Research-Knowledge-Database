@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2502.03806",
+  "doi": null,
+  "title": "Should Code Models Learn Pedagogically? A Preliminary Evaluation of Curriculum Learning for Real-World Software Engineering Tasks",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "758dfe9b42297ef2991147fe",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2502.03806v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.03806v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.03806",
+  "source_sha256": "07e8cc6d24b4f659b7095870c057aade4af8375c36463cce6e8c7d5a39c3d4d3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We investigate how the pre-trained code model learns under Curriculum Learning.",
+    "research_question": "CodeT5 learns under Curriculum Learning",
+    "motivation": "to improve code understanding and generation",
+    "conclusion": "We investigate how the pre-trained code model learns under Curriculum Learning",
+    "key_findings": "contrasting results to prior studies",
+    "future_work": "a more holistic understanding of code"
+  }
+}

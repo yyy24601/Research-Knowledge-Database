@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2504.11404",
+  "doi": null,
+  "title": "Statistical few-shot learning for large-scale classification via parameter pooling",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "7d0f9093c4ba6c26ebbe7830",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2504.11404v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.11404v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.11404",
+  "source_sha256": "5e49945592c7744c0ba252b08655009d789e9a2bb04150ac5be2770174e17a94",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A model-based clustering method for classification problems.",
+    "motivation": "to relax the shared covariance assumptions of Fisher's linear discriminant analysis",
+    "methodology": "model-based clustering method"
+  }
+}

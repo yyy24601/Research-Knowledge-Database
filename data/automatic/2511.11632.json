@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2511.11632",
+  "doi": null,
+  "title": "Toward Better Generalization in Few-Shot Learning through the Meta-Component Combination",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "few-shot-learning",
+    "meta-learning",
+    "metric-learning"
+  ],
+  "paper_id": "76d4ba44aac7b645d8486070",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2511.11632v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.11632v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.11632",
+  "source_sha256": "8799af8295014a3d8451f8c992d3c85cbf174e9e12600e364b1177b38db9b9a1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A meta-learning algorithm for few-shot learning.",
+    "motivation": "to improve the generalization"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2503.16540",
+  "doi": null,
+  "title": "Adaptive Drift Compensation for Soft Sensorized Finger Using Continual Learning",
+  "year": 2025,
+  "venue": "IEEE 8th International Conference on Soft Robotics (RoboSoft)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "789877a7b955f6786391217d",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2503.16540v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.16540v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.16540",
+  "source_sha256": "bb1a99632111ece930c0fe296fad37e122097492a49cbe04f0d968305a442715",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A continual learning algorithm for soft grippers",
+    "research_question": "A continual learning algorithm for soft grippers",
+    "motivation": "A continual learning algorithm for soft grippers",
+    "novelty": "A continual learning algorithm that integrates a Long Short-Term Memory network with a memory buffer for rehearsal",
+    "research_gap": "A continual learning algorithm for soft grippers",
+    "key_insight": "A continual learning algorithm",
+    "contributions": "A continual learning algorithm for soft grippers",
+    "methodology": "A continual learning algorithm"
+  }
+}

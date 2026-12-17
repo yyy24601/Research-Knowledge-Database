@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2506.02065",
+  "doi": null,
+  "title": "EWGN: Elastic Weight Generation and Context Switching in Deep Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "7c0328e04b261e4a3422718c",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2506.02065v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.02065v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.02065",
+  "source_sha256": "ae165595189c76a86758a9557bb76fe6078117bb749c16581db33adc3df193aa",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Elastic Weight Generative Networks (EWGN) are a novel approach to learning context switching between two different tasks.",
+    "research_problem": "Elastic Weight Generative Networks",
+    "research_question": "A new approach to learning context switching",
+    "motivation": "A new approach to learning context switching",
+    "novelty": "Elastic Weight Generative Networks",
+    "conclusion": "Elastic Weight Generative Networks (EWGN) are a novel approach to learning context switching between two different tasks.",
+    "research_gap": "A new approach to learning context switching",
+    "key_insight": "Elastic Weight Generative Networks",
+    "contributions": "Elastic Weight Generative Networks",
+    "methodology": "Elastic Weight Generative Networks",
+    "key_findings": "Elastic Weight Generative Networks"
+  }
+}

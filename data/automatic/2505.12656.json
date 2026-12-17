@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2505.12656",
+  "doi": null,
+  "title": "SPKLIP: Aligning Spike Video Streams with Natural Language",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "76df6b9dc3aa91b1d0e18756",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2505.12656v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.12656v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.12656",
+  "source_sha256": "90cfcb27ff2f885bf7f186879bced132463b7af6dce37e508317de1998de91f1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "SPKLIP is the first architecture specifically for Spike-VLA."
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2508.05065",
+  "doi": null,
+  "title": "Decoupling Continual Semantic Segmentation",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "74abf8adea2d5e303c59ee3e",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2508.05065v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.05065v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.05065",
+  "source_sha256": "402975393f04ba60861702f8fc2fd7340a5f4bc8ff2fe96eeb1288590e7258b6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "DecoupleCSS is a novel two-stage framework for continuous semantic segmentation."
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2506.16289",
+  "doi": null,
+  "title": "The Condition Number as a Scale-Invariant Proxy for Information Encoding in Neural Units",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "783a9d046e4fddfb55155658",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2506.16289v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.16289v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.16289",
+  "source_sha256": "72351eccb108f3a256d1fcd64b2341ac7690027238060ea33093f35a6d1ed864",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new method for detecting catastrophic forgetting in large language models.",
+    "research_problem": "A method to mitigate catastrophic forgetting",
+    "motivation": "to guide selective fine-tuning of Large Language Models",
+    "key_insight": "A high condition number",
+    "contributions": "A selective fine-tuning approach to mitigate catastrophic forgetting",
+    "key_findings": "A high condition number corresponds to reduced overall information transfer"
+  }
+}

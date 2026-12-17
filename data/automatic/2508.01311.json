@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2508.01311",
+  "doi": null,
+  "title": "C3D-AD: Toward Continual 3D Anomaly Detection via Kernel Attention with Learnable Advisor",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "7c5d02bb0281d26e5de5c36f",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2508.01311v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.01311v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.01311",
+  "source_sha256": "e1b69525225073697cff7aacf693d1d19f80eb3a7d63ee4d88155f0f0f90731b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A continuous learning framework for 3D Anomaly Detection",
+    "research_question": "A continual learning framework named Continual 3D Anomaly Detection (C3D-AD)",
+    "motivation": "A continuous learning framework for 3D Anomaly Detection",
+    "research_gap": "A continual learning framework named Continual 3D Anomaly Detection (C3D-AD)",
+    "key_insight": "A continual learning framework named Continual 3D Anomaly Detection",
+    "contributions": "A continuous learning framework",
+    "methodology": "A continual learning framework named Continual 3D Anomaly Detection",
+    "key_findings": "A continuous learning framework named Continual 3D Anomaly Detection (C3D-AD)"
+  }
+}

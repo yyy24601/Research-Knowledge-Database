@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2506.22143",
+  "doi": null,
+  "title": "SAGE: Spliced-Audio Generated Data for Enhancing Foundational Models in Low-Resource Arabic-English Code-Switched Speech Recognition",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "7546b8641b9da98971c9da8d",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2506.22143v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.22143v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.22143",
+  "source_sha256": "e6dfb7c5c7e5287b287441e2bff1ce664d965be48154e61400d70a1dc6adfc5b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel audio-splicing approach to improve speech quality on Arabic and English code-switched speech.",
+    "research_problem": "A speech SSL model on Arabic and English code-switched speech",
+    "motivation": "Aim to improve the performance of speech SSL models on Arabic and English code-switched speech",
+    "key_insight": "A speech SSL model on Arabic and English code-switched speech.",
+    "contributions": "A novel audio-splicing approach to improve speech quality",
+    "methodology": "A speech SSL model on Arabic and English code-switched speech."
+  }
+}

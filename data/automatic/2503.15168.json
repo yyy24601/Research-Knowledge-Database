@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2503.15168",
+  "doi": null,
+  "title": "World Models in Artificial Intelligence: Sensing, Learning, and Reasoning Like a Child",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "7c18d46ca7937911b3cf1a1b",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2503.15168v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.15168v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.15168",
+  "source_sha256": "910c704fd2166c5b06d478d52b055fc6cd690a229d730c15f6f715babf82defb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A review of the key research areas in the field of artificial intelligence.",
+    "research_problem": "Advancing beyond pattern recognition",
+    "research_question": "Advancing beyond pattern recognition",
+    "motivation": "enabling true reasoning in AI",
+    "novelty": "enabling true reasoning in AI",
+    "key_insight": "physics-informed learning, neurosymbolic learning, continual learning, causal inference",
+    "contributions": "enabling true reasoning in AI"
+  }
+}

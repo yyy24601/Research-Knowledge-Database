@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2509.07532",
+  "doi": null,
+  "title": "Uncertainty-Driven Hierarchical Sampling for Unbalanced Continual Malware Detection with Time-Series Update-Based Retrieval",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "uncertainty"
+  ],
+  "paper_id": "78dfa5f099f864812b90b8cd",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2509.07532v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.07532v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.07532",
+  "source_sha256": "04ca92f22a29c12af35dfa6649981d3c7c318b656fd0749559e077a89ddede35",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel uncertainty-guided CL framework for Android malware detection.",
+    "research_question": "A novel uncertainty-guided CL framework",
+    "motivation": "to improve the effectiveness of continuous learning",
+    "novelty": "A novel uncertainty-guided CL framework",
+    "conclusion": "A novel uncertainty-guided CL framework",
+    "research_gap": "A novel uncertainty-guided CL framework",
+    "key_insight": "A novel uncertainty-guided CL framework",
+    "contributions": "A novel uncertainty-guided CL framework",
+    "key_findings": "A novel uncertainty-guided CL framework"
+  }
+}

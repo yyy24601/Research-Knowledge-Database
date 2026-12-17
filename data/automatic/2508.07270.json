@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2508.07270",
+  "doi": null,
+  "title": "OpenHAIV: A Framework Towards Practical Open-World Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "761f8b92a68d48a4cbfe5252",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2508.07270v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.07270v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.07270",
+  "source_sha256": "531567dc1228f1f772a940885525926901528d41376decd0c8a1a5df6e7fc9a4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to address open-world learning"
+  }
+}

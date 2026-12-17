@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2510.27020",
+  "doi": null,
+  "title": "Incremental Human-Object Interaction Detection with Invariant Relation Representation Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "representation"
+  ],
+  "paper_id": "7b11d9e2fca7a6ae75c1c128",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2510.27020v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.27020v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.27020",
+  "source_sha256": "f2f70415d790110a42cbf915ea04ced39563e3f02ec451c55c1b171387d413ba",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel incremental relation distillation framework for detecting human-object interactions in open-world environments.",
+    "conclusion": "We propose a novel incremental relation distillation framework."
+  }
+}

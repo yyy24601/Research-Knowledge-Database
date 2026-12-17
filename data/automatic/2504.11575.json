@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2504.11575",
+  "doi": null,
+  "title": "MULTI-LF: A Continuous Learning Framework for Real-Time Malicious Traffic Detection in Multi-Environment Networks",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "7c5a6dfb5f387d411d09499f",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2504.11575v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.11575v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.11575",
+  "source_sha256": "5310c0cbabf313cece32fe3673e1c3c1e7ed5c49017c0889cbf1701a56a7c342",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose Multi-LF, a real-time continuous learning framework for real-time malicious traffic detection in heterogeneous network environments.",
+    "research_problem": "Multi-environment (M-En) detection",
+    "motivation": "To address the gap in M-En machine learning",
+    "key_findings": "A real-time continuous learning framework for real-time malicious traffic detection in heterogeneous network environments"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2502.06975",
+  "doi": null,
+  "title": "Position: Episodic Memory is the Missing Piece for Long-Term LLM Agents",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "7be833efd3279326b1a6efe2",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2502.06975v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.06975v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.06975",
+  "source_sha256": "d23110c932ee264bac2d4b822076d83f477235bcc903fd7cbd35e5593d8ec6fe",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A framework for long-term LLM agents.",
+    "research_problem": "The challenge of continually learning and retaining long-term knowledge",
+    "research_question": "The challenge of continually learning and retaining long-term knowledge",
+    "motivation": "to catalyze the development of long-term agents"
+  }
+}

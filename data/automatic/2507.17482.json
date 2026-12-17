@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2507.17482",
+  "doi": null,
+  "title": "LTLZinc: a Benchmarking Framework for Continual Learning and Neuro-Symbolic Temporal Reasoning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "786686b75ef52c2cba5a0a31",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2507.17482v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.17482v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.17482",
+  "source_sha256": "45746dde164e2bd82a3f56499038953e1aa5f01a58d476889e773742c9914e36",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to foster research towards unified temporal learning and reasoning frameworks"
+  }
+}

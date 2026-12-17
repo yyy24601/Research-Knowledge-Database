@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2503.20725",
+  "doi": null,
+  "title": "Continual learning via probabilistic exchangeable sequence modelling",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "7d6fa902e0234dbcbfb1cd70",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2503.20725v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.20725v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.20725",
+  "source_sha256": "121922b4a15b37eab184109876d9ed18078d019a658000e315982bf180e7d3cc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a probabilistic, neural process-based model that performs scalable and tractable Bayesian update and prediction."
+  }
+}

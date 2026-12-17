@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2406.03935",
+  "doi": "10.1093/mnras/staf1282",
+  "title": "Simulation-based Inference for Gravitational-waves from Intermediate-Mass Binary Black Holes in Real Noise",
+  "year": 2025,
+  "venue": "Monthly Notices of the Royal Astronomical Society",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "7dfcd8548a780e8a95cdd7bd",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2406.03935v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.03935v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.03935",
+  "source_sha256": "d13178e4eaa8dd00127dbc33913de30575ab0da68d6bb0438e516829ea22886e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A simulation-based inference technique for parameter estimation for intermediate-mass binary black holes.",
+    "research_problem": "A posterior density estimator trained using real gravitational-wave detector noise",
+    "research_question": "A posterior density estimator trained using real gravitational-wave detector noise",
+    "motivation": "A simulation-based Inference technique",
+    "novelty": "A posterior density estimator trained using real gravitational-wave detector noise",
+    "conclusion": "A posterior density estimator trained using real gravitational-wave detector noise",
+    "key_insight": "A posterior density estimator trained using real gravitational-wave detector noise",
+    "contributions": "A posterior density estimator trained using real gravitational-wave detector noise",
+    "methodology": "Simulation-based Inference techniques",
+    "key_findings": "A posterior density estimator trained using real gravitational-wave detector noise"
+  }
+}

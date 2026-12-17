@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2508.02123",
+  "doi": null,
+  "title": "Understanding the Essence: Delving into Annotator Prototype Learning for Multi-Class Annotation Aggregation",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "7ae0d79e355562705d4244ac",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2508.02123v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.02123v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.02123",
+  "source_sha256": "2e2cf8a3a2806887a0e4d063f5ff8b433ce88ba1ad319103dd251f058a994212",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel confusion-matrix-based method for estimating annotator expertise by prototyping.",
+    "research_question": "A novel confusion-matrix-based method, PTBCC",
+    "motivation": "A novel confusion-matrix-based method",
+    "novelty": "A novel confusion-matrix-based method, PTBCC",
+    "research_gap": "A novel confusion-matrix-based method, PTBCC"
+  }
+}

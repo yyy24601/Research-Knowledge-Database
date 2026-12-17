@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2502.01991",
+  "doi": null,
+  "title": "Can LLMs Assist Annotators in Identifying Morality Frames? -- Case Study on Vaccination Debate on Social Media",
+  "year": 2025,
+  "venue": "Proceedings of the 17th ACM Web Science Conference",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "78e9bf0fb08c8da65a008c07",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2502.01991v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.01991v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.01991",
+  "source_sha256": "ed3a9a8832e5556b34e2035ed36e8bfdc0cd66b221fd6a3765e3cd4e19bfdc2c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We use large language models to help human annotators identify morality frames in vaccination debates on social media.",
+    "research_problem": "identifying morality frames within vaccination debates on social media",
+    "research_question": "identifying morality frames within vaccination debates on social media",
+    "motivation": "to improve accuracy, reduce task difficulty, lower cognitive load",
+    "novelty": "Using large language models, LLMs can be used to help human annotators identify morality frames within vaccination debates on social media.",
+    "key_insight": "integrating LLMs into the annotation process",
+    "methodology": "Using large language models"
+  }
+}

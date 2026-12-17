@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2512.10150",
+  "doi": null,
+  "title": "Unforgotten Safety: Preserving Safety Alignment of Large Language Models with Continual Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "continual-learning",
+    "foundation-model",
+    "model-merging"
+  ],
+  "paper_id": "77f33eb6926ca27c008c6422",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2512.10150v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.10150v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.10150",
+  "source_sha256": "ce54616eddb44ca05b20842f2baccb060f038bf56096b73b82e9c2e65a1209de",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "preserving safety when fine-tuning",
+    "motivation": "To study the safety degradation that comes with adapting large language models to new tasks."
+  }
+}

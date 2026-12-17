@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2507.08031",
+  "doi": null,
+  "title": "Beyond Scale: Small Language Models are Comparable to GPT-4 in Mental Health Understanding",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "7b3dc39349b098ec05c919e3",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2507.08031v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.08031v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.08031",
+  "source_sha256": "52d988bf10b09627b1a78c446d77dcd99a3beaa34860e0cede29da63e636908d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We evaluate the mental health understanding capabilities of current Small Language Models against established LLMs on six mental health understanding tasks.",
+    "research_problem": "Benchmarking the mental health understanding capabilities of current Small Language Models against established LLMs",
+    "research_question": "The mental health understanding capabilities of current Small Language Models",
+    "motivation": "To evaluate the mental health understanding capabilities of current Small Language Models",
+    "novelty": "A systematic evaluation of mental health understanding capabilities of current Small Language Models.",
+    "conclusion": "We evaluate the mental health understanding capabilities of current Small Language Models against established LLM baselines.",
+    "research_gap": "A systematic evaluation of mental health understanding capabilities of current Small Language Models",
+    "key_insight": "A systematic evaluation of mental health understanding capabilities of current Small Language Models.",
+    "contributions": "Benchmarking the mental health understanding capabilities of current Small Language Models against established LLMs",
+    "methodology": "Benchmarking their performance against established LLM baselines",
+    "key_findings": "Benchmarking the mental health understanding capabilities of current Small Language Models against established LLMs"
+  }
+}

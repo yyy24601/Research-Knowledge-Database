@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2509.18762",
+  "doi": null,
+  "title": "When Long Helps Short: How Context Length in Supervised Fine-tuning Affects Behavior of Large Language Models",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "7a958b7caab597d9690747ff",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2509.18762v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.18762v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.18762",
+  "source_sha256": "18e1ed790369409d8f0596cfb2d3bb370d14acc847109c607b7706352e075b91",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We study the effects of long-context data length on short-context language models.",
+    "research_problem": "Long-context SFT improves short-context performance",
+    "motivation": "to investigate the effects of data length on LLM behavior",
+    "novelty": "Long-context SFT improves short-context performance",
+    "conclusion": "Long-context SFT improves short-context performance",
+    "key_insight": "Long-context SFT improves short-context performance",
+    "contributions": "Long-context SFT improves short-context performance",
+    "methodology": "Long-context SFT improves short-context performance",
+    "key_findings": "Long-context SFT improves short-context performance"
+  }
+}

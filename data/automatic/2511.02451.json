@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2511.02451",
+  "doi": null,
+  "title": "Merging Continual Pretraining Models for Domain-Specialized LLMs: A Case Study in Finance",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "7ca27aae10bdd329c497e71f",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2511.02451v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.02451v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.02451",
+  "source_sha256": "e8bbacba05569fc4cd0ea4edad0b0f60863d80ae15aa2e727e8feb287e4b302d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a three-stage evaluation of CPT model merging, focusing on knowledge recovery, complementarity, and emergence.",
+    "research_problem": "Merging domain-specific Continual Pre-training (CPT) \"experts\"",
+    "motivation": "to build multi-skill LLMs from experts in finance, math, and Japanese",
+    "novelty": "A three-stage evaluation of CPT model merging",
+    "key_insight": "Merging domain-specific Continual Pre-training (CPT) \"experts\"",
+    "contributions": "A framework for building multi-skill LLMs from existing assets",
+    "methodology": "Merging domain-specific Continual Pre-training (CPT) \"experts\"",
+    "key_findings": "A three-stage evaluation of CPT model merging"
+  }
+}

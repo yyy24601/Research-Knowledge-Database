@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2501.09290",
+  "doi": null,
+  "title": "Interoceptive Robots for Convergent Shared Control in Collaborative Construction Work",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "7a29f94cd6e97fcf69cfc918",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2501.09290v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.09290v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.09290",
+  "source_sha256": "e7d56fb24926cb9efba6cc095e6d288e0103a542ccf1df8a9ed2b3eeb7d9a5ea",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to build autonomous mobile robots with optimized efficiency and adaptive capabilities"
+  }
+}

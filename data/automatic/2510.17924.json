@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2510.17924",
+  "doi": null,
+  "title": "Efficient Toxicity Detection in Gaming Chats: A Comparative Study of Embeddings, Fine-Tuned Transformers and LLMs",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "77f9c2867080312c6a95c1bf",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2510.17924v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.17924v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.17924",
+  "source_sha256": "815716f2a025217ced5bd8e9bef5cbcc00ce1a8a6f1bfb74cfc76d441853832c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A comparative analysis of natural language processing methods for automated toxicity detection in online gaming chats.",
+    "research_problem": "A comparative analysis of Natural Language Processing methods for automated toxicity detection in online gaming chats",
+    "research_question": "A comprehensive comparative analysis of Natural Language Processing methods for automated toxicity detection in online gaming chats",
+    "motivation": "A comparative analysis of natural language processing methods for automated toxicity detection in online gaming chats",
+    "novelty": "A comprehensive comparative analysis of Natural Language Processing methods for automated toxicity detection in online gaming chats.",
+    "conclusion": "A comparative analysis of Natural Language Processing methods for automated toxicity detection in online gaming chats.",
+    "key_insight": "A comprehensive comparative analysis of Natural Language Processing methods for automated toxicity detection in online gaming chats.",
+    "contributions": "A comparative analysis of natural language processing methods for automated toxicity detection in online gaming chats",
+    "methodology": "A hybrid moderation system architecture",
+    "key_findings": "A hybrid moderation system architecture"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2502.01268",
+  "doi": null,
+  "title": "Resilient UAV Trajectory Planning via Few-Shot Meta-Offline Reinforcement Learning",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "meta-learning"
+  ],
+  "paper_id": "7a1057a53c6781ef90bce85c",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2502.01268v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.01268v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.01268",
+  "source_sha256": "6900ca4d47dc20ddd591146aa4a6699f87f5476c6e66a50a397153b2132dee83",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Few-shot meta-offline RL algorithm",
+    "research_question": "A novel, resilient, few-shot meta-offline RL algorithm",
+    "motivation": "to train RL models",
+    "novelty": "Few-shot meta-offline RL algorithm",
+    "research_gap": "A novel, resilient, few-shot meta-offline RL algorithm",
+    "key_insight": "A novel, resilient, few-shot meta-offline RL algorithm",
+    "contributions": "Few-shot meta-offline RL algorithm",
+    "methodology": "A novel, resilient, few-shot meta-offline RL algorithm"
+  }
+}

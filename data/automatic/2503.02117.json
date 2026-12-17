@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2503.02117",
+  "doi": null,
+  "title": "Parabolic Continual Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "757774c2e075df4d7714c7cd",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2503.02117v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.02117v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.02117",
+  "source_sha256": "7372636ce2c68694c0fea924d5cd95cf81c04fc6d624da2759d7c9a967827c01",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A new approach to continual learning",
+    "motivation": "A new approach to continual learning",
+    "contributions": "A new approach to continual learning"
+  }
+}

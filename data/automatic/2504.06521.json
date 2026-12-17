@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2504.06521",
+  "doi": null,
+  "title": "DUKAE: DUal-level Knowledge Accumulation and Ensemble for Pre-Trained Model-Based Continual Learning",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "foundation-model"
+  ],
+  "paper_id": "79788aa1df80faa0ba02d6a6",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2504.06521v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.06521v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.06521",
+  "source_sha256": "f5cd7987c408125f99c0c17d23f98e9c0fe7b339aa069402c839ede556ea387f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A method for DUal-level Knowledge Accumulation and Ensemble",
+    "research_problem": "DUal-level Knowledge Accumulation and Ensemble",
+    "research_question": "DUal-level Knowledge Accumulation and Ensemble",
+    "motivation": "to learn new knowledge",
+    "key_insight": "DUal-level Knowledge Accumulation and Ensemble",
+    "contributions": "DUAL-level Knowledge Accumulation and Ensemble"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2502.15696",
+  "doi": null,
+  "title": "Integrating Domain Knowledge into Large Language Models for Enhanced Fashion Recommendations",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "7e43b06f9f39cfb264a111bd",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2502.15696v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.15696v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.15696",
+  "source_sha256": "76b897c42da9e270271b41431d138d24f4bb70e4fd51b3bfe13935127493150e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel fashion ensemble model that can be used to provide personalized fashion advice while retaining domain knowledge.",
+    "research_problem": "Fashion Large Language Model",
+    "research_question": "The Fashion Large Language Model (FLLM)",
+    "motivation": "to improve fashion ensemble methods",
+    "conclusion": "We introduce the Fashion Large Language Model (FLLM)",
+    "key_insight": "Fashion Large Language Model",
+    "contributions": "A novel fashion ensemble model",
+    "key_findings": "The Fashion Large Language Model (FLLM) surpasses existing models in accuracy, interpretability, and few-shot learning capabilities"
+  }
+}

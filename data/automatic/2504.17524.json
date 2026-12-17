@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2504.17524",
+  "doi": null,
+  "title": "ESDiff: Encoding Strategy-inspired Diffusion Model with Few-shot Learning for Color Image Inpainting",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "7701ba8590c0b38a0a523618",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2504.17524v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.17524v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.17524",
+  "source_sha256": "4a1613464f78b2320591fe00b46cc22b087379a5fd534079059ce7fbe84ef162",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "methodology": "encoding strategy-inspired diffusion model"
+  }
+}

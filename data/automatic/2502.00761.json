@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2502.00761",
+  "doi": null,
+  "title": "FIRE: Flexible Integration of Data Quality Ratings for Effective Pre-Training",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "76542a17e7426dac77e849b2",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2502.00761v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.00761v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.00761",
+  "source_sha256": "a75107b4034eeabee2c80d24f2f4da1bc88c996bb112e598dc61c8e24a6769b8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve pretraining efficiency of large language models",
+    "conclusion": "FIRE improves pretraining efficiency of large language models"
+  }
+}
