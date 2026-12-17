@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2605.17530",
+  "doi": "10.3390/app16104589",
+  "title": "Few-Shot Network Intrusion Detection Using Online Triplet Mining",
+  "year": 2026,
+  "venue": "Applied Sciences",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "e479f0a7d3f57c5614f571ca",
+  "source_catalog_revision": "74d8840bbb0b222c8eabd6c57399e2b018f31cb3",
+  "source_url": "https://doi.org/10.3390/app16104589",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.3390/app16104589",
+  "source_provider": "crossref",
+  "source_identifier": "10.3390/app16104589",
+  "source_sha256": "82c4247567404e6dc2ecd202be4424e0367003047f85bcf262fdaf0279d9682d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A few-shot classification model with a KNN classifier",
+    "motivation": "to train an effective classification model",
+    "novelty": "competitive with existing methods",
+    "conclusion": "A few-shot binary classification model is able to perform few-shot classification",
+    "research_gap": "state-of-the-art approaches",
+    "methodology": "Online triplet mining and a KNN classifier"
+  }
+}

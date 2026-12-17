@@ -2,7 +2,7 @@
 
 Machine candidates are not reviewed. Missing fields are unknown.
 
-Distinct cards: 5038; focus-topic candidates: 5028; intersection candidates: 631; minimum screening fields: 836.
+Distinct cards: 5039; focus-topic candidates: 5029; intersection candidates: 631; minimum screening fields: 836.
 
 [Detailed progress and field coverage](data/progress.json)
 
@@ -3476,6 +3476,7 @@ Distinct cards: 5038; focus-topic candidates: 5028; intersection candidates: 631
 | Bridging Data Trials and Task Barriers: A Unified Framework for Sketch Biometric Identification | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://arxiv.org/abs/2605.17367v1) |
 | Learning Faster with Better Tokens: Parameter-Efficient Vocabulary Adaptation for Specialized Text Summarization | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2605.17379v1) |
 | Rethinking Side-Channel Analysis: Automated Discovery and Analysis of Side-Channel Leakage with LLM-Assisted Agents | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2605.17406v1) |
+| Few-Shot Network Intrusion Detection Using Online Triplet Mining | abstract | machine_candidate_unreviewed | 6 | [Abstract](https://doi.org/10.3390/app16104589) |
 | Stable Routing for Mixture-of-Experts in Class-Incremental Learning | abstract | machine_candidate_unreviewed | 10 | [Abstract](https://arxiv.org/abs/2605.17571v1) |
 | MoASE++: Mixture of Activation Sparsity Experts with Domain-Adaptive On-policy Distillation for Continual Test Time Adaptation | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2605.17743v1) |
 | Geometric Prototype Learning in Quantum Hilbert Space with Matrix Product States | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2605.17895v1) |
