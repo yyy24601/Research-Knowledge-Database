@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2410.01724",
+  "doi": null,
+  "title": "Auto-Demo Prompting: Leveraging Generated Outputs as Demonstrations for Enhanced Batch Prompting",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "906a5efd21accb7961653978",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2410.01724v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2410.01724v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2410.01724",
+  "source_sha256": "3d3869018502ce851d754077a9dc922f639cfcaa34fc56c940e49194f3dbf060",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel approach to batch prompting that leverages prior outputs to optimize the model's internal representations.",
+    "motivation": "To improve computational efficiency",
+    "research_gap": "A novel approach to batch prompting"
+  }
+}

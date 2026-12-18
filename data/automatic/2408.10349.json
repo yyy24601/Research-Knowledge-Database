@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2408.10349",
+  "doi": null,
+  "title": "AIR: Analytic Imbalance Rectifier for Continual Learning",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "8b25d9b0275d67ac30e376f5",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2408.10349v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2408.10349v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2408.10349",
+  "source_sha256": "9644ec833b4c293865420ae7e705fced7306df3f9390e8e7825a7280d1c76e1e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose an analytic imbalance rectifier algorithm for real-world continuous learning.",
+    "research_problem": "A analytic imbalance rectifier algorithm for real-world CL",
+    "research_question": "A analytic imbalance rectifier algorithm for real-world CL",
+    "motivation": "A new approach to real-world continuous learning",
+    "conclusion": "We propose an analytic imbalance rectifier algorithm for real-world CL.",
+    "research_gap": "A new analytic imbalance rectifier algorithm for real-world continuous learning",
+    "key_insight": "A analytic imbalance rectifier algorithm for real-world CL",
+    "contributions": "A reweighting module for each class in the loss function",
+    "methodology": "A analytic imbalance rectifier algorithm for real-world CL",
+    "key_findings": "A new analytic imbalance rectifier algorithm for real-world continuous learning"
+  }
+}

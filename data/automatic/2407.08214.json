@@ -1,0 +1,41 @@
+{
+  "arxiv_id": "2407.08214",
+  "doi": null,
+  "title": "Towards stable training of parallel continual learning",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "continual-learning",
+    "gradient-conflict"
+  ],
+  "paper_id": "8e7084a67782632490d2a81b",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2407.08214v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.08214v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.08214",
+  "source_sha256": "06d84cd8122c7d8cbdaa425b1c4fa78de9b23fc2e972d084d669e8f486711dfe",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Stable Parallel Continual Learning (SPCL) improves the training stability of PCL for both forward and backward propagation.",
+    "research_problem": "Stable Parallel Continual Learning",
+    "research_question": "Stable Parallel Continual Learning",
+    "motivation": "to improve training stability",
+    "novelty": "Stable Parallel Continual Learning",
+    "conclusion": "Stable Parallel Continual Learning (SPCL) improves the training stability of PCL for both forward and backward propagation",
+    "research_gap": "Stable Parallel Continual Learning",
+    "key_insight": "Stable Parallel Continual Learning",
+    "contributions": "Stable Parallel Continual Learning",
+    "methodology": "Stable Parallel Continual Learning",
+    "key_findings": "Stable Parallel Continual Learning"
+  }
+}

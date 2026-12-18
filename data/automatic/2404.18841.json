@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2404.18841",
+  "doi": null,
+  "title": "Deep orthogonal decomposition: a continuously adaptive data-driven approach to model order reduction",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "912c3c5247b407227b573d4f",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2404.18841v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.18841v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.18841",
+  "source_sha256": "197b84f0c470256c19cfaaa9c471f6ac2a7d3e4b6f2d1e9a7b762db142ef3a8e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "dimensionality reduction and reduced order modeling"
+  }
+}

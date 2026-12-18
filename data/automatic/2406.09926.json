@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2406.09926",
+  "doi": null,
+  "title": "POWN: Prototypical Open-World Node Classification",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "937ac964f623b0eaaf2133c2",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2406.09926v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.09926v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.09926",
+  "source_sha256": "4a218e7102f7830a72dff8a415daeb4115b05b27a00a7623a796df6ae93da4c9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Prototypical Open-World Learning for Node Classification",
+    "research_question": "The problem of textittrue open-world semi-supervised node classification",
+    "motivation": "to improve node classification",
+    "novelty": "Prototypical Open-World Learning for Node Classification",
+    "conclusion": "Prototypical Open-World Learning for Node Classification",
+    "research_gap": "Prototypical Open-World Learning for Node Classification",
+    "key_insight": "Prototypical Open-World Learning for Node Classification",
+    "contributions": "Prototypical Open-World Learning for Node Classification",
+    "methodology": "Prototypical Open-World Learning for Node Classification",
+    "key_findings": "Prototypical Open-World Learning for Node Classification"
+  }
+}

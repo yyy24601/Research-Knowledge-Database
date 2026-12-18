@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2404.04476",
+  "doi": null,
+  "title": "DELTA: Decoupling Long-Tailed Online Continual Learning",
+  "year": 2024,
+  "venue": "CVPR Workshop",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "9450b75e1881e155e670ed32",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2404.04476v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.04476v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.04476",
+  "source_sha256": "7ef7766b8329c5927173aef1c64c0cb93dd15b96ba767b51e80a2775b0d53aa1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a decoupled learning approach to improve learning representations and mitigate catastrophic forgetting.",
+    "motivation": "A significant challenge in achieving ubiquitous Artificial Intelligence",
+    "conclusion": "DELTA improves learning outcomes and successfully mitigates catastrophic forgetting"
+  }
+}

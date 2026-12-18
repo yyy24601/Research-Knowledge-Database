@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2404.09022",
+  "doi": null,
+  "title": "Navigating the Landscape of Large Language Models: A Comprehensive Review and Analysis of Paradigms and Fine-Tuning Strategies",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "multi-task-learning"
+  ],
+  "paper_id": "92f90730de888fc1f3c7ea1e",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2404.09022v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.09022v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.09022",
+  "source_sha256": "6291536bb4a02f23b047214d5dccefa55a2fa94a5f5c37e4e22d008a65a8e2d9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "a comprehensive review of fine-tuning methods for large models",
+    "conclusion": "a comprehensive review of fine-tuning methods for large models",
+    "key_insight": "a comprehensive review of fine-tuning methods for large models",
+    "contributions": "A comprehensive review of fine-tuning methods for large models"
+  }
+}

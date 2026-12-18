@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2403.13369",
+  "doi": "10.1017/nlp.2024.52",
+  "title": "Clinical information extraction for Low-resource languages with Few-shot learning using Pre-trained language models and Prompting",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "8eafeafb791dea32bfee4485",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2403.13369v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.13369v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.13369",
+  "source_sha256": "7f78675d8ce673ca0bf4d82d7966453d55cda8f1ba71506f20b1033e4d7354f5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A systematic evaluation of domain-adapted language models in a low-resource setting.",
+    "research_problem": "A systematic evaluation of domain-adapted language models in a low-resource setting",
+    "research_question": "A systematic evaluation of domain-adapted pretrained language models in a low-resource setting",
+    "motivation": "to evaluate domain-adapted language models",
+    "novelty": "A lightweight domain-adapted pretrained model outperforms a traditional classification model by 30.5% accuracy.",
+    "research_gap": "A systematic evaluation of domain-adapted language models in a low-resource setting",
+    "key_insight": "domain-adapted pretrained language models",
+    "contributions": "A systematic evaluation of domain-adapted language models",
+    "methodology": "domain-adapted pretrained language models",
+    "key_findings": "A lightweight domain-adapted pretrained model outperforms a traditional classification model by 30.5% accuracy"
+  }
+}

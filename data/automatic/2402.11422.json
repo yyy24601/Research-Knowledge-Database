@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2402.11422",
+  "doi": null,
+  "title": "Mitigating Catastrophic Forgetting in Multi-domain Chinese Spelling Correction by Multi-stage Knowledge Transfer Framework",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "transfer"
+  ],
+  "paper_id": "8f62aa25250bcfb554e81274",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2402.11422v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.11422v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.11422",
+  "source_sha256": "774db8142535c3be79d94eddd580f719a8f9332f78a60681ae377bf8be892421",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel model-agnostic Multi-stage Knowledge Transfer framework",
+    "research_question": "A novel model-agnostic Multi-stage Knowledge Transfer framework",
+    "novelty": "A novel model-agnostic Multi-stage Knowledge Transfer framework",
+    "research_gap": "A novel model-agnostic Multi-stage Knowledge Transfer framework",
+    "key_insight": "A novel model-agnostic Multi-stage Knowledge Transfer framework",
+    "contributions": "A novel model-agnostic Multi-stage Knowledge Transfer framework",
+    "methodology": "A novel model-agnostic Multi-stage Knowledge Transfer (MKT) framework",
+    "key_findings": "The effectiveness of our proposed method"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2402.12913",
+  "doi": null,
+  "title": "OPDAI at SemEval-2024 Task 6: Small LLMs can Accelerate Hallucination Detection with Weakly Supervised Data",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "91c852b7470c9efce19750bc",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2402.12913v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.12913v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.12913",
+  "source_sha256": "bf41c4b6a8e1f28cc97d1a1a0ba1294823073457cddf5a0b07642751bc9a33d4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A unified system for hallucination detection of LLMs.",
+    "research_problem": "A unified system for hallucination detection of LLMs",
+    "research_question": "A unified system for hallucination detection of LLMs",
+    "motivation": "A unified system for hallucination detection of LLMs",
+    "novelty": "A unified system for hallucination detection of LLMs",
+    "conclusion": "A unified system for hallucination detection of LLMs",
+    "key_insight": "A unified system for hallucination detection of LLMs",
+    "contributions": "A unified system for hallucination detection of LLMs",
+    "methodology": "A unified system for hallucination detection of LLMs",
+    "key_findings": "A unified system for hallucination detection of LLMs"
+  }
+}

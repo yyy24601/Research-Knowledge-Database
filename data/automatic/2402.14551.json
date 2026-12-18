@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2402.14551",
+  "doi": null,
+  "title": "CLCE: An Approach to Refining Cross-Entropy and Contrastive Learning for Optimized Learning Fusion",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "94bee75c9f387f1b6460e7ef",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2402.14551v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.14551v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.14551",
+  "source_sha256": "d30a28e53799b9d5b9880495087b8cdac126b6b1f5862babe9eabf1620c513e8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel approach to contrastive learning that integrates label-aware contrastive learning with CE.",
+    "motivation": "to improve model generalization and stability",
+    "research_gap": "A novel approach named CLCE"
+  }
+}

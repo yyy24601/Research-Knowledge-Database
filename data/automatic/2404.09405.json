@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2404.09405",
+  "doi": null,
+  "title": "Few-shot Name Entity Recognition on StackOverflow",
+  "year": 2024,
+  "venue": "9th International Conference on Intelligent Computing and Signal Processing (ICSP)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "meta-learning"
+  ],
+  "paper_id": "8c11b42d23fcd011b0341f50",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2404.09405v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.09405v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.09405",
+  "source_sha256": "94d94bbf2c777b81d15ed5f175b89ac9213db228ade84e29a1cf2bd7a2883008",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose RoBERTa+MAML, a few-shot named entity recognition method leveraging meta-learning.",
+    "research_problem": "A few-shot named entity recognition method leveraging meta-learning",
+    "research_question": "A few-shot named entity recognition (NER) method leveraging meta-learning",
+    "motivation": "A few-shot named entity recognition method leveraging meta-learning",
+    "novelty": "A few-shot named entity recognition (NER) method leveraging meta-learning",
+    "research_gap": "A few-shot named entity recognition (NER) method leveraging meta-learning",
+    "key_insight": "A few-shot named entity recognition method leveraging meta-learning",
+    "contributions": "A few-shot named entity recognition method leveraging meta-learning",
+    "key_findings": "A few-shot named entity recognition method leveraging meta-learning"
+  }
+}

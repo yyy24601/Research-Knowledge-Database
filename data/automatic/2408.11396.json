@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2408.11396",
+  "doi": null,
+  "title": "MoE-LPR: Multilingual Extension of Large Language Models through Mixture-of-Experts with Language Priors Routing",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model",
+    "modular"
+  ],
+  "paper_id": "93e26d80d27d08bb416fe791",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2408.11396v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2408.11396v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2408.11396",
+  "source_sha256": "acc70e7ff1d6e4bb456b1a2d5e89b7366ad1ad9d2a48e085567b013254ffdedb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a method called MoE-LPR to alleviate the problem of balancing language expansion while preventing forgetting.",
+    "research_problem": "A method to improve multilingual language capabilities",
+    "motivation": "to improve multilingual knowledge",
+    "novelty": "MoE-LPR outperforms other post-pretraining methods",
+    "research_gap": "A method to improve multilingual knowledge"
+  }
+}

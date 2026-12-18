@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2402.16674",
+  "doi": null,
+  "title": "ConSept: Continual Semantic Segmentation via Adapter-based Vision Transformer",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "9220be1be9d5271d02312a84",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2402.16674v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.16674v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.16674",
+  "source_sha256": "3d8eb5aac60ddd217f76f54a86001fe6422b8bf868f9ea3c5e3c9d80138eb6d3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose Continual semantic Segmentation via Adapter-based ViT, namely ConSept.",
+    "research_problem": "Continual semantic segmentation via Adapter-based ViT",
+    "research_question": "Continual semantic segmentation via Adapter-based ViT",
+    "novelty": "Continual semantic segmentation via Adapter-based ViT",
+    "conclusion": "Continual semantic segmentation via Adapter-based ViT",
+    "research_gap": "Continual semantic segmentation via Adapter-based ViT",
+    "key_insight": "Continual semantic segmentation via Adapter-based ViT",
+    "contributions": "Continual semantic segmentation via Adapter-based ViT",
+    "key_findings": "Continual semantic segmentation via Adapter-based ViT"
+  }
+}

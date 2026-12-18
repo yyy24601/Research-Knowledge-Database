@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2405.09055",
+  "doi": null,
+  "title": "A safety realignment framework via subspace-oriented model fusion for large language models",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "foundation-model",
+    "model-merging"
+  ],
+  "paper_id": "952e68f1b8f680320f85b014",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2405.09055v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.09055v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.09055",
+  "source_sha256": "6846133ca80338da912ae75ec52e30bf3e04529e7c6e412a12ba55986c7c74c3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a safety realignment framework through subspace-oriented model fusion (SOMF) to combine the safeguard capabilities of initial fine-tuned model and the current fine-tuned model into a realigne",
+    "research_problem": "Safety realignment framework through subspace-oriented model fusion",
+    "research_question": "A safety realignment framework through subspace-oriented model fusion",
+    "novelty": "A safety realignment framework through subspace-oriented model fusion",
+    "conclusion": "We propose a safety realignment framework through subspace-oriented model fusion (SOMF)",
+    "research_gap": "A safety realignment framework through subspace-oriented model fusion",
+    "key_insight": "Safety realignment framework through subspace-oriented model fusion",
+    "methodology": "A safety realignment framework through subspace-oriented model fusion",
+    "key_findings": "A safety realignment framework through subspace-oriented model fusion"
+  }
+}

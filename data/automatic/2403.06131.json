@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2403.06131",
+  "doi": null,
+  "title": "PPFedIT: Towards Privacy-Preserving Federated Instruction Tuning with Few-shot Local Examples",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "9549974ee65c7b808a5fecb4",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2403.06131v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.06131v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.06131",
+  "source_sha256": "7c4a650118a138dad925820ad50090db71a5d00f26d9304d113d2ea36dd91436",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "PPFedIT improves model performance and privacy protection in federated few-shot learning",
+    "contributions": "PPFedIT improves model performance and privacy protection in federated few-shot learning"
+  }
+}

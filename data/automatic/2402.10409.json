@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2402.10409",
+  "doi": null,
+  "title": "Understanding Survey Paper Taxonomy about Large Language Models via Graph Representation Learning",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "8c0259333f11501414819323",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2402.10409v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.10409v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.10409",
+  "source_sha256": "ceb9b4f3c38b8eaff15ce9be81108c689f4ca57d1d3550905dafab0474192734",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To help researchers synthesize the new research"
+  }
+}

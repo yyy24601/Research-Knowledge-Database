@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2401.12681",
+  "doi": null,
+  "title": "Non-Neighbors Also Matter to Kriging: A New Contrastive-Prototypical Learning",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "92f7d6ce0e2e55851bb453d3",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2401.12681v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2401.12681v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2401.12681",
+  "source_sha256": "07fb2e553e9970b4f5633d5ab627bdfaee03edf3d4609ae0fc709d7da7392587",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a pre-trained paradigm for Kriging by introducing a neighboring contrastive module and a prototypical module.",
+    "research_problem": "Contrastive-Prototypical'' self-supervised learning for Kriging",
+    "motivation": "to improve the performance of Kriging",
+    "key_insight": "Contrastive-Prototypical self-supervised learning for Kriging"
+  }
+}

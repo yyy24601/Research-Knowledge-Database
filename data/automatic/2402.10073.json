@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2402.10073",
+  "doi": null,
+  "title": "Both Matter: Enhancing the Emotional Intelligence of Large Language Models without Compromising the General Intelligence",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "8ba34c6c7f4bf61daa16f2c5",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2402.10073v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.10073v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.10073",
+  "source_sha256": "1ef0cb6ca855910e715c712a6c244b331a5b370f48d8c41660280dfed38889f9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel Emotional Intelligence Enhancement Method (textbfMoEI) is proposed to enhance EI of LLMs without compromise their GI.",
+    "motivation": "to improve user interaction experience"
+  }
+}

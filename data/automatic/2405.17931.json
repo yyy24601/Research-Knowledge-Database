@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2405.17931",
+  "doi": null,
+  "title": "Online Merging Optimizers for Boosting Rewards and Mitigating Tax in Alignment",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "923e51e34e5b93faa78b9a46",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2405.17931v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.17931v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.17931",
+  "source_sha256": "cede5c685f911bca85cd65517693190d740e5e605b7e5b0a45038922df584a43",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new approach to RLHF by integrating the RL policy and SFT model parameters at each optimization step.",
+    "novelty": "We propose integrating the RL policy and SFT model parameters at each optimization step in Reinforcement Learning from Human Feedback to continuously regulate the training direction, introducing the Online Merging Optimizer.",
+    "conclusion": "We propose integrating the RL policy and SFT model parameters at each optimization step in Reinforcement Learning from Human Feedback to continuously regulate the training direction, introducing the Online Merging Optimizer.",
+    "key_findings": "We propose integrating the RL policy and SFT model parameters at each optimization step in Reinforcement Learning from Human Feedback to continuously regulate the training direction, introducing the Online Merging Optimizer."
+  }
+}

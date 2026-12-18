@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2403.11537",
+  "doi": null,
+  "title": "Semantic Prompting with Image-Token for Continual Learning",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "parameter-efficient"
+  ],
+  "paper_id": "93b15a4b6e14845d8fd7f6a3",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2403.11537v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.11537v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.11537",
+  "source_sha256": "d01fe83f1f90718d6646a7811ebcbe117d4cc36b08e1a028b11d1f79f193eb57",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose I-Prompt, a task-agnostic approach based on semantic prompt matching and image token-level prompting.",
+    "motivation": "A task-agnostic approach to task-agnostic learning",
+    "key_findings": "A task-agnostic approach to task-agnostic learning"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2405.01263",
+  "doi": null,
+  "title": "An Online Gradient-Based Caching Policy with Logarithmic Complexity and Regret Guarantees",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "946eec38700c0a0ac330d9d3",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2405.01263v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.01263v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.01263",
+  "source_sha256": "8dd44c7106ac216e9b7f975a7c1f3e5c5a3ae32599bcb4e231ecd0556646423c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a gradient-based online caching policy that achieves groundbreaking computational complexity relative to catalog size, while also providing regret guarantees.",
+    "research_problem": "algorithm that is robust to varying traffic patterns",
+    "research_question": "A new variant of the gradient-based online caching policy",
+    "motivation": "to test a new class of policies",
+    "novelty": "gradient-based online caching policy that achieves groundbreaking computational complexity relative to catalog size, while also providing regret guarantees",
+    "key_insight": "gradient-based online caching policy",
+    "methodology": "gradient-based online caching policy"
+  }
+}

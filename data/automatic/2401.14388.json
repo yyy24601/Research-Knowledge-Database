@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2401.14388",
+  "doi": null,
+  "title": "Smooth Ranking SVM via Cutting-Plane Method",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "8e07196f44dcb5d8d8b3f789",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2401.14388v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2401.14388v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2401.14388",
+  "source_sha256": "e44b5385fa2f63583773994db71904012540f143d7df328982e85fc9c50e0e00",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A prototype learning approach that relies on cutting-plane method"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2312.01795",
+  "doi": null,
+  "title": "Distributed Continual Learning with CoCoA in High-dimensional Linear Regression",
+  "year": 2024,
+  "venue": "IEEE Transactions on Signal Processing",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "continual-learning",
+    "transferability-estimation"
+  ],
+  "paper_id": "9012a366186699da707b7089",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2312.01795v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2312.01795v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2312.01795",
+  "source_sha256": "9f5a5e5608e7e4a05aeabd3e6357ab1ba0c95dce08281bd6860e2f71ef85cc00",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "We investigate the continual learning problem from a distributed estimation perspective."
+  }
+}

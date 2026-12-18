@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2409.00021",
+  "doi": null,
+  "title": "TACOS: Task Agnostic Continual Learning in Spiking Neural Networks",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "981f58de1c3ddadf4e4be153",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2409.00021v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.00021v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.00021",
+  "source_sha256": "515988a227fe052b96430f636d77c9a456276ab6303b157e3540937f09fe3979",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To improve machine learning",
+    "conclusion": "TACOS outperforms existing regularization techniques in domain-incremental learning scenarios",
+    "contributions": "synaptic consolidation and metaplasticity",
+    "key_findings": "TACOS outperforms existing regularization techniques in domain-incremental learning scenarios"
+  }
+}

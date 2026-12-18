@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2412.14075",
+  "doi": null,
+  "title": "Online MDP with Transition Prototypes: A Robust Adaptive Approach",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "online-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "926457e03d3aefab49b07aae",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2412.14075v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2412.14075v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2412.14075",
+  "source_sha256": "5ab4de630e7c02dc36afc6afccd24824ced4470913e40a23e120e7c111513ed5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A robust Markov Decision Process",
+    "research_question": "A robust Markov Decision Process",
+    "motivation": "to improve decision-making under uncertainty",
+    "novelty": "A robust Markov Decision Process",
+    "conclusion": "We provide a sublinear regret of the subsequent optimal robust policy.",
+    "key_insight": "A robust Markov Decision Process",
+    "contributions": "A robust Markov Decision Process",
+    "methodology": "A robust Markov Decision Process",
+    "key_findings": "A robust Markov Decision Process"
+  }
+}

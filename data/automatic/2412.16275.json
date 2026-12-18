@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2412.16275",
+  "doi": null,
+  "title": "LEARN: A Unified Framework for Multi-Task Domain Adapt Few-Shot Learning",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "92fbaab89cb6a9de2dc872a8",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2412.16275v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2412.16275v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2412.16275",
+  "source_sha256": "466348293b751234bd98ff8604b87a2e7049a771aeb641ba61abc7b105fb220e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "few-shot learning and domain adaptation",
+    "motivation": "to combine domain adaptation for few-shot learning",
+    "novelty": "domain adaptation for the few-shot learning setting",
+    "key_findings": "domain adaptation for few-shot learning"
+  }
+}

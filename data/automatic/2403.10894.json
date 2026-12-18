@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2403.10894",
+  "doi": null,
+  "title": "Towards Robustness and Diversity: Continual Learning in Dialog Generation with Text-Mixup and Batch Nuclear-Norm Maximization",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "8c4ecd8dee383b194390adf6",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2403.10894v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.10894v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.10894",
+  "source_sha256": "0bc09d3f9c8e5f2449665e54bf02c177be160c8d0eb49b8da56cea40b03ad157",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel method for continuous learning of language models.",
+    "research_problem": "A novel method that 1) uses textitText-Mixup as data augmentation to avoid model overfitting on replay memory 2) leverages Batch-Nuclear Norm Maximization (BNNM)",
+    "research_question": "A novel method that 1) uses textitText-Mixup as data augmentation to avoid model overfitting on replay memory 2) leverages Batch-Nuclear Norm Maximization (BNNM)",
+    "motivation": "A novel method for continuous learning of language model",
+    "novelty": "A novel method that 1) uses textitText-Mixup as data augmentation to avoid model overfitting on replay memory 2) leverages Batch-Nuclear Norm Maximization (BNNM)",
+    "conclusion": "A novel method that 1) uses textitText-Mixup as data augmentation to avoid model overfitting on replay memory 2) leverages Batch-Nuclear Norm Maximization (BNNM)",
+    "research_gap": "A novel method that 1) uses textitText-Mixup as data augmentation to avoid model overfitting on replay memory 2) leverages Batch-Nuclear Norm Maximization (BNNM)",
+    "key_insight": "A novel method that 1) uses textitText-Mixup as data augmentation to avoid model overfitting on replay memory 2) leverages Batch-Nuclear Norm Maximization (BNNM)",
+    "contributions": "A novel method for continuous learning of language model",
+    "methodology": "A novel method that 1) uses textitText-Mixup as data augmentation to avoid model overfitting on replay memory 2) leverages Batch-Nuclear Norm Maximization (BNNM)",
+    "key_findings": "A novel method that 1) uses textitText-Mixup as data augmentation to avoid model overfitting on replay memory 2) leverages Batch-Nuclear Norm Maximization (BNNM)"
+  }
+}

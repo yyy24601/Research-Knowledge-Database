@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2403.13834",
+  "doi": null,
+  "title": "Few-shot Learning on Heterogeneous Graphs: Challenges, Progress, and Prospects",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "8e7274e90dd0437d87841794",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2403.13834v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.13834v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.13834",
+  "source_sha256": "162047d409fa7713568f972e8be7b2ad6784590f766ec8c37280b9719126369e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A comprehensive review of existing few-shot learning on heterogeneous graphs.",
+    "research_problem": "Few-shot learning on heterogeneous graphs",
+    "research_question": "A comprehensive review of existing few-shot learning on heterogeneous graphs",
+    "novelty": "A comprehensive review of existing few-shot learning on heterogeneous graphs",
+    "research_gap": "A comprehensive review of existing few-shot learning on heterogeneous graphs",
+    "key_insight": "A comprehensive review of existing few-shot learning on heterogeneous graphs",
+    "contributions": "A comprehensive review of existing few-shot learning on heterogeneous graphs",
+    "key_findings": "A comprehensive review of existing few-shot learning on heterogeneous graphs",
+    "future_work": "A comprehensive review of existing few-shot learning on heterogeneous graphs"
+  }
+}

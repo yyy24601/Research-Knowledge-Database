@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2404.10758",
+  "doi": null,
+  "title": "Watch Your Step: Optimal Retrieval for Continual Learning at Scale",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "8f56dd74fa37af31e15affc8",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2404.10758v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.10758v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.10758",
+  "source_sha256": "0829bbaa2fb65249648b905685d7beb8251cb616e686a9af94c894aa8c11ae53",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "selectively retrieving samples from the buffer",
+    "research_question": "The impact of duplicate replays on performance",
+    "motivation": "to explore the impact of duplicate replays on performance",
+    "key_insight": "A framework for evaluating selective retrieval strategies"
+  }
+}

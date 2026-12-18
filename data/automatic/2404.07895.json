@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2404.07895",
+  "doi": null,
+  "title": "Actionable forecasting as a determinant of function in noisy biological systems",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "94c1260ec1403ebc0b27084f",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2404.07895v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.07895v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.07895",
+  "source_sha256": "8afb0daf5b26ec184ae48262152b655c608df5bdb143bd8b41ca93ad5b8a309b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A general approach to predict actionable forecasting",
+    "motivation": "to develop a general approach to the adaptation dynamics with forecasting"
+  }
+}

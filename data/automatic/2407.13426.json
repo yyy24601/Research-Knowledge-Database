@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2407.13426",
+  "doi": null,
+  "title": "WiNet: Wavelet-based Incremental Learning for Efficient Medical Image Registration",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "96698823d4436900bae9d256",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2407.13426v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.13426v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.13426",
+  "source_sha256": "633a475f9199654286ef3499cee641b591fd0fa74f5af73a1da538f45b0a3c26",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the accuracy and speed of deep image registration"
+  }
+}

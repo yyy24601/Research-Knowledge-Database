@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2408.10503",
+  "doi": null,
+  "title": "Adaptive Knowledge Distillation for Classification of Hand Images using Explainable Vision Transformers",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "regularization"
+  ],
+  "paper_id": "9213c2e069f456be14fbec9f",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2408.10503v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2408.10503v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2408.10503",
+  "source_sha256": "db5c88cca6d4d23422d6dc45ae6cbdab3af08f4812d5ad5c1e9f008bd9022686",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel approach to classification of hand images using vision transformers.",
+    "research_problem": "A novel method for classification of hand images using vision transformers",
+    "novelty": "A novel approach to classification of hand images using vision transformers",
+    "key_insight": "A novel approach to classification of hand images using vision transformers",
+    "contributions": "A novel approach to classification of hand images"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2412.15270",
+  "doi": null,
+  "title": "Baichuan4-Finance Technical Report",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "962364fb55a322d193a7af38",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2412.15270v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2412.15270v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2412.15270",
+  "source_sha256": "5201ce1bbe4bd99a0f59e39bdb7203197f5daed0da1bd9d52add327bca4736f3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to foster community innovation in the financial LLM field"
+  }
+}

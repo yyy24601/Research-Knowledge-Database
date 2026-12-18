@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2405.10954",
+  "doi": null,
+  "title": "Multimodal CLIP Inference for Meta-Few-Shot Image Classification",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "meta-learning"
+  ],
+  "paper_id": "8f03f28621f80f6eb40a7bd3",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2405.10954v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.10954v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.10954",
+  "source_sha256": "d09fd960072a32201383d3ccdce4485d3841f2628468e4f4e1e9bdc696379da1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A multimodal foundation model for meta-few-shot learning",
+    "motivation": "to improve model robustness"
+  }
+}

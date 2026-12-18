@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2406.04630",
+  "doi": null,
+  "title": "Low-Resource Cross-Lingual Summarization through Few-Shot Learning with Large Language Models",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "953dec62a70b7e3aee9d0890",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2406.04630v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.04630v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.04630",
+  "source_sha256": "e6ea20d10554cfff9a23090fdb18d66d0d70f0fba0f0fddea1bddf5813373911",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Few-shot learning improves the XLS performance of large language models",
+    "research_question": "Few-shot learning improves the XLS performance of large language models",
+    "motivation": "Few-shot learning improves cross-lingual summarization performance",
+    "novelty": "Few-shot learning improves the XLS performance of large language models",
+    "conclusion": "Few-shot learning improves the XLS performance of large language models",
+    "research_gap": "Few-shot learning improves the XLS performance of large language models",
+    "key_insight": "Few-shot learning improves the XLS performance of large language models",
+    "contributions": "Few-shot learning improves cross-lingual summarization performance of large language models",
+    "methodology": "Few-shot learning improves the XLS performance of large language models",
+    "key_findings": "Few-shot learning improves the XLS performance of large language models",
+    "future_work": "Few-shot learning improves the XLS performance of large language models"
+  }
+}
