@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2409.09549",
+  "doi": null,
+  "title": "COMFORT: A Continual Fine-Tuning Framework for Foundation Models Targeted at Consumer Healthcare",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "41cce7aca4f4d19268826c54",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2409.09549v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.09549v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.09549",
+  "source_sha256": "64b048cdcfa01324f6b31c1819d2c502d29314963cf8b7bc5da5f9f4764a7725",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "COMFORT is a continuous fine-tuning framework for foundation models targeted at consumer healthcare."
+  }
+}

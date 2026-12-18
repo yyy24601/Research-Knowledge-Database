@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2408.07282",
+  "doi": null,
+  "title": "Consistency Based Weakly Self-Supervised Learning for Human Activity Recognition with Wearables",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "3f0c6b5a4ac3c8b7c8d58a52",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2408.07282v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2408.07282v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2408.07282",
+  "source_sha256": "001841e3ee27cecae0c5f02a93ce44e43ef1acecc8887a0c335a2fb92b68d8dc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A weakly self-supervised approach to human activity recognition",
+    "research_problem": "recognizing different types of human activities from sensor-based data",
+    "research_question": "recognizing different types of human activities from sensor-based data",
+    "motivation": "to improve human activity recognition",
+    "novelty": "A weakly self-supervised approach to human activity recognition",
+    "conclusion": "A weakly self-supervised approach to human activity recognition",
+    "research_gap": "A weakly self-supervised approach to human activity recognition",
+    "key_insight": "A weakly self-supervised approach to human activity recognition",
+    "contributions": "A weakly self-supervised approach to human activity recognition",
+    "methodology": "A weakly self-supervised approach to human activity recognition",
+    "key_findings": "A weakly self-supervised approach to human activity recognition"
+  }
+}

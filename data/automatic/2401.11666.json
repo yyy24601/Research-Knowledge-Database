@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2401.11666",
+  "doi": null,
+  "title": "P2DT: Mitigating Forgetting in task-incremental Learning with progressive prompt Decision Transformer",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "parameter-efficient",
+    "task-il"
+  ],
+  "paper_id": "3ca442380142bebaf1dc8adf",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2401.11666v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2401.11666v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2401.11666",
+  "source_sha256": "ffec35c35d9dff8b9d2b8c85f06399a8a2400428d5e3795fb7100a49e5581f13",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel solution - the Progressive Prompt Decision Transformer (P2DT).",
+    "motivation": "To improve a transformer-based model",
+    "novelty": "A novel solution - the Progressive Prompt Decision Transformer (P2DT)",
+    "conclusion": "We propose a novel solution - the Progressive Prompt Decision Transformer (P2DT).",
+    "key_insight": "A novel solution - the Progressive Prompt Decision Transformer (P2DT)"
+  }
+}

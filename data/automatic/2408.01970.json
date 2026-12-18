@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2408.01970",
+  "doi": null,
+  "title": "SR-CIS: Self-Reflective Incremental System with Decoupled Memory and Reasoning",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "3da31f72efadcb1a054c5abf",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2408.01970v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2408.01970v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2408.01970",
+  "source_sha256": "721c6de2ce3e479b74f706f938d22e7d203c04c80360ded8e353441593bae545",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose the Self-Reflective Complementary Incremental System (SR-CIS) to overcome the memory-based learning challenge of deep learning.",
+    "research_problem": "Self-Reflective Complementary Incremental System",
+    "motivation": "To handle this challenge",
+    "novelty": "Self-Reflective Complementary Incremental System",
+    "conclusion": "We propose the Self-Reflective Complementary Incremental System (SR-CIS)",
+    "key_insight": "Self-Reflective Complementary Incremental System",
+    "contributions": "Self-Reflective Complementary Incremental System",
+    "methodology": "Self-Reflective Complementary Incremental System",
+    "key_findings": "Self-Reflective Complementary Incremental System"
+  }
+}

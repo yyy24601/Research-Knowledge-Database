@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2403.11373",
+  "doi": null,
+  "title": "Reconstruct before Query: Continual Missing Modality Learning with Decomposed Prompt Collaboration",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "3d4c1690793b2f963fefb860",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2403.11373v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.11373v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.11373",
+  "source_sha256": "f3e9303451d368163737ba75ec3dc1a30e98036ecfc235313d0cef38ee0f4278",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a framework for Continual Missing Modality Learning (CMML) to improve the performance of pre-trained LMMs by utilizing multi-modal knowledge from pre-trained LMMs.",
+    "research_problem": "Continual Missing Modality Learning",
+    "research_question": "Continual Missing Modality Learning"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2410.15126",
+  "doi": null,
+  "title": "MELT: Materials-aware Continued Pre-training for Language Model Adaptation to Materials Science",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "3e463b2db63c3729523dd72c",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2410.15126v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2410.15126v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2410.15126",
+  "source_sha256": "e324724c0310128e239e9e9eb9bbea0d1a79578cf136b4bf245ebde82c21c7a1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to efficiently adapt the pre-trained language models for materials science",
+    "novelty": "MELT (MatEriaLs-aware continued pre-Training)",
+    "contributions": "MELT enables PLMs to effectively represent materials entities"
+  }
+}

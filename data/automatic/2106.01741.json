@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2106.01741",
+  "doi": "10.3233/aic-230040",
+  "title": "Lifetime policy reuse and the importance of task capacity",
+  "year": 2024,
+  "venue": "AI Communications",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "3ecdce3233b6d6522f6695bc",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2106.01741v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2106.01741v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2106.01741",
+  "source_sha256": "c949b5d84e807ae5f2d19dd8ddeb1e10fc28328ab701b34269f1e593f0ade5d7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A long-standing challenge in artificial intelligence is lifelong reinforcement learning",
+    "research_question": "A long-standing challenge in artificial intelligence is lifelong reinforcement learning",
+    "motivation": "A long-standing challenge in artificial intelligence"
+  }
+}

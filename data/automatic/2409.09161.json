@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2409.09161",
+  "doi": null,
+  "title": "Train-On-Request: An On-Device Continual Learning Workflow for Adaptive Real-World Brain Machine Interfaces",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "3c7292034431d132cff32bb5",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2409.09161v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.09161v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.09161",
+  "source_sha256": "750b4714ca787ba39a1c119db1e525843f0e3a48a51afcc4eeb744fd14f6c30d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to maximize user acceptance and maintain high performance"
+  }
+}

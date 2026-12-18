@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2406.11340",
+  "doi": null,
+  "title": "CM2-Net: Continual Cross-Modal Mapping Network for Driver Action Recognition",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "430dbecb05afff8d09834ca9",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2406.11340v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.11340v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.11340",
+  "source_sha256": "17acd961044533fb2caa514a903ef55d04f615c9d0f1bd1f7522adedc5618e51",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Continual Cross-Modal Mapping Network",
+    "research_question": "Continual Cross-Modal Mapping Network",
+    "motivation": "Continual Cross-Modal Mapping Network",
+    "novelty": "Continual Cross-Modal Mapping Network",
+    "conclusion": "Continual Cross-Modal Mapping Network",
+    "research_gap": "Continual Cross-Modal Mapping Network",
+    "key_insight": "Continual Cross-Modal Mapping Network",
+    "contributions": "Continual Cross-Modal Mapping Network",
+    "methodology": "Continual Cross-Modal Mapping Network",
+    "key_findings": "Continual Cross-Modal Mapping Network"
+  }
+}

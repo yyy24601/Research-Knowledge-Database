@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2410.08895",
+  "doi": null,
+  "title": "Calibrated Cache Model for Few-Shot Vision-Language Model Adaptation",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "4321c4196267fce220603ed6",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2410.08895v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2410.08895v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2410.08895",
+  "source_sha256": "e63c8256c09f6287eb78504103d650c54a378523bbcb2e2de3ba212882c5ec14",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose three calibration modules aimed at addressing the three key aspects of pre-training and adaptation of vision-language models.",
+    "research_problem": "A new cache model for visual-language models",
+    "research_question": "A new cache model for visual-language models",
+    "motivation": "A new cache model for visual-language models",
+    "novelty": "We propose three calibration modules aimed at addressing the three crucial aspects of pre-training and adaptation of vision-language models.",
+    "conclusion": "We propose three calibration modules aimed at addressing the three crucial aspects of pre-training and adaptation of vision-language models.",
+    "research_gap": "A new cache model for visual-language models",
+    "key_insight": "A new cache model for visual-language models",
+    "contributions": "A new cache model for visual-language models",
+    "methodology": "A cache-based approach to adapting vision-language models",
+    "key_findings": "A new cache model for visual-language models"
+  }
+}

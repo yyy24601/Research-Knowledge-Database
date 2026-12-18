@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2409.13550",
+  "doi": null,
+  "title": "A preliminary study on continual learning in computer vision using Kolmogorov-Arnold Networks",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "3f01ea78a048a1d85b638a08",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2409.13550v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.13550v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.13550",
+  "source_sha256": "0f06cbf5f672bf342a1512ad28e082f8da495b3d0065067ebded87833e4e83dd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We evaluate the performance of Kolmogorov-Arnold Networks in continuous learning tasks within computer vision.",
+    "research_problem": "A new alternative to multi-layer perceptrons",
+    "motivation": "to evaluate the performance of Kolmogorov-Arnold Networks in continuous learning tasks",
+    "novelty": "A new alternative to MLPs",
+    "research_gap": "A new alternative to multi-layer perceptrons",
+    "contributions": "A new alternative to MLPs",
+    "methodology": "A new alternative to multi-layer perceptrons",
+    "key_findings": "A new alternative to MLPs"
+  }
+}

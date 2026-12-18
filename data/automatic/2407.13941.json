@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2407.13941",
+  "doi": null,
+  "title": "Calibration of CMB Telescopes with PROTOCALC",
+  "year": 2024,
+  "venue": "Millimeter, Submillimeter, and Far-Infrared Detectors and Instrumentation for Astronomy XII",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "401267712b1f51e7474af387",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2407.13941v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.13941v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.13941",
+  "source_sha256": "0f9aed5d781b011ac7b7f2e9553437ce130c338b5e9d0db9e256f7ad734d9737",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A polarized source for cosmic microwave background experiments.",
+    "research_question": "polarization properties of the incoming radiation",
+    "key_insight": "PROTOtype CALibrator for Cosmology"
+  }
+}

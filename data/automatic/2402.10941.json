@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2402.10941",
+  "doi": null,
+  "title": "Text2Data: Low-Resource Data Generation with Textual Control",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "3ccb4b527be0f6eee03ea862",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2402.10941v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.10941v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.10941",
+  "source_sha256": "71a13e2486fb69a5346b3ced7f5ea6d7eed3cbf193d1d1541bada8f0dd60cf1f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "Text2Data achieves enhanced performance regarding controllability and effectively counteracts catastrophic forgetting"
+  }
+}

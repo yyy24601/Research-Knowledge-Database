@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2401.16650",
+  "doi": null,
+  "title": "Augmenting Replay in World Models for Continual Reinforcement Learning",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "replay"
+  ],
+  "paper_id": "3b9acc7fcffa4472d58fd356",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2401.16650v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2401.16650v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2401.16650",
+  "source_sha256": "52347f0b905ae76b24cd890279f7cef433606ff0ebc902e1dd092a63642238ba",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We introduce WMAR, a model-based RL algorithm with a memory-efficient replay buffer.",
+    "motivation": "A model-based RL algorithm with a memory-efficient replay buffer",
+    "novelty": "WMAR is a model-based RL algorithm with a memory-efficient replay buffer.",
+    "contributions": "WMAR is a model-based RL algorithm with a memory-efficient replay buffer"
+  }
+}

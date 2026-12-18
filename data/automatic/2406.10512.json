@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2406.10512",
+  "doi": "10.1109/icasspw62465.2024.10625884",
+  "title": "SOA: Reducing Domain Mismatch in SSL Pipeline by Speech Only Adaptation for Low Resource ASR",
+  "year": 2024,
+  "venue": "ICASSPW",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "3d5c9f07f6470be48520d72a",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2406.10512v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.10512v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.10512",
+  "source_sha256": "b6683d44adcacf02e2aab6dc6ba9916a7501b543de09357bbdc2d19847084b21",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "The effectiveness of speech only adaptation",
+    "motivation": "to improve target domain performance",
+    "novelty": "The method is simple yet effective"
+  }
+}

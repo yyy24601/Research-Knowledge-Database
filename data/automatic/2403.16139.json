@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2403.16139",
+  "doi": null,
+  "title": "A Little Leak Will Sink a Great Ship: Survey of Transparency for Large Language Models from Start to Finish",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "422b177c8cfa70c5621c5954",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2403.16139v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.16139v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.16139",
+  "source_sha256": "989d365aa0b41755c26b6f5fd462eeb6013d18090acecb43654669f853b75e18",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a self-detection approach that uses few-shot learning to detect leaked data in large language models.",
+    "research_problem": "A self-detection method for large language models",
+    "motivation": "to explore the effectiveness of leakage rate",
+    "key_insight": "A self-detection approach that uses few-shot learning"
+  }
+}

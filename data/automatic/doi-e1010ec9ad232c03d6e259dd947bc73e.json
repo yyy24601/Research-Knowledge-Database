@@ -1,0 +1,40 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/access.2024.3459954",
+  "title": "Deep Generative Replay With Denoising Diffusion Probabilistic Models for Continual Learning in Audio Classification",
+  "year": 2024,
+  "venue": "IEEE Access",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "42b493f85a968f8814849653",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://www.semanticscholar.org/paper/f9d3ae8a8cd6bf4b363d4b6c244fa241e35e695e",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/f9d3ae8a8cd6bf4b363d4b6c244fa241e35e695e",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "f9d3ae8a8cd6bf4b363d4b6c244fa241e35e695e",
+  "source_sha256": "368d27d3659aa8e7b63935a237a3a973de181ea559046a0d1e138245241458b7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A continuous learning method utilizing Diffusion-driven Generative Replay (DDGR)",
+    "research_problem": "A continual learning method utilizing Diffusion-driven Generative Replay",
+    "research_question": "A continual learning method utilizing Diffusion-driven Generative Replay",
+    "motivation": "A continual learning method utilizing Diffusion-driven Generative Replay",
+    "novelty": "A continual learning method utilizing Diffusion-driven Generative Replay",
+    "conclusion": "A continual learning method utilizing Diffusion-driven Generative Replay",
+    "research_gap": "A continual learning method utilizing Diffusion-driven Generative Replay",
+    "key_insight": "A continual learning method utilizing Diffusion-driven Generative Replay",
+    "contributions": "A continual learning method utilizing Diffusion-driven Generative Replay",
+    "methodology": "A continual learning method utilizing Diffusion-driven Generative Replay",
+    "key_findings": "A continual learning method utilizing Diffusion-driven Generative Replay"
+  }
+}

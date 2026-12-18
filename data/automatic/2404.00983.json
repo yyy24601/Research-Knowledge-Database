@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2404.00983",
+  "doi": null,
+  "title": "Continual Learning for Smart City: A Survey",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "survey"
+  ],
+  "paper_id": "417157f737b8a55f5fb457e5",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2404.00983v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.00983v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.00983",
+  "source_sha256": "383704f8578b3b6b9825cd6ede01655231f0c85fb7004dded369c124e3aa348d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A comprehensive review of continuous learning methods in smart city development.",
+    "motivation": "to provide a comprehensive review of continual learning methods"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2403.02637",
+  "doi": null,
+  "title": "BSDP: Brain-inspired Streaming Dual-level Perturbations for Online Open World Object Detection",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "3da039434c4392b01de084c0",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2403.02637v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.02637v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.02637",
+  "source_sha256": "817b5b4812857f87430c6bdb492a974dec729ff6aeb0684875c8b7b2cb5585e5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a simple plug-and-play method to solve the OLOWOD problem.",
+    "motivation": "To improve the learning manner",
+    "novelty": "BSDP is a plug-and-play method to solve the OLOWOD problem.",
+    "research_gap": "A simple plug-and-play method to solve the OLOWOD problem",
+    "key_insight": "A simple plug-and-play method to solve the OLOWOD problem",
+    "contributions": "A simple plug-and-play method to solve the OLOWOD problem"
+  }
+}

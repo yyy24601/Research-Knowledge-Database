@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2406.10776",
+  "doi": null,
+  "title": "High-level Codes and Fine-grained Weights for Online Multi-modal Hashing Retrieval",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "40e15c15a5fcff34c2d81b81",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2406.10776v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.10776v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.10776",
+  "source_sha256": "43569e1ccef0b64199a7e406dbda0b90a1302f37837c35c67729a854cdb16d8b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "High-level Codes, Fine-grained Weights (HCFW) is a novel approach to supervised online multi-modal hashing.",
+    "research_problem": "High-level Codes, Fine-grained Weights",
+    "research_question": "High-level Codes, Fine-grained Weights",
+    "motivation": "supervised online multi-modal hashing",
+    "novelty": "High-level Codes, Fine-grained Weights",
+    "conclusion": "High-level Codes, Fine-grained Weights",
+    "research_gap": "supervised online multi-modal hashing",
+    "key_insight": "High-level Codes, Fine-grained Weights",
+    "contributions": "High-level Codes, Fine-grained Weights",
+    "methodology": "High-level Codes, Fine-grained Weights",
+    "key_findings": "High-level Codes, Fine-grained Weights"
+  }
+}

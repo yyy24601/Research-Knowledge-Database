@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2402.13459",
+  "doi": null,
+  "title": "Learning to Poison Large Language Models for Downstream Manipulation",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "3e18e059441f0120e7856b0a",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2402.13459v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.13459v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.13459",
+  "source_sha256": "527a90655f1bdc1702253f38bd16dd3302487c8473fbb4ed11642f1d6815f4b1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A gradient-guided backdoor trigger learning algorithm for large language models.",
+    "research_problem": "A new data poisoning attack designed to exploit the supervised fine-tuning (SFT) process",
+    "motivation": "A new data poisoning attack",
+    "novelty": "A gradient-guided backdoor trigger learning algorithm to identify adversarial triggers efficiently",
+    "key_insight": "A gradient-guided backdoor trigger learning algorithm to identify adversarial triggers efficiently",
+    "contributions": "A novel gradient-guided backdoor trigger learning algorithm to identify adversarial triggers efficiently",
+    "methodology": "A gradient-guided backdoor trigger learning algorithm",
+    "key_findings": "A gradient-guided backdoor trigger learning algorithm to identify adversarial triggers efficiently"
+  }
+}

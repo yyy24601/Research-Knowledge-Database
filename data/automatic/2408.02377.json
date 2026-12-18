@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2408.02377",
+  "doi": null,
+  "title": "A Few-Shot Approach for Relation Extraction Domain Adaptation using Large Language Models",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "3f94d8de03f3eeb89193553d",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2408.02377v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2408.02377v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2408.02377",
+  "source_sha256": "5415922b7d194b708d0913c9be931961feaa849f6f750d7e1711f29fc67078d2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a few-shot learning strategy for a Transformer-based relation extraction model for architecture, construction, engineering and operations domains.",
+    "research_problem": "A few-shot learning strategy with structured prompts and minimal expert annotation",
+    "motivation": "to improve knowledge graph generation",
+    "novelty": "A few-shot learning strategy with structured prompts and minimal expert annotation",
+    "conclusion": "We demonstrate that a few-shot learning strategy with structured prompts and minimal expert annotation can potentially support domain adaptation of a knowledge graph generation model.",
+    "research_gap": "A few-shot learning strategy with structured prompts and minimal expert annotation",
+    "key_insight": "A few-shot learning strategy with structured prompts and minimal expert annotation",
+    "contributions": "A few-shot learning strategy with structured prompts and minimal expert annotation",
+    "methodology": "A few-shot learning strategy with structured prompts and minimal expert annotation",
+    "key_findings": "A few-shot learning strategy with structured prompts and minimal expert annotation"
+  }
+}

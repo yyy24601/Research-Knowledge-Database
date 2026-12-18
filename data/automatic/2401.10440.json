@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2401.10440",
+  "doi": null,
+  "title": "Breaking the Curse of Multilinguality with Cross-lingual Expert Language Models",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "modular"
+  ],
+  "paper_id": "3faa29e52bea9216b600904c",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2401.10440v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2401.10440v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2401.10440",
+  "source_sha256": "db92caa51f811e993e7fa7e61a2cf4f1c052841f295e0e08dfe2450981a8e0b4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose Cross-lingual Expert Language Models (X-ELMs) which mitigate inter-language competition for model parameters by independently training language models on subsets of the multilingual corpus.",
+    "research_problem": "Cross-lingual Expert Language Models",
+    "novelty": "Cross-lingual Expert Language Models",
+    "key_insight": "Cross-lingual Expert Language Models",
+    "contributions": "Cross-lingual Expert Language Models",
+    "methodology": "Cross-lingual Expert Language Models",
+    "key_findings": "Cross-lingual Expert Language Models"
+  }
+}

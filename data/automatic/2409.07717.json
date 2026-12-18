@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2409.07717",
+  "doi": null,
+  "title": "Eyes on the Phish(er): Towards Understanding Users' Email Processing Pattern and Mental Models in Phishing Detection",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "3e2c4e443684fb21a20ba848",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2409.07717v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.07717v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.07717",
+  "source_sha256": "d0f9b0a144da8a2bdf0231f152c8855721d7b2c8bdef71ebc100f6f45fb1c565",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Attention to the email sender can reduce phishing susceptibility.",
+    "research_problem": "Attention to the email sender can reduce phishing susceptibility",
+    "research_question": "Attention to the email sender and hyperlink URLs",
+    "motivation": "Attention to the email sender can reduce phishing susceptibility",
+    "novelty": "Attention to the email sender can reduce phishing susceptibility",
+    "conclusion": "Attention to the email sender can reduce phishing susceptibility",
+    "key_insight": "Attention to the email sender can reduce phishing susceptibility",
+    "contributions": "Attention to the email sender can reduce phishing susceptibility",
+    "key_findings": "Attention to the email sender can reduce phishing susceptibility"
+  }
+}

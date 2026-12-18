@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2407.07042",
+  "doi": null,
+  "title": "ProtoSAM: One-Shot Medical Image Segmentation With Foundational Models",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "3e58c5e7c51b53f50d6ea744",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2407.07042v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.07042v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.07042",
+  "source_sha256": "57f56be21e5df934627c8c5cc9f59b02a1983fc9c8cf0c0d3fd1453256f2a65a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "ProtoSAM is a novel framework for one-shot medical image segmentation.",
+    "motivation": "to introduce a new framework",
+    "conclusion": "ProtoSAM, for one-shot medical image segmentation"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2401.12866",
+  "doi": null,
+  "title": "Evaluating Collaborative and Autonomous Agents in Data-Stream-Supported Coordination of Mobile Crowdsourcing",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "3d1c71af6dce993350c0f78c",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2401.12866v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2401.12866v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2401.12866",
+  "source_sha256": "664745053f40dbf07394ce12fdb3ba5ca185a5702509c0b575f5b5c857c49a37",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new approach for task coordination in mobile crowdsourcing.",
+    "research_problem": "A novel approach to task coordination in mobile crowdsourcing",
+    "motivation": "to improve the quality of service",
+    "novelty": "A market-based model with autonomous workers for crowdsensing",
+    "research_gap": "A novel approach for task coordination in mobile crowdsourcing",
+    "key_insight": "A market-based model with autonomous workers for crowdsensing",
+    "contributions": "A novel approach for task coordination in mobile crowdsourcing",
+    "methodology": "A market-based model with autonomous workers for crowdsensing",
+    "key_findings": "A market-based model with autonomous workers for crowdsensing"
+  }
+}

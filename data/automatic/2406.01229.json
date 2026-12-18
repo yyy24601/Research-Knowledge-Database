@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2406.01229",
+  "doi": null,
+  "title": "AGALE: A Graph-Aware Continual Learning Evaluation Framework",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "41950f5f949258f3ed4b5a12",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2406.01229v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.01229v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.01229",
+  "source_sha256": "5a085d3e31db2f53638d259c978719061f229db5a35911c48f6c8eabb7c9ff7e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "We develop a graph-aware evaluation framework that accommodates both single-labeled and multi-labeled nodes",
+    "motivation": "to foster fair evaluation and recognize challenges in CL settings",
+    "conclusion": "We develop a graph-aware evaluation framework that accommodates both single-labeled and multi-labeled nodes",
+    "key_findings": "We develop a graph-aware evaluation framework that accommodates both single-labeled and multi-labeled nodes"
+  }
+}

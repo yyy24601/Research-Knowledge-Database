@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2403.14922",
+  "doi": null,
+  "title": "CODA: A Continuous Online Evolve Framework for Deploying HAR Sensing Systems",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "3c77a4993012d2f06a187309",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2403.14922v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.14922v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.14922",
+  "source_sha256": "597622ef5c908ce73fae77ccc3a3b2de3c7b12f0b4d63f4c8c2953a14c54eccb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "CODA is a continuous online adaptation framework for mobile sensing.",
+    "novelty": "CODA maintains high accuracy without model reconfiguration",
+    "conclusion": "CODA maintains high accuracy without model reconfiguration",
+    "key_findings": "CODA consistently outperforms one-off adaptation under non-stationary drift"
+  }
+}

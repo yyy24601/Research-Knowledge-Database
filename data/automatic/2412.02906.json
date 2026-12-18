@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2412.02906",
+  "doi": null,
+  "title": "Does Few-Shot Learning Help LLM Performance in Code Synthesis?",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "3e48af623219af5342f0ac42",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2412.02906v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2412.02906v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2412.02906",
+  "source_sha256": "9329b25499bcd8b5bb06b98203852b084251f27ff7fc98c8738a2ac055a03ab0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A systematic study of few-shot examples in code generation prompts.",
+    "research_question": "The few-shot examples present in most code generation prompts",
+    "motivation": "to improve LLM code generation capabilities"
+  }
+}

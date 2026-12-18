@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2405.19931",
+  "doi": null,
+  "title": "Exploring Diffusion Models' Corruption Stage in Few-Shot Fine-tuning and Mitigating with Bayesian Neural Networks",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "bayesian-learning",
+    "few-shot-learning"
+  ],
+  "paper_id": "3b340491fab6e0e4191650f8",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2405.19931v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.19931v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.19931",
+  "source_sha256": "e5fd46008aea9422155fc6f21ad8b9d139ab873bf15b58fd51ceac8534df4292",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a Bayesian neural network approach to mitigate the corruption stage in few-shot fine-tuning of diffusion models.",
+    "research_problem": "Few-shot fine-tuning of diffusion models",
+    "motivation": "to improve image fidelity"
+  }
+}

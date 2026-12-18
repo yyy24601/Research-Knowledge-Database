@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2403.15463",
+  "doi": null,
+  "title": "Unveiling the Anomalies in an Ever-Changing World: A Benchmark for Pixel-Level Anomaly Detection in Continual Learning",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "3b16560f953a23e5a119b7ef",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2403.15463v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.15463v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.15463",
+  "source_sha256": "811794142374fe344bc4547fe5f1866e90661d60b172cbc918274ebc11ae2f51",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Anomaly Detection in the Continual Learning setting.",
+    "research_problem": "Pixel-Level Anomaly Detection",
+    "research_question": "Anomaly Detection in the Continual Learning setting",
+    "motivation": "Anomaly Detection in the Continual Learning setting",
+    "novelty": "Anomaly Detection in the Continual Learning setting",
+    "contributions": "Anomaly Detection in the Continual Learning setting",
+    "key_findings": "Anomaly Detection in the Continual Learning setting"
+  }
+}
