@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2301.01172",
+  "doi": null,
+  "title": "A Survey On Few-shot Knowledge Graph Completion with Structural and Commonsense Knowledge",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "de0fe39e6de3368ddfac93a2",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2301.01172v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2301.01172v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2301.01172",
+  "source_sha256": "1356588906f4b8dd14ad057b115e6b4c3e0b0877484fc590f8ca7df1c588d5d6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A series of approaches to FKGC are presented.",
+    "research_problem": "Few-shot KG completion",
+    "motivation": "to challenge the problem of limited annotated data",
+    "novelty": "A series of methods and applications",
+    "research_gap": "A series of methods and applications",
+    "key_insight": "A series of methods and applications",
+    "contributions": "A series of methods and applications",
+    "methodology": "A series of methods and applications",
+    "key_findings": "A series of methods and applications",
+    "future_work": "Abstract: Few-shot KG completion (FKGC) is a novel approach to a problem of limited annotated data."
+  }
+}

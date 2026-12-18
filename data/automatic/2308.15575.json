@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2308.15575",
+  "doi": null,
+  "title": "Prototype Fission: Closing Set for Robust Open-set Semi-supervised Learning",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "f5651f2e11edfd76ce5df6ee",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2308.15575v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2308.15575v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2308.15575",
+  "source_sha256": "a5bd1c4f970edcbe56f1aa13f8b438de3395979bcab2256bd57b063cd7222098",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to close the ID distribution set",
+    "conclusion": "Prototype Fission (PF) is compatible with existing methods for further performance gains"
+  }
+}

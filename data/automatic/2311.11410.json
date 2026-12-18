@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2311.11410",
+  "doi": null,
+  "title": "Negotiated Representations to Prevent Overfitting in Machine Learning Applications",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "representation"
+  ],
+  "paper_id": "f13095dcd4548045c9b54948",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2311.11410v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2311.11410v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2311.11410",
+  "source_sha256": "83ca888ea48b48d9aa4acf87374b1cb338a1a2db3abbcfcc364fa3e3a0f2764d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A negotiation paradigm for machine learning",
+    "motivation": "to encourage the community to exploit the negotiation paradigm"
+  }
+}

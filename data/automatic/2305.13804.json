@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2305.13804",
+  "doi": null,
+  "title": "OER: Offline Experience Replay for Continual Offline Reinforcement Learning",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "replay"
+  ],
+  "paper_id": "e2fd8baafbe3fcc7a9be3e20",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2305.13804v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.13804v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.13804",
+  "source_sha256": "03ac9db418dd83c36d93b233b9b152e59e5b06979d9bc305892a40dbf355159b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Continuous offline reinforcement learning",
+    "motivation": "A new setting for continual offline reinforcement learning",
+    "research_gap": "A new setting, continual offline reinforcement learning (CORL)",
+    "key_insight": "A new setting, continual offline reinforcement learning (CORL)",
+    "methodology": "Continuous offline reinforcement learning"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2305.12491",
+  "doi": null,
+  "title": "Topological data analysis suggests human brain networks reconfiguration in the transition from a resting state to cognitive load",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "f1553143c8859d27b87a1dea",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2305.12491v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.12491v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.12491",
+  "source_sha256": "7b4cc949428c30b0f211d638a5a55177909fc777ac30253165cd52b46a4c180b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "The functional network of the brain",
+    "motivation": "to explore the neural mechanisms underpinning cognitive functions",
+    "key_insight": "The Sternberg Item Recognition Paradigm",
+    "methodology": "The Sternberg Item Recognition Paradigm (SIRP)"
+  }
+}

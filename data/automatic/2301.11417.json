@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2301.11417",
+  "doi": null,
+  "title": "Are Labels Needed for Incremental Instance Learning?",
+  "year": 2023,
+  "venue": "CVPR Workshop",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "f215ef156cedfc2fd515b3e9",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2301.11417v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2301.11417v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2301.11417",
+  "source_sha256": "a7b7c191c38841c5151adc2013e251e4048bb06aa0315a5ca41024833a3d0665",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "VINIL improves accuracy while reducing forgetfulness",
+    "key_findings": "VINIL significantly improves accuracy while reducing forgetfulness"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2302.12692",
+  "doi": null,
+  "title": "Language Models are Few-shot Learners for Prognostic Prediction",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "ea566ea773c13128f3a4784a",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2302.12692v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2302.12692v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2302.12692",
+  "source_sha256": "d8d988ad2dc10073e2aba7ec83b63b17f65e6e107a29b76fa2c52dfda224343f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Prognostic prediction for immunotherapy",
+    "motivation": "to improve clinical prediction",
+    "novelty": "A study of the use of language models in prognostic prediction for immunotherapy",
+    "key_insight": "A novel language model for prognostic prediction for immunotherapy",
+    "contributions": "A study of the use of language models in prognostic prediction for immunotherapy",
+    "methodology": "A few-shot learning",
+    "key_findings": "A few-shot learning approach to prognostic prediction"
+  }
+}

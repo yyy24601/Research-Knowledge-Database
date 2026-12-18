@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2309.05142",
+  "doi": null,
+  "title": "Large Language Models for Difficulty Estimation of Foreign Language Content with Application to Language Learning",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "ea015963103d5a33d7f7fcb5",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2309.05142v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2309.05142v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2309.05142",
+  "source_sha256": "8cc0783f1b76d5cf4d75895a274f6b7b8faf002fc04fec57ea1daafbc1f171dc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A language-learning solution that identifies content on topics that the learner is interested in, and that closely aligns with the learner's proficiency level in that foreign language.",
+    "motivation": "to aid learners enhance proficiency in a foreign language"
+  }
+}

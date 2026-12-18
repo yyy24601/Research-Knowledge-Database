@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2301.07187",
+  "doi": null,
+  "title": "Artificial Neuronal Ensembles with Learned Context Dependent Gating",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "e7b8b6b5b93ccaca4a28e06e",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2301.07187v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2301.07187v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2301.07187",
+  "source_sha256": "50500ef8de96d0e94f348716c67b8ebd542c53ce4d7594412aecac307a6915b3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Learning to flexibly allocate and recall artificial neural ensembles",
+    "research_problem": "Learning artificial neural ensembles",
+    "research_question": "Learning artificial neural ensembles",
+    "novelty": "Learning artificial neural ensembles",
+    "conclusion": "Learning artificial neural ensembles",
+    "research_gap": "Learning artificial neural networks",
+    "key_insight": "Learning to flexibly allocate and recall artificial neural ensembles",
+    "contributions": "Learning artificial neural ensembles",
+    "methodology": "Learning artificial neural ensembles",
+    "key_findings": "Learning a neural ensemble with Learned Context Dependent Gating"
+  }
+}

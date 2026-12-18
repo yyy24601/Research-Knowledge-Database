@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2305.11400",
+  "doi": null,
+  "title": "Mode-Aware Continual Learning for Conditional Generative Adversarial Networks",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "ef155a91b2518eeb6c767b45",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2305.11400v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.11400v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.11400",
+  "source_sha256": "07b913d8fee359b931c836aaa5e03c3492734d421fd287fd078ff17511b8c91f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new continual learning approach for conditional generative adversarial networks.",
+    "research_problem": "Continuous learning for generative models",
+    "research_question": "A continual learning approach for conditional generative adversarial networks",
+    "motivation": "A new continual learning approach for conditional generative adversarial networks",
+    "novelty": "A continual learning approach for conditional generative adversarial networks",
+    "research_gap": "A continual learning approach for conditional generative adversarial networks",
+    "key_insight": "A continual learning approach for conditional generative adversarial networks",
+    "contributions": "Continuous learning for generative models",
+    "key_findings": "A continual learning approach for conditional generative adversarial networks"
+  }
+}

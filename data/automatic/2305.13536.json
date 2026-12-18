@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2305.13536",
+  "doi": null,
+  "title": "Subspace-Configurable Networks",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "e830b057a51b3614f0c1103d",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2305.13536v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.13536v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.13536",
+  "source_sha256": "887f7cd2860df7c89b1faa994939566c56ce9403f8577d76605d5b5245d0b96d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "key_insight": "A parameterized subspace of configurable networks",
+    "contributions": "High efficiency of subspace-configurable networks",
+    "methodology": "parameterized subspace of configurable networks",
+    "key_findings": "A parameterized subspace of configurable networks"
+  }
+}

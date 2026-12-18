@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2208.11266",
+  "doi": null,
+  "title": "SCALE: Online Self-Supervised Lifelong Learning without Prior Knowledge",
+  "year": 2023,
+  "venue": "CVPR Workshop",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "f5bed43563577c7fb83afd6d",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2208.11266v5",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2208.11266v5",
+  "source_provider": "arxiv",
+  "source_identifier": "2208.11266",
+  "source_sha256": "31cec1e1a581579745eb191fd5ac148f515428467099e3d70dbcc0db76fe6208",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Self-Supervised ContrAstive Lifelong LEarning without Prior Knowledge",
+    "motivation": "Motivated by real-world scenarios",
+    "key_insight": "Self-Supervised ContrAstive Lifelong LEarning without Prior Knowledge",
+    "contributions": "Self-Supervised ContrAstive Lifelong LEarning without Prior Knowledge",
+    "methodology": "Self-Supervised ContrAstive Lifelong LEarning without Prior Knowledge"
+  }
+}

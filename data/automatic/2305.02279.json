@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2305.02279",
+  "doi": null,
+  "title": "Learngene: Inheriting Condensed Knowledge from the Ancestry Model to Descendant Models",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "eaeadfd0a01764c79a7f661c",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2305.02279v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.02279v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.02279",
+  "source_sha256": "1a23be2a0b246df42ad2e0d32d8ea3fccc7a355b2391261e2c2a6f1ec6bdcff0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Learning models to incorporate three key characteristics of genes",
+    "research_question": "A novel machine learning paradigm Learngene",
+    "motivation": "to enable newborn descendants to rapidly adapt to their specific environments",
+    "novelty": "Learning models can incorporate three key characteristics of genes",
+    "conclusion": "Learning models can incorporate three key characteristics of genes",
+    "key_insight": "Learning models incorporate three key characteristics of genes",
+    "contributions": "Learning models to incorporate three key characteristics of genes",
+    "methodology": "Learning models to incorporate three key characteristics of genes",
+    "key_findings": "Learning models can incorporate three key characteristics of genes"
+  }
+}

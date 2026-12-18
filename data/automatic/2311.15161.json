@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2311.15161",
+  "doi": null,
+  "title": "Hessian Aware Low-Rank Perturbation for Order-Robust Continual Learning",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "parameter-efficient"
+  ],
+  "paper_id": "f50fcaaacd1c8a908bc6982d",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2311.15161v5",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2311.15161v5",
+  "source_provider": "arxiv",
+  "source_identifier": "2311.15161",
+  "source_sha256": "a6e4285f7ff72001f7c69705d8ebecd81b3841bdf23ded123c0d2375d484b789",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A continuous learning method",
+    "novelty": "The Hessian Aware Low-Rank Perturbation algorithm for continual learning",
+    "key_insight": "A low-rank approximation algorithm for continual learning",
+    "methodology": "Hessian Aware Low-Rank Perturbation algorithm"
+  }
+}

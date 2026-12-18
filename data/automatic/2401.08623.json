@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2401.08623",
+  "doi": null,
+  "title": "Wake-Sleep Consolidated Learning",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "f57dfc340fb8f3db0d366cbe",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2401.08623v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2401.08623v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2401.08623",
+  "source_sha256": "09f72e27aa02794d0ee9837d640ea3816c1ff7f6cb5226ec4700eff924309bf4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A Wake-Sleep Consolidated Learning strategy for continuous visual classification tasks.",
+    "research_problem": "Wake-Sleep Consolidated Learning",
+    "novelty": "A Wake-Sleep Consolidated Learning strategy",
+    "conclusion": "We propose Wake-Sleep Consolidated Learning (WSCL)",
+    "key_insight": "Wake-Sleep Consolidated Learning",
+    "contributions": "Wake-Sleep Consolidated Learning",
+    "methodology": "Wake-Sleep Consolidated Learning",
+    "key_findings": "A Wake-Sleep Consolidated Learning strategy"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2312.01188",
+  "doi": null,
+  "title": "Efficient Expansion and Gradient Based Task Inference for Replay Free Incremental Learning",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "modular",
+    "replay"
+  ],
+  "paper_id": "de4885dd361b2d01e3cb9b8e",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2312.01188v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2312.01188v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2312.01188",
+  "source_sha256": "0214d63c9fa0399303504a8d4277cd5414ae3436b48035d2cfd4931aa6d3f1d0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A simple expansion-based model for continual learning.",
+    "motivation": "A simple but highly efficient expansion-based model for continual learning",
+    "contributions": "A simple but highly efficient expansion-based model for continual learning",
+    "methodology": "A simple but highly efficient expansion-based model for continual learning",
+    "key_findings": "A robust task prediction method"
+  }
+}

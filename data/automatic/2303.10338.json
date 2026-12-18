@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2303.10338",
+  "doi": null,
+  "title": "A general-purpose AI assistant embedded in an open-source radiology information system",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "e70b4787f014e6490a79ea5b",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2303.10338v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.10338v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.10338",
+  "source_sha256": "397dcba96345bad3937911cc91f3d28c2f8e40d555677c21fa87c11ab004115b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "AI model's partnership with human radiologist",
+    "research_question": "AI model's partnership with human radiologist"
+  }
+}

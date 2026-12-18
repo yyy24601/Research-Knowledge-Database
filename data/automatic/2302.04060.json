@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2302.04060",
+  "doi": null,
+  "title": "A Systematic Evaluation and Benchmark for Embedding-Aware Generative Models: Features, Models, and Any-shot Scenarios",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "f3ea2a6d74d2da286211062d",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2302.04060v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2302.04060v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2302.04060",
+  "source_sha256": "143585a102021da15031206e31b1c79e5a4626431026c2b35f0f878be41dbc01",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new generative model for zero-shot learning.",
+    "research_question": "Embedding-aware generative model",
+    "motivation": "to improve the performance of EAGMs",
+    "novelty": "Embedding-aware generative model",
+    "key_insight": "Embedding-aware generative model",
+    "contributions": "Embedding-aware generative model",
+    "methodology": "Embedding-aware generative model"
+  }
+}

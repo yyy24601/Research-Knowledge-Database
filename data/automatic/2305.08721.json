@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2305.08721",
+  "doi": null,
+  "title": "Learning More Discriminative Local Descriptors for Few-shot Learning",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "e8388e1f9e4e3b3d6e42ba0b",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2305.08721v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.08721v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.08721",
+  "source_sha256": "da16217ca95f1ff842679c6be5879a7d861d0c7ac7238ce4bab4718bbc1fbcd8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "Motivated by the idea of Fisher Score"
+  }
+}

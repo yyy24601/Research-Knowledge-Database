@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2303.15214",
+  "doi": null,
+  "title": "Generalizable Denoising of Microscopy Images using Generative Adversarial Networks and Contrastive Learning",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "f578569a5e9dbbd055c67175",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2303.15214v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.15214v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.15214",
+  "source_sha256": "c7c655a2c338e2ed91c86aa6aa160be0b780e4b83f4870d81cee0e6ef29ba3ca",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel framework for few-shot microscopy image denoising.",
+    "research_problem": "few-shot microscopy image denoising",
+    "research_question": "A novel framework for few-shot microscopy image denoising",
+    "motivation": "to improve the quality of the denoised images",
+    "novelty": "A novel framework for few-shot microscopy image denoising",
+    "conclusion": "We propose a novel framework for few-shot microscopy image denoising.",
+    "research_gap": "A novel framework for few-shot microscopy image denoising",
+    "key_insight": "A novel framework for few-shot microscopy image denoising",
+    "contributions": "A novel framework for few-shot microscopy image denoising",
+    "key_findings": "A novel framework for few-shot microscopy image denoising"
+  }
+}

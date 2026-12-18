@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2308.01937",
+  "doi": null,
+  "title": "Training Data Protection with Compositional Diffusion Models",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "dea8e8a9e17c0bcb58e9116d",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2308.01937v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2308.01937v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2308.01937",
+  "source_sha256": "59659ec61bf180049a5c09844b127015d566f0b4399f6db7ba70f090c8e5426c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to train different diffusion models"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2308.06925",
+  "doi": null,
+  "title": "CBA: Improving Online Continual Learning via Continual Bias Adaptor",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "e99d70cac9dd2d9b60f602b9",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2308.06925v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2308.06925v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2308.06925",
+  "source_sha256": "3a2947d9fe4657dbff61bd5725044de60201c1bc447dd1aa85a78389b2beace1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to learn new knowledge and consolidate previously learned knowledge"
+  }
+}

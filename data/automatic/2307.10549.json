@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2307.10549",
+  "doi": null,
+  "title": "Dynamic Large Language Models on Blockchains",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "ebae3a4b05d71054b6e5e4be",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2307.10549v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2307.10549v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2307.10549",
+  "source_sha256": "0389cbaa179fd98891b2a48b9d90c557494a670f55430381edfbc1946ecc41a6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A new way to develop the large language models",
+    "motivation": "to train and deploy the dynamic large language model on blockchains",
+    "novelty": "A new way to develop the large language models and also shed a light on the next generation artificial intelligence systems",
+    "contributions": "A new way to develop the large language models and also shed a light on the next generation artificial intelligence systems",
+    "key_findings": "A new way to develop the large language models and also shed a light on the next generation artificial intelligence systems"
+  }
+}

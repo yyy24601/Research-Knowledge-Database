@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2309.01811",
+  "doi": null,
+  "title": "Instant Continual Learning of Neural Radiance Fields",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "f0bf6543197478e342c5bae4",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2309.01811v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2309.01811v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2309.01811",
+  "source_sha256": "7103cdc666eda423cb12c05a01d23e1a02feb761cd24eb761f0ee55cb3e5f861",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A continuous learning framework for neural radiance fields.",
+    "research_problem": "A continual learning framework for training NeRFs",
+    "research_question": "A continual learning framework for training NeRFs",
+    "motivation": "to improve the quality of NeRF training",
+    "research_gap": "low reconstruction quality and high latency",
+    "key_insight": "A continual learning framework for training NeRFs",
+    "contributions": "A continual learning framework for training NeRFs",
+    "methodology": "A continual learning framework for training NeRFs"
+  }
+}

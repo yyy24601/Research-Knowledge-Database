@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2309.03487",
+  "doi": null,
+  "title": "Privacy-preserving Continual Federated Clustering via Adaptive Resonance Theory",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "e765dd362c58bddf44ffb826",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2309.03487v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2309.03487v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2309.03487",
+  "source_sha256": "ccb6f7ee10173a014beef5a32b0d6b05815e72fac7d8909d246f8c9e3ed26c67",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A privacy-preserving continual federated clustering algorithm.",
+    "research_problem": "A privacy-preserving continual federated clustering algorithm",
+    "research_question": "A privacy-preserving continual federated clustering algorithm",
+    "motivation": "to tackle this problem",
+    "novelty": "The proposed algorithm inherits the ability of continual learning",
+    "conclusion": "A privacy-preserving continual federated clustering algorithm",
+    "contributions": "A privacy-preserving continual federated clustering algorithm"
+  }
+}

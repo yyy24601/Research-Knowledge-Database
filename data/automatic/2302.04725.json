@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2302.04725",
+  "doi": null,
+  "title": "Lightweight Transformers for Clinical Natural Language Processing",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "f0331f08926bf2ec21087a5a",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2302.04725v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2302.04725v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2302.04725",
+  "source_sha256": "9842dfcef4f2d2f946071b8705da78097faf1540bbadeb861f1dbc301645144e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We develop compact language models for clinical text-mining tasks.",
+    "research_problem": "compact language models for clinical NLP tasks",
+    "research_question": "Developing compact language models for clinical text-mining tasks",
+    "motivation": "to improve the quality of clinical text-mining tasks",
+    "contributions": "compact language models for clinical NLP tasks",
+    "key_findings": "efficient lightweight clinical transformers"
+  }
+}

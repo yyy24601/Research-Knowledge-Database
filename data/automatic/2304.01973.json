@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2304.01973",
+  "doi": null,
+  "title": "ERM++: An Improved Baseline for Domain Generalization",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "dfd8ae9063383a8b47f01bb1",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2304.01973v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2304.01973v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2304.01973",
+  "source_sha256": "9728176048128d68e2346c26b3c89dbf0011be5e552b5a5f66fa40d7e22fbe5e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve model generalization",
+    "contributions": "ERM++ improves model generalization"
+  }
+}

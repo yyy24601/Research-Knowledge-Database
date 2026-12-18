@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2301.13136",
+  "doi": null,
+  "title": "Contrastive Meta-Learning for Partially Observable Few-Shot Learning",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "eea1803ab2c7fa860045c544",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2301.13136v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2301.13136v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2301.13136",
+  "source_sha256": "743f5f5abe0753fa7112ab24744b834f583ef1aec5e61ba5fd599f461fa42460",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a probabilistic formalism for partial observation expert modelling to learn unified representations from partial observations.",
+    "research_problem": "Partial Observation Experts Modelling",
+    "research_question": "Partial Observation Experts Modelling",
+    "novelty": "Partial Observation Experts Modelling",
+    "key_insight": "Partial Observation Experts Modelling",
+    "contributions": "Partial Observation Experts Modelling",
+    "methodology": "Partial Observation Experts Modelling",
+    "key_findings": "Partial Observation Experts Modelling (POEM)"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2308.00291",
+  "doi": null,
+  "title": "Fundus-Enhanced Disease-Aware Distillation Model for Retinal Disease Classification from OCT Images",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "f3e768ff819a5e35993af21b",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2308.00291v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2308.00291v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2308.00291",
+  "source_sha256": "6c82501584cef1b794aa496c3873a5365ed67ae2d31e477433d9f805062b98ab",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel fundus-enhanced disease-aware distillation model for retinal disease classification from OCT images.",
+    "research_problem": "retinal disease classification from OCT images",
+    "research_question": "A novel fundus-enhanced disease-aware distillation model for retinal disease classification from OCT images",
+    "motivation": "to improve the practicality and efficiency of our method for clinical use",
+    "novelty": "A novel fundus-enhanced disease-aware distillation model",
+    "research_gap": "A novel fundus-enhanced disease-aware distillation model",
+    "key_insight": "Fundus-enhanced disease-aware distillation model",
+    "contributions": "A novel fundus-enhanced disease-aware distillation model for retinal disease classification",
+    "methodology": "Fundus-enhanced disease-aware distillation model",
+    "key_findings": "A novel fundus-enhanced disease-aware distillation model for retinal disease classification"
+  }
+}

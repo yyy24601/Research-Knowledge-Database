@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2303.17600",
+  "doi": null,
+  "title": "When Learning Is Out of Reach, Reset: Generalization in Autonomous Visuomotor Reinforcement Learning",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "ec4260423bf46e169bd135f3",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2303.17600v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.17600v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.17600",
+  "source_sha256": "b8f486140aa1ecfffa0fc9ccee942bd39f2c392db4da838e9406a13a21b06a79",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "methodology": "A new Stretch Pick-and-Place benchmark"
+  }
+}
