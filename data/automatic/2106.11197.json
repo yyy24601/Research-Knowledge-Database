@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2106.11197",
+  "doi": null,
+  "title": "Iterative Network Pruning with Uncertainty Regularization for Lifelong Sentiment Classification",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "compression",
+    "regularization",
+    "uncertainty"
+  ],
+  "paper_id": "20336c9409347c69524e752c",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2106.11197v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2106.11197v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2106.11197",
+  "source_sha256": "83e80c32f70f649343717098a02a4c390a739107481462fffdfe5c29eba9ec1a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To improve the lifelong learning capabilities of deep neural networks.",
+    "methodology": "Iterative network pruning with uncertainty regularization method for lifelong sentiment classification"
+  }
+}

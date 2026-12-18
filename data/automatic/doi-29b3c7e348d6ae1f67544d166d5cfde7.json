@@ -1,0 +1,31 @@
+{
+  "arxiv_id": null,
+  "doi": "10.23919/eusipco55093.2022.9909589",
+  "title": "Continual Learning for Monolingual End-to-End Automatic Speech Recognition",
+  "year": 2022,
+  "venue": "30th European Signal Processing Conference (EUSIPCO)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "ca62915ba4943060d10d4118",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://www.semanticscholar.org/paper/4bf5f9febe73d86134c5e29b28e4aa702bb1cb3d",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/4bf5f9febe73d86134c5e29b28e4aa702bb1cb3d",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "4bf5f9febe73d86134c5e29b28e4aa702bb1cb3d",
+  "source_sha256": "46a3c4cb8597beb5b3832aefa79d959e28b5b577d3f19ada5c562f47e832948e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a Continual Learning method for End-to-End ASR that can extend a monolingual Hybrid CTC-Transformer model across four new tasks.",
+    "research_problem": "Continual Learning (CL) methods for End-to-End ASR",
+    "key_findings": "Continual Learning (CL) methods for End-to-End ASR"
+  }
+}

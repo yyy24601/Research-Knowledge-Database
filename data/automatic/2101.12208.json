@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2101.12208",
+  "doi": null,
+  "title": "Meta-learning on Spectral Images of Electroencephalogram of Schizophenics",
+  "year": 2021,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "2ec645cd372b362c8886fb22",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2101.12208v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2101.12208v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2101.12208",
+  "source_sha256": "639b900bcef73e1e02963921c456ae3b94daad85187150ea3af88b24c3fd433e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to help clinicians to provide an accurate diagnosis of schizophrenia"
+  }
+}

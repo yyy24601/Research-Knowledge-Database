@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2101.05625",
+  "doi": null,
+  "title": "Learning Student Interest Trajectory for MOOCThread Recommendation",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "22051cd18b9e3292b9257289",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2101.05625v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2101.05625v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2101.05625",
+  "source_sha256": "25c4dca6506edcc0a05f82f9f3bd04cdf101a81a672ddb91f0d546a2a2db0e5e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel model for predicting future interest trajectories of students using a neural network.",
+    "research_problem": "A model for prediction of future interest trajectories of students",
+    "research_question": "A model for prediction of future interest trajectories of students",
+    "motivation": "to predict future interest trajectories of students",
+    "novelty": "A model that predicts future interest trajectories of students",
+    "conclusion": "We propose to predict future interest trajectories of students.",
+    "key_insight": "A model for prediction of future interest trajectories of students",
+    "contributions": "We propose to predict future interest trajectories of students",
+    "methodology": "A model for prediction of future interest trajectories of students"
+  }
+}

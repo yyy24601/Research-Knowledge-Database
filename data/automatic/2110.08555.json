@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2110.08555",
+  "doi": null,
+  "title": "On the Robustness of Reading Comprehension Models to Entity Renaming",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "28092497dd8914aa6c039def",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2110.08555v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2110.08555v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2110.08555",
+  "source_sha256": "dbd423ae766fab4005582b39c727a5fb39b5fd4fa8f8a59c41a76df2e37fc2e9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To study the robustness of machine reading comprehension models to entity renaming",
+    "research_gap": "A pipeline to automatically generate test examples at scale",
+    "contributions": "A pipeline to automatically generate test examples at scale"
+  }
+}

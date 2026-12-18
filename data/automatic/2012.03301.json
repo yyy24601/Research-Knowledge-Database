@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2012.03301",
+  "doi": "10.1109/mie.2020.3034884",
+  "title": "Deep Transfer Learning for Industrial Automation: A Review and Discussion of New Techniques for Data-Driven Machine Learning",
+  "year": 2021,
+  "venue": "IEEE Industrial Electronics Magazine",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "transfer"
+  ],
+  "paper_id": "32ac6f58709f252d72c2d151",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2012.03301v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2012.03301v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2012.03301",
+  "source_sha256": "9d2fea6a47d29dc85b2d1f6a2d109faec638132e301c57fa43e2433b76822017",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A review of the concepts of transfer and continual learning.",
+    "research_problem": "transfer and continual learning",
+    "motivation": "to describe the requirements",
+    "key_insight": "transfer and continual learning"
+  }
+}

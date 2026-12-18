@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2107.13545",
+  "doi": null,
+  "title": "Fully Autonomous Real-World Reinforcement Learning with Applications to Mobile Manipulation",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "24471428617db36a7aa9cb00",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2107.13545v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2107.13545v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2107.13545",
+  "source_sha256": "74ddd1ea080f20a1ff43f0e0d34531aa1f333842f45e2ba75af64491706ac4bb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We develop a robotic reinforcement learning system for learning navigation and manipulative skills together, in an autonomous way without human intervention.",
+    "motivation": "to develop a robotic reinforcement learning system"
+  }
+}

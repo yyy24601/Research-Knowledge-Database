@@ -1,0 +1,30 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1016/j.tins.2022.06.002",
+  "title": "Contributions by metaplasticity to solving the Catastrophic Forgetting Problem.",
+  "year": 2022,
+  "venue": "Trends in Neurosciences",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "39dc0c72e62ea831dcd7582f",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://www.semanticscholar.org/paper/73f85b1f5c9d48db1603c413a63c41587ce00016",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/73f85b1f5c9d48db1603c413a63c41587ce00016",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "73f85b1f5c9d48db1603c413a63c41587ce00016",
+  "source_sha256": "a50d63b2c954a2514eecea0fb3293831cb3d59372c42be220ae38ba3aef849c4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Metaplasticity rules for continuous learning in agents moving about the environment",
+    "motivation": "to improve the quality of learning",
+    "conclusion": "Metaplasticity rules could be useful"
+  }
+}

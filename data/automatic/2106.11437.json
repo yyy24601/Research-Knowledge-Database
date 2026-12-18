@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2106.11437",
+  "doi": null,
+  "title": "Incremental Deep Neural Network Learning using Classification Confidence Thresholding",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "uncertainty"
+  ],
+  "paper_id": "2f92857ddae29faf29565200",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2106.11437v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2106.11437v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2106.11437",
+  "source_sha256": "7ecf8b191a92e6e0174452b19bac5ada24f75893b74e9ccebb0eaff407e7e4f3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A classification confidence threshold approach to neural networks for incremental learning",
+    "motivation": "to develop a more realistic model"
+  }
+}

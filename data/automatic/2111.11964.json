@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2111.11964",
+  "doi": null,
+  "title": "Reviewing continual learning from the perspective of human-level intelligence",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "14f1ac3331dffa0d31d88a28",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2111.11964v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2111.11964v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2111.11964",
+  "source_sha256": "49ce087aa6da233e4b031d407eca4b0a4aa0107b0ad0fdc55c660a46057de960",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A comprehensive review of human continual learning ability.",
+    "research_problem": "A comprehensive review of human continual learning",
+    "research_question": "rechecking CL from the level of artificial general intelligence",
+    "motivation": "to provide a comprehensive overview of continual learning",
+    "novelty": "A comprehensive review of human continual learning",
+    "conclusion": "A comprehensive review of continual learning",
+    "key_insight": "A comprehensive review of human continual learning",
+    "methodology": "A comprehensive review of continual learning",
+    "key_findings": "A comprehensive review of human continual learning"
+  }
+}

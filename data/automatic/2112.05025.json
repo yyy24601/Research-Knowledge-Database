@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2112.05025",
+  "doi": null,
+  "title": "Gradient-matching coresets for continual learning",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "2a1d5d281d4dab6f10c06c0e",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2112.05025v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2112.05025v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2112.05025",
+  "source_sha256": "f64497ccc4d820fcd031a3d780c2b1525211f022f3d266d89b4c4f49c9c24ee0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A coreset selection method based on the idea of gradient matching",
+    "motivation": "to curate a rehearsal memory",
+    "novelty": "A coreset selection method based on the idea of gradient matching",
+    "contributions": "A coreset selection method based on the idea of gradient matching",
+    "key_findings": "A coreset selection method based on the idea of gradient matching"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2108.01005",
+  "doi": null,
+  "title": "Sequoia: A Software Framework to Unify Continual Learning Research",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "239b43aebb27e4c1c7d6da8d",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2108.01005v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2108.01005v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2108.01005",
+  "source_sha256": "88b1712440f9d272f7228736bba7433589c08df8a855be2f487ebf13733d4819",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A taxonomy of settings",
+    "research_question": "A taxonomy of settings",
+    "motivation": "to help unify and accelerate research in CL",
+    "novelty": "A taxonomy of settings",
+    "conclusion": "A taxonomy of settings",
+    "contributions": "A taxonomy of settings",
+    "key_findings": "A taxonomy of settings"
+  }
+}

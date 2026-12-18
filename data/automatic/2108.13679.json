@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2108.13679",
+  "doi": null,
+  "title": "Task-Oriented Dialogue System as Natural Language Generation",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "261728f1da5c35b74a9e3dea",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2108.13679v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2108.13679v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2108.13679",
+  "source_sha256": "b154ff3ffb0535439c4a2768adcb3eb3b2d06e129707f194e97159dd87b8a7b0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel GPT-Adapter-CopyNet network to achieve better performance on transfer learning and dialogue entity generation.",
+    "novelty": "A novel GPT-Adapter-CopyNet network",
+    "key_findings": "A novel GPT-Adapter-CopyNet network"
+  }
+}

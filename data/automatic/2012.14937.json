@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2012.14937",
+  "doi": "10.3389/fnins.2021.611300",
+  "title": "Adaptive Extreme Edge Computing for Wearable Devices",
+  "year": 2021,
+  "venue": "Frontiers in Neuroscience",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "2afb794d11d6aad41701487a",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2012.14937v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2012.14937v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2012.14937",
+  "source_sha256": "630d1c6d03a46aceb722d480fb8e7543d88bfc4bcd2d1cfaba044e3701dd8996",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to provide adaptive extreme edge computing"
+  }
+}

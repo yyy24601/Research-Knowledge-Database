@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2107.08028",
+  "doi": null,
+  "title": "Continual Learning for Automated Audio Captioning Using The Learning Without Forgetting Approach",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "182d412f18e8456868bb6718",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2107.08028v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2107.08028v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2107.08028",
+  "source_sha256": "1aa6e2327517cdac27629ae1dabf9401d5cca2a96a892307dfb105f63005ca17",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A method for continuously adapting an AAC method to new information",
+    "research_question": "A continual learning method for continuously adapting an AAC method to new information",
+    "motivation": "AAC methods to continuously adapt to new information",
+    "conclusion": "A continual learning method for continuously adapting an AAC method to new information",
+    "research_gap": "A continual learning method for continuously adapting an AAC method to new information",
+    "key_insight": "A continual learning method for continuously adapting an AAC method to new information",
+    "contributions": "A continual learning method for continuously adapting an AAC method to new information",
+    "methodology": "A continual learning method",
+    "key_findings": "A continual learning method for continuously adapting an AAC method to new information"
+  }
+}

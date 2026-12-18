@@ -1,0 +1,40 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/mce.2022.3145724",
+  "title": "Task Incremental Learning With Static Memory for Audio Classification Without Catastrophic Interference",
+  "year": 2022,
+  "venue": "IEEE Consumer Electronics Magazine",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "task-il"
+  ],
+  "paper_id": "cae4107f85a6fdfcdbbca39a",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://www.semanticscholar.org/paper/8ab69c853f27bbd922c8f289ff4077397b4148cf",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/8ab69c853f27bbd922c8f289ff4077397b4148cf",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "8ab69c853f27bbd922c8f289ff4077397b4148cf",
+  "source_sha256": "84338b9114b93041363f2ebadbcab0f6c9e8504ed41a954808b69ba05c39025c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a single architecture model with static memory to mitigate catastrophic interference.",
+    "research_problem": "A single architecture model with static memory to mitigate catastrophic interference",
+    "research_question": "A single architecture model with static memory",
+    "motivation": "To overcome catastrophic interference",
+    "novelty": "A single architecture model with static memory",
+    "conclusion": "We propose a single architecture model with static memory to mitigate catastrophic interference",
+    "research_gap": "A single architecture model with static memory",
+    "key_insight": "A single architecture model with static memory",
+    "contributions": "A single architecture model with static memory to mitigate catastrophic interference",
+    "methodology": "A single architecture model with static memory",
+    "key_findings": "A single architecture model with static memory"
+  }
+}

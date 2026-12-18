@@ -1,0 +1,37 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/apsipaasc58517.2023.10317582",
+  "title": "Universal Sound Separation Using Replay-based Data Sampling in Incremental Learning",
+  "year": 2023,
+  "venue": "Asia Pacific Signal and Information Processing Association Annual Summit and Conference (APSIPA ASC)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "c6381b27421b67979e243cfc",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://www.semanticscholar.org/paper/fb274242bc92bdd61b2c937ecefe4f6fb44ccf9c",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/fb274242bc92bdd61b2c937ecefe4f6fb44ccf9c",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "fb274242bc92bdd61b2c937ecefe4f6fb44ccf9c",
+  "source_sha256": "5cad5ff2565b4dc7ec7eb33d0d21f7b4ba466a28986d458b82e223bdcbbb7460",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a sampling method for incremental learning in universal sound separation.",
+    "research_problem": "We investigate an incremental learning method in universal sound separation",
+    "research_question": "We investigate an incremental learning method in universal sound separation",
+    "motivation": "To investigate an incremental learning method in universal sound separation",
+    "research_gap": "We use the replay-based method to reduce catastrophic forgetting in universal sound separation",
+    "key_insight": "A method for incremental learning in universal sound separation",
+    "contributions": "We use the replay-based method to reduce catastrophic forgetting in universal sound separation",
+    "methodology": "A replay-based method"
+  }
+}

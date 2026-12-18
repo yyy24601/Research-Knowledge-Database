@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2102.07848",
+  "doi": null,
+  "title": "Self-Supervised Features Improve Open-World Learning",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "2b3bc145209bdc2338634418",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2102.07848v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2102.07848v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2102.07848",
+  "source_sha256": "624cfce5dfee035cc905896a6d0857b30b777880cc8c8449b0c8f74aa1758028",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A comprehensive generalize-able open-world learning protocol",
+    "research_question": "A comprehensive generalize-able open-world learning protocol",
+    "motivation": "A comprehensive generalize-able open-world learning protocol",
+    "novelty": "A comprehensive generalize-able open-world learning protocol",
+    "research_gap": "A comprehensive generalize-able open-world learning protocol",
+    "key_insight": "A comprehensive generalize-able open-world learning protocol",
+    "contributions": "A comprehensive generalize-able open-world learning protocol",
+    "methodology": "A comprehensive generalize-able open-world learning protocol",
+    "key_findings": "A comprehensive generalize-able open-world learning protocol"
+  }
+}

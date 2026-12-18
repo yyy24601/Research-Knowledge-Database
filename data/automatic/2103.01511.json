@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2103.01511",
+  "doi": null,
+  "title": "Multi-label Classification via Adaptive Resonance Theory-based Clustering",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "2d80bcc2c6b73d8864b1dbfb",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2103.01511v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2103.01511v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2103.01511",
+  "source_sha256": "17d0f4cfc91caedcf70eb5176c62bf8849fdb16161b4abebee3ed4108be37047",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A multi-label classification algorithm capable of continual learning.",
+    "research_problem": "A multi-label classification algorithm capable of continual learning",
+    "research_question": "A multi-label classification algorithm capable of continual learning",
+    "motivation": "A multi-label classification algorithm capable of continual learning",
+    "novelty": "A multi-label classification algorithm capable of continual learning",
+    "conclusion": "A multi-label classification algorithm capable of continual learning",
+    "key_insight": "Adaptive Resonance Theory (ART)-based clustering algorithm",
+    "contributions": "A multi-label classification algorithm capable of continual learning",
+    "methodology": "A multi-label classification algorithm capable of continual learning",
+    "key_findings": "A multi-label classification algorithm capable of continual learning"
+  }
+}

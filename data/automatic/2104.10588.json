@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2104.10588",
+  "doi": null,
+  "title": "IB-DRR: Incremental Learning with Information-Back Discrete Representation Replay",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "replay",
+    "representation"
+  ],
+  "paper_id": "17cee33e1e0c0842f9dbc67e",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2104.10588v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2104.10588v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2104.10588",
+  "source_sha256": "54c8039d6e2ab964e9fd4c39296a664f29787691302e52820e3e72b75b0d230e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a lossy compression method for incremental learning.",
+    "research_problem": "A two-step compression approach to incremental learning",
+    "research_question": "We propose a two-step compression approach to incremental learning",
+    "novelty": "A lossy compression approach",
+    "conclusion": "We propose a two-step compression approach to incremental learning.",
+    "research_gap": "A lossy compression approach",
+    "key_insight": "A two-step compression approach to incremental learning",
+    "contributions": "A two-step compression approach to incremental learning",
+    "methodology": "A two-step compression approach",
+    "key_findings": "A lossy compression approach to incremental learning"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2105.13617",
+  "doi": null,
+  "title": "FReTAL: Generalizing Deepfake Detection using Knowledge Distillation and Representation Learning",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "regularization",
+    "representation"
+  ],
+  "paper_id": "25df0f46bfbf23a68b12587f",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2105.13617v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2105.13617v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2105.13617",
+  "source_sha256": "3662fdab308f0f193fd540275da949e68e3cd388b08d66d09a3a3197d90cc01b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a transfer learning-based Feature Representation Transfer Adaptation Learning (FReTAL) method to detect new types of deepfake.",
+    "motivation": "to improve deepfake detection",
+    "key_insight": "Feature Representation Transfer Adaptation Learning",
+    "methodology": "Feature Representation Transfer Adaptation Learning"
+  }
+}

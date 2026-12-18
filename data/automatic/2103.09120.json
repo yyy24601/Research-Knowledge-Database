@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2103.09120",
+  "doi": null,
+  "title": "Structural Adapters in Pretrained Language Models for AMR-to-text Generation",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "10fc6c30f1ae3575aebb1962",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2103.09120v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2103.09120v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2103.09120",
+  "source_sha256": "565042c55bfa2e36225c7be79ed0f020dcf7623ea8129221e82d1798cb6a9d76",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose StructAdapt, an adapter method to encode graph structure into pretrained language models.",
+    "motivation": "to encode graph structure into pretrained language models"
+  }
+}

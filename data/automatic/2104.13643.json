@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2104.13643",
+  "doi": null,
+  "title": "On the Unreasonable Effectiveness of Centroids in Image Retrieval",
+  "year": 2021,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "metric-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "16ee54176abc853dc76155da",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2104.13643v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2104.13643v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2104.13643",
+  "source_sha256": "fd353967d890c58a594af4f316b090a41a236c04e1cb9a0b0ef7a0ee02d432cb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose to use the mean centroid representation of a class during training and retrieval.",
+    "research_problem": "A new method for image retrieval",
+    "motivation": "to improve the performance of image retrieval",
+    "research_gap": "A new method for image retrieval",
+    "key_insight": "A new method for image retrieval",
+    "contributions": "A viable method for both Fashion Retrieval and ReID applications",
+    "methodology": "A new method for image retrieval"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/candar60563.2023.00009",
+  "title": "Flexibility and Privacy: A Multi-Head Federated Continual Learning Framework for Dynamic Edge Environments",
+  "year": 2023,
+  "venue": "Eleventh International Symposium on Computing and Networking (CANDAR)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "e19fdf14fb20b9f5d9f1e89a",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://www.semanticscholar.org/paper/5fa7a2c2cfd52f13ce350759225385533e9dc00c",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/5fa7a2c2cfd52f13ce350759225385533e9dc00c",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "5fa7a2c2cfd52f13ce350759225385533e9dc00c",
+  "source_sha256": "b98de0c3deb035939ecac9361f3671b4110a3e0c116b8f1e9e84d9024846798b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A Federated Continual Learning framework",
+    "motivation": "to address the inherent challenges of multitask scenarios",
+    "key_findings": "The FCL framework provides a robust and reliable model for continuous learning and prediction."
+  }
+}

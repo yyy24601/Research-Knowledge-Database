@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2104.08775",
+  "doi": null,
+  "title": "Dynamically Addressing Unseen Rumor via Continual Learning",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "23a3109d0801dad917a5f900",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2104.08775v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2104.08775v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2104.08775",
+  "source_sha256": "f5e15e2fe33868b11322426f209d4f49f29cd8c0b7058ce6e303ab10a631c4a5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new approach to continuously update the model based on the dynamics of rumor domain creations.",
+    "research_problem": "rumor veracity classification model",
+    "motivation": "to continuously update the model",
+    "contributions": "A new approach to continuously update the model",
+    "methodology": "A continual learning strategy"
+  }
+}

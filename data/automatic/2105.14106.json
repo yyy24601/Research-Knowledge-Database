@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2105.14106",
+  "doi": null,
+  "title": "Smaller Is Better: An Analysis of Instance Quantity/Quality Trade-off in Rehearsal-based Continual Learning",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "141d41ccf7e5ad8e5cd43ba9",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2105.14106v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2105.14106v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2105.14106",
+  "source_sha256": "5fe7c187c666f6785db927f79147287819263dd2adb75cc6bfdac3b241c505ff",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the state-of-the-art",
+    "novelty": "The optimal trade-off is severely skewed toward instance quantity",
+    "conclusion": "The optimal trade-off is severely skewed toward instance quantity",
+    "key_findings": "The optimal trade-off is severely skewed toward instance quantity"
+  }
+}

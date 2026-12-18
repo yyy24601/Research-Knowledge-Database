@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2104.00405",
+  "doi": null,
+  "title": "Avalanche: an End-to-End Library for Continual Learning",
+  "year": 2021,
+  "venue": "CVPR Workshop",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "121114c9b364f733dccc2738",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2104.00405v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2104.00405v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2104.00405",
+  "source_sha256": "ea223287f88457363d6477245b3ad8a70ac2ade1cbbc54d54eef8c8560ff5170",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Avalanche is an open-source library for continuous learning research based on PyTorch."
+  }
+}

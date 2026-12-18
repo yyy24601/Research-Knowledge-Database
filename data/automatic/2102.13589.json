@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2102.13589",
+  "doi": null,
+  "title": "Evaluate On-the-job Learning Dialogue Systems and a Case Study for Natural Language Understanding",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "131b2dc369bab76bd0e952f7",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2102.13589v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2102.13589v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2102.13589",
+  "source_sha256": "bb7f50f043e240781200d2ec2f78c609bb581eb9cbeb05dd8c1a850665c7a2fe",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A general methodology for evaluating on-the-job learning dialogue systems.",
+    "research_problem": "A general methodology for evaluating on-the-job learning dialogue systems",
+    "research_question": "A task-oriented dialogue system",
+    "motivation": "to evaluate on-the-job learning dialogue systems",
+    "conclusion": "A general methodology for evaluating on-the-job learning dialogue systems",
+    "key_insight": "A general methodology for evaluating on-the-job learning dialogue systems",
+    "contributions": "A general methodology for evaluating on-the-job learning dialogue systems",
+    "methodology": "A task-oriented dialogue system"
+  }
+}

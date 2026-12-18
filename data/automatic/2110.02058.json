@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2110.02058",
+  "doi": null,
+  "title": "Interactively Providing Explanations for Transformer Language Models",
+  "year": 2021,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "25143840a563c47a05e35808",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2110.02058v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2110.02058v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2110.02058",
+  "source_sha256": "53dd4a7207565db29ece915ecaa29acbbabfce13df3045aa2e01e74711b4c580",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We use prototype networks to explain the reasoning process behind the network's decisions.",
+    "research_problem": "black-box language models",
+    "motivation": "to provide interpretability and explainability to black-box models",
+    "novelty": "enables learning from user interactions",
+    "conclusion": "enables learning from user interactions",
+    "key_insight": "enabling learning from user interactions",
+    "contributions": "a better understanding of language models",
+    "key_findings": "enables learning from user interactions"
+  }
+}

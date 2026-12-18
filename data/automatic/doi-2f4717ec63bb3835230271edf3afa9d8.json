@@ -1,0 +1,28 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/slt54892.2023.10023195",
+  "title": "Continual Self-Supervised Domain Adaptation for End-to-End Speaker Diarization",
+  "year": 2023,
+  "venue": "IEEE Spoken Language Technology Workshop (SLT)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "d79fe468109e5ca47ce13988",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://www.semanticscholar.org/paper/c06e5e3adf63347e31df2e03ba160e4dda6d46e5",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/c06e5e3adf63347e31df2e03ba160e4dda6d46e5",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "c06e5e3adf63347e31df2e03ba160e4dda6d46e5",
+  "source_sha256": "863b6ce1e8153a073de4a57542335f0544b61c0c1e6dd85366a8e19331a2a858",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the performance of speaker diarization"
+  }
+}

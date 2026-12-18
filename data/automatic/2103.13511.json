@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2103.13511",
+  "doi": null,
+  "title": "Addressing catastrophic forgetting for medical domain expansion",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "modular"
+  ],
+  "paper_id": "1e4a4e62284eb927ab7946a9",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2103.13511v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2103.13511v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2103.13511",
+  "source_sha256": "79f8594a3d65f92d10131503f5bdb7bd22e541d2669b95dd382d75929e487d08",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to address catastrophic forgetting",
+    "key_insight": "A method to address catastrophic forgetting",
+    "methodology": "A method to address catastrophic forgetting"
+  }
+}

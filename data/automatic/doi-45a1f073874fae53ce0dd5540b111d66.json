@@ -1,0 +1,34 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/bigdata55660.2022.10021082",
+  "title": "Differentially Private Federated Continual Learning with Heterogeneous Cohort Privacy",
+  "year": 2022,
+  "venue": "IEEE International Conference on Big Data (Big Data)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "42483e4f766f719f7b7438fe",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://www.semanticscholar.org/paper/887df6f56b65b82e295b3b92cb8c7a613c306465",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/887df6f56b65b82e295b3b92cb8c7a613c306465",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "887df6f56b65b82e295b3b92cb8c7a613c306465",
+  "source_sha256": "f30972c58c493e922714cce87e936fffe6552f4b4a184deb375ac85efa914c73",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "We propose two novel continual learning-based DP training methods to improve the model performance of cohorts with heterogeneous privacy budgets.",
+    "motivation": "to achieve strong privacy guarantees",
+    "conclusion": "We propose two novel continual learning-based DP training methods to improve the model performance of cohorts with heterogeneous privacy budgets.",
+    "contributions": "We propose two novel continual learning-based DP training methods to improve the model performance of cohorts with heterogeneous privacy budgets.",
+    "methodology": "DP-Synaptic intelligence (DP-SI) and DP-Rehearsal (DP-R)",
+    "key_findings": "We propose two novel continual learning-based DP training methods to improve the model performance of cohorts with heterogeneous privacy budgets."
+  }
+}

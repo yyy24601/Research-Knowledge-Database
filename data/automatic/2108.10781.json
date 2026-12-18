@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2108.10781",
+  "doi": null,
+  "title": "Adaptive Explainable Continual Learning Framework for Regression Problems with Focus on Power Forecasts",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "2a14d0d0755b43ab2f136b7a",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2108.10781v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2108.10781v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2108.10781",
+  "source_sha256": "9a52332802f9703d67aa063802e7287c8d550e29c8574c792d398621741a47d4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A framework for continuous deep learning is proposed.",
+    "research_question": "A continual learning framework",
+    "motivation": "to describe the potential challenges in this context",
+    "key_insight": "a continual learning framework",
+    "contributions": "enables deep neural networks to learn continually and adaptively"
+  }
+}

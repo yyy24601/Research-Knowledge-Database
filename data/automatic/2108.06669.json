@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2108.06669",
+  "doi": null,
+  "title": "CPNet: Cycle Prototype Network for Weakly-supervised 3D Renal Compartments Segmentation on CT Images",
+  "year": 2021,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "2d0ad4044acb43db61d0ee77",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2108.06669v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2108.06669v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2108.06669",
+  "source_sha256": "97781357801358e26578fa2d2beeec9df182bd7d19c704c7143491a1cd2caa2e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A novel weakly supervised learning framework"
+  }
+}

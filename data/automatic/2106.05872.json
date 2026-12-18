@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2106.05872",
+  "doi": null,
+  "title": "Knowing when we do not know: Bayesian continual learning for sensing-based analysis tasks",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "2295c368d9b643fae667ef95",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2106.05872v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2106.05872v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2106.05872",
+  "source_sha256": "fc537433cae16242c241c2823f8e2c999da1ba532f16ded857ded5af81c03046",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "methodology": "Bayesian inference based framework"
+  }
+}

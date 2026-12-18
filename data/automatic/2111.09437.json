@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2111.09437",
+  "doi": null,
+  "title": "Sustainable Artificial Intelligence through Continual Learning",
+  "year": 2021,
+  "venue": "International Conference on AI for People (CAIP)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "23ea03be8e658cc72d5fee1f",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2111.09437v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2111.09437v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2111.09437",
+  "source_sha256": "aee39e99a4742a15b77eddb1b17d2259fd8ae0482bb0215d6f1c98d3be1f466a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "Continual Learning provides means to put such desiderata into practice"
+  }
+}

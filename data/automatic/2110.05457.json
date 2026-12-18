@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2110.05457",
+  "doi": null,
+  "title": "Legged Robots that Keep on Learning: Fine-Tuning Locomotion Policies in the Real World",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "1aa72cb07b25d3226875c463",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2110.05457v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2110.05457v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2110.05457",
+  "source_sha256": "6d2701c1075132fd20db2bb5c2d647561053b504de0fd95a91e4a34e67092925",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To address the challenges of real-world reinforcement learning"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2102.01335",
+  "doi": null,
+  "title": "Neural Data Augmentation via Example Extrapolation",
+  "year": 2021,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "24d0e05625c9a1da8f38b9d0",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2102.01335v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2102.01335v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2102.01335",
+  "source_sha256": "4a9a0f886cf2e24f8e30f4342cafecc962483228e1b33e40b4e326ce47eb3ef4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a neural example extrapolation approach that performs neural example extraction (Ex2) on underrepresented, few-shot slices of the data.",
+    "research_problem": "A data augmentation approach that performs neural Example Extrapolation",
+    "motivation": "A few-shot learning benchmark",
+    "key_insight": "A data augmentation approach that performs neural Example Extrapolation",
+    "contributions": "A neural example extrapolation approach",
+    "methodology": "A data augmentation approach that performs neural Example Extrapolation"
+  }
+}

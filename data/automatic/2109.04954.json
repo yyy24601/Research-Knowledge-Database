@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2109.04954",
+  "doi": null,
+  "title": "Saliency Guided Experience Packing for Replay in Continual Learning",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "2963b5d46df5ebb5f10ed821",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2109.04954v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2109.04954v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2109.04954",
+  "source_sha256": "cfbb569fa0265fc8c1a6b1bb4f8c85cf85a47b4afef77dbf78c2b3f5dd1eb258",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A new approach for experience replay",
+    "motivation": "A new approach for experience replay",
+    "research_gap": "A new approach for experience replay",
+    "key_insight": "A new approach for experience replay",
+    "contributions": "A new approach for experience replay",
+    "methodology": "A new approach for experience replay"
+  }
+}

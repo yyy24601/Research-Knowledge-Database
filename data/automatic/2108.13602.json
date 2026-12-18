@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2108.13602",
+  "doi": null,
+  "title": "How Does Adversarial Fine-Tuning Benefit BERT?",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "2d3ee59eb487a2f4a4a19e02",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2108.13602v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2108.13602v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2108.13602",
+  "source_sha256": "4c899039c3a8965eb71801d696547d9b35be16914235c505b3ef7358205d09a2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Adversarial training is a reliable method for defending against adversarial attacks in machine learning.",
+    "motivation": "To evaluate the effectiveness of adversarial training",
+    "research_gap": "A comparison of vanilla and adversarially fine-tuned BERT models",
+    "key_insight": "Adversarial training is a reliable method for defending against adversarial attacks in machine learning."
+  }
+}

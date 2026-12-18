@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2103.07758",
+  "doi": null,
+  "title": "Learning Novel Objects Continually Through Curiosity",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "1cbbe500a21bc7123461bb4f",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2103.07758v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2103.07758v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2103.07758",
+  "source_sha256": "173501949b23e06fdf0c8373fca94aecff10c4fcb3b0822088d628e60a4a62e5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A state-of-the-art approach for continual learning on robots.",
+    "research_problem": "A state-of-the-art approach for continual learning on robots",
+    "research_question": "A state-of-the-art approach for continual learning on robots",
+    "motivation": "curiosity-driven continual learning",
+    "novelty": "A state-of-the-art approach for continual learning on robots",
+    "conclusion": "A state-of-the-art approach for continual learning on robots",
+    "contributions": "A state-of-the-art approach for continual learning",
+    "key_findings": "A state-of-the-art approach for continual learning on robots"
+  }
+}

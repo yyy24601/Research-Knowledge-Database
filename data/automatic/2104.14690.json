@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2104.14690",
+  "doi": null,
+  "title": "Entailment as Few-Shot Learner",
+  "year": 2021,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "342de0d2cd70e322347e797b",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2104.14690v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2104.14690v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2104.14690",
+  "source_sha256": "975467f34d2c0598e3d069bc87d18f0a731570a77aa9de014f704718746c8ddd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new approach, named EFL, that can turn small LMs into better few-shot learners.",
+    "motivation": "to improve the existing few-shot learning methods",
+    "research_gap": "A new approach, named EFL, that can turn small LMs into better few-shot learners",
+    "key_findings": "A new approach, named EFL, that can turn small LMs into better few-shot learners"
+  }
+}

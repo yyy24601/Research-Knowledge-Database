@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2107.04694",
+  "doi": null,
+  "title": "Lifelong Mixture of Variational Autoencoders",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "348eb3685aadf0d6aece6c63",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2107.04694v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2107.04694v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2107.04694",
+  "source_sha256": "04d8025eb48d9faa857031ecbe71ea6b51fdc36941871e3c95e051385785c5ac",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A lifelong learning mixture of experts.",
+    "research_problem": "A lifelong learning mixture of experts",
+    "research_question": "A lifelong learning mixture of experts",
+    "motivation": "A lifelong learning mixture of experts",
+    "novelty": "A lifelong learning mixture of experts",
+    "conclusion": "A lifelong mixture of VAE",
+    "research_gap": "A lifelong learning mixture of experts",
+    "key_insight": "A Lifelong Learning Mixture of Experts",
+    "contributions": "A lifelong learning mixture of experts",
+    "methodology": "A Lifelong Learning Mixture of Experts",
+    "key_findings": "A lifelong mixture of VAE"
+  }
+}

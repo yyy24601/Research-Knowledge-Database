@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2111.11366",
+  "doi": null,
+  "title": "FFNB: Forgetting-Free Neural Blocks for Deep Continual Visual Learning",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "33a9dd14a0d9a4c6f4d9cdd3",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2111.11366v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2111.11366v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2111.11366",
+  "source_sha256": "4c4116a9941e64fa3215cd4adf0614f17c19f0a4bb99c19cce8b49ab1f5de35b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A novel forgetting-free neural block for continuous learning",
+    "novelty": "A novel forgetting-free neural block",
+    "contributions": "A novel forgetting-free neural block for continuous learning",
+    "key_findings": "A novel forgetting-free neural block"
+  }
+}
