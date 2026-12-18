@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2402.02302",
+  "doi": null,
+  "title": "Predicting positive transfer for improved low-resource speech recognition using acoustic pseudo-tokens",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "transfer"
+  ],
+  "paper_id": "f294285a35c7b20a2cc8bbb9",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2402.02302v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.02302v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.02302",
+  "source_sha256": "d18766f500ae8151f4445acea845f84aa35fa989a8c77fb4c8e5e0aecb55ef50",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To inform donor language selection",
+    "novelty": "A new metric based on the sequence distribution of induced acoustic units",
+    "key_insight": "Acoustic Token Distribution Similarity",
+    "key_findings": "A new similarity metric based on the sequence distribution of induced acoustic units"
+  }
+}

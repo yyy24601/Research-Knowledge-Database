@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2404.12402",
+  "doi": null,
+  "title": "Sup3r: A Semi-Supervised Algorithm for increasing Sparsity, Stability, and Separability in Hierarchy Of Time-Surfaces architectures",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "compression",
+    "meta-learning"
+  ],
+  "paper_id": "f0c50bb3372d1e476ba17924",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2404.12402v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.12402v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.12402",
+  "source_sha256": "37e2f23e3e40f09c68223627ccc323f6cf4517610582c36f43ab7f6c4f6f5f4b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Sup3r is a semi-supervised learning algorithm for Hierarchy Of Time-Surfaces (HOTS) that improves sparsity, stability, and separability in the HOTS networks.",
+    "motivation": "Sup3r enhances sparsity, stability, and separability in the HOTS networks",
+    "novelty": "Sup3r enhances sparsity, stability, and separability in the HOTS networks",
+    "conclusion": "Sup3r enhances sparsity, stability, and separability in the HOTS networks",
+    "contributions": "Sup3r enhances sparsity, stability, and separability in the HOTS networks",
+    "key_findings": "Sup3r enhances sparsity, stability, and separability in the HOTS networks"
+  }
+}

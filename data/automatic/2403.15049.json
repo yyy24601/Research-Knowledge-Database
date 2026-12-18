@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2403.15049",
+  "doi": null,
+  "title": "Continual Vision-and-Language Navigation",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "efa5e377b676166fa7d5aef6",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2403.15049v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.15049v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.15049",
+  "source_sha256": "7a059a1dc2c123204ab92adb811890099a910a52348cb5d6fa858c4106d6bc3e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose the Continual Vision-and-Language Navigation paradigm, where agents learn and adapt incrementally across multiple textitscene domains.",
+    "research_problem": "Continual Vision-and-Language Navigation",
+    "research_question": "Continual Vision-and-Language Navigation",
+    "motivation": "Continual Vision-and-Language Navigation",
+    "novelty": "Continual Vision-and-Language Navigation",
+    "conclusion": "Continual Vision-and-Language Navigation (CVLN) paradigm",
+    "key_insight": "Continual Vision-and-Language Navigation",
+    "contributions": "Continual Vision-and-Language Navigation",
+    "methodology": "Continual Vision-and-Language Navigation",
+    "key_findings": "Continual Vision-and-Language Navigation (CVLN) paradigm"
+  }
+}

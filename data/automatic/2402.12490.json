@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2402.12490",
+  "doi": null,
+  "title": "Towards Cross-Domain Continual Learning",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "f18d688959b67eabbd9b12ec",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2402.12490v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.12490v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.12490",
+  "source_sha256": "77966325fdc827a0da7ccb7b888e495205daa63670bf9a2ba656875366c091d5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Cross-Domain Continual Learning (CDCL) is a novel approach to continuous learning that addresses the limitations of being limited to single domains.",
+    "research_problem": "Cross-Domain Continual Learning",
+    "research_question": "Cross-Domain Continual Learning",
+    "motivation": "to improve continuous learning",
+    "novelty": "Cross-Domain Continual Learning",
+    "conclusion": "Cross-Domain Continual Learning",
+    "research_gap": "Cross-Domain Continual Learning",
+    "key_insight": "Cross-Domain Continual Learning",
+    "contributions": "Cross-Domain Continual Learning",
+    "methodology": "Cross-Domain Continual Learning",
+    "key_findings": "Cross-Domain Continual Learning"
+  }
+}

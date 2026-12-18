@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2412.01408",
+  "doi": null,
+  "title": "Towards Cross-Lingual Audio Abuse Detection in Low-Resource Settings with Few-Shot Learning",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "f3b82d374057ceb14c14a12f",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2412.01408v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2412.01408v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2412.01408",
+  "source_sha256": "b8a003753c4529185153069263a12a3e1ff3740ca9297cb4861c093120fe8f02",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "Detecting abusive language in low-resource languages",
+    "novelty": "A study of the generalization ability of pre-trained audio representations in low-resource settings and within the audio modality.",
+    "methodology": "A pre-trained audio representation for detecting abusive language in low-resource languages"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2402.05147",
+  "doi": null,
+  "title": "ApiQ: Finetuning of 2-Bit Quantized Large Language Model",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "compression",
+    "foundation-model"
+  ],
+  "paper_id": "f4550df466335052ffe98e2a",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2402.05147v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.05147v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.05147",
+  "source_sha256": "593b74ac594193cf6a2ad2ffa8d01f66faa15cbc653cae6ce8d8bbcca4f3cead",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel quantization framework, ApiQ",
+    "motivation": "to improve the quality of language models"
+  }
+}

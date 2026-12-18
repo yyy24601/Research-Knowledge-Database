@@ -1,0 +1,30 @@
+{
+  "arxiv_id": null,
+  "doi": "10.18103/mra.2026.0539",
+  "title": "Risks of Hereditary Damage from Radiation: Viewed 70 Years Ago as Possibly Catastrophic but Now as Negligible, and Reasons for the Change",
+  "year": 2026,
+  "venue": "Medical Research Archives",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "8ca02130cc4bc4b4ba41c5c3",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://doi.org/10.18103/mra.2026.0539",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.18103/mra.2026.0539",
+  "source_provider": "crossref",
+  "source_identifier": "10.18103/mra.2026.0539",
+  "source_sha256": "10940c73aa161840e933756c97f95ad67170d8619d056f96377c7abae81e9b03",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "spontaneous mutation frequency per generation for recessive gene mutations",
+    "key_insight": "Direct method of hereditary risk estimation",
+    "key_findings": "spontaneous mutation frequency per generation for recessive gene mutations"
+  }
+}

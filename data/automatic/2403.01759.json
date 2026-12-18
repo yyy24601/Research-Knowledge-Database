@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2403.01759",
+  "doi": null,
+  "title": "Open-world machine learning: A review and new outlooks",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "efbb889f037b20872b97880a",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2403.01759v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.01759v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.01759",
+  "source_sha256": "f244b363605172affc39d405fe6c22f91d9c5929e6440db25de200f8543bad90",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A holistic view of open-world machine learning",
+    "research_problem": "Open-world machine learning",
+    "motivation": "to promote the development of artificial general intelligence",
+    "novelty": "Open-world machine learning",
+    "conclusion": "The open-world assumption may not hold",
+    "key_insight": "Open-world machine learning",
+    "contributions": "A holistic view of open-world machine learning",
+    "methodology": "Open-world machine learning"
+  }
+}

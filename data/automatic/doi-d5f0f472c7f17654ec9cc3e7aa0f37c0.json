@@ -1,0 +1,36 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1111/trf.70273",
+  "title": "How do I manage catastrophic failure of liquid nitrogen storage for human cells, tissues, and cellular and tissue‐based products?",
+  "year": 2026,
+  "venue": "Transfusion",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "b5f283095d18cfd86b4c7987",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://doi.org/10.1111/trf.70273",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1111/trf.70273",
+  "source_provider": "crossref",
+  "source_identifier": "10.1111/trf.70273",
+  "source_sha256": "421b9efaa6a288c6425729fa5f3607f7ed1a1d8f16a8297c13c27dda577bc463",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A multidisciplinary working group was established to manage the atrisk HPCs and 7680 ampules from a failing tank in our HCTL.",
+    "research_problem": "Contingency planning is essential for mitigating catastrophic tank failure",
+    "research_question": "The management of 779 hematopoietic progenitor cell products and 7680 ampules from a failing tank in our HCTL",
+    "motivation": "To provide a comprehensive overview of the management of hematopoietic progenitor cell products and 7680 ampules from a failing liquid nitrogen tank in our HCTL.",
+    "novelty": "The HCTL's emergency storage was completed without loss of product integrity.",
+    "conclusion": "The management of 779 hematopoietic progenitor cell products and 7680 ampules from a failing tank in our HCTL.",
+    "research_gap": "HCTL use liquid nitrogen tanks to preserve human cells, tissues, and cellular and tissuebased products",
+    "contributions": "Contingency planning is essential for mitigating catastrophic tank failure",
+    "key_findings": "Contingency planning is essential for mitigating catastrophic tank failure"
+  }
+}

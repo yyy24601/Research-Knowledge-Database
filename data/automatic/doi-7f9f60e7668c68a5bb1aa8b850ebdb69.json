@@ -1,0 +1,35 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1177/10556656261470526",
+  "title": "Potential Catastrophic Health Expenditure Related to Treatment Cost for Families of Children With Orofacial Cleft in a Low-Middle-Income Country",
+  "year": 2026,
+  "venue": "The Cleft Palate Craniofacial Journal",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "677ac24e94bed1e38d121e61",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://doi.org/10.1177/10556656261470526",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1177/10556656261470526",
+  "source_provider": "crossref",
+  "source_identifier": "10.1177/10556656261470526",
+  "source_sha256": "6399a5e239b5fd38d9d3ebd2769645d87cf65aa93a4f056738061b3ddeb7e7ac",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A cross-sectional descriptive study of the cost of care for orofacial cleft in Nigeria.",
+    "research_question": "A family with a child with orofacial cleft falling into catastrophic healthcare expenditure",
+    "novelty": "Acute or bilateral cleft lip and palate care costs 2,975,000 to 3,980,000 ($2204-$2948)",
+    "conclusion": "Acute cleft lip and palate care costs exceed the total annual income of many participating families.",
+    "key_insight": "Acute or bilateral cleft lip and palate care costs exceed the total annual income of many participating families.",
+    "contributions": "A study of the cost of care for children with orofacial cleft in Nigeria.",
+    "methodology": "A cross-sectional descriptive study using a 35-item interviewer administered proforma.",
+    "key_findings": "A high proportion of families with a child with orofacial cleft fall into catastrophic healthcare expenditure"
+  }
+}

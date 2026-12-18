@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2407.10359",
+  "doi": null,
+  "title": "Evolved Developmental Artificial Neural Networks for Multitasking with Advanced Activity Dependence",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "f1820bca6adebaae6e3efb38",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2407.10359v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.10359v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.10359",
+  "source_sha256": "8e065e052764bc1a1ec8bbd1de28637f07c5d6b062836f8201582c31c9cd971d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new version of Activity Dependence (AD) is proposed to provide a more significant improvement in neural parameters including health and position.",
+    "motivation": "to improve neural performance"
+  }
+}

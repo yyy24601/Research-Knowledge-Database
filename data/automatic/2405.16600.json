@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2405.16600",
+  "doi": null,
+  "title": "Image-Text-Image Knowledge Transfer for Lifelong Person Re-Identification with Hybrid Clothing States",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "transfer"
+  ],
+  "paper_id": "efe72116573c3299f8503239",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2405.16600v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.16600v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.16600",
+  "source_sha256": "8b25967e814906673820893432683bf2019d1249db8d48b6373c198f05bafc32",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel framework for lifelong person re-identification with hybrid clothing states",
+    "novelty": "A novel framework for lifelong person re-identification with hybrid clothing states",
+    "research_gap": "A novel framework for lifelong person re-identification with hybrid clothing states",
+    "key_insight": "A novel framework for lifelong person re-identification with hybrid clothing states",
+    "contributions": "A novel framework for lifelong person re-identification with hybrid clothing states"
+  }
+}

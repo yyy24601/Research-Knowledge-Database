@@ -1,0 +1,39 @@
+{
+  "arxiv_id": null,
+  "doi": "10.3390/rs18244336",
+  "title": "MS-MambaNet: A Multi-Scale State Space Network for Few-Shot Hyperspectral Image Classification",
+  "year": 2026,
+  "venue": "Remote Sensing",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "expert-routing",
+    "few-shot-learning"
+  ],
+  "paper_id": "cbfb5a7d86bd72211fec5447",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://doi.org/10.3390/rs18244336",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.3390/rs18244336",
+  "source_provider": "crossref",
+  "source_identifier": "10.3390/rs18244336",
+  "source_sha256": "1c2089dbf3c506978d7077dda1dcded9ef28b62414f9a3f9a53c823082a9ec32",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A few-shot hyperspectral image classification framework based on multi-scale state space modeling and mixture-of-experts fusion.",
+    "research_problem": "A few-shot HSI classification framework",
+    "research_question": "A few-shot HSI classification framework",
+    "motivation": "to improve the accuracy of few-shot hyperspectral image classification",
+    "novelty": "Multi-Scale Spatial–Spectral Mamba Network",
+    "conclusion": "A few-shot HSI classification framework",
+    "key_insight": "Multi-Scale Spatial–Spectral Mamba Network",
+    "contributions": "Multi-Scale Spatial–Spectral Mamba Network",
+    "methodology": "Multi-Scale Spatial–Spectral Mamba Network",
+    "key_findings": "A few-shot HSI classification framework"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": null,
+  "doi": "10.3390/electronics15184143",
+  "title": "Mitigating Catastrophic Forgetting in Incremental Learning Using Hybrid Approach: Interleaving Memory Replay and Parameter Regularization for Sequential Text Classification",
+  "year": 2026,
+  "venue": "Electronics",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "regularization",
+    "replay"
+  ],
+  "paper_id": "de6dfc810c31f8c46958f958",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://doi.org/10.3390/electronics15184143",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.3390/electronics15184143",
+  "source_provider": "crossref",
+  "source_identifier": "10.3390/electronics15184143",
+  "source_sha256": "ff2c7c56ac46b332627eb6a456dbe7c0db8feb9ca0cb2be912e3db2ca811f8cd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "Reducing catastrophic forgetting in sequential text datasets",
+    "motivation": "to mitigate catastrophic forgetting in sequential text datasets",
+    "methodology": "stratified memory replay with parameter regularization"
+  }
+}

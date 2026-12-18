@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2407.01791",
+  "doi": null,
+  "title": "μ-Bench: A Vision-Language Benchmark for Microscopy Understanding",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "ef894a68983b8fdade3894e4",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2407.01791v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.01791v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.01791",
+  "source_sha256": "f598a07d21a08e9a2b306c7039bdd930e16ab4c82251f1ed6dacc57a5403b7f0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new vision-language model for biomedical imaging and propose a new benchmark for biomedical imaging.",
+    "motivation": "to accelerate the research and development of microscopy foundation models"
+  }
+}

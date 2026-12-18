@@ -1,0 +1,35 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1177/1088467x261491030",
+  "title": "Catastrophic forgetting as a dynamical phenomenon: Understanding parameter evolution under sequential task exposure",
+  "year": 2026,
+  "venue": "Intelligent Data Analysis: An International Journal",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "f9fca7e8555545453726039e",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://doi.org/10.1177/1088467x261491030",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1177/1088467x261491030",
+  "source_provider": "crossref",
+  "source_identifier": "10.1177/1088467x261491030",
+  "source_sha256": "23aa3b515aaa6136760bb5a320171dcb10e1e2d95d68177216c83580641fb2ab",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Temporal exposure structure influences sequential-learning behavior",
+    "motivation": "Temporal exposure structure influences sequential-learning behavior",
+    "conclusion": "Temporal exposure structure influences sequential-learning behavior",
+    "research_gap": "Temporal exposure structure influences sequential-learning behavior",
+    "key_insight": "Temporal exposure structure influences sequential-learning behavior",
+    "contributions": "Temporal exposure structure influences sequential-learning behavior",
+    "methodology": "Temporal exposure structure influences sequential-learning behavior",
+    "key_findings": "Temporal exposure structure influences sequential-learning behavior"
+  }
+}

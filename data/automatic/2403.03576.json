@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2403.03576",
+  "doi": null,
+  "title": "Unsupervised Incremental Learning with Dual Concept Drift Detection for Identifying Anomalous Sequences",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "f02dd5052ce74c862cfbf790",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2403.03576v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.03576v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.03576",
+  "source_sha256": "67ce75b47f0b370d0bc61c776e0178b83d70d49a5eddc9bd0594b108bd8bd5e8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel method for anomalous sequence detection in non-stationary streaming data.",
+    "motivation": "A new method for anomalous sequence detection in non-stationary streaming data"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2306.11232",
+  "doi": "10.3389/fncom.2024.1388166",
+  "title": "Eight challenges in developing theory of intelligence",
+  "year": 2024,
+  "venue": "Frontiers in Computational Neuroscience",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "7b61563fa8457285558b5b94",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2306.11232v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2306.11232v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2306.11232",
+  "source_sha256": "de086475e0703f263da201715568514c390f95a44bb520fa08c8d401256af21d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A good theory of mathematical beauty",
+    "motivation": "to develop theory of intelligence",
+    "key_insight": "A good theory of mathematical beauty",
+    "contributions": "A good theory of mathematical beauty"
+  }
+}

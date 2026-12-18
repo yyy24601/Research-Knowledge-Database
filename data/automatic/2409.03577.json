@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2409.03577",
+  "doi": null,
+  "title": "CHIRPs: Change-Induced Regret Proxy metrics for Lifelong Reinforcement Learning",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "f4c19a57aa2cb464affd3db9",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2409.03577v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.03577v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.03577",
+  "source_sha256": "5993e2d44194a5815683ce5452f9db8fbdf79b17dc2951c01e48820138b34fbe",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve learning performance",
+    "key_insight": "Change-Induced Regret Proxy",
+    "contributions": "CHIRP-based agent performance improvement"
+  }
+}
