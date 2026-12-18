@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2309.06030",
+  "doi": null,
+  "title": "Federated Learning for Large-Scale Scene Modeling with Neural Radiance Fields",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "b4c32d04a0170090e5ad736a",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2309.06030v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2309.06030v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2309.06030",
+  "source_sha256": "e97a68e0e45365d59d3e3fa1ff04b9da177725cceb17799dcf3ced13b51218bc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "federated learning pipeline for large-scale modeling",
+    "motivation": "to address the problems of scalability and maintainability when modeling Earth-scale environments",
+    "research_gap": "federated learning pipeline for large-scale modeling",
+    "contributions": "federated learning pipeline for large-scale modeling"
+  }
+}

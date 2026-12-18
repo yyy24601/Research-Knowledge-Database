@@ -1,0 +1,31 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/candar64496.2024.00023",
+  "title": "Evaluating Differential Privacy in Federated Continual Learning: A Catastrophic Forgetting-Performance Tradeoff Analysis",
+  "year": 2024,
+  "venue": "Twelfth International Symposium on Computing and Networking (CANDAR)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "beabe49a57261f0aad53aef9",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://www.semanticscholar.org/paper/eb16d4fd24ace656a898173574860e409e89398a",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/eb16d4fd24ace656a898173574860e409e89398a",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "eb16d4fd24ace656a898173574860e409e89398a",
+  "source_sha256": "60d74fc27b8fd9a1ddedaf99adf5d83a6ce492ea4884a411ec93bd197dc6df44",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "The impact of noise on model accuracy",
+    "conclusion": "Differential Privacy mitigates the risk of catastrophic forgetting",
+    "key_findings": "Differential Privacy mitigates the risk of catastrophic forgetting"
+  }
+}

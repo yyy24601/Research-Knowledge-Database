@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2305.00696",
+  "doi": null,
+  "title": "TPMIL: Trainable Prototype Enhanced Multiple Instance Learning for Whole Slide Image Classification",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "bdc22789569d2e7c9773d613",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2305.00696v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.00696v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.00696",
+  "source_sha256": "d58613b5f06981f160ae0d9d6d7e4fb907c2c0b93b8557a7e8b75812f15862e0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a Trainable Prototype enhanced deep MIL framework for weakly supervised WSI classification.",
+    "research_problem": "Trainable Prototype enhanced deep MIL framework for weakly supervised WSI classification",
+    "novelty": "Trainable Prototype enhanced deep MIL",
+    "conclusion": "We develop a Trainable Prototype enhanced deep MIL framework for weakly supervised WSI classification.",
+    "key_insight": "Trainable Prototype enhanced deep MIL",
+    "contributions": "Trainable Prototype enhanced deep MIL",
+    "methodology": "Trainable Prototype enhanced deep MIL",
+    "key_findings": "Trainable Prototype enhanced deep MIL framework for weakly supervised WSI classification"
+  }
+}

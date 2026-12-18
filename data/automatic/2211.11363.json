@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2211.11363",
+  "doi": "10.1109/bibm58861.2023.10385733",
+  "title": "AF Adapter: Continual Pretraining for Building Chinese Biomedical Language Model",
+  "year": 2023,
+  "venue": "IEEE International Conference on Bioinformatics and Biomedicine (BIBM)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "b585d1e7c735f4cf4a9a7b61",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2211.11363v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2211.11363v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2211.11363",
+  "source_sha256": "7bc54a5169ca8b0bf0aa1e5c48a5aee1487319a23f4076b68bdb145a6f85efd6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A continual pretraining method for the BERT-based model",
+    "motivation": "To alleviate the catastrophic forgetting problem",
+    "novelty": "A continual pretraining method for the BERT-based model",
+    "key_insight": "A continual pretraining method for the BERT-based model",
+    "contributions": "A continual pretraining method for the BERT-based model"
+  }
+}

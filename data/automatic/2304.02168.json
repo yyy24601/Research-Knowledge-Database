@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2304.02168",
+  "doi": null,
+  "title": "I2I: Initializing Adapters with Improvised Knowledge",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "c01d6f39b894043b00086cab",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2304.02168v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2304.02168v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2304.02168",
+  "source_sha256": "fb1f89e39d79b486ac3b5d133c3434e8b467971daf33d9864bf545dfc586ba7c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve cross-task knowledge transfer",
+    "conclusion": "We propose Improvise to Initialize (I2I)"
+  }
+}

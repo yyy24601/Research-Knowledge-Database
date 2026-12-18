@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2306.11044",
+  "doi": null,
+  "title": "Frequency effects in Linear Discriminative Learning",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "c3ab4ccee8708e2b90a776b6",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2306.11044v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2306.11044v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2306.11044",
+  "source_sha256": "8a761ad3a1ca3b5ea40cc9ac33953698072191e54d112b8bd0f28d5fa9b42498",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We show that frequency-informed learning can be used to model word recognition efficiently.",
+    "research_problem": "We show how frequency-informed learning can be obtained",
+    "research_question": "We show how frequency-informed learning can be obtained",
+    "motivation": "To improve word recognition",
+    "novelty": "We show that FIL is efficient, yet frequency-informed learning",
+    "conclusion": "We show how frequency-informed learning can be obtained",
+    "key_insight": "We show how frequency-informed learning (FIL) can be obtained",
+    "contributions": "We show how frequency-informed learning can be obtained",
+    "key_findings": "We show how frequency-informed learning (FIL) can be obtained"
+  }
+}

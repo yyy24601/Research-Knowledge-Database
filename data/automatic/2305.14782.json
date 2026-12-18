@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2305.14782",
+  "doi": null,
+  "title": "IBCL: Zero-shot Model Generation under Stability-Plasticity Trade-offs",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "b346dc5b26241e34557b27a6",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2305.14782v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.14782v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.14782",
+  "source_sha256": "87c5e5124a64659e6f4820b60300dc814cd7f3fd8c90972903616936cb71adaf",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Imprecise Bayesian Continual Learning (IBCL) is an efficient method for continuous learning under specific trade-offs.",
+    "research_problem": "Imprecise Bayesian Continual Learning",
+    "research_question": "Imprecise Bayesian Continual Learning",
+    "motivation": "to improve continuous learning under specific trade-offs",
+    "novelty": "Imprecise Bayesian Continual Learning",
+    "conclusion": "Imprecise Bayesian Continual Learning",
+    "research_gap": "Imprecise Bayesian Continual Learning",
+    "key_insight": "Imprecise Bayesian Continual Learning",
+    "contributions": "Imprecise Bayesian Continual Learning",
+    "methodology": "Imprecise Bayesian Continual Learning",
+    "key_findings": "Imprecise Bayesian Continual Learning"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1117/12.3032841",
+  "title": "Federated continual learning based on weight self-optimization algorithm in non-iid",
+  "year": 2024,
+  "venue": "Third International Conference on Electronic Information Engineering and Data Processing (EIEDP )",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "ebfb6f2d365b72f932c12b60",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://www.semanticscholar.org/paper/e65c5de731fb43b2221ef8d4f404989988ae935f",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/e65c5de731fb43b2221ef8d4f404989988ae935f",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "e65c5de731fb43b2221ef8d4f404989988ae935f",
+  "source_sha256": "32ef51972b8e9e7052b10edd21206ca88d94709f7c4a9a450f1f997b88918d7c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve federated learning",
+    "research_gap": "A new federated learning algorithm, FCLW"
+  }
+}

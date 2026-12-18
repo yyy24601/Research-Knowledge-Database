@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2310.04334",
+  "doi": null,
+  "title": "Saliency-Guided Hidden Associative Replay for Continual Learning",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "b74886a8f2f3fb7228539f87",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2310.04334v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2310.04334v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2310.04334",
+  "source_sha256": "bd9a5c64dbda87429c216884fe728814194cf1262140259555d21d656f2f677b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel framework for associative memory and replay-based strategies for continuous learning.",
+    "motivation": "to improve the quality of continuous learning",
+    "conclusion": "The Saliency Guided Hidden Associative Replay for Continual Learning",
+    "key_insight": "Saliency Guided Hidden Associative Replay for Continual Learning",
+    "contributions": "The Saliency Guided Hidden Associative Replay for Continual Learning",
+    "methodology": "Saliency Guided Hidden Associative Replay for Continual Learning",
+    "key_findings": "The Saliency Guided Hidden Associative Replay for Continual Learning"
+  }
+}

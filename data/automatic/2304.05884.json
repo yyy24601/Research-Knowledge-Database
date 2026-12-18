@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2304.05884",
+  "doi": null,
+  "title": "Unicom: Universal and Compact Representation Learning for Image Retrieval",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "b42f865e21876b6e510ec6af",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2304.05884v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2304.05884v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2304.05884",
+  "source_sha256": "47d2eea82df802359357fde1dbafc017b94db587ea0ead37424547a9677a9602",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve image retrieval",
+    "research_gap": "universal enough to generalize well to the diverse open-world classes"
+  }
+}

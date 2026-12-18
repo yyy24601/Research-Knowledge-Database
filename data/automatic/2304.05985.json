@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2304.05985",
+  "doi": null,
+  "title": "KubeEdge-Sedna v0.3: Towards Next-Generation Automatically Customized AI Engineering Scheme",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "b53ba6d0cfc44ba8cf3800a3",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2304.05985v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2304.05985v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2304.05985",
+  "source_sha256": "66cd51810c1e744f7be88667c504f2d3655e07c1e97b2095c929f488d0032387",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "edge-cloud collaborative lifelong learning",
+    "key_insight": "edge-cloud collaborative lifelong learning"
+  }
+}

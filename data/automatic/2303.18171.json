@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2303.18171",
+  "doi": null,
+  "title": "How Efficient Are Today's Continual Learning Algorithms?",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "ba940617640aec828e3b637e",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2303.18171v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.18171v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.18171",
+  "source_sha256": "4cbc3fb96356040642c2ae5a98b164bb15d146840ad98684bb7108ccb6c4580c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to efficiently update a network with new information",
+    "novelty": "Some methods even require more compute than training from scratch!",
+    "contributions": "Continuous learning to have real-world applicability"
+  }
+}

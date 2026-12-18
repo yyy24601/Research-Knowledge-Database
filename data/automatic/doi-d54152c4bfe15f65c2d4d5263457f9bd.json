@@ -1,0 +1,37 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/slt54892.2023.10022622",
+  "title": "Residual Adapters for Targeted Updates in RNN-Transducer Based Speech Recognition System",
+  "year": 2023,
+  "venue": "IEEE Spoken Language Technology Workshop (SLT)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "60988c395e94ad1a0b42daf5",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://www.semanticscholar.org/paper/f81a4792c07205abdc632d0147c14a2d60b9cd7e",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/f81a4792c07205abdc632d0147c14a2d60b9cd7e",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "f81a4792c07205abdc632d0147c14a2d60b9cd7e",
+  "source_sha256": "51cb4d121999a550e9a830b6f77104a5002c624670d65361f14edb66226f4ed6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A method for adapting RNN-Transducer (RNN-T) based automatic speech recognition model to improve the recognition of unseen words during training",
+    "research_question": "A method for adapting RNN-Transducer (RNN-T) based automatic speech recognition model to improve the recognition of unseen words during training",
+    "motivation": "ASR model to improve the recognition of unseen words during training",
+    "novelty": "A method for adapting RNN-Transducer (RNN-T) based automatic speech recognition model to improve the recognition of unseen words during training.",
+    "research_gap": "ASR model to recognize unseen words during training",
+    "key_insight": "A method for adapting RNN-Transducer (RNN-T) based automatic speech recognition model to improve the recognition of unseen words during training",
+    "contributions": "A method for adapting RNN-Transducer (RNN-T) based automatic speech recognition model to improve the recognition of unseen words during training",
+    "methodology": "A method for adapting RNN-Transducer (RNN-T) based automatic speech recognition model to improve the recognition of unseen words during training",
+    "key_findings": "A method for adapting RNN-Transducer (RNN-T) based automatic speech recognition model to improve the recognition of unseen words during training"
+  }
+}

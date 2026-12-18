@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2312.02416",
+  "doi": null,
+  "title": "Towards Fast and Stable Federated Learning: Confronting Heterogeneity via Knowledge Anchor",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "beb654d989053141928bb0d4",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2312.02416v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2312.02416v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2312.02416",
+  "source_sha256": "c2ab8031fcd83d7b06e9f906af40d25f4a5204c06e50819a624cfa6c286824d9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel and straightforward algorithm called Federated Knowledge Anchor",
+    "motivation": "To bridge the gap between the federated model and the local learning environment",
+    "key_insight": "A novel and straightforward algorithm called Federated Knowledge Anchor",
+    "contributions": "A novel and straightforward algorithm called Federated Knowledge Anchor",
+    "methodology": "A novel and straightforward algorithm called Federated Knowledge Anchor"
+  }
+}

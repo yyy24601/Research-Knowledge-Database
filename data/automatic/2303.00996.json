@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2303.00996",
+  "doi": null,
+  "title": "Unsupervised Meta-Learning via Few-shot Pseudo-supervised Contrastive Learning",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "bdcd2e83c5588122d6d80c48",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2303.00996v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.00996v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.00996",
+  "source_sha256": "8c9817ba91e2ac3620de7773f2d826fee9bf1281b44a640b136fac91679e3c23",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Pseudo-supervised Contrast (PsCo) is a simple yet effective unsupervised meta-learning framework."
+  }
+}

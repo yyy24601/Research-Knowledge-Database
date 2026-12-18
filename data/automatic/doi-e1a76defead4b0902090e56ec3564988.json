@@ -1,0 +1,33 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1145/3625687.3625800",
+  "title": "FedINC: An Exemplar-Free Continual Federated Learning Framework with Small Labeled Data",
+  "year": 2023,
+  "venue": "Proceedings of the 21st ACM Conference on Embedded Networked Sensor Systems",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "replay"
+  ],
+  "paper_id": "79e22252410bb0fcd2c45863",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://www.semanticscholar.org/paper/4e37e68bd9f36aa2efa6f6eaf5b3a762087e0bba",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/4e37e68bd9f36aa2efa6f6eaf5b3a762087e0bba",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "4e37e68bd9f36aa2efa6f6eaf5b3a762087e0bba",
+  "source_sha256": "6624839cd6a7ffc63e7c65b68f6e749d29dfe99cd1cd7ce740b4862307177792",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We develop a novel continuous federated learning framework called FedINC to learn a global incremental model with limited labeled data.",
+    "research_question": "The catastrophic forgetting problem",
+    "motivation": "to learn a global incremental model with limited labeled data",
+    "novelty": "A novel exemplar-free continual federated learning framework named FedINC",
+    "contributions": "a novel exemplar-free continual federated learning framework named FedINC"
+  }
+}

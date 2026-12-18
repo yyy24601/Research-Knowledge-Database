@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2309.11305",
+  "doi": null,
+  "title": "Create and Find Flatness: Building Flat Training Spaces in Advance for Continual Learning",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "b3fd6bc57ffd4f0c1111a6cc",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2309.11305v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2309.11305v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2309.11305",
+  "source_sha256": "556d62250cc66373d353bf750b699aebda44072cabfc33ea8d13b1c147c446e9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel framework for continuous learning that builds a flat training space for each task in advance.",
+    "motivation": "to improve the current task learning stage",
+    "conclusion": "C&F builds a flat training space for each task in advance"
+  }
+}

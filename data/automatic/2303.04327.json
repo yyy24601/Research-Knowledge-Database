@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2303.04327",
+  "doi": null,
+  "title": "Using Memory-Based Learning to Solve Tasks with State-Action Constraints",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "c0f79f9dbab04edc7006acf2",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2303.04327v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.04327v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.04327",
+  "source_sha256": "d7b0d69c7b40d89ea43b765bc7508cefc137d56cf7c053557bf5e6ff222c4d27",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "Aim to improve the performance of current deep reinforcement learning algorithms",
+    "methodology": "A memory-based learning approach"
+  }
+}

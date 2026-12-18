@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2309.15135",
+  "doi": null,
+  "title": "Contrastive Continual Multi-view Clustering with Filtered Structural Fusion",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "c397987f1c5fe8f20b25776e",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2309.15135v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2309.15135v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2309.15135",
+  "source_sha256": "76da659ed170ada4e54c953dcd3f2a2b33dc29f6da8beaaa1065c4f23f13cc1f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel method for asynchronous multi-view clustering with Filtered Structural Fusion.",
+    "research_problem": "Contrastive Continual Multi-view Clustering with Filtered Structural Fusion",
+    "research_question": "Contrastive Continual Multi-view Clustering with Filtered Structural Fusion",
+    "motivation": "to solve a CFP problem",
+    "novelty": "Contrastive Continual Multi-view Clustering with Filtered Structural Fusion",
+    "key_insight": "Contrastive Continual Multi-view Clustering with Filtered Structural Fusion",
+    "contributions": "Contrastive Continual Multi-view Clustering with Filtered Structural Fusion",
+    "methodology": "Contrastive Continual Multi-view Clustering with Filtered Structural Fusion",
+    "key_findings": "Contrastive Continual Multi-view Clustering with Filtered Structural Fusion"
+  }
+}

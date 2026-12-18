@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2304.04854",
+  "doi": null,
+  "title": "iPINNs: Incremental learning for Physics-informed neural networks",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "b879850a96774df1831fb762",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2304.04854v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2304.04854v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2304.04854",
+  "source_sha256": "46cb555743896b6670927424f0ca5fac0b9f6e56d7b184eae992bd19c295cd0b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Learning multiple tasks sequentially without additional parameters",
+    "motivation": "to learn multiple tasks sequentially without additional parameters"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/icde55515.2023.00033",
+  "title": "FedKNOW: Federated Continual Learning with Signature Task Knowledge Integration at Edge",
+  "year": 2023,
+  "venue": "IEEE 39th International Conference on Data Engineering (ICDE)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "189333988f08af6ea5519970",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://www.semanticscholar.org/paper/6566996a861f7df1fff77f970512a729a5c7485c",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/6566996a861f7df1fff77f970512a729a5c7485c",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "6566996a861f7df1fff77f970512a729a5c7485c",
+  "source_sha256": "703ab3a4853664d96a4eabf5ee76f68d11129b6e3fdb487c8c74c4c3ddd36c7c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A federated continual learning framework"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2311.11293",
+  "doi": null,
+  "title": "From Categories to Classifiers: Name-Only Continual Learning by Exploring the Web",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "bb77f26da0b229876f398c08",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2311.11293v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2311.11293v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2311.11293",
+  "source_sha256": "8cf8c964f3fc3a5a877ad6fbda02b1c4b18c2b0e28b8e26feaa2dabbcf02f733",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel paradigm termed name-only continual learning",
+    "motivation": "to improve continuous learning",
+    "research_gap": "A novel paradigm termed name-only continual learning",
+    "key_insight": "A novel paradigm termed name-only continual learning",
+    "methodology": "A novel paradigm termed name-only continual learning"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2305.04106",
+  "doi": "10.1145/3611643.3616244",
+  "title": "On the Usage of Continual Learning for Out-of-Distribution Generalization in Pre-trained Language Models of Code",
+  "year": 2023,
+  "venue": "Proceedings of the 31st ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "foundation-model"
+  ],
+  "paper_id": "bd86587179404a12e27f9517",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2305.04106v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.04106v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.04106",
+  "source_sha256": "7109bafe6752cc9215b0a31a5357e798bb679576b77f82e06a1b0a41ceb39520",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a non-stationary model for deep learning for code, based on a software evolution scenario."
+  }
+}

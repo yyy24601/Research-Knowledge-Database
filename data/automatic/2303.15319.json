@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2303.15319",
+  "doi": null,
+  "title": "Automated visual inspection of CMS HGCAL silicon sensor surface using an ensemble of a deep convolutional autoencoder and classifier",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "b9cef9d00961296ecb383c74",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2303.15319v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.15319v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.15319",
+  "source_sha256": "5fef27de71bc3ef391a5414bf95a0931d6b736f50fcb69cccb981727c1e0b3c5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to automate the visual inspection"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2305.01547",
+  "doi": null,
+  "title": "Accelerating Neural Self-Improvement via Bootstrapping",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "b6fadef72fbbbde9360211f9",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2305.01547v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.01547v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.01547",
+  "source_sha256": "df6d82382018d3609a449b5a6574a9ef667be8b240772256b185dd554e044ba4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A meta-learning approach to few-shot learning with sequence-processing neural networks",
+    "research_problem": "Few-shot learning with sequence-processing neural networks",
+    "research_question": "A auxiliary loss that encourages further acceleration of few-shot learning",
+    "motivation": "Aiming to improve few-shot learning",
+    "novelty": "A auxiliary loss that encourages further acceleration of few-shot learning",
+    "conclusion": "A auxiliary loss that encourages further acceleration of few-shot learning",
+    "contributions": "A auxiliary loss that encourages further acceleration of few-shot learning",
+    "key_findings": "A auxiliary loss that encourages further acceleration of few-shot learning"
+  }
+}

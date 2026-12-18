@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2305.09144",
+  "doi": null,
+  "title": "Retentive or Forgetful? Diving into the Knowledge Memorizing Mechanism of Language Models",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "b9a1c7bcb818a7eed1bed2a2",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2305.09144v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.09144v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.09144",
+  "source_sha256": "92f3fd3e139cfd447164d9a1661946ed899acf059f776df784c80b10f37d3e0b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Vanilla language models are forgetful",
+    "research_question": "Vanilla language models are forgetful",
+    "motivation": "To investigate the memory mechanism of language models",
+    "novelty": "Pre-training leads to retentive language models",
+    "conclusion": "Pre-training leads to retentive language models",
+    "key_insight": "Pre-training leads to retentive language models",
+    "contributions": "The memory mechanism of language models",
+    "methodology": "Pre-training leads to retentive language models",
+    "key_findings": "Pre-training leads to retentive language models"
+  }
+}

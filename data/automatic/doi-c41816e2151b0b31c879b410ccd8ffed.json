@@ -1,0 +1,36 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/taslp.2022.3233238",
+  "title": "Domain Expansion for End-to-End Speech Recognition: Applications for Accent/Dialect Speech",
+  "year": 2023,
+  "venue": "IEEE/ACM Transactions on Audio, Speech, and Language Processing",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "modular"
+  ],
+  "paper_id": "aaee9fc667df8521b0e259dd",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://www.semanticscholar.org/paper/2f97707a942d6ed5c43e2d977dc203bfdace4209",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/2f97707a942d6ed5c43e2d977dc203bfdace4209",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "2f97707a942d6ed5c43e2d977dc203bfdace4209",
+  "source_sha256": "29ee895fccc1be8d2ec8fe74881512d4197d7bb4dbfd1b196a005075f63b365f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose domain expansion techniques for adaptive speech recognition systems.",
+    "research_problem": "A study on domain expansion techniques for adaptive speech recognition systems",
+    "motivation": "To mitigate the catastrophic forgetting problem",
+    "novelty": "A method for domain expansion for adaptive speech recognition",
+    "research_gap": "A study on domain expansion techniques for adaptive speech recognition systems",
+    "key_insight": "A method for domain expansion",
+    "contributions": "A study on domain expansion techniques for adaptive speech recognition",
+    "methodology": "A method for domain expansion"
+  }
+}

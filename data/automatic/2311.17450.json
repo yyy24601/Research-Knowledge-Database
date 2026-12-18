@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2311.17450",
+  "doi": null,
+  "title": "Continual Learning for Image Segmentation with Dynamic Query",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "bbc6f365f786bfb5f556ac85",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2311.17450v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2311.17450v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2311.17450",
+  "source_sha256": "bb3d0cc7ba531f707953909f2026645525363f260e50b756c403d392a7f9a8dc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "Continual Image Segmentation method with incremental Dynamic Query",
+    "novelty": "Continual Image Segmentation method with incremental Dynamic Query",
+    "conclusion": "Continual Image Segmentation method with incremental Dynamic Query",
+    "key_insight": "Continual Image Segmentation method with incremental Dynamic Query",
+    "contributions": "Continual Image Segmentation method with incremental Dynamic Query",
+    "methodology": "Continual Image Segmentation method with incremental Dynamic Query",
+    "key_findings": "Continual Image Segmentation with incremental Dynamic Query"
+  }
+}

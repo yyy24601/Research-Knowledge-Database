@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2301.04783",
+  "doi": null,
+  "title": "Predictive World Models from Real-World Partial Observations",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "b739be05767bafe563b2e30e",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2301.04783v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2301.04783v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2301.04783",
+  "source_sha256": "7d78d795711a691c4f1518bb21805fee51e5d67039f88acc476779adfbf6a6ee",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a hierarchical VAE for learning probabilistic predictive world models for real-world road environments.",
+    "research_problem": "Learning a probabilistic predictive world model for real-world road environments",
+    "motivation": "to learn a probabilistic predictive world model for real-world road environments",
+    "contributions": "Learning Probabilistic Predictive World Models for Real-World Road Environments"
+  }
+}

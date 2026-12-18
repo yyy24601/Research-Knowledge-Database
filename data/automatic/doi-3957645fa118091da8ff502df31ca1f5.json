@@ -1,0 +1,33 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/vtc2023-fall60731.2023.10333463",
+  "title": "Evaluating Differential Privacy in Federated Continual Learning",
+  "year": 2023,
+  "venue": "IEEE 98th Vehicular Technology Conference (VTC2023-Fall)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "8bde733a920401ba134eedd9",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://www.semanticscholar.org/paper/7009886fbde7f608e2e12e7984cf99821fa0d5a7",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/7009886fbde7f608e2e12e7984cf99821fa0d5a7",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "7009886fbde7f608e2e12e7984cf99821fa0d5a7",
+  "source_sha256": "2c86d7bdff16a0b42c2186bde410282621bcfd2e1e522789110b72137dd0f61b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to provide a reference for future research in this area",
+    "conclusion": "DP-FCL is not practical in DP-FCL",
+    "research_gap": "lack of work on DP",
+    "contributions": "a reference for future research in this area",
+    "key_findings": "DP-FCL methods are not practical in DP-FCL"
+  }
+}
