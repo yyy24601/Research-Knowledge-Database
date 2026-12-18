@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2309.07798",
+  "doi": null,
+  "title": "Enhancing Performance, Calibration Time and Efficiency in Brain-Machine Interfaces through Transfer Learning and Wearable EEG Technology",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "transfer",
+    "uncertainty"
+  ],
+  "paper_id": "98771effa87c7bc9b25eabd2",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2309.07798v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2309.07798v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2309.07798",
+  "source_sha256": "c0c107cf41af987ff686efd6c50b8ec13d84004c8c31ef0f42d679f634f481a7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel wearable EEG headband with a tiny CNN-based transfer learning approach and a comfortable, wearable EEG headband.",
+    "motivation": "to improve the usability of brain-machine interfaces",
+    "contributions": "Improved usability and usability"
+  }
+}

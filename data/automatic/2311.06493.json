@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2311.06493",
+  "doi": null,
+  "title": "L3 Ensembles: Lifelong Learning Approach for Ensemble of Foundational Language Models",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "913463c67aeec4a9de9dab61",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2311.06493v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2311.06493v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2311.06493",
+  "source_sha256": "e6b5b5d69591e403e44e2be9b41ffb0f936e375b0d8154f4e500667564e7a6fa",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A Lifelong Learning framework for Natural Language Processing tasks.",
+    "research_question": "A Lifelong Learning framework for Natural Language Processing tasks",
+    "motivation": "A Lifelong Learning framework for Natural Language Processing",
+    "novelty": "A Lifelong Learning framework that continuously adapts to a stream of Natural Language Processing tasks efficiently",
+    "conclusion": "We propose a Lifelong Learning framework that continuously adapts to a stream of Natural Language Processing tasks efficiently.",
+    "key_findings": "A Lifelong Learning framework for Natural Language Processing"
+  }
+}

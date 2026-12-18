@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2307.09769",
+  "doi": null,
+  "title": "Source-Free Domain Adaptation for Medical Image Segmentation via Prototype-Anchored Feature Alignment and Contrastive Learning",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "92e90b0e65104933969affb4",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2307.09769v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2307.09769v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2307.09769",
+  "source_sha256": "4cbf334c33833515e74c6cf0cb817d8865d0ecea61982599cbe7879e1f5e0e7e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel two-stage source-free domain adaptation framework for medical image segmentation",
+    "research_problem": "source data-absent problem",
+    "research_question": "A novel two-stage source-free domain adaptation framework for medical image segmentation",
+    "novelty": "The novel two-stage source-free domain adaptation framework for medical image segmentation",
+    "conclusion": "We present a novel two-stage source-free domain adaptation framework for medical image segmentation",
+    "key_insight": "A novel two-stage source-free domain adaptation framework for medical image segmentation",
+    "contributions": "A novel two-stage source-free domain adaptation framework for medical image segmentation",
+    "key_findings": "A novel two-stage source-free domain adaptation framework for medical image segmentation"
+  }
+}

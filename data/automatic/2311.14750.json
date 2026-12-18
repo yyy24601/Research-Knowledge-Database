@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2311.14750",
+  "doi": null,
+  "title": "Attribute-Aware Representation Rectification for Generalized Zero-Shot Learning",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "representation"
+  ],
+  "paper_id": "92ddad22708678f8298b4518",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2311.14750v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2311.14750v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2311.14750",
+  "source_sha256": "beef647ed72d14b0e0b140672895a08b45c86f1f7a019cd20b69251b2b2686f9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A simple yet effective Attribute-Aware Representation Rectification framework for GZSL",
+    "research_question": "A simple yet effective Attribute-Aware Representation Rectification framework for GZSL",
+    "motivation": "To improve the accuracy of GZSL",
+    "novelty": "A simple yet effective Attribute-Aware Representation Rectification framework for GZSL",
+    "research_gap": "A simple yet effective Attribute-Aware Representation Rectification framework for GZSL",
+    "key_insight": "A simple yet effective Attribute-Aware Representation Rectification framework for GZSL",
+    "contributions": "A simple yet effective Attribute-Aware Representation Rectification framework for GZSL",
+    "methodology": "A simple yet effective Attribute-Aware Representation Rectification framework for GZSL",
+    "key_findings": "A simple yet effective Attribute-Aware Representation Rectification framework for GZSL"
+  }
+}

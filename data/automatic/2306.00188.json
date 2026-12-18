@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2306.00188",
+  "doi": null,
+  "title": "Multi-environment lifelong deep reinforcement learning for medical imaging",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "89ca231b9a670145b27e5a69",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2306.00188v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2306.00188v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2306.00188",
+  "source_sha256": "aae6e384d0dc20f9f2f22711f6d6b7301aae0328461a4293b9de8b8f3dc1175b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A Lifelong DRL framework for the localization of five anatomical landmarks in brain MRI.",
+    "motivation": "to continuously learn multiple tasks across dynamically changing imaging environments without catastrophic forgetting",
+    "conclusion": "SERIL demonstrated excellent performance with an average distance of $9.90pm7.35$ pixels from the desired landmark across all 120 tasks",
+    "key_findings": "SERIL demonstrated excellent performance with an average distance of $9.90pm7.35$ pixels from the desired landmark across all 120 tasks"
+  }
+}

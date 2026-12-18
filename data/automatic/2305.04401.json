@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2305.04401",
+  "doi": null,
+  "title": "Few Shot Learning for Medical Imaging: A Comparative Analysis of Methodologies and Formal Mathematical Framework",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "992ca174786570d07bf9d4e7",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2305.04401v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.04401v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.04401",
+  "source_sha256": "f58e3889d674b3ddab142b319adfc5d0fcba18eda4f53c1047fd0700bfea31c4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Few shot learning is a model that can solve machine learning problems with fewer data.",
+    "motivation": "to solve machine learning problems with fewer data",
+    "conclusion": "Few shot learning is a model that can solve machine learning problems with fewer data"
+  }
+}

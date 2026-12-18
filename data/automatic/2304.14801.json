@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2304.14801",
+  "doi": null,
+  "title": "MCPrioQ: A lock-free algorithm for online sparse markov-chains",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "compression"
+  ],
+  "paper_id": "91ee42665cf7eecabd810e26",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2304.14801v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2304.14801v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2304.14801",
+  "source_sha256": "bd05a869d9378f302cccf0e2f99e3d289855abe813b68ff4f9ee9d55063dac58",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel data structure called Markov-chain-priority-queue (MCPrioQ) is proposed for recommendation systems for lookups of $n$-items in descending probability order.",
+    "research_problem": "A data structure called Markov-chain-priority-queue (MCPrioQ)",
+    "research_question": "A data structure called Markov-chain-priority-queue (MCPrioQ)",
+    "key_insight": "A data structure called Markov-chain-priority-queue (MCPrioQ)",
+    "methodology": "A data structure called Markov-chain-priority-queue (MCPrioQ)"
+  }
+}

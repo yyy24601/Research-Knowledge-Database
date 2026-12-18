@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2306.03500",
+  "doi": null,
+  "title": "Towards Adaptable and Interactive Image Captioning with Data Augmentation and Episodic Memory",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "90cbc1aa5e835985c6f60f46",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2306.03500v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2306.03500v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2306.03500",
+  "source_sha256": "8fcfabf19b8f88363070ae826db0d1caeb1a816e8d7b4421bc82f719fee16c24",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A pipeline for image captioning",
+    "motivation": "A beneficial learning paradigm in cases of limited data availability",
+    "research_gap": "A pipeline for interactive machine learning for image captioning",
+    "key_insight": "A pipeline for interactive machine learning for image captioning",
+    "contributions": "A pipeline for interactive machine learning for image captioning",
+    "methodology": "A pipeline for interactive machine learning"
+  }
+}

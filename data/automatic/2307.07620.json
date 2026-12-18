@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2307.07620",
+  "doi": null,
+  "title": "Generalizable Embeddings with Cross-batch Metric Learning",
+  "year": 2023,
+  "venue": "IEEE International Conference on Image Processing (ICIP)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "metric-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "91ee2b74b04c75346cbbdf93",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2307.07620v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2307.07620v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2307.07620",
+  "source_sha256": "2b46e5d1be3cc7278e9f0c02d5c8f4482111b04c3c54cca9b77cde7def08a90a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to learn generalizable entities to represent unseen classes",
+    "contributions": "GAP as a convex combination of learnable prototypes"
+  }
+}

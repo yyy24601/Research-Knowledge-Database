@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2308.12726",
+  "doi": null,
+  "title": "Continuous Reinforcement Learning-based Dynamic Difficulty Adjustment in a Visual Working Memory Game",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "92f90f1042a91a8afe95d1fc",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2308.12726v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2308.12726v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2308.12726",
+  "source_sha256": "af7e5e306509259ad96c8dccb8616068e7df59441238903fc97d7c6a19a952b8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A continuous Reinforcement Learning-based DDA methodology for visual working memory games.",
+    "research_problem": "A continuous Reinforcement Learning-based DDA methodology for visual working memory",
+    "research_question": "A continuous Reinforcement Learning (RL)-based DDA methodology for a visual working memory game",
+    "novelty": "A continuous Reinforcement Learning-based DDA methodology for visual working memory",
+    "key_insight": "A continuous Reinforcement Learning (RL)-based DDA methodology for a visual working memory game",
+    "contributions": "A Continuous Reinforcement Learning Method for Visual Working Memory",
+    "methodology": "A continuous Reinforcement Learning (RL)-based DDA methodology for a visual working memory game",
+    "key_findings": "A continuous RL-based DDA methodology for a visual working memory game"
+  }
+}

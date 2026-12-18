@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2307.02308",
+  "doi": null,
+  "title": "Multi-Scale Prototypical Transformer for Whole Slide Image Classification",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "9567e9eaeb80b793b587e4c2",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2307.02308v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2307.02308v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2307.02308",
+  "source_sha256": "5e71916dcd5ed013a47ff2f121840b388bc0c85a1175f3b4e28c185cc687a81e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel multi-scale prototypical Transformer for WSI classification",
+    "research_problem": "A novel multi-scale prototypical Transformer for Whole Slide Image Classification",
+    "research_question": "A novel multi-scale prototypical Transformer for Whole Slide Image Classification",
+    "motivation": "to improve the accuracy of whole slide image classification",
+    "novelty": "A novel multi-scale prototypical Transformer (MSPT) for WSI classification",
+    "conclusion": "We propose a novel multi-scale prototypical Transformer (MSPT) for Whole Slide Image Classification",
+    "key_insight": "A novel multi-scale prototypical Transformer",
+    "contributions": "A novel multi-scale prototypical Transformer for Whole Slide Image Classification",
+    "methodology": "A novel multi-scale prototypical Transformer (MSPT) for Whole Slide Image Classification",
+    "key_findings": "A novel multi-scale prototypical Transformer for Whole Slide Image Classification"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2303.14357",
+  "doi": null,
+  "title": "Dealing With Heterogeneous 3D MR Knee Images: A Federated Few-Shot Learning Method With Dual Knowledge Distillation",
+  "year": 2023,
+  "venue": "IEEE 20th International Symposium on Biomedical Imaging (ISBI)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "91ba0c5a913db683ba9afcf7",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2303.14357v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.14357v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.14357",
+  "source_sha256": "29adba639d19b1d12167e7a7f9661dc5988e875a77ef61a903a1f939c64db18e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "federated few-shot learning method with dual knowledge distillation",
+    "research_question": "A federated few-shot learning method with dual knowledge distillation",
+    "motivation": "federated few-shot learning method with dual knowledge distillation",
+    "novelty": "A federated few-shot learning method with dual knowledge distillation",
+    "research_gap": "federated few-shot learning method with dual knowledge distillation",
+    "key_insight": "federated few-shot learning method with dual knowledge distillation",
+    "contributions": "federated few-shot learning method with dual knowledge distillation",
+    "methodology": "federated few-shot learning method",
+    "key_findings": "A federated few-shot learning method with dual knowledge distillation"
+  }
+}

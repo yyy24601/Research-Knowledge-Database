@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2308.11507",
+  "doi": null,
+  "title": "Unsupervised Prototype Adapter for Vision-Language Models",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "9107ae6a1a52adc94d40f4e4",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2308.11507v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2308.11507v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2308.11507",
+  "source_sha256": "77cdf225c51e348d57b6f6b1c2ef82993fd28a5453869502002c5af2d906365d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To leverage the valuable knowledge encoded within vision-language models for downstream tasks"
+  }
+}

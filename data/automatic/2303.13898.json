@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2303.13898",
+  "doi": null,
+  "title": "Remind of the Past: Incremental Learning with Analogical Prompts",
+  "year": 2023,
+  "venue": "arXiv23",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "parameter-efficient"
+  ],
+  "paper_id": "9901112250e98b6ee884738f",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2303.13898v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.13898v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.13898",
+  "source_sha256": "10dc93a4aa6961017189fe369c5981270783defad0c170879b12c4c97f9158a2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel incremental learning method inspired by human analogy capabilities.",
+    "research_problem": "A novel incremental learning method inspired by human analogy capabilities",
+    "research_question": "A novel incremental learning method inspired by human analogy capabilities",
+    "motivation": "A novel incremental learning method inspired by human analogy capabilities",
+    "novelty": "A novel incremental learning method inspired by human analogy capabilities",
+    "conclusion": "A novel incremental learning method inspired by human analogy capabilities",
+    "key_insight": "A novel incremental learning method inspired by human analogy capabilities",
+    "contributions": "A novel incremental learning method inspired by human analogy capabilities",
+    "methodology": "A novel incremental learning method inspired by human analogy capabilities",
+    "key_findings": "A novel incremental learning method inspired by human analogy capabilities"
+  }
+}

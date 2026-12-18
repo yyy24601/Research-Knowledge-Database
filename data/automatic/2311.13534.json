@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2311.13534",
+  "doi": null,
+  "title": "LM-Cocktail: Resilient Tuning of Language Models via Model Merging",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "9abb5796d89520278b54a5b6",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2311.13534v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2311.13534v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2311.13534",
+  "source_sha256": "b750e4be7d2792ee0fd623bdc64f4f2950fb361cd74b9cf17e3c67c7f95577de",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to overcome performance degeneration",
+    "conclusion": "LM-Cocktail is surprisingly effective"
+  }
+}

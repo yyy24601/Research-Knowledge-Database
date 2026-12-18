@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2311.09506",
+  "doi": null,
+  "title": "Investigating the Impact of Weight Sharing Decisions on Knowledge Transfer in Continual Learning",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "transfer"
+  ],
+  "paper_id": "907a94dce2b814dd3d479ba4",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2311.09506v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2311.09506v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2311.09506",
+  "source_sha256": "c98958395cca8a140ad0691c06d635e15c701ce7aed8b3c20e76fe6403cb9b7e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new method for evaluating forward knowledge transfer between tasks by examining the influence of task complexity and similarity on the optimal weight sharing decisions.",
+    "motivation": "to improve task accuracy"
+  }
+}

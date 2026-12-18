@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2305.06408",
+  "doi": null,
+  "title": "Accelerating Batch Active Learning Using Continual Learning Techniques",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "8c3ee5be8e866bc112e40ce5",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2305.06408v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.06408v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.06408",
+  "source_sha256": "6639e86098b8ca7f8938358cfca0020b20c80fd61d1dfded0c3eaaf9c37a8e60",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new class of continual learning algorithms that are effective at rapidly learning the new without forgetting the old.",
+    "motivation": "A major problem with Active Learning",
+    "novelty": "Continual Active Learning (CAL)"
+  }
+}

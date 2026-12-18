@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2312.07076",
+  "doi": null,
+  "title": "CSI-Based Cross-Domain Activity Recognition via Zero-Shot Prototypical Networks",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "95ef513182b525728e8b5b63",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2312.07076v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2312.07076v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2312.07076",
+  "source_sha256": "7b6331ec77bfd0cc0101918cf34cca3b0b8abe47f470ab733c0d6e048846e387",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A novel zero-shot prototype recurrent convolutional network",
+    "methodology": "Zero-shot prototype recurrent convolutional network"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2401.09753",
+  "doi": "10.1002/9783527843831.ch10",
+  "title": "Applications of Machine Learning to Optimizing Polyolefin Manufacturing",
+  "year": 2023,
+  "venue": "Integrated Process Modeling, Advanced Control and Data Analytics for Optimizing Polyolefin Manufacturing",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "8adb311b9fc44fddf8f9c324",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2401.09753v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2401.09753v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2401.09753",
+  "source_sha256": "5e7af5178d77bfee8cb7fe1a537bc7ca6876ed7a929b7f298744335a23fc6df9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "This chapter is a preprint from our book by .",
+    "research_problem": "ML in chemical and polyolefin manufacturing optimization",
+    "research_question": "ML in chemical and polyolefin manufacturing optimization",
+    "conclusion": "This chapter is a preprint from our book by .",
+    "contributions": "ML's practical application in chemical engineering",
+    "key_findings": "ML's practical application in chemical engineering, particularly for polyolefin production"
+  }
+}

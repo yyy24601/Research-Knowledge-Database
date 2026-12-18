@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2304.06627",
+  "doi": null,
+  "title": "CoSDA: Continual Source-Free Domain Adaptation",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "96fc47241211aadf32532338",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2304.06627v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2304.06627v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2304.06627",
+  "source_sha256": "e9902176f464005f860e7b250ca2ecaff1a0aad830f58d4b7f8a0973dff46e7a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "The mechanism of catastrophic forgetting"
+  }
+}

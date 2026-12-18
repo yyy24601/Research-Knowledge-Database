@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2305.04636",
+  "doi": null,
+  "title": "Enhancing Continual Relation Extraction via Classifier Decomposition",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "92c7757f2099679e38b0d9ac",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2305.04636v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.04636v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.04636",
+  "source_sha256": "4d4779aea8dcf767655a9face92b4948c9b6c96a660730d4f8a2f9e1d3894d0f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Continual relation extraction (CRE) models",
+    "research_question": "The importance of the first training stage to CRE models",
+    "novelty": "The classifier decomposition framework outperforms the state-of-the-art CRE models",
+    "key_insight": "Continual relation extraction (CRE) models"
+  }
+}

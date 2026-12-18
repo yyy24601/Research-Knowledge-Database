@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2305.08510",
+  "doi": null,
+  "title": "Fast Traversability Estimation for Wild Visual Navigation",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "9990c7d0883c170f846335f9",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2305.08510v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.08510v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.08510",
+  "source_sha256": "85770883e1c677e8701e875f48a4e58c08a95eed48f96c15a3ad3c5cfd7fc814",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to learn to navigate in challenging environments"
+  }
+}

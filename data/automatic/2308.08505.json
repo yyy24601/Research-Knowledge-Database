@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2308.08505",
+  "doi": null,
+  "title": "Test-Time Poisoning Attacks Against Test-Time Adaptation Models",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "8f1739429c1b1edecea785c2",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2308.08505v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2308.08505v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2308.08505",
+  "source_sha256": "6a3c0b0f5e705905a3002e5fa971e3f01fda4f7bd948168fed4102d4580d64e2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To address distribution shifts",
+    "novelty": "Test-time poisoning attacks",
+    "research_gap": "A rigorous security assessment"
+  }
+}

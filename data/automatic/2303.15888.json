@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2303.15888",
+  "doi": null,
+  "title": "Projected Latent Distillation for Data-Agnostic Consolidation in Distributed Continual Learning",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "regularization"
+  ],
+  "paper_id": "8e1f6edf0bc93383d24d7dcd",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2303.15888v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.15888v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.15888",
+  "source_sha256": "6ac0927404003abc17cd0472a2d42d350b89436de422c7d3d883ab8d002f8cb6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "We propose Data-Agnostic Consolidation (DAC)",
+    "motivation": "A novel double knowledge distillation method",
+    "conclusion": "We propose Data-Agnostic Consolidation (DAC)",
+    "key_findings": "We propose Data-Agnostic Consolidation (DAC)"
+  }
+}

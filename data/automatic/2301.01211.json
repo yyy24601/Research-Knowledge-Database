@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2301.01211",
+  "doi": null,
+  "title": "Generative appearance replay for continual unsupervised domain adaptation",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "replay"
+  ],
+  "paper_id": "89b6a464c539726d49f8633c",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2301.01211v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2301.01211v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2301.01211",
+  "source_sha256": "12ba631a0030f50c34175bd930716fb8fb93edc51c03ac9143f6ada7f2337a2c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a generative-replay based approach to unsupervised segmentation in continuous learning scenarios that involve domain shift.",
+    "motivation": "to address domain shift",
+    "research_gap": "generative-replay based approach"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2305.01204",
+  "doi": null,
+  "title": "Structure Aware Incremental Learning with Personalized Imitation Weights for Recommender Systems",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "9b072fee161d88c0f816738b",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2305.01204v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.01204v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.01204",
+  "source_sha256": "ec6aa6b54dac6ba52a7e605a451ccffeb039e5bab09020db6d9ddf2844b4619e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "adaptively learns personalized imitation weights for each user",
+    "motivation": "to improve user experience",
+    "research_gap": "preserving the same amount of the historical information for all users",
+    "contributions": "Learning imitation weights for each user",
+    "methodology": "Learning imitation weights for each user"
+  }
+}
