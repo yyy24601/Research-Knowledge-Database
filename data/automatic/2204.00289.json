@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2204.00289",
+  "doi": null,
+  "title": "Selecting task with optimal transport self-supervised learning for few-shot classification",
+  "year": 2022,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "transferability-estimation"
+  ],
+  "paper_id": "2ab7de135d0f1e561eb214f5",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2204.00289v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2204.00289v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2204.00289",
+  "source_sha256": "dedbb143af34089f5f8a7f3451e30ed92377c5384dbc81a1809782727c565aa5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Optimal Transport Task Selecting",
+    "research_question": "Optimal Transport Task Selecting",
+    "motivation": "To reduce the distribution gap",
+    "novelty": "OTTS measures task similarity by calculating the optimal transport distance",
+    "research_gap": "A novel task selecting algorithm, named Optimal Transport Task Selecting",
+    "key_insight": "Optimal Transport Task Selecting",
+    "contributions": "Optimal Transport Task Selecting",
+    "methodology": "Optimal Transport Task Selecting"
+  }
+}

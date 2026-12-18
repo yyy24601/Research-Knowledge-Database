@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2203.13321",
+  "doi": null,
+  "title": "Addressing Client Drift in Federated Continual Learning with Adaptive Optimization",
+  "year": 2022,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "8679e0d225a2d46667f0c286",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2203.13321v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2203.13321v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2203.13321",
+  "source_sha256": "f87a482a12109d2506631dd5b631430d9ed4d863063f1f8db1c6ac17ceb37d37",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a framework for federated averaging in a continuous learning system and show the extent of the problem of client drift.",
+    "motivation": "A framework for Federated Continual Learning",
+    "contributions": "We propose a framework for federated averaging in a continual learning system and show the extent of the problem of client drift."
+  }
+}

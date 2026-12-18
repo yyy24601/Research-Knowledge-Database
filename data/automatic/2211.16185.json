@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2211.16185",
+  "doi": null,
+  "title": "Disentangled Generation with Information Bottleneck for Few-Shot Learning",
+  "year": 2022,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "information-theory"
+  ],
+  "paper_id": "64469c1f285629877a4f6474",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2211.16185v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2211.16185v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2211.16185",
+  "source_sha256": "23408f520eee74edd7765ca4abf6d20f2ba3d336c17fb751f3fcc351de46f663",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel Information Bottleneck based Disentangled Generation Framework for Few-shot Learning that can simultaneously guarantee the discrimination and diversity of generated samples.",
+    "research_problem": "Disentangled representation learning and sample generation",
+    "motivation": "to improve the quality of generated samples",
+    "novelty": "DisGenIB can effectively utilize priors to further facilitate disentanglement",
+    "research_gap": "Disentangled representation learning and sample generation",
+    "key_findings": "DisGenIB can simultaneously guarantee the discrimination and diversity of generated samples"
+  }
+}

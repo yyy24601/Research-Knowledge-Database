@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2305.06448",
+  "doi": null,
+  "title": "Continual Facial Expression Recognition: A Benchmark",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "f7c1e37b45fe9d3b969a106f",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2305.06448v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.06448v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.06448",
+  "source_sha256": "7b92e965707eab045be88be7c3404226f784951e4e3915f7204b09715daa8165",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A benchmark for Continual Facial Expression Recognition (ConFER)",
+    "research_question": "Continual Facial Expression Recognition",
+    "motivation": "to explore human affective behaviour",
+    "novelty": "Continual Facial Expression Recognition",
+    "conclusion": "Continual Facial Expression Recognition (ConFER) benchmark",
+    "key_insight": "Continual Facial Expression Recognition",
+    "contributions": "Continual Facial Expression Recognition",
+    "methodology": "Continual Facial Expression Recognition",
+    "key_findings": "Continual Facial Expression Recognition (ConFER) benchmark"
+  }
+}

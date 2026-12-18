@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2210.05751",
+  "doi": null,
+  "title": "Toward Sustainable Continual Learning: Detection and Knowledge Repurposing of Similar Tasks",
+  "year": 2022,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "continual-learning",
+    "transferability-estimation"
+  ],
+  "paper_id": "45f9d5a9d12e4153b7cda299",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2210.05751v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2210.05751v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2210.05751",
+  "source_sha256": "5f897c7b902e79769da2e69e77165d3bd2b9e8ff155383b85d4194171f273bee",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A continual learning framework that does not require additional learning",
+    "research_question": "A continual learning framework that does not require additional learning",
+    "motivation": "to overcome the catastrophic forgetting problem",
+    "contributions": "A new continual learning framework"
+  }
+}

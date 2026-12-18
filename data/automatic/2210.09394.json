@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2210.09394",
+  "doi": "10.1016/j.compbiomed.2025.110239",
+  "title": "Review learning: Real world validation of privacy preserving continual learning across medical institutions",
+  "year": 2022,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "continual-learning",
+    "transferability-estimation"
+  ],
+  "paper_id": "20e0e3188b3d09202a311cef",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2210.09394v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2210.09394v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2210.09394",
+  "source_sha256": "8ef5bcc87350f79e631e396e73008a40a1fdd977ba5a1e98b50f359f209cabff",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a low cost continuous learning algorithm for diagnosis prediction using electronic health records.",
+    "motivation": "to improve the performance of deep learning",
+    "novelty": "RevL provides a low cost continuous learning algorithm for diagnosis prediction using electronic health records.",
+    "conclusion": "Review learning for diagnosis prediction using electronic health records",
+    "contributions": "Recover knowledge from previous data"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2206.15186",
+  "doi": null,
+  "title": "Out-of-Distribution Detection for Long-tailed and Fine-grained Skin Lesion Images",
+  "year": 2022,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "28005af7e35e3946ac121f1e",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2206.15186v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2206.15186v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2206.15186",
+  "source_sha256": "fd389e3f14b33bd4fe42adf9f4a02f4a358855d3e6f9c61df4b201feb59fa20b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "key_findings": "A realistic problem setting of OOD detection task for skin lesion"
+  }
+}

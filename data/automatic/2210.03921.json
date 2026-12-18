@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2210.03921",
+  "doi": null,
+  "title": "Data Selection: A General Principle for Building Small Interpretable Models",
+  "year": 2022,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "7ffc25852fee3583439648d0",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2210.03921v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2210.03921v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2210.03921",
+  "source_sha256": "6a13b3684ed714626dfccd3dc20c1b3a27e304597919e882833fa7bde83e1769",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A distribution learning algorithm for building small models.",
+    "research_problem": "A strategy for building accurate small models",
+    "research_question": "A strategy for building accurate small models",
+    "motivation": "to build accurate small models",
+    "novelty": "A distribution learning algorithm",
+    "conclusion": "A distribution learning algorithm for building accurate small models",
+    "key_insight": "A distribution learning algorithm",
+    "contributions": "A general strategy for building accurate small models",
+    "key_findings": "A general strategy for building accurate small models"
+  }
+}

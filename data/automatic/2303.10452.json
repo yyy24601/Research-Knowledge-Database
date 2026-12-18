@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2303.10452",
+  "doi": null,
+  "title": "Confidence Attention and Generalization Enhanced Distillation for Continuous Video Domain Adaptation",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "regularization",
+    "uncertainty"
+  ],
+  "paper_id": "f93c47ed51d4b65ecd8df90d",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2303.10452v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.10452v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.10452",
+  "source_sha256": "9390205a2f580563d99e83aafc6c670ed914433cabe58b0b2f93d6063db5c2d1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Continuous Video Domain Adaptation",
+    "research_question": "The main underlying challenge of Continuous Video Domain Adaptation",
+    "motivation": "A novel attention-attentive network with geneRalization enhanced self-knowledge disTillation",
+    "key_insight": "Confidence-Attentive network with geneRalization enhanced self-knowledge disTillation",
+    "contributions": "Confidence-Attentive network with geneRalization enhanced self-knowledge disTillation",
+    "methodology": "Confidence-Attentive network with geneRalization enhanced self-knowledge disTillation"
+  }
+}

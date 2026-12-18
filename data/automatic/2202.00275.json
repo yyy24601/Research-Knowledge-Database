@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2202.00275",
+  "doi": null,
+  "title": "Architecture Matters in Continual Learning",
+  "year": 2022,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "455a13b03ebba9cdfb978eb1",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2202.00275v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2202.00275v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2202.00275",
+  "source_sha256": "4e85fab3668d8cf252e9c8f530813940cbf955cf0172c4d215b064ac99946403",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We study the impact of different architectures on the continual learning performance.",
+    "research_problem": "overcoming the catastrophic forgetting of neural networks",
+    "research_question": "the impact of various architectural decisions",
+    "motivation": "to improve the continual learning performance",
+    "conclusion": "The choice of architecture can significantly impact the continual learning performance",
+    "contributions": "best practices and recommendations",
+    "key_findings": "the choice of architecture can significantly impact the continual learning performance"
+  }
+}

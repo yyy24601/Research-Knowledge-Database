@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2301.06372",
+  "doi": null,
+  "title": "Disambiguation of One-Shot Visual Classification Tasks: A Simplex-Based Approach",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "fe3af4ee4f9bac230a285f96",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2301.06372v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2301.06372v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2301.06372",
+  "source_sha256": "837db0b92a6e2f88e15f4cda8732eaae19adeda0387d45f87b6753f0aee79492",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A strategy to detect multiple objects in a given shot",
+    "research_question": "A strategy which aims at detecting the presence of multiple objects in a given shot",
+    "motivation": "A strategy to improve the performance of visual few-shot classification",
+    "novelty": "A strategy which aims at detecting the presence of multiple objects in a given shot",
+    "research_gap": "A strategy which aims at detecting the presence of multiple objects in a given shot",
+    "key_insight": "A strategy which aims at detecting the presence of multiple objects in a given shot",
+    "contributions": "A strategy to detect multiple objects in a given shot",
+    "methodology": "A strategy which aims at detecting the presence of multiple objects in a given shot",
+    "key_findings": "A strategy to detect multiple objects in a given shot"
+  }
+}

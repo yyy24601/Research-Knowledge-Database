@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2306.09862",
+  "doi": null,
+  "title": "DoubleAdapt: A Meta-learning Approach to Incremental Learning for Stock Trend Forecasting",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "fdaedaeb4960eab0884201d9",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2306.09862v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2306.09862v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2306.09862",
+  "source_sha256": "5ad27e7d369bde357f6293799be6d1084b762f5fd4563da9d79003c73a39b623",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to address the challenge of distribution shifts"
+  }
+}

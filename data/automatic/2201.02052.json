@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2201.02052",
+  "doi": null,
+  "title": "A Unified Framework for Attention-Based Few-Shot Object Detection",
+  "year": 2022,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "29d9db764fe11abdee19b353",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2201.02052v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2201.02052v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2201.02052",
+  "source_sha256": "94fdf4ac0e7981a6b61fc6fb645c69ff67c3f7e1fa237443adb0c746cb8afb20",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A flexible framework for attention-based FSOD is proposed.",
+    "motivation": "to fill the shortcoming of the difficulty of comparison between methods",
+    "methodology": "Attention-based FSOD methods"
+  }
+}

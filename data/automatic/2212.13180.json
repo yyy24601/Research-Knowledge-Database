@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2212.13180",
+  "doi": null,
+  "title": "Prototype-guided Cross-task Knowledge Distillation for Large-scale Models",
+  "year": 2022,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "861f679a2552ebff07af5667",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2212.13180v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2212.13180v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2212.13180",
+  "source_sha256": "cb1db802bb28514f32c0e1f657573fcdf2d72ece255d73334a240b3bffb7585b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A Prototype-guided Cross-task Knowledge Distillation Approach for Large-scale Model Cross-Trained Models",
+    "motivation": "to improve the generalization ability of the teacher model",
+    "novelty": "A Prototype-guided Cross-task Knowledge Distillation Approach to Transfer the Intrinsically Local-Level Object Knowledge of a Large-scale Teacher Network to Different Tasks",
+    "key_insight": "Prototype-guided Cross-task Knowledge Distillation",
+    "contributions": "A Prototype-guided Cross-task Knowledge Distillation Approach to Transfer the Intrinsically Local-Level Object Knowledge of a Large-scale Teacher Network to Different Tasks",
+    "methodology": "Prototype-guided Cross-task Knowledge Distillation",
+    "key_findings": "A Prototype-guided Cross-task Knowledge Distillation Approach to Transfer the Intrinsically Local-Level Object Knowledge of a Large-scale Teacher Network to Different Tasks"
+  }
+}

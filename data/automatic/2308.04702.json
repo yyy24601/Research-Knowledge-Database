@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2308.04702",
+  "doi": null,
+  "title": "Continual Road-Scene Semantic Segmentation via Feature-Aligned Symmetric Multi-Modal Network",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "fcbbde926da15f67127bbe2f",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2308.04702v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2308.04702v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2308.04702",
+  "source_sha256": "2a09b3c866df015cac1e03ce6549a6d674c020641ac09d6844c10e244ace5e37",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a symmetric information-sharing scheme for multimodal semantic segmentation, which allows for continuous learning even when one of the input modalities is missing.",
+    "motivation": "to improve the performance of multimodal semantic segmentation",
+    "key_insight": "A tightly coupled feature representation and a symmetric information-sharing scheme",
+    "methodology": "A tightly coupled feature representation and a symmetric information-sharing scheme"
+  }
+}

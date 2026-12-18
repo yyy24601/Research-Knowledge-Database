@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2207.09248",
+  "doi": null,
+  "title": "Don't Stop Learning: Towards Continual Learning for the CLIP Model",
+  "year": 2022,
+  "venue": "arXiv22",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "foundation-model"
+  ],
+  "paper_id": "13b9b4663d8ffe93ae54c63c",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2207.09248v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2207.09248v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2207.09248",
+  "source_sha256": "926028ab51c77694b80a3818c46142cd249512eccc2117bf4144c25e864525b6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "The Contrastive Language-Image Pre-training (CLIP) Model",
+    "research_question": "The continual learning issue of the CLIP model",
+    "motivation": "to improve the recognition performance of CLIP",
+    "novelty": "The Constant Learning Model",
+    "key_insight": "Learning without Forgetting via Replayed Vocabulary",
+    "methodology": "a continual learning algorithm"
+  }
+}

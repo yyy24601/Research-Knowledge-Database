@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2306.10724",
+  "doi": null,
+  "title": "Partial Hypernetworks for Continual Learning",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "fd0b896ba8b45a272c4e1277",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2306.10724v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2306.10724v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2306.10724",
+  "source_sha256": "ec5ed0b5894a3f1cdc3271cc99a447a8aaab674b6f33dede4c8ab6b30a3e50fe",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To mitigate forgetting in continual learning"
+  }
+}

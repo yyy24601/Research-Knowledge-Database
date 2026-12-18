@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2307.07083",
+  "doi": null,
+  "title": "A Scenario-Based Functional Testing Approach to Improving DNN Performance",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "fb4beb6995b2557169c0f251",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2307.07083v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2307.07083v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2307.07083",
+  "source_sha256": "8a5f73beeaa0e209a1176c3cd0ba35d59eadce1ec0d01055fef5b3836815bc83",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A case study with a real ML deep neural network model",
+    "motivation": "enhancing the performance of machine learning applications",
+    "contributions": "enhancing the performance of machine learning applications",
+    "key_findings": "A case study with a real ML deep neural network model"
+  }
+}

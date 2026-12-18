@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2303.07925",
+  "doi": null,
+  "title": "Deep incremental learning models for financial temporal tabular datasets with distribution shifts",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "fa6381b4eb6213d9968a04da",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2303.07925v10",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.07925v10",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.07925",
+  "source_sha256": "21dbefca66329143a59e22d162dee7f9836e3ff1ae554bfd303ad25f3f604272",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Robust Deep Incremental Learning for Regression Tasks on Financial Temporal Tabular Data",
+    "contributions": "Robust Deep Incremental Learning for Regression Tasks on Financial Temporal Tabular Data"
+  }
+}

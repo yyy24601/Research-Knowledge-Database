@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2209.08353",
+  "doi": null,
+  "title": "Human Pose Driven Object Effects Recommendation",
+  "year": 2022,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "38171278e543dfad3a0b03fe",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2209.08353v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2209.08353v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2209.08353",
+  "source_sha256": "d4723b2652258da3d1061387c93a96a0f9f4187e7051599ff8e6450d00062239",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel human pose driven object effects recommendation network is introduced.",
+    "research_problem": "A novel human pose driven object effects recommendation network",
+    "motivation": "A novel human pose driven object effects recommendation network",
+    "novelty": "A novel human pose driven object effects recommendation network",
+    "conclusion": "We propose a novel human pose driven object effects recommendation network termed PoseRec.",
+    "key_insight": "A novel human pose driven object effects recommendation network",
+    "contributions": "A novel human pose driven object effects recommendation network",
+    "methodology": "A novel human pose driven object effects recommendation network",
+    "key_findings": "A novel human pose driven object effects recommendation network"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2105.12374",
+  "doi": null,
+  "title": "Continual Learning for Real-World Autonomous Systems: Algorithms, Challenges and Frameworks",
+  "year": 2022,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "21fab6530ef04a96884ac5c5",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2105.12374v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2105.12374v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2105.12374",
+  "source_sha256": "13c09fc5f714d0038acbe7a4d1e831c6b9076079d2689acf8c21432c891a55d2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A review of the state-of-the-art methods for continuous learning of computational models over time.",
+    "research_problem": "Continuous learning of computational models over time",
+    "motivation": "to review the state-of-the-art methods",
+    "novelty": "The state-of-the-art methods for continuous learning of computational models over time",
+    "conclusion": "The state-of-the-art methods for continuous learning of computational models over time are presented.",
+    "contributions": "Continuous learning for autonomous real-world systems",
+    "key_findings": "Continuous learning is essential for all real-world applications"
+  }
+}

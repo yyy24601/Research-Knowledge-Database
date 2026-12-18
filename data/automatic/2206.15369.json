@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2206.15369",
+  "doi": null,
+  "title": "No Reason for No Supervision: Improved Generalization in Supervised Models",
+  "year": 2022,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "67d2b5c46e6101b9fe00319c",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2206.15369v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2206.15369v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2206.15369",
+  "source_sha256": "28af02bde863999ec5a3313e066e1a09c260abaa159a7b153524e093e4eb833b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to train deep neural networks"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2307.10787",
+  "doi": null,
+  "title": "Feed-Forward Source-Free Domain Adaptation via Class Prototypes",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "fda3f620473e546c2dd5f873",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2307.10787v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2307.10787v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2307.10787",
+  "source_sha256": "0c134351a448f1789a924bd4b307267c5a6c11f555a2814fcbd73f301e7249aa",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A feed-forward approach to domain adaptation",
+    "research_problem": "Feed-forward approach to domain adaptation",
+    "motivation": "to improve the accuracy of existing domain adaptation methods"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2208.09734",
+  "doi": null,
+  "title": "A Multi-Head Model for Continual Learning via Out-of-Distribution Replay",
+  "year": 2022,
+  "venue": "CoLLAs",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "17b8f60ef95fae6b8572fc82",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2208.09734v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2208.09734v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2208.09734",
+  "source_sha256": "3d6461a777d1c93bacfe3144878eba86ee8d553cd36ae8771aa5c8e01c892f8d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "This paper studies class incremental learning of continual learning.",
+    "research_question": "This paper studies class incremental learning (CIL) of continual learning (CL).",
+    "motivation": "to deal with catastrophic forgetting",
+    "novelty": "A transformer network called MORE",
+    "conclusion": "This paper studies class incremental learning (CIL) of continual learning (CL).",
+    "key_findings": "A transformer network that builds a task specific classifier without updating the network learned for previous tasks/classes"
+  }
+}

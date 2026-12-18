@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2206.12710",
+  "doi": "10.1007/978-3-031-05933-9_35",
+  "title": "Protoformer: Embedding Prototypes for Transformers",
+  "year": 2022,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "3272bfd043ff2964ddecadc3",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2206.12710v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2206.12710v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2206.12710",
+  "source_sha256": "4eededbb0a1f3cd513444cb895b7972e916766dbe866edb151934d4d6ffea57d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve current Transformers",
+    "conclusion": "Protoformer can improve current Transformers in various empirical settings",
+    "key_findings": "Protoformer can improve current Transformers in various empirical settings"
+  }
+}

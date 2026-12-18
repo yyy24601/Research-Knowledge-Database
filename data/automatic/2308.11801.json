@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2308.11801",
+  "doi": null,
+  "title": "Variational Density Propagation Continual Learning",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "fa33105f03426997ae36764e",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2308.11801v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2308.11801v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2308.11801",
+  "source_sha256": "b086ea69f9a28050e7057bf549d1d743bf0b60c98d2fabecd2b0295501302a2a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a framework for adaptive learning to data distribution drift modeled by benchmark Continual Learning datasets.",
+    "motivation": "A framework for adaptive learning to data distribution drift modeled by benchmark Continual Learning datasets",
+    "methodology": "A closed-form Evidence Lower Bound objective"
+  }
+}

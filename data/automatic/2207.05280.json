@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2207.05280",
+  "doi": null,
+  "title": "Effective Few-Shot Named Entity Linking by Meta-Learning",
+  "year": 2022,
+  "venue": "IEEE 38th International Conference on Data Engineering (ICDE)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "transferability-estimation"
+  ],
+  "paper_id": "294a059ec949c1b05f17eaf0",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2207.05280v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2207.05280v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2207.05280",
+  "source_sha256": "7d070b1f5cc04f94c92b08f43f8af919f5eab724e9aacfbbd992b8b64cc5b7fa",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Few-shot entity linking",
+    "motivation": "To improve the state-of-the-art few-shot entity linking model",
+    "contributions": "Few-shot entity linking"
+  }
+}

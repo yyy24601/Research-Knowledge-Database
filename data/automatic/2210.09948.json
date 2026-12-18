@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2210.09948",
+  "doi": null,
+  "title": "Number-Adaptive Prototype Learning for 3D Point Cloud Semantic Segmentation",
+  "year": 2022,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "31a41a2edb7989be1fefb06a",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2210.09948v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2210.09948v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2210.09948",
+  "source_sha256": "13c8ab38883fd9d7bc85d7f1348d37a3cf254a62ce333b97e975237ff73488ff",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a number-adaptive prototype learning model for point cloud semantic segmentation.",
+    "motivation": "to learn a number of prototypes",
+    "research_gap": "A number-adaptive prototype learning model for point cloud semantic segmentation",
+    "methodology": "A number-adaptive prototype learning model for point cloud semantic segmentation",
+    "key_findings": "We propose a number-adaptive prototype learning model for point cloud semantic segmentation"
+  }
+}

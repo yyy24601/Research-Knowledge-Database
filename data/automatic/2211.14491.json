@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2211.14491",
+  "doi": null,
+  "title": "Human-machine Interactive Tissue Prototype Learning for Label-efficient Histopathology Image Segmentation",
+  "year": 2022,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "7774a1ab838328d0eb30933e",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2211.14491v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2211.14491v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2211.14491",
+  "source_sha256": "0b7fa79e592f214d8338bcfd5a7f1cf46ee5374f8f9e59bd9b02ecf8e0dfef73",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A label-efficient tissue prototype dictionary building pipeline for histopathology image segmentation.",
+    "research_problem": "label-efficient tissue prototype dictionary building pipeline",
+    "research_question": "A label-efficient tissue prototype dictionary building pipeline",
+    "motivation": "to improve histopathology image segmentation",
+    "novelty": "label-efficient tissue prototype dictionary building pipeline",
+    "research_gap": "label-efficient tissue prototype dictionary building pipeline",
+    "key_insight": "label-efficient tissue prototype dictionary building pipeline",
+    "contributions": "label-efficient tissue prototype dictionary building pipeline",
+    "methodology": "label-efficient tissue prototype dictionary building pipeline",
+    "key_findings": "A label-efficient tissue prototype dictionary building pipeline"
+  }
+}

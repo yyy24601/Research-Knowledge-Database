@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2204.03161",
+  "doi": null,
+  "title": "Flexible Sampling for Long-tailed Skin Lesion Classification",
+  "year": 2022,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "2031bcb5469874a8c2fecbbd",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2204.03161v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2204.03161v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2204.03161",
+  "source_sha256": "bfeaa3491c9ccf1850900543a7b86d014f20fda73a0b72d04498abe8c77b13d0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A curriculum learning-based framework for long-tailed skin lesion classification",
+    "research_question": "A curriculum learning-based framework for long-tailed skin lesion classification",
+    "motivation": "A curriculum learning-based framework for long-tailed skin lesion classification",
+    "novelty": "A curriculum learning-based framework for long-tailed skin lesion classification",
+    "research_gap": "A curriculum learning-based framework for long-tailed skin lesion classification",
+    "contributions": "A curriculum learning-based framework for long-tailed skin lesion classification",
+    "key_findings": "A curriculum learning-based framework for long-tailed skin lesion classification"
+  }
+}

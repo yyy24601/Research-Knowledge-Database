@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2110.14583",
+  "doi": "10.1088/2632-2153/ac7d3b",
+  "title": "Deep learning via message passing algorithms based on belief propagation",
+  "year": 2022,
+  "venue": "Machine Learning: Science and Technology",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "410a1e057519803bd50d06f1",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2110.14583v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2110.14583v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2110.14583",
+  "source_sha256": "e68d2ded9ce03c06a59b2a089a9937350fd37748f31a04261e4651b1e4f10d89",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "BP-based message-passing algorithms",
+    "motivation": "to train multi-layer neural networks with discrete weights and activations",
+    "novelty": "BP-based message-passing algorithms",
+    "contributions": "BP-based message-passing algorithms",
+    "methodology": "BP-based message-passing algorithms"
+  }
+}

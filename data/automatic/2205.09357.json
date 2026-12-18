@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2205.09357",
+  "doi": null,
+  "title": "Continual Pre-Training Mitigates Forgetting in Language and Vision",
+  "year": 2022,
+  "venue": "arXiv22",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "085014376d23198efb12826d",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2205.09357v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2205.09357v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2205.09357",
+  "source_sha256": "1574ad646c200bebb9bba2eb9a72a9b12b83d9f5b497bb229458a5bf1f05fe5d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve machine learning",
+    "novelty": "Continuously pre-trained models are robust against catastrophic forgetting",
+    "key_findings": "Continuously pre-trained models are robust against catastrophic forgetting"
+  }
+}

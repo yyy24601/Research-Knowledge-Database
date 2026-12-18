@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2312.14427",
+  "doi": null,
+  "title": "GROOD: GRadient-Aware Out-of-Distribution Detection",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "f86138120cf99face8b5c7b7",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2312.14427v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2312.14427v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2312.14427",
+  "source_sha256": "021f922ee776a90df71e7f7e726653a16681478839450a38ffe19a749a56a12c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "GRadient-aware Out-Of-Distribution detection",
+    "research_question": "GRadient-aware Out-Of-Distribution detection",
+    "motivation": "A method to detect out-of-distribution samples",
+    "research_gap": "GRadient-aware Out-Of-Distribution detection",
+    "key_insight": "GRadient-aware Out-Of-Distribution detection",
+    "contributions": "GRadient-aware Out-Of-Distribution detection",
+    "methodology": "GRadient-aware Out-Of-Distribution detection",
+    "key_findings": "We propose GRadient-aware Out-Of-Distribution detection (GROOD)"
+  }
+}

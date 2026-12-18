@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2009.00909",
+  "doi": "10.1109/jas.2022.106004",
+  "title": "A Survey on Negative Transfer",
+  "year": 2023,
+  "venue": "IEEE/CAA Journal of Automatica Sinica",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "survey",
+    "transfer"
+  ],
+  "paper_id": "ff6c8b5364e797fff76e2307",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2009.00909v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2009.00909v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2009.00909",
+  "source_sha256": "a1796f5e3c2d782c72f936979fc75f3c115b8e88ef26ebd03ce238d87d24e789",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A systematic survey on the formulation of negative transfer and its factors, and the algorithms that mitigate it.",
+    "research_question": "The formulation of negative transfer",
+    "motivation": "to address the long-standing and challenging problem of negative transfer",
+    "conclusion": "The authors describe the formulation of negative transfer and its factors, and discuss the methods for overcoming it.",
+    "contributions": "The effectiveness of transfer learning",
+    "key_findings": "The effectiveness of transfer learning is not always guaranteed"
+  }
+}

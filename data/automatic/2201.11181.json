@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2201.11181",
+  "doi": null,
+  "title": "Searching, Learning, and Subtopic Ordering: A Simulation-based Analysis",
+  "year": 2022,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "08c4ce771919d2d52de3ca5b",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2201.11181v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2201.11181v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2201.11181",
+  "source_sha256": "f18f23143bef12a5ad73eb7fcc4ea085e22eeb7ab3f6228c3113f522e629cd90",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new searcher model that enables the decomposition of a complex search task into multiple aspects.",
+    "research_problem": "Subtopic Aware Complex Searcher Model",
+    "research_question": "Subtopic Aware Complex Searcher Model",
+    "motivation": "to provide a more accurate model of user behaviours",
+    "novelty": "Subtopic Aware Complex Searcher Model",
+    "key_insight": "Subtopic Aware Complex Searcher Model",
+    "contributions": "Subtopic Aware Complex Searcher Model",
+    "methodology": "Subtopic Aware Complex Searcher Model",
+    "key_findings": "Subtopic Aware Complex Searcher Model (SACSM)"
+  }
+}

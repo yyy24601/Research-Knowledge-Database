@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2206.12528",
+  "doi": null,
+  "title": "Predicting Stock Price Movement after Disclosure of Corporate Annual Reports: A Case Study of 2021 China CSI 300 Stocks",
+  "year": 2022,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "4a295c52c088c96e97636484",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2206.12528v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2206.12528v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2206.12528",
+  "source_sha256": "fc0c72807d1a8efd724306d371186e23107cac7a64ef99a82f56f2fbe2998ac7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to study the predicting the tendency of the stock price",
+    "novelty": "Not same as most related machine learning stock price prediction work",
+    "key_findings": "The predictability of the stock price movement on the second day right after disclosure of the companies' annual reports"
+  }
+}
