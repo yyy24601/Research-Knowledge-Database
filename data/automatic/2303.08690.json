@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2303.08690",
+  "doi": null,
+  "title": "Replay Buffer with Local Forgetting for Adapting to Local Environment Changes in Deep Model-Based Reinforcement Learning",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "replay"
+  ],
+  "paper_id": "77a25bd7c21d7bbb5a81b4ca",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2303.08690v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.08690v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.08690",
+  "source_sha256": "2e2f9e6643202836a46965b38b41451583ecbafdeba9efb5917374aa36710ba5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a conceptually simple variation of the traditional replay buffer to overcome the catastrophic forgetting of deep model-based reinforcement learning.",
+    "research_problem": "A conceptually simple variation of a traditional replay buffer",
+    "research_question": "A conceptually simple variation of a traditional replay buffer",
+    "motivation": "A conceptually simple variation of a traditional replay buffer",
+    "research_gap": "adaptive to local changes in the environment",
+    "key_insight": "A conceptually simple variation of a traditional replay buffer",
+    "key_findings": "A conceptually simple variation of a traditional replay buffer is able to overcome this limitation"
+  }
+}

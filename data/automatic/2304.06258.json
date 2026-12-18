@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2304.06258",
+  "doi": null,
+  "title": "MProtoNet: A Case-Based Interpretable Model for Brain Tumor Classification with 3D Multi-parametric Magnetic Resonance Imaging",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "86a34730774785a6e4924a32",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2304.06258v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2304.06258v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2304.06258",
+  "source_sha256": "ea195901f79520bf15e263beb56d2aeabbda97225b1466431f830bce9ff889de",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "contributions": "Improves interpretability metrics of both correctness and localization coherence"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2305.05968",
+  "doi": null,
+  "title": "Investigating Forgetting in Pre-Trained Representations Through Continual Learning",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "foundation-model",
+    "representation"
+  ],
+  "paper_id": "7f83d3995558e5d0ebeab92d",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2305.05968v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.05968v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.05968",
+  "source_sha256": "c145f6b93a077c2db58b5f00ad9d79cbaa69baf9e94b86d807c3fced917ab0f3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to measure the evolution of general knowledge in continual learning",
+    "methodology": "The hybrid continual learning method"
+  }
+}

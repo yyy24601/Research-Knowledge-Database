@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2309.15499",
+  "doi": null,
+  "title": "Bayesian Personalized Federated Learning with Shared and Personalized Uncertainty Representations",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "representation",
+    "uncertainty"
+  ],
+  "paper_id": "7b66adbdb4e141740a5eb102",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2309.15499v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2309.15499v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2309.15499",
+  "source_sha256": "223cac1b033c6c88685315b107c8124dcb2d29d2013818b5cf1a4363c6c4b706",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to quantify uncertainty and heterogeneity within and across clients towards uncertainty representations",
+    "novelty": "A Bayesian federated neural network BPFed",
+    "methodology": "A Bayesian federated neural network BPFed",
+    "key_findings": "A Bayesian federated neural network BPFed"
+  }
+}

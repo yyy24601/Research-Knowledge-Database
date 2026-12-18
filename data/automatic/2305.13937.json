@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2305.13937",
+  "doi": null,
+  "title": "Multi-agent Continual Coordination via Progressive Task Contextualization",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "7d2f258488f88860babadde0",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2305.13937v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.13937v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.13937",
+  "source_sha256": "6567bde09f5d85509470600eaa3d35ce58b0eb1e78d26fe669857774f0d962dc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel approach to multi-agent Continual Coordination via Progressive Task Contextualization",
+    "motivation": "to tackle the mentioned issue",
+    "novelty": "MACPro is able to achieve close-to-optimal performance",
+    "conclusion": "MACPro is able to achieve close-to-optimal performance",
+    "key_findings": "MACPro is able to achieve close-to-optimal performance"
+  }
+}

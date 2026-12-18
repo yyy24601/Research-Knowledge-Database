@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2311.05827",
+  "doi": null,
+  "title": "AccEPT: An Acceleration Scheme for Speeding Up Edge Pipeline-parallel Training",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "83eea5c85615f7d6bdb7f5ef",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2311.05827v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2311.05827v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2311.05827",
+  "source_sha256": "b1722eee75be5c7aa3fd62bab74877bd8fc7c275b293f3d143776472e1258358",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "AccEPT is an acceleration scheme for accelerating the edge collaborative pipeline-parallel training",
+    "contributions": "Accelerating edge collaborative pipeline-parallel training"
+  }
+}

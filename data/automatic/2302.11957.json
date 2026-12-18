@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2302.11957",
+  "doi": null,
+  "title": "Sentence Simplification via Large Language Models",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "787f3c2c02a74c923a87fbde",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2302.11957v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2302.11957v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2302.11957",
+  "source_sha256": "6c642c01ed0c7bf9f2727e6f32260dbcb06db809b67da1c2ed1ce04abe2c0e34",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We empirically evaluate the zero-/few-shot learning ability of large Language models by evaluating them on a number of benchmark test sets.",
+    "research_problem": "A comparison of sentence simplification methods",
+    "research_question": "Whether large Language models can be served as a high-quality sentence simplification system",
+    "motivation": "Aim to rephrase complex sentences into simpler sentences while retaining original meaning.",
+    "novelty": "Compared to human annotators, LLMs outperform state-of-the-art sentence simplification methods.",
+    "conclusion": "We empirically analyze the zero-/few-shot learning ability of Large Language Models by evaluating them on a number of benchmark test sets.",
+    "key_insight": "A comparison of large language models with human annotators",
+    "contributions": "A comparison of sentence simplification methods",
+    "methodology": "A zero-/few-shot learning ability of Large Language models",
+    "key_findings": "Compared to human annotators, LLMs outperform state-of-the-art sentence simplification methods."
+  }
+}

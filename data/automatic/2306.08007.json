@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2306.08007",
+  "doi": null,
+  "title": "Leveraging dendritic properties to advance machine learning and neuro-inspired computing",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "7a5ab2bc7ea72ca296302bd0",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2306.08007v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2306.08007v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2306.08007",
+  "source_sha256": "a3307083761913f6ca146229775d8b41f3a2176d6af7cf4b991ecf3c0543b79d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel way to build more powerful and energy-efficient artificial learning systems.",
+    "research_problem": "artificial intelligence (AI) systems",
+    "research_question": "A promising new avenue for designing sustainable, next-generation AI systems",
+    "motivation": "to design sustainable, next-generation AI systems"
+  }
+}

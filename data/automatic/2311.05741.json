@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2311.05741",
+  "doi": null,
+  "title": "Efficiently Adapting Pretrained Language Models To New Languages",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "7bf80e528ef72189731d058b",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2311.05741v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2311.05741v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2311.05741",
+  "source_sha256": "29d35ed0ec9dc36f5ecd7ef7d4626f37544cc6185544d2e751addf98952fb4d2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "adapting large language models to a new language",
+    "motivation": "to improve encoding efficiency",
+    "key_insight": "adapting pretrained LLMs to a new language",
+    "methodology": "adapting pretrained LLMs to a new language"
+  }
+}

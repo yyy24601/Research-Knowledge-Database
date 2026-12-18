@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2304.01239",
+  "doi": null,
+  "title": "Online Distillation with Continual Learning for Cyclic Domain Shifts",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "regularization"
+  ],
+  "paper_id": "852e4c1da98764313c3eb716",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2304.01239v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2304.01239v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2304.01239",
+  "source_sha256": "ec34e168b171a77f1230048906213d3922d5c22ce035794272288fba4099bd28",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a solution to the problem of catastrophic forgetting when the domain shifts.",
+    "motivation": "to improve the robustness and accuracy of online distillation"
+  }
+}

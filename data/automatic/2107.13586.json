@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2107.13586",
+  "doi": null,
+  "title": "Pre-train, Prompt, and Predict: A Systematic Survey of Prompting Methods in Natural Language Processing",
+  "year": 2023,
+  "venue": "CSUR",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "824a97c20454fd66c297b1fb",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2107.13586v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2107.13586v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2107.13586",
+  "source_sha256": "8c4a0c5dd93a6d67bcf19f5eefb2af443d51806960e3e74c69f9aee2e909ee2d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new paradigm in natural language processing.",
+    "research_problem": "A paradigm in natural language processing",
+    "research_question": "A paradigm in natural language processing",
+    "motivation": "to introduce a new paradigm in natural language processing",
+    "novelty": "A paradigm in natural language processing",
+    "key_insight": "A paradigm in natural language processing",
+    "contributions": "A systematic review of existing works",
+    "methodology": "A paradigm in natural language processing",
+    "key_findings": "A paradigm for natural language processing"
+  }
+}

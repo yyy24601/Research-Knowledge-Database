@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2312.03725",
+  "doi": null,
+  "title": "SCStory: Self-supervised and Continual Online Story Discovery",
+  "year": 2023,
+  "venue": "Proceedings of the ACM Web Conference",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "7f06c242ae7564e680e5a9a4",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2312.03725v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2312.03725v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2312.03725",
+  "source_sha256": "08d62e47dfde6e8ff4cd3c30d8c22378bb16c01c6cd6df861c8eacf034c78dff",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "SCStory is a novel story-indicative adaptive modeling framework for unsupervised story discovery."
+  }
+}

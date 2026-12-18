@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2302.09004",
+  "doi": "10.1016/j.imu.2022.101156",
+  "title": "CovidExpert: A Triplet Siamese Neural Network framework for the detection of COVID-19",
+  "year": 2023,
+  "venue": "Informatics in Medicine Unlocked",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "8092578ae9b8dc75eefce23e",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2302.09004v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2302.09004v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2302.09004",
+  "source_sha256": "3677aedd1e49a961c79fce0e5f184f376ac3837ae1547360f4ab4a59b14fe544",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A few-shot learning model for early detection of COVID-19",
+    "motivation": "to reduce the requirement of large datasets",
+    "novelty": "a sensitivity of 98.72%",
+    "conclusion": "A few-shot learning model for early detection of COVID-19",
+    "key_findings": "a ROC score of 99.9%"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2311.16485",
+  "doi": null,
+  "title": "Class-Adaptive Sampling Policy for Efficient Continual Learning",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "86e768d6d3a001dda4660266",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2311.16485v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2311.16485v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2311.16485",
+  "source_sha256": "60af1ed6301fbc8e99a8cc81fe9f197cedf62012abfbccb082a89f7cbc5a2e11",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "determining how to allocate the buffer remains a critical challenge",
+    "research_question": "determining how to allocate the buffer remains a critical challenge",
+    "motivation": "to improve the performance and efficiency of CL",
+    "research_gap": "retaining samples from previous tasks",
+    "key_insight": "Class-Adaptive Sampling Policy",
+    "contributions": "a novel method and policy named 'Class-Adaptive Sampling Policy'",
+    "key_findings": "a novel method and policy named 'Class-Adaptive Sampling Policy' (CASP)"
+  }
+}

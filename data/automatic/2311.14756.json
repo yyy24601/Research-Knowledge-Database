@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2311.14756",
+  "doi": null,
+  "title": "Task-Distributionally Robust Data-Free Meta-Learning",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "7c82384f24e032d9c7305a61",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2311.14756v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2311.14756v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2311.14756",
+  "source_sha256": "4fdaf3c5c99a85f764f16f63c391e54fbec66c1283bf4318ab4913656ff484b3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A reliable framework for data-free meta-learning.",
+    "research_problem": "Data-Free Meta-Learning",
+    "research_question": "Robustness of Data-Free Meta-Learning",
+    "motivation": "To mitigate the vulnerabilities of Data-Free Meta-Learning",
+    "novelty": "A trustworthy DFML framework",
+    "research_gap": "A trustworthy DFML framework",
+    "key_insight": "A trustworthy DFML framework",
+    "contributions": "Robustness of Data-Free Meta-Learning",
+    "key_findings": "A trustworthy DFML framework"
+  }
+}

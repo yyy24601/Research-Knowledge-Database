@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2301.01400",
+  "doi": null,
+  "title": "Task Weighting in Meta-learning with Trajectory Optimisation",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "772157704cbdd0fc0ec25ea4",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2301.01400v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2301.01400v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2301.01400",
+  "source_sha256": "1da7c2d34aa0cc4b6dc413ae537017500f8e67c90cdbdc224fbb546a84534c30",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a principled and fully-automated task-weighting algorithm for meta-learning methods.",
+    "research_problem": "A principled and fully-automated task-weighting algorithm for meta-learning methods",
+    "research_question": "A principled and fully-automated task-weighting algorithm for meta-learning methods",
+    "novelty": "A principled and fully-automated task-weighting algorithm for meta-learning methods",
+    "key_insight": "A principled and fully-automated task-weighting algorithm for meta-learning methods",
+    "contributions": "A principled and fully-automated task-weighting algorithm for meta-learning methods",
+    "methodology": "A principled and fully-automated task-weighting algorithm for meta-learning methods",
+    "key_findings": "We propose a principled and fully-automated task-weighting algorithm for meta-learning methods."
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2305.09655",
+  "doi": null,
+  "title": "RAMario: Experimental Approach to Reptile Algorithm -- Reinforcement Learning for Mario",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "8670f5768b86cdbab7f00f93",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2305.09655v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.09655v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.09655",
+  "source_sha256": "c12b87e7e380cd5b8e497a0efdacaea894574f5fb2b7fa691b8cf041b8fc3cea",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Reptile algorithm for reinforcement learning",
+    "research_question": "A neural network model for Super Mario Bros",
+    "motivation": "to train a neural network to play Super Mario Bros",
+    "key_insight": "Reptile algorithm for reinforcement learning",
+    "contributions": "Reptile algorithm for reinforcement learning"
+  }
+}

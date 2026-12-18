@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2302.11823",
+  "doi": null,
+  "title": "FedIL: Federated Incremental Learning from Decentralized Unlabeled Data with Convergence Analysis",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "874624dedcbcdbe221b66aed",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2302.11823v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2302.11823v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2302.11823",
+  "source_sha256": "9d78d8275d1907d6d120ac1a9953b5d7d97800306e889b166afdb2badbc72c95",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A framework for semi-supervised learning with labeled data in a small labeled dataset.",
+    "contributions": "A framework for semi-supervised learning",
+    "key_findings": "A framework with a generalized model, Federated Incremental Learning"
+  }
+}

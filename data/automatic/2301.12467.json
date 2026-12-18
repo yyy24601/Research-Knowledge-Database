@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2301.12467",
+  "doi": "10.1016/j.iswa.2023.200251",
+  "title": "Continual Learning for Predictive Maintenance: Overview and Challenges",
+  "year": 2023,
+  "venue": "Intelligent Systems with Applications",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "7f7e3876dcabd92f4c373cf5",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2301.12467v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2301.12467v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2301.12467",
+  "source_sha256": "2ee26ff63725b54e2a8f5a69b6cbf14f997c00f0beeacbe0dce71b9804923725",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A brief introduction to predictive maintenance and continual learning.",
+    "motivation": "to provide a brief introduction to predictive maintenance and continual learning",
+    "key_findings": "A brief introduction to predictive maintenance and continual learning"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2303.01630",
+  "doi": null,
+  "title": "Learning to Adapt to Online Streams with Distribution Shifts",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "787cb52a69df41fc52058718",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2303.01630v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.01630v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.01630",
+  "source_sha256": "c4e5afa6c04385a66c5416cb0e8ba42a46950392f583eb8d36c66eda5e6dc1c8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Meta-learning for Test-Time adaptation",
+    "motivation": "to improve the training and testing set",
+    "contributions": "Meta-learning for Test-Time adaptation"
+  }
+}

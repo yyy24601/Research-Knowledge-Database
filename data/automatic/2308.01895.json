@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2308.01895",
+  "doi": null,
+  "title": "Improving Replay Sample Selection and Storage for Less Forgetting in Continual Learning",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "7e4543bd03573220d3032ad6",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2308.01895v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2308.01895v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2308.01895",
+  "source_sha256": "a0b9a9d428a76ba97e745ed3541c73305fd55feaf983c6964fd38bb9b2c1a052",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel analysis of how to find the optimal number of stored samples.",
+    "research_question": "determining the optimal number of samples to be stored",
+    "conclusion": "The optimal number of stored samples",
+    "key_findings": "The optimal number of stored samples"
+  }
+}

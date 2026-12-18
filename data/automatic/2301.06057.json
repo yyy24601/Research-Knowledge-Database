@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2301.06057",
+  "doi": null,
+  "title": "Hawk: An Industrial-strength Multi-label Document Classifier",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "80721c70abbe0d3bc49dd90e",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2301.06057v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2301.06057v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2301.06057",
+  "source_sha256": "880bffa0c5ce61d54412d724a6f72dddec6125d3416a92db6e3648411ce6da15",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A unique neural network architecture that addresses the above problems",
+    "research_question": "A unique neural network architecture that addresses the above problems",
+    "motivation": "A unique neural network architecture that addresses the above problems",
+    "novelty": "A unique neural network architecture that addresses the above problems",
+    "research_gap": "A unique neural network architecture that addresses the above problems",
+    "key_insight": "A unique neural network architecture that addresses the above problems",
+    "contributions": "A unique neural network architecture that addresses the above problems",
+    "methodology": "A hydranet-like architecture",
+    "key_findings": "A unique neural network architecture that addresses the above problems"
+  }
+}

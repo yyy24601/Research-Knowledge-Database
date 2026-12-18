@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2311.17358",
+  "doi": null,
+  "title": "OpenSense: An Open-World Sensing Framework for Incremental Learning and Dynamic Sensor Scheduling on Embedded Edge Devices",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "85d482e1f4f2a2961f95517c",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2311.17358v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2311.17358v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2311.17358",
+  "source_sha256": "f5f815f4fff9adb238eedb59d3ed6578c7d09d89a8364e4c7ab2c67d555fc1d3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A time-series sensing framework for learning",
+    "research_gap": "A time-series sensing framework for time-series sensor data and incremental learning",
+    "key_findings": "A time-series sensing framework for time-series sensor data and incremental learning"
+  }
+}

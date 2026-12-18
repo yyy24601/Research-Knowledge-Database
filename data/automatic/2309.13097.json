@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2309.13097",
+  "doi": null,
+  "title": "Zero-Shot Object Counting with Language-Vision Models",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "7b0500be8f4725c75eb0b163",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2309.13097v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2309.13097v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2309.13097",
+  "source_sha256": "7e58c4fb9f52cd4a2a0e7d223d806c10444d337e7724cb257088d01c0a1d8608",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose zero-shot object counting (ZSC) to obviate the need for human annotators and enables automated operation.",
+    "research_problem": "Class-agnostic object counting",
+    "research_question": "We propose zero-shot object counting (ZSC)",
+    "motivation": "To obviate the need for human annotators",
+    "novelty": "zero-shot object counting",
+    "conclusion": "We propose zero-shot object counting (ZSC)",
+    "key_insight": "zero-shot object counting",
+    "contributions": "zero-shot object counting",
+    "methodology": "zero-shot object counting",
+    "key_findings": "We propose zero-shot object counting (ZSC)"
+  }
+}

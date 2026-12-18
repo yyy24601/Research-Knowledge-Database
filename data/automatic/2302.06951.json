@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2302.06951",
+  "doi": null,
+  "title": "Few-shot learning approaches for classifying low resource domain specific software requirements",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "7c7260997f8af534610277a9",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2302.06951v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2302.06951v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2302.06951",
+  "source_sha256": "f4986ffab800ea381a0586111015fcc24d2d60622f4a4ab6e341fe054e2062a1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a few-shot learning approach to fine-tuning a wide range of pre-trained neural models in automotive domains.",
+    "research_question": "The challenge of fine-tuning such pre-trained natural language processing models with only a few annotated samples",
+    "motivation": "to fine-tune pre-trained models",
+    "novelty": "The number of annotated samples increases to 50 in comparison to Siamese and T5 based models.",
+    "methodology": "A few-shot learning"
+  }
+}

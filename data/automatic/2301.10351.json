@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2301.10351",
+  "doi": null,
+  "title": "Few-Shot Learning Enables Population-Scale Analysis of Leaf Traits in Populus trichocarpa",
+  "year": 2023,
+  "venue": "Plant Phenomics",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "7679e8a223c60e62638e982a",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2301.10351v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2301.10351v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2301.10351",
+  "source_sha256": "1682df741885ece09189d80fd7ee1331407a4772d6e3d722e8b76f96272f0cc0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A few-shot learning approach to segment leaf body and visible venation of P. trichocarpa leaf images.",
+    "research_question": "68 different leaf phenotypes",
+    "contributions": "few-shot learning with convolutional neural networks",
+    "key_findings": "few-shot learning with convolutional neural networks"
+  }
+}

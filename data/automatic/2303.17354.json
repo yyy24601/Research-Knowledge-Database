@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2303.17354",
+  "doi": null,
+  "title": "ISSTAD: Incremental Self-Supervised Learning Based on Transformer for Anomaly Detection and Localization",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "86ef7b4357ac972d65c62b5b",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2303.17354v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.17354v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.17354",
+  "source_sha256": "539443b2f3d7ef916040c8c633a98a2dd8733eb464a3224ab8390383e0504418",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel approach based on the Transformer backbone network.",
+    "research_problem": "Anomaly detection and localization within image data",
+    "research_question": "A novel approach based on the Transformer backbone network",
+    "motivation": "A novel approach based on the Transformer backbone network",
+    "novelty": "A novel approach based on the Transformer backbone network",
+    "conclusion": "We introduce a novel approach based on the Transformer backbone network",
+    "research_gap": "A novel approach based on the Transformer backbone network",
+    "key_insight": "A novel approach based on the Transformer backbone network",
+    "contributions": "A novel approach based on the Transformer backbone network",
+    "methodology": "A novel approach based on the Transformer backbone network"
+  }
+}

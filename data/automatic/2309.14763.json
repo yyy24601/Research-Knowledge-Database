@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2309.14763",
+  "doi": null,
+  "title": "ConPET: Continual Parameter-Efficient Tuning for Large Language Models",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model",
+    "parameter-efficient"
+  ],
+  "paper_id": "751f4072cffe3a10a5703a30",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2309.14763v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2309.14763v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2309.14763",
+  "source_sha256": "dd1303dda133f39463f8efacbea644786d9468e2369199750fcb110b6d42a58d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Continual Parameter-Efficient Tuning (ConPET) is a generalizable paradigm for continual task adaptation of large language models with task-number-independent training complexity.",
+    "novelty": "Continual Parameter-Efficient Tuning",
+    "conclusion": "Continual Parameter-Efficient Tuning",
+    "key_insight": "Continual Parameter-Efficient Tuning",
+    "contributions": "Continual Parameter-Efficient Tuning",
+    "methodology": "Continual Parameter-Efficient Tuning",
+    "key_findings": "Continual Parameter-Efficient Tuning"
+  }
+}

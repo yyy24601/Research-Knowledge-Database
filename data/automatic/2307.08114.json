@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2307.08114",
+  "doi": null,
+  "title": "Tangent Model Composition for Ensembling and Continual Fine-tuning",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "7ce58e1f4501da5136bae5b0",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2307.08114v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2307.08114v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2307.08114",
+  "source_sha256": "d5807c65b9c094757e0106301c8bc225e254cd0f3dfdb1b39b963f7a02d2ffe8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to support incremental learning, ensembling, or unlearning"
+  }
+}

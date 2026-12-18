@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2307.03363",
+  "doi": null,
+  "title": "Class-wise Federated Unlearning: Harnessing Active Forgetting with Teacher-Student Memory Generation",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "86edfb2dd3429d17ec94235e",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2307.03363v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2307.03363v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2307.03363",
+  "source_sha256": "dd779db5cf52833ecf5f9f5d7d1029fd94574364c6a284f10fd094b8bf538c4b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To address privacy concerns associated with machine learning models",
+    "novelty": "Using new memories to overwrite old ones"
+  }
+}

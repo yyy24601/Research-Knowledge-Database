@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2303.01335",
+  "doi": null,
+  "title": "First-order ANIL provably learns representations despite overparametrization",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "77b80bce0445ddceb91687a8",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2303.01335v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.01335v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.01335",
+  "source_sha256": "bfc18205421020c7595a37c468f4844ae92904c4266da76f6f6e44673a4bb92f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A first-order ANIL with a linear two-layer network architecture learns linear shared representations.",
+    "research_question": "A linear two-layer network architecture",
+    "novelty": "A linear two-layer network architecture",
+    "key_insight": "A linear two-layer network architecture"
+  }
+}

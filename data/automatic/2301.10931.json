@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2301.10931",
+  "doi": null,
+  "title": "Towards Continual Egocentric Activity Recognition: A Multi-modal Egocentric Activity Dataset for Continual Learning",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "7767a564142adf89a2fc95df",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2301.10931v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2301.10931v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2301.10931",
+  "source_sha256": "d9e5edd942010a27c5f2cda3381dc08551bbcb4e0ecee444870b74352d271344",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "The catastrophic forgetting problem for egocentric activity recognition",
+    "motivation": "to explore the catastrophic forgetting problem for egocentric activity recognition",
+    "research_gap": "A multi-modal egocentric activity dataset for continual learning",
+    "key_insight": "A multi-modal egocentric activity dataset for continual learning",
+    "methodology": "A multi-modal egocentric activity dataset for continual learning"
+  }
+}

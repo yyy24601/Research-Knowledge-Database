@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2306.01772",
+  "doi": null,
+  "title": "Re-imagining health and well-being in low resource African settings using an augmented AI system and a 3D digital twin",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "8134c6facd172b942f7539f2",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2306.01772v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2306.01772v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2306.01772",
+  "source_sha256": "475d29738fb99a09dfcb0d5857d5e753c088ed6008bad7e1010fd02a05f032f7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A case study of public health emergency response to disease outbreaks and epidemic control in low-resource African countries.",
+    "motivation": "A case study of public health emergency response to disease outbreaks and epidemic control.",
+    "novelty": "A case study of public health emergency response to disease outbreaks and epidemic control.",
+    "conclusion": "A case study of public health emergency response to disease outbreaks and epidemic control.",
+    "key_insight": "A 3D digital twin to address public health goals",
+    "contributions": "A case study of public health emergency response to disease outbreaks and epidemic control",
+    "methodology": "A 3D digital twin",
+    "key_findings": "A case study of public health emergency response to disease outbreaks and epidemic control."
+  }
+}

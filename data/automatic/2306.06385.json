@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2306.06385",
+  "doi": "10.1007/978-3-031-43430-3_1",
+  "title": "Continually learning out-of-distribution spatiotemporal data for robust energy forecasting",
+  "year": 2023,
+  "venue": "Lecture Notes in Computer Science",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "7c340bd233e4817598b32db7",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2306.06385v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2306.06385v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2306.06385",
+  "source_sha256": "a81226a6be0c5d91f9dd4d8171ef3557139d95d25c5458f5e31a4ac2a0098b29",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new forecasting method for building energy usage.",
+    "research_problem": "Forecasting energy usage during anomalous periods",
+    "research_question": "forecasting energy usage during anomalous periods",
+    "motivation": "to adapt to changing occupancy patterns"
+  }
+}

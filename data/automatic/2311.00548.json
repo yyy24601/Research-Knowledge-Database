@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2311.00548",
+  "doi": null,
+  "title": "Continual atlas-based segmentation of prostate MRI",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "7fcb7c80bda1bec5d813e831",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2311.00548v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2311.00548v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2311.00548",
+  "source_sha256": "ab14e4f1fc90865d694e3fd769845ddf3254d27918d9a5a544e7a0c37ff8b784",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the quality of medical image classification"
+  }
+}
