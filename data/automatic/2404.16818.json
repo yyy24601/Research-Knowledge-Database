@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2404.16818",
+  "doi": null,
+  "title": "Boosting Unsupervised Semantic Segmentation with Principal Mask Proposals",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "4e60c4239f1f69b410efca50",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2404.16818v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.16818v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.16818",
+  "source_sha256": "1727740539b57a5d043b76a2122229cd5dcf9f0cdaa17ce6820c13d8e602324c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "PriMaPs - Principal Mask Proposals"
+  }
+}

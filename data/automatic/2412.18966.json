@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2412.18966",
+  "doi": null,
+  "title": "ModelGrow: Continual Text-to-Video Pre-training with Model Expansion and Language Understanding Enhancement",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model",
+    "modular"
+  ],
+  "paper_id": "546f32ade735cfcaee3dcae1",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2412.18966v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2412.18966v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2412.18966",
+  "source_sha256": "2a89d983ecd1c863fd9e4fb545076fbe766e44ebf694e1a442580b3a54d40d7c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose ModelGrow, a continuous general pre-training technique for text-to-video generation.",
+    "motivation": "to explore the continual general pre-training of text-to-video models"
+  }
+}

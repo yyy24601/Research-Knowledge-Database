@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2411.05050",
+  "doi": null,
+  "title": "Selecting Between BERT and GPT for Text Classification in Political Science Research",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "4558a29b88f4e8db64c0c6c2",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2411.05050v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2411.05050v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2411.05050",
+  "source_sha256": "b65c79f8dc5879f0b60d920318c784b65a50fdf4eea7c72f8d5d022bc44f3b75",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We evaluate the performance of GPT-based models combined with prompt engineering in low-data scenarios.",
+    "research_question": "A viable alternative to BERT",
+    "novelty": "BERT-based versus GPT-based models",
+    "conclusion": "We compare the performance of BERT-based versus GPT-based models in low-data scenarios.",
+    "contributions": "A viable alternative to BERT"
+  }
+}

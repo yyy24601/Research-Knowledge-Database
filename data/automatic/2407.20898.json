@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2407.20898",
+  "doi": null,
+  "title": "ThinkRepair: Self-Directed Automated Program Repair",
+  "year": 2024,
+  "venue": "Proceedings of the 33rd ACM SIGSOFT International Symposium on Software Testing and Analysis",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "4c6956f97e549315fb4d4272",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2407.20898v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.20898v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.20898",
+  "source_sha256": "ec154e6e6d56c31f375c1f244803fb74c6c4ffab5d43b09fd5956ae0f5bf50bd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "self-directed LLM-based automated program repair",
+    "research_question": "The quality of the prompt",
+    "motivation": "to address the limitation in fixing bugs",
+    "research_gap": "quality of the prompt",
+    "key_findings": "Improves baselines by 27%-344.4% on Defects4J V1.2"
+  }
+}

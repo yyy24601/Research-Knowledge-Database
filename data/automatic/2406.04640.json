@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2406.04640",
+  "doi": null,
+  "title": "LinkGPT: Teaching Large Language Models To Predict Missing Links",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "5322274ef090dd792ba619aa",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2406.04640v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.04640v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.04640",
+  "source_sha256": "75d4c25c1c868cc6d010f273df6ca6a4118f7fcaf213b8af4a21dbb5176fe615",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose LinkGPT, the first end-to-end trained LLM for link prediction.",
+    "motivation": "to improve LLM performance"
+  }
+}

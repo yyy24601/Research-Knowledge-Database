@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2403.11966",
+  "doi": null,
+  "title": "Informed Spectral Normalized Gaussian Processes for Trajectory Prediction",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "488953510af32b050a8dd29e",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2403.11966v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.11966v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.11966",
+  "source_sha256": "e5dbd98e6c13a8e64d1baef172f79f83720e712c74f3cb06b58eb22b8ba9e165",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel regularization-based continual learning method for spectral normalized Gaussian processes.",
+    "research_problem": "A novel regularization-based continual learning method for spectral normalized Gaussian processes",
+    "research_question": "A novel regularization-based continual learning method for spectral normalized Gaussian processes",
+    "motivation": "to regularize probabilistic deep learning models",
+    "conclusion": "We propose a novel regularization-based continual learning method for spectral normalized Gaussian processes",
+    "research_gap": "No rehearsal memory or parameter expansion",
+    "key_insight": "A novel regularization-based continual learning method for spectral normalized Gaussian processes",
+    "contributions": "A novel regularization-based continual learning method for spectral normalized Gaussian processes",
+    "methodology": "Regularization-based continual learning method",
+    "key_findings": "We propose a novel regularization-based continual learning method for spectral normalized Gaussian processes"
+  }
+}

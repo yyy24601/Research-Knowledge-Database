@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2410.06553",
+  "doi": null,
+  "title": "DCP: Learning Accelerator Dataflow for Neural Network via Propagation",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "526fe89a319f2c76cd407ad0",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2410.06553v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2410.06553v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2410.06553",
+  "source_sha256": "91fa650ab7759b44890f91387d57e12ead7faffd8bd781058cc47dab8d35f283",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A data-centric approach to optimize dataflow for DNN layers.",
+    "motivation": "to optimize DNN layers"
+  }
+}

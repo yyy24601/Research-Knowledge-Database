@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2401.12051",
+  "doi": null,
+  "title": "CloSe: A 3D Clothing Segmentation Dataset and Model",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "49e244e6233b3be9e54d39dc",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2401.12051v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2401.12051v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2401.12051",
+  "source_sha256": "90828959363a873fd53607d3d37c48c41467102820ffea190f37b83668f0256b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the accuracy and personalization of 3D clothing modeling and datasets",
+    "conclusion": "CloSe-Net and CloSe-T"
+  }
+}

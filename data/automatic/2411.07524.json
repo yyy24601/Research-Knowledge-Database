@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2411.07524",
+  "doi": null,
+  "title": "KH-PINN: Physics-informed neural networks for Kelvin-Helmholtz instability with spatiotemporal and magnitude multiscale",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "448b2e2340ab6abe4531ce1b",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2411.07524v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2411.07524v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2411.07524",
+  "source_sha256": "1f79b5a1e9562cb3c411203d803db7c7a03378b298eb6d29e1b9f8a624047ccd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "This work is a first application of physics-informed neural networks to unsteady incompressible flows with variable densities.",
+    "research_question": "inverse problems of Kelvin-Helmholtz instability",
+    "motivation": "inverse problems of Kelvin-Helmholtz instability"
+  }
+}

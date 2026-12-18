@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2407.07133",
+  "doi": null,
+  "title": "Neuromimetic metaplasticity for adaptive continual learning",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "49aab5fafb16ab900422aee6",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2407.07133v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.07133v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.07133",
+  "source_sha256": "caa7e79b61d185182f634be201c77e4266fca83c332decb9ed3d8a47f77de92e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "Metaplasticity model inspired by human working memory"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2407.06893",
+  "doi": null,
+  "title": "Measuring Sustainability Intention of ESG Fund Disclosure using Few-Shot Learning",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "45fef0aef4e510086238a0b6",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2407.06893v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.06893v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.06893",
+  "source_sha256": "570885b5b19dde06b8da8e2ba7634fc3c87f45c02608b0a918d98a5c1f21c64d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to measure and rate sustainability intention quantitatively for sustainable funds"
+  }
+}

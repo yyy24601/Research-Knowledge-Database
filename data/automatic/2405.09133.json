@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2405.09133",
+  "doi": null,
+  "title": "Overcoming Domain Drift in Online Continual Learning",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "4de166dfddd5359f6dd5759d",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2405.09133v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.09133v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.09133",
+  "source_sha256": "aa1fa5aed0eea3284b982c921d97e97dc6d64f88db74e38831480746a7f6e98f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To address the problem of catastrophic forgetting",
+    "novelty": "A novel rehearsal strategy for Online Continual Learning"
+  }
+}

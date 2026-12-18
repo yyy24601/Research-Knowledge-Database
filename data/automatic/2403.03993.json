@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2403.03993",
+  "doi": null,
+  "title": "Personalized Negative Reservoir for Incremental Learning in Recommender Systems",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "457b93901ffe391db62ea60e",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2403.03993v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.03993v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.03993",
+  "source_sha256": "55250a7496d80c5a25661ae41268a441ba4b58246d84f1ca3647001992b9e6f3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a personalized negative reservoir strategy for the standard triplet loss of graph-based recommendation systems.",
+    "motivation": "to improve user experience"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2403.08763",
+  "doi": null,
+  "title": "Simple and Scalable Strategies to Continually Pre-train Large Language Models",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "53e7890d5b7aff066f2797ed",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2403.08763v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.08763v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.08763",
+  "source_sha256": "87fd2ad37b5088fc92635612a9bf3a9f5fc5ab3ed1ce87939206add133c0a13c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a simple and scalable continuous learning strategy for large language models that can be used to match the re-training baseline."
+  }
+}

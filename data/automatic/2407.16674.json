@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2407.16674",
+  "doi": null,
+  "title": "KAN or MLP: A Fairer Comparison",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "476bfbb2f2c37c9284b4a61e",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2407.16674v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.16674v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.16674",
+  "source_sha256": "80039dc40a46a696b5eedd1f2b005a10380fe25a9ee37615b3b18e22e5075550",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "KAN and MLP models perform better in symbolic formula representation tasks than KAN.",
+    "research_problem": "KAN and MLP models",
+    "research_question": "MLP generally outperforms KAN",
+    "motivation": "to provide insights for future research",
+    "novelty": "MLP generally outperforms KAN",
+    "conclusion": "MLP generally outperforms KAN",
+    "research_gap": "KAN's forgetting issue",
+    "contributions": "MLP generally outperforms KAN",
+    "key_findings": "MLP generally outperforms KAN"
+  }
+}

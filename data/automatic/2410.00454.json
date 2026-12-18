@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2410.00454",
+  "doi": null,
+  "title": "UniAdapt: A Universal Adapter for Knowledge Calibration",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "parameter-efficient",
+    "uncertainty"
+  ],
+  "paper_id": "46a753d036d7e0917f55d887",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2410.00454v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2410.00454v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2410.00454",
+  "source_sha256": "256bbf90b12363ac51c77c04bb39c98a86b4bc5d6b3660bda2d6134710a55a47",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "UniAdapt is a universal adapter for knowledge calibration.",
+    "motivation": "to improve knowledge calibration",
+    "conclusion": "UniAdapt is a universal adapter for knowledge calibration",
+    "key_findings": "UniAdapt outperforms existing lifelong model editors"
+  }
+}

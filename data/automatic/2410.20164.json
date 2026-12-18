@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2410.20164",
+  "doi": null,
+  "title": "Prompt Diffusion Robustifies Any-Modality Prompt Learning",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "525fc66b5bb75228e077caae",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2410.20164v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2410.20164v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2410.20164",
+  "source_sha256": "ead74a76d0cdf72da0547bcb4b6140536cb03cb003abfa999d16ad7d38cb9fac",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A generic, flexible, and modality-agnostic model for prompt learning.",
+    "research_problem": "A generic, flexible, and modality-agnostic model for prompt learning",
+    "research_question": "A generic, flexible, and modality-agnostic model for prompt learning",
+    "motivation": "A generic, flexible, and modality-agnostic model for prompt learning",
+    "novelty": "A generic, flexible, and modality-agnostic model for prompt learning.",
+    "conclusion": "A generic, flexible, and modality-agnostic model for prompt learning.",
+    "research_gap": "A generic, flexible, and modality-agnostic model for prompt learning",
+    "key_insight": "A generic, flexible, and modality-agnostic model for prompt learning",
+    "methodology": "A generic, flexible, and modality-agnostic, prompt diffusion model",
+    "key_findings": "A generic, flexible, and modality-agnostic model for prompt learning"
+  }
+}

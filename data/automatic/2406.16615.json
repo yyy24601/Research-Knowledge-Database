@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2406.16615",
+  "doi": null,
+  "title": "The Championship-Winning Solution for the 5th CLVISION Challenge 2024",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "444af639810aa3de926e64b1",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2406.16615v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.16615v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.16615",
+  "source_sha256": "840762b3589c3298688e4aab4baba0be1fd55e19b8e488b330f42ff13837a9c2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new approach to the 5th CLVision Challenge, which presents unique challenges beyond traditional class incremental learning.",
+    "research_problem": "Achieving the catastrophic forgetting problem in class incremental learning",
+    "research_question": "We introduce our approach to the 5th CLVision Challenge",
+    "motivation": "Achieve the 5th CLVision Challenge",
+    "conclusion": "We introduce our approach to the 5th CLVision Challenge",
+    "research_gap": "Achieving class incremental learning",
+    "key_insight": "A framework for class incremental learning",
+    "contributions": "Achieving the 5th CLVision Challenge",
+    "methodology": "Achieving the 5th CLVision Challenge",
+    "key_findings": "Achieving the 5th CLVision Challenge"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2402.01348",
+  "doi": null,
+  "title": "CORE: Mitigating Catastrophic Forgetting in Continual Learning through Cognitive Replay",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "47d13b4e466c6f49f7c84b1e",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2402.01348v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.01348v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.01348",
+  "source_sha256": "8f1ec89a50885c575395185c7192b216342452504898b7c31fde57fac09d9d32",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel perspective to significantly mitigate catastrophic forgetting in continuous learning",
+    "motivation": "to mitigate catastrophic forgetting in continuous learning",
+    "novelty": "A novel perspective to significantly mitigate catastrophic forgetting in continuous learning",
+    "key_findings": "A novel perspective to significantly mitigate catastrophic forgetting in continuous learning"
+  }
+}

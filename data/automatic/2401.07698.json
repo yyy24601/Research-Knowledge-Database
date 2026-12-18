@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2401.07698",
+  "doi": null,
+  "title": "Online Learning of Continuous Signed Distance Fields Using Piecewise Polynomials",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "4974a6ea8d4dfbe351050c6e",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2401.07698v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2401.07698v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2401.07698",
+  "source_sha256": "3dd3c654c795c8f0b39f5d3d5db39b9e5972c46a69e699d737928dfb4c261cc7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new approach to learning implicit representations of signed distance using piecewise polynomial basis functions.",
+    "motivation": "to learn implicit representations of signed distance",
+    "novelty": "Achieving implicit representations of signed distance using piecewise polynomial basis functions",
+    "conclusion": "Achieving implicit representations of signed distance using piecewise polynomial basis functions",
+    "contributions": "Learning implicit representations of signed distance",
+    "methodology": "A piecewise polynomial basis function",
+    "key_findings": "Achieving implicit representations of signed distance using piecewise polynomial basis functions"
+  }
+}

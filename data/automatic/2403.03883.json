@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2403.03883",
+  "doi": null,
+  "title": "SaulLM-7B: A pioneering Large Language Model for Law",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "4b6c69a79f4bd744148d9b8c",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2403.03883v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.03883v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.03883",
+  "source_sha256": "dcf6d59562e8a83c903cd94c2f7c4be4907b54cea82adf039b50608909a68972",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We introduce SaulLM-7B, a large language model designed specifically for legal text comprehension and generation.",
+    "research_problem": "A large language model",
+    "motivation": "to improve legal text comprehension and generation",
+    "key_insight": "A large language model",
+    "contributions": "A large language model"
+  }
+}

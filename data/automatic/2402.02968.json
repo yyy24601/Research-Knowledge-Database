@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2402.02968",
+  "doi": null,
+  "title": "Delving into Multi-modal Multi-task Foundation Models for Road Scene Understanding: From Learning Paradigm Perspectives",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "foundation-model",
+    "multi-task-learning"
+  ],
+  "paper_id": "527f1bd1b5b34162d6fa73d2",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2402.02968v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.02968v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.02968",
+  "source_sha256": "fb1842bb6ca89fd3f7e56660d5183503d27084a300bb79f112b9a51fba513b14",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A systematic analysis of foundation models for road scenes.",
+    "research_problem": "MM-VUFMs for road scenes",
+    "research_question": "MM-VUFMs for road scenes",
+    "motivation": "to provide a systematic overview of common practices",
+    "novelty": "MM-VUFMs for road scenes",
+    "contributions": "A systematic analysis of foundation models for road scenes",
+    "methodology": "MM-VUFMs for road scenes",
+    "key_findings": "MM-VUFMs for road scenes are a promising and promising approach to a more holistic understanding of the surrounding scene."
+  }
+}

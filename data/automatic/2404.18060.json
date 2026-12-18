@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2404.18060",
+  "doi": null,
+  "title": "Prompt Customization for Continual Learning",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "parameter-efficient"
+  ],
+  "paper_id": "4e609211c6bc8bffa5e386aa",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2404.18060v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.18060v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.18060",
+  "source_sha256": "7cb91d4d68df8812883111437d99d2cc50d9998b6f90ae34fe67e9a06f0e1cd5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new prompt generation and prompt modulation method for continuous learning.",
+    "research_question": "We propose the prompt customization method for continual learning",
+    "motivation": "to improve continuous learning",
+    "novelty": "The method is based on a prompt generation module and a prompt modulation module.",
+    "conclusion": "We propose the prompt customization method for continual learning.",
+    "contributions": "The proposed method improves the continuous learning approach"
+  }
+}

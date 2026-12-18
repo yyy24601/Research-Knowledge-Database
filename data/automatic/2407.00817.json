@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2407.00817",
+  "doi": "10.1109/tcad.2024.3520521",
+  "title": "Multi-Objective Optimization for Common-Centroid Placement of Analog Transistors",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "gradient-conflict",
+    "prototype-learning"
+  ],
+  "paper_id": "48c4eab278f30d48b1b41180",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2407.00817v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.00817v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.00817",
+  "source_sha256": "1153ff735bd247ab2fead983350009f1a6ca96fe28beb086af96950ebbc423fd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A multi-objective optimization framework for common-centroid placement of analog transistors.",
+    "research_problem": "Multi-objective optimization for CC placement of analog transistors",
+    "motivation": "to address state-of-the-art techniques",
+    "novelty": "Multi-objective optimization for CC placement of analog transistors",
+    "key_insight": "Multi-objective optimization for CC placement of analog transistors",
+    "contributions": "Multi-objective optimization for common-centroid placement of analog transistors",
+    "key_findings": "Multi-objective optimization for common-centroid placement of analog transistors"
+  }
+}

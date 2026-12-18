@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2408.08446",
+  "doi": null,
+  "title": "Lifelong Reinforcement Learning via Neuromodulation",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "multi-task-learning"
+  ],
+  "paper_id": "4d7b684f8a47c6e34c803f4a",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2408.08446v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2408.08446v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2408.08446",
+  "source_sha256": "93422b750a37b3280ce557307e16035c786bae31508d53da712915d10e4def16",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A framework for integrating neuroscience and cognitive sciences into the design of adaptive artificial reinforcement learning algorithms.",
+    "research_problem": "adaptive artificial reinforcement learning algorithms",
+    "motivation": "to integrate neuroscience and cognitive sciences into the design of adaptive artificial reinforcement learning algorithms",
+    "key_insight": "Adaptive neural reinforcement learning algorithms",
+    "contributions": "Integrated neuroscience and cognitive sciences",
+    "key_findings": "a non-stationary multi-armed bandit problem"
+  }
+}

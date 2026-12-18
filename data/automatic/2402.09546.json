@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2402.09546",
+  "doi": null,
+  "title": "How Secure Are Large Language Models (LLMs) for Navigation in Urban Environments?",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "504c88a012a7601bc53d9090",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2402.09546v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.09546v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.09546",
+  "source_sha256": "6d730b1da941b7d2215dbc23f2117602c44141ba7499f3050b62d472646c1bb0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To explore vulnerabilities in LLM-based navigation systems",
+    "contributions": "A novel Navigational Prompt Attack",
+    "methodology": "A novel Navigational Prompt Attack"
+  }
+}

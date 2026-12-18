@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2407.04687",
+  "doi": null,
+  "title": "Embracing Massive Medical Data",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "4dfa04735b30ec1862d609ae",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2407.04687v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.04687v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.04687",
+  "source_sha256": "2f2e55140b767cbc7b549e481886730c2e46f2020d05e0913b043fac3d32deae",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "training AI on massive medical data",
+    "research_question": "training AI from massive medical data",
+    "motivation": "to address the challenges of training AI on massive medical data"
+  }
+}

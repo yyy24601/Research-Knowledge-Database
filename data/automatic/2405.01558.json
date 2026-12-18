@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2405.01558",
+  "doi": null,
+  "title": "Configurable Holography: Towards Display and Scene Adaptation",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "446b40416ab68c6573bae95b",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2405.01558v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.01558v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.01558",
+  "source_sha256": "4d92e26890d78f6556d9f0fb8c0f4dee9463525524d1ea097afc14e072ac3752",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We introduce Configurable Holography, a learned CGH framework that continuously adapts to diverse display-scene parameters through explicit conditioning.",
+    "motivation": "to improve hologram rendering"
+  }
+}

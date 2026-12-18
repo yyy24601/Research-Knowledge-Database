@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2407.15429",
+  "doi": null,
+  "title": "Learning at a Glance: Towards Interpretable Data-limited Continual Semantic Segmentation via Semantic-Invariance Modelling",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "5497965a311134bbfab49f6a",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2407.15429v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.15429v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.15429",
+  "source_sha256": "ae78a8c9a9e09c27870176490c5590bba20b85e0eb70a4c5681e70bcde55fd02",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Learning at a Glance is a simple, model-agnostic architecture that achieves competitive CSS efficiency with limited incremental data.",
+    "research_problem": "Learning at a Glance",
+    "research_question": "Learning at a Glance",
+    "motivation": "Learning at a Glance",
+    "novelty": "Learning at a Glance",
+    "conclusion": "Learning at a Glance (LAG) is an efficient, robust, human-like and interpretable approach for CSS.",
+    "research_gap": "Learning at a Glance",
+    "key_insight": "Learning at a Glance",
+    "contributions": "Learning at a Glance",
+    "methodology": "Learning at a Glance",
+    "key_findings": "Learning at a Glance"
+  }
+}

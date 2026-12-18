@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2405.18356",
+  "doi": null,
+  "title": "Universal and Extensible Language-Vision Models for Organ Segmentation and Tumor Detection from Abdominal Computed Tomography",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "44e2cc66047fff02afcf19a7",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2405.18356v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.18356v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.18356",
+  "source_sha256": "99c7ffd41673ba3631900362de3526416dfc505bbdf6b5e2b3ccd4de3531620d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to overcome limitations in the one-hot encoding, architectural design, and learning scheme"
+  }
+}

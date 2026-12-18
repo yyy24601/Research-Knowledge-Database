@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2407.09519",
+  "doi": null,
+  "title": "Putting GPT-4o to the Sword: A Comprehensive Evaluation of Language, Vision, Speech, and Multimodal Proficiency",
+  "year": 2024,
+  "venue": "Applied Sciences",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "45c7afffe414592f44081c0e",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2407.09519v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.09519v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.09519",
+  "source_sha256": "6d6e7d5ad2884528ef313c84a2cd27ede6bb1ca4025b2a62b55c34a6675c202d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A comprehensive evaluation of GPT-4o's language and reasoning capabilities.",
+    "research_problem": "A comprehensive evaluation of GPT-4o's language and reasoning capabilities",
+    "research_question": "The language, vision, speech, and multimodal capabilities of GPT-4o",
+    "motivation": "to evaluate the model's language capability",
+    "novelty": "A comprehensive evaluation of GPT-4o's language and reasoning capabilities",
+    "conclusion": "A comprehensive evaluation of GPT-4o's language and reasoning capabilities",
+    "key_insight": "A comprehensive evaluation of GPT-4o's language and reasoning capabilities",
+    "contributions": "A comprehensive evaluation of GPT-4o's language and reasoning capabilities",
+    "methodology": "A comprehensive evaluation framework",
+    "key_findings": "A comprehensive evaluation of GPT-4o's language and reasoning capabilities",
+    "future_work": "A comprehensive evaluation of GPT-4o's language and reasoning capabilities"
+  }
+}

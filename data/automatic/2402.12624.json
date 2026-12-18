@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2402.12624",
+  "doi": null,
+  "title": "Efficient Parameter Mining and Freezing for Continual Object Detection",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "43eeb23689894a345969688e",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2402.12624v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.12624v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.12624",
+  "source_sha256": "4e71fe597b8ed3c816ddaac731877edd6dfd5f1cb23f9fc26ba2c1e2eba81f6d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "Parameter isolation for incremental object detection",
+    "motivation": "to improve the performance of a continuous object detection model",
+    "novelty": "Parameter isolation is a novel approach to parameter-isolation for continuous object detection.",
+    "conclusion": "Parameter isolation is a promising way to facilitate incremental learning within object detection models",
+    "contributions": "Parameter isolation for incremental object detection",
+    "key_findings": "Parameter isolation in Continual Object Detection"
+  }
+}

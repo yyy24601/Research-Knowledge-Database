@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2409.19508",
+  "doi": null,
+  "title": "Transforming Scholarly Landscapes: Influence of Large Language Models on Academic Fields beyond Computer Science",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "495d269c5af5258949f5f3ef",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2409.19508v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.19508v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.19508",
+  "source_sha256": "42fc4da7c67b964d5291c64544f4d046747c3e58fe6219ea3b168c8319970bec",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "examining the influence and use of LLMs in fields beyond NLP",
+    "research_question": "The influence and use of Large Language Models in non-CS fields",
+    "motivation": "to quantify the influence and use of LLMs in other research fields",
+    "novelty": "A systematic review of large language models",
+    "key_insight": "A systematic review of large language models",
+    "contributions": "influence and use of LLMs in fields beyond NLP",
+    "key_findings": "The influence and use of LLMs in non-CS fields"
+  }
+}
