@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2406.18576",
+  "doi": null,
+  "title": "Negative Prototypes Guided Contrastive Learning for WSOD",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning",
+    "representation-similarity"
+  ],
+  "paper_id": "1d17dd2d9bdcb588c151d6e4",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2406.18576v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.18576v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.18576",
+  "source_sha256": "70a27fd58b1095a99f16a91fdfefcac47c589ff0294654df874ef060b4406d87",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose the Negative Prototypes Guided Contrastive Learning architecture to make full use of the weak label.",
+    "research_problem": "Negative Prototypes Guided Contrastive Learning",
+    "research_question": "We propose the Negative Prototypes Guided Contrastive learning architecture",
+    "motivation": "to make full use of the weak label",
+    "key_insight": "Negative Prototypes Guided Contrastive learning",
+    "contributions": "Negative Prototypes Guided Contrastive Learning",
+    "methodology": "Negative Prototypes Guided Contrastive learning",
+    "key_findings": "We propose the Negative Prototypes Guided Contrastive learning architecture"
+  }
+}

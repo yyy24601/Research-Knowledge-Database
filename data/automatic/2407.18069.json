@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2407.18069",
+  "doi": null,
+  "title": "$\\text{C}^2\\text{P}$: Featuring Large Language Models with Causal Reasoning",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "20f89c6d27a0a3b4d2d0b4eb",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2407.18069v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.18069v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.18069",
+  "source_sha256": "89818da055842375e842df456633d8e43c2a523722868b89fa5c48a96cf42f51",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "The Causal Chain of Prompting",
+    "motivation": "to improve reasoning accuracy",
+    "conclusion": "We demonstrate the generalizability of our framework",
+    "contributions": "The Causal Chain of Prompting",
+    "key_findings": "We demonstrate the generalizability of our framework"
+  }
+}

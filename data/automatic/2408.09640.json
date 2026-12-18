@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2408.09640",
+  "doi": null,
+  "title": "Acquiring Bidirectionality via Large and Small Language Models",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "1fbe283499006629f51ab7aa",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2408.09640v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2408.09640v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2408.09640",
+  "source_sha256": "89b129d70ed8c13e5dcbdb70a64438425e487b09fd32d29a703d52b7abf530d7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a small backward language model and concatenate its representations to those of existing LMs for downstream tasks.",
+    "research_problem": "A small backward language model",
+    "motivation": "To train a small backward language model",
+    "novelty": "A small backward LM improves the benchmark performance more than 10 points",
+    "key_insight": "A small backward language model",
+    "contributions": "A small backward language model improves the benchmark performance more than 10 points",
+    "methodology": "A small backward LM"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2411.10070",
+  "doi": null,
+  "title": "Step-wise Distribution Alignment Guided Style Prompt Tuning for Source-free Cross-domain Few-shot Learning",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "few-shot-learning",
+    "transferability-estimation"
+  ],
+  "paper_id": "1c89054de69df3a08c3ec4e6",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2411.10070v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2411.10070v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2411.10070",
+  "source_sha256": "4f1d5893c3d23a1061c7917c56109ffa6281738051797302cd0a1297621d0894",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Step-wise Distribution Alignment Guided Style Prompt Tuning (StepSPT) addresses the source-free CDFSL problem by addressing the problem of inaccessible source data and training strategies.",
+    "research_problem": "Step-wise Distribution Alignment Guided Style Prompt Tuning",
+    "research_question": "Step-wise Distribution Alignment Guided Style Prompt Tuning",
+    "motivation": "to overcome the challenge of inaccessible source data and training strategies",
+    "novelty": "StepSPT outperforms existing prompt tuning-based methods and SOTAs",
+    "conclusion": "StepSPT outperforms existing prompt tuning-based methods and SOTAs",
+    "research_gap": "Step-wise Distribution Alignment Guided Style Prompt Tuning",
+    "key_insight": "Step-wise Distribution Alignment Guided Style Prompt Tuning",
+    "contributions": "Step-wise Distribution Alignment Guided Style Prompt Tuning",
+    "methodology": "Step-wise Distribution Alignment Guided Style Prompt Tuning"
+  }
+}

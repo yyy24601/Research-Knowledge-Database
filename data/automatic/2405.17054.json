@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2405.17054",
+  "doi": null,
+  "title": "Improving Data-aware and Parameter-aware Robustness for Continual Learning",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "1f62e1ba2694ccea921812af",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2405.17054v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.17054v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.17054",
+  "source_sha256": "c7cdeed0b390f368adc17be14e36e1ec7d15dce686a32b19721dd11997be011e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Robust Continual Learning (RCL) is a novel method for continuous learning of a continuous task."
+  }
+}

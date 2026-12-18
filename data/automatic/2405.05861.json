@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2405.05861",
+  "doi": null,
+  "title": "ExACT: An End-to-End Autonomous Excavator System Using Action Chunking With Transformers",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "1b8d4f0f180a43fd3342f3eb",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2405.05861v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.05861v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.05861",
+  "source_sha256": "54ae7c3c1bc91b115c0981eab423f95c5e924ef118d38fef25c5fdf8e939221b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To improve safety and efficiency, address labor shortages, and improve human working conditions"
+  }
+}

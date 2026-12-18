@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2407.00756",
+  "doi": null,
+  "title": "Less Forgetting for Better Generalization: Exploring Continual-learning Fine-tuning Methods for Speech Self-supervised Representations",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "representation"
+  ],
+  "paper_id": "18590b1fc912899f46629b81",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2407.00756v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.00756v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.00756",
+  "source_sha256": "e2fca80fb97236727b90152e4631adb87a44b6a22ae6f6526a2f520fb601b3e2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A middle-ground solution to the problem of forgetting speech self-supervised encoders.",
+    "research_problem": "A middle-ground solution to the problem of forgetting"
+  }
+}

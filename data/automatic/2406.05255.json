@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2406.05255",
+  "doi": null,
+  "title": "Generative Explore-Exploit: Training-free Optimization of Generative Recommender Systems using LLM Optimizers",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "1dd164ddf1752a731215cb81",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2406.05255v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.05255v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.05255",
+  "source_sha256": "df26528aeea4cfdb00bfbfba0a5ce13e41e3315ea44027e704b62f33f596f8c2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "key_insight": "generative explore-exploit method",
+    "contributions": "generative explore-exploit method",
+    "methodology": "generative explore-exploit method"
+  }
+}

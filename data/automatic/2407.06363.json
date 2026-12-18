@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2407.06363",
+  "doi": null,
+  "title": "Leveraging image captions for selective whole slide image annotation",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "1cdb6c5a49f42bd10ffb3f19",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2407.06363v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.06363v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.06363",
+  "source_sha256": "6068407cdcfc2d7ea84be9998d3322e9c48c30062c790a230650f0dfed4e1eb0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel method for identifying and annotating regions that optimize model training.",
+    "research_problem": "A method for annotation regions with valuable training information",
+    "research_question": "A method for annotation region selection",
+    "motivation": "to improve model training",
+    "novelty": "A new method for annotation region selection",
+    "conclusion": "A new method for annotation region selection",
+    "research_gap": "A new method for annotation region selection",
+    "key_insight": "A new method for annotation region selection",
+    "contributions": "A new method for annotation region selection",
+    "key_findings": "A new method for annotation region selection"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2404.08631",
+  "doi": null,
+  "title": "FCert: Certifiably Robust Few-Shot Classification in the Era of Foundation Models",
+  "year": 2024,
+  "venue": "IEEE Symposium on Security and Privacy (SP)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "17711747eb06eb4b3aa6ce3f",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2404.08631v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.08631v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.08631",
+  "source_sha256": "a9cd0d192adc4f51dff16c7f4032880b5482f4f381cd5b0b7136af4152f5b4f8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to provide a reliable defense against data poisoning attacks",
+    "novelty": "FCert is efficient and general",
+    "conclusion": "FCert is efficient and general"
+  }
+}

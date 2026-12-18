@@ -1,0 +1,35 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/jiot.2026.3719001",
+  "title": "Overcoming Catastrophic Forgetting in Dynamic Traffic Forecasting via Subgraph Continual Spatiotemporal Learning",
+  "year": 2026,
+  "venue": "IEEE Internet of Things Journal",
+  "ccf": "C",
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "b178f39347e2138b99738d18",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://www.semanticscholar.org/paper/44de6eee4b3517b3c555508a5190eb42f94df08b",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/44de6eee4b3517b3c555508a5190eb42f94df08b",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "44de6eee4b3517b3c555508a5190eb42f94df08b",
+  "source_sha256": "c63f6c4f49d08e95bdba541f5bbd84630ad611d56d6f2d7d82e2efd34277e0aa",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A jumping spatiotemporal continual learning network",
+    "research_question": "A jumping spatiotemporal continual learning network",
+    "motivation": "A jumping spatiotemporal continual learning network",
+    "novelty": "A jumping spatiotemporal continual learning network",
+    "key_insight": "A jumping spatiotemporal continual learning network",
+    "contributions": "A jumping spatiotemporal continual learning network",
+    "methodology": "A jumping spatiotemporal continual learning network",
+    "key_findings": "A jumping spatiotemporal continual learning network"
+  }
+}

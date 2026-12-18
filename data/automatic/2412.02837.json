@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2412.02837",
+  "doi": null,
+  "title": "$\\texttt{BATCLIP}$: Bimodal Online Test-Time Adaptation for CLIP",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "1edfaa9f885bacf819ee6788",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2412.02837v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2412.02837v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2412.02837",
+  "source_sha256": "c0ba4a0a92476dc0108a71cb4c1066f56821f633b79bbf09fa377cf31269cb3a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a bimodal $textbfonline$ test-time adaptation method to improve CLIP's robustness to common image corruptions.",
+    "research_problem": "test-time adaptation for Contrastive Language Image Pretraining",
+    "motivation": "to improve CLIP's robustness to common image corruptions",
+    "research_gap": "Robustness to common image corruptions",
+    "contributions": "improve CLIP's robustness to common image corruptions"
+  }
+}

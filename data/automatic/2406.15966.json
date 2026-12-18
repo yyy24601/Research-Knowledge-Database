@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2406.15966",
+  "doi": null,
+  "title": "Evaluating the Effectiveness of the Foundational Models for Q&A Classification in Mental Health care",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "16d7cec30772665a1c246749",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2406.15966v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.15966v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.15966",
+  "source_sha256": "1a5396ac8fb4bfb93b032861f4141a860b9a697bcb2220cc1598531f6edf2c10",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We evaluate the effectiveness of foundational languages models for classification of questions and answers in the domain of mental health care.",
+    "research_problem": "A study on the effectiveness of foundational language models for classification of questions and answers in the domain of mental health care.",
+    "research_question": "A study on the effectiveness of foundational language models for classification of questions and answers in the domain of mental health care.",
+    "motivation": "To bridge this gap",
+    "novelty": "A study on the effectiveness of foundational language models for classification of questions and answers in the domain of mental health care.",
+    "research_gap": "A study on the effectiveness of foundational language models for classification of questions and answers in the domain of mental health care.",
+    "key_insight": "A study on the effectiveness of foundational language models for classification of questions and answers in the domain of mental health care.",
+    "contributions": "A study on the effectiveness of foundational language models for classification of questions and answers in the domain of mental health care.",
+    "methodology": "A study on the effectiveness of foundational language models for classification of questions and answers in the domain of mental health care.",
+    "key_findings": "A study of the effectiveness of foundational language models for classification of questions and answers in the domain of mental health care."
+  }
+}

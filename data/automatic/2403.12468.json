@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2403.12468",
+  "doi": null,
+  "title": "CrossTune: Black-Box Few-Shot Classification with Label Enhancement",
+  "year": 2024,
+  "venue": "Proceedings of the Language Resources and Evaluation Conference",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "19c93465431963f78b7a669d",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2403.12468v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.12468v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.12468",
+  "source_sha256": "4cae79b6f49498820c84e194a6b722aaf93f5132f8ebc62a96395c12ce3fb6f5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Black-box language model adaptation without prompt search",
+    "motivation": "to study parameter-efficient adaptation to downstream tasks",
+    "key_insight": "A label-enhanced cross-attention network called CrossTune",
+    "contributions": "The effectiveness of our approach"
+  }
+}

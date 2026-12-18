@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2608.28673",
+  "doi": "10.1109/vtc2024-fall63153.2024.10757493",
+  "title": "AdaptAV: Continuous Adaption of Vision Models for Autonomous Vehicles Using Cloud-based Oracle",
+  "year": 2024,
+  "venue": "IEEE 100th Vehicular Technology Conference (VTC2024-Fall)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "208358e0d4cfdbe8cf220976",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2608.28673v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.28673v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.28673",
+  "source_sha256": "53b244d428a21719a7b26b0ebe9e853cdc8c6c80727a53a0159e91a81c25228c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Vision perception models in autonomous vehicles",
+    "motivation": "to improve inference accuracy over time",
+    "contributions": "Improved inference accuracy over time",
+    "methodology": "retraining the vision models on the cloud"
+  }
+}

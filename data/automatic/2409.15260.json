@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2409.15260",
+  "doi": null,
+  "title": "Generative AI Is Not Ready for Clinical Use in Patient Education for Lower Back Pain Patients, Even With Retrieval-Augmented Generation",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "1adc9343f2d03c3bcb3d1589",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2409.15260v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.15260v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.15260",
+  "source_sha256": "ee703ac5dc60ce8242576d6908c0c95f97c0d8b9bb4d83f0e1f4e3e2c2e3621a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel approach utilizing large language models and few-shot learning to generate educational materials for patients with low back pain.",
+    "research_problem": "A novel approach utilizing large language models and generative artificial intelligence to generate tailored educational materials for patients with low back pain",
+    "research_question": "A novel approach utilizing large language models and generative artificial intelligence to generate tailored educational materials for patients with low back pain",
+    "motivation": "to improve patient education",
+    "research_gap": "A novel approach utilizing large language models and generative artificial intelligence (GenAI) to generate tailored educational materials for patients with low back pain.",
+    "key_insight": "A novel approach utilizing large language models and generative artificial intelligence to generate tailored educational materials for patients with low back pain.",
+    "contributions": "A novel approach utilizing large language models and generative artificial intelligence to generate tailored educational materials for patients with low back pain"
+  }
+}

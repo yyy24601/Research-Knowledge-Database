@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2402.14976",
+  "doi": null,
+  "title": "Unsupervised Domain Adaptation within Deep Foundation Latent Spaces",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "1c3d2c7da493549493010a41",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2402.14976v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.14976v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.14976",
+  "source_sha256": "3ed0e8fda758a8fca61f7619a2f0c5d3ee0e0d11b1de306456852a826c28e185",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A framework for evaluating the feasibility of a vision transformer-based foundation model for unsupervised domain adaptation.",
+    "research_problem": "unsupervised domain adaptation without finetuning over the source or target domain",
+    "motivation": "to improve upon existing baselines",
+    "key_insight": "ViT or Dino-V2",
+    "contributions": "A framework for evaluating the feasibility of foundation models"
+  }
+}

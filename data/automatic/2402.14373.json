@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2402.14373",
+  "doi": null,
+  "title": "Small Language Models as Effective Guides for Large Language Models in Chinese Relation Extraction",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "204d2c0914c432e7ace98c57",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2402.14373v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.14373v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.14373",
+  "source_sha256": "d613bc705e4d06badbdac1ac21dd000f620ae55cebf5b7782696e955fcfd9e95",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to mitigate the data long-tail problem"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2406.00732",
+  "doi": null,
+  "title": "A Digital Twin Framework for Reinforcement Learning with Real-Time Self-Improvement via Human Assistive Teleoperation",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "1ad9f31283a10f262c84dc27",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2406.00732v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.00732v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.00732",
+  "source_sha256": "8423bd106fa02f520d8494333172561bb52433776b0496e8f3d59993ebf34776",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Reinforcement Learning (RL) or Deep Reinforcement Learning (DRL)",
+    "research_question": "A human-in-the-loop DRL framework via digital twin",
+    "motivation": "to address challenges and further advance DRL models",
+    "novelty": "a human-in-the-loop DRL framework via digital twin",
+    "contributions": "A human-in-the-loop DRL framework",
+    "methodology": "A human-in-the-loop DRL framework via digital twin"
+  }
+}

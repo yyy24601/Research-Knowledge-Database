@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2409.16391",
+  "doi": null,
+  "title": "Patch-Based Contrastive Learning and Memory Consolidation for Online Unsupervised Continual Learning",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "continual-learning",
+    "online-learning"
+  ],
+  "paper_id": "1d337308f39e3bda644f1026",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2409.16391v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.16391v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.16391",
+  "source_sha256": "868d9d862c3f50313975c8a1cb66cd48ffb1a5326747edddbae34f6cc08e289b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel, non-stationary, unlabeled learning paradigm for a non-stationary, unsupervised continuous learning paradigm.",
+    "research_problem": "textbfPatch-based textbfContrastive learning and textbfMemory textbfConsolidation",
+    "research_question": "We focus on a relatively unexplored learning paradigm known as textbfPatch-based textbfContrastive learning and textbfMemor",
+    "key_insight": "textbfPatch-based textbfContrastive learning and textbfMemory textbfConsolidation",
+    "contributions": "A novel, compositional learning paradigm",
+    "methodology": "textbfPatch-based textbfContrastive learning and textbfMemory textbfConsolidation",
+    "key_findings": "A novel, non-stationary, unlabeled data stream"
+  }
+}

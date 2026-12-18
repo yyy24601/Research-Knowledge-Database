@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2402.11690",
+  "doi": null,
+  "title": "Vision-Flan: Scaling Human-Labeled Tasks in Visual Instruction Tuning",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "169dd19cbff49ce4bf62915e",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2402.11690v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.11690v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.11690",
+  "source_sha256": "b35800a4e6e3c241070ede5e773e8881578d49695bdf513d668e23f5f844687a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a two-stage instruction tuning framework for vision-language models.",
+    "motivation": "To address two substantial challenges",
+    "novelty": "A two-stage instruction tuning framework",
+    "research_gap": "Visual instruction tuning mainly helps large-language models to understand visual features",
+    "key_insight": "A two-stage instruction tuning framework",
+    "contributions": "Visual instruction tuning mainly helps large-language models to understand visual features",
+    "key_findings": "We propose a two-stage instruction tuning framework"
+  }
+}

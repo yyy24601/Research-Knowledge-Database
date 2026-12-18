@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2307.04610",
+  "doi": null,
+  "title": "SPLAL: Similarity-based pseudo-labeling with alignment loss for semi-supervised medical image classification",
+  "year": 2024,
+  "venue": "Biomedical Signal Processing and Control",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "1d29cb4b60a5cfbf7e7d791f",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2307.04610v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2307.04610v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2307.04610",
+  "source_sha256": "7d0ab2f9d94924569551d46b61a0076f7e468378ff0042cc4fbd92020669de7a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A novel SSL approach for medical image classification"
+  }
+}

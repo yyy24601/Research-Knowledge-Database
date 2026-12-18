@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2408.08058",
+  "doi": null,
+  "title": "Navigating Data Scarcity using Foundation Models: A Benchmark of Few-Shot and Zero-Shot Learning Approaches in Medical Imaging",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "1d7737c74ff973d24a83b144",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2408.08058v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2408.08058v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2408.08058",
+  "source_sha256": "5bbc12328882ccb47cfab545b0a8d61ccc8302c514dd26bf240d7b546dc7efa6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "a lack of data availability",
+    "research_question": "Whether biomedCLIP performs best on FSL medical image analysis tasks",
+    "motivation": "to improve the quality of medical image analysis",
+    "contributions": "Benchmark study of ZSL and FSL",
+    "key_findings": "Benchmark study of ZSL and FSL"
+  }
+}

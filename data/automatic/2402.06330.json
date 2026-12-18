@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2402.06330",
+  "doi": null,
+  "title": "Continual Learning on Graphs: A Survey",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "survey"
+  ],
+  "paper_id": "177372fbec651dbb9b333788",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2402.06330v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.06330v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.06330",
+  "source_sha256": "43b077900b55eb0aa8608651a3df23ad5d81d664cbf9aaaab047924882c917cb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A comprehensive survey of recent efforts on continual graph learning.",
+    "research_question": "A comprehensive survey of recent efforts on continual graph learning",
+    "motivation": "to bridge this gap",
+    "conclusion": "A comprehensive survey of recent efforts on continual graph learning"
+  }
+}

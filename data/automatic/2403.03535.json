@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2403.03535",
+  "doi": null,
+  "title": "Task Attribute Distance for Few-Shot Learning: Theoretical Analysis and Applications",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "18480fb73d7b3909e8033e9d",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2403.03535v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.03535v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.03535",
+  "source_sha256": "3df0d014baccb972474cd065679a3c598ed5510fa74de31eb98b41cb7338441a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a task attribute distance metric to quantify task relatedness and task adaptation difficulty on novel tasks for FSL models.",
+    "research_problem": "A metric to quantify task relatedness and task adaptation difficulty",
+    "research_question": "Theoretical connection between task relatedness and task adaptation difficulty",
+    "motivation": "To understand Few-shot learning",
+    "novelty": "A metric to quantify task relatedness and task adaptation difficulty.",
+    "conclusion": "We propose a task attribute distance metric to quantify task relatedness and the adaptation difficulty on novel tasks for FSL models.",
+    "research_gap": "A metric to quantify task relatedness and task adaptation difficulty.",
+    "key_insight": "A metric to quantify task relatedness and task adaptation difficulty.",
+    "contributions": "We propose a task attribute distance metric to quantify task relatedness and the adaptation difficulty on novel tasks for FSL models.",
+    "methodology": "A metric to quantify task relatedness and task adaptation difficulty.",
+    "key_findings": "We propose Task Attribute Distance (TAD) as a metric to quantify the task relatedness and the adaptation difficulty on novel tasks for FSL models."
+  }
+}

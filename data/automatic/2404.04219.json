@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2404.04219",
+  "doi": "10.1109/robosoft60065.2024.10522027",
+  "title": "Continual Policy Distillation of Reinforcement Learning-based Controllers for Soft Robotic In-Hand Manipulation",
+  "year": 2024,
+  "venue": "IEEE 7th International Conference on Soft Robotics (RoboSoft)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "regularization"
+  ],
+  "paper_id": "2125a74d3451bc97480774a5",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2404.04219v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.04219v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.04219",
+  "source_sha256": "9fa236a187210f1b097e9a0fcba523936ddd55a6b8a12e0973e7ba64aa977399",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A Continual Policy Distillation framework for in-hand manipulation.",
+    "motivation": "to train object-specific in-hand manipulation policies",
+    "conclusion": "Continual Policy Distillation (CPD) framework"
+  }
+}

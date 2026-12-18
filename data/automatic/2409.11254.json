@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2409.11254",
+  "doi": null,
+  "title": "Towards Novel Malicious Packet Recognition: A Few-Shot Learning Approach",
+  "year": 2024,
+  "venue": "MILCOM  -  IEEE Military Communications Conference (MILCOM)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "1739a42836d27839224c94da",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2409.11254v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.11254v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.11254",
+  "source_sha256": "103667aa92a35df4199c89abe948549567bfd3924e1c1b192aadea5dd6bf10bb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel approach to deep packet inspection that leverages a large language model and few-shot learning to accurately recognize novel, unseen malware types with few labels samples.",
+    "research_problem": "A novel approach to deep packet inspection",
+    "research_question": "A novel approach that leverages a large language model and few-shot learning to accurately recognize novel, unseen malware types with few labels samples",
+    "motivation": "A novel approach to deep packet inspection",
+    "novelty": "A novel approach that leverages a large language model and few-shot learning to accurately recognize novel, unseen malware types with few labels samples.",
+    "conclusion": "A novel approach that leverages a large language model and few-shot learning to accurately recognize novel, unseen malware types with few labels samples.",
+    "key_insight": "A novel approach that leverages a large language model and few-shot learning to accurately recognize novel, unseen malware types with few labels samples.",
+    "contributions": "A novel approach to deep packet inspection",
+    "methodology": "A novel approach that leverages a large language model and few-shot learning to accurately recognize novel, unseen malware types with few labels samples.",
+    "key_findings": "A novel approach that leverages a large language model and few-shot learning to accurately recognize novel, unseen malware types with few labels samples."
+  }
+}

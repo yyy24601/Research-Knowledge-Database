@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2404.03799",
+  "doi": null,
+  "title": "Language-Guided Instance-Aware Domain-Adaptive Panoptic Segmentation",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "1ba3c80c9a634701f5fdb60f",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2404.03799v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.03799v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.03799",
+  "source_sha256": "3f0059096e72d3b839df05dbf0f026fee177286a94e0f8b14ed7fd0217080273",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel instance-aware cross-domain mixing strategy IMix to improve the panoptic quality by improving instance segmentation performance.",
+    "motivation": "A key challenge in unsupervised domain adaptation"
+  }
+}

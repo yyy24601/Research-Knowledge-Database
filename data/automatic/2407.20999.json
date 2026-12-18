@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2407.20999",
+  "doi": null,
+  "title": "MoFO: Momentum-Filtered Optimizer for Mitigating Forgetting in LLM Fine-Tuning",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "1f218e483add62c479f23f1f",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2407.20999v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.20999v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.20999",
+  "source_sha256": "f43793b3ba90c6abcab092d6f3570f8aed371bd23d044b23b384db653c5e44fb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new fine-tuning algorithm called Momentum-Filtered Optimizer (MoFO).",
+    "motivation": "to address the challenge of accessing pre-training data",
+    "novelty": "Similar fine-tuning performance to the default fine-tuning algorithm"
+  }
+}

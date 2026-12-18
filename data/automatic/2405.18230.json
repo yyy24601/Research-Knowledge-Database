@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2405.18230",
+  "doi": "10.1103/c8q9-6vy7",
+  "title": "Quantum Active Learning",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "17c9dcd14f8d9e1f655ae0e5",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2405.18230v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.18230v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.18230",
+  "source_sha256": "2b294d7b2e82f8bf90a45764b036c246d3453d675a6fd9aa7302359628865775",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We train a QML model with symmetry and a symmetric QNN.",
+    "research_question": "The negative result of QAL being overtaken by random sampling baseline",
+    "motivation": "to improve model performance over fully labeled datasets"
+  }
+}

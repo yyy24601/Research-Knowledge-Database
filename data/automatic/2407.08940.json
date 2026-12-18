@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2407.08940",
+  "doi": null,
+  "title": "Large Language Models as Biomedical Hypothesis Generators: A Comprehensive Evaluation",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "1e0487ff6b5225f0faa1a595",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2407.08940v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.08940v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.08940",
+  "source_sha256": "c3ce66b63e5ed85bb84459623b3e48a364db2a9447ae71c12ab5fcc4e27e603f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We evaluate large language models as biomedical hypothesis generators.",
+    "research_question": "We present a comprehensive evaluation of large language models as biomedical hypothesis generators.",
+    "motivation": "A comprehensive evaluation of large language models as biomedical hypothesis generators",
+    "conclusion": "We present a comprehensive evaluation of large language models as biomedical hypothesis generators.",
+    "research_gap": "A comprehensive evaluation of large language models as biomedical hypothesis generators",
+    "contributions": "A comprehensive evaluation of large language models as biomedical hypothesis generators",
+    "methodology": "A comprehensive evaluation of large language models as biomedical hypothesis generators",
+    "key_findings": "We present a comprehensive evaluation of large language models as biomedical hypothesis generators."
+  }
+}

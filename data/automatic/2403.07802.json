@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2403.07802",
+  "doi": null,
+  "title": "Boosting keyword spotting through on-device learnable user speech characteristics",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "1a0fab438c9418855571a7c5",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2403.07802v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.07802v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.07802",
+  "source_sha256": "294a535ec8c31ff840a64ec8b657346ece241d45190889bb88caf33e323f5c55",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel on-device learning architecture",
+    "research_question": "A novel on-device learning architecture",
+    "motivation": "A novel on-device learning architecture",
+    "novelty": "A novel on-device learning architecture",
+    "key_insight": "A novel on-device learning architecture",
+    "contributions": "A novel on-device learning architecture",
+    "methodology": "A novel on-device learning architecture",
+    "key_findings": "A novel on-device learning architecture"
+  }
+}

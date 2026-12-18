@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2409.07292",
+  "doi": "10.1007/978-3-031-70371-3_1",
+  "title": "A Unified Contrastive Loss for Self-Training",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "1743b0dd2805d21f93f145bb",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2409.07292v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.07292v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.07292",
+  "source_sha256": "14fc3c28aa91f151dc56596ca44f463506b85ee63100f7e84cd28d83c0841e1a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A general framework to enhance self-training methods",
+    "motivation": "to improve self-training methods",
+    "research_gap": "a general framework to enhance self-training methods",
+    "key_insight": "A general framework to enhance self-training methods",
+    "contributions": "Improve self-training methods"
+  }
+}

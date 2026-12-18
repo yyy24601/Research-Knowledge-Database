@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2401.03379",
+  "doi": null,
+  "title": "Towards Effective Multiple-in-One Image Restoration: A Sequential and Prompt Learning Strategy",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "1d7ab3ec6d0eefde5bb19ec5",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2401.03379v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2401.03379v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2401.03379",
+  "source_sha256": "31f05d8036a560b394afdbf3ae11117adbece35473d6d49a8a6b0d0cd8bfaad6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose two simple yet effective strategies for training multiple-in-one (MiO) IR models.",
+    "research_problem": "Multiple-in-One (MiO) IR",
+    "research_question": "The multiple-in-one (MiO) IR problem",
+    "motivation": "to train a single model which can tackle multiple IR tasks",
+    "conclusion": "We propose two simple yet effective strategies to train multiple-in-one (MiO) IR models.",
+    "key_insight": "A novel approach to training multiple-in-one (MiO) IR models",
+    "contributions": "We propose two simple yet effective strategies for training multiple-in-one (MiO) IR models.",
+    "methodology": "sequential learning and prompt learning",
+    "key_findings": "We propose two simple yet effective strategies for training multiple-in-one (MiO) IR models."
+  }
+}
