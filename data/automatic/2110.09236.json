@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2110.09236",
+  "doi": null,
+  "title": "Model-Based Reinforcement Learning Framework of Online Network Resource Allocation",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "4243d73cbf86269cfeee3e18",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2110.09236v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2110.09236v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2110.09236",
+  "source_sha256": "0cfde574b59c428d753af39f52e8c190bd41809e7fcf01176130f592df5413ad",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A general resource allocation framework for multi-domain service federation problem.",
+    "research_problem": "Reinforcement Learning for Online Network Resource Allocation",
+    "research_gap": "RL solutions suffer from the sample complexity issue"
+  }
+}

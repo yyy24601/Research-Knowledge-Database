@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2109.09282",
+  "doi": null,
+  "title": "Unsupervised Continual Learning in Streaming Environments",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "432f321092aef306867f7bf1",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2109.09282v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2109.09282v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2109.09282",
+  "source_sha256": "d0d93c72a6001ed2c8eb4d0cccda659069b49ef97d2aca0db28fa2339e90fc76",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Autonomous Deep Clustering Network",
+    "research_question": "Autonomous Deep Clustering Network",
+    "motivation": "to provide a fully autonomous construction of deep clustering networks",
+    "novelty": "Autonomous Deep Clustering Network",
+    "conclusion": "Autonomous Deep Clustering Network (ADCN) provides better performance compared to its counterparts",
+    "key_insight": "Autonomous Deep Clustering Network",
+    "contributions": "Autonomous Deep Clustering Network",
+    "methodology": "Autonomous Deep Clustering Network",
+    "key_findings": "Autonomous Deep Clustering Network"
+  }
+}

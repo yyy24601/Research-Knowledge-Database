@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2103.00369",
+  "doi": null,
+  "title": "Towards Continual, Online, Self-Supervised Depth",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "503c176f0df6886beaca6717",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2103.00369v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2103.00369v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2103.00369",
+  "source_sha256": "a136a76be032fb38eb684df3427736df451ecf4164ffdb0651dfdf4b3c862692",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A method for online-adaptation where the input is online and temporally-correlated.",
+    "research_question": "A method for online-adaptation",
+    "motivation": "to improve the learning of neural networks",
+    "key_insight": "A method for online-adaptation",
+    "contributions": "A method for online-adaptation",
+    "methodology": "Regularization and replay-based methods without task boundaries",
+    "key_findings": "A method for online adaptation"
+  }
+}

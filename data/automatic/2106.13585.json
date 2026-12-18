@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2106.13585",
+  "doi": null,
+  "title": "Learning Gradual Argumentation Frameworks using Genetic Algorithms",
+  "year": 2021,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "3811334f6561c4033a1ac9d1",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2106.13585v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2106.13585v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2106.13585",
+  "source_sha256": "0a8040906b14570deb901fb9e508b8dabe6347adc3b46ed82f3e2adf545b7fc3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "contributions": "Genetic algorithm to simultaneously learn the structure of argumentative classification models"
+  }
+}

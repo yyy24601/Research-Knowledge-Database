@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2110.05367",
+  "doi": null,
+  "title": "Improving Gender Fairness of Pre-Trained Language Models without Catastrophic Forgetting",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "5e25bc8eac7725bea26bc073",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2110.05367v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2110.05367v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2110.05367",
+  "source_sha256": "52430d8fc23bb980a7591fddf4f0b52de7ff310544a02e0aae43cea56373d703",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Gender bias of pre-trained language models",
+    "motivation": "to improve gender fairness of pre-trained language models",
+    "novelty": "GEEP improves gender fairness of pre-trained models with less forgetting",
+    "contributions": "GEEP improves gender fairness of pre-trained language models",
+    "key_findings": "catastrophic forgetting occurs in such methods"
+  }
+}

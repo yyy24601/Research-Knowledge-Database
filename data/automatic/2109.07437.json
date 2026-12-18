@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2109.07437",
+  "doi": null,
+  "title": "Should We Be Pre-training? An Argument for End-task Aware Training as an Alternative",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "4cd4b8a5894962769accd561",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2109.07437v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2109.07437v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2109.07437",
+  "source_sha256": "48f2652b0e766a319fdf94bf0281ea6955c6e092228d90c5e05bc2c36bba204c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a task-aware approach to auxiliary data training for a task-agnostic end-task.",
+    "motivation": "to improve end-task performance and data efficiency",
+    "methodology": "A meta-learning algorithm"
+  }
+}

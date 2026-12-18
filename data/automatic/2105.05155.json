@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2105.05155",
+  "doi": null,
+  "title": "TAG: Task-based Accumulated Gradients for Lifelong learning",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "3fa23b02d3687a83cc6a2824",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2105.05155v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2105.05155v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2105.05155",
+  "source_sha256": "31f7bd0fb76560de11ee6b7f52cae52b8a2edc6bb869276720cf7f5e14d25e44",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Identifying an efficient knowledge representation",
+    "motivation": "to adapt learning rate based on relatedness among tasks"
+  }
+}

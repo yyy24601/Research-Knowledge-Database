@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2104.00203",
+  "doi": null,
+  "title": "AdaPool: A Diurnal-Adaptive Fleet Management Framework using Model-Free Deep Reinforcement Learning and Change Point Detection",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "4b7cf5e0400744736c187b0f",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2104.00203v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2104.00203v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2104.00203",
+  "source_sha256": "8e541061b3d96563c5daf52002a0508ad3ecabf22a714a1577eaa177888bd8e2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve fleet utilization"
+  }
+}

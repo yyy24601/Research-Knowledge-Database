@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2108.04812",
+  "doi": null,
+  "title": "Continual Learning for Grounded Instruction Generation by Observing Human Following Behavior",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "4f045b053b585f9219bb4377",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2108.04812v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2108.04812v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2108.04812",
+  "source_sha256": "fe82f8403d74a4205ce6f36db725b205dadf670f75d255d61c4469b5eb82be7c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Continuous learning for natural language instruction generation",
+    "research_question": "Observing human users' instruction execution",
+    "motivation": "to improve the system's ability to generate instruction",
+    "novelty": "Observe user execution of generated instructions",
+    "key_insight": "Continuous learning for natural language instruction generation",
+    "contributions": "Continuous learning for natural language instruction generation",
+    "key_findings": "Observing user execution of generated instructions"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2101.11453",
+  "doi": null,
+  "title": "Meta Adversarial Training against Universal Patches",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "4c59bb4b11d778a683269eba",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2101.11453v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2101.11453v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2101.11453",
+  "source_sha256": "eba60d8a9a472873f27baf3da00f43fea5ebc2714de2cdbd13e169272064159a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to overcome the challenge of adapting adversarial training to universal patches"
+  }
+}

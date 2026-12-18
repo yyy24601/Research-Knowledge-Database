@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2104.11231",
+  "doi": null,
+  "title": "VeriMedi: Pill Identification using Proxy-based Deep Metric Learning and Exact Solution",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "metric-learning"
+  ],
+  "paper_id": "4cf9104358d4a261dd3cb1fd",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2104.11231v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2104.11231v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2104.11231",
+  "source_sha256": "a2dcd4cb519ee8b20a05fc31a30317f5663ec81ee8ecc51006eecb67365db928",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Identification and verification of pills using images taken by the VeriMedi device",
+    "research_question": "The identification and verification of pills using images taken by the VeriMedi device",
+    "motivation": "to identify and verify pills",
+    "novelty": "A deep learning system for the identification and verification of pills using images taken by the VeriMedi device",
+    "key_insight": "A system for the identification and verification of pills using images taken by the VeriMedi device",
+    "contributions": "A system for the identification and verification of pills using images taken by the VeriMedi device",
+    "key_findings": "A deep learning system for the identification and verification of pills"
+  }
+}

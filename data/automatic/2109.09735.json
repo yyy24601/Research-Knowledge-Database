@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2109.09735",
+  "doi": null,
+  "title": "Source-Free Domain Adaptive Fundus Image Segmentation with Denoised Pseudo-Labeling",
+  "year": 2021,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "54a8820f25eb1c6f68762f15",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2109.09735v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2109.09735v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2109.09735",
+  "source_sha256": "0d079367eeefaaef70259ca537500c65b1a6ebeb6fd9d23b6fbc04d27b9b8deb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Denoising pseudo-labeling for unsupervised domain adaptation",
+    "research_question": "A novel denoised pseudo-labeling method for unsupervised domain adaptation",
+    "motivation": "A novel denoised pseudo-labeling method for unsupervised domain adaptation",
+    "novelty": "A novel denoised pseudo-labeling method for unsupervised domain adaptation",
+    "research_gap": "A novel denoised pseudo-labeling method for unsupervised domain adaptation",
+    "key_insight": "A novel denoised pseudo-labeling method for unsupervised domain adaptation",
+    "key_findings": "A novel denoised pseudo-labeling method for unsupervised domain adaptation"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2107.13186",
+  "doi": null,
+  "title": "AutoML Meets Time Series Regression Design and Analysis of the AutoSeries Challenge",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "655544a60d5812afe130f78d",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2107.13186v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2107.13186v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2107.13186",
+  "source_sha256": "acaf5a4f4fda525601dd09cc0a47c2dd6deb5134645550547fa038e05a3f08b0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Automated Time Series Regression Challenge (AutoSeries) for the WSDM Cup 2020",
+    "research_problem": "Automated Time Series Regression",
+    "research_question": "Analyzing better time series with limited human effort",
+    "motivation": "to improve time series",
+    "novelty": "Automated Time Series Regression",
+    "conclusion": "We present the design, analysis, and post-hoc experiments.",
+    "research_gap": "Automated time series regression",
+    "key_insight": "Automated Time Series Regression",
+    "contributions": "Automated time series regression",
+    "methodology": "Automated time series regression",
+    "key_findings": "Automated time series regression with limited human effort"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2109.05941",
+  "doi": null,
+  "title": "Efficient Contrastive Learning via Novel Data Augmentation and Curriculum Learning",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "42d3566942b4547b1a357165",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2109.05941v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2109.05941v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2109.05941",
+  "source_sha256": "4cd787c9c1d41df714125b60af7301685b5b74dedb7b51e6d599e33ec09f7500",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "memory-efficient continual pretraining",
+    "conclusion": "EfficientCL outperforms baseline models"
+  }
+}

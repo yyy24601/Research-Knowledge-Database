@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2110.14098",
+  "doi": null,
+  "title": "Provable Lifelong Learning of Representations",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "representation"
+  ],
+  "paper_id": "5ba096d2f9d4448f3ed9fd3c",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2110.14098v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2110.14098v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2110.14098",
+  "source_sha256": "11a87a809de04c8ad379130eb025f7c502c6522a9b1a7fa68b915164c31b8314",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "key_findings": "A heuristic lifelong learning algorithm for deep neural networks"
+  }
+}

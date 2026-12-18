@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2112.13246",
+  "doi": null,
+  "title": "Towards Federated Learning on Time-Evolving Heterogeneous Data",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "5e3d3ac36ea6b53b25384dee",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2112.13246v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2112.13246v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2112.13246",
+  "source_sha256": "803277d0d993b359e9b8939827c7ef094e4ee2fe73af6bdbff03a3afe520f008",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the optimization of FL",
+    "conclusion": "We propose Continual Federated Learning (CFL)"
+  }
+}

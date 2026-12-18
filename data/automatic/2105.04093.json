@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2105.04093",
+  "doi": null,
+  "title": "Elastic Weight Consolidation (EWC): Nuts and Bolts",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "regularization"
+  ],
+  "paper_id": "48333294795f09f75120c1c6",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2105.04093v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2105.04093v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2105.04093",
+  "source_sha256": "3f6657cf41384d1440bbb378f28acbf8f1d4e7a79fcf02fd4b323416d9099cae",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A theoretical support for the continual learning method textbfElastic Weight Consolidation"
+  }
+}

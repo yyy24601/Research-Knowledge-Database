@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2102.10905",
+  "doi": null,
+  "title": "Joint Intent Detection And Slot Filling Based on Continual Learning Model",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "5796394707f70fc5e5131937",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2102.10905v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2102.10905v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2102.10905",
+  "source_sha256": "41c18d50241e04347d78db6edc4775acc17fe84f4017bbc7db40d6df7441e1f8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A Continual Learning Interrelated Model (CLIM) is proposed to balance the accuracy of slot filling and intent detection effectively.",
+    "research_problem": "Continual Learning Interrelated Model",
+    "research_question": "Continual Learning Interrelated Model (CLIM)",
+    "motivation": "Continual Learning Interrelated Model",
+    "novelty": "Continual Learning Interrelated Model",
+    "conclusion": "Continual Learning Interrelated Model (CLIM)",
+    "key_insight": "Continual Learning Interrelated Model",
+    "contributions": "Continual Learning Interrelated Model",
+    "methodology": "Continual Learning Interrelated Model",
+    "key_findings": "Continual Learning Interrelated Model"
+  }
+}

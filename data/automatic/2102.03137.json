@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2102.03137",
+  "doi": null,
+  "title": "Zero-shot Learning with Deep Neural Networks for Object Recognition",
+  "year": 2021,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "39bcb6fef4d744c7a524b3b1",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2102.03137v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2102.03137v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2102.03137",
+  "source_sha256": "46e0c91d8ce070a7522b22040b20f0704d04ba792e6659cdb170d9b40c19b29c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to address the ZSL problem"
+  }
+}

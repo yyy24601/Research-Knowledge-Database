@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2103.01351",
+  "doi": null,
+  "title": "Channel-Driven Monte Carlo Sampling for Bayesian Distributed Learning in Wireless Data Centers",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "4519f95961d2c784b6eeb176",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2103.01351v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2103.01351v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2103.01351",
+  "source_sha256": "b8aa681a3d1123659072c35699f37c38c81d1fbe0df121cb3999bc918e2b697b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Distributed Bayesian learning in a wireless data center",
+    "motivation": "A method for distributed Bayesian learning",
+    "novelty": "A wireless distributed Bayesian learning protocol",
+    "contributions": "A method for distributed Bayesian learning in a wireless data center",
+    "methodology": "Distributed Bayesian learning in a wireless data center",
+    "key_findings": "A wireless consensus Monte Carlo scheme for distributed Bayesian learning"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2103.14079",
+  "doi": null,
+  "title": "Domain Specific Concept Drift Detectors for Predicting Financial Time Series",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "4119dc7a9857c6553ee71092",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2103.14079v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2103.14079v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2103.14079",
+  "source_sha256": "2ffc246f2a960bc55e6f178257bd889b14412ee1724c17c6f121eb5f925519ca",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A study of concept drift detectors for financial time series.",
+    "research_question": "how concept drift detectors behave when applied to financial time series",
+    "motivation": "to improve the runtime over continuous learning",
+    "novelty": "concept drift detectors usually improve the runtime over continuous learning",
+    "key_findings": "concept drift detectors usually improve the runtime over continuous learning"
+  }
+}

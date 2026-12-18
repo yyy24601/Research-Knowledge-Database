@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2111.10989",
+  "doi": "10.1109/tnnls.2023.3296652",
+  "title": "Exploring Feature Representation Learning for Semi-supervised Medical Image Segmentation",
+  "year": 2021,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "3f37470c59af419c19a11c6c",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2111.10989v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2111.10989v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2111.10989",
+  "source_sha256": "a5ad425bc0d5be269edc51c72312996bf54b5f4b0b46c8997b4d63d13a38a7a0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel two-stage framework for semi-supervised medical image segmentation."
+  }
+}

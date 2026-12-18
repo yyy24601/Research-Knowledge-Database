@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2111.01510",
+  "doi": null,
+  "title": "A Hybrid Approach for Learning to Shift and Grasp with Elaborate Motion Primitives",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "3739d930c8d93f0e91ea1a51",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2111.01510v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2111.01510v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2111.01510",
+  "source_sha256": "8d40ed70334915a679df7c8f9ff2196c7363970a94e40b62a585db2180b77dbf",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to enable robots to grasp",
+    "key_insight": "self-supervised reinforcement learning",
+    "methodology": "self-supervised reinforcement learning"
+  }
+}

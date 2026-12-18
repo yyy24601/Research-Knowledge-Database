@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2104.02206",
+  "doi": null,
+  "title": "Tuned Compositional Feature Replays for Efficient Stream Learning",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "replay"
+  ],
+  "paper_id": "416de218bac47bc2b97abb93",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2104.02206v8",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2104.02206v8",
+  "source_provider": "arxiv",
+  "source_identifier": "2104.02206",
+  "source_sha256": "b72ab55c0e8080105ac601ecd0961faa8e694b02c25e9cf6419b047fda089b5c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Compositional Replay Using Memory Blocks",
+    "motivation": "to improve the state-of-the-art",
+    "novelty": "CRUMB mitigates catastrophic forgetting by replaying feature maps reconstructed by combining generic parts",
+    "key_insight": "Compositional Replay Using Memory Blocks",
+    "contributions": "Compositional Replay Using Memory Blocks",
+    "methodology": "Compositional Replay Using Memory Blocks"
+  }
+}

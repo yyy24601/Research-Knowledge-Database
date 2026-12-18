@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2108.07667",
+  "doi": null,
+  "title": "SURFNet: Super-resolution of Turbulent Flows with Transfer Learning using Small Datasets",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "transfer"
+  ],
+  "paper_id": "4b4e4e8d85118d665c32a0b7",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2108.07667v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2108.07667v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2108.07667",
+  "source_sha256": "ffa1c6eedbf218dccf113af3edeab351364c6aaeede58df29ed881185a1bb8a6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "SURFNet is a transfer learning-based super-resolution flow network.",
+    "conclusion": "SURFNet is a transfer learning-based super-resolution flow network"
+  }
+}

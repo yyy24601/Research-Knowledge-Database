@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2107.09650",
+  "doi": null,
+  "title": "Learning to Share Autonomy Across Repeated Interaction",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "38f04a70844f09ac4b36c759",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2107.09650v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2107.09650v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2107.09650",
+  "source_sha256": "b83472f85674edacbb08cf06c76c518d3e8f9253b5cf331394611689b1492d2e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Learning to assist humans",
+    "motivation": "to learn shared autonomy",
+    "key_insight": "Learning to assist humans",
+    "contributions": "Learning to assist humans",
+    "methodology": "Learning to assist humans"
+  }
+}

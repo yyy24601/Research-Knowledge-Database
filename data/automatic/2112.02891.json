@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2112.02891",
+  "doi": null,
+  "title": "Seeing Objects in dark with Continual Contrastive Learning",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "540d0aaa8982c0442c0f46b4",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2112.02891v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2112.02891v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2112.02891",
+  "source_sha256": "e78e9565ecf53e812ae7d9b8f965955df6c104dec4461be839678859e7382261",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To train a robust detector"
+  }
+}

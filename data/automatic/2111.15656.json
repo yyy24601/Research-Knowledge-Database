@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2111.15656",
+  "doi": null,
+  "title": "Attentive Prototypes for Source-free Unsupervised Domain Adaptive 3D Object Detection",
+  "year": 2021,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "473dc5831442b2634f7ce3f2",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2111.15656v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2111.15656v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2111.15656",
+  "source_sha256": "d19c2203b74dbf2e745a6abe4bcbba4949a60fcd20d0b0ead26d872da7a3c329",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "domain adaptation of lidar-based 3D object detectors",
+    "motivation": "to improve the performance of 3D object detection networks"
+  }
+}

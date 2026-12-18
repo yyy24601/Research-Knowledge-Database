@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2104.12876",
+  "doi": null,
+  "title": "Continual Distributed Learning for Crisis Management",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "432f0a24d56a10e9262761dd",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2104.12876v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2104.12876v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2104.12876",
+  "source_sha256": "eb1f0807311112680b7d51ce52af99b5260147ddeb47e88d9c3aeb5e9ba473dc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A distributed learning system for continuous learning of text classification models.",
+    "motivation": "Disaster response and crisis management",
+    "conclusion": "federated averaging for distributed learning and aggregate the central model for continual learning"
+  }
+}

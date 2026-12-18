@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2101.09225",
+  "doi": null,
+  "title": "Continual Learning of Generative Models with Limited Data: From Wasserstein-1 Barycenter to Adaptive Coalescence",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "671391a1384a3bf42666d8e3",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2101.09225v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2101.09225v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2101.09225",
+  "source_sha256": "88b86fafcb5826e426961b89b08b876968b04b4a4ed0fbdbcdf5c49ef7f9f1d5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A framework for continuous learning of generative models using local data at the edge node.",
+    "contributions": "Towards optimal transport theory tailored towards Wasserstein-1 generative adversarial networks",
+    "methodology": "A two-stage approach"
+  }
+}

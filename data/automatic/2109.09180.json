@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2109.09180",
+  "doi": null,
+  "title": "Lifelong Robotic Reinforcement Learning by Retaining Experiences",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "50b073e8d129be22fb902eac",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2109.09180v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2109.09180v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2109.09180",
+  "source_sha256": "2d4ba2fc804ad550f040a4494ea8d3c4f7a1fc26756981c4239d13161d76f7ff",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A practical sequential multi-task RL problem",
+    "research_question": "A practical sequential multi-task RL problem",
+    "key_insight": "A sequential multi-task RL problem",
+    "contributions": "A sequential multi-task RL problem",
+    "methodology": "A sequential multi-task RL problem",
+    "key_findings": "A sequential multi-task RL problem"
+  }
+}

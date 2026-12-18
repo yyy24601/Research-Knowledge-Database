@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2111.13297",
+  "doi": null,
+  "title": "Latent Space based Memory Replay for Continual Learning in Artificial Neural Networks",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "4b6b57c6dda2cd741931677e",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2111.13297v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2111.13297v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2111.13297",
+  "source_sha256": "0c6d9beec10e425850b9a1a8664d6fe7704b024c6d6bea3b565404c4f5bf07b5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A latent space based memory replay for classification using artificial neural networks.",
+    "research_problem": "A neural network classification problem",
+    "motivation": "to preserve good performance in previous tasks",
+    "novelty": "A small percentage of the original data is preserved in a compressed latent space version.",
+    "key_insight": "Latent space based memory replay",
+    "contributions": "Latent space based memory replay for classification",
+    "methodology": "Latent space based memory replay",
+    "key_findings": "ALPHA based memory replay"
+  }
+}

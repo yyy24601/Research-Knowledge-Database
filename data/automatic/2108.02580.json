@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2108.02580",
+  "doi": null,
+  "title": "The upgraded Data Acquisition System of the H.E.S.S. telescope array",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "455e37afad07e5a14e7ec3cd",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2108.02580v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2108.02580v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2108.02580",
+  "source_sha256": "54c8f6765f337a2f42fb256c4c0e1f10408eefe462ebf8a034ec433876daeb88",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "High Energy gamma rays",
+    "motivation": "to improve the data-taking capabilities of the array",
+    "conclusion": "The upgrade of the DAQ and the lessons learned from these activities",
+    "key_insight": "H.E.S.S. Data Acquisition System",
+    "contributions": "The upgrade of the DAQ",
+    "key_findings": "The DAQ is a data acquisition system"
+  }
+}

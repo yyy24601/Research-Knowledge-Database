@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2101.02442",
+  "doi": null,
+  "title": "Drift anticipation with forgetting to improve evolving fuzzy system",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "38775dad42015a225f444b37",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2101.02442v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2101.02442v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2101.02442",
+  "source_sha256": "cbcd0f0a2a534676dd1bea0372a142c64eb2a79a05bc2741795c47b410e0bde0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A coherent method to integrate forgetting in Evolving Fuzzy System",
+    "research_question": "A coherent method to integrate forgetting in Evolving Fuzzy System",
+    "motivation": "A coherent method to integrate forgetting in Evolving Fuzzy System",
+    "novelty": "A coherent method to integrate forgetting in Evolving Fuzzy System",
+    "conclusion": "A coherent method to integrate forgetting in Evolving Fuzzy System",
+    "key_insight": "A coherent method to integrate forgetting in Evolving Fuzzy System",
+    "contributions": "A coherent method to integrate forgetting in Evolving Fuzzy System",
+    "methodology": "A coherent method to integrate forgetting in Evolving Fuzzy System",
+    "key_findings": "A coherent method to integrate forgetting in Evolving Fuzzy System"
+  }
+}

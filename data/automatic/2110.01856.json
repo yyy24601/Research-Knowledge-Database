@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2110.01856",
+  "doi": null,
+  "title": "Hypernetworks for Continual Semi-Supervised Learning",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "37bd80329c776185a1a8d4f2",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2110.01856v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2110.01856v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2110.01856",
+  "source_sha256": "bbbbf288fbbe9a37130d02a7957c1398a2d47650b46778e4f8b1cdd7c5353029",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A framework for semi-supervised continual learning",
+    "motivation": "A framework for semi-supervised continual learning",
+    "key_insight": "Meta-Consolidation for Continual Semi-Supervised Learning",
+    "methodology": "Meta-Consolidation for Continual Semi-Supervised Learning"
+  }
+}

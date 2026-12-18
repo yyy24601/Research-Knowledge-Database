@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2103.03446",
+  "doi": null,
+  "title": "Enhanced Aspect-Based Sentiment Analysis Models with Progressive Self-supervised Attention Learning",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "40c0af63e2670f83b8b4538b",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2103.03446v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2103.03446v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2103.03446",
+  "source_sha256": "f6e1a9ebaa5c24ddd842e623384d53adb94c3ca5429921dddc7eb83cff3f69a9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Attention learning for attentional ABSA models",
+    "research_question": "Attention learning for attentional ABSA models",
+    "motivation": "Attention learning for attentional ABSA models",
+    "novelty": "Attention learning for attentional ABSA models",
+    "research_gap": "Attention learning for attentional ABSA models",
+    "key_insight": "Attention learning for attentional ABSA models",
+    "contributions": "Attention Learning for Attentional ABSA Models",
+    "key_findings": "Attention learning for attentional ABSA models"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2103.01818",
+  "doi": "10.1109/lra.2021.3068634",
+  "title": "A Safety-Aware Kinodynamic Architecture for Human-Robot Collaboration",
+  "year": 2021,
+  "venue": "IEEE Robotics and Automation Letters",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "433c627de178607e58e79d59",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2103.01818v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2103.01818v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2103.01818",
+  "source_sha256": "9240e8a0756184c3b5de0ef6e4abbbc16e18e0fc33f94be030ed9e0292fa19bf",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A two-layer architecture for trajectory planning and scaling is proposed.",
+    "conclusion": "The proposed architecture is experimentally validated on a Pilz PRBT manipulator.",
+    "contributions": "Safety regulations have been updated",
+    "key_findings": "The proposed architecture is experimentally validated on a Pilz PRBT manipulator"
+  }
+}
