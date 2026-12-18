@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2405.10290",
+  "doi": null,
+  "title": "On Sample Selection for Continual Learning: a Video Streaming Case Study",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "a7c274fda58be51e5ee94907",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2405.10290v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.10290v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.10290",
+  "source_sha256": "df49168ec4f53f56afa5ba5109f2d0cf16bb46748560dc0a98c5fc13bfd17273",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "Memento is a powerful tool to model the complexity of communication networks",
+    "key_findings": "Memento provides a more efficient and efficient sampling system"
+  }
+}

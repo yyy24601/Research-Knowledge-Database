@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2405.01524",
+  "doi": null,
+  "title": "A separability-based approach to quantifying generalization: which layer is best?",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "9a5090a169d637216850c44b",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2405.01524v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.01524v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.01524",
+  "source_sha256": "27c962ecd3fe4b4ed0285bc44bb3f6002908813063bf269aff71cec0fa8470b1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "The ability of networks to represent a sampled domain",
+    "motivation": "to evaluate the ability of networks to represent a sampled domain"
+  }
+}

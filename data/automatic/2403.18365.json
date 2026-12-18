@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2403.18365",
+  "doi": null,
+  "title": "BLADE: Enhancing Black-box Large Language Models with Small Domain-Specific Models",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "9be2e3acd620174c00b1caca",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2403.18365v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.18365v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.18365",
+  "source_sha256": "5e2d306068169249d554fcc89a1e39e5bf12636aec7897e5baaf222d692f2477",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve Black-box Large language models with small Domain-spEcific models",
+    "conclusion": "BLADE significantly outperforms existing approaches",
+    "key_findings": "BLADE significantly outperforms existing approaches"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2412.16830",
+  "doi": null,
+  "title": "Algorithm Design for Continual Learning in IoT Networks",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "continual-learning",
+    "online-learning"
+  ],
+  "paper_id": "9aec51374b9e0daef3d1aaee",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2412.16830v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2412.16830v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2412.16830",
+  "source_sha256": "9b085b6f4f57f87f1b96a0aa6c190d4ff87b88a5812992985ad997cee19bfba7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new optimization problem and prove it NP-hard.",
+    "research_question": "We formulate a new optimization problem and prove it NP-hard",
+    "motivation": "to improve the learning of continuual learning",
+    "conclusion": "We formulate a new optimization problem and prove it NP-hard",
+    "key_findings": "We propose a polynomial-time algorithm to achieve approximation ratios of $frac32$ for underparameterized case and $frac32 + r"
+  }
+}

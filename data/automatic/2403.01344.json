@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2403.01344",
+  "doi": null,
+  "title": "Mitigating the Bias in the Model for Continual Test-Time Adaptation",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "99549aa876fa5858c3cc2439",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2403.01344v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.01344v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.01344",
+  "source_sha256": "f17d4a197511a833b01e40f757a7f2051c6ff0106654d2bb0ef0c8100e2e4193",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a method to improve performance in Continual Test-Time Adaptation.",
+    "research_problem": "Continual Test-Time Adaptation",
+    "motivation": "to improve performance in the CTA scenario",
+    "key_insight": "Continual Test-Time Adaptation",
+    "contributions": "Improve performance in Continual Test-Time Adaptation",
+    "methodology": "A method to improve performance in the CTA scenario"
+  }
+}

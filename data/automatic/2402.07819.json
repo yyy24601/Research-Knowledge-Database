@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2402.07819",
+  "doi": null,
+  "title": "A Benchmark Grocery Dataset of Realworld Point Clouds From Single View",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "a1fa6b3276703e3a1b8c75d7",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2402.07819v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.07819v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.07819",
+  "source_sha256": "7677ab74130c4d1535d86e963ae0ee1681c2a4e18f0826ed4cc180e25c32391c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A large-scale grocery point cloud classification dataset",
+    "research_problem": "Fine-grained grocery object recognition",
+    "motivation": "to improve the accuracy of grocery object recognition",
+    "research_gap": "lack fine-grained grocery categories and have limited training samples",
+    "methodology": "3D point cloud classification",
+    "key_findings": "We introduce a large-scale grocery dataset called 3DGrocery100"
+  }
+}

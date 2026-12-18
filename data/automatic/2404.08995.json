@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2404.08995",
+  "doi": null,
+  "title": "Beyond Known Clusters: Probe New Prototypes for Efficient Generalized Class Discovery",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "9b01f91483b20ae23fe9f53c",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2404.08995v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.08995v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.08995",
+  "source_sha256": "19eb49d61d94a854ac2150af79b7f37afdc7e7bd24eb51159c99aa06ad65d60c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to accelerate conception learning",
+    "research_gap": "lack of prototypes for comprehensive conception learning"
+  }
+}

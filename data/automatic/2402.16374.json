@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2402.16374",
+  "doi": null,
+  "title": "Graph Learning under Distribution Shifts: A Comprehensive Survey on Domain Adaptation, Out-of-distribution, and Continual Learning",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "survey"
+  ],
+  "paper_id": "a22fecc10798b55be5e5112b",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2402.16374v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.16374v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.16374",
+  "source_sha256": "118f5f68c3c96a7c5e7231b7b452725093eb58b54c21eb0af4e5fba5ba99e330",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A comprehensive review of graph learning methods in handling distribution shifts.",
+    "research_question": "A comprehensive review of graph learning methods in handling distribution shifts",
+    "motivation": "to stimulate future research and advancements in this area",
+    "novelty": "A comprehensive review of graph learning methods in handling distribution shifts",
+    "key_insight": "graph learning under distribution shifts",
+    "contributions": "A comprehensive review of graph learning methods in handling distribution shifts",
+    "key_findings": "A systematic review of graph learning methods in handling distribution shifts",
+    "future_work": "A comprehensive review of graph learning methods in handling distribution shifts"
+  }
+}

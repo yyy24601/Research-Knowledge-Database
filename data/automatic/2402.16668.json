@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2402.16668",
+  "doi": null,
+  "title": "Program-Based Strategy Induction for Reinforcement Learning",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "a38cce24b0e6b1cc3b66c7f3",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2402.16668v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.16668v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.16668",
+  "source_sha256": "1735e14bf10bd16aef24404501cbee2f9cf02c495808df95fb50bbe7a1b59d27",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Typical models of learning",
+    "motivation": "to explore the complexity of learning"
+  }
+}

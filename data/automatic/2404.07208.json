@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2404.07208",
+  "doi": null,
+  "title": "Uncertainty-guided annotation enhances segmentation with the human-in-the-loop",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "uncertainty"
+  ],
+  "paper_id": "a3bef8b79a76baa7d37bbb5f",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2404.07208v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.07208v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.07208",
+  "source_sha256": "02ede65727b84d0f02d908091023d6d875b99355bea11b8d3d8df6b140f0d1df",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "UGA improves DC by detecting uncertainty at the pixel level.",
+    "research_question": "a lymph node metastasis segmentation dataset",
+    "motivation": "to improve the Dice coefficient",
+    "conclusion": "UGA improved the Dice coefficient",
+    "key_findings": "UGA improved the Dice coefficient (DC)"
+  }
+}

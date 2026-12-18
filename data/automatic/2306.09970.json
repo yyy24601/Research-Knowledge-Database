@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2306.09970",
+  "doi": null,
+  "title": "Continual Adaptation of Vision Transformers for Federated Learning",
+  "year": 2024,
+  "venue": "TMLR",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "a56b18889f46ed48f92cfe1c",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2306.09970v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2306.09970v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2306.09970",
+  "source_sha256": "ec5dfc3071432450d3f4139263c792128ccfd88fb918416e4a2c43afa1f01613",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel generation and distillation scheme to consolidate client models at the server.",
+    "motivation": "to tackle forgetting and heterogeneity while minimizing overhead costs",
+    "key_findings": "Continual Federated Learning (CFL)"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2404.13185",
+  "doi": null,
+  "title": "Unlocking Robust Segmentation Across All Age Groups via Continual Learning",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "a25b0a54ed1e1858b649eff4",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2404.13185v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.13185v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.13185",
+  "source_sha256": "bb4e5766923a9d4a8861464b4654b0c5bf1e8fb5484791595f2e3648abe0f80f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Achieve good segmentation accuracy across all age groups",
+    "motivation": "to address age-dependent underperformance in CT",
+    "novelty": "Achieve high segmentation accuracy across all age groups",
+    "key_insight": "Achieving good segmentation accuracy across all age groups",
+    "contributions": "Achieve good segmentation accuracy across all age groups",
+    "methodology": "A deep learning model trained on adult data",
+    "key_findings": "Achieve high segmentation accuracy across all age groups"
+  }
+}

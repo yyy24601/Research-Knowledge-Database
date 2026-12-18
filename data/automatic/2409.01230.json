@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2409.01230",
+  "doi": null,
+  "title": "CoLaNET -- A Spiking Neural Network with Columnar Layered Architecture for Classification",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "9ece5f0608f5feea110f18d3",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2409.01230v6",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.01230v6",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.01230",
+  "source_sha256": "9e82a6e906a8c8773ddd4773773adcb1fa2b7f75f73666e118f5965232a5bcc1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel combination of anti-Hebbian and dopamine-modulated plasticity is proposed for a spiking neural network architecture.",
+    "research_problem": "spiking neural network architecture",
+    "research_question": "spiking neural network architecture",
+    "motivation": "a novel combination of anti-Hebbian and dopamine-modulated plasticity",
+    "novelty": "spiking neural network architecture",
+    "conclusion": "spiking neural network architecture",
+    "key_insight": "spiking neural network architecture",
+    "contributions": "spiking neural network architecture",
+    "methodology": "spiking neural network architecture",
+    "key_findings": "spiking neural network architecture"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2404.12526",
+  "doi": null,
+  "title": "Adaptive Memory Replay for Continual Learning",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "9ae599cca5a059eea3608556",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2404.12526v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.12526v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.12526",
+  "source_sha256": "181bef850621bce2e892077cbce791b88ac25b54d58685d0ae0bf717cf942dd2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "adaptive memory replay for continual learning",
+    "research_question": "a setting where memory is abundant",
+    "motivation": "to improve continuous learning",
+    "novelty": "adaptive memory replay for continual learning",
+    "research_gap": "adaptive memory replay for continual learning",
+    "key_insight": "adaptive memory replay for continual learning",
+    "contributions": "adaptive memory replay for continual learning",
+    "key_findings": "adaptive memory replay for continual learning"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2409.07829",
+  "doi": null,
+  "title": "Enabling Cost-Effective UI Automation Testing with Retrieval-Based LLMs: A Case Study in WeChat",
+  "year": 2024,
+  "venue": "Proceedings of the 39th IEEE/ACM International Conference on Automated Software Engineering",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "a0d4dbb748469f24448f4174",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2409.07829v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.07829v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.07829",
+  "source_sha256": "d111abf68593988ecf7044a40e7eee5219c96ad68e34e6b94b072f242cf431f0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the quality of mobile applications"
+  }
+}

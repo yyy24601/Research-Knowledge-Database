@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2402.02387",
+  "doi": null,
+  "title": "Brain-Body-Task Co-Adaptation can Improve Autonomous Learning and Speed of Bipedal Walking",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "a0898b17f48e749600190334",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2402.02387v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.02387v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.02387",
+  "source_sha256": "5226be0df148d5975d14684106de48531250b96c61352aa812889abc76d3a704",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to learn to walk",
+    "methodology": "A simple 3-layer neural network"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2406.18263",
+  "doi": null,
+  "title": "A Pre-trained Deep Potential Model for Sulfide Solid Electrolytes with Broad Coverage and High Accuracy",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "a4210821965a4c2906700325",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2406.18263v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.18263v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.18263",
+  "source_sha256": "e913f1a1f90110e75908150911d016b5770d7aba92b7dcc98ece049de43e9377",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A deep potential model for sulfide electrolytes with attention mechanism",
+    "motivation": "A pre-trained deep potential model for sulfide electrolytes with attention mechanism",
+    "conclusion": "DPA-SSE is a pre-trained deep potential model"
+  }
+}

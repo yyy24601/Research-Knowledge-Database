@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2410.10739",
+  "doi": null,
+  "title": "Balancing Continuous Pre-Training and Instruction Fine-Tuning: Optimizing Instruction-Following in LLMs",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "a2ebebbece17cc5bf4149bf3",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2410.10739v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2410.10739v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2410.10739",
+  "source_sha256": "64141c3c2ef531fcb019b6038812c060e7a8dbf49c46b66ed4121ed54e7a3088",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Continuous pre-training and instruction fine-tuning of large language models",
+    "novelty": "Continuous pre-training and instruction fine-tuning of large language models",
+    "conclusion": "Continuous pre-training and instruction fine-tuning of large language models",
+    "key_insight": "Continuous pre-training and instruction fine-tuning of large language models",
+    "contributions": "Continuous pre-training and instruction fine-tuning of large language models",
+    "key_findings": "Continuous pre-training and instruction fine-tuning of large language models"
+  }
+}

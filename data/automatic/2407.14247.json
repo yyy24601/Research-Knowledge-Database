@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2407.14247",
+  "doi": null,
+  "title": "Continual Learning for Adaptable Car-Following in Dynamic Traffic Environments",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "a2793d19caf50d682f4300f6",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2407.14247v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.14247v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.14247",
+  "source_sha256": "02426ef8a6dfd48f47bdbafcdb40e7c75f798dcd48bd034eb9fa6d4720c05880",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel car-following model based on continual learning that addresses catastrophic forgetting and improves performance in traffic scenarios.",
+    "research_problem": "A novel car-following model based on continual learning",
+    "research_question": "A novel car-following model based on continual learning",
+    "motivation": "to improve the performance of car-following models",
+    "research_gap": "A novel car-following model based on continual learning",
+    "key_insight": "A novel car-following model based on continual learning",
+    "contributions": "A novel car-following model based on continual learning"
+  }
+}

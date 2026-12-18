@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2404.04846",
+  "doi": null,
+  "title": "F-MALLOC: Feed-forward Memory Allocation for Continual Learning in Neural Machine Translation",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "9abd08fbd826acae62abe4cd",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2404.04846v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.04846v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.04846",
+  "source_sha256": "914d4144917828e5c4cb3a2b7616f45c6d173ca13fef2bf7bb06a5a9fe95cd58",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a Continual Learning method to address catastrophic forgetting in neural machine translation.",
+    "conclusion": "We propose a CL method, named $textbfF-MALLOC$ ($textbfF$eed-forward $textbfM$emory $text"
+  }
+}

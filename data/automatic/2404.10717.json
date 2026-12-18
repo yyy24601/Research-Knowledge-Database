@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2404.10717",
+  "doi": null,
+  "title": "Mixed Prototype Consistency Learning for Semi-supervised Medical Image Segmentation",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "9992519d0405eb902197b579",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2404.10717v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.10717v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.10717",
+  "source_sha256": "f0dbad3ff4ddad8d57094aa734acb01ce6426b2537f7b518c8e290a3051693eb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A mixed prototype consistency learning framework for semi-supervised medical image segmentation.",
+    "research_question": "The mixed prototype consistency learning framework",
+    "motivation": "to improve the expressiveness of prototypes",
+    "conclusion": "The code will be released soon",
+    "key_insight": "Mixed Prototype Consistency Learning",
+    "contributions": "Mixed Prototype Consistency Learning",
+    "methodology": "Mixed Prototype Consistency Learning",
+    "key_findings": "The Mixed Prototype Consistency Learning framework"
+  }
+}

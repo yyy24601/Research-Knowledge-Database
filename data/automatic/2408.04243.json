@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2408.04243",
+  "doi": null,
+  "title": "MU-MAE: Multimodal Masked Autoencoders-Based One-Shot Learning",
+  "year": 2024,
+  "venue": "IEEE 7th International Conference on Multimedia Information Processing and Retrieval (MIPR)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "a5440e90440355d9b328aa99",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2408.04243v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2408.04243v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2408.04243",
+  "source_sha256": "16b3879cb5a871e3d8122fce5fe7a052da1b761c3cbe8996ac5cadab34e510a8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose Multimodal Masked Autoencoders-Based One-Shot Learning (Mu-MAE) for multimodal classification of multimodal data.",
+    "research_problem": "Multimodal Masked Autoencoders-Based One-Shot Learning",
+    "research_question": "A novel approach to one-shot multimodal classification",
+    "motivation": "to improve accuracy in human activity recognition",
+    "novelty": "We propose Multimodal Masked Autoencoders-Based One-Shot Learning (Mu-MAE) that leverages a multimodal masked autoencoder with a synchronized masking strategy",
+    "conclusion": "We propose Multimodal Masked Autoencoders-Based One-Shot Learning (Mu-MAE) to improve accuracy in multimodal recognition by leveraging multimodal sensors and wearable sensors.",
+    "key_insight": "Multimodal Masked Autoencoders-Based One-Shot Learning",
+    "contributions": "Multimodal Masked Autoencoders-Based One-Shot Learning",
+    "methodology": "Multimodal Masked Autoencoders-Based One-Shot Learning",
+    "key_findings": "80.17% accuracy for five-way one-shot multimodal classification"
+  }
+}

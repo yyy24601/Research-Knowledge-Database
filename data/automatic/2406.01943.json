@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2406.01943",
+  "doi": null,
+  "title": "Enhancing Trust in LLMs: Algorithms for Comparing and Interpreting LLMs",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "9b8c62db2a250818c957956e",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2406.01943v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.01943v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.01943",
+  "source_sha256": "b8d19ffb37aa78515407dc0aec9f1d3d189fcd867a38e5cc3d5d749c18f16e33",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A framework for evaluating large language models.",
+    "research_problem": "A framework for evaluating large language models",
+    "research_question": "A framework for evaluating Large Language Models",
+    "motivation": "A framework for evaluating large language models",
+    "novelty": "A framework for evaluating large language models",
+    "key_insight": "A framework for evaluating large language models",
+    "contributions": "Enhanced transparency, guide development, and establish user trust",
+    "methodology": "A framework for evaluating Large Language Models",
+    "key_findings": "A framework for evaluating large language models"
+  }
+}

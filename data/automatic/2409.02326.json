@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2409.02326",
+  "doi": null,
+  "title": "Arctic-SnowCoder: Demystifying High-Quality Data in Code Pretraining",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "9dae45397f4d4cfb42646cfa",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2409.02326v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.02326v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.02326",
+  "source_sha256": "9f28c617d6a9d0625ea484085530b22bd17d2a5eaef1a494ec0f2ae16b43a5f1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "The precise definition of \"high-quality\" remains underexplored.",
+    "research_question": "The precise definition of \"high-quality\" remains underexplored.",
+    "motivation": "to provide a data-efficient base code model",
+    "novelty": "Arctic-SnowCoder-1.3B beats StarCoderBase-3B pretrained on 1T tokens",
+    "research_gap": "The precise definition of \"high-quality\" remains underexplored.",
+    "key_insight": "Arctic-SnowCoder-1.3B",
+    "contributions": "Arctic-SnowCoder-1.3B is a data-efficient base code model",
+    "methodology": "Arctic-SnowCoder-1.3B"
+  }
+}

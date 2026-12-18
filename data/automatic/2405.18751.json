@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2405.18751",
+  "doi": null,
+  "title": "On the Limits of Multi-modal Meta-Learning with Auxiliary Task Modulation Using Conditional Batch Normalization",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "meta-learning"
+  ],
+  "paper_id": "99f2ff5d6834e9d66230d1d5",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2405.18751v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.18751v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.18751",
+  "source_sha256": "fd673c45e345e0e5b9e2697afa6444964209f6f819a78b9912ace9c37e3fb74d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A multi-modal architecture for few-shot classification",
+    "conclusion": "We find that the improvements do not reproduce across benchmarks.",
+    "key_insight": "A multi-modal architecture for few-shot classification",
+    "contributions": "A Multi-Modal Architecture for Few-Shot Learning",
+    "methodology": "A multi-modal architecture for few-shot learning",
+    "future_work": "A multi-modal architecture for few-shot classification"
+  }
+}

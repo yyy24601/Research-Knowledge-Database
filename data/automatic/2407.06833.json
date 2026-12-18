@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2407.06833",
+  "doi": null,
+  "title": "Training-free CryoET Tomogram Segmentation",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "a868f1dab5812a3b39d37b53",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2407.06833v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.06833v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.06833",
+  "source_sha256": "ac554806c03246cfec647a6cd55a29f09b0bfae444594667a5660cd7341c7dd0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Cryogenic Electron Tomography (CryoET)",
+    "motivation": "to improve the quality of Cryogenic Electron Tomography",
+    "contributions": "Cryogenic Electron Tomography (CryoET)"
+  }
+}

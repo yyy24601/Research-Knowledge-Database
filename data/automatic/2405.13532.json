@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2405.13532",
+  "doi": null,
+  "title": "What Makes Good Few-shot Examples for Vision-Language Models?",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "a386b0f83eefb43486456574",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2405.13532v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.13532v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.13532",
+  "source_sha256": "63befae1ffbfa9f744829ee298a606ce1e3633a2d7d3111753ca179bc1edc842",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new method for identifying informative examples for labeling in few-shot training.",
+    "research_problem": "Achieving a meticulous selection of few-shot training examples",
+    "motivation": "To enhance the potential of existing few-shot prompt learning methodologies",
+    "conclusion": "We propose two innovative selection methods for few-shot training examples",
+    "key_insight": "A new method for identifying informative examples for labeling",
+    "contributions": "Achieving a more effective selection of few-shot training examples",
+    "methodology": "Representativeness (REPRE) and Gaussian Monte Carlo (Montecarlo)",
+    "key_findings": "Achieving a meticulous selection of training examples"
+  }
+}

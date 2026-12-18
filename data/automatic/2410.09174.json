@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2410.09174",
+  "doi": null,
+  "title": "Context-Aware SQL Error Correction Using Few-Shot Learning -- A Novel Approach Based on NLQ, Error, and SQL Similarity",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "a07416a890b9543b7ce6a6f1",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2410.09174v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2410.09174v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2410.09174",
+  "source_sha256": "35e0e8b4862912e647e54fd49d29d1416759d6fe67abbb2a9abb9d5770b23fbe",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A few-shot learning-based approach for error correction in SQL generation.",
+    "research_problem": "A few-shot learning-based approach for error correction in SQL generation",
+    "research_question": "A few-shot learning-based approach for error correction in SQL generation",
+    "motivation": "A few-shot learning-based approach for error correction in SQL generation",
+    "novelty": "A few-shot learning-based approach for error correction in SQL generation",
+    "conclusion": "A few-shot learning-based approach for error correction in SQL generation",
+    "research_gap": "A few-shot learning-based approach for error correction in SQL generation",
+    "key_insight": "A few-shot learning-based approach for error correction in SQL generation",
+    "contributions": "A few-shot learning-based approach for error correction in SQL generation",
+    "methodology": "A few-shot learning-based approach for error correction in SQL generation",
+    "key_findings": "A few-shot learning-based approach for error correction in SQL generation"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2405.13219",
+  "doi": null,
+  "title": "How Reliable AI Chatbots are for Disease Prediction from Patient Complaints?",
+  "year": 2024,
+  "venue": "IEEE International Conference on Information Reuse and Integration for Data Science (IRI)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "a76d55c60979b2a1b238e95d",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2405.13219v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.13219v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.13219",
+  "source_sha256": "03dbf092fc3b0a495701d419f6723e9599a4c7dde54f5eb74f7871e477665215",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A study of the reliability of AI chatbots in predicting diseases from patient complaints in the emergency department.",
+    "research_problem": "AI chatbots leveraging Large Language Models",
+    "research_question": "predicting diseases from patient complaints in the emergency department",
+    "motivation": "to automate patient interactions and aid clinical decision-making",
+    "conclusion": "The accuracy of AI chatbots is not sufficient for critical medical decision-making",
+    "key_insight": "A study on the reliability of AI chatbots in predicting diseases from patient complaints in the emergency department.",
+    "contributions": "reliability for disease prediction"
+  }
+}

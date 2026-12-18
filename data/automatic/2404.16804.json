@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2404.16804",
+  "doi": null,
+  "title": "AAPL: Adding Attributes to Prompt Learning for Vision-Language Models",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "9b53129b4e2a875d003c3d22",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2404.16804v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.16804v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.16804",
+  "source_sha256": "379c2dbd67c2a3737b61607e380ea90282cf3273194d0968a86439d2216d5c57",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to address the problem of bias in learnable prompts",
+    "novelty": "A new mechanism called \"Adding Attributes to Prompt Learning\"",
+    "contributions": "A novel mechanism called \"Adding Attributes to Prompt Learning\""
+  }
+}

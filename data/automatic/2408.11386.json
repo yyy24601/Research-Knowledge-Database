@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2408.11386",
+  "doi": "10.1007/978-3-031-78338-8_18",
+  "title": "Unlocking Sustainability Compliance: Characterizing the EU Taxonomy for Business Process Management",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "a6441e38b4aff79e8d79e7c6",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2408.11386v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2408.11386v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2408.11386",
+  "source_sha256": "c6900b6f428d355f32bcf756a0dabe3acb2d45513e2d24a10edb6c8487ac704c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "The taxonomy of sustainable activities",
+    "research_question": "Whether business process executions adhere to regulatory constraints",
+    "motivation": "to promote sustainable business practices",
+    "key_insight": "the taxonomy of sustainable activities"
+  }
+}

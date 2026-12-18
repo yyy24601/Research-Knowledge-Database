@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2405.13650",
+  "doi": "10.1051/0004-6361/202346426",
+  "title": "Identifying type II quasars at intermediate redshift with few-shot learning photometric classification",
+  "year": 2024,
+  "venue": "Astronomy &amp; Astrophysics",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "9d077f5e6d90793fc51fbdfe",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2405.13650v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.13650v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.13650",
+  "source_sha256": "8419ba0eb28f2f059b7fc09dc2b40838cbed05930721b0fd7f03c5abd79783d6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Identification and classification of rare objects in the redshift desert",
+    "methodology": "A few-shot learning approach"
+  }
+}

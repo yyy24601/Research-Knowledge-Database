@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2404.10591",
+  "doi": null,
+  "title": "Learning Symbolic Task Representation from a Human-Led Demonstration: A Memory to Store, Retrieve, Consolidate, and Forget Experiences",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "online-learning"
+  ],
+  "paper_id": "a04df55b65719c7be12aeb2e",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2404.10591v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.10591v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.10591",
+  "source_sha256": "fda19a8bf726ff43dd8b2600b20b8b79a607396b3ff48a68070986346ec0a1a3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A symbolic learning framework inspired by cognitive-like memory functionalities",
+    "research_question": "A symbolic learning framework inspired by cognitive-like memory functionalities",
+    "motivation": "A symbolic learning framework inspired by cognitive-like memory functionalities",
+    "novelty": "A symbolic learning framework inspired by cognitive-like memory functionalities",
+    "conclusion": "A symbolic learning framework inspired by cognitive-like memory functionalities",
+    "key_insight": "A symbolic learning framework inspired by cognitive-like memory functionalities",
+    "contributions": "A symbolic learning framework inspired by cognitive-like memory functionalities",
+    "methodology": "A symbolic learning framework inspired by cognitive-like memory functionalities",
+    "key_findings": "A symbolic learning framework inspired by cognitive-like memory functionalities"
+  }
+}

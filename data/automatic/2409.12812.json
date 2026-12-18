@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2409.12812",
+  "doi": null,
+  "title": "Towards Interactive and Learnable Cooperative Driving Automation: a Large Language Model-Driven Decision-Making Framework",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "a485f72ee9d513bbb441ef60",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2409.12812v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.12812v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.12812",
+  "source_sha256": "2c399a50be467bf90f6ae4e3715575a28133e83ab5dc0965a44cc86632318c16",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "CoDrivingLLM is interactive and learnable LLM-driven cooperative driving framework"
+  }
+}

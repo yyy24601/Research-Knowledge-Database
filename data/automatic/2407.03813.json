@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2407.03813",
+  "doi": null,
+  "title": "PECTP: Parameter-Efficient Cross-Task Prompts for Incremental Vision Transformer",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "9b85d1409e8deb3e5d4e59e4",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2407.03813v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.03813v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.03813",
+  "source_sha256": "21e7b70ca3d0b1cbe1cf2a61adb7383c33cb68f91df2f85fb0d02932f0bc2f79",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Parameter-Efficient Cross-Task Prompt",
+    "research_question": "Parameter-Efficient Cross-Task Prompt",
+    "motivation": "to learn deep models on sequential tasks continuously",
+    "novelty": "Parameter-Efficient Cross-Task Prompt",
+    "conclusion": "Parameter-Efficient Cross-Task Prompt",
+    "key_insight": "Parameter-Efficient Cross-Task Prompt",
+    "contributions": "Parameter-Efficient Cross-Task Prompt",
+    "methodology": "Parameter-Efficient Cross-Task Prompt",
+    "key_findings": "Parameter-Efficient Cross-Task Prompt"
+  }
+}

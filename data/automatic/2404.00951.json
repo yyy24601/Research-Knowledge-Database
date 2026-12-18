@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2404.00951",
+  "doi": null,
+  "title": "Adapting CSI-Guided Imaging Across Diverse Environments: An Experimental Study Leveraging Continuous Learning",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "99b121f86b25feed056f089f",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2404.00951v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.00951v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.00951",
+  "source_sha256": "aebe1c184e1e4f503a0545e93c4a417e749d2c868babe717a572e80446421d13",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "CSI-Imager's adaptability to changing environments",
+    "research_problem": "CSI-guided imaging to maintain accurate imaging performance through Continuous Learning",
+    "research_question": "CSI-Imager's adaptability in dynamically changing settings",
+    "conclusion": "CSI-Imager's adaptability to maintain accurate imaging performance through Continuous Learning",
+    "contributions": "CSI-guided imaging to maintain accurate imaging performance through Continuous Learning",
+    "key_findings": "CSI-Imager's adaptability in dynamically changing settings"
+  }
+}

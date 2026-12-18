@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2403.14353",
+  "doi": "10.1109/isca59077.2024.00093",
+  "title": "DaCapo: Accelerating Continuous Learning in Autonomous Systems for Video Analytics",
+  "year": 2024,
+  "venue": "ACM/IEEE 51st Annual International Symposium on Computer Architecture (ISCA)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "9c3f67f7e83bbf6ebdc396c4",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2403.14353v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.14353v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.14353",
+  "source_sha256": "c9b03115ecba60e6575c85081116f29803166e9418143193911ea324688bd83e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the performance of continuous learning",
+    "research_gap": "state-of-the-art continuous learning systems"
+  }
+}
