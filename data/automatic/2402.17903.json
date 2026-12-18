@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2402.17903",
+  "doi": "10.1145/3613904.3642587",
+  "title": "Surgment: Segmentation-enabled Semantic Search and Creation of Visual Question and Feedback to Support Video-Based Surgery Learning",
+  "year": 2024,
+  "venue": "Proceedings of the CHI Conference on Human Factors in Computing Systems",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "380d7f1e3fe30f2346243de4",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2402.17903v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.17903v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.17903",
+  "source_sha256": "e66cd0929b21e1a104d6e6372b6d9eec041d4342bf8dc026a85d5c3078ea368a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To enrich the video-based surgery learning experience"
+  }
+}

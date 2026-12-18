@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2411.02810",
+  "doi": null,
+  "title": "Leveraging Vision-Language Models for Manufacturing Feature Recognition in CAD Designs",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "3965cbfb2fda7d074e065fa3",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2411.02810v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2411.02810v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2411.02810",
+  "source_sha256": "c00547879a0f35f58742c5ceef5785e42e5b8e8efc8cb5f932860577aa968808",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A vision-language model for automated feature recognition in CAD designs",
+    "research_problem": "Vision-language models for automating feature recognition in CAD designs",
+    "research_question": "A vision-language model for automating feature recognition in CAD designs",
+    "motivation": "Aim to automate feature recognition in CAD designs",
+    "novelty": "A vision-language model for automated feature recognition in CAD designs",
+    "conclusion": "A vision-language model for automated feature recognition in CAD designs",
+    "research_gap": "A vision-language model for automated feature recognition in CAD designs",
+    "contributions": "Visual language models for automatic feature recognition"
+  }
+}

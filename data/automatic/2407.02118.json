@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2407.02118",
+  "doi": null,
+  "title": "Breaking Language Barriers: Cross-Lingual Continual Pre-Training at Scale",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "340f3247be04f365d50213c9",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2407.02118v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.02118v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.02118",
+  "source_sha256": "ed468f7875c0bbb273b6e1f947a5eecdeec9f6977946d71dbac19e2025652721",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a continuous pretraining approach to constructing large language models at scale.",
+    "research_problem": "A method to train LLMs at scale",
+    "research_question": "A method that effectively mitigates catastrophic forgetting in CPT",
+    "motivation": "To explore the transferability of Large Language Models at scale for the research community",
+    "novelty": "A method that effectively mitigates catastrophic forgetting in LLMs at scale",
+    "conclusion": "We propose a continuous pretraining approach to constructing large language models at scale.",
+    "research_gap": "A method that effectively mitigates catastrophic forgetting in LLMs at scale",
+    "key_insight": "A method to train LLMs at scale",
+    "contributions": "Transferability of Large Language Models at Scale",
+    "key_findings": "We propose a new approach to constructing large language models by continually pretraining from existing pretrained LLMs."
+  }
+}

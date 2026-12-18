@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2403.07342",
+  "doi": null,
+  "title": "Rethinking ASTE: A Minimalist Tagging Scheme Alongside Contrastive Learning",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "357915e0fbd2575e9a193e19",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2403.07342v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.07342v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.07342",
+  "source_sha256": "139c24c8bfaace79844341f75f5a6c950cbb8faf56b27c9256e76204e33301b4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel tagging scheme and contrastive learning approach to mitigate the complexity of Aspect Sentiment Triplet Extraction",
+    "research_problem": "Aspect Sentiment Triplet Extraction",
+    "research_question": "Aspect Sentiment Triplet Extraction",
+    "motivation": "Aspect Sentiment Triplet Extraction",
+    "novelty": "Similar or superior performance",
+    "conclusion": "Aspect Sentiment Triplet Extraction",
+    "key_insight": "Aspect Sentiment Triplet Extraction",
+    "contributions": "Aspect Sentiment Triplet Extraction",
+    "methodology": "Aspect Sentiment Triplet Extraction"
+  }
+}

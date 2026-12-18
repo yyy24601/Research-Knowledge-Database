@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2405.09922",
+  "doi": null,
+  "title": "Cross-sensor self-supervised training and alignment for remote sensing",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "37b069235f2279eaecaf7b1e",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2405.09922v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.09922v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.09922",
+  "source_sha256": "6e0a57f985820a949d19899d482ff5fd2f009a3814e44ab91f0dd5f0530d56d5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a self-supervised training loss for X-STARS, which can be applied to large models, or to adapt large models pretrained on low-resolution EO data to new high-resolution sensors.",
+    "research_problem": "cross-sensor self-supervised training and alignment for remote sensing"
+  }
+}

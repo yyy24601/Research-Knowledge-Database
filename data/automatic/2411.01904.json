@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2411.01904",
+  "doi": "10.1109/bigdata62323.2024.10825220",
+  "title": "FPPL: An Efficient and Non-IID Robust Federated Continual Learning Framework",
+  "year": 2024,
+  "venue": "IEEE International Conference on Big Data (BigData)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "35583f20904737335b0ff9dd",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2411.01904v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2411.01904v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2411.01904",
+  "source_sha256": "c536bb3e6d4929eca4f324d6390d950dd7a5ce0850ab17693e726074c9f95fca",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A non-IID robust federated continual learning framework is proposed.",
+    "research_question": "The FPPL framework is efficient and non-IID robust federated continual learning framework",
+    "conclusion": "The FPPL framework is efficient and non-IID robust",
+    "key_insight": "Federated Prototype-Augmented Prompt Learning",
+    "contributions": "efficient and non-IID robust federated continual learning framework",
+    "methodology": "Federated Prototype-Augmented Prompt Learning",
+    "key_findings": "The FPPL framework is efficient and non-IID robust"
+  }
+}

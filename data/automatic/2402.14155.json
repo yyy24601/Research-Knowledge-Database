@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2402.14155",
+  "doi": null,
+  "title": "Can Similarity-Based Domain-Ordering Reduce Catastrophic Forgetting for Intent Recognition?",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "3223c3bfceff630ea2c51947",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2402.14155v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.14155v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.14155",
+  "source_sha256": "99c19cddbc88a21a161d4388edb32aaa8ce9151baa5496e45a5b57119db8453d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "The impact of domain ordering on the CL performance of a generative intent recognition model",
+    "motivation": "to improve the CL performance of a generative intent recognition model"
+  }
+}

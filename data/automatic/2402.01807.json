@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2402.01807",
+  "doi": null,
+  "title": "AOC-IDS: Autonomous Online Framework with Contrastive Learning for Intrusion Detection",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "36af6f623bd52b5ab151e591",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2402.01807v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.01807v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.01807",
+  "source_sha256": "25c361002650774709eabfe75564d44c7f4f5d6ed4d988449f6d4bd9cb97463f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "AOC-IDS is a novel online intrusion detection system that features an autonomous anomaly detection module and a labor-free online framework for continual adaptation."
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2402.03749",
+  "doi": null,
+  "title": "Vision Superalignment: Weak-to-Strong Generalization for Vision Foundation Models",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "meta-learning"
+  ],
+  "paper_id": "30ca1b4a9859afc208f1f4a0",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2402.03749v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.03749v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.03749",
+  "source_sha256": "d9e8f2c1609be987a0cd567da546a181881aab185bbdd9c126fe1a5daa46f872",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel loss function for weak-to-strong supervision.",
+    "research_problem": "weak-to-strong generalization",
+    "research_question": "weak-to-strong generalization",
+    "motivation": "to enhance the capabilities of vision foundation models beyond the former's limits",
+    "novelty": "weak-to-strong generalization",
+    "key_insight": "weak-to-strong generalization",
+    "contributions": "weak-to-strong generalization",
+    "methodology": "weak-to-strong generalization",
+    "key_findings": "weak-to-strong generalization"
+  }
+}

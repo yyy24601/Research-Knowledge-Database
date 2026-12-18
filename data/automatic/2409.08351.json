@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2409.08351",
+  "doi": "10.1007/978-3-031-71167-1_8",
+  "title": "Bayesian Inverse Graphics for Few-Shot Concept Learning",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "3680b40ffcb5df5a86be10e4",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2409.08351v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.08351v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.08351",
+  "source_sha256": "afa916f4d068585c96781d7d9684647bdfd2cf2aed546877868201b51673c716",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Bayesian model of perception",
+    "motivation": "A Bayesian model of perception",
+    "key_insight": "Bayesian model of perception",
+    "contributions": "Bayesian model of perception",
+    "methodology": "Bayesian model of perception"
+  }
+}

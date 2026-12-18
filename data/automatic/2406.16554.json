@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2406.16554",
+  "doi": null,
+  "title": "LLaMA-MoE: Building Mixture-of-Experts from LLaMA with Continual Pre-training",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model",
+    "modular"
+  ],
+  "paper_id": "33da04de1b5e8b1b2f8d1293",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2406.16554v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.16554v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.16554",
+  "source_sha256": "c4cf919185379e324ef67c7d410e44ca62c2a1819c8b75c69e042be6e8fc20c4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We investigate building MoE models from existing dense large language models.",
+    "research_problem": "We investigate building MoE models from existing dense large language models",
+    "research_question": "We investigate building MoE models from existing dense large language models",
+    "motivation": "to build a model from existing dense large language models",
+    "novelty": "LLaMA-2 7B model",
+    "conclusion": "We investigate building MoE models from existing dense large language models.",
+    "research_gap": "LLaMA-2 7B model",
+    "key_insight": "LLaMA-2 7B model",
+    "contributions": "We investigate building MoE models from existing dense large language models",
+    "methodology": "LLaMA-2 7B model",
+    "key_findings": "We investigate building MoE models from existing dense large language models."
+  }
+}

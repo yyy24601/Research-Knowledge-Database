@@ -1,0 +1,38 @@
+{
+  "arxiv_id": null,
+  "doi": "10.23919/date58400.2024.10546889",
+  "title": "Resource-Efficient Heterogenous Federated Continual Learning on Edge",
+  "year": 2024,
+  "venue": "Design, Automation &amp;amp; Test in Europe Conference &amp;amp; Exhibition (DATE)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "0a1d482aca13a63932e4660a",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://www.semanticscholar.org/paper/ae589eb78eac3eb430a13f1e6b6a3ba6359378b1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/ae589eb78eac3eb430a13f1e6b6a3ba6359378b1",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "ae589eb78eac3eb430a13f1e6b6a3ba6359378b1",
+  "source_sha256": "4a626b091cda6338063039064369e4b6e6477b7bafd43740fe279016a14a602f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A resource-efficient heterogeneous FCL framework is proposed.",
+    "research_problem": "a resource-efficient heterogeneous FCL framework",
+    "research_question": "A resource-efficient heterogeneous FCL framework",
+    "motivation": "to address catastrophic forgetting",
+    "conclusion": "A resource-efficient heterogeneous FCL framework",
+    "research_gap": "A resource-efficient heterogeneous FCL framework",
+    "key_insight": "A resource-efficient heterogeneous FCL framework",
+    "contributions": "A resource-efficient heterogeneous FCL framework",
+    "methodology": "A resource-efficient heterogeneous FCL framework",
+    "key_findings": "A resource-efficient heterogeneous FCL framework"
+  }
+}

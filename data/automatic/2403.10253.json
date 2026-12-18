@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2403.10253",
+  "doi": null,
+  "title": "Open Continual Feature Selection via Granular-Ball Knowledge Transfer",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "transfer"
+  ],
+  "paper_id": "32dadf6dcc5679b069b2ef46",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2403.10253v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.10253v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.10253",
+  "source_sha256": "8774474fcd4aae610945596c052d03f36fdcbbe3e58196f00fa349259d41c901",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel framework for continual feature selection in data preprocessing",
+    "research_problem": "A novel framework for continual feature selection in data preprocessing",
+    "research_question": "A novel framework for continual feature selection in data preprocessing",
+    "motivation": "A novel framework for continual feature selection in data preprocessing",
+    "novelty": "A novel framework for continual feature selection in data preprocessing",
+    "conclusion": "A novel framework for continual feature selection in data preprocessing",
+    "key_insight": "A novel framework for continual feature selection",
+    "contributions": "A novel framework for continual feature selection",
+    "key_findings": "A novel framework for continual feature selection in data preprocessing"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2404.07965",
+  "doi": null,
+  "title": "Rho-1: Not All Tokens Are What You Need",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "360ddbe571274eb11acf4928",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2404.07965v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.07965v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.07965",
+  "source_sha256": "7498240e6038f1cc04e19b4bc558fe66fd271c79b9da0200404860e2c95b971b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new language model called Rho-1, which uses selective language modeling to learn to predict every next token in a corpus.",
+    "research_problem": "A new language model pre-training",
+    "research_question": "We introduce a new language model called Rho-1.",
+    "motivation": "We propose a new language model called Rho-1.",
+    "conclusion": "We introduce a new language model called Rho-1.",
+    "research_gap": "A new language model called Rho-1",
+    "key_insight": "A new language model called Rho-1",
+    "contributions": "We introduce a new language model called Rho-1.",
+    "methodology": "A new language model called Rho-1",
+    "key_findings": "We propose a new language model called Rho-1."
+  }
+}

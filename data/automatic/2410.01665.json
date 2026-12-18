@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2410.01665",
+  "doi": "10.1016/j.jocmr.2025.101967",
+  "title": "Towards a vision foundation model for comprehensive assessment of Cardiac MRI",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "37c6a1641dc8a4e0e3e21ad0",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2410.01665v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2410.01665v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2410.01665",
+  "source_sha256": "6f628211fcbca8887d120a3569b0016ee0a0b6f928f7c1aa1c3aae5f3e86de7b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A vision foundation model trained for CMR assessment",
+    "research_problem": "A vision foundation model trained for CMR assessment",
+    "research_question": "A vision foundation model trained for CMR assessment",
+    "novelty": "A vision foundation model trained for CMR assessment",
+    "research_gap": "A vision foundation model trained for CMR assessment",
+    "key_insight": "A vision foundation model trained for CMR assessment",
+    "contributions": "A self-supervised vision foundation model for CMR assessment",
+    "methodology": "A vision foundation model trained for CMR assessment",
+    "key_findings": "Improved accuracy and robustness across all tasks"
+  }
+}

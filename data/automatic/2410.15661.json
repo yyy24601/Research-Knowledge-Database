@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2410.15661",
+  "doi": "10.18653/v1/2024.emnlp-main.1176",
+  "title": "Scalable Data Ablation Approximations for Language Models through Modular Training and Merging",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "modular"
+  ],
+  "paper_id": "314381d475b155d8916f2e09",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2410.15661v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2410.15661v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2410.15661",
+  "source_sha256": "b1142f909e8eac86519046cfbc5f8fea677bc5a1611ac4a9ce32ee192744d4ad",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve model performance",
+    "key_insight": "A method for approximating data ablations",
+    "methodology": "A method for approximating data ablations"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2407.01531",
+  "doi": null,
+  "title": "Sparse Diffusion Policy: A Sparse, Reusable, and Flexible Policy for Robot Learning",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "compression"
+  ],
+  "paper_id": "38c4ca6fd6c3da3f5e0f1148",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2407.01531v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.01531v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.01531",
+  "source_sha256": "fb051cb819dd587e2cec81f675a68cda178e6ca571f07ca1847a12a60ab6506e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Sparse Diffusion Policy (SDP) is a novel policy for multitasking and continuous learning."
+  }
+}

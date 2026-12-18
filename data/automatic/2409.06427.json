@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2409.06427",
+  "doi": null,
+  "title": "GeMuCo: Generalized Multisensory Correlational Model for Body Schema Learning",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "3226fc217d78d77e17b6c887",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2409.06427v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.06427v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.06427",
+  "source_sha256": "ce9fdca45909f803ba89c4603cc50e02acc0a9ef9bc3ab4ea996f5bfb148b498",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A Generalized Multisensory Correlational Model (GeMuCo) is proposed to improve the control of robots.",
+    "research_problem": "A Generalized Multisensory Correlational Model (GeMuCo)",
+    "research_question": "We propose a Generalized Multisensory Correlational Model (GeMuCo)",
+    "motivation": "to learn the relationship between sensation and motion in their own bodies",
+    "conclusion": "We propose a Generalized Multisensory Correlational Model (GeMuCo)",
+    "key_insight": "Generalized Multisensory Correlational Model",
+    "contributions": "A Generalized Multisensory Correlational Model",
+    "key_findings": "We propose a Generalized Multisensory Correlational Model (GeMuCo)"
+  }
+}

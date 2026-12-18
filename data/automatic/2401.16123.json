@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2401.16123",
+  "doi": null,
+  "title": "Looking for a better fit? An Incremental Learning Multimodal Object Referencing Framework adapting to Individual Drivers",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "3819a30aaa9a2907ffaba22b",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2401.16123v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2401.16123v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2401.16123",
+  "source_sha256": "eab8cfb11002bf1afc4e588e064b6b7d226610236c24f23f410ceb2043bcaf0e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel incremental learning approach for multimodal gestural interfaces.",
+    "motivation": "to improve driver experience, safety, and convenience"
+  }
+}

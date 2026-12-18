@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2410.00260",
+  "doi": null,
+  "title": "DoPAMine: Domain-specific Pre-training Adaptation from seed-guided data Mining",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "3331506879856583d4fd06e8",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2410.00260v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2410.00260v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2410.00260",
+  "source_sha256": "450d441f55365c94f841b84f82c2785369785a1f568b5a37eb3a7ec03d59ae5c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "DoPAMine:Domain-specific Pre-training Adaptation from seed-guided data Mining",
+    "research_question": "DoPAMine:Domain-specific Pre-training Adaptation from seed-guided data Mining",
+    "motivation": "to mine domain specific training data from a large data corpus",
+    "novelty": "DoPAMine:Domain-specific Pre-training Adaptation from seed-guided data Mining",
+    "key_insight": "DoPAMine:Domain-specific Pre-training Adaptation from seed-guided data Mining",
+    "contributions": "DoPAMine:Domain-specific Pre-training Adaptation from seed-guided data Mining",
+    "methodology": "DoPAMine:Domain-specific Pre-training Adaptation from seed-guided data Mining"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2403.12675",
+  "doi": null,
+  "title": "Pragmatic Competence Evaluation of Large Language Models for the Korean Language",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "35b70fc1a8b0cb8060bedf93",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2403.12675v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.12675v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.12675",
+  "source_sha256": "aaa1938d3fee0b04c3e6620154d826cc2299b79be0587e4dee52cf4d34ae440d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A pragmatic evaluation of large language models in Korean.",
+    "research_problem": "A pragmatic evaluation of Large Language Models",
+    "motivation": "to evaluate large language models",
+    "conclusion": "The GPT-4 leads in MCQs and OEQs, closely followed by HyperCLOVA X.",
+    "contributions": "A pragmatic evaluation of large language models"
+  }
+}

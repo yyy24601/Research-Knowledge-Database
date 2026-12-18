@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2408.17433",
+  "doi": null,
+  "title": "DARES: Depth Anything in Robotic Endoscopic Surgery with Self-supervised Vector-LoRA of the Foundation Model",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model",
+    "parameter-efficient"
+  ],
+  "paper_id": "34f13e8e8219ab9e5627f19a",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2408.17433v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2408.17433v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2408.17433",
+  "source_sha256": "68cc342e0acae996fa92554b37086d8378da0600ed17aa333a9f3f0550c00ded",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Depth Anything in Robotic Endoscopic Surgery (DARES) is a novel approach to self-supervised monocular depth estimation in robotic-assisted surgery.",
+    "research_problem": "Depth Anything in Robotic Endoscopic Surgery",
+    "research_question": "Depth Anything in Robotic Endoscopic Surgery",
+    "motivation": "Depth Anything in Robotic Endoscopic Surgery",
+    "novelty": "Depth Anything in Robotic Endoscopic Surgery",
+    "conclusion": "Depth Anything in Robotic Endoscopic Surgery",
+    "key_insight": "Vector Low-Rank Adaptation",
+    "contributions": "Depth Anything in Robotic Endoscopic Surgery",
+    "methodology": "Depth Anything in Robotic Endoscopic Surgery",
+    "key_findings": "Depth Anything in Robotic Endoscopic Surgery"
+  }
+}

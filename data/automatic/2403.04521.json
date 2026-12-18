@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2403.04521",
+  "doi": null,
+  "title": "Uncertainty-Aware Relational Graph Neural Network for Few-Shot Knowledge Graph Completion",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "36d9822eafa55e60346f718e",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2403.04521v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.04521v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.04521",
+  "source_sha256": "122aa09be18207ba5a8f8ddd8c124a72096f584fe07176dd5e2cdfb58260c0a0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel uncertainty-aware few-shot knowledge graph completion framework",
+    "motivation": "To improve the accuracy of few-shot knowledge graph completion",
+    "novelty": "A novel uncertainty-aware few-shot knowledge graph completion framework",
+    "research_gap": "A novel uncertainty-aware few-shot knowledge graph completion framework",
+    "key_insight": "A novel uncertainty-aware few-shot knowledge graph completion framework",
+    "contributions": "A novel uncertainty-aware few-shot knowledge graph completion framework",
+    "methodology": "A novel uncertainty-aware few-shot knowledge graph completion framework"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2404.13148",
+  "doi": null,
+  "title": "BACS: Background Aware Continual Semantic Segmentation",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "370fa2b7459e87a0be1b9b41",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2404.13148v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.13148v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.13148",
+  "source_sha256": "b1d206199d46e5b37680788c88d8a5ef3d0918820c1b28960d4c2434ca1dd890",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A Backward Background Shift Detector",
+    "motivation": "A Backward Background Shift Detector",
+    "novelty": "A Backward Background Shift Detector",
+    "conclusion": "A Backward Background Shift Detector",
+    "research_gap": "Continual Semantic Segmentation (CSS) suffers from the inherent ambiguity of the background",
+    "key_insight": "Backward Background Shift Detector",
+    "contributions": "A Backward Background Shift Detector",
+    "methodology": "A Backward Background Shift Detector",
+    "key_findings": "A Backward Background Shift Detector"
+  }
+}

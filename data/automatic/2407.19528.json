@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2407.19528",
+  "doi": null,
+  "title": "Motamot: A Dataset for Revealing the Supremacy of Large Language Models over Transformer Models in Bengali Political Sentiment Analysis",
+  "year": 2024,
+  "venue": "IEEE Region 10 Symposium (TENSYMP)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "321b615fb7a4d00d83dd68d1",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2407.19528v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.19528v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.19528",
+  "source_sha256": "5935c5cdd45626e8d02551c04f7548ddb705201106d72bae3ca5d9141f8dbfeb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Analyzing political sentiment during Bangladeshi elections",
+    "research_question": "Analyzing political sentiment analysis during Bangladeshi elections",
+    "motivation": "To improve our understanding of political sentiment analysis methodologies"
+  }
+}

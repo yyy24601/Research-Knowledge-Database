@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2402.10447",
+  "doi": null,
+  "title": "Incremental Sequence Labeling: A Tale of Two Shifts",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "39a7db2036d9a66561886f19",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2402.10447v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.10447v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.10447",
+  "source_sha256": "241a946ab2509f649e9bbb7248506de7ecc0bea4cc24ce5114badedfaa62e899",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel framework for incremental sequence labeling without semantic shifts.",
+    "research_problem": "Incremental Sequential Labeling without Semantic Shifts",
+    "motivation": "Motivated by the identified semantic shifts",
+    "novelty": "The proposed framework mitigates catastrophic forgetting in models",
+    "key_insight": "Incremental Sequential Labeling without Semantic Shifts",
+    "contributions": "Incremental Sequential Labeling without Semantic Shifts",
+    "methodology": "Incremental Sequential Labeling without Semantic Shifts",
+    "key_findings": "A novel framework, Incremental Sequential Labeling without Semantic Shifts (IS3)"
+  }
+}

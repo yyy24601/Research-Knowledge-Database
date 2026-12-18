@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2404.12833",
+  "doi": null,
+  "title": "How Far Can We Go with Practical Function-Level Program Repair?",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "38b6507f44ad65e78d60c375",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2404.12833v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.12833v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.12833",
+  "source_sha256": "2019de8277c56d309315fd5db4cc3f8b162aa2abad8ec95d70b32353b4568694",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the repair performance",
+    "methodology": "A dual-LLM framework"
+  }
+}

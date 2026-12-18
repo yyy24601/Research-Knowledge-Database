@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2407.17120",
+  "doi": null,
+  "title": "Parameter-Efficient Fine-Tuning for Continual Learning: A Neural Tangent Kernel Perspective",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "parameter-efficient"
+  ],
+  "paper_id": "37fa04b30d8ace604ed8cf49",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2407.17120v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.17120v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.17120",
+  "source_sha256": "8f23ffe540341245de100edfe6f471d376a557625af979a09aaed801fffd0f11",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Parameter-efficient fine-tuning for continual learning",
+    "research_question": "Parameter-efficient fine-tuning for continual learning",
+    "motivation": "to understand and improve continual learning",
+    "novelty": "Parameter-efficient fine-tuning for continual learning",
+    "research_gap": "Parameter-efficient fine-tuning for continual learning",
+    "contributions": "Parameter-efficient fine-tuning for continual learning",
+    "methodology": "Parameter-efficient fine-tuning for continual learning"
+  }
+}
