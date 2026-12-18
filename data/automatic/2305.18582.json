@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2305.18582",
+  "doi": null,
+  "title": "Information Association for Language Model Updating by Mitigating LM-Logical Discrepancy",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "586e72220b4edb99c02e85ab",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2305.18582v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.18582v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.18582",
+  "source_sha256": "591ca026779435015862f984885288ce480a526e1a03551544e2dadb1c32c68c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel and effective pipeline approach for the information updating task",
+    "research_question": "A novel and effective pipeline approach for the information updating task",
+    "motivation": "A novel and effective pipeline approach for the information updating task",
+    "novelty": "A novel and effective pipeline approach for the information updating task",
+    "research_gap": "A novel and effective pipeline approach for the information updating task",
+    "key_insight": "A novel and effective pipeline approach for the information updating task",
+    "contributions": "A novel and effective pipeline approach for the information updating task",
+    "methodology": "A novel and effective pipeline approach for the information updating task",
+    "key_findings": "A novel and effective pipeline approach for the information updating task"
+  }
+}

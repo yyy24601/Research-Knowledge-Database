@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2310.18639",
+  "doi": null,
+  "title": "Towards Plastic and Stable Exemplar-Free Incremental Learning: A Dual-Learner Framework with Cumulative Parameter Averaging",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "4b20c7f9d2fc668525952042",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2310.18639v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2310.18639v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2310.18639",
+  "source_sha256": "df46582620fea9559eb747ef453d8cb9ad2876ec5ff8a84a8b4b1f74b12369c1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A dual-learner framework with cumulative parameter averaging",
+    "research_problem": "Dual-Learner framework with Cumulative Parameter Averaging",
+    "research_question": "A dual-learner framework with Cumulative Parameter Averaging",
+    "motivation": "A dual-learner framework with cumulative parameter averaging",
+    "novelty": "A dual-learner framework with Cumulative Parameter Averaging",
+    "conclusion": "A dual-learner framework with Cumulative Parameter Averaging",
+    "research_gap": "A dual-learner framework with Cumulative Parameter Averaging",
+    "key_insight": "A dual-learner framework with Cumulative Parameter Averaging",
+    "contributions": "A dual-learner framework with cumulative parameter averaging",
+    "methodology": "Dual-Learner framework with Cumulative Parameter Averaging",
+    "key_findings": "A dual-learner framework with Cumulative Parameter Averaging"
+  }
+}

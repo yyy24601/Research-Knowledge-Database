@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2302.10396",
+  "doi": null,
+  "title": "Assessing Domain Gap for Continual Domain Adaptation in Object Detection",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "5d55dca4e2e31411615d1d71",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2302.10396v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2302.10396v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2302.10396",
+  "source_sha256": "26546668b542e858b4c679582d431d8f27c347723aaddc15bcd8ce7730284afc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "The domain gap is a criterion to decide when to adapt the detector.",
+    "key_insight": "selectively adapt the detector only when necessary",
+    "methodology": "Adapt the detector only when necessary",
+    "key_findings": "the domain gap and detection accuracy"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2305.09738",
+  "doi": null,
+  "title": "CQural: A Novel CNN based Hybrid Architecture for Quantum Continual Machine Learning",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "51966a0eb7b16ae8ad2985c0",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2305.09738v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.09738v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.09738",
+  "source_sha256": "639d1656a3247305ed11d3a64110b2d2be49076a0e91cde4f40336b59f602030",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Hybrid classical-quantum neural networks",
+    "motivation": "to improve continuous learning",
+    "key_insight": "Hybrid classical-quantum neural networks",
+    "methodology": "Hybrid classical-quantum neural networks"
+  }
+}

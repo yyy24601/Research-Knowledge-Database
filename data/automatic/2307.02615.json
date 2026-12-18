@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2307.02615",
+  "doi": null,
+  "title": "Human Inspired Progressive Alignment and Comparative Learning for Grounded Word Acquisition",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "4ead75d5729c800382f0bbd3",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2307.02615v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2307.02615v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2307.02615",
+  "source_sha256": "ea4bc37d34e3be9a4dab5d72391585eb3786113cb4339e1a21f392c1287d9273",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A computational process for word acquisition through comparative learning.",
+    "research_problem": "A computational process for word acquisition through comparative learning",
+    "research_question": "A computational process for word acquisition through comparative learning",
+    "motivation": "Motivated by cognitive findings",
+    "novelty": "A computational process for word acquisition through comparative learning",
+    "conclusion": "A computational process for word acquisition through comparative learning",
+    "key_insight": "A computational process for word acquisition through comparative learning",
+    "contributions": "A computational process for word acquisition through comparative learning",
+    "methodology": "A computational process for word acquisition through comparative learning",
+    "key_findings": "A computational process for word acquisition through comparative learning"
+  }
+}

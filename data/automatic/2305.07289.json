@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2305.07289",
+  "doi": null,
+  "title": "RepCL: Exploring Effective Representation for Continual Text Classification",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "information-theory",
+    "representation"
+  ],
+  "paper_id": "4773fb52d48f408d19e90408",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2305.07289v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.07289v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.07289",
+  "source_sha256": "d9d5325f955f9ac360eb19f1208b52be13b015d85b078b7a08c0d95507291547",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel replay-based continual text classification method, RepCL",
+    "motivation": "A novel replay-based continual text classification method",
+    "novelty": "A novel replay-based continual text classification method, RepCL.",
+    "conclusion": "We propose a novel replay-based continual text classification method, RepCL.",
+    "key_insight": "A novel replay-based continual text classification method, RepCL.",
+    "contributions": "A novel replay-based continual text classification method",
+    "key_findings": "A novel replay-based continual text classification method, RepCL"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2303.10195",
+  "doi": null,
+  "title": "Remote Task-oriented Grasp Area Teaching By Non-Experts through Interactive Segmentation and Few-Shot Learning",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "4d048ce650e19976deb137b3",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2303.10195v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.10195v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.10195",
+  "source_sha256": "85d61ff9a5b161f0dc246c26280f7f29607ce7fd52e3563eaa773135ca2d5de4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel two-step framework for grasp area estimation by segmentation.",
+    "research_problem": "A novel two-step framework for grasp area estimation by segmentation",
+    "research_question": "A novel two-step framework towards task-oriented grasping",
+    "motivation": "A novel two-step framework for remote non-expert demonstrations",
+    "novelty": "A novel two-step framework for grasp area estimation by segmentation.",
+    "conclusion": "We propose a novel two-step framework towards this aim.",
+    "key_insight": "A novel two-step framework for grasp area estimation by segmentation",
+    "contributions": "A novel two-step framework for grasping by non-expert demonstrations",
+    "methodology": "A novel two-step framework towards task-oriented grasping",
+    "key_findings": "A novel two-step framework for grasp area estimation by segmentation"
+  }
+}

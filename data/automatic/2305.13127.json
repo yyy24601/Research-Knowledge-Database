@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2305.13127",
+  "doi": null,
+  "title": "Decoding Emotional Trajectories: A Temporal-Semantic Network Approach for Latent Depression Assessment in Social Media",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "5a1bc321741f782805eb1fdd",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2305.13127v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.13127v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.13127",
+  "source_sha256": "d9272ce89a36c0920ad0de618a7310983861d980519ea6430528d0b29ee81f88",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A semantic parsing network integrated with multi-scale temporal prototype learning.",
+    "research_problem": "A semantic parsing network integrated with multi-scale temporal prototype learning",
+    "research_question": "A semantic parsing network integrated with multi-scale temporal prototype learning",
+    "motivation": "A semantic parsing network integrated with multi-scale temporal prototype learning",
+    "novelty": "A semantic parsing network integrated with multi-scale temporal prototype learning",
+    "conclusion": "A semantic parsing network integrated with multi-scale temporal prototype learning",
+    "research_gap": "A semantic parsing network integrated with multi-scale temporal prototype learning",
+    "key_insight": "A semantic parsing network integrated with multi-scale temporal prototype learning",
+    "contributions": "A semantic parsing network integrated with multi-scale temporal prototype learning",
+    "key_findings": "A semantic parsing network integrated with multi-scale temporal prototype learning"
+  }
+}

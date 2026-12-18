@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2304.10224",
+  "doi": null,
+  "title": "Multi-view Vision-Prompt Fusion Network: Can 2D Pre-trained Model Boost 3D Point Cloud Data-scarce Learning?",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "496561dcfb662192d071d126",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2304.10224v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2304.10224v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2304.10224",
+  "source_sha256": "41951cfc13f262c2096530a92f522823f4064062ea074efe6b2c84db91d12d97",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "MvNet for few-shot 3D point cloud classification",
+    "key_insight": "Multi-view Vision-Prompt Fusion Network"
+  }
+}

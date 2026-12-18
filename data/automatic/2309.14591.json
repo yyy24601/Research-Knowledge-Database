@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2309.14591",
+  "doi": null,
+  "title": "Applications of Sequential Learning for Medical Image Classification",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "5cd43061730bfc07e5aadf2b",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2309.14591v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2309.14591v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2309.14591",
+  "source_sha256": "8c9c19b697a211e95350939a4f2f5d23584d73b457069798296b445b5ddcce6e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A retrospective sequential learning framework for continuous training of small amounts of medical imaging data.",
+    "research_problem": "A retrospective sequential learning framework for continuous training of small amounts of medical imaging data",
+    "research_question": "A retrospective sequential learning framework for continuous training of small amounts of medical imaging data",
+    "motivation": "A retrospective sequential learning framework for continuous training of small amounts of medical imaging data.",
+    "novelty": "A retrospective sequential learning framework for continuous training of small amounts of medical imaging data",
+    "conclusion": "A retrospective sequential learning framework for continuous training of small amounts of medical imaging data.",
+    "key_insight": "A retrospective sequential learning framework for continuous training of small amounts of medical imaging data",
+    "contributions": "A retrospective sequential learning framework for continuous training of small amounts of medical imaging data",
+    "methodology": "A retrospective sequential learning framework for continuous training of small amounts of medical imaging data",
+    "key_findings": "A retrospective sequential learning framework for continuous training of small amounts of medical imaging data"
+  }
+}

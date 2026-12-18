@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2306.01904",
+  "doi": null,
+  "title": "Overcoming the Stability Gap in Continual Learning",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "4b139984f76689547f2dfcaf",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2306.01904v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2306.01904v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2306.01904",
+  "source_sha256": "6ad989c41d93f795d89de0bb53fea54f17042e37cc4066271a8252a2c8b9aad3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to overcome model decay"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2311.12755",
+  "doi": null,
+  "title": "Digital Twin Framework for Optimal and Autonomous Decision-Making in Cyber-Physical Systems: Enhancing Reliability and Adaptability in the Oil and Gas Industry",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "538ce6f1904d67d2649080cd",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2311.12755v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2311.12755v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2311.12755",
+  "source_sha256": "b24a079f2fba45e8d3e76f7374cfc841be8194f40b9edee3aed3cadfbb1f94aa",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "digital twin framework for optimal and autonomous decision-making",
+    "motivation": "fostering new advancements and applications across various industrial sectors",
+    "novelty": "enhancing the robustness and adaptability of the DT",
+    "contributions": "enhancing the robustness and adaptability of the DT"
+  }
+}

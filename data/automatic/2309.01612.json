@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2309.01612",
+  "doi": null,
+  "title": "On the Query Strategies for Efficient Online Active Distillation",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "regularization"
+  ],
+  "paper_id": "529b019530219d202e46671b",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2309.01612v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2309.01612v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2309.01612",
+  "source_sha256": "204c619005a7c517039d947528d14a12615b69ebd1936d1aec59d1dd54db024d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A set of query strategies to achieve the best training results.",
+    "research_problem": "A set of query strategies to achieve the best training results",
+    "research_question": "A set of query strategies to achieve the best training results",
+    "motivation": "to enhance training efficiency and real-time model adaptation",
+    "novelty": "A set of query strategies to achieve the best training results",
+    "conclusion": "A set of query strategies to achieve the best training results",
+    "contributions": "Enhanced training efficiency and real-time model adaptation",
+    "methodology": "A classical offline method and a continual learning approach employing knowledge distillation",
+    "key_findings": "A set of query strategies to achieve the best training results"
+  }
+}

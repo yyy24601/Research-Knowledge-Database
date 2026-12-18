@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2311.11537",
+  "doi": null,
+  "title": "ADAPTER-RL: Adaptation of Any Agent using Reinforcement Learning",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "57530ae941433f13cee33053",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2311.11537v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2311.11537v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2311.11537",
+  "source_sha256": "95941aab03088e369472a8131e4d23f157b9bca6ac3acaadad08f28e4d680930",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel adaptive strategy for reinforcement learning",
+    "research_problem": "Adapters in reinforcement learning",
+    "research_question": "integrating adapters in reinforcement learning",
+    "motivation": "to integrate human expertise",
+    "novelty": "Integrated adapters in reinforcement learning",
+    "conclusion": "Integrated adapters in reinforcement learning",
+    "key_insight": "Adapters in reinforcement learning",
+    "methodology": "A universal approach to adapting neural networks to tasks outside their training distribution",
+    "key_findings": "Adapters in reinforcement learning"
+  }
+}

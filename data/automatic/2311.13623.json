@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2311.13623",
+  "doi": null,
+  "title": "Density Distribution-based Learning Framework for Addressing Online Continual Learning Challenges",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "4e011bc1a0eb3842de2536de",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2311.13623v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2311.13623v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2311.13623",
+  "source_sha256": "bf6675fa089b361ec8c97f8da7b55ded2bc702d28ce90b684f65c9e336d70712",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a density distribution-based learning framework that overcomes the limitations of existing CL methods.",
+    "research_problem": "A density distribution-based learning framework",
+    "research_question": "A density distribution-based learning framework",
+    "motivation": "to overcome the challenges of online Continual Learning",
+    "novelty": "A density distribution-based learning framework",
+    "conclusion": "We address the challenges of online Continual Learning by introducing a density distribution-based learning framework.",
+    "research_gap": "A density distribution-based learning framework",
+    "key_insight": "A density distribution-based learning framework",
+    "contributions": "A density distribution-based learning framework",
+    "methodology": "A density distribution-based learning framework",
+    "key_findings": "A density distribution-based learning framework"
+  }
+}

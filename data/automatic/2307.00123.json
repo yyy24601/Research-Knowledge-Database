@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2307.00123",
+  "doi": null,
+  "title": "How Do Human Users Teach a Continual Learning Robot in Repeated Interactions?",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "4a623e54ea0d49f60b3c7364",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2307.00123v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2307.00123v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2307.00123",
+  "source_sha256": "d86b309b8b1f00107268b92dbc7170b5bbe7ad95744f7b3a281bf9941bc9b74a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "The learning styles of individual users are not a factor in the performance of the continual learning robot.",
+    "methodology": "Human-centered approach to continual learning"
+  }
+}

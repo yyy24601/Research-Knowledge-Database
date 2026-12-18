@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2306.01431",
+  "doi": null,
+  "title": "On Knowledge Editing in Federated Learning: Perspectives, Challenges, and Future Directions",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "59f17c682758d54e94559ea5",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2306.01431v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2306.01431v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2306.01431",
+  "source_sha256": "2f81d9b1e63a96595d7af21e0aa7ea053310098b3c81066670e657baff3837e3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A comprehensive overview of knowledge editing in Federated Learning.",
+    "research_question": "The topic of knowledge editing (augmentation/removal) in Federated Learning",
+    "motivation": "to summarize the state-of-the-art research and expand the perspective for various domains",
+    "contributions": "A comprehensive survey of knowledge editing in Federated Learning",
+    "future_work": "federated editing (augmentation/removal) in Federated Learning"
+  }
+}

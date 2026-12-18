@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2401.00434",
+  "doi": null,
+  "title": "GeoGalactica: A Scientific Large Language Model in Geoscience",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "5a47db819d2bf187a893c46c",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2401.00434v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2401.00434v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2401.00434",
+  "source_sha256": "22247a1da7180ec90d6b7616b6d686e9b3f9f119e5ca2643ee5e2dd07dfbe6d8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We train GeoGalactica over a geoscience-related text corpus and then fine-tune it with 1 million pairs of instruction-tuning data.",
+    "motivation": "to leverage LLM for science"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2303.15342",
+  "doi": null,
+  "title": "Exploring Continual Learning of Diffusion Models",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "495db7a1335bb4c98dd808c2",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2303.15342v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.15342v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.15342",
+  "source_sha256": "4df804456e85a87a9a9ca61d4a36120a5de69b8ff54f3337b866daf4f291d6e6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We evaluate the continual learning properties of diffusion models.",
+    "research_problem": "The continual learning properties of diffusion models",
+    "research_question": "The continual learning properties of diffusion models",
+    "motivation": "to evaluate the continual learning properties of diffusion models",
+    "novelty": "The properties of continual learning",
+    "key_insight": "Using bits-per-dimension metric for evaluating continual learning",
+    "key_findings": "The continuous learning properties of diffusion models"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2302.04030",
+  "doi": null,
+  "title": "CrossCodeBench: Benchmarking Cross-Task Generalization of Source Code Models",
+  "year": 2023,
+  "venue": "IEEE/ACM 45th International Conference on Software Engineering (ICSE)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "59962c9ea4a6f34164d85786",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2302.04030v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2302.04030v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2302.04030",
+  "source_sha256": "ccac63d4feef950bd9b098b63d3217e93d439a0f34f28e39018c439fa574078b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A large-scale benchmark that includes 216 code-related tasks",
+    "novelty": "A large-scale benchmark that includes 216 code-related tasks.",
+    "research_gap": "A large-scale benchmark",
+    "key_insight": "A large-scale benchmark for cross-task generalization of models",
+    "methodology": "A large-scale benchmark",
+    "key_findings": "A large-scale benchmark for cross-task generalization of models",
+    "future_work": "A large-scale benchmark"
+  }
+}

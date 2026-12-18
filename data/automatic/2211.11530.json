@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2211.11530",
+  "doi": "10.1109/lra.2023.3242169",
+  "title": "Open-Set Object Detection Using Classification-free Object Proposal and Instance-level Contrastive Learning",
+  "year": 2023,
+  "venue": "IEEE Robotics and Automation Letters",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "5a10e704afcb72bc332a6915",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2211.11530v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2211.11530v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2211.11530",
+  "source_sha256": "c9114d7bd4c995cae236c11d1335ef4b4e1669b7088c0276b5b782a095fe53b3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Openset RCNN is a promising direction to handle the challenge of OSOD.",
+    "research_problem": "Open-set object detection",
+    "motivation": "to solve the challenging OSOD problem"
+  }
+}

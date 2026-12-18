@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2312.01203",
+  "doi": null,
+  "title": "Harnessing Discrete Representations For Continual Reinforcement Learning",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "representation"
+  ],
+  "paper_id": "498769f4b43db370ca8809a2",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2312.01203v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2312.01203v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2312.01203",
+  "source_sha256": "50c70cd119a78cf81570f112872cac8f374af323ef40ab8279f1330c7c7a6ad6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to evaluate the benefits of representing observations as vectors of categorical values",
+    "contributions": "The benefits of representing observations as vectors of categorical values"
+  }
+}

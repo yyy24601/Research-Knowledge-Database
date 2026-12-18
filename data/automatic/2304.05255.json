@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2304.05255",
+  "doi": null,
+  "title": "Density Map Distillation for Incremental Object Counting",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "regularization"
+  ],
+  "paper_id": "5958169dd6de24cd008b37e1",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2304.05255v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2304.05255v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2304.05255",
+  "source_sha256": "301f6aedf89521c9f6e7ea785f9315cf076d96d6d28f0c32bd561d7f550e9cc6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A nave approach to incremental object counting would suffer from catastrophic forgetting",
+    "motivation": "A nave approach to incremental object counting",
+    "novelty": "A nave approach to incremental object counting would suffer from catastrophic forgetting",
+    "research_gap": "A nave approach to incremental object counting would suffer from catastrophic forgetting",
+    "key_insight": "A new exemplar-free functional regularization method",
+    "contributions": "A new exemplar-free functional regularization method",
+    "methodology": "A nave approach to incremental object counting",
+    "key_findings": "A nave approach to incremental object counting would suffer from catastrophic forgetting"
+  }
+}

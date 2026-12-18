@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2303.05342",
+  "doi": null,
+  "title": "Knowledge-augmented Few-shot Visual Relation Detection",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "56871b6fa73acaf5134038a3",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2303.05342v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.05342v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.05342",
+  "source_sha256": "232576b2fd8bb32ff4ee68807ac352f09528e263e22917cae87658a795b6b8c1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the generalization ability of few-shot VRD",
+    "contributions": "knowledge-augmented, few-shot VRD"
+  }
+}

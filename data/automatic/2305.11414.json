@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2305.11414",
+  "doi": null,
+  "title": "Federated Foundation Models: Privacy-Preserving and Collaborative Learning for Large Models",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "50eaa4a5b33a6dc575f0c857",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2305.11414v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.11414v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.11414",
+  "source_sha256": "33a99d163a3d468bb70678643a3f99a46fd7df4fb360c8a1ac0b0279cc0a7212",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose the Federated Foundation Models paradigm, which combines the benefits of FMs and Federated Learning to enable privacy-preserving and collaborative learning across multiple end-users.",
+    "motivation": "to enable privacy-preserving and collaborative learning across multiple end-users"
+  }
+}

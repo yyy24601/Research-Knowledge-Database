@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2303.02851",
+  "doi": null,
+  "title": "A Survey on Incremental Update for Neural Recommender Systems",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "survey"
+  ],
+  "paper_id": "4fd18ee66d261a3f30b6ba6a",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2303.02851v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.02851v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.02851",
+  "source_sha256": "85d333156e84c4b32799d8fc2085eb4263d749f34fa420bbe0b384eb5a5a6abf",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A systematic survey of incremental update for neural recommender systems.",
+    "research_question": "A systematic survey of incremental update for neural recommender systems",
+    "motivation": "to provide personalized suggestions",
+    "novelty": "A systematic survey of incremental update for neural recommender systems",
+    "key_insight": "A systematic survey of incremental update for neural recommender systems",
+    "contributions": "A systematic survey of incremental update for neural recommender systems",
+    "methodology": "A systematic survey of incremental update for neural recommender systems",
+    "key_findings": "A systematic survey of incremental update for neural recommender systems"
+  }
+}

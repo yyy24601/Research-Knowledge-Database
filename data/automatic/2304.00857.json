@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2304.00857",
+  "doi": null,
+  "title": "Resilient Cloud Control System: Realizing resilient cloud-based optimal control for cyber-physical systems",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "5b6d30af95249c8ee8246f12",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2304.00857v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2304.00857v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2304.00857",
+  "source_sha256": "543e16a00da36c87a580270fcb57b7d2da1d82795fc486a279f00fac1c89851e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a cloud-based control system that can be easily switched between clouds and intermediate networks.",
+    "research_problem": "Cloud native function services",
+    "research_question": "A control system that can seamlessly switch between clouds",
+    "key_insight": "Cloud native function services"
+  }
+}

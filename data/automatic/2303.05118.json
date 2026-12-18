@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2303.05118",
+  "doi": null,
+  "title": "SLCA: Slow Learner with Classifier Alignment for Continual Learning on a Pre-trained Model",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "foundation-model"
+  ],
+  "paper_id": "595676cd48972edc387196a4",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2303.05118v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.05118v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.05118",
+  "source_sha256": "91a4bc256b686e064e57284fca6fcd0c45ea9b20f143c2d5b38240a49e0018ec",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Continuous Learning on a pre-trained model",
+    "research_question": "a progressive overfitting problem",
+    "research_gap": "a progressive overfitting problem",
+    "key_insight": "Slow Learner with Classifier Alignment",
+    "contributions": "Continuous learning on a pre-trained model",
+    "methodology": "Slow Learner with Classifier Alignment",
+    "key_findings": "Slow Learner with Classifier Alignment"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2304.00057",
+  "doi": "10.1109/wowmom57956.2023.00019",
+  "title": "SiMWiSense: Simultaneous Multi-Subject Activity Classification Through Wi-Fi Signals",
+  "year": 2023,
+  "venue": "IEEE 24th International Symposium on a World of Wireless, Mobile and Multimedia Networks (WoWMoM)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "47fa4919ae751ff49bcca994",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2304.00057v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2304.00057v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2304.00057",
+  "source_sha256": "645d6b03a0dd05f85f3996451fca87e8cddb923bfdc75596cee3016aa0a3ff7f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to address both issues"
+  }
+}

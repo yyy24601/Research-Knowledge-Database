@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2305.12030",
+  "doi": null,
+  "title": "Learning Continually on a Sequence of Graphs -- The Dynamical System Way",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "5240d7d8d51a292596388d47",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2305.12030v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.12030v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.12030",
+  "source_sha256": "fb8e7e93ddf2bea520a8f4c81357e64c8777311cf7d0dab9b771c8821b509d16",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We develop a dynamic dynamic programming viewpoint for continuous learning with graphs.",
+    "research_problem": "Continual learning with graphs",
+    "research_question": "Continual learning with graphs",
+    "motivation": "to develop adaptive dynamic programming viewpoint for continuous learning with graphs",
+    "novelty": "We develop a adaptive dynamic programming viewpoint for CL with graphs.",
+    "conclusion": "We develop a adaptive dynamic programming viewpoint for continuous learning with graphs.",
+    "contributions": "We develop a adaptive dynamic programming viewpoint for continuous learning with graphs",
+    "key_findings": "We develop a adaptive dynamic programming viewpoint for continuous learning with graphs."
+  }
+}

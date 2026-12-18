@@ -1,0 +1,35 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1186/s13636-023-00299-2",
+  "title": "Learning domain-heterogeneous speaker recognition systems with personalized continual federated learning",
+  "year": 2023,
+  "venue": "EURASIP Journal on Audio, Speech, and Music Processing",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "4750bd4f201cf3f0b6d1675f",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://doi.org/10.1186/s13636-023-00299-2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1186/s13636-023-00299-2",
+  "source_provider": "crossref",
+  "source_identifier": "10.1186/s13636-023-00299-2",
+  "source_sha256": "3c6a4c6608db7cb8062df5c4663bd3a2dda39c99421f14c677a106781bcde652",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a personalized federated learning algorithm to leverage limited domain data to improve learning outcomes.",
+    "research_problem": "A personalized federated learning algorithm designed to leverage limited domain data",
+    "research_question": "A personalized federated learning algorithm designed to leverage limited domain data",
+    "motivation": "A personalized federated learning algorithm",
+    "novelty": "A personalized federated learning algorithm designed to leverage limited domain data",
+    "research_gap": "A personalized federated learning algorithm designed to leverage limited domain data",
+    "contributions": "A personalized federated learning algorithm",
+    "key_findings": "A personalized federated learning algorithm"
+  }
+}

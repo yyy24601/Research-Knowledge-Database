@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2306.00393",
+  "doi": null,
+  "title": "Teacher Agent: A Knowledge Distillation-Free Framework for Rehearsal-based Video Incremental Learning",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "regularization",
+    "replay"
+  ],
+  "paper_id": "4da8c6ba3ecfe6a873bb8ce5",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2306.00393v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2306.00393v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2306.00393",
+  "source_sha256": "a9af93fb1228edda511e57b49ae2c58c1625fb86e730bb2b88ff69c1c2f7d13b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A knowledge distillation-free framework for rehearsal-based video incremental learning.",
+    "research_problem": "Knowledge distillation-free framework for rehearsal-based video incremental learning",
+    "research_question": "A knowledge distillation-free framework for rehearsal-based video incremental learning",
+    "motivation": "to mitigate catastrophic forgetting of previously learned data",
+    "novelty": "A knowledge distillation-free framework for rehearsal-based video incremental learning",
+    "key_insight": "Knowledge distillation-free framework for rehearsal-based video incremental learning",
+    "contributions": "Knowledge distillation-free framework for rehearsal-based video incremental learning",
+    "key_findings": "A knowledge distillation-free framework for rehearsal-based video incremental learning"
+  }
+}

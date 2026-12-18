@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2311.02302",
+  "doi": null,
+  "title": "Proactively incremental-learning QAOA",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "478c705cd3feef87b26ac74b",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2311.02302v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2311.02302v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2311.02302",
+  "source_sha256": "7735c73b52d73d9deaa753233ec7b532ba987d5fbd62500348c2c57593fb241d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Solving optimization problems with high performance",
+    "research_question": "Solving optimization problems with high performance",
+    "motivation": "to solve optimization problems with high performance",
+    "novelty": "A QAOA based on incremental learning",
+    "key_insight": "A QAOA based on incremental learning",
+    "contributions": "A QAOA based on incremental learning",
+    "methodology": "A QAOA based on incremental learning",
+    "key_findings": "A superior performance on Approximation Ratio and training time compared to prevalent works of QAOA"
+  }
+}

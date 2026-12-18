@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2304.12010",
+  "doi": "10.1103/physrevapplied.21.014037",
+  "title": "Unified Quantum State Tomography and Hamiltonian Learning Using Transformer Models: A Language-Translation-Like Approach for Quantum Systems",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "4d45facf16ccb23d3094b5ab",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2304.12010v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2304.12010v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2304.12010",
+  "source_sha256": "9acc225ba0e69df0b04318df9171f61c3768f33c839eeb133e83d60d83599ea1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new approach to combine state tomography and Hamiltonian learning.",
+    "motivation": "to integrate quantum state tomography and Hamiltonian learning",
+    "novelty": "scalability and few-shot learning capabilities",
+    "contributions": "scalability and few-shot learning capabilities"
+  }
+}

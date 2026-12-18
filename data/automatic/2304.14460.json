@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2304.14460",
+  "doi": null,
+  "title": "Gradient-based Maximally Interfered Retrieval for Domain Incremental 3D Object Detection",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "domain-il"
+  ],
+  "paper_id": "559702d363a3ee90fa39fad4",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2304.14460v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2304.14460v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2304.14460",
+  "source_sha256": "d0ce1d628b47bbd4ff8591067cbcb01eb19ec0afe0f197bf08429b38680e1a02",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Accurate 3D object detection in all weather conditions",
+    "motivation": "to generalize to adverse weather conditions",
+    "novelty": "Gradient-based Maximally Interfered Retrieval",
+    "conclusion": "Gradient-based Maximally Interfered Retrieval overcomes forgetting",
+    "research_gap": "Gradient-based Maximally Interfered Retrieval",
+    "key_insight": "Gradient-based Maximally Interfered Retrieval",
+    "contributions": "Gradient-based Maximally Interfered Retrieval",
+    "methodology": "Gradient-based Maximally Interfered Retrieval",
+    "key_findings": "Gradient-based Maximally Interfered Retrieval"
+  }
+}
