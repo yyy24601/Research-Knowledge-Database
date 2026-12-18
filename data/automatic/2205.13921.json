@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2205.13921",
+  "doi": null,
+  "title": "Federated Semi-Supervised Learning with Prototypical Networks",
+  "year": 2022,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "9c6af5f00fc33c8dec5c6d25",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2205.13921v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2205.13921v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2205.13921",
+  "source_sha256": "c162fa244b3684b95249ba955c70bc4da4862f82cd35f1575550f2d06be281de",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "ProtoFSSL is a novel FSSL approach based on prototypical networks.",
+    "motivation": "to enable model training without privacy concerns",
+    "novelty": "ProtoFSSL performs comparably to fully supervised FL methods",
+    "conclusion": "ProtoFSSL performs comparably to fully supervised FL methods",
+    "key_findings": "ProtoFSSL performs comparably to fully supervised FL methods"
+  }
+}

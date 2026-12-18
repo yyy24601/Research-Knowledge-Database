@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2210.08336",
+  "doi": null,
+  "title": "Decoupling Deep Learning for Interpretable Image Recognition",
+  "year": 2022,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "9be2aaf810cdaa86dea8c346",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2210.08336v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2210.08336v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2210.08336",
+  "source_sha256": "a2c793c61d32dbe091c39206df03e5e8a79a4450966ba5470a2b5dd66807aa07",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel decoupling prototypical network with encoder, inference, and interpretation modules.",
+    "research_problem": "Decoupling prototypical network (DProtoNet)",
+    "research_question": "The interpretability of neural networks",
+    "motivation": "to improve the interpretability of neural networks",
+    "novelty": "5% improvement in accuracy and state-of-the-art interpretability",
+    "conclusion": "Decoupling prototypical network by avoiding prototype activation",
+    "key_findings": "A 5% improvement in accuracy and interpretability of a prototype-based explainable network"
+  }
+}

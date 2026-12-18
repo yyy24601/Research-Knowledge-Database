@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2105.00157",
+  "doi": null,
+  "title": "A Deep Learning Framework for Lifelong Machine Learning",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "07e31ca3b3d50aa08548b854",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2105.00157v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2105.00157v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2105.00157",
+  "source_sha256": "a4213f5a09544cdf5fa9aafa68e5eafdeaf2616a4311079eae33c6ead24b8faf",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "unified deep learning framework",
+    "research_question": "unified deep learning framework",
+    "novelty": "unified deep learning framework",
+    "key_insight": "unified deep learning framework",
+    "contributions": "unified deep learning framework",
+    "methodology": "unified deep learning framework",
+    "key_findings": "unified lifelong learning framework"
+  }
+}

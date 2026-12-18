@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2311.14905",
+  "doi": "10.1145/3503161.3548054",
+  "title": "Class Gradient Projection For Continual Learning",
+  "year": 2022,
+  "venue": "Proceedings of the 30th ACM International Conference on Multimedia",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "a099c9ff239f770f49e1fe92",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2311.14905v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2311.14905v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2311.14905",
+  "source_sha256": "e7843eaf0907ba0954262c4692792e48e631977b371f958ce3da34e389ad9aba",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the generalization and efficiency of CL"
+  }
+}

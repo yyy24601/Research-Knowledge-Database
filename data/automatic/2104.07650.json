@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2104.07650",
+  "doi": "10.1145/3485447.3511998",
+  "title": "KnowPrompt: Knowledge-aware Prompt-tuning with Synergistic Optimization for Relation Extraction",
+  "year": 2022,
+  "venue": "Proceedings of the ACM Web Conference",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "db56e7d5adc1bf5726aa11fa",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2104.07650v7",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2104.07650v7",
+  "source_provider": "arxiv",
+  "source_identifier": "2104.07650",
+  "source_sha256": "31cfb7420fd11cd73b4e54b45236f127acab2dec4f2d8db59917475725a5178c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a Knowledge-aware Prompt-tuning approach with synergistic optimization for relation extraction.",
+    "research_problem": "Knowledge-aware Prompt-tuning",
+    "research_question": "Knowledge-aware Prompt-tuning",
+    "motivation": "Knowledge-aware Prompt-tuning",
+    "novelty": "Knowledge-aware Prompt-tuning",
+    "conclusion": "Knowledge-aware Prompt-tuning with synergistic optimization",
+    "research_gap": "Knowledge-aware Prompt-tuning",
+    "key_insight": "Knowledge-aware Prompt-tuning",
+    "contributions": "Knowledge-aware Prompt-tuning",
+    "methodology": "Knowledge-aware Prompt-tuning",
+    "key_findings": "Knowledge-aware Prompt-tuning"
+  }
+}

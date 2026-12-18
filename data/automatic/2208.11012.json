@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2208.11012",
+  "doi": null,
+  "title": "AniWho : A Quick and Accurate Way to Classify Anime Character Faces in Images",
+  "year": 2022,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "9e68db05b1fa437b8502a230",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2208.11012v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2208.11012v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2208.11012",
+  "source_sha256": "34da1bf27c0c1145882e2f1ade1e2cce9e3a07fabb011ac5064e07339903d609",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A transfer learning approach to classify Japanese animation-style character faces.",
+    "research_problem": "A few-shot learning architecture",
+    "motivation": "to classify Japanese animation-style character faces",
+    "novelty": "Achieving a top-1 accuracy of 85.08%",
+    "conclusion": "A few-shot learning architecture called Prototypical Networks"
+  }
+}

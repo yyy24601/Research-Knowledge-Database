@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2209.11908",
+  "doi": null,
+  "title": "Fast Lifelong Adaptive Inverse Reinforcement Learning from Demonstrations",
+  "year": 2022,
+  "venue": "CoRL",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "a046cad3c32263a9593a9a49",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2209.11908v8",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2209.11908v8",
+  "source_provider": "arxiv",
+  "source_identifier": "2209.11908",
+  "source_sha256": "ff3698d85d61653fbfcea0abe00fe2cf35163aa6e16678ade2f0d3c8bb4fed9b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Fast Lifelong Adaptive Inverse Reinforcement Learning",
+    "key_insight": "Fast Lifelong Adaptive Inverse Reinforcement learning",
+    "contributions": "Fast Lifelong Adaptive Inverse Reinforcement Learning",
+    "methodology": "Fast Lifelong Adaptive Inverse Reinforcement learning"
+  }
+}

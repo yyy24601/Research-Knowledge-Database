@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2211.15195",
+  "doi": null,
+  "title": "Distance Metric Learning Loss Functions in Few-Shot Scenarios of Supervised Language Models Fine-Tuning",
+  "year": 2022,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "metric-learning"
+  ],
+  "paper_id": "cc310b5d7b9c6186c6980199",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2211.15195v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2211.15195v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2211.15195",
+  "source_sha256": "cd5533609b8653beea62c4062e1c5c6c5cc9a42efc8d684e761297cffc6b9ffa",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A study on the influence of distance metric loss functions on the supervised fine-tuning of language models for classification tasks.",
+    "research_problem": "A study on the influence of the Distance Metric Learning loss functions on the supervised fine-tuning of language models for classification tasks.",
+    "research_question": "A comprehensive analysis with explainability techniques",
+    "motivation": "A study on the influence of distance metric loss functions on the supervised fine-tuning of language models for classification tasks",
+    "novelty": "A comprehensive analysis of the effects of the Distance Metric Learning loss functions on the supervised fine-tuning of language models for classification tasks.",
+    "conclusion": "A comprehensive analysis of the effects of the Distance Metric Learning loss functions on the supervised fine-tuning of language models for classification tasks.",
+    "key_insight": "A comprehensive analysis of the effects of the Distance Metric Learning loss functions on the supervised fine-tuning of language models for classification tasks.",
+    "contributions": "A comprehensive analysis of the effects of the Distance Metric Learning loss functions on the supervised fine-tuning of language models for classification tasks.",
+    "methodology": "A comprehensive analysis with explainability techniques",
+    "key_findings": "A comprehensive analysis of the results of the DML loss function on the supervised fine-tuning of language models for classification tasks."
+  }
+}

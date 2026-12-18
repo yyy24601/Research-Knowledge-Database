@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2110.13188",
+  "doi": null,
+  "title": "Simultaneous Perturbation Method for Multi-Task Weight Optimization in One-Shot Meta-Learning",
+  "year": 2021,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "06f7ccdb8e4e3bbb580cb135",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2110.13188v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2110.13188v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2110.13188",
+  "source_sha256": "0051d067e1290caff2f0b0738244a13ab0caecb3611db29149e24b3a112023c1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A meta-learning pipeline",
+    "motivation": "A meta-learning pipeline for multi-task weight optimization",
+    "research_gap": "A meta-learning pipeline with a common loss function"
+  }
+}

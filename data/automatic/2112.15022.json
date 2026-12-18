@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2112.15022",
+  "doi": null,
+  "title": "Continually Learning Self-Supervised Representations with Projected Functional Regularization",
+  "year": 2022,
+  "venue": "CVPR Workshop",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "regularization",
+    "representation"
+  ],
+  "paper_id": "933eabf28baad9a6b511acf5",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2112.15022v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2112.15022v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2112.15022",
+  "source_sha256": "b11b73f75899e9a39c43b905e636196982891810471172563b80211bd02d6b89",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve continuous learning performance"
+  }
+}

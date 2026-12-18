@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2111.02757",
+  "doi": null,
+  "title": "Online Continual Learning via Multiple Deep Metric Learning and Uncertainty-guided Episodic Memory Replay -- 3rd Place Solution for ICCV 2021 Workshop SSLAD Track 3A Continual Object Classification",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "continual-learning",
+    "metric-learning",
+    "replay",
+    "uncertainty"
+  ],
+  "paper_id": "0de01e8a1fb520572b8340e5",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2111.02757v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2111.02757v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2111.02757",
+  "source_sha256": "845311adb05f19f49f3da6f937f3ea08f19a3b3488b623cf78c5f960d0430acf",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Online continual learning for autonomous driving",
+    "motivation": "to improve model generalization",
+    "key_insight": "A novel method for online continual learning in the wild",
+    "methodology": "A multiple deep metric representation learning"
+  }
+}

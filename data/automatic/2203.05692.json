@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2203.05692",
+  "doi": "10.3390/s22186881",
+  "title": "Lifelong Adaptive Machine Learning for Sensor-based Human Activity Recognition Using Prototypical Networks",
+  "year": 2022,
+  "venue": "Sensors",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "b9529342f115cba578c152c1",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2203.05692v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2203.05692v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2203.05692",
+  "source_sha256": "6ad2084babb72cc3243c101eccd09a008ce08a651bafb477baeca683cb631c09",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A lifelong adaptive learning framework based on Prototypical Networks",
+    "motivation": "to push this field forward",
+    "key_findings": "The LAPNet-HAR framework is effective in task-free continual learning"
+  }
+}

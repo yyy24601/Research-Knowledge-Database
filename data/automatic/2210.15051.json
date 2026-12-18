@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2210.15051",
+  "doi": null,
+  "title": "Federated Continual Learning to Detect Accounting Anomalies in Financial Auditing",
+  "year": 2022,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "9e38a30c7896196904718297",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2210.15051v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2210.15051v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2210.15051",
+  "source_sha256": "bb1be6655841d38b68c3dfa78df8dac9e6823c2b4d2f019a47951ac5113fc5a2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A federated continuous learning framework for auditors to learn audit models from decentralised clients continuously.",
+    "research_problem": "Learning highly adaptive audit models in decentralised and dynamic settings",
+    "research_question": "Detecting accounting anomalies in decentralised and dynamic settings",
+    "motivation": "A Federated Continual Learning Framework",
+    "key_insight": "Federated Continual Learning framework",
+    "contributions": "Detecting Accounting Anomalies in Decentralised and Dynamic Settings",
+    "methodology": "Federated Continual Learning framework",
+    "key_findings": "Detecting accounting anomalies in audit settings of data distribution shifts"
+  }
+}

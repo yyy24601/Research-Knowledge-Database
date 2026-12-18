@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2211.04509",
+  "doi": null,
+  "title": "Care for the Mind Amid Chronic Diseases: An Interpretable AI Approach Using IoT",
+  "year": 2022,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "9ed752af01bfcce289778454",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2211.04509v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2211.04509v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2211.04509",
+  "source_sha256": "490a990d0fb2e13073a4baa7747a8df55fb56ede9b19496d2a2ea06a3b1cc329",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We develop an interpretable deep learning model for depression detection from motion sensor data.",
+    "research_problem": "depression detection using motion sensor data",
+    "novelty": "TempPNet outperforms state-of-the-art benchmarks in depression detection",
+    "conclusion": "We develop an interpretable deep learning model for depression detection from motion sensor data.",
+    "contributions": "interpretable deep learning model for depression detection from motion sensor data"
+  }
+}

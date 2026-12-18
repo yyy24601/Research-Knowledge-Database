@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2205.12393",
+  "doi": null,
+  "title": "Fine-tuned Language Models are Continual Learners",
+  "year": 2022,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "96e672fea545bc8e9fe35807",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2205.12393v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2205.12393v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2205.12393",
+  "source_sha256": "605fb934d0eb409cb7b97e2d945674d550604220c3acb720f868cf4a1093ad95",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a continuous learning model based on self-supervision pre-training.",
+    "novelty": "Continual Learning emerges from self-supervision pre-training",
+    "conclusion": "Continual Learning emerges from self-supervision pre-training",
+    "key_findings": "Continual Learning emerges from self-supervision pre-training"
+  }
+}

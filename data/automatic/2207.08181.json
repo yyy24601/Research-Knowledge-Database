@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2207.08181",
+  "doi": "10.1109/smartcomp55677.2022.00027",
+  "title": "Federated Continual Learning through distillation in pervasive computing",
+  "year": 2022,
+  "venue": "IEEE International Conference on Smart Computing (SMARTCOMP)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "regularization"
+  ],
+  "paper_id": "990fee1b477a32c606e82ff3",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2207.08181v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2207.08181v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2207.08181",
+  "source_sha256": "f1b3d703c761cb368ff89f2d65048358e68efdaa25435934a723659fab2f4b0b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel federated continuous learning approach to the problem of catastrophic forgetting.",
+    "research_question": "a Federated Continual Learning approach",
+    "motivation": "to address the well-known problem of catastrophic forgetting",
+    "novelty": "a better use of resources",
+    "conclusion": "a better use of resources",
+    "contributions": "a better use of resources",
+    "key_findings": "a Federated Continual Learning approach which is mainly based on distillation"
+  }
+}

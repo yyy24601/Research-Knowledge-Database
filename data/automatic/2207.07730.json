@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2207.07730",
+  "doi": null,
+  "title": "How to Reuse and Compose Knowledge for a Lifetime of Tasks: A Survey on Continual Learning and Functional Composition",
+  "year": 2022,
+  "venue": "Jorge A. Mendez and Eric Eaton",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "survey"
+  ],
+  "paper_id": "8aa3f9cb5444e4d6209885ff",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2207.07730v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2207.07730v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2207.07730",
+  "source_sha256": "8b2cf7b84ee90c5e603574a7c14c753abafe7b2fdfa2c6fb3c4f3e0b65f74122",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Lifelong learning and compositional learning are two different approaches to learning.",
+    "motivation": "to promote developments that bridge between the two fields",
+    "conclusion": "lifelong learning and compositional learning"
+  }
+}

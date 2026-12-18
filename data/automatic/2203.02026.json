@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2203.02026",
+  "doi": null,
+  "title": "Provable and Efficient Continual Representation Learning",
+  "year": 2022,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "representation"
+  ],
+  "paper_id": "fb48a0ff627301a750217d2f",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2203.02026v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2203.02026v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2203.02026",
+  "source_sha256": "c8fe53f4d8c23b8cbdbc7a261b9e629620874b3cbf68c165dfc2e1ab706af234",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "We learn an evolving representation as new tasks arrive",
+    "contributions": "Continuous representation learning can significantly boost sample efficiency"
+  }
+}

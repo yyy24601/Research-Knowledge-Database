@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2210.14358",
+  "doi": null,
+  "title": "Multi-Domain Long-Tailed Learning by Augmenting Disentangled Representations",
+  "year": 2022,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "ff05abe8c011027a0aa0b927",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2210.14358v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2210.14358v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2210.14358",
+  "source_sha256": "d0327048aefde6458235f0272b5ed2a9eaed057fb8b27aef77e7b590ad2e57b6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new model that generalizes across domains and classes."
+  }
+}

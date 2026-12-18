@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2211.07116",
+  "doi": null,
+  "title": "Few-shot Metric Learning: Online Adaptation of Embedding for Retrieval",
+  "year": 2022,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "metric-learning"
+  ],
+  "paper_id": "e0885f92d34188544ee21f0b",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2211.07116v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2211.07116v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2211.07116",
+  "source_sha256": "e2dc02199cd0632d581d075c01ef8702d6f74423e64242dfe2fefc069a2ac749",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a few-shot metric learning framework that aims to adapt the metric space online by adjusting channels of intermediate layers.",
+    "research_problem": "Few-shot metric learning",
+    "motivation": "to adapt the embedding function to the target domain",
+    "contributions": "Few-shot metric learning"
+  }
+}

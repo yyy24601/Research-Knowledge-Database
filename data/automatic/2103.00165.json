@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2103.00165",
+  "doi": null,
+  "title": "Lifelong Learning based Disease Diagnosis on Clinical Notes",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "0f53bede0a473b8c23a55d8b",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2103.00165v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2103.00165v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2103.00165",
+  "source_sha256": "3d1190b5312fda72aba3358a08cabcb32b5f33c5bb84336c3cbfc0a34a31d2b1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A lifelong learning diagnosis system.",
+    "research_problem": "A lifelong learning diagnosis system",
+    "research_question": "A lifelong learning diagnosis system",
+    "motivation": "to develop a lifelong learning diagnosis system",
+    "novelty": "A lifelong learning diagnosis system",
+    "key_insight": "A lifelong learning diagnosis system",
+    "contributions": "A lifelong learning diagnosis system",
+    "methodology": "A lifelong learning diagnosis system",
+    "key_findings": "A lifelong learning diagnosis system"
+  }
+}

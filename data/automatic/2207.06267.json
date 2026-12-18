@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2207.06267",
+  "doi": null,
+  "title": "Task Agnostic Representation Consolidation: a Self-supervised based Continual Learning Approach",
+  "year": 2022,
+  "venue": "CoLLAs",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "regularization",
+    "representation"
+  ],
+  "paper_id": "d41fee4be91fb6bf8f305d83",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2207.06267v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2207.06267v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2207.06267",
+  "source_sha256": "9d76be865feeaf294b118a408b0cd16416a6fdb8d39259acdc952ee3e0b43eb9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose Task Agnostic Representation Consolidation (TARC) for Continual Learning.",
+    "research_problem": "Continual learning over non-stationary data streams",
+    "research_question": "A two-stage training paradigm for Continual learning",
+    "motivation": "to improve the performance of continuous learning",
+    "key_insight": "Task Agnostic Representation Consolidation",
+    "contributions": "Task Agnostic Representation Consolidation",
+    "methodology": "Task Agnostic Representation Consolidation",
+    "key_findings": "We propose Task Agnostic Representation Consolidation (TARC)"
+  }
+}

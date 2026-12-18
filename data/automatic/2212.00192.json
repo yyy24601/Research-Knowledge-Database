@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2212.00192",
+  "doi": "10.1145/3578356.3592575",
+  "title": "Towards Practical Few-shot Federated NLP",
+  "year": 2022,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "federated-learning",
+    "few-shot-learning"
+  ],
+  "paper_id": "a4262c7fc0b7776f76fd21e6",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2212.00192v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2212.00192v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2212.00192",
+  "source_sha256": "0fa59b91e2d766242286d5fcc9f1c37abc07a0b149d208473d6a43f65d234641",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "AUG-FedPrompt is a federated learning system that exploits abundant unlabeled data for data augmentation."
+  }
+}

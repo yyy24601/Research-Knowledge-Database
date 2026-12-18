@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2103.10385",
+  "doi": null,
+  "title": "GPT Understands, Too",
+  "year": 2021,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "02a76f2e09f736bb078460f2",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2103.10385v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2103.10385v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2103.10385",
+  "source_sha256": "ebabe64d4ddeafa8c134a60a88fdd86bcd097b72c84d3aeef3b25ba2811dd99d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "P-Tuning is a novel method for training natural language models.",
+    "conclusion": "P-Tuning improves training by a sizeable margin on a wide range of NLU tasks"
+  }
+}

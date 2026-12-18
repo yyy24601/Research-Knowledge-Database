@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2102.11585",
+  "doi": null,
+  "title": "ROAD: The ROad event Awareness Dataset for Autonomous Driving",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "0b3f61581a2af9b7cd09fff7",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2102.11585v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2102.11585v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2102.11585",
+  "source_sha256": "cf08f7005697ce6c1a28bc80350e72e99aff3d327b6a969837a8e11cc2998f84",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new incremental algorithm for online road event awareness called 3D-RetinaNet.",
+    "research_problem": "ROad event Awareness Dataset",
+    "motivation": "to test an autonomous vehicle's ability to detect road events",
+    "novelty": "ROad event Awareness Dataset",
+    "conclusion": "ROad event Awareness Dataset (ROAD) for Autonomous Driving",
+    "key_insight": "ROad event Awareness Dataset",
+    "contributions": "ROad event Awareness Dataset",
+    "methodology": "ROad event Awareness Dataset",
+    "key_findings": "ROad event Awareness Dataset"
+  }
+}

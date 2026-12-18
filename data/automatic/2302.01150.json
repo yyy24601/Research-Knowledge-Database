@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2302.01150",
+  "doi": "10.3233/sw-222993",
+  "title": "Tab2KG: Semantic Table Interpretation with Lightweight Semantic Profiles",
+  "year": 2022,
+  "venue": "Semantic Web",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "d845ca97dd210ff256330ee8",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2302.01150v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2302.01150v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2302.01150",
+  "source_sha256": "dc30e835fa469fbe67124e5acc6814cf914922ca132cdcc300b548dc8ac34606",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To improve the semantic interpretation of table data"
+  }
+}

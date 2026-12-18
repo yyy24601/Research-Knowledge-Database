@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2211.02633",
+  "doi": null,
+  "title": "A Theoretical Study on Solving Continual Learning",
+  "year": 2022,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "d18be7e189ad3410112b289e",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2211.02633v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2211.02633v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2211.02633",
+  "source_sha256": "86d5cf993206ebf1c4efde781a99cbbb55fe0e0b4e71e5830ae8228e89567030",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A theoretical study of the CIL problem."
+  }
+}

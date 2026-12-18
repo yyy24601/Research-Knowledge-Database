@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2210.13996",
+  "doi": null,
+  "title": "Report on the energy consumption of the IOTA 2.0 prototype network (GoShimmer 0.8.3) under different testing scenarios",
+  "year": 2022,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "be362f708f6320f79d5f3676",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2210.13996v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2210.13996v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2210.13996",
+  "source_sha256": "e612acc0d3c25a05d05450cab03fe4affcce00468a0d9ec9283f5ca633a0bb3d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "The energy consumption of proof of work-based distributed ledgers",
+    "research_question": "The energy consumption of the IOTA network",
+    "motivation": "to further optimize the protocol"
+  }
+}

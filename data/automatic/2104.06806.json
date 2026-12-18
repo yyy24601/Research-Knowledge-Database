@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2104.06806",
+  "doi": null,
+  "title": "Continual learning in cross-modal retrieval",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "0e918b380fc8a583db6a9439",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2104.06806v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2104.06806v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2104.06806",
+  "source_sha256": "c153fc033c0d077068a30d7ec5328ec1d5dc84bafe468adef3cc5913a22523cc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A general framework for continuous cross-modal retrieval",
+    "methodology": "A general framework that decouples the training, indexing and querying stages"
+  }
+}

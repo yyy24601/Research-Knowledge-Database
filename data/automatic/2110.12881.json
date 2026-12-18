@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2110.12881",
+  "doi": null,
+  "title": "Employing chunk size adaptation to overcome concept drift",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "09202e41f9b278aab6b82a1c",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2110.12881v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2110.12881v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2110.12881",
+  "source_sha256": "9642ee89f42f0f74bdd980f1761a92d2ae0ae439175f52a136c718768f90d5ba",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A classifier ensemble model",
+    "research_question": "The phenomenon of changes in data distributions",
+    "motivation": "to keep the ensemble model up to date"
+  }
+}

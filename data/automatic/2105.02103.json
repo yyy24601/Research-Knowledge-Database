@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2105.02103",
+  "doi": "10.1109/access.2022.3146059",
+  "title": "Prototype Memory for Large-scale Face Representation Learning",
+  "year": 2022,
+  "venue": "IEEE Access",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "ac427803ed548295e2c5d136",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2105.02103v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2105.02103v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2105.02103",
+  "source_sha256": "049730a9b2d7d1e239465632355346f2839105dc5173aeb12aecde7f6345194e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel face representation learning model called Prototype Memory.",
+    "motivation": "to improve face recognition"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2205.10857",
+  "doi": null,
+  "title": "RVAE-LAMOL: Residual Variational Autoencoder to Enhance Lifelong Language Learning",
+  "year": 2022,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "c6e223dcd7f9c85a60a5050e",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2205.10857v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2205.10857v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2205.10857",
+  "source_sha256": "e0b4224907dd81902a83dd97849bb0cb42e364c65a720f403876a40f075048f8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel training scheme Alternate Lag Training",
+    "motivation": "To alleviate catastrophic forgetting",
+    "key_insight": "A novel training scheme Alternate Lag Training",
+    "contributions": "A novel training scheme",
+    "methodology": "A novel training scheme Alternate Lag Training"
+  }
+}

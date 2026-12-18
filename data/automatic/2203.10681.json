@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2203.10681",
+  "doi": null,
+  "title": "Online Continual Learning for Embedded Devices",
+  "year": 2022,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "d4c88fd0cefa2b131a6573dc",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2203.10681v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2203.10681v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2203.10681",
+  "source_sha256": "63699499083cf1515e511913797acb57294869de7f2ddce7656e3229910fe61d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Achieving real-time, on-device continual learning",
+    "motivation": "to improve the performance of neural networks",
+    "key_insight": "A framework for continuous learning for embedded applications"
+  }
+}

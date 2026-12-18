@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2210.01784",
+  "doi": null,
+  "title": "COARSE3D: Class-Prototypes for Contrastive Learning in Weakly-Supervised 3D Point Cloud Segmentation",
+  "year": 2022,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "d36449cfc91ea54851a3303f",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2210.01784v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2210.01784v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2210.01784",
+  "source_sha256": "e869685ae5a3d71f194343041b7ade374bc083a0b4e18b443359d71ba617f7b5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "COARSE3D is a novel architecture-agnostic contrastive learning strategy for 3D segmentation"
+  }
+}

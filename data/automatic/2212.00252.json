@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2212.00252",
+  "doi": null,
+  "title": "Few-Shot Specific Emitter Identification via Hybrid Data Augmentation and Deep Metric Learning",
+  "year": 2022,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "metric-learning"
+  ],
+  "paper_id": "c520d5fb2bada2977d69e6f5",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2212.00252v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2212.00252v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2212.00252",
+  "source_sha256": "80969bc1f17d4040f938fda440d93c33df8ea077c2ce2048d333af6f19cba6e1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel few-shot SEI method based on hybrid data augmentation and deep metric learning",
+    "research_question": "A novel few-shot SEI method based on hybrid data augmentation and deep metric learning",
+    "motivation": "A novel few-shot SEI method based on hybrid data augmentation and deep metric learning",
+    "novelty": "Better identification performance and higher feature discriminability",
+    "key_insight": "A novel few-shot SEI method based on hybrid data augmentation and deep metric learning",
+    "contributions": "A novel few-shot SEI method based on hybrid data augmentation and deep metric learning",
+    "key_findings": "A novel few-shot SEI method based on hybrid data augmentation and deep metric learning"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2108.03531",
+  "doi": null,
+  "title": "Learning to Transfer with von Neumann Conditional Divergence",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "transfer"
+  ],
+  "paper_id": "03f80993d89c1dad7f658a17",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2108.03531v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2108.03531v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2108.03531",
+  "source_sha256": "dfd26d6aa5b651d5c04092d83a5e91a61de80b8538061b5ad0145f125fee7365",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new von Neumann conditional divergence to improve the transferability across multiple domains.",
+    "motivation": "to improve the transferability across multiple domains",
+    "key_insight": "Von Neumann conditional divergence",
+    "contributions": "The new von Neumann conditional divergence",
+    "methodology": "a von Neumann conditional divergence"
+  }
+}

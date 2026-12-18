@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2208.00979",
+  "doi": null,
+  "title": "Automatically Discovering Novel Visual Categories with Self-supervised Prototype Learning",
+  "year": 2022,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "f137e9c7b2b9b889587a633b",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2208.00979v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2208.00979v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2208.00979",
+  "source_sha256": "bdd2baf0db20db4344353c4dc2c3cce3b4a3525f7d235bd7b6d8c0b2d50f6357",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A novel adaptive prototype learning method",
+    "contributions": "A novel adaptive prototype learning method",
+    "key_findings": "A novel adaptive prototype learning method"
+  }
+}

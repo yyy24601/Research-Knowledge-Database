@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2105.02968",
+  "doi": null,
+  "title": "This Looks Like That... Does it? Shortcomings of Latent Space Prototype Interpretability in Deep Networks",
+  "year": 2021,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "01cf46b9e70263d321f06442",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2105.02968v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2105.02968v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2105.02968",
+  "source_sha256": "6f7c5c8f1aedab2be0f02af8280eca9546af593b1588e3420b2e5f3d056fce5d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to point to an important shortcoming of such approaches"
+  }
+}

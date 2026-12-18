@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2102.07686",
+  "doi": null,
+  "title": "Does the Adam Optimizer Exacerbate Catastrophic Forgetting?",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "0c548514310f11071c56b30e",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2102.07686v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2102.07686v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2102.07686",
+  "source_sha256": "e33fb961a7e19fafa57619916ac2f4017f5d4ca17e8a984be2c8be7c75d7421e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a more rigorous experimental methodology for quantifying catastrophic forgetting.",
+    "methodology": "A much more rigorous experimental methodology",
+    "key_findings": "We empirically compare four different existing metrics for quantifying catastrophic forgetting"
+  }
+}

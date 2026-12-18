@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2209.12420",
+  "doi": "10.1007/978-3-031-16437-8_2",
+  "title": "Knowledge Distillation to Ensemble Global and Interpretable Prototype-Based Mammogram Classification Models",
+  "year": 2022,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "a67bfdbce7130f6fd2ec5f39",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2209.12420v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2209.12420v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2209.12420",
+  "source_sha256": "0e6cb8b094b20badab06292ee82f715f6da5f4cef70d22e83e19498ca0780a0c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "BRAIxProtoPNet++ improves interpretability of a global model by ensembling it with a prototype-based model.",
+    "conclusion": "BRAIxProtoPNet++ improves interpretability of a global model by ensembling it with a prototype-based model"
+  }
+}
