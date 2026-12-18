@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2406.03997",
+  "doi": null,
+  "title": "HackAtari: Atari Learning Environments for Robust and Continual Reinforcement Learning",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "75bae51c8b24d1f548550b33",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2406.03997v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.03997v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.03997",
+  "source_sha256": "ea2f040cf88e0e8b5c083a326b430b176825b113567559174e95b667a931ff4b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the robustness of current and future RL algorithms"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2405.17466",
+  "doi": null,
+  "title": "Distributed Continual Learning",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "706321148a0629329a0dc6f2",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2405.17466v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.17466v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.17466",
+  "source_sha256": "26f11cba9e3b6b43ebe99ea9ddc7dafebe8f8d6c48518601f6c12eac16a6201d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a mathematical framework for distributed continual learning that captures the essential aspects of distributed continual learning.",
+    "research_question": "The intersection of continual and federated learning",
+    "novelty": "A mathematical framework capturing the essential aspects of distributed continual learning",
+    "key_insight": "Distributed continual learning enhances individual agent performance over single-agent learning",
+    "contributions": "Distributed continual learning enhances individual agent performance over single-agent learning",
+    "key_findings": "combining sharing modes can cumulatively improve performance"
+  }
+}

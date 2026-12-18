@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2405.14389",
+  "doi": null,
+  "title": "stl2vec: Semantic and Interpretable Vector Representation of Temporal Logic",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "representation"
+  ],
+  "paper_id": "785541c2f685c124272e0192",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2405.14389v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.14389v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.14389",
+  "source_sha256": "4cc3e5054746a41a98a6387245d7edc1222331088656020cf95cf98dda61158b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to define semantically grounded vector representations of logic formulae"
+  }
+}

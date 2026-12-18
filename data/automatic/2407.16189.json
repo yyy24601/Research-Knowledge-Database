@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2407.16189",
+  "doi": null,
+  "title": "EIANet: A Novel Domain Adaptation Approach to Maximize Class Distinction with Neural Collapse Principles",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "70f003c63b2bc190a0b6102c",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2407.16189v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.16189v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.16189",
+  "source_sha256": "9941e75798e3d57abec539b16d37a61fc5e1c3308af97d3982eb5ae6400b037a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel attention-based attention network to separate class prototypes",
+    "research_problem": "ETF-Informed Attention Network",
+    "research_question": "A major challenge in source-free domain adaptation",
+    "motivation": "to overcome the challenge of deriving accurate categorical information for the target domain",
+    "research_gap": "Attention and neural collapse principles",
+    "key_insight": "ETF-Informed Attention Network",
+    "contributions": "ETF-Informed Attention Network",
+    "methodology": "ETF-Informed Attention Network"
+  }
+}

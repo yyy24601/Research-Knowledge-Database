@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2406.11721",
+  "doi": null,
+  "title": "The Right Time Matters: Data Arrangement Affects Zero-Shot Generalization in Instruction Tuning",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "740465ca1e2a155094231b62",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2406.11721v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.11721v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.11721",
+  "source_sha256": "9afb18e91b7c04ed03515ba4349ce8756c369fb026f8fefe6b8456d1f99678e0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to bridge the gap",
+    "novelty": "Zero-shot generalization happens very early during instruction tuning",
+    "conclusion": "Zero-shot generalization occurs very early during instruction tuning",
+    "contributions": "Zero-shot generalization during instruction tuning",
+    "key_findings": "Zero-shot generalization occurs very early during instruction tuning"
+  }
+}

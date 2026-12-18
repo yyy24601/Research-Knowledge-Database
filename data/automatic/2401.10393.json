@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2401.10393",
+  "doi": null,
+  "title": "Natural Mitigation of Catastrophic Interference: Continual Learning in Power-Law Learning Environments",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "6e5343ec8aad0d6550c06172",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2401.10393v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2401.10393v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2401.10393",
+  "source_sha256": "01d0d9b3581364a1d3fe4ebe60b85e42db574b6473d03cffaa846d9dd4259816",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We evaluate the extent of natural mitigation of CI in simulated naturalistic learning environments.",
+    "research_problem": "Natural rehearsal environments are better at mitigating CI than existing methods",
+    "motivation": "to develop new baselines for continual learning research",
+    "novelty": "Natural rehearsal environments are better at mitigating CI",
+    "conclusion": "We evaluate the extent of the natural mitigation of CI in simulated naturalistic learning environments.",
+    "research_gap": "Natural rehearsal environments are better at mitigating CI than existing methods",
+    "key_insight": "Natural rehearsal environments are better at mitigating CI than existing methods",
+    "contributions": "We propose a new baseline for continual learning research.",
+    "key_findings": "Natural rehearsal environments are better at mitigating CI than existing methods"
+  }
+}

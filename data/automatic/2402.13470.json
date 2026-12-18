@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2402.13470",
+  "doi": "10.1007/978-3-031-97141-9_6",
+  "title": "How Important is Domain Specificity in Language Models and Instruction Finetuning for Biomedical Relation Extraction?",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "70cdf1bb67e2b52a782f5562",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2402.13470v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.13470v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.13470",
+  "source_sha256": "d9780fa5d5b00679e32bb6608dc41029e871c704d9a75728e7361af2dd72f6db",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Biomedical instruction finetuning improves performance on relation extraction tasks.",
+    "motivation": "to improve relation extraction",
+    "contributions": "Biomedical instruction finetuning improves performance"
+  }
+}

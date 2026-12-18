@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2409.01585",
+  "doi": null,
+  "title": "Buffer-based Gradient Projection for Continual Federated Learning",
+  "year": 2024,
+  "venue": "A preliminary version of this work was presented at the Federated L",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "73b57bd07ed116cb570cfb88",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2409.01585v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.01585v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.01585",
+  "source_sha256": "7114aa948e7b10b38e20fd55eb6b6734bb4ac434e1772d8a54616c0111f885da",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to address catastrophic forgetting",
+    "conclusion": "Fed-A-GEM alleviates catastrophic forgetting",
+    "key_findings": "Fed-A-GEM alleviates catastrophic forgetting"
+  }
+}

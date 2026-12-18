@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2406.13193",
+  "doi": null,
+  "title": "PRESTO: Progressive Pretraining Enhances Synthetic Chemistry Outcomes",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "6ed0d5f613a0313ae6e55306",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2406.13193v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.13193v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.13193",
+  "source_sha256": "38776236a9186a14693aa8721d491f464110702c997133f4fd714945fbe1c772",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "PRESTO(Progressive Pretraining Enhances Synthetic Chemistry Outcomes)"
+  }
+}

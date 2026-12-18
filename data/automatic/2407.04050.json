@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2407.04050",
+  "doi": null,
+  "title": "Deep Content Understanding Toward Entity and Aspect Target Sentiment Analysis on Foundation Models",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "74a1601e843d2acd655a1c2b",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2407.04050v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.04050v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.04050",
+  "source_sha256": "f4920135c9cc6a67ac159f959eb698f508dd2a54f5be954be01605857d75e52f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Entity-Aspect Sentiment Triplet Extraction",
+    "research_question": "The task of Entity-Aspect Sentiment Triplet Extraction",
+    "motivation": "to achieve high performance on the EASTE task",
+    "novelty": "Aspect-Based Sentiment Analysis",
+    "key_insight": "Entity-Aspect Sentiment Triplet Extraction",
+    "contributions": "Entity-Aspect Sentiment Triplet Extraction",
+    "methodology": "Entity-Aspect Sentiment Triplet Extraction",
+    "key_findings": "Aspect-Based Sentiment Analysis"
+  }
+}

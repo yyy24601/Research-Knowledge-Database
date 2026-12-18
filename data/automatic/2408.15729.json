@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2408.15729",
+  "doi": null,
+  "title": "LM-PUB-QUIZ: A Comprehensive Framework for Zero-Shot Evaluation of Relational Knowledge in Language Models",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "77e71c8011a4a10b98e9863c",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2408.15729v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2408.15729v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2408.15729",
+  "source_sha256": "d64976e9c9aef46fa668dcd73a74a0bf14b64ae1129a8a9f356d5fd99f127d0c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "LM-PUB- QUIZ is a Python framework and leaderboard built around the BEAR probing mechanism."
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2405.11581",
+  "doi": null,
+  "title": "DOLLmC: DevOps for Large Language model Customization",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "762c8adf9dd12a5e325a85cf",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2405.11581v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.11581v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.11581",
+  "source_sha256": "f6db456d178ba6aa85747d4edb3c914fa1e562edac3b3c86c083e5ca7b9cfd59",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A framework for LLM customization",
+    "research_problem": "The rapid integration of Large Language Models",
+    "research_question": "The rapid integration of Large Language Models (LLMs) into various industries",
+    "motivation": "to establish a scalable and efficient framework for LLM customization",
+    "novelty": "scalability and operational efficiency",
+    "conclusion": "scalability and operational efficiency",
+    "contributions": "a robust framework for LLM customization"
+  }
+}

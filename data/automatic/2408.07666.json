@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2408.07666",
+  "doi": null,
+  "title": "Model Merging in LLMs, MLLMs, and Beyond: Methods, Theories, Applications and Opportunities",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "6fb6e1647a9dc1479c7025ac",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2408.07666v5",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2408.07666v5",
+  "source_provider": "arxiv",
+  "source_identifier": "2408.07666",
+  "source_sha256": "17cac564ccec99304310277d083e75fd6b8650c887e994c666506edd920d99c7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A systematic and thorough review of model merging methods and theories.",
+    "research_question": "A comprehensive overview of model merging methods and theories",
+    "motivation": "to provide a systematic and thorough review of model merging methods and theories",
+    "novelty": "A comprehensive overview of model merging methods and theories",
+    "conclusion": "A comprehensive overview of model merging methods and theories",
+    "contributions": "A comprehensive overview of model merging methods and theories",
+    "key_findings": "A comprehensive overview of model merging methods and theories",
+    "future_work": "A comprehensive overview of model merging methods and theories"
+  }
+}

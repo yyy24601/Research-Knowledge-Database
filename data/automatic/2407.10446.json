@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2407.10446",
+  "doi": null,
+  "title": "DDFAD: Dataset Distillation Framework for Audio Data",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "regularization"
+  ],
+  "paper_id": "723a3fa530a8faae07496835",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2407.10446v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.10446v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.10446",
+  "source_sha256": "10d202a92df7e5dcd45761ef80c082b29829ecd1d53e4f1d185cb390f0fd2df0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A Dataset Distillation Framework for Audio Data",
+    "research_problem": "Dataset distillation for audio data",
+    "research_question": "Dataset Distillation Framework for Audio Data",
+    "motivation": "to extract features from a large dataset",
+    "novelty": "We propose a Dataset Distillation Framework for Audio Data (DDFAD)",
+    "conclusion": "We propose a Dataset Distillation Framework for Audio Data (DDFAD)",
+    "research_gap": "We propose a Dataset Distillation Framework for Audio Data (DDFAD)",
+    "key_insight": "Dataset Distillation Framework for Audio Data",
+    "contributions": "Dataset Distillation Framework for Audio Data",
+    "methodology": "Dataset Distillation Framework for Audio Data",
+    "key_findings": "A Dataset Distillation Framework for Audio Data"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2409.17332",
+  "doi": null,
+  "title": "Block Expanded DINORET: Adapting Natural Domain Foundation Models for Retinal Imaging Without Catastrophic Forgetting",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "736c718024fad0ee540fa861",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2409.17332v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.17332v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.17332",
+  "source_sha256": "c21da92e45e47aef91b5bbd7a59d7c993f46dbeb3402e1e02b1fa9090b1ff077",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We developed two novel foundation models for retinal imaging using self-supervised learning and block expansion.",
+    "research_problem": "A novel foundation model for retinal imaging",
+    "research_question": "A novel foundation model for retinal imaging classification tasks",
+    "motivation": "to improve data-efficiency",
+    "conclusion": "We developed two novel foundation models for retinal imaging classification tasks using self-supervised learning and block expansion.",
+    "research_gap": "A novel foundation model for retinal imaging",
+    "key_insight": "A novel foundation model for retinal imaging",
+    "contributions": "A novel foundation model for retinal imaging",
+    "key_findings": "We developed two novel foundation models for retinal imaging classification tasks using self-supervised learning and block expansion."
+  }
+}

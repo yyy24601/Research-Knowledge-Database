@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2406.19297",
+  "doi": null,
+  "title": "Enhancing Continual Learning in Visual Question Answering with Modality-Aware Feature Distillation",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "regularization"
+  ],
+  "paper_id": "727b365d55c6a75246d37085",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2406.19297v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.19297v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.19297",
+  "source_sha256": "93c855e1f03f03d122614c7d8d83d923f920d4dfd6c2584aca52c47bb08fc8be",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "MODALITY-ASIGNED Feature Distillation",
+    "motivation": "to improve the learning dynamics of a model",
+    "novelty": "A modality-aware feature distillation approach",
+    "research_gap": "MODALITY-Aware Feature Distillation",
+    "key_insight": "MODALITY-Aware Feature Distillation",
+    "contributions": "A modality-aware feature distillation approach",
+    "methodology": "MODALITY-Aware feature distillation"
+  }
+}

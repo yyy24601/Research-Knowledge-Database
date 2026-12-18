@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2409.06267",
+  "doi": null,
+  "title": "Mahalanobis k-NN: A Statistical Lens for Robust Point-Cloud Registrations",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "6ef85f5bc4d5f74f81297d33",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2409.06267v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.06267v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.06267",
+  "source_sha256": "50cfc95b7963e3df930ecb4f3eeba6e3784d417ab7872ec331c89bac684ba24f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a statistical lens for point cloud registration."
+  }
+}

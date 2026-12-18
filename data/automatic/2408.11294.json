@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2408.11294",
+  "doi": null,
+  "title": "RedWhale: An Adapted Korean LLM Through Efficient Continual Pretraining",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "717dc399bf80da6b21b2dd91",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2408.11294v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2408.11294v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2408.11294",
+  "source_sha256": "41963c1f0006a324d5fd992fbfc72207788dfd2ca05b6c698bb4fb6243e1571a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We present RedWhale, a Korean language model specifically tailored for Korean language processing.",
+    "motivation": "enhancing NLP capabilities for the Korean language",
+    "novelty": "RedWhale outperforms other leading models on Korean NLP benchmarks",
+    "conclusion": "RedWhale outperforms other leading models on Korean NLP benchmarks",
+    "key_findings": "RedWhale outperforms other leading models on Korean NLP benchmarks"
+  }
+}

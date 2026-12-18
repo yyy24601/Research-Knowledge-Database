@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2405.19047",
+  "doi": null,
+  "title": "Statistical Context Detection for Deep Lifelong Reinforcement Learning",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "709789008b469e40b426f46a",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2405.19047v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.19047v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.19047",
+  "source_sha256": "80cf82d22181f9a5b25800285e7de247e6bbb0f58e5270649b5d1f6629f90cfc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "A novel approach to learning context detection and labeling in an online deep reinforcement learning setting."
+  }
+}

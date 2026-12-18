@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2402.11565",
+  "doi": null,
+  "title": "Continual Learning on Graphs: Challenges, Solutions, and Opportunities",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "792c9350dd6af1f912555dc9",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2402.11565v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.11565v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.11565",
+  "source_sha256": "8a1a8ff111411c4207f78b05a52133c110151042b8bbf7e10e59dd911ecef9c3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A systematic review of existing continual graph learning algorithms.",
+    "research_problem": "Continual learning on graphs",
+    "research_question": "Continual learning on graphs",
+    "motivation": "to bridge the gap",
+    "research_gap": "a systematic review of progress in continual learning on graphs",
+    "contributions": "A systematic review of progress in continual learning on graphs",
+    "key_findings": "A systematic review of progress in continual learning on graphs"
+  }
+}

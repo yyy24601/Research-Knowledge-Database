@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2406.10806",
+  "doi": null,
+  "title": "ptt5-v2: A Closer Look at Continued Pretraining of T5 Models for the Portuguese Language",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "71759f4e8f51819aa77794d3",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2406.10806v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.10806v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.10806",
+  "source_sha256": "bf5dbb7ea37cad64f8d5cc259b77835b7e575a6d2e97ef5bed8eb559b861a8e1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a baseline set of pretraining settings and models for Portuguese downstream tasks.",
+    "research_problem": "The impact of different pretraining settings on downstream tasks",
+    "research_question": "The impact of different pretraining settings on downstream tasks",
+    "motivation": "to explore the impact of different pretraining settings on downstream tasks",
+    "novelty": "The impact of different pretraining settings on downstream tasks remains underexplored.",
+    "conclusion": "The impact of different pretraining settings on downstream tasks remains underexplored.",
+    "contributions": "The impact of different pretraining settings on downstream tasks",
+    "methodology": "Pretraining T5 models for Portuguese",
+    "key_findings": "The impact of different pretraining settings on downstream tasks remains underexplored."
+  }
+}

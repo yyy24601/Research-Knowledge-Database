@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2401.15366",
+  "doi": null,
+  "title": "Face to Cartoon Incremental Super-Resolution using Knowledge Distillation",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "regularization"
+  ],
+  "paper_id": "76bf79aea54ddc55ed3a0a3c",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2401.15366v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2401.15366v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2401.15366",
+  "source_sha256": "bb19e7062741d033f2b40092af794ac2b8c4f20a9d9dd863481848ef0ccdf6cc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel unified framework for face to cartoon super-resolution using GANs with knowledge distillation.",
+    "research_problem": "A novel unified framework for facial super-resolution using GANs with knowledge distillation",
+    "research_question": "A novel unified framework for facial super-resolution",
+    "motivation": "A novel unified framework for facial super-resolution",
+    "novelty": "A novel unified framework for facial super-resolution using GANs with knowledge distillation",
+    "conclusion": "A novel unified framework for facial super-resolution using GANs with knowledge distillation",
+    "research_gap": "A novel unified framework for facial super-resolution using GANs with knowledge distillation",
+    "key_insight": "A novel unified framework for facial super-resolution using GANs with knowledge distillation",
+    "contributions": "A novel unified framework for facial super-resolution",
+    "methodology": "A novel unified framework for facial super-resolution using GANs with knowledge distillation",
+    "key_findings": "A novel unified framework for facial super-resolution using GANs with knowledge distillation"
+  }
+}

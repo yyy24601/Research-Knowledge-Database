@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2406.12513",
+  "doi": null,
+  "title": "Can We Trust Large Language Models Generated Code? A Framework for In-Context Learning, Security Patterns, and Code Evaluations Across Diverse LLMs",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "79e1b5c3a145a85a3567d273",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2406.12513v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.12513v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.12513",
+  "source_sha256": "888be9144c9b02a6463766a321db6922a218328a06295a7d769658917b384c57",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "The security and quality of the generated code",
+    "motivation": "to improve code security"
+  }
+}

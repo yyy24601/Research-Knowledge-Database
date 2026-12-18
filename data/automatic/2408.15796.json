@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2408.15796",
+  "doi": null,
+  "title": "Evaluating Named Entity Recognition Using Few-Shot Prompting with Large Language Models",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "6f4bbc64d6540a36d052f5e7",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2408.15796v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2408.15796v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2408.15796",
+  "source_sha256": "bbe48e37cf4da1fea960c6aef2251af35cd05e473928a21bb6a2d2a62abde29a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Few-Shot Prompting with Large Language Models for Named Entity Recognition",
+    "research_problem": "Few-Shot Prompting with Large Language Models for Named Entity Recognition",
+    "research_question": "A review of Few-Shot Prompting with Large Language Models for Named Entity Recognition",
+    "motivation": "Few-Shot Prompting with Large Language Models for Named Entity Recognition",
+    "novelty": "Few-Shot Prompting with Large Language Models for Named Entity Recognition",
+    "conclusion": "Few-Shot Prompting with Large Language Models for Named Entity Recognition",
+    "research_gap": "Few-Shot Prompting with Large Language Models for Named Entity Recognition",
+    "key_insight": "Few-Shot Prompting with Large Language Models for Named Entity Recognition",
+    "contributions": "Few-Shot Prompting with Large Language Models for Named Entity Recognition",
+    "methodology": "Few-Shot Prompting with Large Language Models for Named Entity Recognition",
+    "key_findings": "Few-Shot Prompting with Large Language Models for Named Entity Recognition"
+  }
+}

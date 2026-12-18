@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2410.08549",
+  "doi": null,
+  "title": "Score Neural Operator: A Generative Model for Learning and Generalizing Across Multiple Probability Distributions",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "777a326b10da972652863948",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2410.08549v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2410.08549v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2410.08549",
+  "source_sha256": "c4d75e5986d19c141cc1e00a4222dbaeeeef90735e180e94107f9f9b88c62d47",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A novel architecture for generative models",
+    "contributions": "Learning multiple probability distributions to their score functions"
+  }
+}

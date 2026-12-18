@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2405.16486",
+  "doi": null,
+  "title": "Decomposing the Neurons: Activation Sparsity via Mixture of Experts for Continual Test Time Adaptation",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "compression",
+    "modular"
+  ],
+  "paper_id": "6d8788317f39b3a3b93a4a21",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2405.16486v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.16486v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.16486",
+  "source_sha256": "6f2fad26e7a2bb023f3a895b588644ed3f5e696dedf639f94df518b555334480",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a multi-gate architecture for Continual Test-Time Adaptation (CTTA) with a multi-gate architecture for a multi-domain architecture.",
+    "research_problem": "Continual Test-Time Adaptation",
+    "motivation": "to adapt the model to ever-evolving target domains",
+    "key_insight": "Mixture-of-Activation-Sparsity-Experts",
+    "contributions": "A multi-gate structure",
+    "methodology": "Mixture-of-Activation-Sparsity-Experts"
+  }
+}

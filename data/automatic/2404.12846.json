@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2404.12846",
+  "doi": null,
+  "title": "KoReA-SFL: Knowledge Replay-based Split Federated Learning Against Catastrophic Forgetting",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "replay"
+  ],
+  "paper_id": "6f490b0c3d892bfc18f9d9e7",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2404.12846v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.12846v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.12846",
+  "source_sha256": "1eb40ef8c10bdc6892a6a993888240c07c253a5ac0f1a7e5469af4d016de4a59",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "KoReA-SFL significantly outperforms conventional SFL methods",
+    "contributions": "KoReA-SFL significantly outperforms conventional SFL methods",
+    "key_findings": "A novel SFL approach named KoReA-SFL"
+  }
+}

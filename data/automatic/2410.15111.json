@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2410.15111",
+  "doi": null,
+  "title": "A Prompt Refinement-based Large Language Model for Metro Passenger Flow Forecasting under Delay Conditions",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "74dafbf71f72e8dab0a25629",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2410.15111v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2410.15111v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2410.15111",
+  "source_sha256": "ebb37f93274cd318458b3b58d5a13f6537b714011c7adec1c0caeae5521a19b2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A passenger flow forecasting framework under delay conditions that synthesizes a large language model with carefully designed prompt engineering.",
+    "research_problem": "Passenger flow forecasting under delay conditions",
+    "research_question": "A passenger flow forecasting framework under delay conditions",
+    "motivation": "A passenger flow forecasting framework under delay conditions",
+    "contributions": "A passenger flow forecasting framework under delay conditions that synthesizes a large language model with carefully designed prompt engineering"
+  }
+}

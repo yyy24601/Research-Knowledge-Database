@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2406.15168",
+  "doi": null,
+  "title": "This actually looks like that: Proto-BagNets for local and global interpretability-by-design",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "6fa6d141e472b6d6c082d19e",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2406.15168v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.15168v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.15168",
+  "source_sha256": "a2c4d8f0d7d3fd8d6ea1a7244ff16c17934903d01a9ca5f1283c1a858740a0ce",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "Proto-BagNets provides faithful, accurate, and clinically meaningful local and global explanations"
+  }
+}

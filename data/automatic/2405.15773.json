@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2405.15773",
+  "doi": null,
+  "title": "Feature Aggregation with Latent Generative Replay for Federated Continual Learning of Socially Appropriate Robot Behaviours",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "716619ac39a6052d60d4a5f6",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2405.15773v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.15773v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.15773",
+  "source_sha256": "7d17c13d030c067d7d2a6bcf2b15cdbb2387d4d1090f5f25a02ca06988cf93c9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "We propose FedRoot-based weight aggregation strategies which disentangle feature learning across clients from individual task-based learning. We extend FedRoot to Federated Latent Generative Replay (FedL",
+    "conclusion": "We propose FedRoot-based weight aggregation strategies that disentangle feature learning across clients from individual task-based learning.",
+    "contributions": "We propose FedRoot-based weight aggregation strategies and a novel Federated Continual Learning strategy",
+    "key_findings": "We propose FedRoot-based weight aggregation strategies that disentangle feature learning across clients from individual task-based learning."
+  }
+}

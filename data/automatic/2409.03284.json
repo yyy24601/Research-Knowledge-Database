@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2409.03284",
+  "doi": null,
+  "title": "iText2KG: Incremental Knowledge Graphs Construction Using Large Language Models",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "6e3411fa51dd87b8e55df7ee",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2409.03284v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.03284v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.03284",
+  "source_sha256": "8bb956b6cd2efa195f5ccb174865df3fab594da22f62136c80073c0b7de728a5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose iText2KG, a plug-and-play, zero-shot method for incremental, topic-independent KG construction without post-processing."
+  }
+}

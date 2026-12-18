@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2403.04759",
+  "doi": null,
+  "title": "Lifelong Intelligence Beyond the Edge using Hyperdimensional Computing",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "77c01b455efa1e8889363da9",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2403.04759v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.04759v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.04759",
+  "source_sha256": "8d7cd6f986d3f4b15a3eb06e3ce64bc0e33468d707a5ac8cac1cd6bb78a06de2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the unsupervised clustering accuracy",
+    "research_gap": "A novel neurally-inspired and lightweight learning paradigm called Hyperdimensional Computing",
+    "contributions": "LifeHD improves unsupervised clustering accuracy by up to 74.8%",
+    "key_findings": "Improves unsupervised clustering accuracy by up to 74.8%"
+  }
+}

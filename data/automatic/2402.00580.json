@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2402.00580",
+  "doi": null,
+  "title": "Continuous Unsupervised Domain Adaptation Using Stabilized Representations and Experience Replay",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "replay",
+    "representation"
+  ],
+  "paper_id": "74e7eccbee121bae233ded92",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2402.00580v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.00580v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.00580",
+  "source_sha256": "9037f66da5dd46ada0cfaab6f6641863ce75f5f39534af0986fffe4e7c3c1ee7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a method for addressing the problem of unsupervised domain adaptation in continual learning scenarios.",
+    "research_question": "We propose an algorithm for tackling the problem of unsupervised domain adaptation in continual learning scenarios.",
+    "motivation": "to maintain model generalization under domain shift",
+    "conclusion": "We offer theoretical analysis to explain why our method would work",
+    "contributions": "A method for tackling the problem of unsupervised domain adaptation",
+    "methodology": "A Gaussian mixture model",
+    "key_findings": "We propose a method for addressing the problem of unsupervised domain adaptation in continual learning scenarios."
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2401.02415",
+  "doi": null,
+  "title": "LLaMA Pro: Progressive LLaMA with Block Expansion",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "modular"
+  ],
+  "paper_id": "7b6d9e871aef1d1f1fc0d82d",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2401.02415v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2401.02415v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2401.02415",
+  "source_sha256": "a17f38bfb950082fa5c91731256561cef9d8cd6378f08222fdf681ee935b724f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the model's knowledge"
+  }
+}
