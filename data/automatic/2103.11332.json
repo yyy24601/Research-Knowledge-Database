@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2103.11332",
+  "doi": null,
+  "title": "AdaptSum: Towards Low-Resource Domain Adaptation for Abstractive Summarization",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "b2775752b5ce8a77ed758679",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2103.11332v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2103.11332v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2103.11332",
+  "source_sha256": "1caefc0d645746fc7185e1b2e696238d8fc7d217b85edaafb213646cdfe71f7f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a domain adaptation method for abstractive summarization tasks in a low-resource setting.",
+    "research_problem": "Domain adaptation for abstractive summarization task",
+    "motivation": "A study of domain adaptation for the abstractive summarization task",
+    "key_findings": "We propose a domain adaptation method for abstractive summarization tasks in a low-resource setting."
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2110.06088",
+  "doi": null,
+  "title": "ConTIG: Continuous Representation Learning on Temporal Interaction Graphs",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "representation"
+  ],
+  "paper_id": "b2db5ca067fee0c200065401",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2110.06088v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2110.06088v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2110.06088",
+  "source_sha256": "b04d42911a8edba1d7f21c3df466ce5777deff4847957126c6377c384da56dc6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A two-module framework for dynamic embeddings",
+    "key_insight": "A two-module framework for dynamic embeddings",
+    "contributions": "A two-module framework for dynamic embeddings"
+  }
+}

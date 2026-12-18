@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2106.01866",
+  "doi": null,
+  "title": "Simultaneous Multi-View Object Recognition and Grasping in Open-Ended Domains",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "b5de0761ede94340917d2d79",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2106.01866v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2106.01866v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2106.01866",
+  "source_sha256": "2bd6103afba92b6943f601150bb51488b661d15637b2761ef88ad99923978be3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "object recognition and grasping",
+    "motivation": "to help humans in everyday tasks"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2111.07753",
+  "doi": null,
+  "title": "An Adaptive Framework for Reliable Trajectory Following in Changing-Contact Robot Manipulation Tasks",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "b66c97e12febeb64e02695a7",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2111.07753v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2111.07753v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2111.07753",
+  "source_sha256": "9b090f719484520ab1994df1a0c3d05b0a95ff3db15f89996877e1bc74101f0a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "adaptive control framework for changing-contact robot manipulation tasks"
+  }
+}

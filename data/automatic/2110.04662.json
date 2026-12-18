@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2110.04662",
+  "doi": null,
+  "title": "Cognitively Inspired Learning of Incremental Drifting Concepts",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "af52c5f50d2ab787049c19ea",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2110.04662v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2110.04662v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2110.04662",
+  "source_sha256": "2d2e8f302cdf814bc526796edf0c1826911e444c6c797bb0942db8907c8da115",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to learn new concepts"
+  }
+}

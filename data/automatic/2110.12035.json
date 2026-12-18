@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2110.12035",
+  "doi": null,
+  "title": "Distance-wise Prototypical Graph Neural Network in Node Imbalance Classification",
+  "year": 2021,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "metric-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "a79f18dd19aed75d71deb5c3",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2110.12035v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2110.12035v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2110.12035",
+  "source_sha256": "bfc17f5c961498ffc4599724bde515238d1ba71ad0cae1041e6e6b6fb10c2ddd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Distance-wise Prototypical Graph Neural Network",
+    "motivation": "to improve the classification performance",
+    "novelty": "Distance-wise Prototypical Graph Neural Network",
+    "research_gap": "Distance-wise Prototypical Graph Neural Network",
+    "key_insight": "Distance-wise Prototypical Graph Neural Network",
+    "contributions": "Distance-wise Prototypical Graph Neural Network",
+    "methodology": "Distance-wise Prototypical Graph Neural Network",
+    "key_findings": "Distance-wise Prototypical Graph Neural Network"
+  }
+}

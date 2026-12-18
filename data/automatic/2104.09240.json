@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2104.09240",
+  "doi": null,
+  "title": "Continual Learning with Fully Probabilistic Models",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "9a30e9462523374c5da76ae7",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2104.09240v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2104.09240v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2104.09240",
+  "source_sha256": "6426428277c917a78c373cc8d66e711fef92ed5f5519679873358df0dd8b3ac4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "We propose Gaussian Mixture Replay (GMR)",
+    "key_findings": "We propose Gaussian Mixture Replay (GMR)"
+  }
+}

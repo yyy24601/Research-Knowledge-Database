@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2101.08894",
+  "doi": null,
+  "title": "Generative Replay-based Continual Zero-Shot Learning",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "replay"
+  ],
+  "paper_id": "9bac5c04422ee6f71526fa44",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2101.08894v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2101.08894v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2101.08894",
+  "source_sha256": "911f8f1349b8a1af144595ebf3cc6b3f3197bdd93d315eab227de3dbf1ff0269",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A generative replay-based continual ZSL (GRCZSL) is proposed to overcome the problem of catastrophic forgetting in ZSL.",
+    "research_problem": "A generative replay-based continual ZSL",
+    "research_question": "A generative replay-based continual ZSL",
+    "motivation": "To improve the performance of ZSL",
+    "novelty": "A generative replay-based continual ZSL",
+    "conclusion": "We propose a generative replay-based continual ZSL (GRCZSL) method to overcome the problem of catastrophic forgetting in class-incremental learning.",
+    "research_gap": "A generative replay-based continual ZSL",
+    "key_insight": "A generative replay-based continual ZSL",
+    "contributions": "A generative replay-based continual ZSL",
+    "methodology": "generative replay-based continual ZSL",
+    "key_findings": "A generative replay-based continual ZSL"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2112.00119",
+  "doi": null,
+  "title": "Forgetting leads to chaos in attractor networks",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "ab1325e68e4e25db66adcfac",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2112.00119v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2112.00119v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2112.00119",
+  "source_sha256": "f11a54d1216055290f36e47a0904190df338a15c706194364b4ac3989da4206f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A sparsely connected attractor network",
+    "motivation": "To study a sparsely connected attractor network",
+    "key_insight": "A sparsely connected attractor network",
+    "methodology": "A sparsely connected attractor network"
+  }
+}

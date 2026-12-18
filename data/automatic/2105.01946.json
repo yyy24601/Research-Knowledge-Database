@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2105.01946",
+  "doi": null,
+  "title": "Continual Learning on the Edge with TensorFlow Lite",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "bc92f153263bd5ed57434f1c",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2105.01946v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2105.01946v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2105.01946",
+  "source_sha256": "d90ad554104aac8ee10ed59f36c8e3a4dfc9de1a38cfc15f9a6af95bf44f23b0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We present a transfer learning model that is a good first step for on-device model training, but suffers from catastrophic forgetting when faced with more realistic scenarios.",
+    "motivation": "to test transfer learning on embedded devices"
+  }
+}

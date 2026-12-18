@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2111.00919",
+  "doi": null,
+  "title": "DFCANet: Dense Feature Calibration-Attention Guided Network for Cross Domain Iris Presentation Attack Detection",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "uncertainty"
+  ],
+  "paper_id": "a07235695ab91f8d16e13aa3",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2111.00919v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2111.00919v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2111.00919",
+  "source_sha256": "af1f9b32f5d01b3bde17831f813eb6a036a0b246dc903d0d2179443fa93ac3a3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "DFCANet: Dense Feature Calibration and Attention Guided Network for iris presentation attack detection",
+    "research_problem": "DFCANet: Dense Feature Calibration and Attention Guided Network",
+    "research_question": "DFCANet: Dense Feature Calibration and Attention Guided Network",
+    "motivation": "DFCANet: Dense Feature Calibration and Attention Guided Network",
+    "novelty": "DFCANet: Dense Feature Calibration and Attention Guided Network",
+    "conclusion": "DFCANet: Dense Feature Calibration and Attention Guided Network",
+    "research_gap": "DFCANet: Dense Feature Calibration and Attention Guided Network",
+    "key_insight": "DFCANet: Dense Feature Calibration and Attention Guided Network",
+    "contributions": "DFCANet: Dense Feature Calibration and Attention Guided Network",
+    "key_findings": "DFCANet: Dense Feature Calibration and Attention Guided Network"
+  }
+}

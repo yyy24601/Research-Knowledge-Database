@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2108.06781",
+  "doi": null,
+  "title": "Online Continual Learning For Visual Food Classification",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "ba96cb8a2ea5cd18defd54ed",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2108.06781v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2108.06781v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2108.06781",
+  "source_sha256": "6ae31a7b9d2d85b7cadfbe2643b396c4814b2269873dbebafe42d776391586b0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to learn from sequentially available new food images"
+  }
+}

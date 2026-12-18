@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2108.04068",
+  "doi": null,
+  "title": "On the role of data, statistics and decisions in a pandemic",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "b5921036e32ed8c224079e5f",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2108.04068v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2108.04068v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2108.04068",
+  "source_sha256": "533c3379589b8b160a47d640050b30d8489c44b286c67ff07b686c1426a30223",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A review of the COVID-19 pandemic decision-making process.",
+    "motivation": "to provide an overview of the process of decision-making",
+    "novelty": "A review of the COVID-19 decision-making process",
+    "conclusion": "A review of the COVID-19 decision-making process",
+    "research_gap": "A pandemic poses particular challenges to decision-making",
+    "key_insight": "A pandemic poses particular challenges to decision-making",
+    "contributions": "A review of the COVID-19 process",
+    "methodology": "A pandemic poses particular challenges to decision-making",
+    "key_findings": "A pandemic poses particular challenges to decision-making"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2103.15692",
+  "doi": null,
+  "title": "Self-Constructing Neural Networks Through Random Mutation",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "ae956b7b8ba101e1324f4b83",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2103.15692v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2103.15692v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2103.15692",
+  "source_sha256": "64825b6d50507684f8f804217c57955586b34a8a5ee533eaef73d87225b3634b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A simple method for learning neural architecture through random mutation.",
+    "research_problem": "A simple method for learning neural architecture through random mutation",
+    "research_question": "A simple method for learning neural architecture through random mutation",
+    "motivation": "A simple method for learning neural architecture through random mutation",
+    "novelty": "A simple method for learning neural architecture through random mutation",
+    "conclusion": "A simple method for learning neural architecture through random mutation",
+    "key_insight": "A simple method for learning neural architecture through random mutation",
+    "contributions": "A simple method for learning neural architecture through random mutation",
+    "key_findings": "A simple method for learning neural architecture through random mutation"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2109.03501",
+  "doi": null,
+  "title": "How do I update my model? On the resilience of Predictive Process Monitoring models to change",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "bc77fbb060b82f0ebea0365e",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2109.03501v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2109.03501v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2109.03501",
+  "source_sha256": "4886ac5c96e1f5545f478a69bc8011170cf2018bde5a6736d064b00a320a18d3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new approach to Predictive Process Monitoring is proposed.",
+    "motivation": "to evaluate the use of incremental learning algorithms for predicting process monitoring in real environments",
+    "key_findings": "The use of incremental learning algorithms for predicting process monitoring in real environments"
+  }
+}

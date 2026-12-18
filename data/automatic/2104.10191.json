@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2104.10191",
+  "doi": "10.1111/jeb.13796",
+  "title": "Extinction in complex communities as driven by adaptive dynamics",
+  "year": 2021,
+  "venue": "Journal of Evolutionary Biology",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "a1b9e844c9cb5cdda2b3cf82",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2104.10191v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2104.10191v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2104.10191",
+  "source_sha256": "2fb7d04dfde460e9ba83df344558f5c047c544a4d8a2049a257fa903ff3bf150",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to predict which species will go extinct next"
+  }
+}

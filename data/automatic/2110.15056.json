@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2110.15056",
+  "doi": null,
+  "title": "Brain-inspired feature exaggeration in generative replay for continual learning",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "a8f581646c4caf0cd940ed83",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2110.15056v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2110.15056v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2110.15056",
+  "source_sha256": "5063a0acce152e0188c777f90823417a48cb9cdeb46df18bdd485e6183ffe1fb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "The catastrophic forgetting of previously learnt classes",
+    "research_question": "repulsion of replayed samples belonging to competing classes",
+    "motivation": "to improve the quality of the learning model",
+    "methodology": "repulsion of replayed samples belonging to competing classes"
+  }
+}

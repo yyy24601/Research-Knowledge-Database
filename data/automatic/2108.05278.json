@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2108.05278",
+  "doi": null,
+  "title": "Are Negative Samples Necessary in Entity Alignment? An Approach with High Performance, Scalability and Robustness",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "a6f8e7474e5b468faa581ba8",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2108.05278v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2108.05278v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2108.05278",
+  "source_sha256": "c46611eb4b294c615a44216b668762f2d94f08f96fd6f0e68c2edb039d9df963",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "High Performance, High Scalability, and High Robustness",
+    "research_gap": "Simplified graph encoder with relational graph sampling",
+    "key_insight": "A novel Entity Alignment method with three new components",
+    "methodology": "Simplified graph encoder with relational graph sampling"
+  }
+}

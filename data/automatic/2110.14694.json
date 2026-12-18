@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2110.14694",
+  "doi": null,
+  "title": "Towards Realistic Single-Task Continuous Learning Research for NER",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "9738b554b42faa88b8366fce",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2110.14694v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2110.14694v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2110.14694",
+  "source_sha256": "39f250b91de09fc88deb408208b7d03fe02d5a46804e24f296c48c97c472694b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We construct a public dataset for continuous learning and propose a new approach to the problem of minimizing accuracy loss.",
+    "research_question": "A dataset for continuous learning",
+    "motivation": "to improve the quality of continuous learning",
+    "novelty": "A dataset with a single-task continuous learning task",
+    "contributions": "Achieving real-world machine learning",
+    "key_findings": "Achieving real-world CL"
+  }
+}

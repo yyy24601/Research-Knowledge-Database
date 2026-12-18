@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2106.04008",
+  "doi": null,
+  "title": "Widening Access to Applied Machine Learning with TinyML",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "9d36610d1f641dd8a5659dae",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2106.04008v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2106.04008v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2106.04008",
+  "source_sha256": "fcf45ff463622ca2d284b022ece315d846558742838030ec8236add5bcac9b4b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A Massive Open Online Course on Tiny Machine Learning",
+    "research_problem": "Increasing access to applied ML",
+    "research_question": "Increasing access to applied ML through a massive open online course on Tiny Machine Learning",
+    "motivation": "to broaden access to applied ML",
+    "novelty": "A Massive Open Online Course on Tiny Machine Learning",
+    "key_insight": "a massive open online course on Tiny Machine Learning",
+    "contributions": "Increasing access to applied ML",
+    "key_findings": "A massive open online course on Tiny Machine Learning"
+  }
+}

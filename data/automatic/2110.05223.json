@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2110.05223",
+  "doi": null,
+  "title": "Continual Learning with Differential Privacy",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "bdbdc9798210a965b07bd8a9",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2110.05223v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2110.05223v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2110.05223",
+  "source_sha256": "3c1c01ca9ddc75a4a976a5bde1425a393e412627e3bd059a488f039e73217b09",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "preserving differential privacy in continual learning",
+    "research_question": "We focus on preserving differential privacy in continual learning (CL)",
+    "motivation": "A new DP-preserving algorithm for continual learning",
+    "novelty": "A new DP-preserving algorithm for continual learning",
+    "research_gap": "A new DP-preserving algorithm for continual learning",
+    "key_insight": "A new DP-preserving algorithm for continual learning",
+    "methodology": "A new DP-preserving algorithm for continual learning",
+    "key_findings": "A new DP-preserving algorithm for continual learning"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2110.03540",
+  "doi": null,
+  "title": "A Broad Ensemble Learning System for Drifting Stream Classification",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "b51a3ffe7890ee958577b4c1",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2110.03540v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2110.03540v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2110.03540",
+  "source_sha256": "83fc53fbe2caeead1afa13bb616d72a9236c9a12541fce2fdcf60543e153666f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel ensemble approach based on the Broad Learning System",
+    "research_question": "We propose a novel ensemble approach based on the Broad Learning System (BLS)",
+    "motivation": "to improve best-in-class model accuracy",
+    "novelty": "A novel ensemble approach based on the Broad Learning System",
+    "key_insight": "Broad Ensemble Learning System",
+    "contributions": "A novel ensemble approach based on the Broad Learning System",
+    "methodology": "A novel ensemble approach based on the Broad Learning System",
+    "key_findings": "A novel ensemble approach based on the Broad Learning System"
+  }
+}

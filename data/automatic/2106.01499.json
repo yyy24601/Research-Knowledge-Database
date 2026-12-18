@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2106.01499",
+  "doi": null,
+  "title": "Personalizing Pre-trained Models",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "b15b55529600e581d7e5d3cc",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2106.01499v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2106.01499v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2106.01499",
+  "source_sha256": "3656240d305aeb7c89f84423865ce6f0933f398cb2410dd9c1966b7e79aac16c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We evaluate CLIPPER on 10 single-label and 5 multi-label datasets.",
+    "motivation": "We develop a lightweight technique for multi-label, continual, and few-shot learning.",
+    "conclusion": "We evaluate CLIPPER on 10 single-label and 5 multi-label datasets."
+  }
+}

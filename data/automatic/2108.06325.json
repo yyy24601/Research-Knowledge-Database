@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2108.06325",
+  "doi": null,
+  "title": "Continual Backprop: Stochastic Gradient Descent with Persistent Randomness",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "b234960f54516cfba1b489ce",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2108.06325v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2108.06325v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2108.06325",
+  "source_sha256": "0734f9d5510cc8db4d7e23f116d61cd09ba6a7d30d0b78cab54985b697ad5b99",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to address this degradation in Backprop's ability to learn"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2107.12304",
+  "doi": null,
+  "title": "In Defense of the Learning Without Forgetting for Task Incremental Learning",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "task-il"
+  ],
+  "paper_id": "b8e1452b7b7a7d81fca8fa63",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2107.12304v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2107.12304v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2107.12304",
+  "source_sha256": "7b49d57193a17cbf7026b7e5856db4be7c2af09e53664033fbc7bfce16e1f202",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Learning without Forgetting (LwF) is a novel, on-line learning system that overcomes catastrophic forgetting.",
+    "motivation": "to overcome catastrophic forgetting",
+    "conclusion": "Learning without Forgetting surpasses the latest algorithms for task incremental scenario",
+    "key_findings": "Learning without Forgetting (LwF) surpasses the latest algorithms for task incremental scenario"
+  }
+}

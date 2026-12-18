@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2106.13300",
+  "doi": null,
+  "title": "Continual Competitive Memory: A Neural System for Online Task-Free Lifelong Learning",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "a3f6031e33901b6f5e7fd8fd",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2106.13300v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2106.13300v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2106.13300",
+  "source_sha256": "8515be16e806b682dc053680c382839e81f7a5bb18cb5e4a440e600921ab7d73",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel form of unsupervised learning, continual competitive memory (CCM), is proposed.",
+    "motivation": "To improve the performance of competing neural models",
+    "contributions": "A novel form of unsupervised learning, continual competitive memory",
+    "methodology": "A novel form of unsupervised learning, continual competitive memory"
+  }
+}

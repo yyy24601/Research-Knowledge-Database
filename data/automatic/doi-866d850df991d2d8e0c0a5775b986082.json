@@ -1,0 +1,31 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1145/3442381.3449839",
+  "title": "Unsupervised Lifelong Learning with Curricula",
+  "year": 2021,
+  "venue": "Proceedings of the Web Conference",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "955e92427abfa30939db8041",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://www.semanticscholar.org/paper/c4e60448cca0439090620c3ab264578914abde29",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/c4e60448cca0439090620c3ab264578914abde29",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "c4e60448cca0439090620c3ab264578914abde29",
+  "source_sha256": "abdd68614f5d0dbc492056f0df27d940a87e086411cc425abb82fdac2353855f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "unsupervised lifelong learning with curricula",
+    "research_question": "A new paradigm named unsupervised lifelong learning with curricula",
+    "motivation": "to overcome the challenge of negative knowledge transfer",
+    "key_insight": "unsupervised lifelong learning with curricula"
+  }
+}

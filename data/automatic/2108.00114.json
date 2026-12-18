@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2108.00114",
+  "doi": null,
+  "title": "On The State of Data In Computer Vision: Human Annotations Remain Indispensable for Developing Deep Learning Models",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "a767c274b7ba5bfce5b81248",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2108.00114v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2108.00114v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2108.00114",
+  "source_sha256": "de86bb2003b3fc93b52c472e4a1c87eb25b9044813101c86efaefcf5d752d747",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We study the effects of large, open-source labeled vision datasets on model performance across different vision tasks.",
+    "motivation": "to fuel the development of machine learning",
+    "novelty": "The effects of large datasets on model performance",
+    "key_findings": "The effects of large datasets on model performance"
+  }
+}

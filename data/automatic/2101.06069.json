@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2101.06069",
+  "doi": null,
+  "title": "Mining Data Impressions from Deep Models as Substitute for the Unavailable Training Data",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "9d36768dcdeee81a97d2c346",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2101.06069v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2101.06069v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2101.06069",
+  "source_sha256": "cec87ca765a49d561e3c03be8962f6ff902f5beaadac7d977a4d635dfb9aa44b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel method for extracting synthetic data from deep deep models.",
+    "motivation": "to extract synthetic data",
+    "conclusion": "We demonstrate the applicability of data impressions in solving various computer vision tasks."
+  }
+}

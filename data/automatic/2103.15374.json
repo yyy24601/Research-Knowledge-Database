@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2103.15374",
+  "doi": null,
+  "title": "Lifelong Learning for Minimizing Age of Information in Internet of Things Networks",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "9762acc84db7f4781754fade",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2103.15374v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2103.15374v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2103.15374",
+  "source_sha256": "a0a91b42f9d35e61997dbf9103f42cdefd304b84410bbc6134b6ab9224000c26",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A lifelong reinforcement learning algorithm is proposed for an Internet of Things system.",
+    "research_question": "A lifelong learning problem for an Internet of Things system",
+    "motivation": "to help devices adapt faster to future states of their environment",
+    "key_insight": "A lifelong reinforcement learning algorithm",
+    "contributions": "A lifelong reinforcement learning algorithm",
+    "methodology": "A lifelong reinforcement learning algorithm"
+  }
+}

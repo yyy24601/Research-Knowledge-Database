@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2107.05804",
+  "doi": null,
+  "title": "AlterSGD: Finding Flat Minima for Continual Learning by Alternative Training",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "b208b3ad376eb168304aeb87",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2107.05804v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2107.05804v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2107.05804",
+  "source_sha256": "4d2b4aa22defcd5b857325bf59b847d711e6c9882460eb955398d7fa5a46f3b5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To alleviate catastrophic forgetting"
+  }
+}

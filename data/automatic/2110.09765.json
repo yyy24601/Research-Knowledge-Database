@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2110.09765",
+  "doi": null,
+  "title": "Evolutionary Equilibrium Analysis for Decision on Block Size in Blockchain Systems",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "a5871cf94f1ba89a33b32d36",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2110.09765v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2110.09765v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2110.09765",
+  "source_sha256": "0fc840d875eb5a4b4bcb96690ed8e9b65507585db0058d5097f6c32763f9d615",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to study the interactions among mining pools",
+    "key_findings": "Evolutionary stable block size"
+  }
+}

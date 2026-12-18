@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2109.14501",
+  "doi": null,
+  "title": "Towards a theory of out-of-distribution learning",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "b1d9f59920b2dc0d7c220ff2",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2109.14501v5",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2109.14501v5",
+  "source_provider": "arxiv",
+  "source_identifier": "2109.14501",
+  "source_sha256": "310169c7539729ad3c4e63d9fa91b126e2d26458f93fa9a9ed823dd1f880b3ab",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to explore the evolution of ideas across different learning scenarios",
+    "key_insight": "Provably approximately correct (PAC) learning framework",
+    "contributions": "a chronological approach to defining different learning tasks",
+    "methodology": "Provably approximately correct (PAC) learning framework"
+  }
+}

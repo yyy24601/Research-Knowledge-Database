@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2103.12491",
+  "doi": null,
+  "title": "Expanding Semantic Knowledge for Zero-shot Graph Embedding",
+  "year": 2021,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "999d037977207787118845de",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2103.12491v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2103.12491v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2103.12491",
+  "source_sha256": "f7557c9e066d4d43faaefa5d32c864ecf7f901b54fbf45487206b97d285994c3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose two label expansion strategies for RECT, which can be applied to both seen and unseen classes.",
+    "research_question": "We propose two label expansion strategies",
+    "motivation": "A GNN prototypical model",
+    "conclusion": "We propose two label expansion strategies to realize its full potentials.",
+    "research_gap": "A GNN prototypical model",
+    "contributions": "We propose two label expansion strategies",
+    "key_findings": "We propose two label expansion strategies to realize its full potentials."
+  }
+}

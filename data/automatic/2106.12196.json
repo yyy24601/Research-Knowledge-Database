@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2106.12196",
+  "doi": null,
+  "title": "Multiband VAE: Latent Space Alignment for Knowledge Consolidation in Continual Learning",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "regularization"
+  ],
+  "paper_id": "9a23888c9477387ee332e475",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2106.12196v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2106.12196v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2106.12196",
+  "source_sha256": "9d258ba7ecf40678e68c3dadf075bdd0a03870e2a5dae51ec1dfb87f62cb7cc9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to learn from new data without forgetting previous knowledge",
+    "contributions": "A new method for unsupervised generative continual learning"
+  }
+}

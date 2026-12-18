@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2111.07457",
+  "doi": null,
+  "title": "Attentive Federated Learning for Concept Drift in Distributed 5G Edge Networks",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "bbb09b4a669e17ec277c8731",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2111.07457v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2111.07457v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2111.07457",
+  "source_sha256": "9a7291db9c92821820d86d03ed04daedae85e2b3de17eef540af17c51c3406ef",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We show that Attention in Federated Learning is an efficient way of handling concept drifts.",
+    "research_problem": "Attention in Federated Learning is an efficient way of handling concept drifts",
+    "research_question": "Attention in Federated Learning",
+    "motivation": "Attention in Federated Learning is an efficient way of handling concept drifts",
+    "novelty": "Attention in Federated Learning improves concept drift handling capability of FL",
+    "conclusion": "Attention can significantly improve concept drift handling capability of FL",
+    "research_gap": "Attention in Federated Learning",
+    "key_insight": "Attention in Federated Learning",
+    "contributions": "Attention can significantly improve concept drift handling capability of FL",
+    "methodology": "Attention in Federated Learning",
+    "key_findings": "Attention can significantly improve the concept drift handling capability of FL"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2112.01713",
+  "doi": null,
+  "title": "Contrastive Continual Learning with Feature Propagation",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "9f293cc631a9d5c71ae8fca2",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2112.01713v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2112.01713v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2112.01713",
+  "source_sha256": "07674b28fcdd347efeee2b7a090efa85c6640041751a6413034ecaa8b48e035a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A general feature-propagation based contrastive continual learning method",
+    "research_question": "A general feature-propagation based contrastive continual learning method",
+    "motivation": "A general feature-propagation based contrastive continual learning method",
+    "research_gap": "A general feature-propagation based contrastive continual learning method",
+    "key_insight": "A general feature-propagation based contrastive continual learning method",
+    "contributions": "A general feature-propagation based contrastive continual learning method",
+    "methodology": "A general feature-propagation based contrastive continual learning method",
+    "key_findings": "A general feature-propagation based contrastive continual learning method"
+  }
+}

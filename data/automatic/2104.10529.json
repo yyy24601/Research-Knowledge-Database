@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2104.10529",
+  "doi": "10.1109/iotm.0001.2100012",
+  "title": "A Lightweight Concept Drift Detection and Adaptation Framework for IoT Data Streams",
+  "year": 2021,
+  "venue": "IEEE Internet of Things Magazine",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "aea64792969e112aff782d00",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2104.10529v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2104.10529v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2104.10529",
+  "source_sha256": "42cef476baccda3612855c64ecf92969b544458ddda0cccc8f40aeaf649c810c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "adaptive IoT streaming data analytics",
+    "research_question": "A adaptive IoT streaming data analytics framework for anomaly detection",
+    "contributions": "adaptive IoT streaming data analytics framework",
+    "methodology": "Optimized Adaptive and Sliding Windowing"
+  }
+}

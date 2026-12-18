@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2102.11856",
+  "doi": null,
+  "title": "Meta-Learned Attribute Self-Gating for Continual Generalized Zero-Shot Learning",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "aab9a4f3f135fd7a29a65c49",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2102.11856v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2102.11856v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2102.11856",
+  "source_sha256": "45acc1447ec003e3b1dfae343a98ff13e83174a8e903bbfee41cee755c20e071",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a meta-continual zero-shot learning approach to address both state-of-the-art challenges and the need for a constant adjustment for deployed models.",
+    "research_problem": "meta-continual zero-shot learning",
+    "research_question": "meta-continual zero-shot learning",
+    "motivation": "to train models faster",
+    "conclusion": "We propose a meta-continual zero-shot learning approach to address both these challenges",
+    "research_gap": "meta-continual zero-shot learning",
+    "key_insight": "meta-continual zero-shot learning",
+    "contributions": "meta-continual zero-shot learning",
+    "methodology": "meta-continual zero-shot learning",
+    "key_findings": "meta-continual zero-shot learning"
+  }
+}

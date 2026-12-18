@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2106.11823",
+  "doi": null,
+  "title": "A Clustering-based Framework for Classifying Data Streams",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "9879c5a56daa3f6defb450c2",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2106.11823v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2106.11823v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2106.11823",
+  "source_sha256": "0c87042bd6d29fd89b4293797191012fb2bccce63152a9b84d9243dd3609813c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A clustering-based data stream classification framework",
+    "research_question": "A clustering-based data stream classification framework",
+    "motivation": "A clustering-based data stream classification framework",
+    "novelty": "A clustering-based data stream classification framework",
+    "conclusion": "A clustering-based data stream classification framework",
+    "research_gap": "A clustering-based data stream classification framework",
+    "key_insight": "clustering-based data stream classification framework",
+    "contributions": "A clustering-based data stream classification framework",
+    "methodology": "clustering-based data stream classification framework",
+    "key_findings": "A clustering-based data stream classification framework"
+  }
+}

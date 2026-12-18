@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2103.11731",
+  "doi": null,
+  "title": "Meta-DETR: Image-Level Few-Shot Object Detection with Inter-Class Correlation Exploitation",
+  "year": 2021,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "a3846c4a00bc07cdc40a0ef9",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2103.11731v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2103.11731v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2103.11731",
+  "source_sha256": "5d594912345ccc5d930377bebd8fe9961ee6cceccaf816d892762458c5d42f43",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "Meta-DETR outperforms state-of-the-art methods by large margins"
+  }
+}
