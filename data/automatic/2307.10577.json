@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2307.10577",
+  "doi": null,
+  "title": "Ethosight: A Reasoning-Guided Iterative Learning System for Nuanced Perception based on Joint-Embedding & Contextual Label Affinity",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "624ebbeb9257b85ff06a3d07",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2307.10577v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2307.10577v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2307.10577",
+  "source_sha256": "06351415def892e71546b7defa08e7ca5a57cf155aa87f71f9f0935ad0df80bd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "a flexible and adaptable zero-shot video analytics system",
+    "motivation": "to address the challenges of traditional computer vision models",
+    "novelty": "a flexible and adaptable zero-shot video analytics system",
+    "key_findings": "Ethosight's promising effectiveness across diverse and complex use cases"
+  }
+}

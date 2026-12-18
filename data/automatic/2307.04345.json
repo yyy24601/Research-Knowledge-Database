@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2307.04345",
+  "doi": null,
+  "title": "Continual Learning as Computationally Constrained Reinforcement Learning",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "5ecbf1b5715c9b7d0b3baab2",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2307.04345v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2307.04345v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2307.04345",
+  "source_sha256": "1afe2f5ac5a2f922684ea21a78030371289a80b3c5cb6453c1752cc0b7bdc1a8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A monograph on the design of continuous learning.",
+    "research_question": "The design of such agents",
+    "motivation": "to stimulate further research",
+    "novelty": "Clarifies and formalizes concepts of continual learning",
+    "contributions": "Clarifies and formalizes concepts of continual learning"
+  }
+}

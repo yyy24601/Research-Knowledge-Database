@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2303.16529",
+  "doi": null,
+  "title": "Importance Sampling for Stochastic Gradient Descent in Deep Neural Networks",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "5f1ec816558deb2623b6dc8d",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2303.16529v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.16529v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.16529",
+  "source_sha256": "b8c6fbc18ca1b979e604c9c62ea0a7ac772eddb13f440eb9679018245227d428",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A metric for the quality of a sampling scheme is proposed.",
+    "research_problem": "Importance sampling for training deep neural networks",
+    "research_question": "The interplay between the sampling scheme and the optimizer",
+    "motivation": "to improve the performance of deep learning",
+    "novelty": "The interplay between the sampling scheme and the optimizer",
+    "conclusion": "The interplay between sampling scheme and optimizer",
+    "key_insight": "Importance sampling for deep learning",
+    "contributions": "Importance sampling for training deep neural networks",
+    "key_findings": "The interplay between the sampling scheme and the optimizer"
+  }
+}

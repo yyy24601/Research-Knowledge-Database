@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2308.15982",
+  "doi": null,
+  "title": "MerA: Merging Pretrained Adapters For Few-Shot Learning",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "model-merging"
+  ],
+  "paper_id": "670b776560ef7cc5a71d7081",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2308.15982v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2308.15982v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2308.15982",
+  "source_sha256": "d35877b8c04da546fff6d4257ba2c4a373d127ea55de46d11dda040695f41cd6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel method for incorporating pre-training adaptive adapters to a single model through model fusion.",
+    "motivation": "to improve few-shot learning"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2303.16397",
+  "doi": null,
+  "title": "Augmenting Iterative Trajectory for Bilevel Optimization: Methodology, Analysis and Extensions",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "5f5a5b8e2f7a04c6c643628e",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2303.16397v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.16397v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.16397",
+  "source_sha256": "e7a72da84b7b79d51a0849a2f5f8bbe8f0560658bd97ef8de4cbcf1a0f42b080",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We analyze the constructed iterative trajectory and its variations under different LL assumptions and propose a convergence analysis for BLOs with non-convex LL subproblems.",
+    "motivation": "Aim to improve the convergence theory of machine learning applications"
+  }
+}

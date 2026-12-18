@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2304.07560",
+  "doi": null,
+  "title": "Continual Domain Adaptation through Pruning-aided Domain-specific Weight Modulation",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "compression"
+  ],
+  "paper_id": "5e20f96c2c82c6e0b86eed15",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2304.07560v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2304.07560v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2304.07560",
+  "source_sha256": "ee3451d7edbf24e7ae1251c9f04d1fa5eee46a89f83279d67ded98d1eb71794d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A method to address unsupervised domain adaptation in a practical setting of continual learning.",
+    "research_question": "A method to address unsupervised domain adaptation",
+    "novelty": "A method to address unsupervised domain adaptation in a practical setting of continual learning",
+    "conclusion": "A method to address unsupervised domain adaptation in a practical setting of continual learning",
+    "key_insight": "A method to address unsupervised domain adaptation",
+    "contributions": "A method to address unsupervised domain adaptation",
+    "methodology": "A method to address unsupervised domain adaptation",
+    "key_findings": "A method to address unsupervised domain adaptation in a practical setting of continual learning"
+  }
+}

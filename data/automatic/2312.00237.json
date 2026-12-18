@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2312.00237",
+  "doi": null,
+  "title": "Negotiated Representations to Prevent Forgetting in Machine Learning Applications",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "representation"
+  ],
+  "paper_id": "6030047e45b4f7af22cdcea6",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2312.00237v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2312.00237v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2312.00237",
+  "source_sha256": "539a15839676a051a63acec47a36aa632a4c219799cd8d8ddddbd8868176097b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To improve the performance of neural networks in continual learning settings",
+    "methodology": "A novel method for preventing catastrophic forgetting in machine learning applications"
+  }
+}

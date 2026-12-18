@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2301.07316",
+  "doi": null,
+  "title": "Adaptively Integrated Knowledge Distillation and Prediction Uncertainty for Continual Learning",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "regularization",
+    "uncertainty"
+  ],
+  "paper_id": "5f0109a357b111abfdea9793",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2301.07316v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2301.07316v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2301.07316",
+  "source_sha256": "77c36ccbb0eb8208637aaa25fab8c2e4b02b994c6217adcaff7e0a018b2c4888",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel method for continual learning",
+    "motivation": "to improve model performance",
+    "research_gap": "A novel method for continual learning",
+    "key_insight": "A novel way to adaptively balance model stability and plasticity",
+    "contributions": "adaptively balance model stability and plasticity"
+  }
+}

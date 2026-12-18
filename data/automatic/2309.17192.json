@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2309.17192",
+  "doi": null,
+  "title": "A Survey of Incremental Transfer Learning: Combining Peer-to-Peer Federated Learning and Domain Incremental Learning for Multicenter Collaboration",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "domain-il",
+    "survey",
+    "transfer"
+  ],
+  "paper_id": "6d84a23e045d3cc4eeead3e4",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2309.17192v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2309.17192v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2309.17192",
+  "source_sha256": "a78e6707b5ec953441d3b63eb84f093fd506fd1bb06528a7adbad1c38cfbcaad",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A domain/task incremental learning framework for multicenter collaboration is adapted for incremental transfer learning.",
+    "motivation": "to overcome data privacy",
+    "novelty": "The framework is publicly accessible to the research community for further development.",
+    "conclusion": "The framework is publicly accessible to the research community for further development.",
+    "key_findings": "The effectiveness of domain/task incremental learning methods for multicenter collaboration"
+  }
+}

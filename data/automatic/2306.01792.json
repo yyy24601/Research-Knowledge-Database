@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2306.01792",
+  "doi": null,
+  "title": "Task Relation-aware Continual User Representation Learning",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "representation"
+  ],
+  "paper_id": "6c53391b33ca630a6418d7a5",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2306.01792v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2306.01792v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2306.01792",
+  "source_sha256": "80337ff5475ccfa3997b0cf6da4b020e813cce719f058c3fc235e5b5257a07de",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to provide personalized services to users",
+    "conclusion": "TERACON is a novel continual user representation learning method"
+  }
+}

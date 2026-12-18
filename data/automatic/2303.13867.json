@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2303.13867",
+  "doi": null,
+  "title": "Few Shot Medical Image Segmentation with Cross Attention Transformer",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "6b96b31b44e491c5c535bfe0",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2303.13867v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.13867v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.13867",
+  "source_sha256": "00c7b3608802a2f877957e0a36824d36c0233f9efb2852790540f423e7b3f82b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "few-shot medical image segmentation",
+    "motivation": "to learn new classes from only a few examples"
+  }
+}

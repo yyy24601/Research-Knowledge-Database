@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2312.01167",
+  "doi": null,
+  "title": "Meta-Learned Attribute Self-Interaction Network for Continual and Generalized Zero-Shot Learning",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "5f9bf4b64642832be1e6216e",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2312.01167v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2312.01167v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2312.01167",
+  "source_sha256": "9ae5d944171edf87d72f6ebc00e26f6f6ec2386e7936e995c058c67c704d8267",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Meta-learned Attribute self-interaction Network",
+    "research_question": "meta-learned attribute self-interaction",
+    "motivation": "to train models to generalize a model to categories unseen during training",
+    "novelty": "Meta-learned Attribute self-interaction Network (MAIN) for continual zero-shot learning",
+    "research_gap": "Meta-learned Attribute self-interaction Network",
+    "key_insight": "Meta-learned Attribute self-interaction Network",
+    "contributions": "Meta-learned Attribute self-interaction Network",
+    "methodology": "Meta-learned Attribute self-interaction Network",
+    "key_findings": "Meta-learned Attribute self-interaction Network"
+  }
+}

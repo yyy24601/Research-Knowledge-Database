@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2305.09481",
+  "doi": null,
+  "title": "Context-enriched molecule representations improve few-shot drug discovery",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "7115ff76c8ccc1e385143488",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2305.09481v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.09481v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.09481",
+  "source_sha256": "fb7752059274a5960bc661f04415d613162970023aa4400fd2342d1939b56c07",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel approach for few-shot drug discovery.",
+    "research_problem": "few-shot drug discovery",
+    "research_question": "A central task in computational drug discovery",
+    "research_gap": "A new method for few-shot drug discovery",
+    "key_insight": "A new method for few-shot drug discovery",
+    "contributions": "A new method for few-shot drug discovery",
+    "methodology": "A novel method for few-shot drug discovery",
+    "key_findings": "A novel method for few-shot drug discovery"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2302.14306",
+  "doi": null,
+  "title": "CLR-GAM: Contrastive Point Cloud Learning with Guided Augmentation and Feature Mapping",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "664054b5d2a6348eb089a274",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2302.14306v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2302.14306v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2302.14306",
+  "source_sha256": "e01b986946274205e33f8460a2f61334e027dfc1e81965a328e2925b082739bb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to learn 3D point cloud data"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2303.01582",
+  "doi": null,
+  "title": "A Few-Shot Attention Recurrent Residual U-Net for Crack Segmentation",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "635515f89c94ab48de8d65a3",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2303.01582v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.01582v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.01582",
+  "source_sha256": "80f452106bfcf0ce0f5ae9edcfc2e6f717eb4a2a0f497608e797c4e4784be00d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "few-shot learning paradigm for the automated segmentation of road cracks",
+    "motivation": "to improve the performance of deep learning",
+    "key_insight": "few-shot R2AU-Net framework",
+    "contributions": "few-shot R2AU-Net framework",
+    "methodology": "few-shot R2AU-Net framework"
+  }
+}

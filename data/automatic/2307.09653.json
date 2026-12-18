@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2307.09653",
+  "doi": null,
+  "title": "HAT-CL: A Hard-Attention-to-the-Task PyTorch Library for Continual Learning",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "69acee15b40943996bd1fe19",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2307.09653v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2307.09653v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2307.09653",
+  "source_sha256": "a002cac1252d66172d5f9a1f9aa821fe9aac9aefc454c1ab7440da6655caba8b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve continuous learning",
+    "research_gap": "A user-friendly, PyTorch-compatible redesign of the HAT mechanism",
+    "key_findings": "A user-friendly, PyTorch-compatible redesign of the HAT mechanism"
+  }
+}

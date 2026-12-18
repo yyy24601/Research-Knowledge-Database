@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2306.04640",
+  "doi": null,
+  "title": "ModuleFormer: Modularity Emerges from Mixture-of-Experts",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "modular"
+  ],
+  "paper_id": "68938dc34a15f42fde1a8728",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2306.04640v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2306.04640v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2306.04640",
+  "source_sha256": "e9fed8b70ef48fdd7656f8a9972ac98f7eaa4fc662c8f965d53b3f1b197b2043",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the efficiency and flexibility of large language models",
+    "novelty": "The modular architecture of ModuleFormer can improve the efficiency and flexibility of large language models.",
+    "methodology": "A modular language model architecture"
+  }
+}

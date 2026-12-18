@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2312.15696",
+  "doi": null,
+  "title": "EcomGPT-CT: Continual Pre-training of E-commerce Large Language Models with Semi-structured Data",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "5eed24ccecf4018f6887a92b",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2312.15696v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2312.15696v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2312.15696",
+  "source_sha256": "ff2791cad5b8b53a115e518b8d631e990779007682c2bd630d5495f66b0f5504",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a data mixing strategy to improve the performance of large language models on E-commerce domain.",
+    "research_problem": "Continuous pre-training of large language models using E-commerce domain",
+    "motivation": "to improve the performance of large language models",
+    "novelty": "We propose a data mixing strategy to leverage E-commerce semi-structured data.",
+    "conclusion": "We propose a data mixing strategy to leverage E-commerce semi-structured data to improve LLMs' zero-shot In-context Learning ability.",
+    "key_insight": "A data mixing strategy for LLMs",
+    "methodology": "Continuous pre-training of large language models",
+    "key_findings": "E-commerce domain LLMs perform better in learning tasks"
+  }
+}

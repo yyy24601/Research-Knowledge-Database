@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2310.02206",
+  "doi": null,
+  "title": "Chunking: Continual Learning is not just about Distribution Shift",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "64553c1f994be4ccb1827121",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2310.02206v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2310.02206v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2310.02206",
+  "source_sha256": "e7703cb6f9d0c67e5047f780b35c4e58cd29567b984ca1f9c3a0c171eaf32b0b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We show that chunking is an important part of continual learning and that current CL algorithms do not address it.",
+    "research_question": "The chunking of data",
+    "motivation": "to improve continuous learning",
+    "conclusion": "We show that chunking is an important part of CL and that CL methods will be capped in performance.",
+    "contributions": "chunking can help advance continual learning",
+    "methodology": "A new algorithm for continuous learning",
+    "key_findings": "chunking is an important part of continual learning"
+  }
+}

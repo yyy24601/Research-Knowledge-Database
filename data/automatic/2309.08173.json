@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2309.08173",
+  "doi": null,
+  "title": "FedJudge: Federated Legal Large Language Model",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "6640d7ed87714a75196cd962",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2309.08173v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2309.08173v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2309.08173",
+  "source_sha256": "e66ee586cc9c324e1b449898f59c2276495399476b0c002d3d980e3c5ac02ccf",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "The integration of Legal LLMs with Federated Learning",
+    "motivation": "to improve the effectiveness of FL methods",
+    "conclusion": "The FedJudge framework is a framework for centralized training of large language models.",
+    "contributions": "The effectiveness of FedJudge",
+    "key_findings": "The effectiveness of FedJudge"
+  }
+}

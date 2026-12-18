@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2401.02421",
+  "doi": null,
+  "title": "Neuronal Auditory Machine Intelligence (NEURO-AMI) In Perspective",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "5ecafec2f5330f90f5ff4ce7",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2401.02421v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2401.02421v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2401.02421",
+  "source_sha256": "5eff1bf1a432b128cc9e85ecbb07b8cc1a06d5f96557cbe2a610bc78676cec18",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A bio-inspired continual learning neural tool that predicts the future of artificial neural systems.",
+    "research_problem": "Neuronal Auditory Machine Intelligence",
+    "research_question": "A bio-inspired continual learning neural tool Neuronal Auditory Machine Intelligence",
+    "motivation": "to provide a new competitive bio-inspired continual learning neural tool",
+    "key_insight": "Neuronal Auditory Machine Intelligence",
+    "contributions": "Neuronal Auditory Machine Intelligence",
+    "methodology": "Neuronal Auditory Machine Intelligence",
+    "key_findings": "Neuronal Auditory Machine Intelligence",
+    "future_work": "Neuronal Auditory Machine Intelligence"
+  }
+}

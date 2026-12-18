@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2302.02740",
+  "doi": null,
+  "title": "AuthentiSense: A Scalable Behavioral Biometrics Authentication Scheme using Few-Shot Learning for Mobile Platforms",
+  "year": 2023,
+  "venue": "Proceedings  Network and Distributed System Security Symposium",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "680b5b4991af459688fb1f5d",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2302.02740v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2302.02740v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2302.02740",
+  "source_sha256": "6b47d051c94ffc8525aefbf9af9f010ffc95a925f216b8f57fa33be165db7209",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "AuthentiSense is user-agnostic, scalable, and efficient"
+  }
+}

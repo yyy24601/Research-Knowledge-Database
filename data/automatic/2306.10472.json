@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2306.10472",
+  "doi": null,
+  "title": "Towards Large-Scale Incremental Dense Mapping using Robot-centric Implicit Neural Representation",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "representation"
+  ],
+  "paper_id": "600d41ec8974d09ea617382a",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2306.10472v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2306.10472v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2306.10472",
+  "source_sha256": "0378a53c35c708fe3ac728ee36fd60089ba0f74e64e76ce5dc94ef8015367b40",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a robot-centric Implicit Mapping technique for large-scale incremental dense mapping.",
+    "research_problem": "incremental large-scale mapping",
+    "motivation": "to counter these challenges",
+    "novelty": "A robot-centric local map",
+    "key_insight": "Robot-centric Implicit Mapping",
+    "contributions": "Robot-centric Implicit Mapping",
+    "methodology": "Robot-centric Implicit Mapping"
+  }
+}

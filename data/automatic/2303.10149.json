@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2303.10149",
+  "doi": "10.1109/cvprw59228.2023.00245",
+  "title": "CoVIO: Online Continual Learning for Visual-Inertial Odometry",
+  "year": 2023,
+  "venue": "CVPR Workshop",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "63bc7087c4bf33f27cc5e484",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2303.10149v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.10149v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.10149",
+  "source_sha256": "2bcea591620cb1733e914b1aaa0f949f4f2c771860a97761191540ee82d2a536",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "CoVIO for continuous learning of visual-inertial odometry",
+    "research_problem": "CoVIO for online continual learning of visual-inertial odometry",
+    "motivation": "to improve visual-inertial odometry",
+    "novelty": "CoVIO for online continual learning of visual-inertial odometry",
+    "conclusion": "CoVIO for online continual learning of visual-inertial odometry",
+    "contributions": "CoVIO for online continual learning of visual-inertial odometry",
+    "key_findings": "CoVIO for online continual learning of visual-inertial odometry"
+  }
+}

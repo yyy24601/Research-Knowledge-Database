@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2303.07507",
+  "doi": null,
+  "title": "Loss of Plasticity in Continual Deep Reinforcement Learning",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "7047d197a474d6840ebced69",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2303.07507v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.07507v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.07507",
+  "source_sha256": "c56914e0bdefdd5b30ba29ff297b60db8f5fde0a58a168eac2835cded8047650",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We characterize the behavior of canonical value-based deep reinforcement learning approaches under varying degrees of non-stationarity.",
+    "research_problem": "We characterize the behavior of canonical value-based deep reinforcement learning approaches under varying degrees of non-stationarity.",
+    "research_question": "We characterize the behavior of canonical value-based deep reinforcement learning approaches under varying degrees of non-stationarity",
+    "motivation": "to characterize the behavior of canonical value-based deep reinforcement learning approaches",
+    "conclusion": "We characterize the behavior of canonical value-based deep reinforcement learning approaches under varying degrees of non-stationarity.",
+    "research_gap": "loss of plasticity, implicit under-parameterization, primacy bias, and capacity loss",
+    "key_insight": "We characterize the behavior of canonical value-based deep reinforcement learning approaches under varying degrees of non-stationarity.",
+    "contributions": "We characterize the behavior of canonical value-based deep reinforcement learning approaches under varying degrees of non-stationarity",
+    "key_findings": "We characterize the behavior of canonical value-based deep reinforcement learning approaches under varying degrees of non-stationarity."
+  }
+}

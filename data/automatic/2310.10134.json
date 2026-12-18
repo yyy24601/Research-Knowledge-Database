@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2310.10134",
+  "doi": null,
+  "title": "CLIN: A Continually Learning Language Agent for Rapid Task Adaptation and Generalization",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "6eee633ac57db7488564b1ad",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2310.10134v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2310.10134v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2310.10134",
+  "source_sha256": "7aba51e41ec39e8de6c6e44f3b0973e4886fd93b460ecf272cb3af65843d39c8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to continuously improve over time",
+    "conclusion": "CLIN can continually improve over time",
+    "key_findings": "CLIN continually improves over multiple trials"
+  }
+}

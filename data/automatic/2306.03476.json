@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2306.03476",
+  "doi": null,
+  "title": "Putting Humans in the Image Captioning Loop",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "5f78d84ea83e6a17ae9bd141",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2306.03476v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2306.03476v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2306.03476",
+  "source_sha256": "510ae06d5e9dabc084e000110ba9e4da1b5d8d7b4f56db6b45d2920c8406118f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel approach to image captioning that integrates human feedback.",
+    "research_problem": "Adapting an Image Captioning system to integrate human feedback",
+    "research_question": "A base IC model pre-trained on the MS COCO dataset",
+    "motivation": "to make it easily adaptable to user-specific data",
+    "novelty": "Aim to make it easily adaptable to user-specific data",
+    "key_insight": "Adapting an Image Captioning system to integrate human feedback",
+    "methodology": "A base IC model pre-trained on the MS COCO dataset",
+    "key_findings": "Aiming to make it easily adaptable to user-specific data"
+  }
+}
