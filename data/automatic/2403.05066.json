@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2403.05066",
+  "doi": null,
+  "title": "Reset & Distill: A Recipe for Overcoming Negative Transfer in Continual Reinforcement Learning",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "regularization",
+    "transfer"
+  ],
+  "paper_id": "563c762d119c585df48fb22e",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2403.05066v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.05066v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.05066",
+  "source_sha256": "ac915674537a9a442a249d1af4a0c0208336ecb701fa37f63cffc64a65e99a4e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Negative transfer problem in Continual Reinforcement Learning",
+    "research_question": "We develop Reset & Distill (R&D)",
+    "motivation": "to overcome negative transfer problem in Continual Reinforcement Learning",
+    "conclusion": "We develop Reset & Distill (R&D) to overcome the negative transfer problem in Continual Reinforcement Learning (CRL)"
+  }
+}

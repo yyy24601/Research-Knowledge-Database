@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2405.06690",
+  "doi": null,
+  "title": "DrugLLM: Open Large Language Model for Few-shot Molecule Generation",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "55b1662991eb41b88bca5f7f",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2405.06690v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.06690v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.06690",
+  "source_sha256": "e3fcfc1e2fdda37f21483e7179a869bc59d1f1ba84fb13c71900b3c47423efa7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We introduce DrugLLM, a LLM tailored for drug design.",
+    "conclusion": "We introduced DrugLLM, a LLM tailored for drug design.",
+    "research_gap": "Few-shot learning capacity of small-molecule drug modification"
+  }
+}

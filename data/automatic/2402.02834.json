@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2402.02834",
+  "doi": null,
+  "title": "Shortened LLaMA: Depth Pruning for Large Language Models with Comparison of Retraining Methods",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "compression",
+    "foundation-model"
+  ],
+  "paper_id": "5e374790d2e547ab123d4768",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2402.02834v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.02834v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.02834",
+  "source_sha256": "874f6e00483b6a4009f6a048512b8cab209bd03f52c8fd88ce23d76ac73ca75a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Depth pruning improves inference speed and memory-constrained training.",
+    "motivation": "to reduce computational needs"
+  }
+}

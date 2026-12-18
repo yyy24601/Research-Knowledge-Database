@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2412.09263",
+  "doi": null,
+  "title": "First Train to Generate, then Generate to Train: UnitedSynT5 for Few-Shot NLI",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "554bac4e0e35b2ddad545d45",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2412.09263v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2412.09263v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2412.09263",
+  "source_sha256": "10cc78d79a19689df7b516df20fab2aa3e6b7efcf2114d2dd8a3f76816c5f97b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To improve natural language understanding tasks",
+    "conclusion": "We train a GTR-T5-XL model on this expanded dataset, surpassing the previous SOTA models.",
+    "contributions": "Synthetic data augmentation to enhance dataset diversity and complexity"
+  }
+}

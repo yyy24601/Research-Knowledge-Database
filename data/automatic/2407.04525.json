@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2407.04525",
+  "doi": null,
+  "title": "Augmenting learning in neuro-embodied systems through neurobiological first principles",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "572bc63674c230d655b8ffc8",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2407.04525v5",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.04525v5",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.04525",
+  "source_sha256": "6f1aadfcfc4d6d05d0cc3157bbe1c80e191e0147e63cf4fa487f53f49ed4c9bb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A framework for augmenting ANNs",
+    "motivation": "to bridge the gap between neuroscience and AI",
+    "novelty": "A framework for augmenting ANNs",
+    "key_insight": "A framework for augmenting ANNs",
+    "contributions": "Integrated biophysical principles into task-driven spiking neural networks and neuromorphic systems",
+    "key_findings": "A framework for augmenting neural networks"
+  }
+}

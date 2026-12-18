@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2405.03279",
+  "doi": null,
+  "title": "Lifelong Knowledge Editing for LLMs with Retrieval-Augmented Continuous Prompt Learning",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "5a91123fadde13c7d4903a99",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2405.03279v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.03279v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.03279",
+  "source_sha256": "2c5d2dbdcfd4914c25ae0dd9f37850a1f78b2691b609a17a3e45b751ba9a9d41",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "RECIPE is a RetriEval-augmented ContInuous Prompt lEarning method to improve the editing efficiency and inference efficiency in lifelong learning.",
+    "conclusion": "RECIPE is a RetriEval-augmented ContInuous Prompt lEarning method",
+    "key_findings": "RECIPE improves editing efficiency and inference efficiency in lifelong learning"
+  }
+}

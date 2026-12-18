@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2406.09835",
+  "doi": null,
+  "title": "I Know How: Combining Prior Policies to Solve New Tasks",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "5e71d7fa54d04d5ea2caa790",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2406.09835v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.09835v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.09835",
+  "source_sha256": "b768fa11853b3c0e2e2d5d216c863786659c1914d0d6ab2b21c2c67013bd699f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A framework for multi-task reinforcement learning",
+    "research_problem": "Multi-Task Reinforcement Learning",
+    "key_findings": "A common framework for multi-task reinforcement learning"
+  }
+}

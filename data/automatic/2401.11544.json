@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2401.11544",
+  "doi": null,
+  "title": "Hierarchical Prompts for Rehearsal-free Continual Learning",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "parameter-efficient",
+    "replay"
+  ],
+  "paper_id": "590e8dd1eee4ec9cf24298ae",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2401.11544v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2401.11544v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2401.11544",
+  "source_sha256": "3e3e847cc4945a1890ca2cc175ea9191eed8103b5d04b3c8ef3bd7a7aa937bfc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel rehearsal-free paradigm for continual learning is proposed.",
+    "research_problem": "A novel rehearsal-free paradigm for continual learning",
+    "research_question": "A novel rehearsal-free paradigm for continual learning",
+    "motivation": "A novel rehearsal-free paradigm for continual learning",
+    "novelty": "A novel rehearsal-free paradigm for continual learning",
+    "conclusion": "A novel rehearsal-free paradigm for continual learning",
+    "key_insight": "A novel rehearsal-free paradigm for continual learning",
+    "contributions": "A novel rehearsal-free paradigm for continual learning",
+    "methodology": "A novel rehearsal-free paradigm for continual learning",
+    "key_findings": "A novel rehearsal-free paradigm for continual learning"
+  }
+}

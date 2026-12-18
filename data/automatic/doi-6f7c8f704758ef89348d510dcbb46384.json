@@ -1,0 +1,37 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/les.2024.3439552",
+  "title": "Energy-Efficient Personalized Federated Continual Learning on Edge",
+  "year": 2024,
+  "venue": "IEEE Embedded Systems Letters",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "14241bcbeadfcd60b825a154",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://www.semanticscholar.org/paper/1c7f480129f172da63e1e7b5db231020ce0b6370",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/1c7f480129f172da63e1e7b5db231020ce0b6370",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "1c7f480129f172da63e1e7b5db231020ce0b6370",
+  "source_sha256": "b656d2f19f768e3a7544a5ab73d7645b0c65008320bdbf61025442189f88c4bb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel energy-efficient personalized federated CL framework for edge devices.",
+    "research_problem": "A framework for energy-efficient federated CL on edge devices",
+    "research_question": "A framework for energy-efficient federated CL",
+    "motivation": "A framework for energy-efficient federated CL",
+    "conclusion": "A federated search method for a federated learning framework for edge devices",
+    "research_gap": "A novel energy-efficient personalized federated CL framework for edge devices",
+    "key_insight": "A framework for energy-efficient personalized federated CL",
+    "contributions": "A framework for energy-efficient federated CL",
+    "methodology": "A federated search method"
+  }
+}

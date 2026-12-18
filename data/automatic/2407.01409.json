@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2407.01409",
+  "doi": null,
+  "title": "Dynamic Few-Shot Learning for Knowledge Graph Question Answering",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "58bc2d184ee369f150b8eb0f",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2407.01409v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.01409v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.01409",
+  "source_sha256": "6dd28df944c4eadb52d8f2b38146c2962a99869cdb9dcda735e8c60eee1cecca",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel approach to question answering over Knowledge Graphs.",
+    "research_problem": "Dynamic Few-Shot Learning",
+    "motivation": "to bridge the gap between question answering and ad-hoc architectures",
+    "key_insight": "Dynamic Few-Shot Learning",
+    "contributions": "Dynamic Few-Shot Learning",
+    "methodology": "Dynamic Few-Shot Learning"
+  }
+}

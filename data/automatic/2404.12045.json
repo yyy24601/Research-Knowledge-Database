@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2404.12045",
+  "doi": null,
+  "title": "RAM: Towards an Ever-Improving Memory System by Learning from Communications",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "574e2584b591ad1bcfa52bed",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2404.12045v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.12045v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.12045",
+  "source_sha256": "1d1c955d85f48325e63948d593c3bdd3a3f4748d3d9a3b576beea9b4c9fa6059",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A RAG-based framework with an ever-improving memory.",
+    "motivation": "to continuously update the memory and learn from users' communicative feedback",
+    "contributions": "A RAG-based framework with an ever-improving memory"
+  }
+}

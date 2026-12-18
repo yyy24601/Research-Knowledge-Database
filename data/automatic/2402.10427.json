@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2402.10427",
+  "doi": null,
+  "title": "Evaluating and Improving Continual Learning in Spoken Language Understanding",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "58b995dd35e2aebc47002fe9",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2402.10427v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.10427v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.10427",
+  "source_sha256": "fbbe11917b7b6c80151489602ede18c47e6de3295de36c1a20ef53c2f3a5b112",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new evaluation methodology for continuous learning.",
+    "research_question": "A unified evaluation on stability, plasticity, and generalizability in continual learning",
+    "motivation": "to improve the model's stability, plasticity, and generalizability",
+    "novelty": "A unified evaluation of SLU model's stability, plasticity, and generalizability",
+    "key_insight": "A unified evaluation methodology",
+    "contributions": "A unified evaluation of continual learning algorithms",
+    "methodology": "A unified evaluation methodology",
+    "key_findings": "A unified evaluation of SLU model's stability, plasticity, and generalizability"
+  }
+}

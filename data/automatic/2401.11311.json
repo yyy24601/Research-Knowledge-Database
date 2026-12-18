@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2401.11311",
+  "doi": null,
+  "title": "A Novel Benchmark for Few-Shot Semantic Segmentation in the Era of Foundation Models",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "meta-learning"
+  ],
+  "paper_id": "59467a883e6302dc361ec692",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2401.11311v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2401.11311v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2401.11311",
+  "source_sha256": "722ce85bbf2be4a53f8791eccffc469409919ffea6518a094ff5190deacd61ea",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel realistic benchmark with a simple and straightforward adaptation process",
+    "motivation": "to explore the adaptation of vision foundation models for few-shot semantic segmentation",
+    "novelty": "A novel realistic benchmark with a simple and straightforward adaptation process",
+    "research_gap": "A novel realistic benchmark with a simple and straightforward adaptation process",
+    "contributions": "A novel realistic benchmark with a simple and straightforward adaptation process",
+    "methodology": "A novel realistic benchmark with a simple and straightforward adaptation process"
+  }
+}

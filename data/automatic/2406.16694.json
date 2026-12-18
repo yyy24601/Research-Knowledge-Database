@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2406.16694",
+  "doi": null,
+  "title": "Task Oriented In-Domain Data Augmentation",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "5e8e4c4a59e102c5614507c7",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2406.16694v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.16694v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.16694",
+  "source_sha256": "51dbcc905d5d89a3162798fb5683e2d9321eff1d3260bb3cad16a10b46c4d088",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "TRAIT is a task-oriented in-domain data augmentation framework for large language models.",
+    "motivation": "TRAIT is a task-oriented in-domain data augmentation framework"
+  }
+}

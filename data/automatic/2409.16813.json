@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2409.16813",
+  "doi": null,
+  "title": "PeerArg: Argumentative Peer Review with LLMs",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "54ab57680a1eedaf0a747b4c",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2409.16813v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.16813v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.16813",
+  "source_sha256": "7ce6e87510b51c9f18effff33d476fcdc563a27668bf57a438e9291c1a8646e5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel pipeline to support peer review.",
+    "research_question": "A novel pipeline to support peer review",
+    "motivation": "A novel pipeline to support peer review",
+    "novelty": "PeerArg pipeline outperforms end-2-end LLM",
+    "conclusion": "PeerArg pipeline outperforms end-2-end LLM",
+    "research_gap": "A novel pipeline to support peer review",
+    "key_findings": "PeerArg pipeline outperforms end-2-end LLM"
+  }
+}

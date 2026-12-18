@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2409.06455",
+  "doi": null,
+  "title": "Continual Domain Incremental Learning for Privacy-aware Digital Pathology",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "domain-il"
+  ],
+  "paper_id": "561818db8298e133da914cc0",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2409.06455v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.06455v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.06455",
+  "source_sha256": "621d1efc19308ca6cfac9b53d6df0a02860e4c8f605e44533565d592c8da6a5e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "We develop a novel Generative Latent Replay-based CL approach",
+    "motivation": "to improve the robustness of continuous learning algorithms",
+    "conclusion": "We develop a novel Generative Latent Replay-based CL framework",
+    "key_insight": "Generative Latent Replay-based CL",
+    "contributions": "Generative Latent Replay-based CL",
+    "key_findings": "Our framework significantly outperforms popular buffer-free CL approaches"
+  }
+}

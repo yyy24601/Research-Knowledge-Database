@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2406.07287",
+  "doi": null,
+  "title": "Bilingual Sexism Classification: Fine-Tuned XLM-RoBERTa and GPT-3.5 Few-Shot Learning",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "58e8f3ea11448710d948192f",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2406.07287v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.07287v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.07287",
+  "source_sha256": "b56fbfe0729e7d6f6c2c4117a426bbab641bc78e58456b0e051e8d09c2cda9c3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel linguistic model for sexism identification in bilingual contexts.",
+    "research_problem": "sEXism Identification in Social neTworks",
+    "research_question": "sexism identification in bilingual contexts (English and Spanish)"
+  }
+}

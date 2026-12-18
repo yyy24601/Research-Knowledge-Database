@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2401.06802",
+  "doi": null,
+  "title": "Hierarchical Knowledge Distillation on Text Graph for Data-limited Attribute Inference",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "57f7e6dfc17c424de378b2b0",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2401.06802v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2401.06802v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2401.06802",
+  "source_sha256": "a79e8bcf89be4171f414a0b3805b859b92d0f6e597fea1733320471b40ad9ef5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To address the challenge of text classification",
+    "methodology": "Text-graph-based few-shot learning model"
+  }
+}

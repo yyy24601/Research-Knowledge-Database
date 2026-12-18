@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2402.01440",
+  "doi": null,
+  "title": "A Survey of Few-Shot Learning on Graphs: from Meta-Learning to Pre-Training and Prompt Learning",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "meta-learning"
+  ],
+  "paper_id": "5d53d5ae854df74cb9964ad4",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2402.01440v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.01440v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.01440",
+  "source_sha256": "68ceb408a0c4aa6c0391794041174b5775303eb5a055beff2758d55a8d0e8533",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Few-shot learning on graphs: a meta-learning approach to graph representation learning",
+    "research_problem": "few-shot learning on graphs",
+    "research_question": "Few-shot learning on graphs",
+    "motivation": "to synthesize recent developments",
+    "novelty": "Few-shot learning on graphs",
+    "conclusion": "Few-shot learning on graphs",
+    "research_gap": "Few-shot learning on graphs",
+    "key_insight": "Few-shot learning on graphs",
+    "contributions": "Few-shot learning on graphs",
+    "methodology": "Few-shot learning on graphs",
+    "key_findings": "Few-shot learning on graphs"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2401.06256",
+  "doi": "10.1016/j.cogsys.2024.101279",
+  "title": "A Universal Knowledge Model and Cognitive Architecture for Prototyping AGI",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "meta-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "5d2bf3ffc9cc9202e1680eeb",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2401.06256v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2401.06256v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2401.06256",
+  "source_sha256": "f9366ee0109059b0b2c337ceb24bebaef833e51c6d288e3a6d3e442bd23d3c88",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new cognitive architecture for creating general artificial intelligence",
+    "motivation": "to create general artificial intelligence",
+    "key_insight": "a universal method of knowledge representation",
+    "methodology": "Universal method of knowledge representation"
+  }
+}

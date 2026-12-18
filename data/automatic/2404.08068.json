@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2404.08068",
+  "doi": "10.1145/3678717.3691265",
+  "title": "WildGraph: Realistic Graph-based Trajectory Generation for Wildlife",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "5e2a6e1efd37b844a6e15279",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2404.08068v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.08068v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.08068",
+  "source_sha256": "ec4e08f3c3705f8713efbacd0d7ccac9d2a49e17bb64b0b1d26a195b829168a1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a hierarchical approach to generate long-horizon trajectories based on a small set of real samples.",
+    "research_problem": "generating long-horizon trajectories",
+    "research_question": "generating long-horizon trajectories",
+    "motivation": "to generate realistic trajectories",
+    "research_gap": "akin to wildlife migration"
+  }
+}

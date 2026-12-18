@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2402.11260",
+  "doi": null,
+  "title": "MoRAL: MoE Augmented LoRA for LLMs' Lifelong Learning",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "584dcd2e3ff3375cc1f4936a",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2402.11260v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.11260v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.11260",
+  "source_sha256": "97caa6713dc896d8aa7680c92e07dc5f3dcac46354fa7303ebaedd99f830ca27",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "contributions": "MoRAL is a novel combination of MoE and LoRA for lifelong learning of large language models."
+  }
+}

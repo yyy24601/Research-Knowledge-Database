@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2411.04448",
+  "doi": null,
+  "title": "Gradient Localization Improves Lifelong Pretraining of Language Models",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "59746d3ecfb5c47d6f77b2a4",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2411.04448v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2411.04448v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2411.04448",
+  "source_sha256": "ae2287a4f654152ac85afd548b8481718dc61f81891c3fae01e477139612b6d2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new approach to the problem of localization of knowledge in large language models.",
+    "research_problem": "A study of the localization of knowledge in large language models",
+    "motivation": "to improve the performance of continual pretraining on language containing temporal drift",
+    "novelty": "We propose that parameter updates to temporally sensitive entities can improve the performance of continuous pretraining on language containing temporal drift.",
+    "conclusion": "We propose that parameter updates to the relevant layers of LLMs can improve the performance of continuous pretraining on language containing temporal drift.",
+    "key_insight": "A new approach to pretraining on language containing temporal drift",
+    "contributions": "A new approach to pretraining on language containing temporal drift",
+    "key_findings": "We propose that the localization of knowledge in LLMs is a key factor in the failure of uptake of new information and catastrophic forgetting of previously learned information."
+  }
+}

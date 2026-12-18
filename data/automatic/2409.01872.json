@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2409.01872",
+  "doi": null,
+  "title": "Latent Distillation for Continual Object Detection at the Edge",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "regularization"
+  ],
+  "paper_id": "583316337e1b4e7e771c8322",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2409.01872v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.01872v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.01872",
+  "source_sha256": "90f84c5704809f51c22f069e8694a9755ea5e796b259c70de2da8e66bc9ef668",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Continual Learning for Object Detection",
+    "motivation": "Continual Learning for Object Detection",
+    "research_gap": "Continual Learning for Object Detection",
+    "key_insight": "Continual Learning for Object Detection",
+    "contributions": "Continual Learning for Object Detection"
+  }
+}

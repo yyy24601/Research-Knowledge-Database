@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2407.03145",
+  "doi": null,
+  "title": "Enhancing Translation Accuracy of Large Language Models through Continual Pre-Training on Parallel Data",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "58cdb2d9c98fca43aed5826c",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2407.03145v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.03145v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.03145",
+  "source_sha256": "9c411c19a8e074d75422b29b5ede8d6dd544130772b477a872c41981e80dbd6b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A two-phase training approach for large language models",
+    "research_question": "A two-phase training approach",
+    "motivation": "A two-phase training approach for translation accuracy",
+    "novelty": "A two-phase training approach for translation accuracy.",
+    "key_insight": "A two-phase training approach for large language models",
+    "contributions": "A two-phase training approach for translation accuracy",
+    "methodology": "A two-phase training approach"
+  }
+}

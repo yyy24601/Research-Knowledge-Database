@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2404.03608",
+  "doi": null,
+  "title": "Sailor: Open Language Models for South-East Asia",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "58a3926c229fb028bc7842bc",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2404.03608v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.03608v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.03608",
+  "source_sha256": "35c0d8b7409531421aaf0f5c7077d31f78ed4c2f06e08ee13c9bc1907d446b45",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A family of open language models for multilingual use cases",
+    "novelty": "0.5B to 7B"
+  }
+}

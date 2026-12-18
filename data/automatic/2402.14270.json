@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2402.14270",
+  "doi": null,
+  "title": "Take the Bull by the Horns: Hard Sample-Reweighted Continual Training Improves LLM Generalization",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "5d5f0a7f297d4af9106721e9",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2402.14270v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.14270v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.14270",
+  "source_sha256": "9de41b47fc0ced5c51a56fe371b0d8d20f1050fff09210710ceb352246d1abe4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A method for minimizing loss in large language models.",
+    "motivation": "to enhance LLMs' capabilities amid a looming shortage of high-quality training data",
+    "conclusion": "We propose a method for reweighting large language models to improve their performance across multiple benchmarks.",
+    "key_insight": "Instance-Reweighted Distributionally Robust Optimization",
+    "methodology": "Instance-Reweighted Distributionally Robust Optimization",
+    "key_findings": "selective retention of samples that incur moderately high losses"
+  }
+}

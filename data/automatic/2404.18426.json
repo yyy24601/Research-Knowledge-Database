@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2404.18426",
+  "doi": null,
+  "title": "Efficient Meta-Learning Enabled Lightweight Multiscale Few-Shot Object Detection in Remote Sensing Images",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "meta-learning"
+  ],
+  "paper_id": "56d5bbe73dca473795542f67",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2404.18426v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.18426v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.18426",
+  "source_sha256": "578440a098aa5e07ec8940d502b6abd3744de1f3f94fd806d7f384735d48ba61",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a meta-learning framework for few-shot object detection in remote sensing images.",
+    "research_problem": "few-shot object detection",
+    "motivation": "to improve detection accuracy and refine the overall meta-learning strategy",
+    "novelty": "The YOLOv7 one-stage detector is optimized for FSOD tasks.",
+    "conclusion": "We propose a meta-learning training framework for few-shot object detection.",
+    "key_findings": "Meta-learning for few-shot object detection"
+  }
+}

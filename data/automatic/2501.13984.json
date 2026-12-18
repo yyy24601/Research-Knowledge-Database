@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2501.13984",
+  "doi": "10.1109/cibcb58642.2024.10702112",
+  "title": "Comprehensive Modeling and Question Answering of Cancer Clinical Practice Guidelines using LLMs",
+  "year": 2024,
+  "venue": "IEEE Conference on Computational Intelligence in Bioinformatics and Computational Biology (CIBCB)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "5a41a02bdc98a56e1f98cb01",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2501.13984v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.13984v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.13984",
+  "source_sha256": "b928869e6faa3153f38de2745328b1ff0f26e07fd4be48317179c37615407787",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A method for generating natural language answers based on subgraph paths and semantic information.",
+    "research_problem": "A method for generating natural language answers based on subgraph paths and semantic information",
+    "novelty": "A method for generating natural language answers based on subgraph paths and semantic information",
+    "conclusion": "A method for generating natural language answers based on subgraph paths and semantic information",
+    "research_gap": "A method for generating natural language answers based on subgraph paths and semantic information",
+    "key_insight": "A method for generating natural language answers based on subgraph paths and semantic information",
+    "contributions": "A method for generating natural language answers based on subgraph paths and semantic information",
+    "methodology": "A method for generating natural language answers based on subgraph paths and semantic information",
+    "key_findings": "A method for generating natural language answers based on subgraph paths and semantic information"
+  }
+}

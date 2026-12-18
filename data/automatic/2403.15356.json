@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2403.15356",
+  "doi": null,
+  "title": "Neural Plasticity-Inspired Multimodal Foundation Model for Earth Observation",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "5b689b1c1ec33b6d7e97777a",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2403.15356v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.15356v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.15356",
+  "source_sha256": "b00dff80e3244559a561ed130357eb686d1d3416d6b18b88dd5aac6eb7e0689e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Dynamic One-For-All",
+    "motivation": "to address the unique challenge of Earth observation in open-world settings",
+    "novelty": "Dynamic One-For-All",
+    "conclusion": "Dynamic One-For-All (DOFA) model",
+    "key_insight": "Dynamic One-For-All",
+    "contributions": "Dynamic One-For-All",
+    "methodology": "Dynamic One-For-All",
+    "key_findings": "Dynamic One-For-All (DOFA) model"
+  }
+}

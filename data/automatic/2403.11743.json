@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2403.11743",
+  "doi": null,
+  "title": "PARMESAN: Parameter-Free Memory Search and Transduction for Dense Prediction Tasks",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "5d20da6a02c43aecea7919b0",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2403.11743v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.11743v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.11743",
+  "source_sha256": "7e08c84fb12e0030f00a73ff4cb75ba7ca01f8b4d720979cbc6b13e2c71f1cdb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve continuous learning"
+  }
+}

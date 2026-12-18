@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2407.21144",
+  "doi": null,
+  "title": "Multi-Task Learning for Few-Shot Online Adaptation under Signal Temporal Logic Specifications",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "multi-task-learning"
+  ],
+  "paper_id": "5cf20812e78eb35c7d30d87d",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2407.21144v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.21144v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.21144",
+  "source_sha256": "7410e2bbab63d0ecb4d0aff42ac6d8281c92303ca9bec47bd58af4fa61cbf654",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel multi-task learning approach based on Signal Temporal Logic.",
+    "research_problem": "A novel MTL-based control approach based on Signal Temporal Logic",
+    "research_question": "A MTL-based control approach considering Signal Temporal Logic",
+    "conclusion": "A novel MTL-based control approach based on Signal Temporal Logic",
+    "key_insight": "A novel MTL-based control approach based on Signal Temporal Logic",
+    "contributions": "A novel MTL-based control approach",
+    "methodology": "A suitable methodology to solve the learning and testing stages",
+    "key_findings": "A robust MTL-based control approach"
+  }
+}

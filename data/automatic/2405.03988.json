@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2405.03988",
+  "doi": null,
+  "title": "LEARN: Knowledge Adaptation from Large Language Model to Recommendation for Practical Industrial Application",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "55b3e07b6fda7c18e2c621f3",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2405.03988v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.03988v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.03988",
+  "source_sha256": "826dc4ae0e1a631e6cd18faa9722b2b9edb83238922f3cdeb004750047051d13",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a LLM-driven knowlEdge Adaptive RecommeNdation framework that synergizes open-world knowledge with collaborative knowledge.",
+    "research_problem": "LLM-driven knowlEdge Adaptive RecommeNdation",
+    "research_question": "We propose an LLM-driven knowlEdge Adaptive RecommeNdation framework that synergizes open-world knowledge with collaborative knowledge",
+    "motivation": "to bridge the gap between open-world and collaborative knowledge",
+    "novelty": "We propose an LLM-driven knowlEdge Adaptive RecommeNdation framework that synergizes open-world knowledge with collaborative knowledge",
+    "conclusion": "We propose an LLM-driven knowlEdge Adaptive RecommeNdation framework that synergizes open-world knowledge with collaborative knowledge.",
+    "key_insight": "LLM-driven knowlEdge Adaptive RecommeNdation",
+    "methodology": "LLM-driven knowlEdge Adaptive RecommeNdation",
+    "key_findings": "We propose an LLM-driven knowlEdge Adaptive RecommeNdation framework that synergizes open-world knowledge with collaborative knowledge"
+  }
+}

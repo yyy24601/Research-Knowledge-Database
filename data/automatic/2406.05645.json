@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2406.05645",
+  "doi": null,
+  "title": "Anomaly Multi-classification in Industrial Scenarios: Transferring Few-shot Learning to a New Task",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "5be9f221e123f6114317cefe",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2406.05645v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.05645v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.05645",
+  "source_sha256": "dd8a423300861896bbb98d071213e6eaa390b9ae33c3010784ade4437a5c5daa",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel and valuable research task called anomaly multi-classification.",
+    "motivation": "A novel and valuable research task",
+    "novelty": "A novel and valuable research task called anomaly multi-classification",
+    "conclusion": "A novel and valuable research task called anomaly multi-classification",
+    "research_gap": "A novel and valuable research task called anomaly multi-classification",
+    "key_insight": "A novel and valuable research task called anomaly multi-classification",
+    "contributions": "A novel and valuable research task called anomaly multi-classification",
+    "methodology": "A novel and valuable research task called anomaly multi-classification",
+    "key_findings": "A novel and valuable research task called anomaly multi-classification"
+  }
+}

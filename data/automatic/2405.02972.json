@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2405.02972",
+  "doi": null,
+  "title": "Multi-Agent RL-Based Industrial AIGC Service Offloading over Wireless Edge Networks",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "57357210228f66f4d107bece",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2405.02972v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.02972v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.02972",
+  "source_sha256": "8361677a63f6214c94367e84b1be1a95453f0745eb194934969cc49a00f79ef6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "GMEL, a generative model-driven industrial AIGC collaborative edge learning framework"
+  }
+}
