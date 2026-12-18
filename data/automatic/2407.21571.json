@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2407.21571",
+  "doi": null,
+  "title": "PMoE: Progressive Mixture of Experts with Asymmetric Transformer for Continual Learning",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "modular"
+  ],
+  "paper_id": "7dd4461c18ac47d1b1bd84fb",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2407.21571v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.21571v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.21571",
+  "source_sha256": "193c9535a90efad3964c93f6a2cf664d8a67583344b1022cabc63a783da160d3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel asymmetric design for large language models",
+    "research_problem": "The PMoE, Progressive Mixture of Experts with Asymmetric Transformer",
+    "research_question": "The PMoE, Progressive Mixture of Experts with Asymmetric Transformer",
+    "novelty": "The PMoE, Progressive Mixture of Experts with Asymmetric Transformer",
+    "key_findings": "The PMoE, Progressive Mixture of Experts with Asymmetric Transformer, outperforms previous state-of-the-art approaches"
+  }
+}

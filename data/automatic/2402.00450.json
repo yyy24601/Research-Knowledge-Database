@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2402.00450",
+  "doi": null,
+  "title": "CPT: Competence-progressive Training Strategy for Few-shot Node Classification",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "meta-learning"
+  ],
+  "paper_id": "869a17b92df0b485ca706657",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2402.00450v5",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.00450v5",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.00450",
+  "source_sha256": "a224b9aa591f54ef6daabb883a5ddf5996bf99d2ad59410ebe1906a2c92893d3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve meta-learning"
+  }
+}

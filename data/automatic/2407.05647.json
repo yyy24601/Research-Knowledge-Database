@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2407.05647",
+  "doi": null,
+  "title": "Learning to Adapt Category Consistent Meta-Feature of CLIP for Few-Shot Classification",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "8299dfbddc369d1017f39b89",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2407.05647v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.05647v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.05647",
+  "source_sha256": "24e17ba6e307f2bda0587af2bec02e0d0bb7b1dab303e1d45217065ed5525266",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a meta-feature Adaption method that combines the complementary strengths of both local representations and high-level semantic representations.",
+    "research_problem": "Meta-Feature Adaption method",
+    "research_question": "Meta-Feature Adaption method",
+    "motivation": "to improve image classification",
+    "novelty": "Meta-Feature Adaption method",
+    "key_insight": "Meta-Feature Adaption method",
+    "contributions": "Meta-Feature Adaption method",
+    "methodology": "Meta-Feature Adaption method",
+    "key_findings": "Meta-Feature Adaption method"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2404.05366",
+  "doi": null,
+  "title": "CDAD-Net: Bridging Domain Gaps in Generalized Category Discovery",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "7e95fe67425430e6cb0a4222",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2404.05366v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.05366v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.05366",
+  "source_sha256": "cfcc85f1a04286e706f76e36ee410dfc8526ae694c03f6e0edc6ce73c6afd8e2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A salient challenge arises due to domain shifts between these datasets",
+    "motivation": "A salient challenge arises due to domain shifts between these datasets"
+  }
+}

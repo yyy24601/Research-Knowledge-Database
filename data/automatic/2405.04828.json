@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2405.04828",
+  "doi": null,
+  "title": "ChuXin: 1.6B Technical Report",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "83c950d319c173bb921ad3a7",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2405.04828v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.04828v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.04828",
+  "source_sha256": "51e9d639e89ddae3e30479051018107527f1db035847fe8af294459c5a12dfb7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A language model with a 1.6 billion parameter model.",
+    "research_question": "1.6 billion parameters",
+    "motivation": "to empower and strengthen the open research community",
+    "methodology": "1.6 billion parameters"
+  }
+}

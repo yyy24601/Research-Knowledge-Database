@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2403.16271",
+  "doi": null,
+  "title": "Object Detectors in the Open Environment: Challenges, Solutions, and Outlook",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "84bd366496a5aa753326ef71",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2403.16271v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.16271v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.16271",
+  "source_sha256": "02de740092d9a557d70ae6c88f683f06c16b9ca3eba0c6fbc63701233a40cff3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A comprehensive review and analysis of object detectors in open environments.",
+    "research_problem": "Open-environment object detectors",
+    "research_question": "The open-environment object detector challenge framework",
+    "motivation": "to bridge the gap",
+    "novelty": "A comprehensive review and analysis of object detectors in open environments",
+    "conclusion": "The open-environment object detector challenge framework",
+    "research_gap": "A comprehensive review and analysis of object detectors in open environments",
+    "key_insight": "The open-environment object detector challenge framework",
+    "contributions": "A comprehensive review and analysis of object detectors in open environments",
+    "methodology": "A comprehensive review and analysis of object detectors in open environments",
+    "key_findings": "The open-environment object detector challenge framework",
+    "future_work": "Open-Environment Object Detectors"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2401.14626",
+  "doi": null,
+  "title": "Towards Lifelong Scene Graph Generation with Knowledge-ware In-context Prompt Learning",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "890b3049c223edbec7994c64",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2401.14626v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2401.14626v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2401.14626",
+  "source_sha256": "3114e1a2766446fefea23716bba49ab4821b757c7ba417516a94cff4d25852cb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel and pragmatic framework for scene graph generation.",
+    "research_problem": "A novel and pragmatic framework for scene graph generation",
+    "research_question": "A novel and pragmatic framework for scene graph generation",
+    "novelty": "The Lifelong Scene Graph Generation framework is a novel and pragmatic framework for scene graph generation.",
+    "key_insight": "A novel and pragmatic framework for scene graph generation",
+    "contributions": "A novel and pragmatic framework for scene graph generation",
+    "methodology": "Lifelong Scene Graph Generation",
+    "key_findings": "A novel and pragmatic framework for scene graph generation"
+  }
+}

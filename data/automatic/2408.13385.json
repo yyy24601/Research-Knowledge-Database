@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2408.13385",
+  "doi": null,
+  "title": "MICM: Rethinking Unsupervised Pretraining for Enhanced Few-shot Learning",
+  "year": 2024,
+  "venue": "Proceedings of the 32nd ACM International Conference on Multimedia",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "8676dd784c0d4e2f7945cf53",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2408.13385v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2408.13385v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2408.13385",
+  "source_sha256": "71bdeede67261a9fe2ec4208d4ed9d10ea6986b90e30036452ee6c9a1f9abb6f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel paradigm for unsupervised few-shot learning that combines the targeted object learning strength of MIM with the generalized visual feature learning capability of MIM.",
+    "research_problem": "Masked Image Contrastive Modeling",
+    "motivation": "to bridge the gap between generalization and discrimination",
+    "novelty": "Masked Image Contrastive Modeling (MIM) and Contrastive Learning (CL) are both effective in few-shot learning.",
+    "conclusion": "We introduce a novel paradigm called Masked Image Contrastive Modeling (MICM) that significantly improves the effectiveness of few-shot learning in unsupervised learning.",
+    "key_insight": "Masked Image Contrastive Modeling",
+    "contributions": "Masked Image Contrastive Modeling",
+    "methodology": "Masked Image Contrastive Modeling"
+  }
+}

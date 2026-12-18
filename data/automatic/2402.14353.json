@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2402.14353",
+  "doi": null,
+  "title": "Exploring Emerging Trends in 5G Malicious Traffic Analysis and Incremental Learning Intrusion Detection Strategies",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "8845719d6b5c05181fabaa99",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2402.14353v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.14353v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.14353",
+  "source_sha256": "b4b4be0a85a36cdfbd514347f962ec682dc1820c8c8cade2f39d7a158aedac92",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Traffic detection in 5G environment",
+    "research_question": "The use of 5G technology and 5G security",
+    "motivation": "to provide an in-depth study of 5G technology and 5G security",
+    "key_insight": "A new traffic detection algorithm",
+    "contributions": "A study of 5G technology and 5G security",
+    "methodology": "A novel traffic detection system",
+    "key_findings": "A review of traffic detection in 5G networks"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2403.02756",
+  "doi": null,
+  "title": "Role Prompting Guided Domain Adaptation with General Capability Preserve for Large Language Models",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model",
+    "parameter-efficient"
+  ],
+  "paper_id": "801b39817e41a690af8fd2c4",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2403.02756v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.02756v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.02756",
+  "source_sha256": "90ffa1d2abdb82a6e47ef339778a7efe0e7fa4bdb30d715926e549b072665189",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "RolE Prompting Guided Multi-Domain Adaptation (REGA) is a novel approach to multi-domain LLM adaptation.",
+    "research_problem": "RolE Prompting Guided Multi-Domain Adaptation",
+    "research_question": "The RolE Prompting Guided Multi-Domain Adaptation strategy",
+    "novelty": "RolE Prompting Guided Multi-Domain Adaptation",
+    "conclusion": "RolE Prompting Guided Multi-Domain Adaptation",
+    "research_gap": "RolE Prompting Guided Multi-Domain Adaptation",
+    "key_insight": "RolE Prompting Guided Multi-Domain Adaptation",
+    "contributions": "RolE Prompting Guided Multi-Domain Adaptation",
+    "methodology": "RolE Prompting Guided Multi-Domain Adaptation"
+  }
+}

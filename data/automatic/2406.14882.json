@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2406.14882",
+  "doi": null,
+  "title": "70B-parameter large language models in Japanese medical question-answering",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "8365ca41a64f9b00ad16daad",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2406.14882v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.14882v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.14882",
+  "source_sha256": "283f48f2c078b40c089c784a7380f307d4f28b59e0644664297bb84ffe75a87a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We use Japanese medical question-answering dataset to improve Japanese medical license exam accuracy.",
+    "research_problem": "Japanese LLMs in medical domain still lack its research",
+    "research_question": "Japanese medical license exams",
+    "motivation": "to improve Japanese medical license exam accuracy",
+    "novelty": "Japanese LLMs improve Japanese medical license exams",
+    "conclusion": "We use Japanese question-answering dataset to improve Japanese medical license exam accuracy.",
+    "research_gap": "Japanese LLMs in medical domain still lack its research",
+    "key_insight": "Japanese LLMs improve Japanese medical license exams",
+    "methodology": "instruction tuning using Japanese medical question-answering dataset"
+  }
+}

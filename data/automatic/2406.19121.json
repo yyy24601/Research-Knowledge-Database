@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2406.19121",
+  "doi": null,
+  "title": "Towards Learning Abductive Reasoning using VSA Distributed Representations",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "representation"
+  ],
+  "paper_id": "7f40ef36b5ca977088419930",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2406.19121v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.19121v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.19121",
+  "source_sha256": "e2c03b872db4f535693181159e2d69e32d7de3892bc5b714a8324862d5bd8ae0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We introduce the Abductive Rule Learner with Context-awareness (ARLC) model that solves abstract reasoning tasks based on Learn-VRF.",
+    "research_problem": "Abductive Rule Learner with Context-awareness",
+    "research_question": "We introduce the Abductive Rule Learner with Context-awareness (ARLC)",
+    "motivation": "to improve abductive reasoning",
+    "key_findings": "ARLC's robustness to post-programming training"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/slt61566.2024.10832275",
+  "title": "Parameter Averaging Is All You Need To Prevent Forgetting",
+  "year": 2024,
+  "venue": "IEEE Spoken Language Technology Workshop (SLT)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "63dd185e6d57226b7990f4b8",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://www.semanticscholar.org/paper/f634a70e68e1cebf5e208b4dff9670692c106718",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/f634a70e68e1cebf5e208b4dff9670692c106718",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "f634a70e68e1cebf5e208b4dff9670692c106718",
+  "source_sha256": "4f67c78e645ad3f3395a20c0d21a1c535281ccc118d63bd91559787f704e2528",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Continual learning for end-to-end automatic speech recognition",
+    "motivation": "to improve the accuracy of speech recognition"
+  }
+}

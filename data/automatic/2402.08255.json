@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2402.08255",
+  "doi": null,
+  "title": "Distal Interference: Exploring the Limits of Model-Based Continual Learning",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "7cdc52654562ab2d95cc662d",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2402.08255v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.08255v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.08255",
+  "source_sha256": "1be35fb8aae4aa5c2a89949d787d93968334f09fcb98a6e341d74334bd90855e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to prove the theoretical properties of ABEL-Spline",
+    "conclusion": "ABEL-Spline is insufficient for model-only continual learning"
+  }
+}

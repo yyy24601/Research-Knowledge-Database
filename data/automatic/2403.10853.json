@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2403.10853",
+  "doi": null,
+  "title": "GenOL: Generating Diverse Examples for Name-only Online Learning",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "840d95ac4af0a451503f9ee2",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2403.10853v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.10853v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.10853",
+  "source_sha256": "ca59cc0f48807cdc3fbc6340a3640903d7a5051d1e05bef52a185ae2b541a57a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose GenOL using generative models for name-only training.",
+    "research_question": "We propose GenOL using generative models for name-only training",
+    "motivation": "to overcome the limitations of both human supervision and webly supervision"
+  }
+}

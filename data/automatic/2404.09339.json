@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2404.09339",
+  "doi": null,
+  "title": "Towards Practical Tool Usage for Continually Learning LLMs",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "844ab3d44d959c4a769ce527",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2404.09339v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.09339v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.09339",
+  "source_sha256": "61c5cebc92b06894511c5554e5fdb79e82b19287ce75f744b5c851d1a7c3b706",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a synthetic benchmark to test the utility of continuous learning techniques for large language models.",
+    "research_problem": "Continuous learning techniques for large language models",
+    "motivation": "to demonstrate the utility of continual learning techniques",
+    "novelty": "Scaling model size is not a solution, regardless of tool usage"
+  }
+}

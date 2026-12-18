@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2401.07453",
+  "doi": null,
+  "title": "Model Editing at Scale leads to Gradual and Catastrophic Forgetting",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "824adeb3ecfbb2f75e80e9bb",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2401.07453v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2401.07453v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2401.07453",
+  "source_sha256": "a273bf32878a1c71ae338579f23bb720bbdf68fc4ed76164c1a25322d3fd1cff",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "model editing methods at scale",
+    "motivation": "to have practical utility"
+  }
+}

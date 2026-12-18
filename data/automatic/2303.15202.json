@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2303.15202",
+  "doi": null,
+  "title": "Towards Outcome-Driven Patient Subgroups: A Machine Learning Analysis Across Six Depression Treatment Studies",
+  "year": 2024,
+  "venue": "The American Journal of Geriatric Psychiatry",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "848e363437a871ebe3755e40",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2303.15202v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.15202v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.15202",
+  "source_sha256": "04f7cbd2a470e85d4eaede32ae7b06d3fe49cf16ae5525a347718c5d75a2a46b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A neural network model for prediction of treatment response in major depressive disorder.",
+    "research_problem": "A neural network model for prediction of treatment response in major depressive disorder",
+    "research_question": "pharmacological treatment for depression",
+    "motivation": "to improve precision medicine for depression",
+    "conclusion": "We identified three treatment-relevant patient clusters which were clinically interpretable.",
+    "research_gap": "A clinically interpretable model for pharmacological treatment for depression",
+    "key_insight": "Differential Prototypes Neural Network",
+    "contributions": "A neural network model for prediction of treatment response in major depressive disorder"
+  }
+}

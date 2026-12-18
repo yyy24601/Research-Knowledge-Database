@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2401.02576",
+  "doi": null,
+  "title": "t-DGR: A Trajectory-Based Deep Generative Replay Method for Continual Learning in Decision Making",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "8906ca2ecb4c28cc4eec1cce",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2401.02576v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2401.02576v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2401.02576",
+  "source_sha256": "0560e08d1586851a23f6677395052fb1c64f56a1d685260925f37be3bcb86567",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Continuous Learning in Decision-Making Tasks",
+    "motivation": "to improve the current learning model",
+    "contributions": "a non-autoregressive method for continual learning in decision-making tasks"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2402.12465",
+  "doi": null,
+  "title": "Neuro-mimetic Task-free Unsupervised Online Learning with Continual Self-Organizing Maps",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "89d776647909cd18472a6f56",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2402.12465v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.12465v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.12465",
+  "source_sha256": "81c3feb8c57bdaca67b232001723d26ab241def51066bf51e16b2e9f1f2bd9fc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the accuracy of continuous learning",
+    "key_findings": "CSOM is capable of online unsupervised learning under a low memory budget"
+  }
+}

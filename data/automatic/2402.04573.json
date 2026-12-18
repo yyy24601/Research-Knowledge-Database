@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2402.04573",
+  "doi": null,
+  "title": "Progressive Conservative Adaptation for Evolving Target Domains",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "meta-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "818081a100748eb0d6a4e528",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2402.04573v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.04573v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.04573",
+  "source_sha256": "7d8855209c043af62f5e3495ff90936e4a88bda24a8ed0841381ee3ddd8d116d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to address the evolving domain adaptation problem"
+  }
+}

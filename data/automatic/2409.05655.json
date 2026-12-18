@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2409.05655",
+  "doi": null,
+  "title": "Interactive incremental learning of generalizable skills with local trajectory modulation",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "86dc4243f5d22882bed55ca4",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2409.05655v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.05655v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.05655",
+  "source_sha256": "1c9d7be59227ab5e9c4f98e80c87394229097a78b0b8f7a4292286c6b6ae5b51",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "The problem of generalization in learning from demonstration",
+    "motivation": "to improve model accuracy locally",
+    "methodology": "a interactive imitation learning framework"
+  }
+}

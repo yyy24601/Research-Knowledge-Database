@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2402.08096",
+  "doi": null,
+  "title": "An Efficient Rehearsal Scheme for Catastrophic Forgetting Mitigation during Multi-stage Fine-tuning",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "replay"
+  ],
+  "paper_id": "7ba0cff569d2ad3b6c05beee",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2402.08096v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.08096v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.08096",
+  "source_sha256": "54f5bc3132514abbc31f8ee93531408fa931de8ef1d1ec5c85d549095cd9220c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a sampling scheme, textttbf mix-cd, that prioritizes rehearsal of collateral damage'' samples, which are predicted correctly by the prior model but forgotten by the incremental",
+    "research_problem": "rehearsing samples from prior tasks during fine-tuning",
+    "research_question": "rehearsing samples from prior tasks",
+    "motivation": "to alleviate catastrophic forgetting",
+    "novelty": "prioritizes rehearsal of collateral damage'' samples",
+    "conclusion": "We propose a sampling scheme, textttbf mix-cd, that prioritizes rehearsal of collateral damage'' samples, which are predicted correctly by the prior model but forgotten by the incremental",
+    "research_gap": "a fixed memory buffer",
+    "contributions": "A sampling scheme, textttbf mix-cd, that prioritizes rehearsal of collateral damage'' samples"
+  }
+}

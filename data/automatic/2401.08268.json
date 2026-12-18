@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2401.08268",
+  "doi": null,
+  "title": "An Explainable Proxy Model for Multiabel Audio Segmentation",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "7c6f4d8e3c702654f25fd692",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2401.08268v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2401.08268v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2401.08268",
+  "source_sha256": "2f81933bcc3c824e1c79fb40793b72db3e8a9d7af786f89ce39ad28c25e8dc74",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose an explainable multilabel segmentation model that solves speech activity, music, noise, and overlapped speech detection simultaneously.",
+    "research_problem": "A multilabel segmentation model that solves speech activity, music, noise, and overlapped speech detection simultaneously",
+    "research_question": "A multilabel segmentation model that solves speech activity, music, noise, and overlapped speech detection simultaneously",
+    "motivation": "A multilabel segmentation model that solves speech activity, music, noise, and overlapped speech detection simultaneously",
+    "novelty": "A multilabel segmentation model that solves speech activity, music, noise, and overlapped speech detection simultaneously",
+    "conclusion": "We propose an explainable multilabel segmentation model that solves speech activity, music, noise, and overlapped speech detection simultaneously.",
+    "key_insight": "A multilabel segmentation model that solves speech activity, music, noise, and overlapped speech detection simultaneously",
+    "methodology": "A multilabel segmentation model that solves speech activity, music, noise, and overlapped speech detection simultaneously"
+  }
+}

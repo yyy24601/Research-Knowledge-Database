@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2407.07263",
+  "doi": null,
+  "title": "Reuse, Don't Retrain: A Recipe for Continued Pretraining of Language Models",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "84e7b135c83a6c6edee62e5f",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2407.07263v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.07263v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.07263",
+  "source_sha256": "cb419c5d6668a22385200e89fcba625d670dc38f0804d84c22b848fb942c18c0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A set of guidelines for continued pretraining of language models.",
+    "research_problem": "A recipe for continued pretraining of language models",
+    "research_question": "A recipe for continued pretraining of language models",
+    "motivation": "to improve language models",
+    "novelty": "A recipe for continued pretraining of language models",
+    "conclusion": "A recipe for continued pretraining of language models",
+    "key_insight": "A recipe for continued pretraining of language models",
+    "methodology": "A set of guidelines"
+  }
+}

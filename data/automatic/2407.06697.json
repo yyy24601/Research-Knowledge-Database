@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2407.06697",
+  "doi": null,
+  "title": "Certified Continual Learning for Neural Network Regression",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "7ef28cea24e293206aadb415",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2407.06697v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.06697v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.06697",
+  "source_sha256": "dbd9774fb95750ff87449bc36db4c2efedd8a9eaeb110d4b377219f5a79e098e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve existing continual learning methods"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2408.05953",
+  "doi": null,
+  "title": "A Simple Task-aware Contrastive Local Descriptor Selection Strategy for Few-shot Learning between inter class and intra class",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "842ed1724bb5c55108b38b92",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2408.05953v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2408.05953v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2408.05953",
+  "source_sha256": "84fbf7ce657d7c28c166d80b78d16de75685bfaf1572241e67b1f1059550da93",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A task-aware contrastive local descriptor selection network.",
+    "research_problem": "A novel task-aware contrastive local descriptor selection network",
+    "research_question": "A task-aware contrastive local descriptor selection network",
+    "motivation": "A task-aware contrastive local descriptor selection network",
+    "novelty": "A novel task-aware contrastive local descriptor selection network",
+    "conclusion": "A novel task-aware contrastive local descriptor selection network",
+    "research_gap": "A novel task-aware contrastive local descriptor selection network",
+    "key_insight": "A novel task-aware contrastive local descriptor selection network",
+    "contributions": "A novel task-aware contrastive local descriptor selection network",
+    "key_findings": "A task-aware contrastive local descriptor selection network"
+  }
+}

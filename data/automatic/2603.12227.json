@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2603.12227",
+  "doi": null,
+  "title": "Interpreting Contrastive Embeddings in Specific Domains with Fuzzy Rules",
+  "year": 2024,
+  "venue": "IEEE International Conference on Fuzzy Systems (FUZZ-IEEE)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "83d074a2d68d95d822ac6c1b",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2603.12227v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.12227v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.12227",
+  "source_sha256": "0f68270def84a28f7194f34a2af96a5c11a7117d5d6d5bf3b0e83e4b5f7e5ca9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A method for generating a vectorial representation of free-style text.",
+    "research_problem": "A method to embed text into a vectorial representation",
+    "research_question": "A method to embed text into a vectorial representation",
+    "motivation": "To improve the quality of free-style text",
+    "novelty": "A method to embed text into a vectorial representation",
+    "key_insight": "A method to embed text into a vectorial representation",
+    "contributions": "A method for incorporating text into a vectorial representation",
+    "key_findings": "A method for generating a vectorial representation of free-style text"
+  }
+}

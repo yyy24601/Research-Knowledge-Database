@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2405.07515",
+  "doi": null,
+  "title": "OpenBot-Fleet: A System for Collective Learning with Real Robots",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "81d045b61ecba32fab20f6fc",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2405.07515v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.07515v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.07515",
+  "source_sha256": "07522bc3d09f35466537578a1d66c8880caff6c192157614163b6878f2c691b8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "OpenBot-Fleet is a comprehensive open-source cloud robotics system for navigation.",
+    "conclusion": "OpenBot-Fleet represents a significant step forward in cloud robotics"
+  }
+}

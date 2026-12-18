@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2410.18705",
+  "doi": null,
+  "title": "Exploiting Interpretable Capabilities with Concept-Enhanced Diffusion and Prototype Networks",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "84f248724a8946d2b4333f40",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2410.18705v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2410.18705v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2410.18705",
+  "source_sha256": "1aa5450fee59ca0b433786428787c663c079bb97335f5efcdcd09335281ae5f1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose concept-enriched models that incorporate concept information into existing architectures, and we propose Concept-Guided Conditional Diffusion and Concept-Guided Prototype Networks.",
+    "research_problem": "Concept-based machine learning methods",
+    "motivation": "to make machine learning more human-understandable",
+    "novelty": "Concept-Guided Conditional Diffusion",
+    "conclusion": "We exploit their interpretable capabilities to the fullest extent",
+    "key_insight": "Concept-Guided Conditional Diffusion",
+    "contributions": "Using concept-enriched models",
+    "methodology": "Concept-based machine learning methods"
+  }
+}

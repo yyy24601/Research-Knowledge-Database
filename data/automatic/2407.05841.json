@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2407.05841",
+  "doi": null,
+  "title": "An Empirical Comparison of Vocabulary Expansion and Initialization Approaches for Language Models",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "modular"
+  ],
+  "paper_id": "89929d3aec6ddd370d4c2d88",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2407.05841v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.05841v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.05841",
+  "source_sha256": "bb4330ac9f3de1b468585e6a34c8198f293b334e03086693d2f153c71ed7f2f2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "The initialization of RoBERTa and LLaMA 2",
+    "motivation": "to improve the performance of language models",
+    "methodology": "Initializing within the convex hull of existing embeddings"
+  }
+}

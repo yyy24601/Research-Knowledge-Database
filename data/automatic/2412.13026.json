@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2412.13026",
+  "doi": null,
+  "title": "NAVCON: A Cognitively Inspired and Linguistically Grounded Corpus for Vision and Language Navigation",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "8abcb6f8f70c17f119d3a60a",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2412.13026v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2412.13026v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2412.13026",
+  "source_sha256": "9ac8737ca3b70b810df472cb26248824397192fdcfefd83df16b4d396e808237",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A large-scale annotated vision-language navigation corpus.",
+    "research_problem": "A large-scale annotated vision-language navigation corpus",
+    "research_question": "A large-scale annotated Vision-Language Navigation corpus",
+    "motivation": "A large-scale annotated vision-language navigation corpus",
+    "novelty": "A large-scale annotated Vision-Language Navigation corpus",
+    "key_insight": "A large-scale annotated Vision-Language Navigation corpus",
+    "contributions": "A large-scale annotated vision-language navigation corpus",
+    "methodology": "A large-scale annotated Vision-Language Navigation corpus",
+    "key_findings": "The quality of the silver annotations is high"
+  }
+}

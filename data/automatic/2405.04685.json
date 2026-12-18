@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2405.04685",
+  "doi": null,
+  "title": "Bridging the Bosphorus: Advancing Turkish Large Language Models through Strategies for Low-Resource Language Adaptation and Benchmarking",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "80084476e896a707f8fe301c",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2405.04685v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.04685v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.04685",
+  "source_sha256": "fa50f9cd9949abd69ba733570c8373180fe508ea12fa59240005e8eb334a8f94",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A guide for advancing the LLM framework in low-resource linguistic contexts",
+    "research_question": "The unique challenges faced by low-resource languages",
+    "novelty": "The authors propose a new leaderboard for Turkish LLMs, incorporating a new reasoning and knowledge skills benchmark.",
+    "key_insight": "A guide for advancing the LLM framework in low-resource linguistic contexts",
+    "methodology": "adapting existing LLMs originally pretrained in English to understand Turkish"
+  }
+}

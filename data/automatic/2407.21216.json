@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2407.21216",
+  "doi": null,
+  "title": "Distribution-Aware Replay for Continual MRI Segmentation",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "replay"
+  ],
+  "paper_id": "8301fcddb89cbf746e364de7",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2407.21216v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.21216v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.21216",
+  "source_sha256": "0c865b4bfa18db45eaed740894aa1efa1b4a06494fe80a7108793a3c40cf9ede",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to mitigate model failure",
+    "key_findings": "Corroboration on hippocampus and prostate MRI segmentation"
+  }
+}

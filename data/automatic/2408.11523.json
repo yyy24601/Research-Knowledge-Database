@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2408.11523",
+  "doi": null,
+  "title": "LARR: Large Language Model Aided Real-time Scene Recommendation with Semantic Understanding",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "7d6a4aec017b363823b2480e",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2408.11523v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2408.11523v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2408.11523",
+  "source_sha256": "0589ea81e020f19785684a750e264b3195cb159ab5b652c10a9eea1b05fb0fa3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose Large Language Model Aided Real-time Scene Recommendation (LARR) to improve the efficiency of LLM-based CTR modeling.",
+    "research_problem": "Large Language Model Aided Real-time Scene Recommendation",
+    "research_question": "We propose Large Language Model Aided Real-time Scene Recommendation(LARR)",
+    "conclusion": "We propose Large Language Model Aided Real-time Scene Recommendation (LARR)",
+    "research_gap": "Large Language Model Aided Real-time Scene Recommendation",
+    "key_insight": "Large Language Model Aided Real-time Scene Recommendation",
+    "contributions": "Enhanced the efficiency of LLM-based CTR modeling",
+    "methodology": "Large Language Model Aided Real-time Scene Recommendation",
+    "key_findings": "We propose Large Language Model Aided Real-time Scene Recommendation(LARR)"
+  }
+}

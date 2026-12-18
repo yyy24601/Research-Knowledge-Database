@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2406.05114",
+  "doi": null,
+  "title": "The Expanding Scope of the Stability Gap: Unveiling its Presence in Joint Incremental Learning of Homogeneous Tasks",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "8884c7094a4cd9e00e490909",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2406.05114v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.05114v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.05114",
+  "source_sha256": "8473284d96a7f79c853c815630da0afa44c1fddfd5593a6c5772a1007b8fa747",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We show that the stability gap occurs when applying joint incremental training of homogeneous tasks.",
+    "motivation": "to provide insights towards potential solution directions",
+    "novelty": "The stability gap is also caused when applying joint incremental training of homogeneous tasks."
+  }
+}

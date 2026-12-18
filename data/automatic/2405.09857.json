@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2405.09857",
+  "doi": null,
+  "title": "IGOT: Information Gain Optimized Tokenizer on Domain Adaptive Pretraining",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "7c844790db09bb49713cccc9",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2405.09857v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.09857v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.09857",
+  "source_sha256": "bc6945972d66a2b17fc1cc6b988b3b19abdc950f24d36d89abf92e7771859aef",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve domain-adaptive pretraining",
+    "key_insight": "Information Gain Optimized Tokenizer"
+  }
+}
