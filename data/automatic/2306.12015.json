@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2306.12015",
+  "doi": null,
+  "title": "Federated Self-Learning with Weak Supervision for Speech Recognition",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "23afcb19eda93bd0ece2c6d4",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2306.12015v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2306.12015v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2306.12015",
+  "source_sha256": "4b6e74d5b7e454bfe35f9541ed12db0373a8b42ffe14439281c6342257dfa507",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "federated continual incremental learning for recurrent neural network-transducer ASR models",
+    "key_insight": "federated continual incremental learning for recurrent neural network-transducer ASR models",
+    "methodology": "federated continual incremental learning for recurrent neural network-transducer ASR models"
+  }
+}

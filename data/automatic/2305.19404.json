@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2305.19404",
+  "doi": null,
+  "title": "Incremental Learning for Heterogeneous Structure Segmentation in Brain Tumor MRI",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "1fea3e5441f28c77575f972d",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2305.19404v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.19404v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.19404",
+  "source_sha256": "29bf1b3937b0b042570224a3cba481ecc71e21828726349f5a450389cc4c3bf3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_gap": "A progressively evolving model for segmenting various anatomical structures",
+    "methodology": "A progressively evolving off-the-shelf' trained segmentation model"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2307.04722",
+  "doi": null,
+  "title": "Advances and Challenges in Meta-Learning: A Technical Review",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "27f780ce424396fd53d83bdc",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2307.04722v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2307.04722v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2307.04722",
+  "source_sha256": "7d32abf606535cdf5ecf8c1b9209dfd82ff199c2db42ce5aed32afd6b3718d1c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Meta-learning is a new field in machine learning. It is a new field in the field of machine learning.",
+    "motivation": "to provide a comprehensive technical overview of meta-learning",
+    "conclusion": "Meta-learning and its practical implications in addressing real-world problems"
+  }
+}

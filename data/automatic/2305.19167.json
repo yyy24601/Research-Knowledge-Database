@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2305.19167",
+  "doi": null,
+  "title": "Reduced Precision Floating-Point Optimization for Deep Neural Network On-Device Learning on MicroControllers",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "252236ef7480f23d013c7d44",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2305.19167v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.19167v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.19167",
+  "source_sha256": "2c7a7e5ea37d367b030864494d95ea93f309742737b52f1f6c04c08c9335b5f1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel reduced precision optimization technique for On-Device Learning for Ultra-Low-Power Micro-Controller Units",
+    "research_problem": "Introducing a novel reduced precision optimization technique for On-Device Learning for Ultra-Low-Power Micro-Controller Units",
+    "research_question": "A novel reduced precision optimization technique for On-Device Learning for Ultra-Low-Power Micro-Controller Units",
+    "motivation": "To improve the performance of On-Device Learning for Ultra-Low-Power Micro-Controller Units",
+    "novelty": "A novel reduced precision optimization technique for On-Device Learning for Ultra-Low-Power Micro-Controller Units",
+    "conclusion": "A novel reduced precision optimization technique for On-Device Learning for Ultra-Low-Power Micro-Controller Units",
+    "research_gap": "A novel reduced precision optimization technique for On-Device Learning for Ultra-Low-Power Micro-Controller Units",
+    "key_insight": "A novel reduced precision optimization technique for On-Device Learning for Ultra-Low-Power Micro-Controller Units",
+    "contributions": "A novel reduced precision optimization technique for On-Device Learning for Ultra-Low-Power Micro-Controller Units",
+    "methodology": "A novel reduced precision optimization technique for On-Device Learning for Ultra-Low-Power Micro-Controller Units",
+    "key_findings": "A novel reduced precision optimization technique for On-Device Learning for Ultra-Low-Power Micro-Controller Units"
+  }
+}

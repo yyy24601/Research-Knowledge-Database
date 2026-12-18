@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2306.02335",
+  "doi": null,
+  "title": "Towards Robust Feature Learning with t-vFM Similarity for Continual Learning",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "28c0f75a9e1600b2ff8c0eda",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2306.02335v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2306.02335v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2306.02335",
+  "source_sha256": "197c2f7d780c7b3759b8f05c2ca250cd9411b2d4f70e73980a42bebf905fd310",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A different similarity metric",
+    "motivation": "to learn more robust representations",
+    "novelty": "A different similarity metric",
+    "research_gap": "a different similarity metric",
+    "key_insight": "A different similarity metric",
+    "contributions": "A different similarity metric",
+    "methodology": "a different similarity metric",
+    "key_findings": "A different similarity metric"
+  }
+}

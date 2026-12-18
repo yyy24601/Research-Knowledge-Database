@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2308.11267",
+  "doi": null,
+  "title": "Robust Lagrangian and Adversarial Policy Gradient for Robust Constrained Markov Decision Processes",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "2c141620d6c6b12529b98c68",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2308.11267v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2308.11267v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2308.11267",
+  "source_sha256": "acb28416c368d505273faf65336b2dca415dfac8ed1b875b71f157a28ee547a6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel adversarial policy gradient algorithm for robust constrained Markov decision processes.",
+    "research_problem": "Robust Constrained Markov decision process",
+    "research_question": "RCPG with Robust Lagrangian and Adversarial RCPG",
+    "motivation": "A new task-modelling framework for reinforcement learning",
+    "novelty": "RCPG with Robust Lagrangian and Adversarial RCPG",
+    "research_gap": "Robust Constrained Policy Gradient",
+    "key_insight": "Robust Constrained Policy Gradient",
+    "contributions": "Robust Constrained Markov Decision Process"
+  }
+}

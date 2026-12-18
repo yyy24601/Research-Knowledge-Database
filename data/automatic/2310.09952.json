@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2310.09952",
+  "doi": null,
+  "title": "Seeking Next Layer Neurons' Attention for Error-Backpropagation-Like Training in a Multi-Agent Network Framework",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "3363abec055e226bac28e6d1",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2310.09952v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2310.09952v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2310.09952",
+  "source_sha256": "79dba04fb1c41d443ffb024a6563f12863733b3a518a3a3e326240a2a2c362f1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to train neural networks"
+  }
+}

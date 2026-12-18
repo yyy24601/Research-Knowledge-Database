@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2308.02353",
+  "doi": null,
+  "title": "Adapting to Change: Robust Counterfactual Explanations in Dynamic Data Landscapes",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "2c82b6437c1ceb4648177928",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2308.02353v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2308.02353v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2308.02353",
+  "source_sha256": "f9f9e5aac0e7790cc29c4980f587c820d471a5c5604914a70650482400f8e09a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A semi-supervised Graph Counterfactual Explainer (GCE) methodology.",
+    "research_problem": "A novel semi-supervised Graph Counterfactual Explainer methodology",
+    "research_question": "A novel semi-supervised Graph Counterfactual Explainer methodology",
+    "motivation": "A semi-supervised Graph Counterfactual Explainer",
+    "novelty": "A novel semi-supervised Graph Counterfactual Explainer methodology",
+    "key_insight": "A novel semi-supervised Graph Counterfactual Explainer methodology, Dynamic GRAph Counterfactual Explainer (DyGRACE).",
+    "contributions": "A semi-supervised Graph Counterfactual Explainer",
+    "key_findings": "A semi-supervised Graph Counterfactual Explainer"
+  }
+}

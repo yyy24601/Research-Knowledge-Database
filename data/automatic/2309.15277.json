@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2309.15277",
+  "doi": null,
+  "title": "Boosting High Resolution Image Classification with Scaling-up Transformers",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "34ddf96d71bf32e99e1588b2",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2309.15277v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2309.15277v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2309.15277",
+  "source_sha256": "1ade3da2bb37908f59ad5c513df9648519f9f5fcdfa7dc6cbbdea14a76efa837",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A holistic approach for high resolution image classification",
+    "research_question": "A holistic approach for high resolution image classification",
+    "motivation": "ICCV/CVPPA2023 Deep Nutrient Deficiency Challenge",
+    "research_gap": "A holistic approach for high resolution image classification",
+    "key_insight": "A holistic approach for high resolution image classification",
+    "contributions": "A holistic approach for high resolution image classification",
+    "methodology": "A holistic approach for high resolution image classification",
+    "key_findings": "A holistic approach for high resolution image classification"
+  }
+}

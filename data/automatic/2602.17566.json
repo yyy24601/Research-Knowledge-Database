@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2602.17566",
+  "doi": "10.1007/978-981-99-3243-6_77",
+  "title": "A Hybrid Federated Learning Based Ensemble Approach for Lung Disease Diagnosis Leveraging Fusion of SWIN Transformer and CNN",
+  "year": 2023,
+  "venue": "Lecture Notes in Networks and Systems",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "1daca1691437f3507b0b4f8b",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2602.17566v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.17566v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.17566",
+  "source_sha256": "11e1ba01be03ea97682ce3043f13da58b9a19e8bbdfa7a911c2cb9348bf3df65",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A Hybrid FL-Enabled Ensemble Approach For Lung Disease Diagnosis",
+    "research_question": "A Hybrid FL-Enabled Ensemble Approach For Lung Disease Diagnosis",
+    "motivation": "A Hybrid FL-Enabled Ensemble Approach For Lung Disease Diagnosis",
+    "novelty": "A Hybrid FL-Enabled Ensemble Approach For Lung Disease Diagnosis",
+    "key_insight": "A Hybrid FL-Enabled Ensemble Approach For Lung Disease Diagnosis",
+    "contributions": "A Hybrid FL-Enabled Ensemble Approach For Lung Disease Diagnosis",
+    "methodology": "A Hybrid FL-Enabled Ensemble Approach For Lung Disease Diagnosis",
+    "key_findings": "A Hybrid FL-Enabled Ensemble Approach For Lung Disease Diagnosis"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2302.01287",
+  "doi": null,
+  "title": "Multi-scale Feature Alignment for Continual Learning of Unlabeled Domains",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "32b37b2658588a3265922efe",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2302.01287v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2302.01287v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2302.01287",
+  "source_sha256": "936051360c638a0a9237f3c44a5c98941933914da78806b0305132818df6b8f4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a continuous UDA method for unsupervised domain adaptation in a histopathological dataset.",
+    "research_problem": "A continuous UDA method for unsupervised domain adaptation",
+    "research_question": "A continuous UDA method for unsupervised domain adaptation",
+    "novelty": "We propose a continuous UDA method for unsupervised domain adaptation",
+    "conclusion": "We propose a continuous UDA method for unsupervised domain adaptation",
+    "key_insight": "generative feature-driven image replay",
+    "contributions": "A continuous UDA method for unsupervised domain adaptation",
+    "methodology": "generative feature-driven image replay",
+    "key_findings": "We propose a continuous UDA method for unsupervised domain adaptation"
+  }
+}

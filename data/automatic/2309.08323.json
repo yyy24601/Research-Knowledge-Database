@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2309.08323",
+  "doi": null,
+  "title": "MLP Based Continuous Gait Recognition of a Powered Ankle Prosthesis with Serial Elastic Actuator",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "2498946d51a4d5bd2d311bda",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2309.08323v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2309.08323v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2309.08323",
+  "source_sha256": "c667837432ca24358443822bf75623d68d4907ea12902bade4c799fb1b2f50b8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new design of powered ankle prostheses with serial elastic actuator (SEA) with better stiffness, endurance, and potential of modification.",
+    "research_problem": "A new design of powered ankle prostheses with serial elastic actuator (SEA)",
+    "research_question": "A new design of powered ankle prosthesis with serial elastic actuator (SEA)",
+    "motivation": "A new design of powered ankle prostheses with serial elastic actuator",
+    "conclusion": "A new design of powered ankle prosthesis with serial elastic actuator (SEA)",
+    "research_gap": "A new design of powered ankle prosthesis with serial elastic actuator (SEA)",
+    "key_insight": "A new design of powered ankle prosthesis with serial elastic actuator (SEA)",
+    "contributions": "A new design of powered ankle prostheses with serial elastic actuator (SEA)",
+    "methodology": "A new design of planar torsional spring",
+    "key_findings": "A new design of powered ankle prosthesis with serial elastic actuator (SEA)"
+  }
+}

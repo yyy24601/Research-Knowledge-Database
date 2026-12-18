@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2311.11485",
+  "doi": null,
+  "title": "An NMF-Based Building Block for Interpretable Neural Networks With Continual Learning",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "29a137064bce458aca25b01c",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2311.11485v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2311.11485v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2311.11485",
+  "source_sha256": "43142ac0fb691884980d1007be3ad52a3a3abb145a0e74a026c65f6acbaf76e7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to achieve competitive predictive performance with MLPs while retaining the desirable interpretability properties of NMF",
+    "key_findings": "Predictive Factorized Coupling achieves competitive predictive performance with MLPs while also offering improved interpretability"
+  }
+}

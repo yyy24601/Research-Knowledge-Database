@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2309.08353",
+  "doi": null,
+  "title": "Continual Learning with Deep Streaming Regularized Discriminant Analysis",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "regularization"
+  ],
+  "paper_id": "2fddc5a6409ac8efb7b4718f",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2309.08353v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2309.08353v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2309.08353",
+  "source_sha256": "3985ec7ae8486cb277f1fc44152fe6b95e5253969bbc4866371c3747e729cbca",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A streaming version of regularized discriminant analysis",
+    "novelty": "A streaming version of regularized discriminant analysis",
+    "methodology": "A streaming version of regularized discriminant analysis",
+    "key_findings": "A streaming version of regularized discriminant analysis"
+  }
+}

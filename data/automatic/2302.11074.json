@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2302.11074",
+  "doi": null,
+  "title": "Preventing Catastrophic Forgetting in Continual Learning of New Natural Language Tasks",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "20efed09512f32f907d1766d",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2302.11074v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2302.11074v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2302.11074",
+  "source_sha256": "ed19779128888c9d89317a00f7d5297ae970694b5c5a21567f453449bfa2503d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve MTL model performance"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2307.05747",
+  "doi": null,
+  "title": "Integrating Curricula with Replays: Its Effects on Continual Learning",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "2d24482cf64afe8112f37974",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2307.05747v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2307.05747v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2307.05747",
+  "source_sha256": "f9e4c04cfda90b679f384f162f44dd79f173435d56a12873ba2899bd01e36893",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Integrating curricula with replay methods to enhance continual learning",
+    "research_question": "the impact of integrating curricula with replay methods on continual learning",
+    "motivation": "to emulate the human learning process",
+    "research_gap": "Integrated curricula with replay methods on continual learning",
+    "key_insight": "Integrating curricula with replay methods",
+    "contributions": "the potential of curricula in advancing continual learning methodologies",
+    "methodology": "interleaved practice during replays",
+    "key_findings": "The interleaved frequency of replayed exemplars with training data effectively mitigated catastrophic forgetting and enhanced positive knowledge transfer"
+  }
+}

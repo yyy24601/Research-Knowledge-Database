@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2304.14454",
+  "doi": null,
+  "title": "PMC-LLaMA: Towards Building Open-source Language Models for Medicine",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "343cb717099f67ac42420c6f",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2304.14454v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2304.14454v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2304.14454",
+  "source_sha256": "3fcebe0312d604761343885556b013c3b27fd04af1fc0b24d98f13ef7653132a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a language model for medicine applications, PMC-LLaMA.",
+    "research_problem": "A language model for medicine applications",
+    "research_question": "Adapting a general-purpose foundation language model towards medical domain",
+    "motivation": "to improve the accuracy of large language models",
+    "research_gap": "a general-purpose foundation language model towards medical domain",
+    "key_insight": "A language model for medicine applications",
+    "methodology": "a general-purpose foundation language model towards medical domain",
+    "key_findings": "We propose a language model for medicine applications"
+  }
+}

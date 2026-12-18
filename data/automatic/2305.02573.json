@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2305.02573",
+  "doi": null,
+  "title": "Joint Graph Learning and Model Fitting in Laplacian Regularized Stratified Models",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "200e55660b19b10c642758dc",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2305.02573v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.02573v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.02573",
+  "source_sha256": "9ab9cf47aedbbde880a60aeaaa3a768851c6acdd9f7d459e8fef52eac64e0469",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Laplacian regularized stratified models",
+    "motivation": "to improve parameter learning",
+    "novelty": "The sensitivity of graph weights in Laplacian regularized stratified models can be arbitrarily large when parameter scales and sample sizes are heavily imbalanced across nodes.",
+    "key_insight": "Laplacian regularized stratified models"
+  }
+}

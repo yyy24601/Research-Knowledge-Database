@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2303.10070",
+  "doi": null,
+  "title": "A Unified Continual Learning Framework with General Parameter-Efficient Tuning",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "parameter-efficient"
+  ],
+  "paper_id": "1eff2143e97f7d792b588060",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2303.10070v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.10070v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.10070",
+  "source_sha256": "59e766b0dfc4522e92c5792e55b5a646ec4486fde6110e8b99352a2e0125ca7f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a Learning-Accumulation-Ensemble framework with general PET for Continual Learning.",
+    "research_question": "We propose a unified CL framework with general PET"
+  }
+}

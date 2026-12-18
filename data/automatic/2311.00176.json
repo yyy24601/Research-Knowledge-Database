@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2311.00176",
+  "doi": null,
+  "title": "ChipNeMo: Domain-Adapted LLMs for Chip Design",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "231b1d8ab46b5b3bec00b166",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2311.00176v5",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2311.00176v5",
+  "source_provider": "arxiv",
+  "source_identifier": "2311.00176",
+  "source_sha256": "ce9203a983cf7bc7b41cd4c1ebf319474bdfe0c142c220bc3472262b23afd5ac",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We evaluate domain-adaptive pretraining of language models for industrial chip design.",
+    "research_problem": "domain-adaptive pretraining of language models",
+    "research_question": "domain-adaptive pretraining of language models",
+    "motivation": "to explore the applications of large language models for industrial chip design",
+    "key_insight": "Domain-adaptive pretraining of language models"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2311.08849",
+  "doi": null,
+  "title": "OFA: A Framework of Initializing Unseen Subword Embeddings for Efficient Large-scale Multilingual Continued Pretraining",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "3097e3697ed1175750589f40",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2311.08849v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2311.08849v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2311.08849",
+  "source_sha256": "5e1427d7baf76ed13054e24fa5d5b4954b33be123f675bb2731871075a54d855",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel framework for pretraining multilingual language models",
+    "research_problem": "A novel framework for pretraining multilingual language models",
+    "motivation": "to improve the efficiency of pretraining multilingual language models",
+    "conclusion": "We propose a novel framework: $textbfO$ne $textbfF$or $textbfA$ll ($textbfOFA$",
+    "contributions": "OFA accelerates the convergence of continued pretraining",
+    "key_findings": "A novel framework for pretraining multilingual language models"
+  }
+}

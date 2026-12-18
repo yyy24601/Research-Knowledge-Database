@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2304.10113",
+  "doi": null,
+  "title": "SATA: Source Anchoring and Target Alignment Network for Continual Test Time Adaptation",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "2d53b5348f6818deaa9d26c9",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2304.10113v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2304.10113v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2304.10113",
+  "source_sha256": "80c2cc3ebb6dde7252ea211201b1befa3f207dcdcc2f238b3b059bd9894219bc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel framework for online adaptation of a trained model.",
+    "research_problem": "A novel framework for online adaptation",
+    "research_question": "A novel framework for online adaptation",
+    "motivation": "A novel framework for online adaptation",
+    "novelty": "A novel framework, SATA, which aims to satisfy the characteristics required for online adaptation",
+    "research_gap": "A novel framework, SATA, which aims to satisfy the characteristics required for online adaptation",
+    "key_insight": "A novel framework, SATA",
+    "key_findings": "A novel framework for online adaptation"
+  }
+}

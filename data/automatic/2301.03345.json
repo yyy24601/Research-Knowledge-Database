@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2301.03345",
+  "doi": null,
+  "title": "Latent Spectral Regularization for Continual Learning",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "regularization"
+  ],
+  "paper_id": "2bfd3817be9e0d70294a8489",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2301.03345v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2301.03345v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2301.03345",
+  "source_sha256": "810db85dd5683c3b50058a922e1ff201ce113385e40219458469f41959059f33",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "The geometric characteristics of the learner's latent space",
+    "motivation": "to improve the performance of SOTA methods",
+    "novelty": "Continual Spectral Regularizer for Incremental Learning",
+    "contributions": "Continual Spectral Regularizer for Incremental Learning"
+  }
+}

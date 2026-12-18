@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2309.08546",
+  "doi": null,
+  "title": "Towards Robust Continual Learning with Bayesian Adaptive Moment Regularization",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "regularization"
+  ],
+  "paper_id": "29ff4591cc227446244a448f",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2309.08546v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2309.08546v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2309.08546",
+  "source_sha256": "cbb6425d493e3445c14efd04362ffc45f43d092a4b86e12c928b696be522132f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Bayesian adaptive moment regularization",
+    "research_question": "Bayesian adaptive moment regularization",
+    "motivation": "to overcome catastrophic forgetting",
+    "novelty": "Bayesian adaptive moment regularization",
+    "conclusion": "Bayesian adaptive moment regularization",
+    "research_gap": "Bayesian adaptive moment regularization",
+    "key_insight": "Bayesian adaptive moment regularization",
+    "contributions": "Bayesian adaptive moment regularization",
+    "methodology": "Bayesian adaptive moment regularization",
+    "key_findings": "Bayesian adaptive moment regularization"
+  }
+}

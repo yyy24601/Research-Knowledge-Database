@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2309.15522",
+  "doi": null,
+  "title": "Robust Internal Representations for Domain Generalization",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "representation"
+  ],
+  "paper_id": "22f8639c5eaa69e2f1268e8e",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2309.15522v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2309.15522v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2309.15522",
+  "source_sha256": "3a5cffb75dd6027427dd9bf64fca24b3015bf25fb5ec550130b31726a97d3cda",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to provide a holistic understanding of my research",
+    "contributions": "a holistic understanding of my research"
+  }
+}

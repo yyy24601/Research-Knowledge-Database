@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2308.13982",
+  "doi": null,
+  "title": "Universal Graph Continual Learning",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "26cc5e4ef367415210420719",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2308.13982v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2308.13982v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2308.13982",
+  "source_sha256": "7e330458be093c308484ef222456a663cd6bb1a6bb090e0872365fa8ea3b9121",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "catastrophic forgetting issues in graph learning",
+    "motivation": "to address catastrophic forgetting issues in graph learning"
+  }
+}

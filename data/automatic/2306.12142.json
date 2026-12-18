@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2306.12142",
+  "doi": null,
+  "title": "Synaptic metaplasticity with multi-level memristive devices",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "27b4d21961f72e7be5eda073",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2306.12142v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2306.12142v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2306.12142",
+  "source_sha256": "958ef6fec992f19bcbfec650a587e770090152a322a5ab3426b65dd9935556b3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Memristor-based hardware solution for metaplasticity in quantized neural networks",
+    "research_question": "metaplasticity during both inference and training",
+    "methodology": "Memristor-based hardware solution"
+  }
+}

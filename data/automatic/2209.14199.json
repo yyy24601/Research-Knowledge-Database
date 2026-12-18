@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2209.14199",
+  "doi": "10.1016/j.procs.2022.12.341",
+  "title": "Active Transfer Prototypical Network: An Efficient Labeling Algorithm for Time-Series Data",
+  "year": 2023,
+  "venue": "Procedia Computer Science",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "20799f4a2b8505b5d6426cb7",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2209.14199v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2209.14199v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2209.14199",
+  "source_sha256": "9a378092f67649d0ae52871f5f1d64cc839f8714249299a20bde152412bcdd5c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel Few-Shot Learning framework for Active Learning that addresses the trade-off problem by incorporating a Prototypical Network in the AL iterations.",
+    "research_problem": "A novel Few-Shot Learning (FSL)-based AL framework",
+    "research_question": "A novel Few-Shot Learning (FSL)-based AL framework",
+    "motivation": "A novel Few-Shot Learning (FSL)-based AL framework",
+    "novelty": "A novel Few-Shot Learning (FSL)-based AL framework",
+    "conclusion": "A novel Few-Shot Learning (FSL)-based AL framework",
+    "research_gap": "A novel Few-Shot Learning (FSL)-based AL framework",
+    "key_insight": "A novel Few-Shot Learning (FSL)-based AL framework",
+    "contributions": "A novel Few-Shot Learning (FSL)-based AL framework",
+    "methodology": "A novel Few-Shot Learning (FSL)-based AL framework",
+    "key_findings": "A novel Few-Shot Learning (FSL)-based AL framework"
+  }
+}

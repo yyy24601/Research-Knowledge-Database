@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2304.07840",
+  "doi": null,
+  "title": "Enhancing Automated Program Repair through Fine-tuning and Prompt Engineering",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "1ee13bc2dffb6745e97ca23a",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2304.07840v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2304.07840v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2304.07840",
+  "source_sha256": "bad85b0dc4f55fbeab3becd91aec253471e1d2c2d53dffc37b9e4cf7f9b251e0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve automated program repair",
+    "key_insight": "A state-of-the-art language model trained with both Natural Language and Programming Language",
+    "methodology": "A state-of-the-art language model"
+  }
+}

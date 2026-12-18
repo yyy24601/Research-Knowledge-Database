@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2309.15038",
+  "doi": null,
+  "title": "HPCR: Holistic Proxy-based Contrastive Replay for Online Continual Learning",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "308a1f6cb4bdd81b61d211cd",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2309.15038v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2309.15038v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2309.15038",
+  "source_sha256": "0be9fbaaaf39fce0f83abd96653bc833124c0ac52304be421e75ae036bb3c0dd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel replay-based method called proxy-based contrastive replay",
+    "motivation": "to improve the ability of a neural network to learn new data",
+    "key_insight": "A novel replay-based method called proxy-based contrastive replay",
+    "contributions": "A novel replay-based method"
+  }
+}

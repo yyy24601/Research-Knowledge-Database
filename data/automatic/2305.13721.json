@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2305.13721",
+  "doi": null,
+  "title": "Continual Dialogue State Tracking via Example-Guided Question Answering",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "22a761b4291f9d7fc5f6a5f5",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2305.13721v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.13721v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.13721",
+  "source_sha256": "8faf080c00ce99feb2b209d9ae0429e184b27ddcac2b705b5021f02f987d5ab3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a granular, example-guided question answering task to improve continuous learning on dialogue systems.",
+    "research_problem": "Dialogue state tracking (DST)",
+    "research_question": "A simple natural language understanding task",
+    "novelty": "A simple natural language understanding task",
+    "research_gap": "A simple natural language understanding task",
+    "key_insight": "A simple natural language understanding task",
+    "contributions": "A granular, example-guided question answering task",
+    "methodology": "A bundle of granular example-guided question answering tasks"
+  }
+}

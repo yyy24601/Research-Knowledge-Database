@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2302.08374",
+  "doi": null,
+  "title": "Efficiency 360: Efficient Vision Transformers",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "2c761205f2a84fd983a5154e",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2302.08374v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2302.08374v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2302.08374",
+  "source_sha256": "a91fa9a62e9f921c87da76a9773068c22142efa6f93e98db11273254202cd3e0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We introduce an efficient 360 framework for vision transformers for industrial applications.",
+    "research_problem": "A 360-based framework for vision transformers",
+    "research_question": "The efficiency of transformers",
+    "motivation": "to improve the efficiency of transformers",
+    "novelty": "A 360 framework for vision transformers",
+    "key_insight": "A 360 framework for vision transformers",
+    "key_findings": "The vision transformer is more efficient for industrial applications"
+  }
+}

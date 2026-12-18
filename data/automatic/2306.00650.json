@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2306.00650",
+  "doi": null,
+  "title": "Universal Test-time Adaptation through Weight Ensembling, Diversity Weighting, and Prior Correction",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "2a7959a8427b5156f9d280fe",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2306.00650v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2306.00650v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2306.00650",
+  "source_sha256": "9f1284cac9e2990d7cd2bf1f3c59b0ff79281e1e53c58506e5df11c73470c0e4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a self-training method for universal test-time adaptation.",
+    "motivation": "to tackle the problem of universal TTA"
+  }
+}

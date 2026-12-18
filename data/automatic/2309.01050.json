@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2309.01050",
+  "doi": null,
+  "title": "Efficient Curriculum based Continual Learning with Informative Subset Selection for Remote Sensing Scene Classification",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "2a97829d99b06735281fcea3",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2309.01050v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2309.01050v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2309.01050",
+  "source_sha256": "e105f51438645ded58f0d580c5353956542ffdafd1c436f14b80f6bc3b382818",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "A novel class incremental learning framework inspired by the recent success of replay-memory based approaches",
+    "methodology": "A novel class incremental learning framework"
+  }
+}

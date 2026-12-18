@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2305.16527",
+  "doi": null,
+  "title": "When can Regression-Adjusted Control Variates Help? Rare Events, Sobolev Embedding and Minimax Optimality",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "24eacedf3b6da8e78f53b534",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2305.16527v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.16527v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.16527",
+  "source_sha256": "2c4f4c4c2467bf080d1b2f9cd0e0aec9bb6ec8ba2e3707ac8ed60e3ba0f98f05",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A machine learning-based estimator for mitigating variance of Monte Carlo sampling",
+    "conclusion": "We demonstrate that a truncated Monte Carlo algorithm can achieve the minimax optimal rate under a sufficient smoothness assumption."
+  }
+}

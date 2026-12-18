@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2301.03495",
+  "doi": null,
+  "title": "On the challenges to learn from Natural Data Streams",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "214663de8a45a9889e551c5b",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2301.03495v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2301.03495v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2301.03495",
+  "source_sha256": "6c222ddb5f47c58f557ec7f03fd11f921126096fc73be9dbe8347ae6761fa7c0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A set of natural data streams is used as training input for a variety of algorithms that belong to various research fields, i.e. Continual, Streaming and Online Learning.",
+    "research_question": "Continual, Streaming and Online Learning",
+    "motivation": "to improve their knowledge",
+    "novelty": "Continual, Streaming and Online Learning",
+    "conclusion": "Continual, Streaming and Online Learning",
+    "key_insight": "Continual, Streaming and Online Learning",
+    "contributions": "Continual, Streaming and Online Learning",
+    "methodology": "Continual, Streaming and Online Learning",
+    "key_findings": "Continual, Streaming and Online Learning"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2308.08812",
+  "doi": null,
+  "title": "A Fusion of Variational Distribution Priors and Saliency Map Replay for Continual 3D Reconstruction",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "replay"
+  ],
+  "paper_id": "2095984c7bc2a8954aa5ee1d",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2308.08812v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2308.08812v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2308.08812",
+  "source_sha256": "a0d571c4cdb62498e8ee4a475392c69a2e787c85995edd8179a8d9e41ba1d20c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Single-image 3D reconstruction",
+    "research_question": "a continual learning-based 3D reconstruction method",
+    "motivation": "A continuous learning-based 3D reconstruction method",
+    "key_insight": "a continual learning-based 3D reconstruction method",
+    "contributions": "Continuous learning-based 3D reconstruction",
+    "methodology": "Continuous learning-based 3D reconstruction",
+    "key_findings": "a continual learning-based 3D reconstruction method"
+  }
+}

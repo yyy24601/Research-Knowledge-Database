@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2303.12255",
+  "doi": null,
+  "title": "Encoding Binary Concepts in the Latent Space of Generative Models for Enhancing Data Representation",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "representation"
+  ],
+  "paper_id": "275321cb9a95c33e9a97cbfa",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2303.12255v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.12255v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.12255",
+  "source_sha256": "a2daf90cb99be183abfa728a6398110d0d3c9262ea56f3b2f07b3b665472d52e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve model generalization"
+  }
+}

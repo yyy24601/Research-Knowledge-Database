@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2306.10790",
+  "doi": null,
+  "title": "Preserving Commonsense Knowledge from Pre-trained Language Models via Causal Inference",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "33deb67756864fd0e725364b",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2306.10790v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2306.10790v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2306.10790",
+  "source_sha256": "1e386220bc682ddbac76dadd511fac421a85d8741727b1889a980d8467594fdd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to inflate the performance of existing QA models",
+    "key_insight": "unified objective for fine-tuning"
+  }
+}

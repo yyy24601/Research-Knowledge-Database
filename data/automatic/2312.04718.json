@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2312.04718",
+  "doi": null,
+  "title": "Dynamic Online Modulation Recognition using Incremental Learning",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "30314a2a0e3fe76d2cf45467",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2312.04718v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2312.04718v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2312.04718",
+  "source_sha256": "cf0a7759a9ef93f9cae2c520208eb5e017f8734e7a58849a1fdd1c559bf2cabd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel approach to deep learning modulation recognition in dynamic contexts.",
+    "research_problem": "Modulation recognition in dynamic scenarios",
+    "research_question": "evaluating the performance of multiple Incremental Learning algorithms in dynamic modulation recognition scenarios",
+    "motivation": "to improve modulation recognition",
+    "novelty": "IL-based modulation recognition frameworks effectively prevent catastrophic forgetting",
+    "conclusion": "IL-based modulation recognition frameworks effectively prevent catastrophic forgetting",
+    "contributions": "IL-based modulation recognition frameworks effectively prevent catastrophic forgetting",
+    "key_findings": "IL-based modulation recognition frameworks effectively prevent catastrophic forgetting"
+  }
+}
