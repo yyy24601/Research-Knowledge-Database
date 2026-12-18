@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2406.17790",
+  "doi": null,
+  "title": "Mashee at SemEval-2024 Task 8: The Impact of Samples Quality on the Performance of In-Context Learning for Machine Text Classification",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "b918e5afbe60113b613a20c8",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2406.17790v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.17790v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.17790",
+  "source_sha256": "455fdcba79a557058ae941171914503fae975a233b08422470359539534cbaa6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "High-quality samples in few-shot learning improve evaluation metrics.",
+    "research_problem": "High-quality samples in few-shot learning",
+    "research_question": "utilizing high-quality samples",
+    "motivation": "to enhance the performance of evaluation metrics for in-context learning",
+    "novelty": "High-quality samples lead to improved performance with respect to evaluation metrics for in-context learning",
+    "conclusion": "High-quality samples lead to improved performance with respect to evaluation metrics for in-context learning",
+    "research_gap": "Using high-quality samples",
+    "key_insight": "Using high-quality samples in few-shot learning",
+    "key_findings": "High-quality samples lead to improved performance with respect to all evaluated metrics"
+  }
+}

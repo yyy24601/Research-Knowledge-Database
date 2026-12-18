@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2409.13989",
+  "doi": null,
+  "title": "ChemEval: A Comprehensive Multi-Level Chemical Evaluation for Large Language Models",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "b77d5d1b27a50f6511778f00",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2409.13989v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.13989v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.13989",
+  "source_sha256": "59d162de4eec2180ed020c05d8acba67ae9be4da5d9334b4adc3d987387598d0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A benchmark for the performance of LLMs in chemical domains.",
+    "research_question": "specialized LLMs exhibit enhanced chemical competencies",
+    "motivation": "to drive progress in chemistry",
+    "novelty": "specialized LLMs exhibit enhanced chemical competencies, albeit with reduced literary comprehension",
+    "conclusion": "specialized LLMs exhibit enhanced chemical competencies",
+    "research_gap": "specialized LLMs exhibit enhanced chemical competencies",
+    "key_findings": "specialized LLMs exhibit enhanced chemical competencies, albeit with reduced literary comprehension"
+  }
+}

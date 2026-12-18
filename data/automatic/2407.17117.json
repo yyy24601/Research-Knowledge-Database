@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2407.17117",
+  "doi": null,
+  "title": "EverAdapt: Continuous Adaptation for Dynamic Machine Fault Diagnosis Environments",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "b0aa48be952d4bd74ca548a6",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2407.17117v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.17117v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.17117",
+  "source_sha256": "5a2e09679663635e50e140c1cd3135c9529432e9380e35079343f8d14fdca4e5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "EverAdapt is a framework for continuous model adaptation in dynamic environments.",
+    "motivation": "to address domain shift where models underperform in changing environments",
+    "conclusion": "EverAdapt is superior in maintaining robust fault diagnosis in dynamic environments",
+    "key_findings": "EverAdapt is superior in maintaining robust fault diagnosis in dynamic environments"
+  }
+}

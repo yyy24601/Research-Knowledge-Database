@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2408.11742",
+  "doi": null,
+  "title": "CluMo: Cluster-based Modality Fusion Prompt for Continual Learning in Visual Question Answering",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "parameter-efficient"
+  ],
+  "paper_id": "b79bf34d049313dbc4f45469",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2408.11742v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2408.11742v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2408.11742",
+  "source_sha256": "b4aeda5b01fc87c16c158d6bd43e0aa0f0b07868aec8cec61886b9266ffac658",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel prompt-based CL method for vision-language models, namely $textbfClu$ster-based $textbfMo$dality Fusion Prompt",
+    "research_problem": "A novel prompt-based CL method for vision-language models",
+    "research_question": "We propose a novel prompt-based CL method for vision-language models, namely $textbfClu$ster-based $textbfMo$dality Fusion Prompt",
+    "motivation": "To improve generalization capacity and prevent catastrophic forgetting",
+    "novelty": "A novel prompt-based CL method for vision-language models",
+    "conclusion": "We propose a novel prompt-based CL method for vision-language models, namely $textbfClu$ster-based $textbfMo$dality Fusion Prompt",
+    "research_gap": "A novel prompt-based CL method for vision-language models",
+    "key_insight": "A novel prompt-based CL method for vision-language models",
+    "contributions": "A novel prompt-based CL method for vision-language models",
+    "methodology": "A novel prompt-based CL method for vision-language models",
+    "key_findings": "A novel prompt-based CL method for vision-language models"
+  }
+}

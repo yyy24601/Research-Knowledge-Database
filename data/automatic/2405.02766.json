@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2405.02766",
+  "doi": null,
+  "title": "Beyond Unimodal Learning: The Importance of Integrating Multiple Modalities for Lifelong Learning",
+  "year": 2024,
+  "venue": "CoLLAs",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "aa484f2e722b218edfc44912",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2405.02766v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.02766v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.02766",
+  "source_sha256": "ecc4d1851905fedc2a921a30864c914584aa96b03df309e2623df35055b2ff3b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve continuous learning",
+    "conclusion": "We propose a benchmark for multimodal continual learning.",
+    "key_insight": "A benchmark for multimodal continual learning",
+    "contributions": "A benchmark for multimodal continual learning",
+    "methodology": "A benchmark for multimodal continual learning",
+    "future_work": "A benchmark for multimodal continual learning"
+  }
+}

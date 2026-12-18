@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2404.17245",
+  "doi": null,
+  "title": "Parameter Efficient Fine-tuning of Self-supervised ViTs without Catastrophic Forgetting",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "aa8f5caacdce6fad38c9457f",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2404.17245v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.17245v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.17245",
+  "source_sha256": "c53b6d5b3a834f43777067935053006e2726fcc0d4acf8ae3afbfc1b4bbc3d41",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We study two new parameter-efficient fine-tuning strategies for vision transformers: Block Expansion and Low-rank adaptation.",
+    "research_problem": "Block Expansion and Low-rank adaptation",
+    "research_question": "We study two new parameter-efficient fine-tuning strategies",
+    "motivation": "To improve the performance of vision transformers",
+    "novelty": "Block Expansion and Low-rank adaptation improve parameter efficiency in vision transformers",
+    "research_gap": "Block Expansion and Low-rank adaptation",
+    "contributions": "We study two new parameter-efficient fine-tuning strategies",
+    "key_findings": "Block Expansion and Low-rank adaptation effectively mitigate catastrophic forgetting in vision transformers"
+  }
+}

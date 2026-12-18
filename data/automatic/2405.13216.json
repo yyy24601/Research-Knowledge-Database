@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2405.13216",
+  "doi": null,
+  "title": "Equipping Transformer with Random-Access Reading for Long-Context Understanding",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "afb74af1225487b3b608ac59",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2405.13216v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.13216v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.13216",
+  "source_sha256": "541ae217bacbeacb961345aa434846e32e1dbade316c55f30539cb725528288e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the quality of long-context modeling",
+    "contributions": "The effectiveness of our method"
+  }
+}

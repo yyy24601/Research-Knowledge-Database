@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2411.15743",
+  "doi": null,
+  "title": "Beyond Data Scarcity: A Frequency-Driven Framework for Zero-Shot Forecasting",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "ad4ebfbb1c6e026ad94c638f",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2411.15743v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2411.15743v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2411.15743",
+  "source_sha256": "0e69c800a38897ecbc020bbd361d69ae79c54fb804bb8a0e094c652a160bdddf",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel synthetic data generation framework to improve the robustness of foundation and nonfoundation forecast models in zero-shot and few-shot settings.",
+    "motivation": "to improve forecasting performance",
+    "conclusion": "Freq-Synth improves the robustness of both foundation and nonfoundation forecast models in zero-shot and few-shot settings"
+  }
+}

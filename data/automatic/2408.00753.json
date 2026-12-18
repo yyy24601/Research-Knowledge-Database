@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2408.00753",
+  "doi": "10.1073/pnas.2420498122",
+  "title": "A deep learning-enabled smart garment for accurate and versatile sleep conditions monitoring in daily life",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "af2555040bae22738feaf0a9",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2408.00753v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2408.00753v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2408.00753",
+  "source_sha256": "ddaf8db1dbd640a781a61de3e928530babcf68524e8727089fcef2dfc0f5ea38",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Sleep monitoring without positioning or skin preparation",
+    "motivation": "to improve sleep quality and prevent sleep-related chronic conditions",
+    "methodology": "Wearable smart garment sleep monitoring system"
+  }
+}

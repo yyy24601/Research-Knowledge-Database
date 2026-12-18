@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2403.03382",
+  "doi": null,
+  "title": "Adaptive Discovering and Merging for Incremental Novel Class Discovery",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "b748fb68e6c5472a1bedfb26",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2403.03382v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.03382v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.03382",
+  "source_sha256": "d74e253f55da9ab76991875b7780df1938904f51f5de728496702f981df62bbc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Adaptive Discovering and Merging",
+    "motivation": "A new paradigm for lifelong learning",
+    "novelty": "ADM significantly outperforms existing class-incremental Novel Class Discovery approaches",
+    "research_gap": "Adaptive Discovering and Merging",
+    "key_insight": "Adaptive Discovering and Merging",
+    "contributions": "Adaptive Discovering and Merging",
+    "methodology": "Adaptive Discovering and Merging",
+    "key_findings": "ADM significantly outperforms existing class-incremental Novel Class Discovery approaches"
+  }
+}

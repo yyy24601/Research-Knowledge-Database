@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2404.13028",
+  "doi": null,
+  "title": "When Life gives you LLMs, make LLM-ADE: Large Language Models with Adaptive Data Engineering",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "ac0b2c97c054dfd501d09ac4",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2404.13028v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.13028v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.13028",
+  "source_sha256": "94181210204b1f9928c7b9a5a9764d9b1419f6ba0cee097289d8c86517714816",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel method for continued pre-training of large language models.",
+    "motivation": "to improve model adaptability"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2404.16710",
+  "doi": null,
+  "title": "LayerSkip: Enabling Early Exit Inference and Self-Speculative Decoding",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "b8591b076bd6858ca35d07f9",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2404.16710v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.16710v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.16710",
+  "source_sha256": "947a57db9cfded4a1bd052833c2fc1bb622ec3613c5ee8944815a0a85ace999c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "speed-up inference of large language models",
+    "contributions": "Speed-up inference of large language models"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2404.02831",
+  "doi": null,
+  "title": "Empowering Biomedical Discovery with AI Agents",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "afe166f178f1a07ab3d5ca4a",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2404.02831v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.02831v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.02831",
+  "source_sha256": "3fa56e2a1b708f194cd7428421f7b4db8bb3a62251dfe26e113f550577a8c65e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "methodology": "AI models and biomedical tools"
+  }
+}

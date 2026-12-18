@@ -1,0 +1,39 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1080/10618600.2026.2777890",
+  "title": "Model-Based Covariance Clustering for Large-Scale Few-Shot Classification",
+  "year": 2026,
+  "venue": "Journal of Computational and Graphical Statistics",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "6d96086e868f28317643869c",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://www.semanticscholar.org/paper/d46b3ad17c382c61859226c071c08b5bff700ae1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/d46b3ad17c382c61859226c071c08b5bff700ae1",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "d46b3ad17c382c61859226c071c08b5bff700ae1",
+  "source_sha256": "eb7ea35be1483066fe28a68a1080fb7d370e4663816b900ac5b4adce62bf008f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Latent Covariance Discriminant Analysis (LCDA) is a novel model-based clustering method that relaxes the shared-covariance assumption by clustering sample covariance matrices, whether singular",
+    "research_problem": "Latent Covariance Discriminant Analysis",
+    "research_question": "Latent Covariance Discriminant Analysis",
+    "motivation": "To address the limitations of Fisher’s linear discriminant analysis",
+    "novelty": "Latent Covariance Discriminant Analysis",
+    "conclusion": "Latent Covariance Discriminant Analysis",
+    "research_gap": "Latent Covariance Discriminant Analysis",
+    "key_insight": "Latent Covariance Discriminant Analysis",
+    "contributions": "Latent Covariance Discriminant Analysis",
+    "methodology": "Latent Covariance Discriminant Analysis",
+    "key_findings": "Latent Covariance Discriminant Analysis"
+  }
+}

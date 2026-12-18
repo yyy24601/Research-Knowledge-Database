@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2403.03569",
+  "doi": null,
+  "title": "On Transfer in Classification: How Well do Subsets of Classes Generalize?",
+  "year": 2024,
+  "venue": "32nd European Signal Processing Conference (EUSIPCO)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "a9ad6566af34d9e50e3fa77d",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2403.03569v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.03569v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.03569",
+  "source_sha256": "17b952e71e7fae80568de69f785c685b5c6843525ca12486ee8e593bb736b4da",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a theoretical framework for transferability between sets of classes.",
+    "contributions": "A theoretical framework for transferability between sets of classes"
+  }
+}

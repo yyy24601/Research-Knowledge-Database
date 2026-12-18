@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2404.01344",
+  "doi": null,
+  "title": "Mind Your Neighbours: Leveraging Analogous Instances for Rhetorical Role Labeling for Legal Documents",
+  "year": 2024,
+  "venue": "Proceedings of the Language Resources and Evaluation Conference",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "af9a898e34d15b57e68c6763",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2404.01344v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.01344v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.01344",
+  "source_sha256": "1e9058cb4509a73bf21e3ee9e6a48a3ec3e60a87da49864a7d25fffc4ba6db9b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel method for enhancing RRL performance by leveraging knowledge from semantically similar instances.",
+    "motivation": "A novel method to enhance RRL performance by leveraging knowledge from semantically similar instances",
+    "contributions": "A novel method for enhancing RRL performance by leveraging knowledge from semantically similar instances",
+    "key_findings": "A novel method for enhancing RRL performance by leveraging knowledge from semantically similar instances"
+  }
+}

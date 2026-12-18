@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2404.17010",
+  "doi": null,
+  "title": "Türkçe Dil Modellerinin Performans Karşılaştırması Performance Comparison of Turkish Language Models",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "aff1380500e8e6b6f4080e1b",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2404.17010v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.17010v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.17010",
+  "source_sha256": "74432eb48251901078b95cff603ff5fc006529ff6da9768acb5d279ba5bf4bce",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A comparison of language models for Turkish learning and question-answering.",
+    "research_problem": "A comparison of language models for Turkish",
+    "research_question": "A comparison of seven selected language models based on contextual learning and question-answering abilities",
+    "motivation": "A comparison of language models for Turkish",
+    "novelty": "A comparison of seven language models based on contextual learning and question-answering abilities.",
+    "conclusion": "A comparison of language models for Turkish",
+    "research_gap": "A comparison of language models for Turkish",
+    "key_insight": "A comparison of language models for Turkish",
+    "contributions": "A comparison of language models for Turkish",
+    "methodology": "A comparison of seven language models based on contextual learning and question-answering abilities.",
+    "key_findings": "A comparison of language models for Turkish"
+  }
+}

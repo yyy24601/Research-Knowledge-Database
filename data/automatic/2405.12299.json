@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2405.12299",
+  "doi": null,
+  "title": "Perturbing the Gradient for Alleviating Meta Overfitting",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "meta-learning"
+  ],
+  "paper_id": "ae6e137ad4ee76f78b42b83d",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2405.12299v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.12299v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.12299",
+  "source_sha256": "bca7d8081443d76408dfc88b7b9f6530355e08cb76f06e67739479d6f2dc4b70",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel approach to tackle meta-overfitting in meta-learning.",
+    "novelty": "Few-shot sinusoid regression and few shot classification",
+    "conclusion": "A number of novel solutions to tackle meta-overfitting in meta-learning",
+    "contributions": "A number of novel solutions to tackle meta-overfitting in meta-learning",
+    "methodology": "Few-shot sinusoid regression and few shot classification",
+    "key_findings": "Few-shot sinusoid regression and few shot classification"
+  }
+}

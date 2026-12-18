@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2407.10108",
+  "doi": "10.1109/tencon61640.2024.10902761",
+  "title": "Advancing Continual Learning for Robust Deepfake Audio Classification",
+  "year": 2024,
+  "venue": "TENCON  -  IEEE Region 10 Conference (TENCON)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "b5a2c069297fdf5cb36eb713",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2407.10108v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.10108v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.10108",
+  "source_sha256": "2ced483634d8be2df7e068e2d983a6f1635f778a5c66e3a0ee4eee5906079cfa",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel continual learning method Continual Audio Defense Enhancer (CADE)",
+    "motivation": "A novel continual learning method",
+    "novelty": "Continual Audio Defense Enhancer",
+    "conclusion": "A novel continual learning method Continual Audio Defense Enhancer (CADE)",
+    "research_gap": "A novel continual learning method Continual Audio Defense Enhancer (CADE)",
+    "key_insight": "Continual Audio Defense Enhancer",
+    "contributions": "Continual Audio Defense Enhancer",
+    "methodology": "Continual Audio Defense Enhancer",
+    "key_findings": "A novel continual learning method Continual Audio Defense Enhancer (CADE)"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2404.10555",
+  "doi": null,
+  "title": "Construction of Domain-specified Japanese Large Language Model for Finance through Continual Pre-training",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "b0f904a74cacd0361136ffc1",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2404.10555v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.10555v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.10555",
+  "source_sha256": "5fc0aacdb82fe247db28892749349aa87bcda32c83ae8baccb7a56296ccbff68",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A Japanese financial-specific large language model is constructed through continual pre-training.",
+    "research_problem": "Japanese financial-specific LLMs",
+    "motivation": "to construct a Japanese financial-specific LLM through continual pre-training",
+    "novelty": "The tuned model performs better than the original model on Japanese financial benchmarks",
+    "conclusion": "The tuning model performs better than the original model on Japanese financial benchmarks",
+    "key_insight": "Japanese financial-specific LLMs",
+    "key_findings": "The tuned model performs better than the original model on the Japanese financial benchmarks"
+  }
+}

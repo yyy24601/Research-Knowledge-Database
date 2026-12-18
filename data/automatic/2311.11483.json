@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2311.11483",
+  "doi": "10.1038/s41746-024-01166-w",
+  "title": "A Multi-Center Study on the Adaptability of a Shared Foundation Model for Electronic Health Records",
+  "year": 2024,
+  "venue": "npj Digital Medicine",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "b8487fa788dfb752a763c8a5",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2311.11483v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2311.11483v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2311.11483",
+  "source_sha256": "0b607a3f3e5dce93a6c510997e306b97a561848c051fc087ec7a0886deb410d0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new structured EHR foundation model matched the performance of GBM models locally trained on all data, demonstrating improved label efficiency and improved prediction performance.",
+    "research_problem": "adaptability of structured EHR foundation models across hospitals",
+    "research_question": "adaptability of a recently released structured EHR foundation model",
+    "motivation": "to improve prediction performance at less cost",
+    "key_insight": "A new structured EHR foundation model",
+    "contributions": "Improved prediction performance at less cost",
+    "methodology": "Shared EHR foundation models across hospitals",
+    "key_findings": "adaptability of a recently released structured EHR foundation model"
+  }
+}

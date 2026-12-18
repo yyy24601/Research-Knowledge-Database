@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2403.17281",
+  "doi": null,
+  "title": "Automate Knowledge Concept Tagging on Math Questions with LLMs",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "ac532a228753304fc1da77dc",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2403.17281v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.17281v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.17281",
+  "source_sha256": "bd1108b57c5618c007da47959aebebf968d68c9ff9e17ca6afa392c745163cc9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel approach to automating concept tagging in math questions using large language models.",
+    "research_problem": "A novel concept tagging tool for math questions.",
+    "research_question": "We explore automating the tagging task using Large Language Models (LLMs)",
+    "motivation": "To improve the automatic concept tagging task in advanced educational applications.",
+    "novelty": "We propose a novel approach to automating concept tagging in math questions using large language models.",
+    "conclusion": "We propose a novel approach to automating concept tagging in math questions.",
+    "research_gap": "A novel concept tagging tool for advanced educational applications.",
+    "key_insight": "We propose a novel approach to automating concept tagging in math questions using large language models.",
+    "contributions": "We propose a novel approach to automating concept tagging in math questions.",
+    "methodology": "A novel concept tagging tool for advanced educational applications.",
+    "key_findings": "We propose a novel approach to automating concept tagging in math questions."
+  }
+}

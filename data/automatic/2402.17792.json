@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2402.17792",
+  "doi": null,
+  "title": "EGNN-C+: Interpretable Evolving Granular Neural Network and Application in Classification of Weakly-Supervised EEG Data Streams",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "b0857356571513cfae6e6688",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2402.17792v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.17792v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.17792",
+  "source_sha256": "f497b5507a644396381cbe8ab4354ca0805582303f0e53ba267e45b4c7bb28fb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose an incremental learning algorithm for evolving granular neural networks (eGNN-C+) for neural classification of emotion-related patterns within electroencephalogram signals.",
+    "motivation": "A modified incremental learning algorithm for evolving Granular Neural Network Classifiers",
+    "key_insight": "A modified incremental learning algorithm for evolving Granular Neural Network Classifiers",
+    "contributions": "A modified incremental learning algorithm for evolving Granular Neural Network Classifiers",
+    "methodology": "A modified incremental learning algorithm for evolving Granular Neural Network Classifiers"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2512.18336",
+  "doi": "10.1109/iccta64612.2024.10974880",
+  "title": "Dynamic Entropy Tuning in Reinforcement Learning Low-Level Quadcopter Control: Stochasticity vs Determinism",
+  "year": 2024,
+  "venue": "34th International Conference on Computer Theory and Applications (ICCTA)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "b43fbc7b88f4ccdd9c810e47",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2512.18336v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.18336v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.18336",
+  "source_sha256": "cf07df01678fa52dc6d92f96e3b1c0462fece86ce0d81362a0671a784c3da203",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A dynamic entropy tuning in Reinforcement Learning algorithms that train a stochastic policy is a positive effect on controlling the quadcopter.",
+    "research_problem": "RL algorithms that train a stochastic policy",
+    "research_question": "The effect of dynamic entropy tuning in Reinforcement Learning algorithms that train a stochastic policy",
+    "motivation": "to explore the impact of dynamic entropy tuning in Reinforcement Learning algorithms",
+    "novelty": "A study of the effect of dynamic entropy tuning on control of a stochastic policy.",
+    "conclusion": "The effect of dynamic entropy tuning on controlling the quadcopter is explored.",
+    "contributions": "The effect of dynamic entropy tuning on controlling the quadcopter",
+    "key_findings": "Compared with deterministic algorithms, dynamic entropy tuning has a positive effect on controlling the quadcopter."
+  }
+}

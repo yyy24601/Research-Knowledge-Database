@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2407.00020",
+  "doi": null,
+  "title": "Visual Language Model based Cross-modal Semantic Communication Systems",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "a9e90c2c16a3162bd08d37bf",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2407.00020v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.00020v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.00020",
+  "source_sha256": "c3b4c33e7b25e371526be704440fe8ff47dc78001783174fe90a20247145c2ea",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel Vision-Language Model-based Cross-modal Semantic Communication system based on Vision-Language Model-based Cross-modal Semantic Communication",
+    "research_problem": "A novel Vision-Language Model-based Cross-modal Semantic Communication system",
+    "research_question": "A novel Vision-Language Model-based Cross-modal Semantic Communication system",
+    "motivation": "A novel vision-language model-based cross-modal semantic communication system",
+    "novelty": "The VLM-CSC system is a novel vision-language model-based cross-modal semantic communication system",
+    "conclusion": "The VLM-CSC system is a novel communication paradigm in dynamic environments.",
+    "key_insight": "A novel Vision-Language Model-based Cross-modal Semantic Communication system",
+    "contributions": "The VLM-CSC system is a novel communication paradigm",
+    "methodology": "A novel Vision-Language Model-based Cross-modal Semantic Communication system",
+    "key_findings": "The VLM-CSC system is a novel communication paradigm in dynamic environments."
+  }
+}

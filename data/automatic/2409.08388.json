@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2409.08388",
+  "doi": null,
+  "title": "Continual Learning in 3D Point Clouds: Employing Spectral Techniques for Exemplar Selection",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "a952d7d4e188c0036f2cb393",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2409.08388v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.08388v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.08388",
+  "source_sha256": "e86cf2c85b334dd379fa631e7f045010a8a368e4ee74adc80033ade5974886df",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new framework for Continual Learning in 3D object classification.",
+    "research_problem": "Continual Learning in 3D object classification",
+    "motivation": "Continual Learning in 3D object classification",
+    "contributions": "Continual Learning in 3D object classification"
+  }
+}

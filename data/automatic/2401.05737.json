@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2401.05737",
+  "doi": "10.1007/s10462-024-10819-x",
+  "title": "An experimental evaluation of Deep Reinforcement Learning algorithms for HVAC control",
+  "year": 2024,
+  "venue": "Artificial Intelligence Review",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "ab69b0c7355908db7843521f",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2401.05737v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2401.05737v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2401.05737",
+  "source_sha256": "79e453aefcfb89cfe56122b03487bae3bc289d790f22bb8f80ea989af2bbc0c9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A critical and reproducible evaluation of state-of-the-art DRL algorithms for HVAC control.",
+    "research_problem": "Deep Reinforcement Learning (DRL) algorithms for HVAC control",
+    "motivation": "to evaluate the performance of DRL algorithms",
+    "methodology": "Deep Reinforcement Learning (DRL) algorithms"
+  }
+}

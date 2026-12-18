@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2405.09492",
+  "doi": null,
+  "title": "MGSER-SAM: Memory-Guided Soft Experience Replay with Sharpness-Aware Optimization for Enhanced Continual Learning",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "b78f11a7be2d8ffc52593400",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2405.09492v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.09492v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.09492",
+  "source_sha256": "4a55e90502e727bb29f7b5aaa8d10d41135c1975d1e72ea151f6c69709ef2c23",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to address the catastrophic forgetting problem in the field of continual learning"
+  }
+}

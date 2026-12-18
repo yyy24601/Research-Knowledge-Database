@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2404.19354",
+  "doi": null,
+  "title": "PEFSL: A deployment Pipeline for Embedded Few-Shot Learning on a FPGA SoC",
+  "year": 2024,
+  "venue": "IEEE International Symposium on Circuits and Systems (ISCAS)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "b073524eeb40ab151e3d1dc4",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2404.19354v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.19354v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.19354",
+  "source_sha256": "c55ea6a211c48c6236eee36222c0c334c89305636c0be299e44575f31784d0e4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A few-shot learning platform for object classification on FPGA SoCs.",
+    "research_problem": "few-shot learning on embedded systems",
+    "motivation": "to develop a few-shot learning platform for object classification on FPGA SoCs"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/wcnc57260.2024.10570951",
+  "title": "A Federated Continual Learning Framework for Sustainable Network Anomaly Detection in O-RAN",
+  "year": 2024,
+  "venue": "IEEE Wireless Communications and Networking Conference (WCNC)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "b404aea0dfd930c1dce5fd87",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://www.semanticscholar.org/paper/f3d2cfde8df81ba765ca547df2ea602c800ec002",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/f3d2cfde8df81ba765ca547df2ea602c800ec002",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "f3d2cfde8df81ba765ca547df2ea602c800ec002",
+  "source_sha256": "e240f4fffbc421570d86e6e0671c9833aa9f18be64b59f77ae32c94c5b2b9982",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to empower privacy-preserving collaborative network anomaly detection at the edge"
+  }
+}

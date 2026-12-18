@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2404.12260",
+  "doi": null,
+  "title": "Alleviating Catastrophic Forgetting in Facial Expression Recognition with Emotion-Centered Models",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "b67b88137e47d532d3268265",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2404.12260v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.12260v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.12260",
+  "source_sha256": "d47ec3a2a47fa2183cbdc273218cd8376af5b19e91c56484ef078363e2bebb91",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel neural network-based method for incorporating synthetic images from generative adversarial networks.",
+    "research_problem": "Emotion-centered generative replay",
+    "key_insight": "Emotion-centered generative replay"
+  }
+}

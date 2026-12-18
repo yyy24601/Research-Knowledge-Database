@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2410.17525",
+  "doi": null,
+  "title": "Physics-driven AI for Channel Estimation in Cellular Network",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "afd62a182aa0d34c02456a9e",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2410.17525v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2410.17525v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2410.17525",
+  "source_sha256": "963692e6cf8b960bd2a85c7f679ebf45249b26e2284ab4135a3d76236c58458f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A physics-informed diffusion model for wireless channel quality prediction.",
+    "research_problem": "Accurately predicting CQ in wireless communication",
+    "research_question": "Accurately predicting CQ in wireless communication",
+    "motivation": "to improve wireless channel quality",
+    "research_gap": "LSTM Network often suffer from a lack of interpretability",
+    "key_insight": "physics-informed diffusion models",
+    "methodology": "physics-informed diffusion models",
+    "key_findings": "physics-informed diffusion models"
+  }
+}

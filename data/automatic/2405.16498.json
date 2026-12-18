@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2405.16498",
+  "doi": null,
+  "title": "On Sequential Maximum a Posteriori Inference for Continual Learning",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "b3d62b5be92b37dd88019bdd",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2405.16498v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.16498v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.16498",
+  "source_sha256": "fbae7100c4fc4835cd5daa0cf8607592e30ddc6f2515cafce72b312d296c82db",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "key_insight": "A recursion of loss functions"
+  }
+}

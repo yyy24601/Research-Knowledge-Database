@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2405.13960",
+  "doi": null,
+  "title": "Learning To Play Atari Games Using Dueling Q-Learning and Hebbian Plasticity",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "b09473370969751bf284e1dd",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2405.13960v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.13960v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.13960",
+  "source_sha256": "d601613513d425dd1bc58cae9ac1b07af50847d938ef6e741bfa5de5ffa373dc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel deep reinforcement learning architecture is used to train agents playing atari games.",
+    "motivation": "to train agents to play any Atari game",
+    "conclusion": "A new analysis of plasticity in this context",
+    "methodology": "A deep reinforcement learning architecture"
+  }
+}

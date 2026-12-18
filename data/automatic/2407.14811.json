@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2407.14811",
+  "doi": null,
+  "title": "Decoupled Prompt-Adapter Tuning for Continual Activity Recognition",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "b530bfecf9ef928d0eb440d9",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2407.14811v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.14811v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.14811",
+  "source_sha256": "de38a9d24581d2ca7937a1f71e6a81ecb7a879e0aba228c7d78aabe63fe475a2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Decoupled Prompt-Adapter Tuning",
+    "research_question": "Decoupled Prompt-Adapter Tuning",
+    "motivation": "To address the critical role of continuous action recognition",
+    "novelty": "Decoupled Prompt-Adapter Tuning",
+    "conclusion": "Decoupled Prompt-Adapter Tuning (DPAT)",
+    "key_insight": "Decoupled Prompt-Adapter Tuning",
+    "contributions": "Decoupled Prompt-Adapter Tuning",
+    "methodology": "Decoupled Prompt-Adapter Tuning",
+    "key_findings": "Decoupled Prompt-Adapter Tuning"
+  }
+}

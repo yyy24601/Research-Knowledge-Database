@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2407.21041",
+  "doi": null,
+  "title": "They Look Like Each Other: Case-based Reasoning for Explainable Depression Detection on Twitter using Large Language Models",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "b10de6ec09f80bf552d588b6",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2407.21041v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.21041v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.21041",
+  "source_sha256": "cd19cd38d3e9b4ba13af2377e169391f247460d11d35599888cacd9d973d4609",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "ProtoDep is a novel, explainable framework for Twitter-based depression detection.",
+    "motivation": "ProtoDep is a novel, explainable framework for Twitter-based depression detection.",
+    "conclusion": "ProtoDep is a novel, explainable framework for Twitter-based depression detection."
+  }
+}
