@@ -1,0 +1,41 @@
+{
+  "arxiv_id": "2612.27500",
+  "doi": null,
+  "title": "Robust Class-Incremental Learning from Noisy Data",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "class-incremental-learning",
+    "continual-learning",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "080a5ba0f1c63c5d867b644a",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2612.27500v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.27500v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.27500",
+  "source_sha256": "b5c925bc8c0cf735105e45b96579e9dfbb2a3fcb35eb257b47decd110ba07617",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose Reliable Learning and Transport (RLT) for pre-trained model-based class-incremental learning with noisy labels.",
+    "research_problem": "Reliable Learning and Transport",
+    "research_question": "We propose Reliable Learning and Transport (RLT)",
+    "motivation": "We propose Reliable Learning and Transport (RLT)",
+    "novelty": "We propose Reliable Learning and Transport (RLT)",
+    "conclusion": "We propose Reliable Learning and Transport (RLT)",
+    "research_gap": "We propose Reliable Learning and Transport (RLT)",
+    "key_insight": "Reliable Learning and Transport",
+    "contributions": "Reliable Learning and Transport",
+    "methodology": "Reliable Learning and Transport",
+    "key_findings": "We propose Reliable Learning and Transport (RLT)"
+  }
+}
