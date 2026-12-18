@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2403.02334",
+  "doi": null,
+  "title": "Gradient Correlation Subspace Learning against Catastrophic Forgetting",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "c751fcc34e96a459063216ab",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2403.02334v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.02334v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.02334",
+  "source_sha256": "10e06e219104b0f99e55020c64ac031166afdb6210affbae88b300e20860b566",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Gradient Correlation Subspace Learning",
+    "motivation": "to reduce catastrophic forgetting",
+    "novelty": "Gradient Correlation Subspace Learning",
+    "research_gap": "Gradient Correlation Subspace Learning",
+    "key_insight": "Gradient Correlation Subspace Learning",
+    "contributions": "Gradient Correlation Subspace Learning",
+    "methodology": "Gradient Correlation Subspace Learning",
+    "key_findings": "Gradient Correlation Subspace Learning"
+  }
+}

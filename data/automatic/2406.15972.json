@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2406.15972",
+  "doi": null,
+  "title": "EVCL: Elastic Variational Continual Learning with Weight Consolidation",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "regularization"
+  ],
+  "paper_id": "c6cd768e911b9690a4e66472",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2406.15972v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.15972v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.15972",
+  "source_sha256": "26c0825be6fd6c7d80c4d0587e4a655c871bc97a966997990b02e3bffd3ee9ac",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel hybrid model for continuous learning that integrates variational posterior approximation mechanism with regularization-based parameter-protection strategy.",
+    "methodology": "Elastic Variational Continual Learning with Weight Consolidation"
+  }
+}

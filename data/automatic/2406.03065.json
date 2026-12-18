@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2406.03065",
+  "doi": null,
+  "title": "Decision Boundary-aware Knowledge Consolidation Generates Better Instance-Incremental Learner",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "regularization"
+  ],
+  "paper_id": "b98c2a9883aa13f14d33c317",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2406.03065v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.03065v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.03065",
+  "source_sha256": "b423bd10b4b2dd209363874b1fece2f1735a25ec8ec21801bd7b5c750a3bbe7d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "The new IIL setting",
+    "motivation": "to promote the model's performance besides resisting CF with only new observations",
+    "novelty": "Moderately broaden the decision boundary to new observations"
+  }
+}

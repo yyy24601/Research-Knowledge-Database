@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2401.15508",
+  "doi": null,
+  "title": "Proto-MPC: An Encoder-Prototype-Decoder Approach for Quadrotor Control in Challenging Winds",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "meta-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "bff38b50242600d2ec20a9b0",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2401.15508v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2401.15508v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2401.15508",
+  "source_sha256": "f79327f8368752deb3d22663549ce3505a578e1a6d3f6fedc51257e0c3a1c975",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A Multi-Task Meta-Learning Method",
+    "conclusion": "We validate the proposed method in simulations",
+    "contributions": "A multi-task meta-learning method"
+  }
+}

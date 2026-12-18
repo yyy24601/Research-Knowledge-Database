@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2409.12011",
+  "doi": null,
+  "title": "Mixture of Prompt Learning for Vision Language Models",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "b9bd3c504567152443e588b5",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2409.12011v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.12011v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.12011",
+  "source_sha256": "e9ee36b65154fe431b78842c212c8ef369195b73bd4a0e904238e8fc798ace62",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A mixture of soft prompt learning method incorporating a routing module.",
+    "research_question": "A mixture of soft prompt learning method incorporating a routing module",
+    "motivation": "to combine visual-language models for downstream tasks",
+    "novelty": "A mixture of soft prompt learning method incorporating a routing module",
+    "research_gap": "A mixture of soft prompt learning method incorporating a routing module",
+    "key_insight": "A mixture of soft prompt learning method incorporating a routing module",
+    "contributions": "A mixture of soft prompt learning method incorporating a routing module",
+    "methodology": "A mixture of soft prompt learning method incorporating a routing module"
+  }
+}

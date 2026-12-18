@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2407.12375",
+  "doi": null,
+  "title": "FETCH: A Memory-Efficient Replay Approach for Continual Learning in Image Classification",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "c73667d2898c1382baac3b0a",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2407.12375v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.12375v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.12375",
+  "source_sha256": "3d5e7fc3ea3792a30bc69cc115072d8cf151fe20a83269d3ae38267dfb368524",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose FETCH, a two-stage compression approach for class-incremental continual learning.",
+    "research_problem": "Class-incremental continual learning",
+    "research_question": "We propose FETCH, a two-stage compression approach.",
+    "motivation": "A two-stage compression approach",
+    "conclusion": "We propose FETCH, a two-stage compression approach.",
+    "research_gap": "A two-stage compression approach"
+  }
+}

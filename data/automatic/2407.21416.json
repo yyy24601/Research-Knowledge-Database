@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2407.21416",
+  "doi": null,
+  "title": "VIPeR: Visual Incremental Place Recognition with Adaptive Mining and Continual Learning",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "c5c078fb22b26ef03bb4dfef",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2407.21416v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.21416v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.21416",
+  "source_sha256": "ef155dfbed8a76f9b58e15eed18d1b3becbf045bc8ba2ae99f1af01923cbe06c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "We propose a novel memory bank for our VIPeR.",
+    "methodology": "A novel memory bank for our VIPeR"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2401.13229",
+  "doi": null,
+  "title": "From Random to Informed Data Selection: A Diversity-Based Approach to Optimize Human Annotation and Few-Shot Learning",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "ba663b5a7c3485b536d77063",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2401.13229v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2401.13229v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2401.13229",
+  "source_sha256": "e3432a819e2afa8b8f6d7b846f475433ebb313ff63ec6ac4d1d82680e7600738",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A small dataset for few-shot learning is built using an automated and informed data selection architecture.",
+    "research_question": "A major challenge in Natural Language Processing",
+    "motivation": "A major challenge in Natural Language Processing",
+    "novelty": "A small dataset for few-shot learning",
+    "conclusion": "A small dataset for few-shot learning",
+    "key_insight": "A small dataset for few-shot learning",
+    "contributions": "A small dataset for few-shot learning",
+    "methodology": "A small dataset for few-shot learning",
+    "key_findings": "A small dataset for few-shot learning"
+  }
+}

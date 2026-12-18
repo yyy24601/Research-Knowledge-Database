@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2406.07983",
+  "doi": null,
+  "title": "Meta-Learning Neural Procedural Biases",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "meta-learning"
+  ],
+  "paper_id": "bf6bc7feb70b22fe19ba2078",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2406.07983v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.07983v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.07983",
+  "source_sha256": "4d766bca98597d60bf08359d197683daa6f1a9b1e5a28f59a2f6c0212c7e9291",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel framework to meta-learn task-adaptive procedural biases.",
+    "research_problem": "Neural Procedural Bias Meta-Learning",
+    "research_question": "A novel framework designed to meta-learn task-adaptive procedural biases",
+    "motivation": "meta-learn task-adaptive procedural biases",
+    "novelty": "A novel framework designed to meta-learn task-adaptive procedural biases",
+    "conclusion": "We propose Neural Procedural Bias Meta-Learning (NPBML)",
+    "key_findings": "A novel framework designed to meta-learn task-adaptive procedural biases"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2407.17816",
+  "doi": null,
+  "title": "NC-NCD: Novel Class Discovery for Node Classification",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "bdce71fcaf843d5813cddbb6",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2407.17816v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.17816v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.17816",
+  "source_sha256": "c6f7b0d3a5157e7eee86423cc8230b82991eaf00ee7d54873e853d0fc0a67b8e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the performance of existing NCD methods"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2402.05860",
+  "doi": null,
+  "title": "Privacy-Preserving Synthetic Continual Semantic Segmentation for Robotic Surgery",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "c5c0f2370798c2627629f86b",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2402.05860v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.05860v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.05860",
+  "source_sha256": "9ad75dd99729104bffddcbd5265916ec4a1b56d892729b2125c496ce6e27a2ba",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "a privacy-preserving synthetic continual semantic segmentation framework",
+    "motivation": "to improve the precision of surgical activities in robot-assisted surgery",
+    "contributions": "The effectiveness of our framework",
+    "methodology": "overlapping class-aware temperature normalization"
+  }
+}

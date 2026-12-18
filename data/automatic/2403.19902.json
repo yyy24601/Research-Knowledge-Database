@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2403.19902",
+  "doi": null,
+  "title": "Heterogeneous Network Based Contrastive Learning Method for PolSAR Land Cover Classification",
+  "year": 2024,
+  "venue": "IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "c57a4817d7da6b4afcd99d6e",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2403.19902v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.19902v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.19902",
+  "source_sha256": "4410fe65bfbe2f0c617cd3d9da80a397825147908cceab74168d8573a8e4f233",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel method for polarimetric synthetic aperture radar image classification",
+    "research_problem": "Heterogeneous Network based Contrastive Learning method",
+    "research_question": "A Heterogeneous Network based Contrastive Learning method",
+    "novelty": "The proposed method is a novel approach to PolSAR image classification.",
+    "key_insight": "Heterogeneous Network based Contrastive Learning method",
+    "contributions": "Heterogeneous Network based Contrastive Learning method",
+    "methodology": "Heterogeneous Network based Contrastive Learning method",
+    "key_findings": "The proposed method is a novel approach to polarimetric synthetic aperture radar image classification"
+  }
+}

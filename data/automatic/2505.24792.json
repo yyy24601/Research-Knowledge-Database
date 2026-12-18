@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2505.24792",
+  "doi": "10.1109/cai59869.2024.00157",
+  "title": "Lightweight Relational Embedding in Task-Interpolated Few-Shot Networks for Enhanced Gastrointestinal Disease Classification",
+  "year": 2024,
+  "venue": "IEEE Conference on Artificial Intelligence (CAI)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "b9f301987a4b96d223828bbb",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2505.24792v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.24792v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.24792",
+  "source_sha256": "0f057e978b295119f1d547ece0009a5f4a16a411c2b329791b1da65e27513fdb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "methodology": "Few-Shot Learning architecture"
+  }
+}

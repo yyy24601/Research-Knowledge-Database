@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2405.09394",
+  "doi": null,
+  "title": "SPD-CFL: Stepwise Parameter Dropout for Efficient Continual Federated Learning",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "bc77fcc311a8cae308b558f2",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2405.09394v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.09394v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.09394",
+  "source_sha256": "3c2f3c339064d587172807cb0bdc28e593b49dfbb35d05ac750fa8e941de270a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "parameter-efficient fine-tuning",
+    "motivation": "to optimize model performance at the given dropout level",
+    "novelty": "Step-wise Parameter Dropout for Continual Federated Learning",
+    "research_gap": "parameter-efficient fine-tuning",
+    "key_insight": "Step-wise Parameter Dropout for Continual Federated Learning",
+    "contributions": "Parameter-efficient fine-tuning",
+    "methodology": "Step-wise Parameter Dropout for Continual Federated Learning"
+  }
+}

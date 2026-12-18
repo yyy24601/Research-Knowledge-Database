@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2409.01128",
+  "doi": "10.1007/978-3-031-73404-5_18",
+  "title": "Diffusion-Driven Data Replay: A Novel Approach to Combat Forgetting in Federated Class Continual Learning",
+  "year": 2024,
+  "venue": "Lecture Notes in Computer Science",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "c7627c3b592d75fdd36b2847",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2409.01128v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.01128v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.01128",
+  "source_sha256": "8234e845009540cdc1ca9f0c225c8c61ad3524e6b3ea6b9554beb3e6d4a96b39",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "a novel method of data replay based on diffusion models",
+    "motivation": "to overcome catastrophic forgetting",
+    "research_gap": "a novel method of data replay based on diffusion models",
+    "key_insight": "a novel method of data replay based on diffusion models",
+    "methodology": "a pre-trained conditional diffusion model"
+  }
+}

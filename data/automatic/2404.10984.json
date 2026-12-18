@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2404.10984",
+  "doi": null,
+  "title": "Graph Continual Learning with Debiased Lossless Memory Replay",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "c29dc71941608b017f5ca15e",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2404.10984v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.10984v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.10984",
+  "source_sha256": "2b27905607de78d9ef7178b05f0bd42a76e53c392f17e4e6e7d4364d63b9c645",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel framework for debiased lossless memory replay.",
+    "research_problem": "Debiased Lossless Memory replay",
+    "novelty": "DeLoMe learns small lossless synthetic node representations as the memory"
+  }
+}

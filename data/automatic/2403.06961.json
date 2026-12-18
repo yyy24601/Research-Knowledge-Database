@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2403.06961",
+  "doi": null,
+  "title": "Explainable Transformer Prototypes for Medical Diagnoses",
+  "year": 2024,
+  "venue": "IEEE International Symposium on Biomedical Imaging (ISBI)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "c2a8b09d26db416d85b48d76",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2403.06961v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.06961v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.06961",
+  "source_sha256": "4ad46ae055fc787e6b5d0781e2be46a61bab1f071889995c9df82b0ba2e0a444",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel attention block that underscores the correlation between 'regions' rather than 'pixels'."
+  }
+}

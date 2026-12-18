@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2407.19429",
+  "doi": null,
+  "title": "FTF-ER: Feature-Topology Fusion-Based Experience Replay Method for Continual Graph Learning",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "replay"
+  ],
+  "paper_id": "c164064f2027ee2957c14381",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2407.19429v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.19429v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.19429",
+  "source_sha256": "63b0f290f3835226c56d7b1c85c41e34ca4d123d2e2575cffdde92bfba1c9e13",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Feature-Topology Fusion-based Experience Replay",
+    "motivation": "to improve the effectiveness of sampled nodes",
+    "novelty": "Feature-Topology Fusion-based Experience Replay",
+    "research_gap": "Feature-Topology Fusion-based Experience Replay",
+    "key_insight": "Feature-Topology Fusion-based Experience Replay",
+    "contributions": "Feature-Topology Fusion-based Experience Replay",
+    "methodology": "Feature-Topology Fusion-based Experience Replay"
+  }
+}

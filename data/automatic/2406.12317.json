@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2406.12317",
+  "doi": null,
+  "title": "Finding Task-specific Subnetworks in Multi-task Spoken Language Understanding Model",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "c281136cd193cd48bfb019f3",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2406.12317v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.12317v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.12317",
+  "source_sha256": "dff203089ff0d151278e9c98cf0bf85581e116a9b4cd62ffeef287e18cbb114a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose pruning neural networks to improve multi-task SLU models.",
+    "motivation": "To improve multi-task SLU models",
+    "novelty": "We propose pruning neural networks to adapt multi-task SLU models to new data for a specific task without catastrophic forgetting of previously trained tasks.",
+    "conclusion": "We propose pruning neural networks to improve multi-task SLU models.",
+    "research_gap": "We propose pruning neural networks to adapt multi-task SLU models to new data for a specific task without catastrophic forgetting of previously trained tasks.",
+    "key_insight": "We propose pruning neural networks to find task-specific subnetworks within a multi-task SLU model",
+    "contributions": "We propose pruning neural networks to improve multi-task SLU models",
+    "methodology": "We propose pruning neural networks within a multi-task SLU model to improve adaptability to new data for a specific task.",
+    "key_findings": "We propose pruning neural networks to improve multi-task SLU models"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2403.18140",
+  "doi": null,
+  "title": "Juru: Legal Brazilian Large Language Model from Reputable Sources",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "c2e742c48751ca98762e9af2",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2403.18140v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.18140v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.18140",
+  "source_sha256": "c773bfc81e36952969953e3fa4eb74b45ccdde597a3d6e326a1f9be0a590eda8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A domain specialization model with high-quality data is a promising approach to explore large language models at a lower cost.",
+    "motivation": "to explore large language models at a lower cost"
+  }
+}

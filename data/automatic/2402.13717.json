@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2402.13717",
+  "doi": null,
+  "title": "Neeko: Leveraging Dynamic LoRA for Efficient Multi-Character Role-Playing Agent",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "c7300452e489bfe9c55078a7",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2402.13717v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.13717v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.13717",
+  "source_sha256": "196bfb0b0ad1a8d1b9bf26d476fb43c62571409fcc999bb5585ac52e771465c1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Neeko is an innovative framework designed for efficient multiple character imitation.",
+    "motivation": "to address the challenge of multi-character role-playing",
+    "novelty": "Neeko employs a dynamic low-rank adapter (LoRA) strategy",
+    "conclusion": "Neeko demonstrates superior performance in multi-character role-playing",
+    "key_findings": "Neeko demonstrates superior performance in multi-character role-playing"
+  }
+}

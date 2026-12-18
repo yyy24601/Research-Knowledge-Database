@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2407.16977",
+  "doi": null,
+  "title": "Selective Vision-Language Subspace Projection for Few-shot CLIP",
+  "year": 2024,
+  "venue": "Proceedings of the 32nd ACM International Conference on Multimedia",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "bfd43ec8154ba12de8a27cc0",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2407.16977v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.16977v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.16977",
+  "source_sha256": "bb2d25c6e9f47673cfe30701a61a2b4db79b5282a7892da3c79ea47744877c28",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Selective Vision-Language Subspace Projection (SSP) is a novel method for achieving text-image alignment.",
+    "research_problem": "Selective Vision-Language Subspace Projection",
+    "research_question": "Selective Vision-Language Subspace Projection",
+    "motivation": "to improve the alignment between image-text pairs",
+    "novelty": "Selective Vision-Language Subspace Projection",
+    "conclusion": "Selective Vision-Language Subspace Projection",
+    "research_gap": "a method called Selective Vision-Language Subspace Projection",
+    "key_insight": "Selective Vision-Language Subspace Projection",
+    "contributions": "Selective Vision-Language Subspace Projection",
+    "methodology": "Selective Vision-Language Subspace Projection",
+    "key_findings": "Selective Vision-Language Subspace Projection"
+  }
+}

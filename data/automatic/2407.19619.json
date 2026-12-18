@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2407.19619",
+  "doi": null,
+  "title": "Enhancing Code Translation in Language Models with Few-Shot Learning via Retrieval-Augmented Generation",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "c6991f30059b56cf8dc058f1",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2407.19619v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.19619v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.19619",
+  "source_sha256": "0dda18bf6fe6ee8dce6bdd6fc20a608560e8b951ff4bd59a3ce4ee150b3d2019",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel approach to improve code translation through Few-Shot Learning, augmented with retrieval-based techniques.",
+    "research_problem": "A novel approach that enhances code translation through Few-Shot Learning",
+    "research_question": "A novel approach that enhances code translation through Few-Shot Learning",
+    "motivation": "A novel approach to improve code translation",
+    "research_gap": "A novel approach that enhances code translation through Few-Shot Learning",
+    "contributions": "A novel approach that enhances code translation through Few-Shot Learning",
+    "key_findings": "A novel approach that enhances code translation through Few-Shot Learning"
+  }
+}

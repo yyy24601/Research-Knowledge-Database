@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2404.01794",
+  "doi": null,
+  "title": "Imitation Game: A Model-based and Imitation Learning Deep Reinforcement Learning Hybrid",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "c712bcd78348850c2d7dcb92",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2404.01794v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.01794v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.01794",
+  "source_sha256": "a8ea8421893f9165aa74e626bef969dbef96ddc2b813c047f1a254766d918177",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to overcome both problems",
+    "contributions": "A hybrid agent architecture",
+    "methodology": "model-based Deep Reinforcement Learning"
+  }
+}

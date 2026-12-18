@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2402.06071",
+  "doi": null,
+  "title": "Keyframer: Empowering Animation Design using Large Language Models",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "c5e43f039d0647892d372235",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2402.06071v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.06071v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.06071",
+  "source_sha256": "94605702f36fdbe6c6088f09a25d251d106deff23f9a8afde01c9395a7db8de7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "Keyframer provides a framework for iterative refinement of animations"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2401.03865",
+  "doi": null,
+  "title": "Incremental Learning of Stock Trends via Meta-Learning with Dynamic Adaptation",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "continual-learning",
+    "meta-learning"
+  ],
+  "paper_id": "baf99c0cc44a228ee84369cf",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2401.03865v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2401.03865v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2401.03865",
+  "source_sha256": "947ab861813fe3bcb45325bb6c03ba2ef35eba2e4fa224587bea7cc9a35eb63e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Meta-learning with dynamic adaptation for incremental learning of stock trends",
+    "research_problem": "meta-learning with dynamic adaptation",
+    "research_question": "meta-learning with dynamic adaptation",
+    "motivation": "to improve forecasting accuracy",
+    "novelty": "Meta-learning with dynamic adaptation",
+    "conclusion": "Meta-learning with dynamic adaptation",
+    "key_insight": "meta-learning with dynamic adaptation",
+    "contributions": "Meta-learning with dynamic adaptation",
+    "methodology": "meta-learning with dynamic adaptation",
+    "key_findings": "meta-learning with dynamic adaptation"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2406.16439",
+  "doi": null,
+  "title": "Continual Test-Time Adaptation for Object Detection with Adaptive Monitoring and Randomized Restoration",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "bbf2cc32147326a0ab655518",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2406.16439v6",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.16439v6",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.16439",
+  "source_sha256": "1c7cff6d2f22a01e899b33e79a4de4745c232acd2eb0bd3816b6d357ca604e38",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "AMROD is a novel method for detecting objects in CTTA scenarios.",
+    "novelty": "AMROD outperforms existing methods",
+    "conclusion": "AMROD outperforms existing methods",
+    "key_findings": "AMROD outperforms existing methods"
+  }
+}

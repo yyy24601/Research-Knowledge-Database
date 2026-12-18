@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2401.15098",
+  "doi": null,
+  "title": "Multi-granularity Knowledge Transfer for Continual Reinforcement Learning",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "transfer"
+  ],
+  "paper_id": "c22122fa219c78acb7e72239",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2401.15098v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2401.15098v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2401.15098",
+  "source_sha256": "b42b9632c45df07cea5eb6a40d02270244d3a6ab8b1f408ccb81c0787bb79c36",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to enhance coarse-grained knowledge transfer",
+    "novelty": "The proposed MT-Core has a key characteristic of multi-granularity policy learning",
+    "key_findings": "The proposed MT-Core framework is a key characteristic of multi-granularity knowledge transfer for Continual reinforcement learning"
+  }
+}

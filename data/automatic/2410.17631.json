@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2410.17631",
+  "doi": null,
+  "title": "Exploring structure diversity in atomic resolution microscopy with graph neural networks",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "c3b32198133bd1862e1c1772",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2410.17631v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2410.17631v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2410.17631",
+  "source_sha256": "6324120ee620b03f4ac6384f0fb632f9991de827b47e8083c75a78d1b06234a3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "equivariant graph neural network",
+    "research_question": "equivariant graph neural network",
+    "motivation": "to explore structure diversity in a fast, accurate, and intelligent manner"
+  }
+}

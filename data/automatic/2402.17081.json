@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2402.17081",
+  "doi": null,
+  "title": "A Fine-tuning Enhanced RAG System with Quantized Influence Measure as AI Judge",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "compression"
+  ],
+  "paper_id": "c4cc91a350c261e9e66e3039",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2402.17081v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.17081v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.17081",
+  "source_sha256": "40e468f81da12de1429c27259b9d1cbd4abf71372d052eef9fa59c2455084dd5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel approach to model refinement and reinforcement learning.",
+    "motivation": "to improve retrieval-augmented generation systems",
+    "conclusion": "A robust framework for future advancements in chatbot technologies",
+    "contributions": "A robust framework for future advancements in chatbot technologies",
+    "key_findings": "A robust framework for future advancements in chatbot technologies"
+  }
+}
