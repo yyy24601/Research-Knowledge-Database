@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2305.16291",
+  "doi": null,
+  "title": "Voyager: An Open-Ended Embodied Agent with Large Language Models",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "3a071e2f82bee535d1c433b0",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2305.16291v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.16291v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.16291",
+  "source_sha256": "86d47d4e1f2fdaa5a14c1efbc5c3d5986169f6c6a1e562b3d0ffff68154dbd64",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "LLM-powered embodied lifelong learning agent"
+  }
+}

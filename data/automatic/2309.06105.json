@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2309.06105",
+  "doi": "10.1145/3581783.3613845",
+  "title": "Towards Visual Taxonomy Expansion",
+  "year": 2023,
+  "venue": "Proceedings of the 31st ACM International Conference on Multimedia",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "3615d4e76b4fa8d74585b546",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2309.06105v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2309.06105v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2309.06105",
+  "source_sha256": "9903682f72be5853e9fd3c73aa96bbea453c3f8cc9e4e8047c53648bcddd8278",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "We propose Visual Taxonomy Expansion (VTE)",
+    "conclusion": "We propose Visual Taxonomy Expansion (VTE)",
+    "key_findings": "We propose Visual Taxonomy Expansion (VTE)"
+  }
+}

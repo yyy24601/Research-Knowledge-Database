@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2309.05787",
+  "doi": null,
+  "title": "Adaptive User-centered Neuro-symbolic Learning for Multimodal Interaction with Autonomous Systems",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "3a0439bfebdedfb6edac8f33",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2309.05787v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2309.05787v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2309.05787",
+  "source_sha256": "3514662ec84d0dfc2d767cab3642b934349bd4779f57b3ed2c880d1d6f5faff5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A position paper on the development of multimodal input and output capabilities for artificial intelligence.",
+    "novelty": "Aiming to enhance autonomous systems to understand objects and their environments more conceptually and symbolically",
+    "key_insight": "enabling autonomous systems to learn like humans",
+    "contributions": "enabling autonomous systems to learn like humans"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2306.15117",
+  "doi": null,
+  "title": "Continual Learning for Out-of-Distribution Pedestrian Detection",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "46b6aa1932c77b676707f40b",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2306.15117v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2306.15117v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2306.15117",
+  "source_sha256": "5266e1da6fa3f8eefe78ebf9ee685e76001bebd0375c207f87aeefb22f04dd5b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A continual learning solution to the out-of-distribution generalization problem for pedestrian detection.",
+    "research_problem": "A continual learning solution to address the out-of-distribution generalization problem for pedestrian detection",
+    "research_question": "A continual learning solution to address the out-of-distribution generalization problem for pedestrian detection",
+    "motivation": "A continual learning solution to address the out-of-distribution generalization problem for pedestrian detection",
+    "novelty": "A continual learning solution to address the out-of-distribution generalization problem for pedestrian detection",
+    "research_gap": "A continual learning solution to address the out-of-distribution generalization problem for pedestrian detection",
+    "key_insight": "A continual learning solution to address the out-of-distribution generalization problem for pedestrian detection",
+    "methodology": "A continual learning solution",
+    "key_findings": "A continual learning solution to address the out-of-distribution generalization problem for pedestrian detection"
+  }
+}

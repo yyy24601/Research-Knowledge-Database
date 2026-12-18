@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2309.00462",
+  "doi": null,
+  "title": "New metrics for analyzing continual learners",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "4200b5da232f5fc5c863bd5d",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2309.00462v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2309.00462v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2309.00462",
+  "source_sha256": "3724c3b80401696c3a0aa3977759de8df2d4fea93878a2e8506027146e5f637c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose new metrics that account for the increasing difficulty of the classification task."
+  }
+}

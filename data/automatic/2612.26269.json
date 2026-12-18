@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2612.26269",
+  "doi": null,
+  "title": "SP-LoRA: Functional Subspace Decomposition for Stable-Plastic LoRA-based Continual Learning",
+  "year": 2026,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "continual-learning",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "e4fbda349330207bc074976e",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2612.26269v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.26269v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.26269",
+  "source_sha256": "d340b7c84c1ddfe40aa225126e6513eee8b5a1f85675339a3c94c2f2052a247d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a principled subspace decomposition framework that combines features with functional subspace projection to achieve simultaneous knowledge preservation and efficient adaptation.",
+    "research_question": "We propose Stable-Plastic LoRA",
+    "motivation": "To improve the stability--plasticity dilemma in Continual learning"
+  }
+}

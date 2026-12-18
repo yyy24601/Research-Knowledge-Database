@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2311.00204",
+  "doi": null,
+  "title": "Continuous Training and Fine-tuning for Domain-Specific Language Models in Medical Question Answering",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "3f1fea40fc654891b25dcdee",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2311.00204v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2311.00204v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2311.00204",
+  "source_sha256": "4b729286767385a0fdaa482024cc0af2b536ea44ba4c557f807bc450c558f378",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A method for domain-specific training of large language models in the Chinese medical domain.",
+    "research_problem": "Adapting Llama 2 base models to the Chinese medical domain",
+    "research_question": "domain-specific training of large language models",
+    "conclusion": "The model could be useful for various Chinese medical applications",
+    "research_gap": "specialized knowledge for domain-specific tasks",
+    "contributions": "a template for domain-specific training of large language models",
+    "methodology": "Continuous training and instruction fine-tuning",
+    "key_findings": "The model can be useful for various Chinese medical applications"
+  }
+}

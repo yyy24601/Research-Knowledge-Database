@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2305.12182",
+  "doi": null,
+  "title": "Glot500: Scaling Multilingual Corpora and Language Models to 500 Languages",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "4339a4512f0587b7188c3058",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2305.12182v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.12182v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.12182",
+  "source_sha256": "9a02473c51f06f7dcbd8dc655722504234aef7f138b77d8d619150b60f5c1b10",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to support as many languages as possible",
+    "key_findings": "No single factor explains the quality of multilingual LLM representations"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2308.14983",
+  "doi": null,
+  "title": "Constructive Incremental Learning for Fault Diagnosis of Rolling Bearings with Ensemble Domain Adaptation",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "43dcdb710a417e81f54d949a",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2308.14983v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2308.14983v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2308.14983",
+  "source_sha256": "5f5755347f8cd2ec1cdcb3977b67a500b84f1d2a7c22b56933bdc004c36eeb5f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A constructive Incremental learning-based ensemble domain adaptation approach for fault diagnosis.",
+    "research_problem": "constructive Incremental learning-based ensemble domain adaptation",
+    "research_question": "A novel approach to improve the adaptive performance of stochastic configuration networks",
+    "motivation": "To improve the adaptive performance of rolling bearing fault diagnosis",
+    "novelty": "A novel approach to improve the adaptive performance of stochastic configuration networks",
+    "conclusion": "A novel approach to improve the adaptive performance of stochastic configuration networks",
+    "research_gap": "A novel approach to improve the adaptive performance of stochastic configuration networks",
+    "key_insight": "A novel approach to improve the adaptive performance of stochastic configuration networks",
+    "contributions": "constructive Incremental learning-based ensemble domain adaptation",
+    "methodology": "A novel approach termed constructive Incremental learning-based ensemble domain adaptation",
+    "key_findings": "A constructive Incremental learning-based ensemble domain adaptation approach"
+  }
+}

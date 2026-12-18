@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2306.07218",
+  "doi": null,
+  "title": "A Protocol for Continual Explanation of SHAP",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "4603b9b47c2ce7e042dd2f98",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2306.07218v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2306.07218v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2306.07218",
+  "source_sha256": "597d4627bc41a2521a30698f3d6fc157125dc468c6bc2bb44b1a492ee881d554",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to train models on a stream of data"
+  }
+}

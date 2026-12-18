@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2302.14640",
+  "doi": "10.1145/3583780.3614965",
+  "title": "Meta-Learning with Adaptive Weighted Loss for Imbalanced Cold-Start Recommendation",
+  "year": 2023,
+  "venue": "Proceedings of the 32nd ACM International Conference on Information and Knowledge Management",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "400e293e75e330392e6437dc",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2302.14640v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2302.14640v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2302.14640",
+  "source_sha256": "c95c7f6def3657b5fdda79445fb30593580e9c1f9c560e803c2088a674baf0c8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "The impact of imbalanced rating distribution in cold-start sequential recommendation scenarios",
+    "motivation": "to improve the cold-start recommendation",
+    "key_insight": "A novel sequential recommendation framework based on gradient-based meta-learning",
+    "contributions": "The effectiveness of our framework",
+    "methodology": "gradient-based meta-learning"
+  }
+}

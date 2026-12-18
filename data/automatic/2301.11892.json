@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2301.11892",
+  "doi": null,
+  "title": "Streaming LifeLong Learning With Any-Time Inference",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "4728dac4f538ca49797ea49a",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2301.11892v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2301.11892v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2301.11892",
+  "source_sha256": "e70b1ba43fd39a0d194e6a270d607f6037753010400ec7658dff20dd8f42d9a4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A novel lifelong learning approach",
+    "motivation": "A novel lifelong learning approach",
+    "key_insight": "A novel lifelong learning approach",
+    "contributions": "A novel lifelong learning approach",
+    "methodology": "A novel lifelong learning approach"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2612.27307",
+  "doi": null,
+  "title": "Gated multi-view prototype learning with an implicit graph representation for seizure onset zone localization",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "9b23f87016e2cb3f92bfdd09",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2612.27307v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.27307v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.27307",
+  "source_sha256": "6d74351085850e7f87d2ed12daa18339b7d07395e88bfbe2aaa98af26fa7aa81",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A bipartite graph of channel and window similarities is proposed.",
+    "research_question": "A bipartite graph between window and prototypes",
+    "motivation": "A bipartite graph of neural EEG window and channel kernels"
+  }
+}

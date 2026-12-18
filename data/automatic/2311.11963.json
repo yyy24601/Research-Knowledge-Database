@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2311.11963",
+  "doi": null,
+  "title": "What Can AutoML Do For Continual Learning?",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "4029a2ef3689eba1451c0d95",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2311.11963v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2311.11963v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2311.11963",
+  "source_sha256": "5b6d695ff71e2887f843347cdc710595b4dc3477535218b6a5733eccdbeb60bc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "The potential of AutoML for incremental learning",
+    "motivation": "to encourage more research in this direction"
+  }
+}

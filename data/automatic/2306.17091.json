@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2306.17091",
+  "doi": null,
+  "title": "The Importance of Robust Features in Mitigating Catastrophic Forgetting",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "472736788d9d18f8f6fe6ab6",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2306.17091v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2306.17091v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2306.17091",
+  "source_sha256": "8c45870ffee7af3f842528f58c1fc808f377701a7dc247b8a21f457d85c9751d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to address catastrophic forgetting"
+  }
+}

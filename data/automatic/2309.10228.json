@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2309.10228",
+  "doi": null,
+  "title": "Drive as You Speak: Enabling Human-Like Interaction with Large Language Models in Autonomous Vehicles",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "4056900bbfc166136c2411ff",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2309.10228v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2309.10228v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2309.10228",
+  "source_sha256": "c5a3fbb2b9a350368c3803a065a36f06779189519028d7bd45507a7b3763559d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel framework that leverages Large Language Models to enhance autonomous vehicles' decision-making processes.",
+    "motivation": "to integrate advanced language and reasoning capabilities into autonomous vehicles",
+    "methodology": "A novel framework that leverages Large Language Models"
+  }
+}

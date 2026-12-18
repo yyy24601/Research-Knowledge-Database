@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2301.13450",
+  "doi": null,
+  "title": "Learning Vision-based Robotic Manipulation Tasks Sequentially in Offline Reinforcement Learning Settings",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "3ec2dfe7d4f24c6db289ad30",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2301.13450v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2301.13450v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2301.13450",
+  "source_sha256": "06a938f8d3b1d21bfd23c03da9a23a7e0a1ea90eea140764b52270076c02b27e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Asynchronous learning of robotic manipulation tasks in offline-RL",
+    "motivation": "to scale the number of tasks by keeping adding them one-after-another",
+    "novelty": "A combination of regularisation-based methods and offline deep-RL",
+    "research_gap": "A combination of synaptic intelligence and offline deep-RL",
+    "key_insight": "Asynchronous learning of robotic manipulation tasks in offline-RL",
+    "contributions": "Asynchronous learning of robotic manipulation tasks in offline-RL"
+  }
+}

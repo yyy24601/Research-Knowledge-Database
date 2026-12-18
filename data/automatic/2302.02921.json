@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2302.02921",
+  "doi": null,
+  "title": "Holistic Deep-Reinforcement-Learning-based Training of Autonomous Navigation Systems",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "4059d27d28eeed9e15365e7c",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2302.02921v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2302.02921v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2302.02921",
+  "source_sha256": "776ecd795dd365bff9b66af72e9e43be13117df2658edb60bb6546876b70d56b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve navigational performance",
+    "key_insight": "A holistic Deep Reinforcement Learning training approach",
+    "contributions": "A holistic Deep Reinforcement Learning training approach",
+    "methodology": "A holistic Deep Reinforcement Learning training approach"
+  }
+}

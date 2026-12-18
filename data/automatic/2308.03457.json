@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2308.03457",
+  "doi": "10.1145/3581783.361248",
+  "title": "Cross-Silo Prototypical Calibration for Federated Learning with Non-IID Data",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "3c765cf4b45d8708fba2389a",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2308.03457v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2308.03457v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2308.03457",
+  "source_sha256": "649338a93bd4dd83cb90c8632f97fa6d1f96170ec4681f99c0531976832cea83",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A cross-silo prototypical calibration method for federated learning",
+    "research_problem": "a cross-silo prototypical calibration method",
+    "research_question": "A cross-silo prototypical calibration method",
+    "motivation": "to improve the performance of Federated Learning",
+    "conclusion": "A cross-silo prototypical calibration method",
+    "key_insight": "a cross-silo prototypical calibration method",
+    "contributions": "A cross-silo prototypical calibration method",
+    "methodology": "Cross-silo prototypical calibration method",
+    "key_findings": "The cross-silo prototypical calibration method can learn the consistent features across different data sources of the same class"
+  }
+}

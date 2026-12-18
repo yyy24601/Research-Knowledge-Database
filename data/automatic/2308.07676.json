@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2308.07676",
+  "doi": null,
+  "title": "Maat: Performance Metric Anomaly Anticipation for Cloud Services with Conditional Diffusion",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "395cb0600fd5cc82d345e4a3",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2308.07676v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2308.07676v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2308.07676",
+  "source_sha256": "5081ab330500870803ac12a7bb74936d6719653cb70be4e82ae01635e00e67e0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Anomaly anticipation of performance metrics in cloud services",
+    "novelty": "Maat adopts a novel two-stage paradigm for anomaly anticipation"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2304.14310",
+  "doi": null,
+  "title": "Incremental Generalized Category Discovery",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "3629bb16f1714ab7d76abb81",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2304.14310v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2304.14310v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2304.14310",
+  "source_sha256": "24e7e94a50adedaa30050a9be150f84244bbb3e2323f590d9d3303d191c944b2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Incremental Generalized Category Discovery",
+    "research_question": "The problem of Incremental Generalized Category Discovery",
+    "key_insight": "Incremental Generalized Category Discovery"
+  }
+}

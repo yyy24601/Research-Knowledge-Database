@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2304.04624",
+  "doi": null,
+  "title": "NF-Atlas: Multi-Volume Neural Feature Fields for Large Scale LiDAR Mapping",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "4542d7c507d1c1649dff600d",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2304.04624v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2304.04624v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2304.04624",
+  "source_sha256": "757587d4b527096214ce79f14ee7ed05bad2e662ffe3b4426b520e2f533862f6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "NF-Atlas bridges the neural feature volumes with pose graph optimization",
+    "key_findings": "NF-Atlas bridges the neural feature volumes with pose graph optimization"
+  }
+}

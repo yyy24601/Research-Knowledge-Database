@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2304.06309",
+  "doi": null,
+  "title": "Out-of-distribution Few-shot Learning For Edge Devices without Model Fine-tuning",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "42258455228bd887b3577d36",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2304.06309v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2304.06309v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2304.06309",
+  "source_sha256": "cb0816582a6b9b553ef11727dc7c74681513f7fd4f806b594e0e5945d91899bd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A lightweight, plug-and-play FSL module called Task-aware Normalization",
+    "motivation": "A lightweight, plug-and-play FSL module",
+    "research_gap": "A lightweight, plug-and-play FSL module called Task-aware Normalization"
+  }
+}

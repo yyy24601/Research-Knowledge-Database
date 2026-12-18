@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2308.06053",
+  "doi": "10.1145/3570361.3613297",
+  "title": "Cost-effective On-device Continual Learning over Memory Hierarchy with Miro",
+  "year": 2023,
+  "venue": "Proceedings of the 29th Annual International Conference on Mobile Computing and Networking",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "433030e2aa8a28f4a7284af6",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2308.06053v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2308.06053v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2308.06053",
+  "source_sha256": "a70d53f886b49d4752fe97d5a29ce77356093c30d6ef4b8239007363775e2222",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "achieving cost-effectiveness on edge devices",
+    "motivation": "to gain insights into achieving cost-effectiveness on edge devices",
+    "key_findings": "Miro significantly outperforms baseline systems we build for comparison"
+  }
+}

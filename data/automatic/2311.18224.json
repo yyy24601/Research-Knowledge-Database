@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2311.18224",
+  "doi": null,
+  "title": "Reasoning with the Theory of Mind for Pragmatic Semantic Communication",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "3be1230358beb02866243f1b",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2311.18224v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2311.18224v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2311.18224",
+  "source_sha256": "3e1f0bf13715202ba0b448df2a1a488c3c8fd8c5a19e65b20102853db386b160",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "methodology": "A pragmatic semantic communication framework"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2302.09294",
+  "doi": null,
+  "title": "Platform-Independent and Curriculum-Oriented Intelligent Assistant for Higher Education",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "461730da411acf0580d83e5d",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2302.09294v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2302.09294v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2302.09294",
+  "source_sha256": "47e41f11f9f61e165d8bc28dee2b7a065df2283f9cc88c5348ccb42465d00b4d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A voice-enabled intelligent teaching assistant system based on a GPT-3-based knowledge discovery component",
+    "research_problem": "AI-augmented intelligent educational assistance framework",
+    "motivation": "to eliminate barriers to student engagement",
+    "contributions": "AI-augmented intelligent educational assistance framework"
+  }
+}

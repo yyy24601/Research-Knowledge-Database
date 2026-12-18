@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2301.13082",
+  "doi": null,
+  "title": "PaCaNet: A Study on CycleGAN with Transfer Learning for Diversifying Fused Chinese Painting and Calligraphy",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "3cf735b4f0676914c55a5cbb",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2301.13082v5",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2301.13082v5",
+  "source_provider": "arxiv",
+  "source_identifier": "2301.13082",
+  "source_sha256": "a91a66ff8ba1941df4c6986b538ff0210a1026181db0eda07eef11d1688667a0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to produce stable and diversified output"
+  }
+}
