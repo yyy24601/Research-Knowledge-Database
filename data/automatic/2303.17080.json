@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2303.17080",
+  "doi": null,
+  "title": "Mole Recruitment: Poisoning of Image Classifiers via Selective Batch Sampling",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "d6b96546d85b22378676c266",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2303.17080v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.17080v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.17080",
+  "source_sha256": "56994c427f9a3aa539638c33e26ce3cb922d61361e5a7429a06cc8a7296c8c84",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A new form of a targeted attack coined \"Mole Recruitment\"",
+    "motivation": "To confound machine learning models without any manipulation of the image or label",
+    "key_findings": "A new form of a targeted attack coined \"Mole Recruitment\""
+  }
+}

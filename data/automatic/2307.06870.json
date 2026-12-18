@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2307.06870",
+  "doi": null,
+  "title": "Embodied Lifelong Learning for Task and Motion Planning",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "ca42ce7463a2a84206410690",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2307.06870v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2307.06870v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2307.06870",
+  "source_sha256": "9e39e6f6a682a460d0fc9dad497e52eeb7be47df287aa3987b8de9182974a693",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel lifelong learning approach for task and motion planning.",
+    "research_problem": "lifelong learning for task and motion planning",
+    "research_question": "A lifelong learning problem",
+    "novelty": "A novel formulation of lifelong learning for task and motion planning",
+    "key_insight": "Lifelong learning for task and motion planning",
+    "contributions": "A novel formulation of lifelong learning for task and motion planning",
+    "methodology": "Lifelong learning for task and motion planning",
+    "key_findings": "A novel formulation of lifelong learning for task and motion planning"
+  }
+}

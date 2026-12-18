@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2301.06834",
+  "doi": null,
+  "title": "Knowledge Acquisition and Completion for Long-Term Human-Robot Interactions using Knowledge Graph Embedding",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "d3a613d61a434a9906314c2e",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2301.06834v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2301.06834v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2301.06834",
+  "source_sha256": "7339e112a1b421280ae5d2052016d520da1a10b908230f40e00ae5df07a022df",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A Continuous Learning Architecture for Human-Robot Interaction",
+    "research_problem": "A Continuous Learning Architecture",
+    "research_question": "A continual learning architecture",
+    "motivation": "to build a consistent representation of the operational environment",
+    "novelty": "A Continuous Learning Architecture",
+    "contributions": "A Continuous Learning Architecture",
+    "methodology": "A continual learning architecture",
+    "key_findings": "A Continuous Learning Architecture"
+  }
+}

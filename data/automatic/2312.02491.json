@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2312.02491",
+  "doi": null,
+  "title": "Pseudo Replay-based Class Continual Learning for Online New Category Anomaly Detection in Advanced Manufacturing",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "cf5aa0ed001ab97a3c1e58d7",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2312.02491v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2312.02491v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2312.02491",
+  "source_sha256": "0a033846107bab51b35320e88931904ba554c00bfa49dc4bddded14af9b32cf2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel pseudo replay-based continual learning framework is developed to train machine learning model incrementally when new category anomaly occurs.",
+    "research_question": "A novel pseudo replay-based continual learning framework",
+    "motivation": "A novel pseudo replay-based continual learning framework",
+    "novelty": "A novel pseudo replay-based continual learning framework",
+    "conclusion": "A novel pseudo replay-based continual learning framework",
+    "research_gap": "A novel pseudo replay-based continual learning framework",
+    "key_insight": "A novel pseudo replay-based continual learning framework",
+    "contributions": "A novel pseudo replay-based continual learning framework",
+    "methodology": "pseudo replay-based continual learning framework",
+    "key_findings": "A novel pseudo replay-based continual learning framework"
+  }
+}

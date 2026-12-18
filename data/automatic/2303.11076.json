@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2303.11076",
+  "doi": null,
+  "title": "From MNIST to ImageNet and Back: Benchmarking Continual Curriculum Learning",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "d90f8f4ee96e3eeb541f2c73",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2303.11076v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.11076v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.11076",
+  "source_sha256": "2f6e85d8947e247115bdf9c2d7be5ae94db1184ce4e10a5c11b30230c209ad54",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We introduce novel benchmarks for continuous learning on image data.",
+    "motivation": "to objectively assess current state-of-the-art CL strategies",
+    "key_insight": "A novel benchmark for continuous learning on image data",
+    "methodology": "Benchmarking for continuous learning on image data"
+  }
+}

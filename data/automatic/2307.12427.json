@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2307.12427",
+  "doi": null,
+  "title": "Augmented Box Replay: Overcoming Foreground Shift for Incremental Object Detection",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "replay"
+  ],
+  "paper_id": "cfbdd09b08ad7173d94e8ca4",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2307.12427v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2307.12427v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2307.12427",
+  "source_sha256": "0a063003643d90936ad182b1fb91f980294fb5a42b01ea168b7e1a6fc16515f8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A novel and efficient Augmented Box Replay method",
+    "motivation": "To overcome the forgotten problem of foreground shift"
+  }
+}

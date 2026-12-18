@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2308.04539",
+  "doi": null,
+  "title": "Improving Performance in Continual Learning Tasks using Bio-Inspired Architectures",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "ce64909e715cd83f7f228946",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2308.04539v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2308.04539v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2308.04539",
+  "source_sha256": "cbd53272b43e6fb6f45717fb9a5cde349acff4cda6e8f83e37d21b15e0ac0270",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Continuous learning without stochastic gradient descent",
+    "motivation": "to design intelligent systems"
+  }
+}

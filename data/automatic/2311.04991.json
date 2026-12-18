@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2311.04991",
+  "doi": null,
+  "title": "Effective Restoration of Source Knowledge in Continual Test Time Adaptation",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "c943a785ee3ad1a01e59b678",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2311.04991v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2311.04991v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2311.04991",
+  "source_sha256": "93ac73777ab2da0c34e3b050a7519fadfba51759e159e8660a22c41edbc20448",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A method for domain change detection in dynamic environments.",
+    "motivation": "to improve test-time adaptation methods",
+    "novelty": "Agnostic to the specific adaptation technique employed",
+    "conclusion": "A method for domain change detection in dynamic environments",
+    "key_insight": "A method for domain change detection in dynamic environments",
+    "contributions": "Unsupervised domain change detection",
+    "methodology": "unsupervised domain change detection method",
+    "key_findings": "A method for domain change detection in dynamic environments"
+  }
+}

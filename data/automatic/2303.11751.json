@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2303.11751",
+  "doi": null,
+  "title": "Generative AI for Cyber Threat-Hunting in 6G-enabled IoT Networks",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "d90cb9c6f85d1383f7eddde9",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2303.11751v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.11751v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.11751",
+  "source_sha256": "bf470469578bd9e34e9f4feeed3c6de2f6ae23510d5c7554288e7f559754a17f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new generative adversarial network and a Transformer-based model for cyber threat-hunting in 6G-enabled IoT networks.",
+    "research_problem": "generative AI for cyber threat-hunting in 6G-enabled IoT networks",
+    "motivation": "to enhance the security of 6G-enabled IoT networks",
+    "conclusion": "We propose a new generative adversarial network and Transformer-based model for CTH in 6G-enabled IoT networks.",
+    "research_gap": "generative AI for cyber threat-hunting in 6G-enabled IoT networks",
+    "contributions": "generative AI for cyber threat-hunting in 6G-enabled IoT networks"
+  }
+}

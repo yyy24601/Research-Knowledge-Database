@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2305.15563",
+  "doi": null,
+  "title": "Fantastic DNN Classifiers and How to Identify them without Data",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "c761c31ee531f97a9871aeb9",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2305.15563v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.15563v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.15563",
+  "source_sha256": "a02103f6626bd9dad3ec05e78538c67827ad5a5f958d81a7b87f3b218d241719",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a method for estimating the quality of a trained DNN classifier without test examples.",
+    "research_problem": "A method for estimating the quality of a trained DNN classifier without test examples.",
+    "motivation": "to evaluate the quality of a trained DNN classifier without test examples",
+    "novelty": "A method for estimating the quality of a trained DNN classifier without test examples.",
+    "research_gap": "A method for estimating the quality of a trained DNN classifier without test examples.",
+    "key_insight": "A method for estimating the quality of a trained DNN classifier without test examples.",
+    "contributions": "A method for estimating the quality of a trained DNN classifier without test examples"
+  }
+}

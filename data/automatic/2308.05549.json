@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2308.05549",
+  "doi": null,
+  "title": "Testing Updated Apps by Adapting Learned Models",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "cd43b5cf9c59d4f257a7cbf1",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2308.05549v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2308.05549v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2308.05549",
+  "source_sha256": "c5bcb4998bf5ebe406d703ee9420c77e415a2b2d0e489410c950bc6566d77773",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Continuous Adaptation of Learned Models",
+    "research_question": "Continuous Adaptation of Learned Models",
+    "motivation": "Continuous Adaptation of Learned Models",
+    "novelty": "Continuous Adaptation of Learned Models",
+    "research_gap": "Continuous Adaptation of Learned Models",
+    "key_insight": "Continuous Adaptation of Learned Models",
+    "contributions": "Continuous Adaptation of Learned Models",
+    "methodology": "Continuous Adaptation of Learned Models",
+    "key_findings": "Continuous Adaptation of Learned Models"
+  }
+}

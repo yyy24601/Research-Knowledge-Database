@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2307.05707",
+  "doi": null,
+  "title": "MoP-CLIP: A Mixture of Prompt-Tuned CLIP Models for Domain Incremental Learning",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "domain-il",
+    "foundation-model",
+    "parameter-efficient"
+  ],
+  "paper_id": "c6c2c9cc5b6312910d59bb4e",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2307.05707v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2307.05707v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2307.05707",
+  "source_sha256": "a558fe51e63f0308b466203f8b6e74106f199997209b79606d61fa6a3b91ae4e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to address catastrophic forgetting under distributional drift",
+    "methodology": "state-of-the-art domain incremental learning"
+  }
+}

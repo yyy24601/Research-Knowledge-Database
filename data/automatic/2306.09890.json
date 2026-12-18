@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2306.09890",
+  "doi": null,
+  "title": "Studying Generalization on Memory-Based Methods in Continual Learning",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "cd5af02996e712f06905b52e",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2306.09890v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2306.09890v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2306.09890",
+  "source_sha256": "4cd4b5c5c1aedbacdaa5be79d8838ce0e09d51cb98a9d954670dfacbf3def390",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We show that memory-based methods can weakly impair out-of-distribution generalization by learning spurious features and correlations."
+  }
+}

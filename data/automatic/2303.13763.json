@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2303.13763",
+  "doi": null,
+  "title": "Edge-free but Structure-aware: Prototype-Guided Knowledge Distillation from GNNs to MLPs",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "cbfc1c1bc6f6c99948fed3c0",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2303.13763v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.13763v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.13763",
+  "source_sha256": "1bb46d50910502e92f7899a8c22d91e09e073d7b3e554f3a7ee2c1d9957d158c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Prototype-Guided Knowledge Distillation (PGKD) is a novel method for distilling graph structural information from graph neural networks to MLPs.",
+    "research_problem": "Prototype-Guided Knowledge Distillation",
+    "research_question": "Prototype-Guided Knowledge Distillation",
+    "motivation": "to distill graph structural information from GNNs",
+    "novelty": "Prototype-Guided Knowledge Distillation",
+    "conclusion": "Prototype-Guided Knowledge Distillation (PGKD)",
+    "research_gap": "Prototype-Guided Knowledge Distillation",
+    "key_insight": "Prototype-Guided Knowledge Distillation",
+    "contributions": "Prototype-Guided Knowledge Distillation",
+    "methodology": "Prototype-Guided Knowledge Distillation",
+    "key_findings": "Prototype-Guided Knowledge Distillation"
+  }
+}

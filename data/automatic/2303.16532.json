@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2303.16532",
+  "doi": null,
+  "title": "Futures Quantitative Investment with Heterogeneous Continual Graph Neural Network",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "d7e9eaf0548755838d87afed",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2303.16532v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.16532v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.16532",
+  "source_sha256": "41e5eb4e2225434f8dc0050c37b408a6cce0a06492e807e3346994074a42b232",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A continuous learning factor predictor based on graph neural networks.",
+    "research_problem": "A continuous learning factor predictor based on graph neural networks",
+    "research_question": "A continuous learning factor predictor based on graph neural networks",
+    "motivation": "A continuous learning factor predictor based on graph neural networks",
+    "novelty": "A continuous learning factor predictor based on graph neural networks",
+    "conclusion": "A continuous learning factor predictor based on graph neural networks",
+    "research_gap": "A continuous learning factor predictor based on graph neural networks",
+    "key_insight": "A continuous learning factor predictor based on graph neural networks",
+    "contributions": "A continuous learning factor predictor based on graph neural networks",
+    "methodology": "A continuous learning factor predictor based on graph neural networks",
+    "key_findings": "A continuous learning factor predictor based on graph neural networks"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2303.17764",
+  "doi": null,
+  "title": "Towards Adversarially Robust Continual Learning",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "c66b1a7d62da5147ba588aa4",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2303.17764v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.17764v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.17764",
+  "source_sha256": "6c47baf3fb622c7f5c708347001874c4bbbf54170043f130a3246d3badd124b9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel method called textbfTask-textbfAware textbfBoundary textbfAug",
+    "research_problem": "Protect continual learning from adversarial attacks",
+    "research_question": "Protect continual learning from adversarial attacks",
+    "motivation": "to improve the robustness of continual learning models",
+    "novelty": "The effectiveness of adversarial training and TABA in defending adversarial attacks",
+    "key_insight": "adversarial robustness in continual learning",
+    "contributions": "The effectiveness of adversarial training and TABA in defending continual learning models",
+    "key_findings": "The effectiveness of adversarial training and TABA in defending continual learning models"
+  }
+}

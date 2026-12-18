@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2309.10109",
+  "doi": null,
+  "title": "AR-TTA: A Simple Method for Real-World Continual Test-Time Adaptation",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "d0d97782e956ed4fbf95b815",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2309.10109v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2309.10109v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2309.10109",
+  "source_sha256": "ece0ca7efdf42f9c5054828d7f56daf401399ab978c4bfbe4d4306c45df36cc5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to validate test-time adaptation methods",
+    "contributions": "Validation of test-time adaptation methods",
+    "methodology": "A self-training framework"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2303.12267",
+  "doi": null,
+  "title": "AUTO: Adaptive Outlier Optimization for Test-Time OOD Detection",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "cccae7dcdef631240b9c0888",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2303.12267v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.12267v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.12267",
+  "source_sha256": "6af062e2fe1e635c686e656a045900cc4117a6362042bcb0209c5eac34ebc3c4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "Adaptive Outlier Optimization (AUTO)"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2305.07393",
+  "doi": null,
+  "title": "Prompt Learning to Mitigate Catastrophic Forgetting in Cross-lingual Transfer for Open-domain Dialogue Generation",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "parameter-efficient",
+    "transfer"
+  ],
+  "paper_id": "d6d47e0304d8612fbc67de00",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2305.07393v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.07393v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.07393",
+  "source_sha256": "d66df0cf5bfd72acba4de151baae2e3cab59adf0a536d595e73acd950b0e4b39",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve dialogue generation for non-English languages",
+    "key_findings": "catastrophic forgetting in FS-XLT and MTL"
+  }
+}

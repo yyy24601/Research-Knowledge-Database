@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2303.11623",
+  "doi": null,
+  "title": "Detecting the open-world objects with the help of the Brain",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "c8a177448a50b3900fce809d",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2303.11623v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.11623v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.11623",
+  "source_sha256": "8bba20630c856cff6e4231c7b5cce9e608cf7f8320a33e92f60221ae3877d74f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a down-weight loss function and decoupled detection structure to leverage the VL as the 'Brain' of the open-world detector.",
+    "research_problem": "Using the VL as the 'Brain'' of the open-world detector",
+    "research_question": "Using the VL as the 'Brain'' of the open-world detector",
+    "motivation": "to learn new objects",
+    "novelty": "Using the VL as the 'Brain'' of the open-world detector",
+    "conclusion": "We propose a down-weight loss function and decoupled detection structure to leverage the VL as the 'Brain'' of the open-world detector.",
+    "key_insight": "Using the VL as the 'Brain'' of the open-world detector",
+    "contributions": "Using the VL as the 'Brain'' of the open-world detector",
+    "key_findings": "Using the VL as the 'Brain'' of the open-world detector"
+  }
+}

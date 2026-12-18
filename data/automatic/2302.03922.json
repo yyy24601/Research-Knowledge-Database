@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2302.03922",
+  "doi": null,
+  "title": "Gestalt-Guided Image Understanding for Few-Shot Learning",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "d1de3344249bf6ab4a2b0222",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2302.03922v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2302.03922v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2302.03922",
+  "source_sha256": "5767d1146496a26303e570d4823874f50c476324a55ba30b9d58997120a88608",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Gestalt-Guided Image Understanding",
+    "motivation": "to mimic human cognitive behavior",
+    "novelty": "Gestalt-Guided Image Understanding",
+    "conclusion": "Gestalt-Guided Image Understanding",
+    "key_insight": "Gestalt-Guided Image Understanding",
+    "contributions": "Gestalt-Guided Image Understanding",
+    "methodology": "Gestalt-Guided Image Understanding",
+    "key_findings": "Gestalt-Guided Image Understanding"
+  }
+}

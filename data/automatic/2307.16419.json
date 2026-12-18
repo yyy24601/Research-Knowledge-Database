@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2307.16419",
+  "doi": null,
+  "title": "Subspace Distillation for Continual Learning",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "regularization"
+  ],
+  "paper_id": "c6444437fc0c288a96d9927b",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2307.16419v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2307.16419v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2307.16419",
+  "source_sha256": "bd9c332a9f58f7a310a0ae823220045e5aa5f35d5bab16d9c4a753270bde7283",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To mitigate forgetting prior knowledge",
+    "methodology": "A novel knowledge distillation technique"
+  }
+}

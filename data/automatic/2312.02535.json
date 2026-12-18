@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2312.02535",
+  "doi": null,
+  "title": "Towards Open-set Gesture Recognition via Feature Activation Enhancement and Orthogonal Prototype Learning",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "d4032d8c9afc27469ba39c64",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2312.02535v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2312.02535v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2312.02535",
+  "source_sha256": "b49287b48539fc5560ff69833cec4e25167d1cffa9e46d780d769f15845a4157",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel and inherent feature activation level and projection inconsistency to improve open-set recognition of predefined gestures.",
+    "research_problem": "A novel prototype learning method",
+    "motivation": "A novel and inherent distinctions",
+    "research_gap": "A novel and inherent distinctions",
+    "key_insight": "A novel and inherent distinctions, feature activation level and projection inconsistency",
+    "contributions": "A novel and inherent distinctions",
+    "methodology": "A more effective prototype learning method"
+  }
+}

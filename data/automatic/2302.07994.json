@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2302.07994",
+  "doi": null,
+  "title": "À-la-carte Prompt Tuning (APT): Combining Distinct Data Via Composable Prompting",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "d5870047242bcf1986dcc4df",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2302.07994v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2302.07994v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2302.07994",
+  "source_sha256": "989134dc074724c3cf2bc76b9cf91b57f5b37c166e2dfaa9545d7d261b64fd02",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "-la-carte Prompt Tuning",
+    "research_question": "-la-carte Prompt Tuning (APT)",
+    "motivation": "-la-carte Prompt Tuning (APT)",
+    "novelty": "-la-carte Prompt Tuning (APT)",
+    "conclusion": "We achieve state-of-the-art performance",
+    "key_insight": "-la-carte Prompt Tuning",
+    "contributions": "-la-carte Prompt Tuning",
+    "methodology": "-la-carte Prompt Tuning"
+  }
+}

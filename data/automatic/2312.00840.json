@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2312.00840",
+  "doi": null,
+  "title": "Towards Redundancy-Free Sub-networks in Continual Learning",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "continual-learning",
+    "information-theory"
+  ],
+  "paper_id": "d23b4d0cdf9fd1d352d7ee22",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2312.00840v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2312.00840v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2312.00840",
+  "source_sha256": "a9ff23741dc795ec32b553be3d0bb2eb0715bf1c575bafad8c8d1a7df8d30234",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose textbfunderlineInformation underlineBottleneck underlineMasked sub-network (IBM) to eliminate redundancy within",
+    "motivation": "to eliminate redundancy within sub-networks",
+    "novelty": "IBM consistently outperforms state-of-the-art methods",
+    "conclusion": "IBM consistently outperforms state-of-the-art methods",
+    "contributions": "IBM surpasses state-of-the-art parameter isolation method",
+    "key_findings": "IBM consistently outperforms state-of-the-art methods"
+  }
+}

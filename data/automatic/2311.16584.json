@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2311.16584",
+  "doi": null,
+  "title": "FedAL: Black-Box Federated Knowledge Distillation Enabled by Adversarial Learning",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "regularization"
+  ],
+  "paper_id": "c994a38287a77b95f150fb44",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2311.16584v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2311.16584v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2311.16584",
+  "source_sha256": "7ab4d2285d894d445c4bd34047882e5e0144bb761c284824e90444ef56d91149",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to address data heterogeneity"
+  }
+}

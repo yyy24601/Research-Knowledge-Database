@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2305.10997",
+  "doi": null,
+  "title": "Sharing Lifelong Reinforcement Learning Knowledge via Modulating Masks",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "d44a4c20c2dba93f7a697b12",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2305.10997v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.10997v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.10997",
+  "source_sha256": "cb2dc92f16ea9d364a8ebe59d46b2fa49f968920ad0b0053baf4ee7c4ae456d2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a parameter isolation mechanism for lifelong learning agents.",
+    "motivation": "to implement distributed lifelong reinforcement learning"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2309.10654",
+  "doi": null,
+  "title": "CFGPT: Chinese Financial Assistant with Large Language Model",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "da72f3030b38fe815ab9db39",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2309.10654v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2309.10654v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2309.10654",
+  "source_sha256": "b8f7ce8d90b04eb90925666552312515140b0670b7de5ea1054c609114005e30",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A Chinese Financial Generative Pre-trained Transformer framework",
+    "research_problem": "A Chinese Financial Generative Pre-trained Transformer framework",
+    "motivation": "to provide a framework for supervised fine-tuning of large language models",
+    "contributions": "A Chinese Financial Generative Pre-trained Transformer framework"
+  }
+}

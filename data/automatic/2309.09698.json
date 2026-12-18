@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2309.09698",
+  "doi": null,
+  "title": "A Study of Data-driven Methods for Adaptive Forecasting of COVID-19 Cases",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "d1a08c2e5336a1a4e9b8e62c",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2309.09698v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2309.09698v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2309.09698",
+  "source_sha256": "d1918aaa0367f90d8be159e76b755a8069f417903a8e872ddd7ff146376ea17d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A data-driven learning framework for incrementally training models to adapt to nonstationary conditions."
+  }
+}

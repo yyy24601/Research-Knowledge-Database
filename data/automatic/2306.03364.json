@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2306.03364",
+  "doi": null,
+  "title": "Learning Representations on the Unit Sphere: Investigating Angular Gaussian and von Mises-Fisher Distributions for Online Continual Learning",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "representation"
+  ],
+  "paper_id": "ddff8a9f5355dbb424167e14",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2306.03364v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2306.03364v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2306.03364",
+  "source_sha256": "82a58751269657e09d6a5ae6f687ac9797ead49d08e3f7015f59df91b65e2472",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Learning representations distributed on the unit sphere",
+    "motivation": "to learn representations distributed on the unit sphere",
+    "contributions": "Learning representations distributed on the unit sphere",
+    "methodology": "Learning representations distributed on the unit sphere"
+  }
+}

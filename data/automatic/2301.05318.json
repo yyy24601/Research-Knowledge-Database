@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2301.05318",
+  "doi": null,
+  "title": "Language-Informed Transfer Learning for Embodied Household Activities",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "transfer"
+  ],
+  "paper_id": "db48075e057b863c720c83ff",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2301.05318v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2301.05318v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2301.05318",
+  "source_sha256": "78e375e1379b07ae50a14108637cb36f6ca3ee0e0681d3858960b55bd215a05c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "Aim to improve the transfer learning of knowledge between different tasks.",
+    "novelty": "A text-based representation of state and goal descriptions with the target task",
+    "key_insight": "A transfer learning approach for home robots",
+    "contributions": "Transfer learning between diverse long-horizon tasks",
+    "methodology": "A text-based representation and language models"
+  }
+}

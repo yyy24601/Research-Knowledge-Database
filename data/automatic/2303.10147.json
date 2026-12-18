@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2303.10147",
+  "doi": "10.15607/rss.2023.xix.073",
+  "title": "CoDEPS: Online Continual Learning for Depth Estimation and Panoptic Segmentation",
+  "year": 2023,
+  "venue": "Robotics: Science and Systems XIX",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "c8ab1fe65270d71481d4e7d8",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2303.10147v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.10147v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.10147",
+  "source_sha256": "9bcf4d414432953428b3822d17d0163fb103d58723d4da6723885c2a4276af34",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to adapt to new environments"
+  }
+}

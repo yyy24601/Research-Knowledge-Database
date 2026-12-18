@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2306.00427",
+  "doi": null,
+  "title": "Out-of-distribution forgetting: vulnerability of continual learning to intra-class distribution shift",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "db40f8ce4f09c88e53743b0d",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2306.00427v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2306.00427v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2306.00427",
+  "source_sha256": "b12f47794d0dcf3b83fdf48b84c544bcfb1034efe0754476a3a4ab311647d74b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "out-of-distribution forgetting",
+    "motivation": "to overcome catastrophic forgetting",
+    "conclusion": "OODF is a risk for CL in a wide range of circumstances"
+  }
+}

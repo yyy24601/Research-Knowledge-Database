@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2302.06873",
+  "doi": null,
+  "title": "Lero: A Learning-to-Rank Query Optimizer",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "cb0a6dff307bb8d2bafa726b",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2302.06873v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2302.06873v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2302.06873",
+  "source_sha256": "1c5e76608e841fbbee99e96a2e348a3a2ca1a1f0eb8d9a8e54d2ea976e95127a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "Lero is a learning-to-rank query optimizer",
+    "conclusion": "Lero is a learning-to-rank query optimizer",
+    "contributions": "Lero is a learning-to-rank query optimizer",
+    "key_findings": "Lero is a learning-to-rank query optimizer"
+  }
+}
