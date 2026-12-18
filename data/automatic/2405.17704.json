@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2405.17704",
+  "doi": null,
+  "title": "Consistency Regularisation for Unsupervised Domain Adaptation in Monocular Depth Estimation",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "27c323c8c38067938523b545",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2405.17704v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.17704v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.17704",
+  "source_sha256": "eac935d462935f0ca30ec745eb9163c3a70c5da35d11e9c6bf8273119e908c9a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Unsupervised domain adaptation for monocular depth estimation",
+    "motivation": "to relax the dependence on large annotated image-based depth datasets",
+    "key_insight": "Unsupervised domain adaptation for monocular depth estimation",
+    "contributions": "Unsupervised domain adaptation for monocular depth estimation"
+  }
+}

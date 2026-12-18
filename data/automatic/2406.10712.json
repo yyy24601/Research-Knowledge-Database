@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2406.10712",
+  "doi": null,
+  "title": "Object Detection using Oriented Window Learning Vi-sion Transformer: Roadway Assets Recognition",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "2fb316faa6d1f39a8151a5fb",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2406.10712v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.10712v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.10712",
+  "source_sha256": "5867dc3c856a14f52dda47f2d8796ce9bda5b1b33cd8ed2c3b66a0ab4f243c16",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel method for object detection using OWL-ViT.",
+    "novelty": "Oriented Window Learning Vision Transformer",
+    "key_insight": "Oriented Window Learning Vision Transformer",
+    "contributions": "Oriented Window Learning Vision Transformer",
+    "methodology": "Oriented Window Learning Vision Transformer"
+  }
+}

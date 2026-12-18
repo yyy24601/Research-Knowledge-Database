@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2408.07364",
+  "doi": null,
+  "title": "Robust Active Learning (RoAL): Countering Dynamic Adversaries in Active Learning with Elastic Weight Consolidation",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "regularization"
+  ],
+  "paper_id": "27b70bad7e2d82f0df85939f",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2408.07364v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2408.07364v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2408.07364",
+  "source_sha256": "84055cd50a37411c760a84ab3236911b8568486cf10b65e891a0d18f1569558e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Robust Active Learning (RoAL) is a novel approach designed to address the challenge of developing robust active learning frameworks under dynamic adversarial threats.",
+    "motivation": "To develop robust active learning frameworks against dynamic adversarial threats",
+    "novelty": "Robust Active Learning (RoAL)",
+    "conclusion": "Robust Active Learning (RoAL) is a novel approach designed to address the challenge of developing robust active learning frameworks under dynamic adversarial threats.",
+    "research_gap": "A novel approach designed to address the challenge of developing robust active learning frameworks under dynamic adversarial threats",
+    "key_findings": "Robust Active Learning (RoAL)"
+  }
+}

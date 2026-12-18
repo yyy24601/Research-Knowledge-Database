@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2412.04473",
+  "doi": null,
+  "title": "Take Package as Language: Anomaly Detection Using Transformer",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "301719410acd02e201ffe94b",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2412.04473v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2412.04473v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2412.04473",
+  "source_sha256": "8531864716625a56cb530ebe7e82638e3808c1c4c58e5dbde9ae4a89c3983b0a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "NIDS-GPT is a GPT-based causal language model for network intrusion detection.",
+    "conclusion": "NIDS-GPT achieves 100% accuracy under extreme imbalance conditions"
+  }
+}

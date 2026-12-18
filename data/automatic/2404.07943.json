@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2404.07943",
+  "doi": null,
+  "title": "A Pretraining-Finetuning Computational Framework for Material Homogenization",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "2f62eb56516ad93756bf8300",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2404.07943v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.07943v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.07943",
+  "source_sha256": "1b6843fead351bb140d9ade682a9ffd7c27c604ef74bd67671176376047dd411",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to address computational resources",
+    "research_gap": "Traditional numerical homogenization methods"
+  }
+}

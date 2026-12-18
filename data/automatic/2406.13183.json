@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2406.13183",
+  "doi": null,
+  "title": "Communication-Efficient and Privacy-Preserving Decentralized Meta-Learning",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "meta-learning"
+  ],
+  "paper_id": "25a5059e3388579d5bd530e9",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2406.13183v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.13183v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.13183",
+  "source_sha256": "05bbcdbd6500b47a4cace0263d98ffe293f8e30f741f02c2bba39900ebd84495",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to reduce communication cost and allow better privacy protection",
+    "key_findings": "LoDMeta has similar meta-learning accuracy as centralized meta-learning algorithms"
+  }
+}

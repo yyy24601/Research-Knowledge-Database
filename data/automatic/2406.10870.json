@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2406.10870",
+  "doi": null,
+  "title": "COOL: Comprehensive Knowledge Enhanced Prompt Learning for Domain Adaptive Few-shot Fake News Detection",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "27f85a0bc85038c306708868",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2406.10870v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.10870v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.10870",
+  "source_sha256": "b3406725b292a106ba339bdb63eb4ffc097bb9d011ba59b702e897f5fcb036ce",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose COOL, a Comprehensive Knowledge Extraction Module for Domain Adaptive Few-Shot Learning.",
+    "conclusion": "COOL is a Comprehensive Knowledge Extraction Module for Domain Adaptive Few-Shot Learning"
+  }
+}

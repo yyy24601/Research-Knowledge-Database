@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2406.18995",
+  "doi": null,
+  "title": "FedMLP: Federated Multi-Label Medical Image Classification under Task Heterogeneity",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "2939166bff60acff031a4d72",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2406.18995v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.18995v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.18995",
+  "source_sha256": "93863e99677145a3047344207fe3727a1935078a174ff3d88524910fccc38a73",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A method for multi-label classification under task heterogeneity",
+    "motivation": "to improve multi-label classification under task heterogeneity",
+    "research_gap": "A two-stage method FedMLP to combat class missing",
+    "contributions": "A novel method for multi-label classification under task heterogeneity",
+    "key_findings": "A novel method for multi-label classification under task heterogeneity"
+  }
+}

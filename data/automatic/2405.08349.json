@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2405.08349",
+  "doi": null,
+  "title": "Model-Free Unsupervised Anomaly Detection Framework in Multivariate Time-Series of Industrial Dynamical Systems",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "27aeb3ae42dac637f7d6c674",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2405.08349v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.08349v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.08349",
+  "source_sha256": "4ff3c357cc67ce0ebd1d160952b3dfefe87b481779202dc5d5ebc0fef391b3fb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A new model-free anomaly detection framework",
+    "key_insight": "model-free anomaly detection framework",
+    "contributions": "A new model-free anomaly detection framework",
+    "methodology": "model-free anomaly detection framework"
+  }
+}

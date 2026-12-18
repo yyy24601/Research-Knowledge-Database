@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2603.08972",
+  "doi": null,
+  "title": "MAcPNN: Mutual Assisted Learning on Data Streams with Temporal Dependence",
+  "year": 2024,
+  "venue": "IEEE International Conference on Big Data (BigData)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "24e95a3accaa194aa7b6539f",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2603.08972v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.08972v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.08972",
+  "source_sha256": "9c736908ee653b4d5edd9b867fc2c9083f20718359ba965dece2fca7e5f7eeef",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A learning paradigm based on Vygotsky's popular theory of cognitive development.",
+    "research_question": "The use of Mutual Assisted Learning",
+    "motivation": "to improve performance and reuse others' knowledge",
+    "conclusion": "The proposed learning paradigm is based on Vygotsky's popular Sociocultural Theory of Cognitive Development."
+  }
+}

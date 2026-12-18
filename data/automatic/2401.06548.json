@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2401.06548",
+  "doi": null,
+  "title": "Enhancing Consistency and Mitigating Bias: A Data Replay Approach for Incremental Learning",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "266c2f1a107bbe283e30e2a5",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2401.06548v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2401.06548v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2401.06548",
+  "source_sha256": "2af00d604ac8ff9dfc9ac3905ba51578b041a54caa283f5377dbc89adcd6be13",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new loss function that reduces inconsistency between inverted and real data."
+  }
+}

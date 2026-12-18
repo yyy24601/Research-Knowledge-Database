@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2405.10890",
+  "doi": null,
+  "title": "A Versatile Framework for Analyzing Galaxy Image Data by Implanting Human-in-the-loop on a Large Vision Model",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "25eb109494b52e249fc37217",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2405.10890v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.10890v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.10890",
+  "source_sha256": "a9e946f1162ea7f563480f9191e1117482bbe3b93a29a0a2b035f3b6b606d6c4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "a framework for general analysis of galaxy images",
+    "research_question": "a framework for general analysis of galaxy images",
+    "motivation": "to overcome the issue",
+    "novelty": "a few-shot learning capabilities and versatile adaptability",
+    "key_insight": "A framework for general analysis of galaxy images",
+    "contributions": "A framework for general analysis of galaxy images",
+    "methodology": "A large vision model plus downstream tasks",
+    "key_findings": "a framework for general analysis of galaxy images"
+  }
+}

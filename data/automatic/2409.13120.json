@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2409.13120",
+  "doi": null,
+  "title": "Are Large Language Models Good Essay Graders?",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "2fa7857d3eadf7fea6ad2d18",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2409.13120v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.13120v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.13120",
+  "source_sha256": "3b5f860ffa49de60a5a6218f63a5c709419833f502966fd7912f9fd0a1365363",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We evaluate the effectiveness of large language models in assessing essay quality, focusing on their alignment with human grading.",
+    "conclusion": "We evaluate the effectiveness of Large Language Models in assessing essay quality, focusing on their alignment with human grading."
+  }
+}

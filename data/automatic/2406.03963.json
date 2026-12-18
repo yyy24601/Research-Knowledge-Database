@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2406.03963",
+  "doi": null,
+  "title": "A + B: A General Generator-Reader Framework for Optimizing LLMs to Unleash Synergy Potential",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "28713582c53a4b858e8dc2dc",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2406.03963v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.03963v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.03963",
+  "source_sha256": "5202296aab0628110296d1808389effd18ee4b1761dfdca0843e09129e523d3d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to supplement necessary knowledge"
+  }
+}

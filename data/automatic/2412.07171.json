@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2412.07171",
+  "doi": null,
+  "title": "Breaking the Stage Barrier: A Novel Single-Stage Approach to Long Context Extension for Large Language Models",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "25cf92c776756164a50d02e6",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2412.07171v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2412.07171v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2412.07171",
+  "source_sha256": "c131ed46d28bc9536fe07ceb15803fc1e6119a5415bc91826d9331e155210f62",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Head-Adaptive Rotary Position Encoding",
+    "motivation": "to train large language models with long context modeling capabilities",
+    "key_insight": "Head-Adaptive Rotary Position Encoding",
+    "contributions": "Head-Adaptive Rotary Position Encoding",
+    "methodology": "Head-Adaptive Rotary Position Encoding"
+  }
+}

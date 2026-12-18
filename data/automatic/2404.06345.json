@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2404.06345",
+  "doi": null,
+  "title": "AgentsCoDriver: Large Language Model Empowered Collaborative Driving with Lifelong Learning",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "28fe3c1b1d3e923d46efab3f",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2404.06345v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.06345v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.06345",
+  "source_sha256": "a1e48f3568cdb36ea7a7d0e1472e71ffab8bc5dee45faea206d3085b272a489d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel framework for collaborative driving",
+    "motivation": "to enable multiple vehicles to conduct collaborative driving"
+  }
+}

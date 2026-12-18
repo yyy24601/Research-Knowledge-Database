@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2411.06911",
+  "doi": "10.1007/978-3-031-87756-8_26",
+  "title": "Gaussian Process Emulators for Few-Shot Segmentation in Cardiac MRI",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "2392964a2ff51f85a9197dff",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2411.06911v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2411.06911v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2411.06911",
+  "source_sha256": "59c4a1c9fc788dc3e59acb687b361d9a23e6732c098222873ab3fa2654db6193",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve data integration from a support set"
+  }
+}

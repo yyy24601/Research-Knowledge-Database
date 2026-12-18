@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2406.08830",
+  "doi": null,
+  "title": "Center-Sensitive Kernel Optimization for Efficient On-Device Incremental Learning",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "22699b329758f238ab7edad4",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2406.08830v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.08830v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.08830",
+  "source_sha256": "1d2ac304ce10c561d3d133f45d5818a52d87e34a0ae401ad27eef287b067761a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A simple but effective on-device incremental learning framework.",
+    "research_problem": "On-device incremental learning constrained in limited computation resource",
+    "research_question": "A simple but effective on-device incremental learning framework",
+    "motivation": "to facilitate the evolution of edge intelligence in ever-changing environments",
+    "novelty": "A center-sensitive kernel optimization framework",
+    "conclusion": "We propose a simple but effective on-device incremental learning framework.",
+    "research_gap": "A simple but effective edge-friendly incremental learning framework",
+    "key_insight": "A center-sensitive kernel optimization framework",
+    "contributions": "A simple but effective on-device incremental learning framework",
+    "methodology": "A simple but effective on-device incremental learning framework"
+  }
+}

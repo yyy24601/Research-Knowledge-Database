@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2407.00081",
+  "doi": null,
+  "title": "Semantic Revolution from Communications to Orchestration for 6G: Challenges, Enablers, and Research Directions",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "27de24a9fc2e441e016e7984",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2407.00081v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.00081v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.00081",
+  "source_sha256": "2a4f94015772c5bf814b4525fbf4d604547301cc04030b988f3469d6060acf40",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A framework for the management of knowledge bases in 6G networks.",
+    "research_problem": "Knowledge Base Management And Orchestration",
+    "motivation": "to bridge the gap in existing literature",
+    "conclusion": "A proof-of-concept",
+    "key_insight": "Knowledge Base Management And Orchestration",
+    "contributions": "Knowledge Base Management And Orchestration",
+    "methodology": "Knowledge Base Management And Orchestration",
+    "key_findings": "Knowledge Base Management And Orchestration"
+  }
+}

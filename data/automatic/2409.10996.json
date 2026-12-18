@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2409.10996",
+  "doi": null,
+  "title": "GINTRIP: Interpretable Temporal Graph Regression using Information bottleneck and Prototype-based method",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "information-theory",
+    "multi-task-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "22cbe626c1df96fd4a5d4482",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2409.10996v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.10996v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.10996",
+  "source_sha256": "e72c47d3b429c25ecf12e7438622b39df5e94865a0ce6edf844c194db486feda",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel approach to interpretability of temporal graph regression models.",
+    "research_problem": "Graph Interpretability in Temporal Regression",
+    "motivation": "to enhance interpretability of temporal graph regression models",
+    "key_insight": "Graph INterpretability in Temporal Regression task using Information bottleneck and Prototype framework",
+    "contributions": "Graph INterpretability in Temporal Regression"
+  }
+}

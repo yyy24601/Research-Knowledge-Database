@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2411.08449",
+  "doi": null,
+  "title": "Towards Evaluating Large Language Models for Graph Query Generation",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "2b4a60200ada29139012874e",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2411.08449v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2411.08449v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2411.08449",
+  "source_sha256": "4ccb7893168f356b173a9fc1c4fc7cafc1a7eefc4266e1c5b46dc397274666e9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A comparative study of LLM-driven query generation for graph databases.",
+    "research_problem": "Claude Sonnet 3.5 outperforms its counterparts in this specific domain",
+    "research_question": "Claude Sonnet 3.5 outperforms its counterparts in this specific domain",
+    "motivation": "Claude Sonnet 3.5 outperforms its counterparts in this specific domain",
+    "novelty": "Claude Sonnet 3.5 outperforms its counterparts in this specific domain",
+    "conclusion": "Claude Sonnet 3.5 outperforms its counterparts in this specific domain",
+    "research_gap": "Claude Sonnet 3.5 outperforms its counterparts in this specific domain",
+    "key_insight": "Claude Sonnet 3.5 outperforms its counterparts in this specific domain",
+    "contributions": "Claude Sonnet 3.5 outperforms its counterparts in this specific domain",
+    "methodology": "Claude Sonnet 3.5 outperforms its counterparts in this specific domain",
+    "key_findings": "Claude Sonnet 3.5 outperforms its counterparts in this specific domain",
+    "future_work": "Claude Sonnet 3.5 outperforms its counterparts in this specific domain"
+  }
+}

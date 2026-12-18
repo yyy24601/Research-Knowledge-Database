@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2403.14683",
+  "doi": null,
+  "title": "A Moral Imperative: The Need for Continual Superalignment of Large Language Models",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "2bada74058a481202671941a",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2403.14683v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.14683v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.14683",
+  "source_sha256": "efacc1feecd468245a6bf05b01dc1eb3a7c68fcd5012f049401c2d29490e430e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "The challenges associated with achieving life-long superalignment in AI systems",
+    "motivation": "to explore potential strategies to address and possibly mitigate these alignment discrepancies",
+    "conclusion": "Exploring potential strategies to address and possibly mitigate these alignment discrepancies"
+  }
+}

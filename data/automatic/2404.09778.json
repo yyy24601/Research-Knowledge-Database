@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2404.09778",
+  "doi": null,
+  "title": "The Devil is in the Few Shots: Iterative Visual Knowledge Completion for Few-shot Learning",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "2a9c5b63b3171bec289f22e6",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2404.09778v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.09778v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.09778",
+  "source_sha256": "2657d45ad87dab58c4868168ebe353e78d09ac9f65126531592342459922cc8d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Iterative Visual Knowledge CompLetion",
+    "research_question": "Iterative Visual Knowledge CompLetion",
+    "motivation": "Iterative Visual Knowledge Completion",
+    "novelty": "Iterative Visual Knowledge CompLetion",
+    "conclusion": "Iterative Visual Knowledge CompLetion",
+    "research_gap": "Iterative Visual Knowledge CompLetion",
+    "key_insight": "Iterative Visual Knowledge CompLetion",
+    "contributions": "Iterative Visual Knowledge Completion",
+    "methodology": "Iterative Visual Knowledge CompLetion",
+    "key_findings": "Iterative Visual Knowledge CompLetion"
+  }
+}

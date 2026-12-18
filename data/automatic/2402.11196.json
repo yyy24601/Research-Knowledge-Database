@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2402.11196",
+  "doi": null,
+  "title": "Maintaining Adversarial Robustness in Continuous Learning",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "246ac39fdf0c112833466183",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2402.11196v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.11196v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.11196",
+  "source_sha256": "4285d82c507a25fb1db32888709fbc4b3c8b148b3d59fc705aa5aa8b66aac006",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "contributions": "Improved neural networks' robust continual learning capability"
+  }
+}

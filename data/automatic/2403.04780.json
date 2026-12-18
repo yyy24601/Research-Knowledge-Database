@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2403.04780",
+  "doi": null,
+  "title": "Graph-oriented Instruction Tuning of Large Language Models for Generic Graph Mining",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "268b6ee56a317cf0787f3645",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2403.04780v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.04780v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.04780",
+  "source_sha256": "ba4b8697ff9d541fcf3a594c187272fd9ff98a98f8fe39813d56c4c1428728f5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a framework for graph mining that integrates the strengths of GNNs and LLMs into a single model for graph mining across tasks and datasets.",
+    "motivation": "to train a single model to simultaneously handle diverse tasks and datasets",
+    "research_gap": "A novel framework for graph mining"
+  }
+}

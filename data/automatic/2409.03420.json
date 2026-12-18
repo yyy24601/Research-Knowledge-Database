@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2409.03420",
+  "doi": null,
+  "title": "mPLUG-DocOwl2: High-resolution Compressing for OCR-free Multi-page Document Understanding",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "compression"
+  ],
+  "paper_id": "2a2c2d1139cb8d2715bb1275",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2409.03420v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.03420v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.03420",
+  "source_sha256": "7cff3d9f41fc3688eab2e5693544117bc19a1bd939ceeb9c3c11f0250d4505cc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "High-resolution DocCompressor module to compress high-resolution document images into 324 tokens, guided by low-resolution global visual features.",
+    "research_problem": "High-resolution document understanding",
+    "motivation": "to improve multi-page document comprehension",
+    "novelty": "High-resolution DocCompressor module",
+    "conclusion": "DocCompressor improves multi-page document comprehension performance and balances token efficiency and question-answering performance",
+    "research_gap": "High-resolution document images",
+    "key_insight": "High-resolution DocCompressor module",
+    "contributions": "High-resolution DocCompressor module"
+  }
+}

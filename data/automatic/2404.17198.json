@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2404.17198",
+  "doi": "10.1109/tvt.2024.3382309",
+  "title": "Beyond Imitation: A Life-long Policy Learning Framework for Path Tracking Control of Autonomous Driving",
+  "year": 2024,
+  "venue": "IEEE Transactions on Vehicular Technology",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "280abaec51e54df05f8d39a7",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2404.17198v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.17198v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.17198",
+  "source_sha256": "3680e6128ebf7be5dff7fd4f13ce19feaf539fb239a99b144c37819d5b34820a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel lifelong policy learning framework is proposed to improve the performance of imitation learning-based control methods.",
+    "research_problem": "A lifelong policy learning framework",
+    "research_question": "A lifelong policy learning framework",
+    "motivation": "To alleviate the above problems of IL-based policies",
+    "conclusion": "A lifelong policy learning framework is proposed to alleviate the above problems of IL-based policies.",
+    "contributions": "A lifelong policy learning framework"
+  }
+}

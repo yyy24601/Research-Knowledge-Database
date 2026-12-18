@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2406.03285",
+  "doi": "10.1109/ccgrid59990.2024.00036",
+  "title": "Efficient Data-Parallel Continual Learning with Asynchronous Distributed Rehearsal Buffers",
+  "year": 2024,
+  "venue": "IEEE 24th International Symposium on Cluster, Cloud and Internet Computing (CCGrid)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "273303581865b7a7849f5e2e",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2406.03285v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.03285v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.03285",
+  "source_sha256": "f7c74a88a8b7fd39a221b2aa943c9028066a263b815884877bc5d9b60ccef547",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Rehearsal-based continual learning",
+    "motivation": "to improve performance and scalability",
+    "key_insight": "Rehearsal-based continual learning",
+    "contributions": "Rehearsal-based continual learning"
+  }
+}

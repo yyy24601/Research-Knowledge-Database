@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2401.05159",
+  "doi": "10.1109/embc53108.2024.10781852",
+  "title": "Derm-T2IM: Harnessing Synthetic Skin Lesion Data via Stable Diffusion Models for Enhanced Skin Disease Classification using ViT and CNN",
+  "year": 2024,
+  "venue": "46th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "284f85d52b178466381fe10c",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2401.05159v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2401.05159v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2401.05159",
+  "source_sha256": "54d0f717a46183ae606453a931a7ee65a7640dae83a241c0b28f20b1cd102c95",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel approach to enhancing the robustness of machine learning model training.",
+    "research_problem": "A strategy for enhancing the robustness of machine learning model training",
+    "research_question": "Using Dermatoscopic Synthetic Data",
+    "motivation": "Enhanced data transformation techniques",
+    "novelty": "A strategy for enhancing the robustness of machine learning model training",
+    "key_insight": "A strategy for enhancing the robustness of machine learning model training",
+    "contributions": "Enhanced Data Transformation Techniques",
+    "methodology": "A strategy for enhancing the robustness of machine learning model training",
+    "key_findings": "Enhanced data transformation techniques"
+  }
+}

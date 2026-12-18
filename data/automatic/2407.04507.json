@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2407.04507",
+  "doi": "10.1109/isbi56570.2024.10635527",
+  "title": "Few-Shot Airway-Tree Modeling using Data-Driven Sparse Priors",
+  "year": 2024,
+  "venue": "IEEE International Symposium on Biomedical Imaging (ISBI)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "2a7e712624322d29d67d0f09",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2407.04507v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.04507v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.04507",
+  "source_sha256": "389555a47fe75480025226c567cf26fe0f838b87cf37e343c85b3fe61a4065d1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We train sparse image representations in a sparse sparse sparse sparse sparse sparse sparse sparse sparse sparse sparse sparse spar",
+    "research_problem": "supervised Deep Learning (DL) segmentation models",
+    "research_question": "We train sparse priors in a supervised segmentation pipeline to enhance airways efficiently in lung CT scans.",
+    "motivation": "to enhance the performance of supervised Deep Learning (DL) models",
+    "novelty": "We train sparse priors in a standard supervised segmentation pipeline to enhance the performance of DL models",
+    "conclusion": "We train sparse priors in a supervised segmentation pipeline to enhance the performance of supervised Deep Learning models.",
+    "key_findings": "We train sparse priors in a supervised segmentation pipeline to enhance the performance of DL models"
+  }
+}

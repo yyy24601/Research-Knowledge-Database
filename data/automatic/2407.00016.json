@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2407.00016",
+  "doi": null,
+  "title": "AdaBridge: Dynamic Data and Computation Reuse for Efficient Multi-task DNN Co-evolution in Edge Systems",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "260f7b5463784e7a819206f3",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2407.00016v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.00016v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.00016",
+  "source_sha256": "43156ab95c878e5f2c39c233b6c6789cefd53d56cc09b5ca8e13f4281d84177b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to fill up this gap",
+    "novelty": "AdaBridge achieves 11% average accuracy gain upon individual evolution baselines",
+    "conclusion": "AdaBridge achieves 11% average accuracy gain upon individual evolution baselines",
+    "key_findings": "AdaBridge achieves 11% average accuracy gain upon individual evolution baselines"
+  }
+}

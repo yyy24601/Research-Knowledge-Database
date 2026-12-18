@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2403.16707",
+  "doi": null,
+  "title": "One-Shot Domain Incremental Learning",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "domain-il"
+  ],
+  "paper_id": "2fc0abc4c3760111e564a3cc",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2403.16707v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.16707v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.16707",
+  "source_sha256": "78be2e1d2fbb03868af1d98f280ae45ef554fb6c2188c1837e2f777ddc3d766c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a technique for one-shot DIL that is based on batch normalization layers.",
+    "motivation": "to evaluate the effectiveness of one-shot DIL",
+    "research_gap": "existing DIL methods do not work well in one-shot DIL"
+  }
+}

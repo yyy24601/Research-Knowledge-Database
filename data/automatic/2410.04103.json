@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2410.04103",
+  "doi": null,
+  "title": "A Learning Rate Path Switching Training Paradigm for Version Updates of Large Language Models",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "22eec156522fccfd739b2675",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2410.04103v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2410.04103v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2410.04103",
+  "source_sha256": "c421b6d182b1e6d80a6ac6f95b33354138206ad5cdd8bfdb28e183102655de5d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a learning rate path switching training paradigm for version updates of large language models.",
+    "research_problem": "We propose a learning rate path switching training paradigm for version updates of LLMs.",
+    "research_question": "We propose a learning rate path switching training paradigm.",
+    "motivation": "to improve the performance and training cost gap of version updates of LLMs",
+    "novelty": "We propose a learning rate path switching training paradigm.",
+    "conclusion": "We propose a learning rate path switching training paradigm for version updates of LLMs.",
+    "key_insight": "Learning rate path switching training paradigm",
+    "contributions": "Learning rate path switching training paradigm",
+    "methodology": "Learning rate path switching training paradigm",
+    "key_findings": "We propose a learning rate path switching training paradigm."
+  }
+}
