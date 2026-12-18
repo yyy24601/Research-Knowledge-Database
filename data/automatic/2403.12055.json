@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2403.12055",
+  "doi": "10.1109/cbms58004.2023.00337",
+  "title": "Deep learning based detection of collateral circulation in coronary angiographies",
+  "year": 2023,
+  "venue": "IEEE 36th International Symposium on Computer-Based Medical Systems (CBMS)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "0425ef83e3a234a421c2700a",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2403.12055v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.12055v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.12055",
+  "source_sha256": "6c6c74ac75f06f8d0652a55e79d9b67ac35cad54a2539a579cfb1ab43e52410c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel deep learning based method to detect coronary collateral circulation in angiographic images.",
+    "research_problem": "A novel deep learning based method to detect coronary collateral circulation in angiographic images",
+    "research_question": "A novel deep learning based method to detect coronary collateral circulation in angiographic images",
+    "motivation": "A novel deep learning based method to detect coronary collateral circulation in angiographic images",
+    "novelty": "A novel deep learning based method to detect coronary collateral circulation in angiographic images",
+    "conclusion": "We propose a novel deep learning based method to detect coronary collateral circulation in angiographic images.",
+    "key_insight": "A novel deep learning based method to detect coronary collateral circulation in angiographic images",
+    "contributions": "A novel deep learning based method to detect coronary collateral circulation in angiographic images",
+    "methodology": "A novel deep learning based method to detect coronary collateral circulation in angiographic images",
+    "key_findings": "A novel deep learning based method to detect coronary collateral circulation in angiographic images"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2303.13113",
+  "doi": null,
+  "title": "AdaCL:Adaptive Continual Learning",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "05b307cf3d67885f0a63696a",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2303.13113v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.13113v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.13113",
+  "source_sha256": "a2140462473200eed3bf9fe4ac8faf089487854c926f91cffc1929182a18c7de",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "The necessity of hyperparameter adaptivity' in Class-Incremental Learning",
+    "motivation": "to improve accuracy, forgetting and memory"
+  }
+}

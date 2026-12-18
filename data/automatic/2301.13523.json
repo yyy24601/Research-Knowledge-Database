@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2301.13523",
+  "doi": null,
+  "title": "Towards Better Quality of Experience in HTTP Adaptive Streaming",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "0117cccbc272d4bcae1f3049",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2301.13523v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2301.13523v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2301.13523",
+  "source_sha256": "74ec4065b76bd6f29a16b5127227a511b3125f631329f0bb6003bf1bb17eda5d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "a reevaluation of the effect of stalling events in QoE research",
+    "novelty": "stalling events do not result in the worst degradation of QoE",
+    "conclusion": "stalling events do not result in the worst degradation of QoE",
+    "contributions": "reevaluation of the effect of stalling events in QoE research",
+    "methodology": "Adaptive Bitrate (ABR) algorithms",
+    "key_findings": "stalling events do not result in the worst degradation of QoE"
+  }
+}

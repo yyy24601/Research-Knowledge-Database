@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2402.06247",
+  "doi": null,
+  "title": "Delving into Parameter-Efficient Fine-Tuning in Code Change Learning: An Empirical Study",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "fbf8e31a6ae4addb79f4f058",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2402.06247v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.06247v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.06247",
+  "source_sha256": "46f2946d733d3e77e13b17462ca7228a56d9dfc475df349291fad2dda1333da3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Parameter Efficient Fine-Tuning (PEFT)",
+    "research_question": "Parameter Efficient Fine-Tuning (PEFT)",
+    "motivation": "Parameter Efficient Fine-Tuning",
+    "novelty": "Parameter Efficient Fine-Tuning",
+    "conclusion": "Parameter Efficient Fine-Tuning (PEFT) outperforms FMFT in code-change-related tasks",
+    "key_insight": "Parameter Efficient Fine-Tuning",
+    "contributions": "Parameter Efficient Fine-Tuning",
+    "methodology": "Parameter Efficient Fine-Tuning",
+    "key_findings": "Parameter Efficient Fine-Tuning (PEFT) outperforms FMFT in code-change-related tasks"
+  }
+}

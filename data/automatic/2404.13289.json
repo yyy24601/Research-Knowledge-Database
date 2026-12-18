@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2404.13289",
+  "doi": null,
+  "title": "Double Mixture: Towards Continual Event Detection from Speech",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "fd5118da998e217bb1651477",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2404.13289v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.13289v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.13289",
+  "source_sha256": "4b8d9cc073b888f9e924627177f7deda689c0870ded54f8bf40ac300c74777b0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel method, 'Double Mixture', addresses the challenges of catastrophic forgetting and effective disentanglement.",
+    "research_problem": "Continuous event detection from speech",
+    "research_question": "The challenge of catastrophic forgetting and effective disentanglement",
+    "motivation": "to address the challenges of catastrophic forgetting and effective disentanglement",
+    "conclusion": "We propose a novel method, 'Double Mixture'",
+    "key_insight": "Continuous event detection from speech",
+    "contributions": "A novel method, 'Double Mixture'",
+    "methodology": "Continuous event detection from speech",
+    "key_findings": "A novel method, 'Double Mixture'"
+  }
+}

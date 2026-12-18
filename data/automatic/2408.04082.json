@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2408.04082",
+  "doi": "10.3389/fphy.2024.1472759",
+  "title": "Design, Construction, and Test of Compact, Distributed-Charge, X-Band Accelerator Systems that Enable Image-Guided, VHEE FLASH Radiotherapy",
+  "year": 2024,
+  "venue": "Frontiers in Physics",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "ffc63092504191146b5a7a1c",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2408.04082v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2408.04082v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2408.04082",
+  "source_sha256": "5741f25aed07ba4f9ab7043cc152dd6a3550834899499a9912efc1fe4c3a0bef",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A compact distributed charge accelerator system capable of producing laser-Compton x-rays and VHEEs.",
+    "research_problem": "Laser-Compton x-ray systems",
+    "methodology": "X-band RF accelerator structures"
+  }
+}

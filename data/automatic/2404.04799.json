@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2404.04799",
+  "doi": null,
+  "title": "Few-Shot Object Detection: Research Advances and Challenges",
+  "year": 2024,
+  "venue": "Information Fusion",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "fa675b87eda86fcc70a83400",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2404.04799v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.04799v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.04799",
+  "source_sha256": "7f07f8df3a77c1a0fe57ce4080f92c60a1e193bee6ce30cb5a196ad4928cf8fc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A comprehensive survey of the recent advances in the field of few-shot object detection.",
+    "research_problem": "Few-shot object detection",
+    "motivation": "to explore the potential value of few-shot object detection",
+    "novelty": "A comprehensive survey to review the significant advances in the field of few-shot object detection in recent years and summarize the existing challenges and solutions.",
+    "conclusion": "A comprehensive survey to review the significant advances in the field of few-shot object detection in recent years and summarize the existing challenges and solutions.",
+    "key_insight": "Few-shot object detection",
+    "contributions": "A comprehensive survey to review the significant advances in the field of few-shot object detection",
+    "methodology": "Few-shot object detection",
+    "key_findings": "A comprehensive survey of the recent advances in the field of few-shot object detection"
+  }
+}

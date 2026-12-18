@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2401.15468",
+  "doi": null,
+  "title": "Large Language Model for Vulnerability Detection: Emerging Results and Future Directions",
+  "year": 2024,
+  "venue": "Proceedings of the  ACM/IEEE 44th International Conference on Software Engineering: New Ideas and Emerging Results",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "ff0d89e4cd5d5e272daa785b",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2401.15468v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2401.15468v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2401.15468",
+  "source_sha256": "5cc805c8df5e48b79768b2ea4c44fa84335bd72af0d7eca99c855d6293f5a74b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A state-of-the-art LLM for vulnerability detection.",
+    "motivation": "to explore the effectiveness of large pre-trained language models",
+    "conclusion": "The effectiveness of Large Pre-Trained Language Models in detecting software vulnerabilities is largely unexplored.",
+    "key_insight": "A state-of-the-art vulnerability detection approach",
+    "contributions": "Effectiveness of Large Pre-Trained Language Models in Detecting Software Vulnerabilities",
+    "methodology": "GPT-3.5 and GPT-4",
+    "key_findings": "GPT-3.5 outperformed the state-of-the-art"
+  }
+}

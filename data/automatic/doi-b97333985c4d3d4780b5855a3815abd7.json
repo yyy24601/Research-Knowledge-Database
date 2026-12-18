@@ -1,0 +1,31 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/pacrim61180.2024.10690192",
+  "title": "Continual Federated Learning for Dynamic Data Environments",
+  "year": 2024,
+  "venue": "IEEE Pacific Rim Conference on Communications, Computers and Signal Processing (PACRIM)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "fdb6dbf27dad7cf6c990aa57",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://www.semanticscholar.org/paper/5de8e7bac8c307f3c00519e92f2f0dad470b4a4c",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/5de8e7bac8c307f3c00519e92f2f0dad470b4a4c",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "5de8e7bac8c307f3c00519e92f2f0dad470b4a4c",
+  "source_sha256": "756f945f35a74548dcf33c4671441db78e764c07b673a3212b13e9d105c97e5f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A federated learning framework for image classification",
+    "motivation": "to improve a global model for classification purposes",
+    "novelty": "incorporating continual learning into federated learning",
+    "conclusion": "incorporating continual learning into federated learning"
+  }
+}

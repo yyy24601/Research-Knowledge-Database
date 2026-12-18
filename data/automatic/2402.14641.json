@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2402.14641",
+  "doi": null,
+  "title": "Object permanence in newborn chicks is robust against opposing evidence",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "f9c001dd181d0229983b74f4",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2402.14641v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.14641v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.14641",
+  "source_sha256": "edba140ae522f2d4b6a1e5cf6e89c8cc9c3ad662b2887cfa0b2d585125ccb71d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A controlled-rearing experiment on newborn chicks.",
+    "motivation": "to explore the nature of initial knowledge",
+    "conclusion": "The object permanence of chicks develops prenatally and is robust to change",
+    "contributions": "object permanence develops prenatally",
+    "key_findings": "object permanence develops prenatally"
+  }
+}

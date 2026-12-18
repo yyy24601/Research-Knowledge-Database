@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2405.01349",
+  "doi": null,
+  "title": "Position: Towards Resilience Against Adversarial Examples",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "feb6e721fdb9734162d61e91",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2405.01349v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.01349v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.01349",
+  "source_sha256": "94504ffbee9d91636346dfc9f2a5beaa4282de4e0f8f3985f4eced3dfdbe639f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a subproblem of adversarial resilience, which we call continual adaptive robustness.",
+    "motivation": "to develop adversarial defense algorithms that are adversarially resilient",
+    "key_insight": "A defense algorithm that is adversarially resilient",
+    "contributions": "A defense that is adversarially resilient",
+    "methodology": "A defense algorithm that is adversarially resilient",
+    "key_findings": "A subproblem of adversarial resilience"
+  }
+}

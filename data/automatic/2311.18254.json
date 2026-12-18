@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2311.18254",
+  "doi": null,
+  "title": "Sketch Input Method Editor: A Comprehensive Dataset and Methodology for Systematic Input Recognition",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "021538a7cab9dc1b3367c7b3",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2311.18254v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2311.18254v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2311.18254",
+  "source_sha256": "bf05de1112e068a168a6cff7b3e01edaff0cfa96bdc73e449fea9d46d16405f9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A Sketch Input Method Editor for C4I",
+    "research_problem": "Sketch Input Method Editor",
+    "research_question": "Sketch Input Method Editor",
+    "motivation": "A promising modality for human-computer interaction",
+    "conclusion": "A Sketch Input Method Editor (SketchIME)",
+    "research_gap": "ASKING INTO AN APPLICATION FOR A C4I SYSTEM",
+    "key_insight": "Sketch Input Method Editor",
+    "contributions": "Sketch Input Method Editor",
+    "methodology": "Sketch Input Method Editor",
+    "key_findings": "A Sketch Input Method Editor"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2305.11979",
+  "doi": null,
+  "title": "A Weak Supervision Approach for Few-Shot Aspect Based Sentiment",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "0087958e78befd7f75d5c992",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2305.11979v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.11979v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.11979",
+  "source_sha256": "7ece5294d5a004f1ab420b87300858a5abbdf01eeda15710a940e6fdd770bdc9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "methodology": "A pipeline approach to construct a noisy ABSA dataset"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2406.16797",
+  "doi": null,
+  "title": "Lottery Ticket Adaptation: Mitigating Destructive Interference in LLMs",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "f5902274f0ad3a98e81b4e15",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2406.16797v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.16797v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.16797",
+  "source_sha256": "11fbf20bf236efaccae202501b671551622591c79aae35618cd268a726827070",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "We propose Lottery Ticket Adaptation (LoTA)",
+    "motivation": "to mitigate catastrophic forgetting",
+    "novelty": "We propose Lottery Ticket Adaptation (LoTA)",
+    "conclusion": "We propose Lottery Ticket Adaptation (LoTA)",
+    "research_gap": "suited to multi-task adaptation",
+    "key_findings": "We propose Lottery Ticket Adaptation (LoTA)"
+  }
+}

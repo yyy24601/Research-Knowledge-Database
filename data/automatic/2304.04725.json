@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2304.04725",
+  "doi": null,
+  "title": "Machine learning one-dimensional spinless trapped fermionic systems with neural-network quantum states",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "059ca4fd8030f326d905352e",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2304.04725v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2304.04725v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2304.04725",
+  "source_sha256": "cacebc36966902f1a8a4b0cd44b617fcc589e5ec1e1efd47a7ccd6d11dd79160",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "The neural quantum state"
+  }
+}

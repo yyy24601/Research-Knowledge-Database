@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2505.03746",
+  "doi": "10.1109/snams64316.2024.10883785",
+  "title": "Promoting Security and Trust on Social Networks: Explainable Cyberbullying Detection Using Large Language Models in a Stream-Based Machine Learning Framework",
+  "year": 2024,
+  "venue": "11th International Conference on Social Networks Analysis, Management and Security (SNAMS)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "fc772e8dad203236c1fedcd4",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2505.03746v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.03746v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.03746",
+  "source_sha256": "591b701cb78577c7b0e6058fdd01a15470f87c7ab72ad64653320d0b7f33359a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "contributions": "A real-time solution for cyberbullying detection",
+    "methodology": "stream-based Machine Learning (ML) models",
+    "key_findings": "generative Artificial Intelligence (AI)"
+  }
+}

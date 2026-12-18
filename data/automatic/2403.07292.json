@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2403.07292",
+  "doi": null,
+  "title": "Continual All-in-One Adverse Weather Removal with Knowledge Replay on a Unified Network Structure",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "replay"
+  ],
+  "paper_id": "f87b5e6cab102ad39ab07f17",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2403.07292v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.07292v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.07292",
+  "source_sha256": "0a11ddbd4464a3f6b3f6cb66d0c25dd471290ec1f5f173110f2ccd6101efd5f5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel continual learning framework with effective knowledge distillation mechanism on a unified network structure.",
+    "research_problem": "continual all-in-one adverse weather removal task",
+    "research_question": "continual all-in-one adverse weather removal task",
+    "motivation": "to address the challenge of continual all-in-one adverse weather removal",
+    "key_insight": "effective knowledge distillation mechanism",
+    "methodology": "effective knowledge distillation mechanism",
+    "key_findings": "Effective knowledge distillation mechanism"
+  }
+}

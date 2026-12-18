@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2409.16807",
+  "doi": null,
+  "title": "A Few Hypocrites: Few-Shot Learning and Subtype Definitions for Detecting Hypocrisy Accusations in Online Climate Change Debates",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "fc33c8d0f94e802f0be52660",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2409.16807v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.16807v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.16807",
+  "source_sha256": "7a46553decf7e8fe87f88eeb25e49f7ed1497d8c293afd0497334606a836f0f9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to identify hypocrisy accusations"
+  }
+}

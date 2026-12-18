@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2305.13892",
+  "doi": null,
+  "title": "Failure-Sentient Composition For Swarm-Based Drone Services",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "0272a1a82e12d6e3855ed5fa",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2305.13892v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.13892v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.13892",
+  "source_sha256": "95c3a820307e3451cf95cd66039f3809e96578a44e41f105a52f63e24cb45fc5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel failure-sentient framework for swarm-based drone delivery services.",
+    "research_problem": "A novel failure-sentient framework for swarm-based drone delivery services",
+    "research_question": "A novel failure-sentient framework for swarm-based drone delivery services",
+    "motivation": "A novel failure-sentient framework for swarm-based drone delivery services",
+    "novelty": "A novel failure-sentient framework for swarm-based drone delivery services",
+    "research_gap": "A novel failure-sentient framework for swarm-based drone delivery services",
+    "key_insight": "A novel failure-sentient framework for swarm-based drone delivery services",
+    "contributions": "A novel failure-sentient framework for swarm-based drone delivery services",
+    "methodology": "A novel failure-sentient framework for swarm-based drone delivery services",
+    "key_findings": "A novel failure-sentient framework for swarm-based drone delivery services"
+  }
+}

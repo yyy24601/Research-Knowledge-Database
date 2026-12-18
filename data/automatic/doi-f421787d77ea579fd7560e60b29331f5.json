@@ -1,0 +1,29 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/vtc2024-fall63153.2024.10757948",
+  "title": "Towards Continual Federated Learning of Monocular Depth for Autonomous Vehicles",
+  "year": 2024,
+  "venue": "IEEE 100th Vehicular Technology Conference (VTC2024-Fall)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "fe13fef088cb3774009f0511",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://www.semanticscholar.org/paper/1f301c7f09c7f2abbf8f151ad40c2f9ba3215dbd",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/1f301c7f09c7f2abbf8f151ad40c2f9ba3215dbd",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "1f301c7f09c7f2abbf8f151ad40c2f9ba3215dbd",
+  "source_sha256": "2e27a8ad2b550e2916872683389ff48d83670c88c5c24c584f57915eae2dcb33",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "ERFedSCDepth is an innovative approach to continuous learning for monocular depth estimation.",
+    "motivation": "to train monocular depth estimators with high effectiveness and efficiency"
+  }
+}

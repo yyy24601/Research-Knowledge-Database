@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2407.12498",
+  "doi": null,
+  "title": "Evaluating Linguistic Capabilities of Multimodal LLMs in the Lens of Few-Shot Learning",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "fbef40cea0af07c1fd2ee7a0",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2407.12498v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.12498v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.12498",
+  "source_sha256": "0458b7efab56c9ab7cd2f3e80db655ad81f078ed991f8d33a8d5dcd4a31f16f4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A comprehensive assessment of state-of-the-art multimodal large language models.",
+    "methodology": "Few-shot In-Context Learning and Chain-of-Thought prompting",
+    "key_findings": "Few-shot In-Context Learning and Chain-of-Thought prompting significantly boost model performance"
+  }
+}

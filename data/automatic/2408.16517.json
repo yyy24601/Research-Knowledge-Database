@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2408.16517",
+  "doi": null,
+  "title": "Adaptive Variational Continual Learning via Task-Heuristic Modelling",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "fcaa2000a9a42ebf8811c1ff",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2408.16517v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2408.16517v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2408.16517",
+  "source_sha256": "42dc81402420984781f998ce06f0dfa53ce6471e5c290ac04b4a446f51a17511",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the performance of continuous learning models"
+  }
+}

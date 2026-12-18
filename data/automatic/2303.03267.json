@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2303.03267",
+  "doi": null,
+  "title": "Evaluating Parameter-Efficient Transfer Learning Approaches on SURE Benchmark for Speech Understanding",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "parameter-efficient",
+    "transfer"
+  ],
+  "paper_id": "0455bfa8c608ff52bee6040e",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2303.03267v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.03267v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.03267",
+  "source_sha256": "9e36d0ec043c134dc617ce3e786754add6f50c1ab44de256e777764f66aa48d4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We introduce a new adapter, ConvAdapter, based on 1D convolution.",
+    "research_problem": "Parameter-efficient transfer learning",
+    "research_question": "Parameter-efficient transfer learning for speech-processing tasks",
+    "motivation": "Parameter-efficient transfer learning",
+    "conclusion": "We introduce ConvAdapter, based on 1D convolution.",
+    "key_insight": "Parameter-efficient transfer learning algorithms",
+    "contributions": "Parameter-efficient transfer learning",
+    "methodology": "A new adapter, ConvAdapter"
+  }
+}

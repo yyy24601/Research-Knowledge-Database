@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2409.05898",
+  "doi": null,
+  "title": "Simplex-enabled Safe Continual Learning Machine",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "fbeb733466b3418755f4fda4",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2409.05898v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.05898v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.05898",
+  "source_sha256": "f54f7228f38ffb0dbba480fa814cab7be1a30c560601f99f2d80e1a513d61853",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A simplex-enabled safe continual learning machine for safety-critical autonomous systems.",
+    "research_question": "The SeC-learning machine",
+    "motivation": "Safety-critical autonomous systems",
+    "conclusion": "The SeC-learning machine is simplex-enabled safe continual learning for safety-critical autonomous systems"
+  }
+}

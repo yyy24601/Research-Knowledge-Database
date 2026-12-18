@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2409.15136",
+  "doi": null,
+  "title": "Learning in memristive electrical circuits",
+  "year": 2024,
+  "venue": "IEEE 63rd Conference on Decision and Control (CDC)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "fdb2fdf5efd9582ca6cf850f",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2409.15136v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.15136v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.15136",
+  "source_sha256": "763a0aef7e21a973520953f79002bf34910734f32a2646de0f0d904e43790c50",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A method for determining the resistance of memristors at a given time.",
+    "research_problem": "A prototypical learning problem",
+    "motivation": "to solve a prototypical learning problem",
+    "key_insight": "A class of memristive circuits called crossbar arrays",
+    "methodology": "a suitable external voltages to the network"
+  }
+}

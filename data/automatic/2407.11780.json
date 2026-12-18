@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2407.11780",
+  "doi": null,
+  "title": "SwitchCIT: Switching for Continual Instruction Tuning",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "f56e7878d86fa015091bdea1",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2407.11780v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.11780v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.11780",
+  "source_sha256": "cd290a6e1c70722adfa741c9f5b2b6558c11dd7a7f3a999c0d8d21311e6a6c05",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A switching mechanism for routing computations to parameter-efficient tuned models.",
+    "motivation": "to optimize continuous instruction learning",
+    "novelty": "a switching mechanism for routing computations to parameter-efficient tuned models",
+    "key_insight": "a switching mechanism for routing computations to parameter-efficient tuned models",
+    "key_findings": "a switching mechanism for routing computations to parameter-efficient tuned models"
+  }
+}

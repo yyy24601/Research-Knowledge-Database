@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2307.00183",
+  "doi": null,
+  "title": "Long-Tailed Continual Learning For Visual Food Recognition",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "044adc754a57050916ee4688",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2307.00183v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2307.00183v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2307.00183",
+  "source_sha256": "a9480d2c2902217ce5f128454911abb62e30ed6124a908044c3af27b2b3a63d7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve generalization ability for instance-rare food classes",
+    "contributions": "A novel end-to-end framework that improves generalization ability for instance-rare food classes"
+  }
+}

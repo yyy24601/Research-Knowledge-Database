@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2408.06567",
+  "doi": null,
+  "title": "AquilaMoE: Efficient Training for MoE Models with Scale-Up and Scale-Out Strategies",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "f7949e97678a1799d5d627bb",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2408.06567v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2408.06567v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2408.06567",
+  "source_sha256": "dea72d9d7ad0a71ca5ed4749d3284e060c92967ab62bcb149c93b76538c2627a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A cutting-edge bilingual 8*16B Mixture of Experts language model"
+  }
+}

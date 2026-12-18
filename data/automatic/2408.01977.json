@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2408.01977",
+  "doi": null,
+  "title": "Label Augmentation for Neural Networks Robustness",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "f8b389a089079d40fa9d0dff",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2408.01977v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2408.01977v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2408.01977",
+  "source_sha256": "e697951af6c4b3522791c9feeb373f9c46c02184f071d8f6484a038ec40804e6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "contributions": "Improves robustness against common and intentional perturbations"
+  }
+}

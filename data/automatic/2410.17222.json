@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2410.17222",
+  "doi": null,
+  "title": "Context-aware Prompt Tuning: Advancing In-Context Learning with Adversarial Methods",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "f8b629d055f9a1e36f55d634",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2410.17222v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2410.17222v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2410.17222",
+  "source_sha256": "6bdc93c922ba4880b4193214baa6afae62d2cc40a4b50449593bae66393603f2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Context-aware Prompt Tuning (CPT) is a method for re-learning large language models.",
+    "research_problem": "Context-aware Prompt Tuning",
+    "research_question": "Context-aware Prompt Tuning",
+    "motivation": "to improve the accuracy across multiple classification tasks",
+    "novelty": "Context-aware Prompt Tuning",
+    "conclusion": "Context-aware Prompt Tuning",
+    "key_insight": "Context-aware Prompt Tuning",
+    "contributions": "Context-aware Prompt Tuning",
+    "methodology": "Context-aware Prompt Tuning",
+    "key_findings": "Context-aware Prompt Tuning"
+  }
+}

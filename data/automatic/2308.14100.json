@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2308.14100",
+  "doi": null,
+  "title": "Rethinking Exemplars for Continual Semantic Segmentation in Endoscopy Scenes: Entropy-based Mini-Batch Pseudo-Replay",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "replay"
+  ],
+  "paper_id": "02dc6892e46c83dfc15ed602",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2308.14100v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2308.14100v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2308.14100",
+  "source_sha256": "0abe8baf70de4004b0bb353d984f9f3aa24a2fdf1c5e812ae5c878461cae4a10",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "catastrophic forgetting in endoscopic image segmentation",
+    "research_question": "We propose a Continuous Learning Method to Address Catastrophic Remembering in Endoscopy Scenes",
+    "motivation": "to solve the problem of catastrophic forgetting in endoscopic image segmentation",
+    "novelty": "We propose a Continuous Learning Method to Address Catastrophic Remembering in Endoscopy Scenes",
+    "research_gap": "We propose a Continuous Learning Method to Address Catastrophic Remembering in Endoscopy Scenes",
+    "key_insight": "Endoscopy Continual Semantic Segmentation",
+    "methodology": "Endoscopy Continual Semantic Segmentation",
+    "key_findings": "We propose a Continuous Learning Method to Address Catastrophic Remembering in Endoscopy Scenes"
+  }
+}

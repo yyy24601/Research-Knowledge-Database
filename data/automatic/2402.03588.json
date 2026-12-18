@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2402.03588",
+  "doi": null,
+  "title": "Continual Domain Adversarial Adaptation via Double-Head Discriminators",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "f5a0ddf080877df3e522bb7a",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2402.03588v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.03588v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.03588",
+  "source_sha256": "e985aa939b54e45ec815ae628dfe8af1fdbaa41cc93ddc5fc3e9aba870514aaa",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A double-head discriminator algorithm",
+    "motivation": "A double-head discriminator algorithm",
+    "novelty": "A double-head discriminator algorithm that is trained on source learning phase",
+    "research_gap": "A double-head discriminator algorithm",
+    "key_insight": "A double-head discriminator algorithm",
+    "contributions": "A double-head discriminator algorithm",
+    "methodology": "A double-head discriminator algorithm",
+    "key_findings": "A double-head discriminator algorithm"
+  }
+}
