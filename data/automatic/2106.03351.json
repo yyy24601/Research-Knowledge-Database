@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2106.03351",
+  "doi": null,
+  "title": "Continual Active Learning for Efficient Adaptation of Machine Learning Models to Changing Image Acquisition",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "8e6622f52aca91db08c84316",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2106.03351v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2106.03351v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2106.03351",
+  "source_sha256": "4b86e58832b581a8229ad246df5440f573b29495afa4cb72785998c81ee80acb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A method for continuous active learning on a data stream of medical images.",
+    "research_problem": "Continuous active learning on a data stream of medical images",
+    "research_gap": "Accuracy and reliability of deep learning models",
+    "contributions": "Continuous active learning on a data stream of medical images"
+  }
+}

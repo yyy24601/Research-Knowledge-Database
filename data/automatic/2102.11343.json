@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2102.11343",
+  "doi": null,
+  "title": "Understanding Catastrophic Forgetting and Remembering in Continual Learning with Optimal Relevance Mapping",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "7f4df97073263625d2c85f92",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2102.11343v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2102.11343v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2102.11343",
+  "source_sha256": "d1bfff6341813af34cffa165ede3f0fa4d3d53961a39a45f36212c2ca4f38a37",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel approach to learning a representational overlap that overcomes catastrophic forgetting and remembering.",
+    "research_problem": "Catastrophic forgetting in neural networks",
+    "motivation": "to overcome catastrophic forgetting and remembering"
+  }
+}

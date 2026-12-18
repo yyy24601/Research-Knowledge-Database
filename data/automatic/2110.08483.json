@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2110.08483",
+  "doi": null,
+  "title": "Extremely Simple Streaming Forest",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "79953090678346d616812355",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2110.08483v7",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2110.08483v7",
+  "source_provider": "arxiv",
+  "source_identifier": "2110.08483",
+  "source_sha256": "f0c2306d2bdf24058a7f42c88458a7829046bd2d8fd59f1ccf31efd900d54823",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to overcome the drawbacks of batch mode",
+    "conclusion": "We demonstrate that our approach does not suffer from either of the aforementioned limitations",
+    "research_gap": "low accuracy on some problems and high memory usage on others"
+  }
+}

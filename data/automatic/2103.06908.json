@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2103.06908",
+  "doi": null,
+  "title": "Adaptation to Unknown Situations as the Holy Grail of Learning-Based Self-Adaptive Systems: Research Directions",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "6cd05f45bad4d22292beda42",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2103.06908v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2103.06908v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2103.06908",
+  "source_sha256": "cc5fbc550ce266a0758f1eda2a1335e8397c672406c91fad9d48bae06fb557a6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a learning-based approach to self-adaptive systems that can adapt to unfamiliar situations.",
+    "motivation": "to achieve unanticipated adaptation",
+    "key_insight": "Learning-based self-adaptive systems",
+    "contributions": "Learning-based self-adaptive systems"
+  }
+}

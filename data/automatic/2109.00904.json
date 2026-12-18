@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2109.00904",
+  "doi": null,
+  "title": "MultiEURLEX -- A multi-lingual and multi-label legal document classification dataset for zero-shot cross-lingual transfer",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "transfer"
+  ],
+  "paper_id": "6b59b5eaa52754f7e5cec856",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2109.00904v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2109.00904v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2109.00904",
+  "source_sha256": "206bcdf3c8eaf6d67ce3683696aeb548cc3414882f6746675c3eaa0fa88ea2ab",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to test zero-shot cross-lingual transfer"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2103.13678",
+  "doi": null,
+  "title": "Pruning-then-Expanding Model for Domain Adaptation of Neural Machine Translation",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "compression"
+  ],
+  "paper_id": "7b2c7421a1af105e0cb5cc83",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2103.13678v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2103.13678v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2103.13678",
+  "source_sha256": "4bdddb907eec35b185a2a9345276a6babc5010818fe39c6fbed3fce6d9983e5a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "contributions": "A method of \"divide and conquer\""
+  }
+}

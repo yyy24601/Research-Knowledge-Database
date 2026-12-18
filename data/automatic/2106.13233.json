@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2106.13233",
+  "doi": null,
+  "title": "Post-Selections in AI and How to Avoid Them",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "8b023d510f557989b0c99883",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2106.13233v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2106.13233v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2106.13233",
+  "source_sha256": "2198112062ccbbb87f313163bab1791b29903e63851346928ae0a12ee14dbb9b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "The Post-Selection stage",
+    "motivation": "To avoid future pitfalls in AI competitions"
+  }
+}

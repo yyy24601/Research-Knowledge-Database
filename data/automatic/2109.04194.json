@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2109.04194",
+  "doi": null,
+  "title": "Novel Time Domain Based Upper-Limb Prosthesis Control using Incremental Learning Approach",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "6a01a64426f0e4aa4f47728c",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2109.04194v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2109.04194v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2109.04194",
+  "source_sha256": "7e76697052735233c3d0623cf8914908d74214e931e363c53906564e7f96e828",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A system for upper limb prosthetic application",
+    "contributions": "A system for upper limb prosthetic application"
+  }
+}

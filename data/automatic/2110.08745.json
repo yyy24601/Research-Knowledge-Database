@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2110.08745",
+  "doi": null,
+  "title": "Reminding the Incremental Language Model via Data-Free Self-Distillation",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "regularization"
+  ],
+  "paper_id": "78782dfa3355f8714fddc50a",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2110.08745v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2110.08745v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2110.08745",
+  "source_sha256": "d16ce5e1ba21678f73b483080671bfe7d3da5043dc8a14b4237e7d206c9c5e94",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a data-free self-distillation method for incremental language learning with pseudo-data.",
+    "motivation": "to achieve better performance",
+    "key_insight": "Data-free self-distillation",
+    "contributions": "Data-free self-distillation",
+    "methodology": "Data-free self-distillation"
+  }
+}

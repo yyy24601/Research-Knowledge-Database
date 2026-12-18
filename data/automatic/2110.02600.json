@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2110.02600",
+  "doi": null,
+  "title": "Sequential Reptile: Inter-Task Gradient Alignment for Multilingual Learning",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "929cea676e3ee73ddfbff56f",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2110.02600v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2110.02600v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2110.02600",
+  "source_sha256": "e0d1cf7298bc8b8c2dc1e8da207dff1cdc65053ea4759e86066eede944887951",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to optimize knowledge transfer"
+  }
+}

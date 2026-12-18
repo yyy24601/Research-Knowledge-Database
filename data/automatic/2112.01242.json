@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2112.01242",
+  "doi": null,
+  "title": "An AI-based Learning Companion Promoting Lifelong Learning Opportunities for All",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "6b46e545ccae1a302f26528f",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2112.01242v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2112.01242v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2112.01242",
+  "source_sha256": "66770868ddf4d6a503e1cf3fba1a90b852cd9bc17b071f5bda098509d16b0e81",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A report on the future of AI in education."
+  }
+}

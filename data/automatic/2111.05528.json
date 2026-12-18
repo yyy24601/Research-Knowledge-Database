@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2111.05528",
+  "doi": null,
+  "title": "Lightweight machine unlearning in neural network",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "79d1101245b3eba982a795a0",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2111.05528v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2111.05528v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2111.05528",
+  "source_sha256": "16720b5aa1685507b5016627b14ec754afb11dd8457e75ad34347de4eda065f0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A method for machine unlearning that eliminates all memory of private information.",
+    "research_question": "The \"right to be forgotten\"",
+    "motivation": "to solve the problem of the \"right to be forgotten\"",
+    "conclusion": "The method is 15 times faster than retraining",
+    "key_findings": "15 times faster than retraining"
+  }
+}

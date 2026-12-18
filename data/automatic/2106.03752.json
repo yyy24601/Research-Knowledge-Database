@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2106.03752",
+  "doi": null,
+  "title": "A continued learning approach for model-informed precision dosing: updating models in clinical practice",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "906400e79e5a077aa44d3644",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2106.03752v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2106.03752v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2106.03752",
+  "source_sha256": "f979901634109844673a67ab26c64d828f9faed752a53ddd8a923b9b8fe1d431",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A sequential hierarchical Bayesian framework for continued learning across patients during model-informed precision dosing.",
+    "research_problem": "Model-informed precision dosing",
+    "motivation": "to build confidence in model-informed precision dosing",
+    "novelty": "Model-informed precision dosing",
+    "key_insight": "Model-informed precision dosing",
+    "contributions": "Continued learning across patients during MIPD",
+    "methodology": "Model-informed precision dosing",
+    "key_findings": "A sequential hierarchical Bayesian framework for continued learning across patients during model-informed precision dosing"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2104.09220",
+  "doi": null,
+  "title": "Overcoming Catastrophic Forgetting with Gaussian Mixture Replay",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "replay"
+  ],
+  "paper_id": "786a1a45c4840c6efa310100",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2104.09220v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2104.09220v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2104.09220",
+  "source_sha256": "477c9e3a9a2eb33e998e1f3346accda644ba1bdc51bbf0aa7d5f0ec2aa897796",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Gaussian Mixture Replay (GMR) is a rehearsal-based approach for continual learning based on Gaussian Mixture Models.",
+    "motivation": "To tackle catastrophic forgetting"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2109.04284",
+  "doi": "10.1145/3474085.3475175",
+  "title": "Towards Robust Cross-domain Image Understanding with Unsupervised Noise Removal",
+  "year": 2021,
+  "venue": "Proceedings of the 29th ACM International Conference on Multimedia",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "8a146b7099caf8e541aeaed9",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2109.04284v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2109.04284v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2109.04284",
+  "source_sha256": "e15e6e80fee0a60c3747a8f4c2c261ed657aa316dc44fb6c652169f066e4f0b3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel method for domain adaptation for Weakly Supervised Domain Adaptation.",
+    "research_problem": "We propose a novel method, termed Noise Tolerant Domain Adaptation, for Weakly Supervised Domain Adaptation.",
+    "research_question": "We propose a novel method, termed Noise Tolerant Domain Adaptation, for Weakly Supervised Domain Adaptation",
+    "motivation": "We propose a novel method, termed Noise Tolerant Domain Adaptation, for Weakly Supervised Domain Adaptation.",
+    "novelty": "We propose a novel method, termed Noise Tolerant Domain Adaptation, for Weakly Supervised Domain Adaptation.",
+    "conclusion": "We propose a novel method, termed Noise Tolerant Domain Adaptation, for Weakly Supervised Domain Adaptation.",
+    "research_gap": "We propose a novel method, termed Noise Tolerant Domain Adaptation, for Weakly Supervised Domain Adaptation.",
+    "key_insight": "We propose a novel method, termed Noise Tolerant Domain Adaptation, for Weakly Supervised Domain Adaptation.",
+    "contributions": "We propose a novel method, termed Noise Tolerant Domain Adaptation, for Weakly Supervised Domain Adaptation.",
+    "methodology": "We propose a novel method, termed Noise Tolerant Domain Adaptation, for Weakly Supervised Domain Adaptation.",
+    "key_findings": "We propose a novel method, termed Noise Tolerant Domain Adaptation, for Weakly Supervised Domain Adaptation."
+  }
+}

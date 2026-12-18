@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2110.11385",
+  "doi": null,
+  "title": "Self-Initiated Open World Learning for Autonomous AI Agents",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "7826f0eb91c5715f340b049a",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2110.11385v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2110.11385v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2110.11385",
+  "source_sha256": "79b37f70a4fdff92eb6449ac251d1b2b54cf7b32f133ff872980e861bed18654",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A theoretical framework for self-initiated open world learning",
+    "research_problem": "Self-initiated Open world Learning (SOL) agents",
+    "novelty": "Self-initiated Open world Learning",
+    "key_insight": "Self-initiated Open world Learning",
+    "contributions": "Theoretic framework for self-initiated Open world Learning",
+    "methodology": "self-initiated open world learning"
+  }
+}

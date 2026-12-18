@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2110.10815",
+  "doi": null,
+  "title": "Convergence Analysis and Implicit Regularization of Feedback Alignment for Deep Linear Networks",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "regularization"
+  ],
+  "paper_id": "86f7e0220fedd49cefdc5662",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2110.10815v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2110.10815v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2110.10815",
+  "source_sha256": "122bf861690f55b9bb6af6dafd77d05e5f12b9e305c585a95676af2dbb5587da",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We analyze the Feedback Alignment algorithm for neural networks. We also analyze the incremental learning phenomena for shallow linear networks.",
+    "research_problem": "Feedback Alignment (FA) algorithm",
+    "motivation": "to improve the effectiveness of a learning algorithm",
+    "methodology": "Feedback Alignment (FA) algorithm"
+  }
+}

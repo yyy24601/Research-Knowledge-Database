@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2108.05187",
+  "doi": null,
+  "title": "Discriminative Distillation to Reduce Class Confusion in Continual Learning",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "regularization"
+  ],
+  "paper_id": "76a5cd586eda7b0ae5fb0d63",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2108.05187v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2108.05187v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2108.05187",
+  "source_sha256": "bee3255a7bb061d9b2403370872bf7c37b98e3c26c5bbd6967ee8bace823ff76",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a discriminative distillation strategy to help the classifier learn the discriminative features between confusing classes during continual learning.",
+    "motivation": "to improve continual learning",
+    "novelty": "The proposed discriminative distillation strategy is effective in further improving continual learning",
+    "conclusion": "We propose a discriminative distillation strategy to help the classifier well learn the discriminative features between confusing classes during continual learning.",
+    "contributions": "A discriminative distillation strategy to help the classifier learn the discriminative features between confusing classes during continual learning",
+    "methodology": "A discriminative distillation strategy",
+    "key_findings": "We propose a discriminative distillation strategy to help the classifier well learn the discriminative features between confusing classes during continual learning."
+  }
+}

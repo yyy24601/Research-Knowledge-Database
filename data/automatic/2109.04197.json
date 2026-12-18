@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2109.04197",
+  "doi": null,
+  "title": "A distillation-based approach integrating continual learning and federated learning for pervasive services",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "continual-learning",
+    "federated-learning",
+    "regularization"
+  ],
+  "paper_id": "6d7c035644c48a9ccd28f093",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2109.04197v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2109.04197v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2109.04197",
+  "source_sha256": "a71edd4ad2f7f79bca993065f5f17c6904c197fdb2ed5a49076df41724ba2aec",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A distillation-based approach to catastrophic forgetting in federated learning scenario.",
+    "motivation": "to support the development of smart services"
+  }
+}

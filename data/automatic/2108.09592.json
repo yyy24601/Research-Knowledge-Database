@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2108.09592",
+  "doi": null,
+  "title": "Principal Gradient Direction and Confidence Reservoir Sampling for Continual Learning",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "uncertainty"
+  ],
+  "paper_id": "8fd9f8ab854e1b351755ec0a",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2108.09592v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2108.09592v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2108.09592",
+  "source_sha256": "795dfe807874e1331afbeb65317c01667a0b1cefe563e2346d901419ff7cc941",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A general proximal gradient framework for Experience Replay",
+    "motivation": "to alleviate catastrophic forgetting of the learner",
+    "novelty": "A general proximal gradient framework",
+    "conclusion": "We propose a general proximal gradient framework so that Experience Replay can be viewed as a special case",
+    "research_gap": "A general proximal gradient framework",
+    "key_insight": "A general proximal gradient framework",
+    "contributions": "A general proximal gradient framework"
+  }
+}

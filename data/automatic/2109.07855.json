@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2109.07855",
+  "doi": null,
+  "title": "Evaluating Continual Learning Algorithms by Generating 3D Virtual Environments",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "7ac8a18f6021734f45ef710a",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2109.07855v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2109.07855v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2109.07855",
+  "source_sha256": "23621352a6335cbcd53213467c4c327fdc650e1cc7d4313dd934ae9bea295734",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel approach to automatic generation of dynamic scenes with photo-realistic appearance.",
+    "motivation": "to generate continuous learning algorithms that operate in more realistic conditions",
+    "methodology": "a 3D virtual environment"
+  }
+}

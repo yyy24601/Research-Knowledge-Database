@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2103.04526",
+  "doi": null,
+  "title": "Incremental Learning for Multi-organ Segmentation with Partially Labeled Datasets",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "828569d76ff1282fd73fce54",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2103.04526v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2103.04526v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2103.04526",
+  "source_sha256": "e9b649340e896adcfebad1f50f20ed7df43ce736003d399e3b481923c5bc582a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose an incremental learning method for organ segmentation.",
+    "research_problem": "A multi-organ segmentation model through incremental learning",
+    "research_question": "A multi-organ segmentation model through incremental learning",
+    "motivation": "to learn a multi-organ segmentation model through incremental learning",
+    "novelty": "The natural adaptability of IL methods",
+    "conclusion": "We prove the effectiveness of our method and the conjecture mentioned above",
+    "key_findings": "The different distribution is the key reason for 'catastrophic forgetting'"
+  }
+}

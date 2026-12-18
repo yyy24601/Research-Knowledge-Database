@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2104.08419",
+  "doi": null,
+  "title": "TIE: A Framework for Embedding-based Incremental Temporal Knowledge Graph Completion",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "946ce4c3152d5914e1832555",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2104.08419v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2104.08419v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2104.08419",
+  "source_sha256": "6a9ecde5abd3987f99d64ff2607dadc517edaf1df30fdadfefb76048c6159145",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a time-aware Incremental Embedding framework that combines TKG representation learning, experience replay, and temporal regularization.",
+    "research_problem": "Time-aware Incremental Embedding",
+    "research_question": "The Time-aware Incremental Embedding (TIE) framework",
+    "motivation": "To address the challenges of TKG completion",
+    "novelty": "Time-aware Incremental Embedding",
+    "conclusion": "We propose a time-aware Incremental Embedding framework",
+    "key_insight": "Time-aware Incremental Embedding",
+    "contributions": "Time-aware Incremental Embedding",
+    "methodology": "Time-aware Incremental Embedding",
+    "key_findings": "Time-aware Incremental Embedding"
+  }
+}

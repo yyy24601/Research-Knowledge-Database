@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2110.11553",
+  "doi": null,
+  "title": "Prototypical Classifier for Robust Class-Imbalanced Learning",
+  "year": 2021,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "7b21c06290790c6d7f6d59fe",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2110.11553v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2110.11553v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2110.11553",
+  "source_sha256": "8a4f1c86986d98582a25fd2009eb5509c459b4a7169899cc212814e553425f09",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel classifier that can be used to detect noisy labels and class-imbalanced learning.",
+    "motivation": "to improve the state of the art"
+  }
+}

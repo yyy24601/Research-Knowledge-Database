@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2111.03647",
+  "doi": null,
+  "title": "Regular Decision Processes for Grid Worlds",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "87c623f0e5d89854b35c6bce",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2111.03647v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2111.03647v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2111.03647",
+  "source_sha256": "e5bf6b45b36af14f79a4c337988ae534ca838f0227d8a27339d6531552d1b2ef",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A tool chain for regular decision processes",
+    "motivation": "to explore the use of reinforcement learning and temporal logic",
+    "novelty": "A tool chain for regular decision processes",
+    "key_insight": "A tool chain for regular decision processes",
+    "contributions": "A tool chain for regular decision processes",
+    "key_findings": "A tool chain for regular decision processes"
+  }
+}

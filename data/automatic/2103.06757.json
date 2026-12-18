@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2103.06757",
+  "doi": null,
+  "title": "Auto-COP: Adaptation Generation in Context-Oriented Programming using Reinforcement Learning Options",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "84efa70d1386ca25acc9e0aa",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2103.06757v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2103.06757v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2103.06757",
+  "source_sha256": "223e9a3cb44f3ff1438f2e05c2f11150302acb3b3140eef110cea2c04e1060f8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to validate Auto-COP",
+    "conclusion": "Auto-COP is a new technique to enable generation of adaptations at run time.",
+    "key_findings": "Auto-COP generates adaptive actions at run time"
+  }
+}

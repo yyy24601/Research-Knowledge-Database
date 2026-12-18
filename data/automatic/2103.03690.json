@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2103.03690",
+  "doi": "10.1109/bokss52540.2021.00013",
+  "title": "Addressing Research Software Sustainability via Institutes",
+  "year": 2021,
+  "venue": "IEEE/ACM International Workshop on Body of Knowledge for Software Sustainability (BoKSS)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "86cfa5cfe1a94378f2aa3085",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2103.03690v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2103.03690v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2103.03690",
+  "source_sha256": "8c6c7723aa24043f106134d513ef8201803b3649127cd4f509c06e854ed02723",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to develop, maintain, and disseminate best practices for research software sustainability",
+    "novelty": "strengths and weaknesses of this approach",
+    "conclusion": "strengths and weaknesses of this approach",
+    "key_findings": "strengths and weaknesses of this approach"
+  }
+}

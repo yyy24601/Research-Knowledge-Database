@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2106.02073",
+  "doi": null,
+  "title": "Neural Collapse Under MSE Loss: Proximity to and Dynamics on the Central Path",
+  "year": 2021,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "7307303a33c2d95fbeb901d1",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2106.02073v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2106.02073v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2106.02073",
+  "source_sha256": "6aa09fdfb56a3d6ed4ef80a9dd50f540769f67ba8bb9e050a3d3865e61565957",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "Theoretical investigation of neural collapse",
+    "motivation": "to explore neural collapse",
+    "methodology": "A new theoretical construct: the central path"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2107.00940",
+  "doi": null,
+  "title": "Inverse-Dirichlet Weighting Enables Reliable Training of Physics Informed Neural Networks",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "6b4e4f1711694fd5014def1e",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2107.00940v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2107.00940v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2107.00940",
+  "source_sha256": "8685ec1c93e7b1832277ecfba52001572eec347babdb22e27c8653787f22388f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to remedy a failure mode"
+  }
+}

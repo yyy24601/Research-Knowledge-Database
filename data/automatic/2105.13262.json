@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2105.13262",
+  "doi": "10.1109/isvlsi51109.2021.00056",
+  "title": "A Microarchitecture Implementation Framework for Online Learning with Temporal Neural Networks",
+  "year": 2021,
+  "venue": "IEEE Computer Society Annual Symposium on VLSI (ISVLSI)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "6a73f493e047b4c5547a0d2e",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2105.13262v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2105.13262v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2105.13262",
+  "source_sha256": "50826163d3b93acb1473dff5baec15ffa11ab417c948615d4180fb43a358a73b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A microarchitecture framework for implementing Temporal Neural Networks using standard CMOS.",
+    "research_problem": "A microarchitecture framework for implementing Temporal Neural Networks using standard CMOS",
+    "research_question": "A microarchitecture framework for implementing Temporal Neural Networks using standard CMOS",
+    "motivation": "A microarchitecture framework for implementing Temporal Neural Networks",
+    "novelty": "A microarchitecture framework for implementing Temporal Neural Networks using standard CMOS",
+    "conclusion": "A microarchitecture framework for implementing Temporal Neural Networks using standard CMOS",
+    "key_insight": "Microarchitecture for implementing Temporal Neural Networks using standard CMOS",
+    "contributions": "Microarchitecture for implementing Temporal Neural Networks",
+    "key_findings": "A microarchitecture framework for implementing Temporal Neural Networks using standard CMOS"
+  }
+}

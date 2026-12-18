@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2111.13394",
+  "doi": null,
+  "title": "Non-IID data and Continual Learning processes in Federated Learning: A long road ahead",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "69b72b00b2359dac91c9e292",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2111.13394v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2111.13394v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2111.13394",
+  "source_sha256": "76e75c621df872553885085aa558448b98066c9bc0a5d7fd633ef49acc3f075b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "a lack of convergence",
+    "motivation": "to improve the Federated Learning framework",
+    "key_findings": "a lack of convergence"
+  }
+}

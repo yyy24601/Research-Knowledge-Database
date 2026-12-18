@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2101.04240",
+  "doi": null,
+  "title": "Lesion2Vec: Deep Metric Learning for Few-Shot Multiple Lesions Recognition in Wireless Capsule Endoscopy Video",
+  "year": 2021,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "metric-learning"
+  ],
+  "paper_id": "70a6b471fcba317edcbdda3a",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2101.04240v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2101.04240v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2101.04240",
+  "source_sha256": "31f04d0398a30193f0d4195ad45e03de6ea143eb4a6f3362ea585f92e30881ad",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A few-shot lesion recognition framework for wireless capsule endoscopy",
+    "research_question": "A few-shot lesion recognition in wireless capsule endoscopy data",
+    "motivation": "A few-shot lesion recognition method for wireless capsule endoscopy",
+    "novelty": "A few-shot lesion recognition model for small bowel lesions",
+    "research_gap": "A few-shot lesion recognition framework for wireless capsule endoscopy",
+    "key_insight": "A few-shot lesion recognition framework for wireless capsule endoscopy",
+    "contributions": "metric-based learning framework"
+  }
+}
