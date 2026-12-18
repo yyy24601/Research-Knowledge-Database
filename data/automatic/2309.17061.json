@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2309.17061",
+  "doi": null,
+  "title": "SCALE: Synergized Collaboration of Asymmetric Language Translation Engines",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "0f78e14eebf9cba744ecbd0e",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2309.17061v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2309.17061v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2309.17061",
+  "source_sha256": "ec1df5b3710f01215d71bc5a1e34c445f6b28fbf4f7735c30d270fa2d3cce7fe",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We introduce a collaborative framework that connects compact Specialized Translation Models and general-purpose Large Language Models as one unified translation engine.",
+    "research_question": "A collaborative translation engine for large language models",
+    "motivation": "to improve LLM speciality without sacrificing generality",
+    "novelty": "A collaborative translation engine that connects compact Specialized Translation Models and general-purpose Large Language Models as one unified translation engine",
+    "research_gap": "A collaborative translation engine that connects compact Specialized Translation Models and general-purpose Large Language Models",
+    "key_findings": "We propose a collaborative translation engine that leverages the existing language bias of LLMs and leverages the existing language bias of LLMs to improve translation accuracy."
+  }
+}

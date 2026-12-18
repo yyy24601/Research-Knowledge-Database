@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2305.08246",
+  "doi": null,
+  "title": "Learning Non-linguistic Skills without Sacrificing Linguistic Proficiency",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "19fa137eb721dea81f32e8c3",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2305.08246v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.08246v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.08246",
+  "source_sha256": "92c8c76bd395d17a0f6c68390b8b644c8877d42a4379d07f3ec3fd9a22fb0193",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Non-linguistic skill injection for LLMs",
+    "motivation": "to expand LLM performance to the learning of non-linguistic notions",
+    "contributions": "Non-linguistic skill injection for LLMs"
+  }
+}

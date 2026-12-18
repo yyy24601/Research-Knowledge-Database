@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2309.06917",
+  "doi": null,
+  "title": "Continual Learning with Dirichlet Generative-based Rehearsal",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "179d622e70a6837cf96190bb",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2309.06917v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2309.06917v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2309.06917",
+  "source_sha256": "7ddbae6cf0aef6b7cef8035f126a1b0bfef473c231ff4c3a67f6fde95b69364b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "We present Dirichlet Continual Learning (DCL)",
+    "motivation": "A novel generative-based rehearsal strategy for CL",
+    "novelty": "We present Dirichlet Continual Learning (DCL)",
+    "conclusion": "We present Dirichlet Continual Learning (DCL)",
+    "research_gap": "A novel generative-based rehearsal strategy for CL",
+    "key_insight": "We present Dirichlet Continual Learning (DCL) and introduce Jensen-Shannon Knowledge Distillation (JSKD)",
+    "key_findings": "We present Dirichlet Continual Learning (DCL)"
+  }
+}

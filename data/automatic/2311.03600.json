@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2311.03600",
+  "doi": null,
+  "title": "Scalable and Efficient Continual Learning from Demonstration via a Hypernetwork-generated Stable Dynamics Model",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "145b3aa2e3306016bef320f2",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2311.03600v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2311.03600v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2311.03600",
+  "source_sha256": "9383ddd7dbfec3234a8ceeca5d3a7219264e8b7006becbb663c0b37741a41db1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A stable, continuous learning framework for robotic motion learning.",
+    "research_problem": "A stable, continual learning approach",
+    "research_question": "A stable, continual LfD",
+    "motivation": "A stable, continual learning approach",
+    "novelty": "A stable, continual LfD model with a clock-augmented stable neural ODE solver",
+    "research_gap": "A stable, continual LfD",
+    "key_insight": "A stable, continual LfD",
+    "methodology": "A stable, continuous LfD hypernetwork"
+  }
+}

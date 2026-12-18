@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2304.07374",
+  "doi": null,
+  "title": "Continual Source-Free Unsupervised Domain Adaptation",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "13d83459e9922b787dc89a3c",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2304.07374v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2304.07374v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2304.07374",
+  "source_sha256": "868ebced2fb6d50fdd8e3da1c4f59707e1c4b0bd0a70eef4f1111f13b61c95f1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A Continual SUDA framework for source-free unsupervised domain adapted to unlabeled target data."
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2306.02037",
+  "doi": null,
+  "title": "A Peer-to-peer Federated Continual Learning Network for Improving CT Imaging from Multiple Institutions",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "continual-learning",
+    "transferability-estimation"
+  ],
+  "paper_id": "1a35338fc5f021a759935472",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2306.02037v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2306.02037v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2306.02037",
+  "source_sha256": "51e90f3f17ae564683b2b0bf03044cf3346f46201b6166535c344ce3b9eee951",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve low-dose CT imaging performance from multiple institutions"
+  }
+}

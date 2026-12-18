@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2303.14123",
+  "doi": null,
+  "title": "Semantic Prompt for Few-Shot Image Recognition",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "1206a042c70bacc4d2b4fb35",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2303.14123v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.14123v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.14123",
+  "source_sha256": "ba03d5a2c303592760be6f0f1cfd8b22f17edbfad800927769e141ce37e24bd0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A novel Semantic Prompt Approach for Few-Shot Learning",
+    "research_gap": "A novel Semantic Prompt approach for few-shot learning",
+    "key_insight": "A novel Semantic Prompt approach for few-shot learning",
+    "contributions": "A novel Semantic Prompt Approach for Few-Shot Learning",
+    "methodology": "A novel Semantic Prompt (SP) approach for few-shot learning"
+  }
+}

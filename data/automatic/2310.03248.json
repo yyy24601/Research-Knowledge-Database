@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2310.03248",
+  "doi": null,
+  "title": "Xcrum: A Synergistic Approach Integrating Extreme Programming with Scrum",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "0ed19920b7549eb653ee06e9",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2310.03248v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2310.03248v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2310.03248",
+  "source_sha256": "39643a9b696dc0c1e74bd37e2802bcb160e8c58a3d1b8dfd87473530d8fa070a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A review of Agile methodologies.",
+    "motivation": "to provide an overview of two prominent Agile methodologies"
+  }
+}

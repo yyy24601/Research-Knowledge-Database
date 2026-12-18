@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2303.07547",
+  "doi": null,
+  "title": "HazardNet: Road Debris Detection by Augmentation of Synthetic Models",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "187578a38828f8769a63799c",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2303.07547v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.07547v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.07547",
+  "source_sha256": "a1450e0ba428e17d78fc0fd1e70d45fe68d18ffae82e6685c5cace3234a871a5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel approach to few-shot learning of road debris using synthetic models.",
+    "research_problem": "A novel approach to few-shot learning of road debris",
+    "research_question": "A novel approach to few-shot learning of road debris",
+    "motivation": "To overcome the challenges of building a robust road debris detection model",
+    "research_gap": "A novel approach to few-shot learning of road debris",
+    "key_insight": "A novel approach to few-shot learning of road debris",
+    "contributions": "A novel approach to few-shot learning of road debris",
+    "methodology": "A novel approach to few-shot learning of road debris",
+    "key_findings": "A novel approach to few-shot learning of road debris"
+  }
+}

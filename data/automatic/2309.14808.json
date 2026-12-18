@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2309.14808",
+  "doi": null,
+  "title": "Revisiting Softmax Masking: Stop Gradient for Enhancing Stability in Replay-based Continual Learning",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "0e62cb7974bd5aaf7f134515",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2309.14808v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2309.14808v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2309.14808",
+  "source_sha256": "ddc4defbe26938532a4bc94d5b28242acc5356e1a2d52f61b12e62840297bd0a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve continuous learning performance",
+    "methodology": "Softmax masking with negative infinity"
+  }
+}

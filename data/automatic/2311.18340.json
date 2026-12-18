@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2311.18340",
+  "doi": null,
+  "title": "Neuromorphic Incremental on-chip Learning with Hebbian Weight Consolidation",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "regularization"
+  ],
+  "paper_id": "1707d0e487d088e123f56bde",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2311.18340v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2311.18340v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2311.18340",
+  "source_sha256": "4daabd51d43b506a2fa3db1d6a085354afba369b9fec56577e27e3ca96d9163f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve on-chip learning"
+  }
+}

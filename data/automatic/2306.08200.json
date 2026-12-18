@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2306.08200",
+  "doi": null,
+  "title": "POP: Prompt Of Prompts for Continual Learning",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "parameter-efficient"
+  ],
+  "paper_id": "0903e08f833ba4513d4d42ca",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2306.08200v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2306.08200v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2306.08200",
+  "source_sha256": "fde356c8939866544882d68fab2d6e4fba617937efe73eb73c07a84dade9ffc1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new model for Continual Learning that learns both task specific and global prompts.",
+    "conclusion": "Prompt Of Prompts (POP) model is able to outperform classic CL methods by a significant margin"
+  }
+}

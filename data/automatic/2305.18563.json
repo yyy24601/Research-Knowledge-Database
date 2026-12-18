@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2305.18563",
+  "doi": null,
+  "title": "SHARP: Sparsity and Hidden Activation RePlay for Neuro-Inspired Continual Learning",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "compression",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "122d764a110a38f804d16e10",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2305.18563v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.18563v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.18563",
+  "source_sha256": "811b36ee9d988be50537a5cb3e4d4f9692886f92ece039b8caa2677928a2de6b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "SHARP can continually update all layers"
+  }
+}

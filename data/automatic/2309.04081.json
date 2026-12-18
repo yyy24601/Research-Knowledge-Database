@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2309.04081",
+  "doi": null,
+  "title": "UER: A Heuristic Bias Addressing Approach for Online Continual Learning",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "18d470945b65be8a2af88075",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2309.04081v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2309.04081v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2309.04081",
+  "source_sha256": "22d32adc1bda99e1e9222982db4f61beb06f6037c93871ae483e8b7a092dd091",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a heuristic approach to address the bias problem by a more straightforward and more efficient method.",
+    "research_question": "We develop a heuristic approach called unbias experience replay (UER)",
+    "motivation": "to address the forgetting problem",
+    "novelty": "A more straightforward and more efficient method",
+    "research_gap": "A heuristic approach to address the bias issue"
+  }
+}

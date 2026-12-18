@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2308.10717",
+  "doi": null,
+  "title": "Rethinking Person Re-identification from a Projection-on-Prototypes Perspective",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "1139c82437ebaf2d3d1f62fd",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2308.10717v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2308.10717v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2308.10717",
+  "source_sha256": "72798eb2381f1577007ee96d8a6efd7e4b87a9a38957659928925f3b0f403086",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A new baseline for person Re-IDentification",
+    "motivation": "to improve person retrieval",
+    "novelty": "ProNet is simple yet effective, and significantly beats previous baselines",
+    "research_gap": "A new baseline ProNet"
+  }
+}

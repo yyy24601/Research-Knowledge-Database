@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2306.15091",
+  "doi": null,
+  "title": "Understanding In-Context Learning via Supportive Pretraining Data",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "06c928cd27007ce95c2cb27a",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2306.15091v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2306.15091v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2306.15091",
+  "source_sha256": "20a68da92e6ce6f6f39f4463122290178990f6c5f6648180de6a8ced2559d406",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We study in-context learning by investigating the pretraining data.",
+    "research_problem": "We study ICL via investigating the pretraining data",
+    "research_question": "We study ICL via investigating the pretraining data",
+    "motivation": "to improve the ICL ability of language models",
+    "novelty": "We study ICL via investigating the pretraining data.",
+    "conclusion": "We study ICL via investigating the pretraining data.",
+    "research_gap": "We study ICL via investigating the pretraining data",
+    "key_insight": "We study ICL via investigating the pretraining data",
+    "contributions": "We study ICL via investigating the pretraining data",
+    "methodology": "Iterative, gradient-based approach",
+    "key_findings": "We study ICL via investigating the pretraining data"
+  }
+}

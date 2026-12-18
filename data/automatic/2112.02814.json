@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2112.02814",
+  "doi": null,
+  "title": "A Survey of Deep Learning for Low-Shot Object Detection",
+  "year": 2023,
+  "venue": "CSUR",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "14f7f3f91e4852a34e82547c",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2112.02814v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2112.02814v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2112.02814",
+  "source_sha256": "be971d1b32ffea0501c10acf991f8bf38d9c5079812069c4aba41f418a2d809e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A comprehensive review of low-shot object detection methods.",
+    "motivation": "to provide guidance for future works",
+    "novelty": "A comprehensive review of Low-Shot Object Detection methods",
+    "conclusion": "A comprehensive review of Low-Shot Object Detection methods",
+    "contributions": "A comprehensive review of LSOD methods",
+    "key_findings": "A comprehensive review of Low-Shot Object Detection methods"
+  }
+}

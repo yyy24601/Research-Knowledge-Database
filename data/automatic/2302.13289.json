@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2302.13289",
+  "doi": null,
+  "title": "Improving Representational Continuity via Continued Pretraining",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "representation"
+  ],
+  "paper_id": "0f583ca7e7d5b1f16990d53d",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2302.13289v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2302.13289v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2302.13289",
+  "source_sha256": "5dc72de112ca24c4b3c357f7967930182db4cb80cdaf5738556b43f1a7410ac6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a transfer learning method that outperforms naive training and other continual learning methods.",
+    "research_question": "We find that continual learning methods improve forgetting over naive training",
+    "motivation": "to improve forgetting over naive training",
+    "novelty": "LP-FT outperforms naive training",
+    "conclusion": "We find that continual learning methods improve forgetting over naive training"
+  }
+}

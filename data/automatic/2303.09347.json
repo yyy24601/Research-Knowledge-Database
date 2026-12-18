@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2303.09347",
+  "doi": null,
+  "title": "CSSL-MHTR: Continual Self-Supervised Learning for Scalable Multi-script Handwritten Text Recognition",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "0cce30aef8e4a2957a2ae651",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2303.09347v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.09347v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.09347",
+  "source_sha256": "1f6bfc6632d5719857b40c16bc1fdd246d95e35161f1f53566cb10f447f86a5c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a continuous self-supervised learning framework for handwritten text recognition.",
+    "research_problem": "Continuous self-supervised learning for handwritten text recognition",
+    "research_question": "A method for continuous self-supervised learning for handwritten text recognition",
+    "motivation": "to alleviate the catastrophic forgetting problem in handwritten text recognition",
+    "novelty": "A self-supervised learning framework for handwritten text recognition",
+    "conclusion": "We achieve state-of-the-art performance on English, Italian and Russian scripts",
+    "research_gap": "A method for continuous self-supervised learning for handwritten text recognition",
+    "key_insight": "Continuous self-supervised learning for handwritten text recognition",
+    "contributions": "Continuous self-supervised learning for handwritten text recognition",
+    "methodology": "Continuous self-supervised learning",
+    "key_findings": "A continuous self-supervised learning framework for handwritten text recognition"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2303.13952",
+  "doi": "10.1109/lra.2023.3284359",
+  "title": "CCL: Continual Contrastive Learning for LiDAR Place Recognition",
+  "year": 2023,
+  "venue": "IEEE Robotics and Automation Letters",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "181e940a57bc83ebb4b2fc31",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2303.13952v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.13952v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.13952",
+  "source_sha256": "baa87dbaf1a6efad0353c8641dc0719f3419a0782b95adfa2b44faa34306aa20",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the robustness of deep learning"
+  }
+}

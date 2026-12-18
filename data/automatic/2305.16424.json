@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2305.16424",
+  "doi": null,
+  "title": "SketchOGD: Memory-Efficient Continual Learning",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "1bb6d98e5127f4e73146418c",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2305.16424v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.16424v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.16424",
+  "source_sha256": "6bd7900de460eb982db5dc6af78b03bf383a52807749f5f7773329b0f2dd404e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A memory-efficient solution to catastrophic forgetting.",
+    "research_problem": "A memory-efficient solution to catastrophic forgetting",
+    "research_question": "A memory-efficient solution to catastrophic forgetting",
+    "motivation": "A memory-efficient solution to catastrophic forgetting",
+    "novelty": "A memory-efficient solution to catastrophic forgetting",
+    "conclusion": "A memory-efficient solution to catastrophic forgetting",
+    "research_gap": "A memory-efficient solution to catastrophic forgetting",
+    "key_insight": "A memory-efficient solution to catastrophic forgetting",
+    "contributions": "A memory-efficient solution to catastrophic forgetting",
+    "methodology": "A memory-efficient solution to catastrophic forgetting",
+    "key_findings": "A memory-efficient solution to catastrophic forgetting"
+  }
+}

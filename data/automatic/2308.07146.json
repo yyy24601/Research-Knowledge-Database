@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2308.07146",
+  "doi": null,
+  "title": "CTP: Towards Vision-Language Continual Pretraining via Compatible Momentum Contrast and Topology Preservation",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "125d460f2d068a4dab8368c8",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2308.07146v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2308.07146v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2308.07146",
+  "source_sha256": "183d371f93f07de94808ae4f89b80f972142e931d9cb0a67ca14522a9d23fba3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new algorithm for continuous learning of vision-languages",
+    "motivation": "to support the study of Vision-Language Pretraining",
+    "novelty": "compatibility momentum contrast with Topology Preservation",
+    "conclusion": "We propose a new algorithm: Compatible momentum contrast with Topology Preservation",
+    "key_insight": "Vision-Language Continual Pretraining",
+    "contributions": "A new algorithm: Compatible momentum contrast with Topology Preservation",
+    "methodology": "Parallel momentum contrast with Topology Preservation",
+    "key_findings": "A new algorithm: Compatible momentum contrast with Topology Preservation"
+  }
+}

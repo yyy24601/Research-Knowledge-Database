@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2305.17244",
+  "doi": null,
+  "title": "Mitigating Catastrophic Forgetting in Long Short-Term Memory Networks",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "1ced58bbe63f55b7a6c2f0f5",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2305.17244v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.17244v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.17244",
+  "source_sha256": "9c887d99158dc9245dd1c9a0a2c4c7b7b94659556e022390c4b6ff5f8ba7f4dd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel and readily-implementable method to overcome catastrophic forgetting in LSTM networks.",
+    "motivation": "LSTM networks to learn multiple tasks continuously",
+    "contributions": "LSTM networks can be overcome catastrophic forgetting"
+  }
+}

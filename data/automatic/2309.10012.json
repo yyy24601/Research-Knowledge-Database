@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2309.10012",
+  "doi": null,
+  "title": "Looking through the past: better knowledge retention for generative replay in continual learning",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "0ba2f9b103d1bc1c01d836fb",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2309.10012v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2309.10012v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2309.10012",
+  "source_sha256": "5ca17a17019d07772de0fad0f0f11776b8c915cdf47161a3ae814679a773f322",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_gap": "VAE-based generative replay",
+    "methodology": "VAE-based generative replay"
+  }
+}

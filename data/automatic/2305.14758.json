@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2305.14758",
+  "doi": null,
+  "title": "MRN: Multiplexed Routing Network for Incremental Multilingual Text Recognition",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "modular"
+  ],
+  "paper_id": "0f83512a8e95469ea14f10b4",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2305.14758v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.14758v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.14758",
+  "source_sha256": "1d0f34031bf00a4715c7e3dfc6f8d06ce3ddff693be0b507ed35a6663c3a8f02",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a Multiplexed Routing Network (MRN) for incremental learning.",
+    "motivation": "to improve the performance of incremental learning"
+  }
+}

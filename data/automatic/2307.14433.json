@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2307.14433",
+  "doi": null,
+  "title": "ProtoASNet: Dynamic Prototypes for Inherently Interpretable and Uncertainty-Aware Aortic Stenosis Classification in Echocardiography",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "0b385703ca3c1ef536447e46",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2307.14433v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2307.14433v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2307.14433",
+  "source_sha256": "96787880ed5bd4bd1d7cedef80e714755efb4e69a51851691bdc3dea2a95c77e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve transparency and facilitate the interactive use of deep networks to aid clinical decision-making",
+    "conclusion": "ProtoASNet provides interpretability and an uncertainty measure for each prediction"
+  }
+}

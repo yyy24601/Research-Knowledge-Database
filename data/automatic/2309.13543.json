@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2309.13543",
+  "doi": null,
+  "title": "Substituting Data Annotation with Balanced Updates and Collective Loss in Multi-label Text Classification",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "1970e6e1be2247ae39bc7933",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2309.13543v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2309.13543v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2309.13543",
+  "source_sha256": "be544be929859ee44e055abe46a5a0c4efa096e0be4a40fddeea6a31b02dcec3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a pre-trained language model for multi-label text classification in annotation-free and scarce-annotation settings.",
+    "research_problem": "A novel method for multi-label text classification",
+    "motivation": "A novel approach to multi-label text classification",
+    "novelty": "We propose a pre-trained language model for multi-label text classification in low supervision settings.",
+    "conclusion": "We propose a pre-trained language model for multi-label text classification in annotation-free and scarce-annotation settings.",
+    "research_gap": "A novel approach to multi-label text classification",
+    "key_insight": "A pre-trained language model for multi-label text classification",
+    "methodology": "A pre-trained language model",
+    "key_findings": "We propose a pre-trained language model for multi-label text classification in low supervision settings."
+  }
+}

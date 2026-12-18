@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2301.04506",
+  "doi": null,
+  "title": "A Distinct Unsupervised Reference Model From The Environment Helps Continual Learning",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "128ff6f1ea9b8105506b0653",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2301.04506v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2301.04506v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2301.04506",
+  "source_sha256": "4c85cd5c1541320d8c1c3159750f701ecd12467e8f05769204548ecffc26fcb8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose Open-Set Semi-Supervised Continuous Learning (OSSCL) with a more realistic semi-supervised learning setting.",
+    "motivation": "to improve the performance of continuous learning",
+    "conclusion": "We present Open-Set Semi-Supervised Continual Learning (OSSCL)",
+    "key_insight": "Open-Set Semi-Supervised Continual Learning",
+    "methodology": "Open-Set Semi-Supervised Continual Learning"
+  }
+}

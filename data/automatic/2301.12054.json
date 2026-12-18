@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2301.12054",
+  "doi": null,
+  "title": "Adversarial Learning Networks: Source-free Unsupervised Domain Incremental Learning",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "domain-il"
+  ],
+  "paper_id": "1cfdea08137a3e9bd85f1718",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2301.12054v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2301.12054v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2301.12054",
+  "source_sha256": "c6e98dc7f0295e2ce69a38895f0d2256b1c16399e86ce2401a2313b6fa8f3ef7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose an unsupervised source-free method for incrementally updating DNN classification models in a non-stationary environment.",
+    "research_problem": "A method for incrementally updating deep neural network classification models in a non-stationary environment",
+    "motivation": "A non-stationary source-free method to update DNN classification models",
+    "research_gap": "A method for incrementally updating DNN classification models in a non-stationary environment.",
+    "key_insight": "A method for incrementally updating DNN classification models in a non-stationary environment.",
+    "contributions": "A method for incrementally updating DNN classification models in a non-stationary environment",
+    "methodology": "A method for incrementally updating DNN classification models in a non-stationary environment."
+  }
+}

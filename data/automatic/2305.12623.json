@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2305.12623",
+  "doi": null,
+  "title": "Strategy Extraction in Single-Agent Games",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "0eace7e9eda90ae666828a3b",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2305.12623v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.12623v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.12623",
+  "source_sha256": "752c9eec86bf2c954ef1a5f12fb35e42dc1a94fec352c4405751bcd012e26b8c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to learn and adapt to new situations",
+    "contributions": "Extracting strategies from an agent's existing knowledge",
+    "methodology": "Extracting strategies from an agent's existing knowledge"
+  }
+}

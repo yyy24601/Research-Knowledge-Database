@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2307.04472",
+  "doi": null,
+  "title": "Partial Vessels Annotation-based Coronary Artery Segmentation with Self-training and Prototype Learning",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "07f76ebde5f813633075b646",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2307.04472v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2307.04472v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2307.04472",
+  "source_sha256": "01931a97bd0e25bd9467090135610767fe5ef29e9fcb98c7316c4cd6d27f2ad1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A progressive weakly supervised learning framework to achieve accurate segmentation under partial vessels annotation",
+    "motivation": "to achieve accurate segmentation under partial vessels annotation",
+    "novelty": "A progressive weakly supervised learning framework to achieve accurate segmentation under partial vessels annotation",
+    "contributions": "A progressive weakly supervised learning framework to achieve accurate segmentation under partial vessels annotation",
+    "methodology": "A progressive weakly supervised learning framework"
+  }
+}

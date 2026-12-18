@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2307.14740",
+  "doi": null,
+  "title": "New Interaction Paradigm for Complex EDA Software Leveraging GPT",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "0d833f3b085b85241173203e",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2307.14740v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2307.14740v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2307.14740",
+  "source_sha256": "948b08a2ebaecde8c1cffd42e0d962163d788bdcfb073df65c4b5391284fa4da",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel AI-assisted interaction system for electronic design automation",
+    "motivation": "to address the challenge of learning languages",
+    "conclusion": "SmartonAI significantly reduces onboarding time and enhances productivity",
+    "key_findings": "SmartonAI significantly reduces onboarding time and enhances productivity"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2308.15059",
+  "doi": null,
+  "title": "OEBench: Investigating Open Environment Challenges in Real-World Relational Data Streams",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "0c9d7a70be0713a76dd477fc",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2308.15059v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2308.15059v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2308.15059",
+  "source_sha256": "8e224b0b3f2922b880fa5acab034c0a725557a75da11c11821302f77e4ee5430",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Open Environment Benchmark OEBench",
+    "motivation": "to address real-world open environment challenges"
+  }
+}

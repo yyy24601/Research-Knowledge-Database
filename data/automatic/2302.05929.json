@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2302.05929",
+  "doi": null,
+  "title": "SCLIFD:Supervised Contrastive Knowledge Distillation for Incremental Fault Diagnosis under Limited Fault Data",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "regularization"
+  ],
+  "paper_id": "07ff47346720862f2b90cadd",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2302.05929v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2302.05929v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2302.05929",
+  "source_sha256": "0f24b3bc35f73ffb6e1e17637b6b3cdd5c689736636a1ebdcb5f6022c3e3a238",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a supervised contrastive knowledge distillation framework for incremental fault diagnosis under limited fault data.",
+    "research_problem": "class-incremental learning for fault diagnosis under limited fault data",
+    "motivation": "to address the challenges of class-incremental learning for fault diagnosis under limited fault data",
+    "research_gap": "supervised contrastive knowledge distillation",
+    "key_insight": "supervised contrastive knowledge distillation",
+    "methodology": "supervised contrastive knowledge distillation"
+  }
+}

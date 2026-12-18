@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2306.13020",
+  "doi": null,
+  "title": "Toward Automated Detection of Microbleeds with Anatomical Scale Localization: A Complete Clinical Diagnosis Support Using Deep Learning",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "0c06dc54adaf34745069513b",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2306.13020v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2306.13020v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2306.13020",
+  "source_sha256": "e6612c5601c0607a2148b34eec49c33d28979d68cafce16f421b52e616aac34b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel 3D deep learning framework for detection of Cerebral Microbleeds."
+  }
+}
