@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2306.05064",
+  "doi": null,
+  "title": "K2: A Foundation Language Model for Geoscience Knowledge Understanding and Utilization",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "a8154e09ce2453be0fb4a309",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2306.05064v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2306.05064v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2306.05064",
+  "source_sha256": "0053471d0ad2a77874ead86dd20cbc513690cd246f89e24d288027c7ac688387",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to advance research and applications in geoscience",
+    "contributions": "We bring LLMs to the realm of geoscience"
+  }
+}

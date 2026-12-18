@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2308.07980",
+  "doi": null,
+  "title": "An Adaptive Approach for Probabilistic Wind Power Forecasting Based on Meta-Learning",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "a7b247a49223bacd8a44b12b",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2308.07980v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2308.07980v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2308.07980",
+  "source_sha256": "c4ce829df5f7af52af778402e7f6f24ff401cacbf31009fe8ed46b949bdc4e01",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new approach for probabilistic wind power forecasting (WPF) is proposed.",
+    "research_problem": "A adaptive approach for probabilistic wind power forecasting",
+    "research_question": "A adaptive approach for probabilistic wind power forecasting",
+    "motivation": "A probabilistic forecasting approach",
+    "novelty": "The adaptive approach for probabilistic wind power forecasting (WPF) includes offline and online learning procedures",
+    "conclusion": "A new approach for probabilistic wind power forecasting",
+    "key_insight": "A adaptive approach for probabilistic wind power forecasting",
+    "contributions": "A new approach for probabilistic wind power forecasting",
+    "key_findings": "A probabilistic forecasting approach with offline and online learning"
+  }
+}

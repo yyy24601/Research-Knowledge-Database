@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2308.10328",
+  "doi": null,
+  "title": "A Comprehensive Empirical Evaluation on Online Continual Learning",
+  "year": 2023,
+  "venue": "ICCV Workshop",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "a92b77ad8311258276a63213",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2308.10328v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2308.10328v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2308.10328",
+  "source_sha256": "19490c4eea82adc629d20616dec089e4971d7a4e11083a6e25c6cd2fe752d4db",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We evaluate online continual learning methods on the Split-CIFAR100 and Split-TinyImagenet benchmarks.",
+    "motivation": "to get closer to a live learning experience",
+    "research_gap": "stability and underfitting issues",
+    "methodology": "A class-incremental training algorithm"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2303.08915",
+  "doi": null,
+  "title": "LRDB: LSTM Raw data DNA Base-caller based on long-short term models in an active learning environment",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "a7f1efec710813e64a89a7cb",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2303.08915v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.08915v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.08915",
+  "source_sha256": "3f30d6c7c5312c9188ac6dc4b3585a0782b82a20b6c099acec43daed536283a8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a lightweight open-source model for private development with a better read-identity for the target bacterial samples.",
+    "motivation": "to improve read-identity",
+    "key_findings": "A better read-identity for Bacterial samples"
+  }
+}

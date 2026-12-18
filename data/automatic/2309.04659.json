@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2309.04659",
+  "doi": null,
+  "title": "Progressive Feature Adjustment for Semi-supervised Learning from Pretrained Models",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "a529e251948707198c97d6c5",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2309.04659v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2309.04659v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2309.04659",
+  "source_sha256": "2b3fa17dbd275102c5069a25e3a2cfe0ff82bc6cb69e07af279adb2b647812bd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to alleviate the burden of data annotation",
+    "contributions": "Achieves superior performance over existing solutions"
+  }
+}

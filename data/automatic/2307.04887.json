@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2307.04887",
+  "doi": null,
+  "title": "Measuring and Mitigating Interference in Reinforcement Learning",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "acb67ff47a24dc0a3ff5e3ae",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2307.04887v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2307.04887v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2307.04887",
+  "source_sha256": "bee94668aa12322526380b8dbfc5f23216df4d13422026e997b0edae7744de18",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve control performance"
+  }
+}

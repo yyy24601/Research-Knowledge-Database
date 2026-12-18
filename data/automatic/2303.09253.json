@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2303.09253",
+  "doi": null,
+  "title": "A Survey of Deep Visual Cross-Domain Few-Shot Learning",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "few-shot-learning",
+    "transferability-estimation"
+  ],
+  "paper_id": "a1f00de8127357b459058c8e",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2303.09253v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.09253v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.09253",
+  "source_sha256": "fca28e858e6e78cf6a85bc2e7430fda4f840330a30d2521445ebe90b9113564f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Cross-Domain Few-Shot (CDFS) is a novel approach to Few-Shot transfer learning.",
+    "research_problem": "Cross-Domain Few-Shot",
+    "research_question": "Cross-Domain Few-Shot",
+    "motivation": "to address the problem setting",
+    "novelty": "Cross-Domain Few-Shot",
+    "conclusion": "Cross-Domain Few-Shot (CDFS)",
+    "key_insight": "Cross-Domain Few-Shot",
+    "contributions": "Cross-Domain Few-Shot",
+    "methodology": "Cross-Domain Few-Shot",
+    "key_findings": "Cross-Domain Few-Shot"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2304.10857",
+  "doi": null,
+  "title": "SequeL: A Continual Learning Library in PyTorch and JAX",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "afe1f8a349103d822d175c7f",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2304.10857v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2304.10857v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2304.10857",
+  "source_sha256": "16619c3a71b6793aa121e7459b70100c71e6b09aebba77b4d74ec4e4f0f6bed4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "key_findings": "Continual Learning is an important and challenging problem in machine learning"
+  }
+}

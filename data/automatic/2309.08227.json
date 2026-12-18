@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2309.08227",
+  "doi": null,
+  "title": "VERSE: Virtual-Gradient Aware Streaming Lifelong Learning with Anytime Inference",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "aca8231cbd9c123e38786c54",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2309.08227v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2309.08227v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2309.08227",
+  "source_sha256": "abde14cd1cbfc8e5d34ccacc3d568d607f5384f1cd724523067e220822e89be2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Lifelong learning or continual learning"
+  }
+}

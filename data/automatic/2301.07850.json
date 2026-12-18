@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2301.07850",
+  "doi": null,
+  "title": "Concept Discovery for Fast Adapatation",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "a40d500579629ad3c8ed107a",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2301.07850v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2301.07850v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2301.07850",
+  "source_sha256": "c0cbccf98fe166d59e5a4e986544bae731ebfc9d08d9c7bf42ed140d2fcc4ec2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a concept-based model-agnostic meta-learning framework for few-shot learning.",
+    "research_question": "A few-shot learning problem",
+    "novelty": "The framework is not interpretable",
+    "key_insight": "Concept-Based Model-Agnostic Meta-Learning",
+    "contributions": "Concept-Based Model-Agnostic Meta-Learning",
+    "methodology": "Concept-Based Model-Agnostic Meta-Learning",
+    "key_findings": "A meta-learning framework that is able to extract structural and transferable knowledge"
+  }
+}

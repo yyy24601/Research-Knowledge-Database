@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2304.01890",
+  "doi": null,
+  "title": "Sociocultural knowledge is needed for selection of shots in hate speech detection tasks",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "a3742acdf7d80aa222e1ae37",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2304.01890v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2304.01890v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2304.01890",
+  "source_sha256": "6da48d8cf7ed241895e1b59ebfeffa40077dd2aa7b57750caa27c15151109d09",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to aid training and interpretability of models"
+  }
+}

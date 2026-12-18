@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2304.04259",
+  "doi": null,
+  "title": "CLVOS23: A Long Video Object Segmentation Dataset for Continual Learning",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "aebc22546b1eb8b7cfd76d00",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2304.04259v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2304.04259v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2304.04259",
+  "source_sha256": "fb6ad19f6eaf3cf115716134661e56036385ec520d3b5f3d1dbe76911de9ebc8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A continuous learning model for semi-supervised video segmentation.",
+    "research_problem": "semi-supervised Video Object Segmentation",
+    "research_question": "Continual learning in real-world scenarios",
+    "motivation": "to demonstrate the efficacy of continual learning",
+    "novelty": "The baseline is a regularization-based continual learning approach",
+    "contributions": "Continuous learning in real-world scenarios",
+    "key_findings": "A regularization-based continual learning approach on LWL"
+  }
+}

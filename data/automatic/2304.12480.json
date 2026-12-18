@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2304.12480",
+  "doi": null,
+  "title": "Towards Addressing Training Data Scarcity Challenge in Emerging Radio Access Networks: A Survey and Framework",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "aa03673f4a081d1567ce5739",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2304.12480v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2304.12480v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2304.12480",
+  "source_sha256": "cd4f6b240717ddf1ccf72335efad8970f37de525383b138174ce1fbb0c7a8e03",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A taxonomized survey of techniques to address training data scarcity in cellular networks.",
+    "research_problem": "A taxonomized survey of techniques to address training data scarcity",
+    "motivation": "to achieve zero-touch automation",
+    "conclusion": "We present an extensive survey of classic and emerging techniques to address training data scarcity.",
+    "research_gap": "A taxonomized survey of techniques to address training data scarcity",
+    "key_insight": "A taxonomized survey of techniques to address training data scarcity",
+    "contributions": "A taxonomized survey of techniques to address training data scarcity",
+    "methodology": "A taxonomized survey of techniques to address training data scarcity",
+    "key_findings": "A taxonomized survey of techniques to address training data scarcity"
+  }
+}

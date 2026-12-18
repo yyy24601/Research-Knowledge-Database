@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2303.07477",
+  "doi": null,
+  "title": "Efficient Self-supervised Continual Learning with Progressive Task-correlated Layer Freezing",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "9fce421a70377756626dc6bd",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2303.07477v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.07477v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.07477",
+  "source_sha256": "8af92dd2409ab9cba423cd5b41ae3ddbfe36370ca0727e8f4734891ccd2c91c7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve training computational efficiency and memory efficiency"
+  }
+}

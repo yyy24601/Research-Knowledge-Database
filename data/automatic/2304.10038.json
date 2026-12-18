@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2304.10038",
+  "doi": null,
+  "title": "Open-World Continual Learning: Unifying Novelty Detection and Continual Learning",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "a6de78af8e8550889be34b43",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2304.10038v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2304.10038v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2304.10038",
+  "source_sha256": "b211b4a2367db70aaccf90ac573ef44a0d986baac06f24ff673eea0c14df86d6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the quality of learning"
+  }
+}

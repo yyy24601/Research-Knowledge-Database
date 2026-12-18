@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2307.02867",
+  "doi": null,
+  "title": "Towards a safe MLOps Process for the Continuous Development and Safety Assurance of ML-based Systems in the Railway Domain",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "a628beb0ed5d90ed0c4e0804",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2307.02867v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2307.02867v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2307.02867",
+  "source_sha256": "6d55c8fe1d290c09c40fc370c9a960d377958de90fbf12274e0c2d84c33bbb8c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A safe MLOps process for continuous development and safety assurance of machine learning systems in the railway domain."
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2307.16459",
+  "doi": null,
+  "title": "L3DMC: Lifelong Learning using Distillation via Mixed-Curvature Space",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "regularization"
+  ],
+  "paper_id": "a3121459100c389281e6e5a2",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2307.16459v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2307.16459v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2307.16459",
+  "source_sha256": "332fd42d3ab943ebe256458c6698dc7a8a310880ee63ebfa76c7345f0ae00233",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "The performance of a lifelong learning model degrades when it is trained on a series of tasks",
+    "motivation": "to preserve the already-learned knowledge",
+    "research_gap": "performance of a lifelong learning model",
+    "contributions": "The performance of a lifelong learning model degrades when it is trained on a series of tasks",
+    "key_findings": "The performance of a lifelong learning model degrades when it is trained on a series of tasks"
+  }
+}

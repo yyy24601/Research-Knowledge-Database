@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2311.10550",
+  "doi": null,
+  "title": "RONAALP: Reduced-Order Nonlinear Approximation with Active Learning Procedure",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "a8383124da58087e4b23facd",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2311.10550v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2311.10550v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2311.10550",
+  "source_sha256": "6c8dd7c20347d4dcbe1e411b673312a96b38e5928caaf4c78a2d30c478357ac5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A nonlinear, fast and accurate reduced-order surrogate model of a target function",
+    "key_findings": "A novel algorithm for learning a reduced-order surrogate model of a target function"
+  }
+}

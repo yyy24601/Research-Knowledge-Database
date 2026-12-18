@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2311.00452",
+  "doi": null,
+  "title": "Hessian Eigenvectors and Principal Component Analysis of Neural Network Weight Matrices",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "a8883cbd3714403dd48542b2",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2311.00452v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2311.00452v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2311.00452",
+  "source_sha256": "eb3c163a30ff43796b27f9440bc3a548c9529d9335701fedacd29e6e7b542def",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to understand the dynamics of trained deep neural networks",
+    "conclusion": "We formulate an effective strategy to mitigate catastrophic forgetting",
+    "key_insight": "A correlation between Hessian eigenvalues and network weights",
+    "contributions": "We formulate an effective strategy to mitigate catastrophic forgetting",
+    "methodology": "A correlation between Hessian eigenvectors and network weights",
+    "key_findings": "We unveil a correlation between Hessian eigenvectors and network weights"
+  }
+}

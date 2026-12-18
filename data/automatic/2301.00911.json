@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2301.00911",
+  "doi": "10.3390/e25030401",
+  "title": "Detecting Information Relays in Deep Neural Networks",
+  "year": 2023,
+  "venue": "Entropy",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "a6403debbe9c458fa196e778",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2301.00911v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2301.00911v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2301.00911",
+  "source_sha256": "f3553077faeb1949350e00a08039861273e7f425f4f6175417d852118330036e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve our trust in them",
+    "contributions": "revealing a network's modularity"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2308.11958",
+  "doi": null,
+  "title": "Maintaining Plasticity in Continual Learning via Regenerative Regularization",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "regularization"
+  ],
+  "paper_id": "a1b5842f019d862fe071df33",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2308.11958v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2308.11958v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2308.11958",
+  "source_sha256": "2af9e0bfd1dcd3f1b878932d6f35dc77c04ffd7d8485e36018990b28cf689e09",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "L2 Init is a simple approach for maintaining plasticity"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2307.12471",
+  "doi": null,
+  "title": "Neuromorphic Neuromodulation: Towards the next generation of on-device AI-revolution in electroceuticals",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "a98ba65970f25ef49bdcf7cf",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2307.12471v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2307.12471v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2307.12471",
+  "source_sha256": "7a1bb6e8ff230323af8865563c68985d03e0ca3cd0c6a99bb9c325fdfb438b08",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Neuromorphic Neuromodulation, a new breed of closed-loop responsive feedback system, is a novel architecture for on-chip neural signals processing and personalized treatment.",
+    "motivation": "to revolutionize implantable brain-machine microsystems for patient-specific treatment",
+    "novelty": "High power- and memory-efficiency",
+    "conclusion": "The potential to revolutionize implantable brain-machine microsystems for patient-specific treatment",
+    "key_findings": "Neuromorphic Neuromodulation, a new breed of closed-loop responsive feedback system"
+  }
+}

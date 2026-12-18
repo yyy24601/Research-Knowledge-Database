@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2312.03289",
+  "doi": null,
+  "title": "Enhancing Robustness in Incremental Learning with Adversarial Training",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "9e2262514624c376cddfbcd4",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2312.03289v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2312.03289v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2312.03289",
+  "source_sha256": "65f483a239067c20b7f9b41ad499092a2d0ac280a4f81006f4713bdd0e9b938a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Adversarially Robust Class Incremental Learning",
+    "research_question": "Adversarially Robust Class Incremental Learning",
+    "motivation": "to explore the baselines, challenges, and solutions for ARCIL",
+    "novelty": "A novel and robust baseline for Adversarially Robust Class Incremental Learning",
+    "conclusion": "We propose a novel and robust baseline for ARCIL, named textbfFLatness-preserving textbfAdversarial textbfIncre",
+    "research_gap": "A novel and robust baseline for Adversarially Robust Class Incremental Learning",
+    "key_insight": "Adversarially Robust Class Incremental Learning",
+    "contributions": "Adversarially Robust Class Incremental Learning",
+    "methodology": "Adversarially Robust Class Incremental Learning",
+    "key_findings": "A novel and robust baseline for Adversarially Robust Class Incremental Learning"
+  }
+}

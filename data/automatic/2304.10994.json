@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2304.10994",
+  "doi": null,
+  "title": "Information Extraction from Documents: Question Answering vs Token Classification in real-world setups",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "ab298ef0391b45cd2f8c2c8f",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2304.10994v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2304.10994v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2304.10994",
+  "source_sha256": "ac4d4613e0d89d245d2522bb1df1d9b74ad1d724ff888a430611304c191848be",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new subtask of DocKIE is a new subtask of extractive document Question Answering (DocQA).",
+    "research_problem": "Extractive document Question Answering",
+    "research_question": "Extractive document Question Answering",
+    "novelty": "A new DocKIE subtask of extractive document Question Answering",
+    "key_insight": "Extractive document Question Answering",
+    "contributions": "Extractive document Question Answering",
+    "methodology": "Extractive document Question Answering",
+    "key_findings": "A new subtask of DocKIE"
+  }
+}

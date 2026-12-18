@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2303.15331",
+  "doi": null,
+  "title": "Learning a Single Policy for Diverse Behaviors on a Quadrupedal Robot using Scalable Motion Imitation",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "9edcbf675adbbf09d9e37ba7",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2303.15331v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.15331v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.15331",
+  "source_sha256": "280f901a2735436cc623c60037297940bba49b93a5d3f753cfd025db7feb9347",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel adaptive motion sampling scheme to learn a single capable policy using deep reinforcement learning.",
+    "research_problem": "Learning various motor skills for quadrupedal robots",
+    "research_question": "Learning various motor skills for quadrupedal robots",
+    "key_insight": "Learning a single capable policy using deep reinforcement learning",
+    "contributions": "Learning a single capable policy using deep reinforcement learning",
+    "methodology": "A novel adaptive motion sampling scheme"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2311.18270",
+  "doi": null,
+  "title": "Beyond Entropy: Style Transfer Guided Single Image Continual Test-Time Adaptation",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "transfer"
+  ],
+  "paper_id": "a45805842ee0bd7fb5ec4f3a",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2311.18270v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2311.18270v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2311.18270",
+  "source_sha256": "4efef256162fa354496a487b9ab43cfd75dc356a3aa16fd869de1d4193d977a2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to overcome the inherent limitation of existing methods"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2308.08747",
+  "doi": null,
+  "title": "An Empirical Study of Catastrophic Forgetting in Large Language Models During Continual Fine-tuning",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "abba0f8c8071b1f0807b823e",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2308.08747v5",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2308.08747v5",
+  "source_provider": "arxiv",
+  "source_identifier": "2308.08747",
+  "source_sha256": "5e348564fadfad181908ac5e55f34d9bf3f578ab31fe951aa4e7d6880ab4ec59",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We investigate catastrophic forgetting in large language models during continual instruction tuning.",
+    "motivation": "To investigate catastrophic forgetting in large language models",
+    "novelty": "The decoder-only model BLOOMZ exhibits less forgetting and retains more knowledge.",
+    "conclusion": "We propose that general instruction tuning can help alleviate the forgetting phenomenon in large language models during continual instruction tuning.",
+    "contributions": "We propose that general instruction tuning can alleviate catastrophic forgetting in large language models during continual instruction tuning.",
+    "methodology": "A meta-analysis of the results of the study",
+    "key_findings": "The decoder-only model BLOOMZ exhibits less forgetting and retains more knowledge"
+  }
+}

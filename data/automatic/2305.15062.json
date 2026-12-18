@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2305.15062",
+  "doi": null,
+  "title": "Lawyer LLaMA Technical Report",
+  "year": 2023,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "a0dc9fc8f08575e8bb9489f8",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2305.15062v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.15062v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.15062",
+  "source_sha256": "c8fb649dae5e282a8873f010c0ee72a8245363383f87d0dd0ca59305fd5f00cd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A framework to adapt Large Language Models to specific domains",
+    "motivation": "to adapt large language models to specific domains",
+    "novelty": "A framework to adapt large language models to specific domains",
+    "research_gap": "A framework to adapt Large Language Models to specific domains",
+    "key_insight": "A framework to adapt Large Language Models to specific domains",
+    "contributions": "A framework to adapt large language models to specific domains",
+    "methodology": "A framework to adapt Large Language Models to specific domains"
+  }
+}

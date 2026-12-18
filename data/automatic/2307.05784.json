@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2307.05784",
+  "doi": null,
+  "title": "EgoAdapt: A multi-stream evaluation study of adaptation to real-world egocentric user video",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "b02cc5dde4e064517356fbc6",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2307.05784v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2307.05784v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2307.05784",
+  "source_sha256": "ec67187dc4b0569166fe9592faa66351ff12a04b25f4bd6f51148ab04cbfa255",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "adaptive paradigm of two phases",
+    "research_question": "We introduce EgoAdapt, a benchmark for real-world egocentric action recognition",
+    "motivation": "to improve egocentric action recognition",
+    "conclusion": "We introduce EgoAdapt, a benchmark for real-world egocentric action recognition"
+  }
+}

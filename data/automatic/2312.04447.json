@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2312.04447",
+  "doi": null,
+  "title": "Privacy-preserving quantum federated learning via gradient hiding",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "9d651ebc2d96e8be134f9e64",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2312.04447v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2312.04447v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2312.04447",
+  "source_sha256": "11a8fa2cbfd145726b10a05ccd4cea7a65452431313d4039960f007df29aa954",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "The critical concern of privacy within distributed computing protocols",
+    "research_question": "The critical concern of privacy within distributed computing protocols",
+    "motivation": "to address the FL problem",
+    "novelty": "A new quantum protocol with quantum communication",
+    "contributions": "The development of secure distributed quantum machine learning"
+  }
+}

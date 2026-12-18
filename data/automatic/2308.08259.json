@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2308.08259",
+  "doi": null,
+  "title": "Graph Relation Aware Continual Learning",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "a0c9f620f26dc93da317be9a",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2308.08259v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2308.08259v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2308.08259",
+  "source_sha256": "67208aa25143df1a8440827bd4ac0afe612c671e77311171dc020109fae42650",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a relation-aware adaptive model based on latent relations behind graph edges and a task-awareness masking classifier to improve the state-of-the-art results on CitationNet,",
+    "research_question": "A relation-aware adaptive model",
+    "motivation": "to improve the state-of-the-art results",
+    "novelty": "A relation-aware adaptive model",
+    "conclusion": "We propose a relation-aware adaptive model based on latent relations behind graph edges and a task-awareness masking classifier to improve the accuracy of the model.",
+    "research_gap": "A relation-aware adaptive model",
+    "key_insight": "A relation-aware adaptive model",
+    "contributions": "A relation-aware adaptive model",
+    "key_findings": "We propose a relation-aware adaptive model based on latent relations behind graph edges and a task-awareness masking classifier to account for the shifted graph distribution."
+  }
+}

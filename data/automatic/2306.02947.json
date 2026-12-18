@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2306.02947",
+  "doi": null,
+  "title": "Continual Learning with Pretrained Backbones by Tuning in the Input Space",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "aaefbc5eeab4e71c355026c0",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2306.02947v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2306.02947v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2306.02947",
+  "source_sha256": "212faeb7b4a26077c3d79d2994a4d7a5e77d3266c810a3a6041b9183d4ad36da",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel strategy to make the fine-tuning procedure more effective",
+    "research_question": "A novel strategy to make the fine-tuning procedure more effective",
+    "motivation": "to make the fine-tuning procedure more effective",
+    "key_insight": "A novel strategy to make the fine-tuning procedure more effective",
+    "contributions": "A novel strategy to make the fine-tuning procedure more effective",
+    "methodology": "A novel strategy to make the fine-tuning procedure more effective",
+    "key_findings": "A novel strategy to make the fine-tuning procedure more effective"
+  }
+}

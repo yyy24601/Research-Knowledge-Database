@@ -1,0 +1,31 @@
+{
+  "arxiv_id": null,
+  "doi": "10.3390/s23156893",
+  "title": "Online Continual Learning in Acoustic Scene Classification: An Empirical Study",
+  "year": 2023,
+  "venue": "Sensors",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "a9e04fe35b883381d7d8684b",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://doi.org/10.3390/s23156893",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.3390/s23156893",
+  "source_provider": "crossref",
+  "source_identifier": "10.3390/s23156893",
+  "source_sha256": "ac99959e04231b4ac136ea6dccaf56eee54a2520bc626491fc422fdb88d800f9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We systematically analyzed the performance of ten recent continual learning methods to provide guidelines regarding their performances.",
+    "motivation": "to improve the classification accuracy of sound events",
+    "key_findings": "GDumb/SCR outperformed the other methods"
+  }
+}

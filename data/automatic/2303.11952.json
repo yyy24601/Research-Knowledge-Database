@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2303.11952",
+  "doi": null,
+  "title": "Hierarchical Memory Pool Based Edge Semi-Supervised Continual Learning Method",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "a93cb851987409173d1c7e19",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2303.11952v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.11952v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.11952",
+  "source_sha256": "951a4e0df3418eb549830c123b8464e595405571706044fa454cf6b5b101a6ee",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A low-cost semi-supervised learning method for edge intelligence.",
+    "research_problem": "Edge Hierarchical Memory Learner",
+    "research_question": "The need to overcome catastrophic for-getting",
+    "motivation": "to overcome catastrophic for-getting",
+    "novelty": "Low-cost semi-supervised CL method",
+    "key_insight": "Edge Hierarchical Memory Learner",
+    "contributions": "Edge Hierarchical Memory Learner",
+    "methodology": "Edge Hierarchical Memory Learner"
+  }
+}

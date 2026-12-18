@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2301.03886",
+  "doi": null,
+  "title": "From Continual Learning to Causal Discovery in Robotics",
+  "year": 2023,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "a5194d0a2e8c89b3b9775a77",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2301.03886v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2301.03886v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2301.03886",
+  "source_sha256": "254224e1942b55f43c3e76c9ec1d27b11d8ed335bc0094bbfba2092eb0197162",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to overcome practical challenges"
+  }
+}
