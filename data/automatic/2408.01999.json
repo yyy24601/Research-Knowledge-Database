@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2408.01999",
+  "doi": null,
+  "title": "Reinforcement Learning for an Efficient and Effective Malware Investigation during Cyber Incident Response",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "df78aa41f0c5f06d55c99dd5",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2408.01999v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2408.01999v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2408.01999",
+  "source_sha256": "913e05014a78feab465c1cee70e174cd2070387f9fcf0a186a00276dde5b10ae",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A reinforcement learning RL approach to forensics investigation.",
+    "research_problem": "A RL-based approach to forensics investigation",
+    "research_question": "A RL-based approach to forensics",
+    "motivation": "Aim to enhance post-incident malware forensic investigation",
+    "novelty": "A RL based approach to forensics investigation",
+    "contributions": "RL based approach to enhance post-incident malware forensic investigation",
+    "key_findings": "A robust and adaptive approach to malware forensics"
+  }
+}

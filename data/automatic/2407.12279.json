@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2407.12279",
+  "doi": null,
+  "title": "ER-FSL: Experience Replay with Feature Subspace Learning for Online Continual Learning",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "dc8eff094f0408032d50e031",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2407.12279v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.12279v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.12279",
+  "source_sha256": "775313be45f0dcc59e130664d549f1b7c9f35aacbf57c2863ddb542e258432bf",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Learning and replaying in different feature spaces",
+    "motivation": "To improve OCL performance",
+    "novelty": "A novel OCL approach called experience replay with feature subspace learning",
+    "key_insight": "A novel OCL approach called experience replay with feature subspace learning",
+    "contributions": "A novel OCL approach called experience replay with feature subspace learning",
+    "methodology": "Learning and replaying in the same feature space"
+  }
+}

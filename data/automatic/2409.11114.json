@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2409.11114",
+  "doi": null,
+  "title": "Diversity-grounded Channel Prototypical Learning for Out-of-Distribution Intent Detection",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "d935e286cf4727d343cc86f6",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2409.11114v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.11114v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.11114",
+  "source_sha256": "2c5e88afbc79cedca87c6c2f2375528190135527165bb4a938755e774a60723a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel fine-tuning framework for large language models for in-distribution intent classification and out-of-distribution intent detection.",
+    "research_problem": "A novel fine-tuning framework for large language models",
+    "research_question": "A novel fine-tuning framework for large language models",
+    "motivation": "A novel fine-tuning framework for large language models",
+    "novelty": "A novel fine-tuning framework for large language models",
+    "conclusion": "A novel fine-tuning framework for large language models",
+    "key_insight": "A novel fine-tuning framework for large language models",
+    "contributions": "A novel fine-tuning framework for large language models",
+    "methodology": "A novel fine-tuning framework for large language models",
+    "key_findings": "A novel fine-tuning framework for large language models"
+  }
+}

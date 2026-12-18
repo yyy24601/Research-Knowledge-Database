@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2408.02344",
+  "doi": null,
+  "title": "Machine Learning Applications in Medical Prognostics: A Comprehensive Review",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "dc3458458c395bfd328e2cad",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2408.02344v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2408.02344v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2408.02344",
+  "source_sha256": "d5807cc6c3f78dba83928b71aa02769766fc2aa2cf14c5c84b9a23fbdb8cc0d3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A comprehensive review of the use of machine learning in medical prognostics.",
+    "research_problem": "A comprehensive review of the application of various ML techniques in medical prognostics",
+    "research_question": "The use of machine learning in medical prognostics",
+    "motivation": "to improve patient outcomes",
+    "key_insight": "A comprehensive review of the application of various ML techniques in medical prognostics",
+    "contributions": "The use of machine learning in medical prognostics",
+    "key_findings": "A comprehensive review of the application of various ML techniques in medical prognostics",
+    "future_work": "A comprehensive review of the application of various ML techniques in medical prognostics"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2407.06488",
+  "doi": null,
+  "title": "Towards Understanding Multi-Task Learning (Generalization) of LLMs via Detecting and Exploring Task-Specific Neurons",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "multi-task-learning"
+  ],
+  "paper_id": "dfc38c9aac7231c86defdff9",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2407.06488v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.06488v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.06488",
+  "source_sha256": "e416b0e73d662f5941f7a06b4fc95c213789e2e2bf2ae9601465acb11c2e69fb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to understand the learning mechanisms behind multi-task learning",
+    "methodology": "A neuron-level continuous fine-tuning method"
+  }
+}

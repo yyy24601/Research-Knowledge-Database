@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2409.14603",
+  "doi": null,
+  "title": "Brain Surgery: Ensuring GDPR Compliance in Large Language Models via Concept Erasure",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "ddec04018add2198529ca27a",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2409.14603v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.14603v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.14603",
+  "source_sha256": "c1f4e52893c6dce4bc38df65b0e6e83c245254a656d24ef625c60e9a9a55e385",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to make every local AI model GDPR-ready"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2403.10696",
+  "doi": null,
+  "title": "On the low-shot transferability of [V]-Mamba",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "dd25ec0471fd14d30e509c0e",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2403.10696v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.10696v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.10696",
+  "source_sha256": "327c1250adba9c811545182e4509ad1840aecd26c0164b96d909d871554c2571",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "[V]-Mamba demonstrates superior few-shot learning capabilities compared to ViTs when utilizing linear probing for transfer, and a weak correlation between the transfer gap in transfer via LP and VP.",
+    "research_problem": "[V]-Mamba's few-shot transfer learning capability"
+  }
+}

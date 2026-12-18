@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2406.07168",
+  "doi": null,
+  "title": "Teaching Language Models to Self-Improve by Learning from Language Feedback",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "d5e9469e354d96a7328fe213",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2406.07168v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.07168v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.07168",
+  "source_sha256": "4c95bf62b9dc37751eb85057b2d1cfc6be0d56f43f65db0ba2be9d6c516183f2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "We present Self-Refinement Tuning (SRT)",
+    "motivation": "To improve language models",
+    "conclusion": "Self-Refinement Tuning (SRT) significantly outperforms strong baselines across diverse tasks and model sizes."
+  }
+}

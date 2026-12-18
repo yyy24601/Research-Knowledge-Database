@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2409.13864",
+  "doi": null,
+  "title": "Persistent Backdoor Attacks in Continual Learning",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "d8945f412306891f9dc8b29b",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2409.13864v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.13864v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.13864",
+  "source_sha256": "039e290850fb318367b9ecafee07e9e82c4ca30bbff17ce1bc86daa558122651",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose two persistent backdoor attacks that exploit minimal adversarial influence in continual learning.",
+    "research_problem": "Backdoor attacks pose a significant threat to neural networks",
+    "motivation": "to address the gap in the knowledge of backdoor attacks",
+    "contributions": "A novel persistent backdoor attack",
+    "methodology": "Blind Task Backdoor and Latent Task Backdoor"
+  }
+}

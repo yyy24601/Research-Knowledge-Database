@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2409.06800",
+  "doi": null,
+  "title": "Adaptive Meta-Domain Transfer Learning (AMDTL): A Novel Approach for Knowledge Transfer in AI",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "transfer"
+  ],
+  "paper_id": "d484ac15081e6b320d268254",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2409.06800v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.06800v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.06800",
+  "source_sha256": "5f3a36cc3da888acbe7cca51c96eda826545c9f8d1e68f6cc2360dd6365dbd6c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Adaptive Meta-Domain Transfer Learning",
+    "research_question": "Adaptive Meta-Domain Transfer Learning",
+    "motivation": "Adaptive Meta-Domain Transfer Learning",
+    "novelty": "Adaptive Meta-Domain Transfer Learning",
+    "conclusion": "Adaptive Meta-Domain Transfer Learning (AMDTL)",
+    "key_insight": "Adaptive Meta-Domain Transfer Learning",
+    "contributions": "Adaptive Meta-Domain Transfer Learning",
+    "methodology": "Adaptive Meta-Domain Transfer Learning",
+    "key_findings": "Adaptive Meta-Domain Transfer Learning (AMDTL)"
+  }
+}

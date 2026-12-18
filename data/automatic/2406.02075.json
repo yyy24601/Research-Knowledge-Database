@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2406.02075",
+  "doi": null,
+  "title": "ReLU-KAN: New Kolmogorov-Arnold Networks that Only Need Matrix Addition, Dot Multiplication, and ReLU",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "da6a341259f2dbebe962be0b",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2406.02075v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.02075v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.02075",
+  "source_sha256": "93686eae2f0d03f7db82ba71ceb1cd5d167617997132278d90fc8d3568b4b499",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "ReLU-KAN is a novel architecture that inherits the core idea of KAN.",
+    "motivation": "to improve the performance of CUDA training"
+  }
+}

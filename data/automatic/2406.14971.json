@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2406.14971",
+  "doi": null,
+  "title": "Domain Adaptation of Llama3-70B-Instruct through Continual Pre-Training and Model Merging: A Comprehensive Evaluation",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "foundation-model",
+    "model-merging"
+  ],
+  "paper_id": "da21e94529f5caa66bc0e339",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2406.14971v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.14971v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.14971",
+  "source_sha256": "06105eba3c26431abbee3b5cf852b8c1662d88b53ad9584555d4fdb949396226",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "Meta-Llama-3-70B-Instruct model",
+    "conclusion": "The model is still in the process of training",
+    "key_insight": "Meta-Llama-3-70B-Instruct",
+    "contributions": "Meta-Llama-3-70B-Instruct model",
+    "methodology": "Meta-Llama-3-70B-Instruct model",
+    "key_findings": "Meta-Llama-3-70B-Instruct model"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2403.19907",
+  "doi": null,
+  "title": "Beyond the Known: Novel Class Discovery for Open-world Graph Learning",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "d34331f6abfb787cacab0639",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2403.19907v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.19907v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.19907",
+  "source_sha256": "aa7ab1de599a3f0003ae42aad9934e69c206e3cdee500076ae2b8744aa1dccd2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Novel class discovery on graphs",
+    "research_question": "novel class discovery on graphs",
+    "motivation": "To tackle novel class discovery on graphs",
+    "novelty": "A novel method Open-world gRAph neuraL network (ORAL) to tackle novel class discovery on graphs",
+    "key_insight": "A novel method Open-world gRAph neuraL network",
+    "contributions": "A novel method Open-world gRAph neuraL network",
+    "methodology": "Open-world gRAph neuraL network"
+  }
+}

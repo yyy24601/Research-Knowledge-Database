@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2402.01246",
+  "doi": null,
+  "title": "LimSim++: A Closed-Loop Platform for Deploying Multimodal LLMs in Autonomous Driving",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "d3933423f3fec989922de203",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2402.01246v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.01246v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.01246",
+  "source_sha256": "7776314d4b76d8126105cdf874421cbbd96ffb9911b2185c942d5c357ca28b00",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A framework for continuous learning and improved generalization in autonomous driving",
+    "conclusion": "LimSim++ is a versatile tool for research and practice"
+  }
+}

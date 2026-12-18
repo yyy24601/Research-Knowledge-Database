@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2407.01607",
+  "doi": null,
+  "title": "Multi-Epoch learning with Data Augmentation for Deep Click-Through Rate Prediction",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "d262a521df5e589b9d86b393",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2407.01607v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.01607v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.01607",
+  "source_sha256": "e0a09d1c939587396b827b370bd6e0888576086f1e3556d93664d84ebe573aa2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel Multi-Epoch Learning with Data Augmentation framework for deep CTR prediction models.",
+    "research_problem": "Multi-Epoch learning with Data Augmentation",
+    "research_question": "The one-epoch overfitting phenomenon in Click-Through Rate (CTR) models",
+    "novelty": "Multi-Epoch learning with Data Augmentation",
+    "conclusion": "Multi-Epoch learning with Data Augmentation (MEDA) is a novel and simple Multi-Epoch learning with Data Augmentation framework",
+    "research_gap": "A novel and simple Multi-Epoch learning with Data Augmentation framework",
+    "key_insight": "Multi-Epoch learning with Data Augmentation",
+    "contributions": "Multi-Epoch Learning with Data Augmentation",
+    "methodology": "Multi-Epoch learning with Data Augmentation",
+    "key_findings": "Multi-Epoch learning with Data Augmentation"
+  }
+}

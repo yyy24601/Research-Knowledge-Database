@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2409.19854",
+  "doi": null,
+  "title": "The Construction of Instruction-tuned LLMs for Finance without Instruction Data Using Continual Pretraining and Model Merging",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "da1f629b3bc7ecb2f37aee8d",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2409.19854v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.19854v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.19854",
+  "source_sha256": "4c0e2e076d5574f21f7471d4cb9cd073522a5b5f0e896e6ffc7c1d334247cc06",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel method for constructing instruction-tuned large language models for finance without instruction data.",
+    "research_problem": "A novel method for constructing instruction-tuned large language models for finance without instruction data",
+    "research_question": "A novel method for constructing instruction-tuned large language models for finance without instruction data",
+    "motivation": "to construct instruction-tuned large language models for finance without instruction data",
+    "novelty": "A novel method for constructing instruction-tuned large language models for finance without instruction data",
+    "conclusion": "A novel method for constructing instruction-tuned large language models for finance without instruction data",
+    "key_insight": "A novel method for constructing instruction-tuned large language models for finance without instruction data",
+    "contributions": "A novel method for constructing instruction-tuned large language models for finance without instruction data",
+    "methodology": "A novel method for constructing instruction-tuned large language models for finance without instruction data",
+    "key_findings": "A novel method for constructing instruction-tuned large language models for finance without instruction data"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2403.13257",
+  "doi": null,
+  "title": "Arcee's MergeKit: A Toolkit for Merging Large Language Models",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "RRL",
+    "foundation-model",
+    "model-merging",
+    "multi-task-learning"
+  ],
+  "paper_id": "d8583f2ed2ae44146509d6fc",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2403.13257v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.13257v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.13257",
+  "source_sha256": "1e171adfc1aeca87e996beed942c92bd24b7ce8e822d30327eb88358b2c3d638",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to support this expanding area of research"
+  }
+}

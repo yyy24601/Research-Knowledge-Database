@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2401.02906",
+  "doi": null,
+  "title": "MLLM-Protector: Ensuring MLLM's Safety without Hurting Performance",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "d5707b6168c6fca682f316fd",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2401.02906v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2401.02906v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2401.02906",
+  "source_sha256": "d97086aeaec913e88dc16a206b8473dde1d0079a97b24f6d63f2e298acc8fc34",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a plug-and-play strategy that mitigates the risk posed by malicious visual inputs without compromising the original performance of multimodal large language models.",
+    "motivation": "To address a previously unaddressed aspect of MLLM security.",
+    "conclusion": "MLLM-Protector provides a robust solution to a previously unaddressed aspect of MLLM security.",
+    "research_gap": "MLLMs are more prone to producing harmful responses.",
+    "key_findings": "MLLMs are more prone to producing harmful responses"
+  }
+}

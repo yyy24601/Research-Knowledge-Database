@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2409.01466",
+  "doi": null,
+  "title": "Enhancing LLM-Based Text Classification in Political Science: Automatic Prompt Optimization and Dynamic Exemplar Selection for Few-Shot Learning",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "d7bfd92c852fc217f203d20b",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2409.01466v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.01466v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.01466",
+  "source_sha256": "25890b19367be80fc372b79cdda8f649576d90a80c2024420370196740a1ff3d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A three-stage framework that enhances LLM performance",
+    "motivation": "to improve LLM performance",
+    "contributions": "A three-stage framework that enhances LLM performance",
+    "methodology": "automatic prompt optimization, dynamic exemplar selection, and a consensus mechanism",
+    "key_findings": "A three-stage framework that enhances LLM performance"
+  }
+}

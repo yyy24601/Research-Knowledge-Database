@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2411.14202",
+  "doi": null,
+  "title": "Revised Regularization for Efficient Continual Learning through Correlation-Based Parameter Update in Bayesian Neural Networks",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "bayesian-learning",
+    "continual-learning"
+  ],
+  "paper_id": "db6ae0021103f6af37ac4a82",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2411.14202v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2411.14202v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2411.14202",
+  "source_sha256": "5d7b3585de5daed6b9c8b39bc45f2ac5386b6a4972698c054432f51363812ced",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A Bayesian neural network-based continual learning algorithm using Variational Inference",
+    "contributions": "A Bayesian neural network-based continual learning algorithm using Variational Inference",
+    "methodology": "A Bayesian neural network-based continual learning algorithm using Variational Inference"
+  }
+}

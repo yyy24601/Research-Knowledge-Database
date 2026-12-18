@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2404.04002",
+  "doi": null,
+  "title": "Continual Learning with Weight Interpolation",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "db803eeca87f8a948352cd8d",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2404.04002v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.04002v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.04002",
+  "source_sha256": "3fae38422c5d535cf39c7187e344ef76b67d0e82739cbd4a5e106407b0d7c44a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel approach to continuous learning utilizing the weight consolidation method.",
+    "research_question": "A novel approach to continual learning",
+    "motivation": "to improve continuous learning",
+    "novelty": "A novel approach to continual learning utilizing the weight consolidation method",
+    "conclusion": "A novel approach to continual learning utilizing the weight consolidation method",
+    "research_gap": "A novel approach to continual learning utilizing the weight consolidation method",
+    "contributions": "A novel approach to continual learning",
+    "key_findings": "A novel approach to continual learning utilizing the weight consolidation method"
+  }
+}

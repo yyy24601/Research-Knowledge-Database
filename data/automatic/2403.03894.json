@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2403.03894",
+  "doi": null,
+  "title": "IRCoder: Intermediate Representations Make Language Models Robust Multilingual Code Generators",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "representation"
+  ],
+  "paper_id": "d273028e081dc92d3db96eed",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2403.03894v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.03894v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.03894",
+  "source_sha256": "2a8f31e5de30a4df7c0800924e86dfda1a9a0d1c293d6ea0b2d8d23b51075e3a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel approach to multilingual code generation by leveraging compiler intermediate representations (IR) across programming languages.",
+    "motivation": "to improve multilingual capabilities of Code-LMs",
+    "novelty": "We propose a novel approach to multilingual code generation and cross-lingual transfer.",
+    "conclusion": "We propose a novel approach to multilingual code generation and cross-lingual transfer.",
+    "key_insight": "We propose a framework for leveraging compiler intermediate representations (IR) to improve multilingual code generation and facilitate cross-lingual transfer.",
+    "contributions": "We propose a novel approach to multilingual code generation and cross-lingual transfer",
+    "key_findings": "We propose a novel approach to multilingual code generation by leveraging compiler intermediate representations (IR)"
+  }
+}

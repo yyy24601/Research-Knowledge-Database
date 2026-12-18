@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2401.14280",
+  "doi": null,
+  "title": "RomanSetu: Efficiently unlocking multilingual capabilities of Large Language Models via Romanization",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "dab26ca219e55d4c2e3d6d95",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2401.14280v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2401.14280v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2401.14280",
+  "source_sha256": "e8e7d563bb9b7a7eb40e681815a3f25c18e64a9998c12925cad1e4b37713d44c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel approach to extending large language models to non-English languages that use non-Roman scripts.",
+    "research_problem": "A novel approach to extending Large Language Models to non-English languages that use non-Roman scripts",
+    "research_question": "A novel approach to extending Large Language Models to non-English languages that use non-Roman scripts",
+    "motivation": "to extend large language models",
+    "novelty": "A novel approach to extending large language models to non-English languages that use non-Roman scripts.",
+    "key_insight": "A method for extending large language models to non-English languages that use non-Roman scripts.",
+    "key_findings": "A novel approach to extending large language models to non-English languages"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2406.06225",
+  "doi": null,
+  "title": "Siren -- Advancing Cybersecurity through Deception and Adaptive Analysis",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "d5604e2355ba2462f6c25efe",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2406.06225v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.06225v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.06225",
+  "source_sha256": "cb7cb4f3a3cb8e627535d5b040deeda0bed643e3078ece52e41ed479f96378e7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Siren is a novel approach to fortifying cybersecurity.",
+    "novelty": "a dynamic machine learning model for realtime analysis and classification",
+    "conclusion": "Siren introduces a paradigm shift in cybersecurity",
+    "contributions": "Siren introduces a paradigm shift in cybersecurity",
+    "methodology": "A dynamic machine learning model for realtime analysis and classification"
+  }
+}

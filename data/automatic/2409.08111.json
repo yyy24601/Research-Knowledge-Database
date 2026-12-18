@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2409.08111",
+  "doi": null,
+  "title": "Towards a graph-based foundation model for network traffic analysis",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "dc735f71f25afb8e35837e1f",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2409.08111v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.08111v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.08111",
+  "source_sha256": "9d3ac66331db124e2726c63869f394972cf260385e59006874346ddd26258130",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a graph-based alternative to foundation models for network traffic analysis.",
+    "research_problem": "A graph-based alternative to foundation models",
+    "research_question": "A graph-based alternative at the flow-level",
+    "motivation": "A potential application of foundation models",
+    "novelty": "A graph-based alternative at the flow-level",
+    "research_gap": "A graph-based alternative to foundation models",
+    "key_insight": "A graph-based alternative at the flow-level",
+    "contributions": "A graph-based alternative to foundation models",
+    "methodology": "A graph-based alternative at the flow-level",
+    "key_findings": "A graph-based model for network traffic analysis"
+  }
+}

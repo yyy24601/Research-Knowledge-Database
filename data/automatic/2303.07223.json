@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2303.07223",
+  "doi": null,
+  "title": "PromptFusion: Decoupling Stability and Plasticity for Continual Learning",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "parameter-efficient"
+  ],
+  "paper_id": "db4dc9a1e2debe9ce82f0867",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2303.07223v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2303.07223v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2303.07223",
+  "source_sha256": "45fe764b415e4d0baacd414011b54059c7077e83b0f4cbf7df249233bbe2133d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a prompt-tuning-based method called PromptFusion to enable the decoupling of stability and plasticity.",
+    "motivation": "to decouple stability and plasticity"
+  }
+}

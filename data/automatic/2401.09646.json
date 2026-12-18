@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2401.09646",
+  "doi": null,
+  "title": "ClimateGPT: Towards AI Synthesizing Interdisciplinary Research on Climate Change",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "d78934f2777318f8b64dfea8",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2401.09646v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2401.09646v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2401.09646",
+  "source_sha256": "44e0f3a222cec94b87bfc7d4abf662ca0a919aff9441566b7d387b26990ddbac",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A large language model family that synthesizes interdisciplinary research on climate change.",
+    "motivation": "to synthesize interdisciplinary research on climate change"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2412.04305",
+  "doi": null,
+  "title": "ALMA: Alignment with Minimal Annotation",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "dce3ffc8e181492a85c58bac",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2412.04305v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2412.04305v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2412.04305",
+  "source_sha256": "e8204ca3eea667f7bd5d6cae15cc4f4ccb562d6191d5c693547e5e161c0a17e5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "ALMA: Alignment with Minimal Annotation",
+    "research_question": "ALMA: Alignment with Minimal Annotation",
+    "motivation": "to achieve effective alignment",
+    "conclusion": "ALMA: Alignment with Minimal Annotation",
+    "research_gap": "ALMA: Alignment with Minimal Annotation",
+    "key_insight": "ALMA: Alignment with Minimal Annotation",
+    "contributions": "Effective alignment can be achieved using only 9,000 labeled examples",
+    "methodology": "ALMA: Alignment with Minimal Annotation"
+  }
+}

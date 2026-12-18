@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2401.14196",
+  "doi": null,
+  "title": "DeepSeek-Coder: When the Large Language Model Meets Programming -- The Rise of Code Intelligence",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "d33f938d2e9de73d5f00a16b",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2401.14196v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2401.14196v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2401.14196",
+  "source_sha256": "9e52be6f55cfa34f869dbb848c21c5f7a99136f59c287aae4062b2f33e1796da",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "The rapid development of large language models",
+    "motivation": "to address the predominance of closed-source models",
+    "conclusion": "DeepSeek-Coder is a highly-reliable open-source code model",
+    "research_gap": "predominance of closed-source models",
+    "key_findings": "DeepSeek-Coder is a highly-reliable open-source code model"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2407.17305",
+  "doi": null,
+  "title": "Continual Learning with Hebbian Plasticity in Sparse and Predictive Coding Networks: A Survey and Perspective",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "compression",
+    "continual-learning",
+    "survey"
+  ],
+  "paper_id": "d922f9e3b3ec267fcafd94c0",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2407.17305v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.17305v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.17305",
+  "source_sha256": "483bba9b9ab5f6edb5a754cdbdcc0f234d629b4352eb405e0612f29244033bf0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A comprehensive overview of the various approaches to neuromorphic continual learning.",
+    "key_insight": "Sparse and Predictive Coding",
+    "methodology": "Sparse and Predictive Coding"
+  }
+}

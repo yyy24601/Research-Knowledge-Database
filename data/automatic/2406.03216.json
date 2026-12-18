@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2406.03216",
+  "doi": null,
+  "title": "Choice of PEFT Technique in Continual Learning: Prompt Tuning is Not All You Need",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "continual-learning",
+    "meta-learning",
+    "parameter-efficient"
+  ],
+  "paper_id": "d154886cf698a792235751d2",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2406.03216v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.03216v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.03216",
+  "source_sha256": "d738c8a3159112df1ac3111a45dacd258078702012307412e85aa19a32c673ec",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new approach to a problem that has been undefended and unabated in previous research.",
+    "motivation": "to demonstrate the effectiveness of prompt tuning"
+  }
+}

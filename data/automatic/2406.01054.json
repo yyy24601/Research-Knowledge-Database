@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2406.01054",
+  "doi": null,
+  "title": "Confidence-Based Task Prediction in Continual Disease Classification Using Probability Distribution",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "uncertainty"
+  ],
+  "paper_id": "dc164ba37fe3b78152474896",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2406.01054v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.01054v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.01054",
+  "source_sha256": "2383c321cc8eaab42b7f5ce1cf9ae467c02745e500be337975befc7c88c161ea",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A task-id predictor that utilizes confidence scores to accurately determine the task-id at inference time.",
+    "motivation": "to improve the quality of healthcare data"
+  }
+}

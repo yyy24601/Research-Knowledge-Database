@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2407.02253",
+  "doi": null,
+  "title": "Parameter-Selective Continual Test-Time Adaptation",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "d7fa32210be0507f178e989b",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2407.02253v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.02253v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.02253",
+  "source_sha256": "30022528f24079199320f2b31f81ce19b9c7f6513eb1cf175dd0d2ce356a0092",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Parameter-Selective Mean Teacher",
+    "research_question": "Parameter-Selective Mean Teacher",
+    "motivation": "Parameter-Selective Mean Teacher",
+    "novelty": "Parameter-Selective Mean Teacher",
+    "conclusion": "Parameter-Selective Mean Teacher",
+    "research_gap": "Parameter-Selective Mean Teacher",
+    "key_insight": "Parameter-Selective Mean Teacher",
+    "contributions": "Parameter-Selective Mean Teacher",
+    "methodology": "Parameter-Selective Mean Teacher",
+    "key_findings": "Parameter-Selective Mean Teacher"
+  }
+}

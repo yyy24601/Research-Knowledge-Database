@@ -1,0 +1,41 @@
+{
+  "arxiv_id": "2407.15793",
+  "doi": null,
+  "title": "CLIP with Generative Latent Replay: a Strong Baseline for Incremental Learning",
+  "year": 2024,
+  "venue": "BMVC24",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "foundation-model",
+    "replay"
+  ],
+  "paper_id": "d565f8bd6151c1574d085e27",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2407.15793v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.15793v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.15793",
+  "source_sha256": "94404f72c99b77d6742378d0915a898a85386a1062a2fb47341473a184d773c8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Continual Generative Training for Incremental prompt-Learning",
+    "research_problem": "Continual Generative training for Incremental prompt-Learning",
+    "research_question": "Continual Generative training for Incremental prompt-Learning",
+    "motivation": "Continual Generative Training for Incremental prompt-Learning",
+    "novelty": "Continual Generative training for Incremental prompt-Learning",
+    "conclusion": "Continual Generative training for Incremental prompt-Learning",
+    "research_gap": "Continual Generative training for Incremental prompt-Learning",
+    "key_insight": "Continual Generative training for Incremental prompt-Learning",
+    "contributions": "Continual Generative training for Incremental prompt-Learning",
+    "methodology": "Continual Generative training for Incremental prompt-Learning",
+    "key_findings": "Continual Generative training for Incremental prompt-Learning"
+  }
+}

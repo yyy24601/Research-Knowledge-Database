@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2401.01054",
+  "doi": null,
+  "title": "Elastic Multi-Gradient Descent for Parallel Continual Learning",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "continual-learning",
+    "gradient-conflict"
+  ],
+  "paper_id": "dd5a8ef8ce82022af9dd1d60",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2401.01054v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2401.01054v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2401.01054",
+  "source_sha256": "348d9c11eb2bf4c27c19b4214e57f024f36dcd023405a67db59b5aade6af0f1e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel method for minimizing the discrepancy between gradients in a multi-objective optimization problem.",
+    "novelty": "A new paradigm for Parallel Continual Learning",
+    "research_gap": "A novel paradigm of Parallel Continual Learning",
+    "key_insight": "A method for minimizing the discrepancy between gradients in a multi-objective optimization problem",
+    "contributions": "A novel paradigm of Parallel Continual Learning",
+    "methodology": "A memory editing mechanism guided by the gradient computed using EMGD",
+    "key_findings": "A method for minimizing the discrepancy between gradients in a multi-objective optimization problem"
+  }
+}

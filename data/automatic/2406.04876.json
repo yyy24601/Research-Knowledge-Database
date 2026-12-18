@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2406.04876",
+  "doi": null,
+  "title": "HateDebias: On the Diversity and Variability of Hate Speech Debiasing",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "d1f499cc35fc15513c82f597",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2406.04876v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.04876v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.04876",
+  "source_sha256": "b5bfef549aa696caa220ffdbef97003c7c896de7037a675722a2ad2a8f832a22",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To improve the performance of models under dynamically evolving environments.",
+    "research_gap": "A benchmark for hate speech detection",
+    "contributions": "A benchmark for hate speech detection"
+  }
+}

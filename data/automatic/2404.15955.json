@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2404.15955",
+  "doi": null,
+  "title": "Beyond Deepfake Images: Detecting AI-Generated Videos",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "d9f04bfa7f6bf0cbaa9b2941",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2404.15955v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.15955v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.15955",
+  "source_sha256": "69b25e6296e0d3e9e7d87b6ad6540f9252e1bac95c6abb9451933a478fc1b33b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We show that synthetic video generators are unable to detect synthetic videos.",
+    "research_problem": "unable to detect synthetic videos",
+    "key_insight": "Detection of synthetic video traces can be achieved through few-shot learning",
+    "methodology": "Detection of synthetic video traces"
+  }
+}

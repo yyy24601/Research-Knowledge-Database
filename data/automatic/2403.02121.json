@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2403.02121",
+  "doi": null,
+  "title": "Leveraging Weakly Annotated Data for Hate Speech Detection in Code-Mixed Hinglish: A Feasibility-Driven Transfer Learning Approach with Large Language Models",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "d8101f6aa29deefae664344b",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2403.02121v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.02121v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.02121",
+  "source_sha256": "586fa65589930e9778e22e98f15a52237ce8cf58aabee4d1c87a791a67977456",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a method for labelling a dataset of 100 YouTube comments and comparing them to human-assigned labels.",
+    "research_problem": "Hate speech detection in mix-code low-resource languages",
+    "motivation": "to train large language models",
+    "novelty": "Zero-shot learning, one-shot learning, and few-shot prompting",
+    "conclusion": "Zero-shot learning and prompting achieve the best results",
+    "research_gap": "Zero-shot learning, one-shot learning, and few-shot prompting",
+    "key_insight": "Zero-shot learning, one-shot learning, and few-shot prompting",
+    "contributions": "Zero-shot learning, one-shot learning, and few-shot prompting",
+    "methodology": "Zero-shot learning, one-shot learning, and few-shot prompting",
+    "key_findings": "Zero-shot learning and few-shot prompting achieve the best results"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2408.16939",
+  "doi": null,
+  "title": "Theoretical Insights into Overparameterized Models in Multi-Task and Replay-Based Continual Learning",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "RRL",
+    "continual-learning",
+    "multi-task-learning",
+    "replay",
+    "transferability-estimation"
+  ],
+  "paper_id": "d1f984ce4becc83165c169b3",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2408.16939v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2408.16939v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2408.16939",
+  "source_sha256": "2dc2a2f1552ea650b800d8d5fc0023b4804e98eb801c4fc6a3e5817a4eb2cccc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A theoretical study of the effect of system parameters on the model's performance in an MTL setup",
+    "research_gap": "A theoretical study of the effect of system parameters on the model's performance in an MTL setup.",
+    "key_insight": "A theoretical study of the effect of system parameters on the model's performance in an MTL setup",
+    "methodology": "A model with overparameterized training data"
+  }
+}

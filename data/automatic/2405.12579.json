@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2405.12579",
+  "doi": null,
+  "title": "Mining the Explainability and Generalization: Fact Verification Based on Self-Instruction",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "df313760f996073c812286ab",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2405.12579v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.12579v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.12579",
+  "source_sha256": "f9aacfa5727f8a16c5cb4bcd184c5fb243e2a1c13bacf8fe807f91214442157f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A self-instruction based fine-tuning approach for fact-checking"
+  }
+}

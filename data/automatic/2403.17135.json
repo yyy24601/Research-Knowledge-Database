@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2403.17135",
+  "doi": null,
+  "title": "Exploring the Generalization of Cancer Clinical Trial Eligibility Classifiers Across Diseases",
+  "year": 2024,
+  "venue": "Proceedings of the Language Resources and Evaluation Conference",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "dafcf45ac18fbdd652bd0382",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2403.17135v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.17135v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.17135",
+  "source_sha256": "a23e5e9f2929909add87bb280d58a245ae59dc3a88940ed5379baeb39bd08e3a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new dataset of eligibility criteria for phase 3 cancer trials.",
+    "research_problem": "A dataset of eligibility criteria for clinical trials",
+    "research_question": "A dataset of eligibility criteria for five types of clinical trials",
+    "novelty": "A new dataset of annotated eligibility criteria for phase 3 cancer trials",
+    "conclusion": "A new dataset of annotated eligibility criteria for clinical trials",
+    "key_insight": "A dataset of eligibility criteria for five types of clinical trials",
+    "methodology": "A dataset of eligibility criteria for five types of trials",
+    "key_findings": "A new dataset of eligibility criteria for phase 3 cancer trials"
+  }
+}

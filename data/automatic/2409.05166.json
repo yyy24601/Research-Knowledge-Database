@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2409.05166",
+  "doi": null,
+  "title": "CD-NGP: A Fast Scalable Continual Representation for Dynamic Scenes",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "representation"
+  ],
+  "paper_id": "d24238c1deaed551bbc559a7",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2409.05166v6",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.05166v6",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.05166",
+  "source_sha256": "6635a93fda0f8159598cb77abc7517d5bd01f31fb0f66cb3b500e55c6d732500",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Continual Dynamic Neural Graphics Primitives",
+    "research_question": "Continual Dynamic Neural Graphics Primitives",
+    "motivation": "Continual Dynamic Neural Graphics Primitives",
+    "novelty": "Continual Dynamic Neural Graphics Primitives",
+    "conclusion": "We propose Continual Dynamic Neural Graphics Primitives (CD-NGP)",
+    "research_gap": "Continual Dynamic Neural Graphics Primitives",
+    "key_insight": "Continual Dynamic Neural Graphics Primitives",
+    "contributions": "Continual Dynamic Neural Graphics Primitives",
+    "methodology": "Continual Dynamic Neural Graphics Primitives",
+    "key_findings": "Continual Dynamic Neural Graphics Primitives"
+  }
+}
