@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2401.09916",
+  "doi": null,
+  "title": "Enabling On-device Continual Learning with Binary Neural Networks",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "6cd3c97029f421c3c9679177",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2401.09916v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2401.09916v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2401.09916",
+  "source_sha256": "90b815bf4d82135edf23fe1af9def48e3afa946633cfb74250fafe5f3e7042ce",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "On-device learning remains a formidable challenge",
+    "motivation": "to enable on-device training while maintaining competitive performance"
+  }
+}

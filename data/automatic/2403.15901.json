@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2403.15901",
+  "doi": null,
+  "title": "MatchSeg: Towards Better Segmentation via Reference Image Matching",
+  "year": 2024,
+  "venue": "IEEE International Conference on Bioinformatics and Biomedicine (BIBM)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "6bb6e5325432c60610e4f0b4",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2403.15901v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.15901v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.15901",
+  "source_sha256": "a0034339cb9c1155354f7b545ff0e52d847ea0a245f287912d7d91e03582b0e8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to overcome the need for annotated data",
+    "conclusion": "MatchSeg enhances medical image segmentation through strategic reference image matching"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2306.03542",
+  "doi": null,
+  "title": "Masked Autoencoders are Efficient Continual Federated Learners",
+  "year": 2024,
+  "venue": "CoLLAs",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "60fc8cc33709731ba58b72f5",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2306.03542v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2306.03542v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2306.03542",
+  "source_sha256": "8f9c46a0657d368267990c2da77f8649b5a1b596f94101e069b556fe57acc152",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a federated continuous learning framework for distribution estimation that can be applied to a wide range of tasks.",
+    "motivation": "primarily by privacy and computational constraints",
+    "novelty": "masked autoencoders for distribution estimation are particularly amenable to this setup",
+    "contributions": "masked autoencoders for distribution estimation are particularly amenable to this setup"
+  }
+}

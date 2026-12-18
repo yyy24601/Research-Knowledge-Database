@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2403.06873",
+  "doi": null,
+  "title": "Last Iterate Convergence of Incremental Methods and Applications in Continual Learning",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "6640e7185fa073e3e209facf",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2403.06873v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.06873v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.06873",
+  "source_sha256": "ee8c227eb5ff98c9d37b3818c80fb60f6df0d6ab26039615a26e57858919be5f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "Motivated by applications in continual learning",
+    "methodology": "Incremental gradient and incremental proximal methods"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2406.05250",
+  "doi": null,
+  "title": "LLM-Enhanced Bayesian Optimization for Efficient Analog Layout Constraint Generation",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "665ad1da42c810411fcf3381",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2406.05250v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.05250v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.05250",
+  "source_sha256": "55d461e717cce9cb8bf9dcd5ed9da93eb511c2ade42e807cfb688bb6ad09527e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "textttLLANA is a novel approach to enhance Bayesian optimization by exploiting the few-shot learning abilities of Large Language Models for more efficient generation of analog design-dependent parameter constraints."
+  }
+}

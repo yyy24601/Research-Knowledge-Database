@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2408.09053",
+  "doi": null,
+  "title": "Learning to Route for Dynamic Adapter Composition in Continual Learning with Language Models",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "parameter-efficient"
+  ],
+  "paper_id": "6729faa89712f4178b742883",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2408.09053v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2408.09053v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2408.09053",
+  "source_sha256": "6bb799ce6a6fde2f2c10e05a073fe2f1dfa4e7367168eabff48e077c82122d52",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Parameter-efficient fine-tuning"
+  }
+}

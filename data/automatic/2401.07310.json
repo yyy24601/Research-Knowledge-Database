@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2401.07310",
+  "doi": null,
+  "title": "Harnessing Large Language Models Over Transformer Models for Detecting Bengali Depressive Social Media Text: A Comprehensive Study",
+  "year": 2024,
+  "venue": "Natural Language Processing Journal",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "65dbe71f0395e69bb29e6dd2",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2401.07310v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2401.07310v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2401.07310",
+  "source_sha256": "af348a18180ae589722ebd840e556eb3b11e45efe00b4d8865c0a91dfcb2c20f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A study on the effectiveness of deep learning models in depressive text categorization.",
+    "research_problem": "a crucial link between mental health and social media",
+    "motivation": "to provide insights into the complex field of depression detection models",
+    "novelty": "LSTM, Bi-LSTM, GRU, BiGRU",
+    "key_insight": "LSTM, Bi-LSTM, GRU, BiGRU",
+    "methodology": "LSTM, Bi-LSTM, GRU, BiGRU"
+  }
+}

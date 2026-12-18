@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2408.16238",
+  "doi": null,
+  "title": "Efficient Transfer Learning Framework for Cross-Domain Click-Through Rate Prediction",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "transfer"
+  ],
+  "paper_id": "63ff97a4f1dee594fe801487",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2408.16238v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2408.16238v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2408.16238",
+  "source_sha256": "6ac220cbba5a49e6093422365a6301fda394be6c836fd904c529591a395a43d1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel tri-level asynchronous framework for cross-domain click-through rate prediction.",
+    "research_problem": "Efficient Transfer Learning Framework for Cross-Domain Click-Through Rate Prediction",
+    "research_question": "A novel tri-level asynchronous framework",
+    "motivation": "To transfer comprehensive knowledge of natural content to advertisement CTR models",
+    "key_insight": "Efficient Transfer Learning Framework for Cross-Domain Click-Through Rate Prediction",
+    "contributions": "Efficient Transfer Learning Framework for Cross-Domain Click-Through Rate Prediction",
+    "methodology": "Efficient Transfer Learning Framework for Cross-Domain Click-Through Rate Prediction"
+  }
+}

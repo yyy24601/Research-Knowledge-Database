@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2407.16306",
+  "doi": null,
+  "title": "Optimizing Robotic Manipulation with Decision-RWKV: A Recurrent Sequence Modeling Approach for Lifelong Learning",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "6cd9b7a65b78af0f30fa33ce",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2407.16306v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.16306v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.16306",
+  "source_sha256": "cdcf4f843296ed51d533c439efa01c216e5b1bea305215e4414f11766446ddcf",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel sequence model for robotic learning",
+    "research_problem": "Receptance Weighted Key Value (RWKV) model",
+    "research_question": "The Receptance Weighted Key Value (RWKV) framework",
+    "motivation": "to improve the performance of robotic learning algorithms",
+    "novelty": "A novel sequence model with a robust learning architecture",
+    "key_insight": "Receptance Weighted Key Value",
+    "methodology": "Receptance Weighted Key Value",
+    "key_findings": "DRWKV model can handle multiple subtasks efficiently"
+  }
+}

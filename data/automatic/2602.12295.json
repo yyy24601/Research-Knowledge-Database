@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2602.12295",
+  "doi": "10.1109/mwscas60917.2024.10658789",
+  "title": "Design Environment of Quantization-Aware Edge AI Hardware for Few-Shot Learning",
+  "year": 2024,
+  "venue": "IEEE 67th International Midwest Symposium on Circuits and Systems (MWSCAS)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "655b941415186a96c14e3efc",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2602.12295v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.12295v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.12295",
+  "source_sha256": "b84f382cb719ed52ce703c57088ab3aed548d4ca1268aa90cfb8389e656cd0cf",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "key_insight": "implementing fixed-point data processing"
+  }
+}

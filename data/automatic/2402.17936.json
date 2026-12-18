@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2402.17936",
+  "doi": null,
+  "title": "Acquiring Linguistic Knowledge from Multimodal Input",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "67071f7730a74d636b6c686c",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2402.17936v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.17936v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.17936",
+  "source_sha256": "0b8f7158371c65e1970b068dc3cf2dd2bcea8112bd63151d058176306e392179",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a multimodal pretraining regime that does not harm language models but does not consistently help either.",
+    "research_problem": "language models exhibit considerably inferior data efficiency when acquiring language",
+    "research_question": "The data efficiency gap between language models and humans"
+  }
+}

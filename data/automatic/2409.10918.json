@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2409.10918",
+  "doi": null,
+  "title": "FSL-HDnn: A 5.7 TOPS/W End-to-end Few-shot Learning Classifier Accelerator with Feature Extraction and Hyperdimensional Computing",
+  "year": 2024,
+  "venue": "IEEE European Solid-State Electronics Research Conference (ESSERC)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "62c60c68ffa23283c2febaab",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2409.10918v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.10918v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.10918",
+  "source_sha256": "ee8d030d0220c59cc8699b01fbe6b9128acae28ebb5f793168372cfed7c5608d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "energy efficiency and performance",
+    "key_findings": "Energy efficiency and performance"
+  }
+}

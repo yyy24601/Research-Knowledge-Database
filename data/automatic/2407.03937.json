@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2407.03937",
+  "doi": null,
+  "title": "TongGu: Mastering Classical Chinese Understanding with Knowledge-Grounded Large Language Models",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "67b50f712e4f9e73e7f46534",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2407.03937v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.03937v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.03937",
+  "source_sha256": "800a971b199d33e94e7fe7c6a501a7b4ebc3376d22a484cfe4946c3a801b053f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "The first CCU-specific LLM",
+    "research_question": "The first CCU-specific LLM",
+    "motivation": "To unlock the full CCU potential of Large Language Models",
+    "key_findings": "The first CCU-specific LLM"
+  }
+}

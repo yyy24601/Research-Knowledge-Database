@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2406.04836",
+  "doi": null,
+  "title": "Revisiting Catastrophic Forgetting in Large Language Model Tuning",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "6c067e52deaa18e2e0b01f03",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2406.04836v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.04836v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.04836",
+  "source_sha256": "a81cbb3792224b9672fe21cdae884f9e287ba85709a355d8c2856d285fb3f38a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a sharpness-aware minimization method to mitigate catastrophic forgetting in large language models.",
+    "research_problem": "A method to mitigate catastrophic forgetting in large language models",
+    "research_question": "The underlying causes of Catastrophic Forgetting",
+    "motivation": "To mitigate catastrophic forgetting in large language models",
+    "novelty": "A Sharpness-Aware Minimization",
+    "conclusion": "We introduce the sharpness-aware minimization to mitigate catastrophic forgetting in large language models.",
+    "research_gap": "A Sharpness-Aware Minimization to Combat Catastrophic Forgetting",
+    "key_insight": "A Sharpness-Aware Minimization Approach to Combat Catastrophic Forgetting",
+    "methodology": "A sharpness-aware minimization",
+    "key_findings": "The sharpness-aware minimization method alleviates catastrophic forgetting in large language models."
+  }
+}

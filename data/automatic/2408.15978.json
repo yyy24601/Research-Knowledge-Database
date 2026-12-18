@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2408.15978",
+  "doi": null,
+  "title": "WebPilot: A Versatile and Autonomous Multi-Agent System for Web Task Execution with Strategic Exploration",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "6be4edb00979be70428044a9",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2408.15978v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2408.15978v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2408.15978",
+  "source_sha256": "9e3a34f16101df7a96ffdabbdf86b060e195494f16499f20bdf54110a0394cae",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We develop a multi-agent system with a dual optimization strategy that improves Monte Carlo Tree Search (MCTS) to better handle complex web tasks.",
+    "motivation": "to emulate human-like adaptability",
+    "novelty": "WebPilot improves Monte Carlo Tree Search to better handle complex web tasks",
+    "conclusion": "WebPilot is a multi-agent system with a dual optimization strategy that improves Monte Carlo Tree Search (MCTS) to better handle complex web tasks",
+    "key_findings": "WebPilot improves Monte Carlo Tree Search to better handle complex web tasks"
+  }
+}

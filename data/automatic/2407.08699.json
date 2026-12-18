@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2407.08699",
+  "doi": null,
+  "title": "Mitigating Catastrophic Forgetting in Language Transfer via Model Merging",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "model-merging",
+    "transfer"
+  ],
+  "paper_id": "622f4fab0e11c5b220fa9a5e",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2407.08699v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.08699v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.08699",
+  "source_sha256": "d55fa41500d09467d47e438d98d40c409ab3c2dd9840614d32ef4c8057b8dfa1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to adapt large language models to different languages"
+  }
+}

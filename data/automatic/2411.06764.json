@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2411.06764",
+  "doi": null,
+  "title": "Multi-Stage Knowledge Integration of Vision-Language Models for Continual Learning",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "foundation-model"
+  ],
+  "paper_id": "63f57dc6f9ab28f193e232af",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2411.06764v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2411.06764v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2411.06764",
+  "source_sha256": "f690f55438caa670eaea3a660657aaf11bbcf956d9c101711870e62cc6f3a21c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A Multi-Stage Knowledge Integration Network (MulKI)",
+    "motivation": "to emulate the human learning process in distillation methods",
+    "research_gap": "A Multi-Stage Knowledge Integration Network (MulKI)",
+    "key_insight": "Multi-Stage Knowledge Integration network",
+    "contributions": "A Multi-Stage Knowledge Integration Network",
+    "key_findings": "A Multi-Stage Knowledge Integration Network (MulKI)"
+  }
+}

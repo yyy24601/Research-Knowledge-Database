@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2404.05304",
+  "doi": null,
+  "title": "Liquid Neural Network-based Adaptive Learning vs. Incremental Learning for Link Load Prediction amid Concept Drift due to Network Failures",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "6c24732c4123b5fe5894bec8",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2404.05304v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.05304v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.05304",
+  "source_sha256": "9cd329d7c0cf8647c4445dc70c68faac75122a180acfdaa85a54460dc20666f9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Adapting to concept drift",
+    "research_question": "Adapting to concept drift",
+    "motivation": "to improve traffic forecasting",
+    "research_gap": "Adapting to concept drift",
+    "contributions": "A novel approach to traffic forecasting"
+  }
+}

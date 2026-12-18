@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2402.04958",
+  "doi": null,
+  "title": "Channel-Selective Normalization for Label-Shift Robust Test-Time Adaptation",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "606ce3d7a4eadf72b981b9c7",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2402.04958v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.04958v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.04958",
+  "source_sha256": "748f37949ff0ec17fa8b29ae15e91ed81b75f449a1e460afae72075002170907",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a method for minimizing drastic adaptation that is sensitive to label distribution shifts by selectively adapting channels in a deep neural network.",
+    "motivation": "to optimize the robustness of test-time adaptation",
+    "research_gap": "A vulnerability in test-time adaptation methods"
+  }
+}

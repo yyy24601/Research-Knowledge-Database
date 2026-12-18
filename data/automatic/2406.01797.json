@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2406.01797",
+  "doi": null,
+  "title": "The Empirical Impact of Forgetting and Transfer in Continual Visual Odometry",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "transfer"
+  ],
+  "paper_id": "6698a09ea9ab15c01740e1bb",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2406.01797v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.01797v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.01797",
+  "source_sha256": "cf066b0fd4600147bb066dbd4c60b651853efba3e88f8bf66ad81ef3fd2aacad",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A lifelong learning paradigm for embodied agents",
+    "research_problem": "A lifelong learning paradigm",
+    "motivation": "to explore the need for adaptive and continuously-learning embodied agents",
+    "novelty": "A lifelong learning paradigm",
+    "key_insight": "A lifelong learning paradigm",
+    "contributions": "A lifelong learning paradigm",
+    "methodology": "A lifelong learning paradigm"
+  }
+}

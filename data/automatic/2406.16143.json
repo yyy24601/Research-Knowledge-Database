@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2406.16143",
+  "doi": null,
+  "title": "Review of Zero-Shot and Few-Shot AI Algorithms in The Medical Domain",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "meta-learning"
+  ],
+  "paper_id": "60edff58a96083b1ce0de17c",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2406.16143v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.16143v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.16143",
+  "source_sha256": "d34f6a7a91d63b9b044ce0527a5b60b8d10ba9d00b431ec31e6c7d04dfcbe204",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A review of the latest papers on few-shot, zero-shot, and regular object detection.",
+    "research_problem": "few-shot, zero-shot, and regular object detection",
+    "motivation": "to explore the need for few-shot learning and zero-shot learning techniques",
+    "novelty": "Few-shot, zero-shot, and regular object detection",
+    "conclusion": "A comprehensive review of the latest papers on few-shot, zero-shot, and regular object detection.",
+    "key_insight": "Few-shot, zero-shot, and regular object detection",
+    "contributions": "A comprehensive review of the latest papers on few-shot, zero-shot, and regular object detection",
+    "methodology": "Few-shot, zero-shot, and regular object detection",
+    "key_findings": "A common focus on advancing the field through novel frameworks and techniques",
+    "future_work": "Abstract: A review of the latest papers on few-shot, zero-shot, and regular object detection."
+  }
+}

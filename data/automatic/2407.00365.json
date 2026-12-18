@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2407.00365",
+  "doi": null,
+  "title": "Financial Knowledge Large Language Model",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "648196ab35907274852420af",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2407.00365v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.00365v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.00365",
+  "source_sha256": "ac1d5fd6dbc69ad64b96a008d3ad9ff509ef16d1b064344a04d1aa7a59586749",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose IDEA-FinBench, IDEA-FinKER, IDEA-FinQA, and IDEA-FinQA.",
+    "motivation": "to evaluate the capabilities of large language models",
+    "novelty": "A Financial Knowledge Enhancement framework",
+    "key_findings": "A Financial Knowledge Enhancement Framework"
+  }
+}

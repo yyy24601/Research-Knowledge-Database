@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2407.15700",
+  "doi": null,
+  "title": "A Life-long Learning Intrusion Detection System for 6G-Enabled IoV",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "6407bbb0600637e5d513f040",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2407.15700v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.15700v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.15700",
+  "source_sha256": "1df31e7a80c746d43c9b04a095ddd52dc210a0ce9703d5571fac3a57b0c3201c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to learn new attack patterns",
+    "novelty": "combines class-incremental learning with federated learning"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2411.01916",
+  "doi": null,
+  "title": "Masked Autoencoders are Parameter-Efficient Federated Continual Learners",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "663f7f5b6090daddbc60d2b9",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2411.01916v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2411.01916v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2411.01916",
+  "source_sha256": "6271c6ee5c111c1fa5ae5379ece016d0e73621463ff3995b078651fb44a188d1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a parameter-efficient federated continual learning framework for federated continuous learning.",
+    "research_question": "Parameter-efficient federated continual learners",
+    "motivation": "Parameter-efficient federated continual learners",
+    "novelty": "Parameter-efficient federated continual learners",
+    "conclusion": "Parameter-efficient federated continual learners",
+    "contributions": "Parameter-efficient federated continual learners",
+    "key_findings": "pMAE achieves performance comparable to existing prompt-based methods"
+  }
+}

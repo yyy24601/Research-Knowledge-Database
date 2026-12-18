@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2410.10865",
+  "doi": null,
+  "title": "Generating Synthetic Datasets for Few-shot Prompt Tuning",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "6704f845dd027cb56359e9af",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2410.10865v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2410.10865v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2410.10865",
+  "source_sha256": "1047bec279a1bc237c0d58426c8f244ff16c2ba4bc202a9c4df1579a45cdec9d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a distribution-aligned weighted generator tuning (DawGen) method to synthesize task-specific labeled data for training soft prompts.",
+    "research_problem": "We propose a distribution-aligned weighted generator tuning (DawGen) method to synthesize task-specific labeled data for training soft prompts.",
+    "motivation": "To enhance prompt tuning in few-shot learning settings"
+  }
+}

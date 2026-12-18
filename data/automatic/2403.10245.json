@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2403.10245",
+  "doi": null,
+  "title": "CoLeCLIP: Open-Domain Continual Learning via Joint Task Prompt and Vocabulary Learning",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "foundation-model",
+    "parameter-efficient"
+  ],
+  "paper_id": "6481612aab47d1470637dc9d",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2403.10245v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.10245v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.10245",
+  "source_sha256": "050ef44955c753e0f350175596593d3e38be0882314e850c48ec4608336f5e00",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "CoLeCLIP learns an open-domain CL model based on CLIP.",
+    "research_problem": "Continuous learning of vision-language models in open domains",
+    "research_question": "A novel approach to continuous learning of vision-language models in open domains",
+    "motivation": "to learn a continuous learning model",
+    "novelty": "CoLeCLIP learns an open-domain CL model based on CLIP",
+    "conclusion": "CoLeCLIP learns an open-domain CL model based on CLIP",
+    "key_findings": "CoLeCLIP learns an open-domain CL model based on CLIP"
+  }
+}

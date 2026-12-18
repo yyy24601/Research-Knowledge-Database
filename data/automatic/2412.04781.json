@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2412.04781",
+  "doi": "10.1016/j.aei.2025.103926",
+  "title": "DPGIIL: Dirichlet Process-Deep Generative Model-Integrated Incremental Learning for Clustering in Transmissibility-based Online Structural Anomaly Detection",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "bayesian-learning",
+    "continual-learning"
+  ],
+  "paper_id": "688f656746f09466441648bf",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2412.04781v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2412.04781v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2412.04781",
+  "source_sha256": "3fc9b86e42f94c157ffc6374a70ac04689928143c2481a55f330469ca2e019ad",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel clustering framework for online structural anomaly detection.",
+    "research_problem": "A novel clustering framework",
+    "research_question": "A novel clustering framework",
+    "motivation": "to improve structural anomaly detection",
+    "novelty": "combines the advantages of deep generative models and the Dirichlet process mixture model",
+    "key_insight": "Dirichlet process-deep generative model-integrated incremental learning",
+    "contributions": "A novel clustering framework",
+    "methodology": "Dirichlet process-deep generative model-integrated incremental learning"
+  }
+}

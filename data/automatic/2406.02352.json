@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2406.02352",
+  "doi": null,
+  "title": "System-Aware Neural ODE Processes for Few-Shot Bayesian Optimization",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "meta-learning"
+  ],
+  "paper_id": "6986f3b1d689c46c2b8669cd",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2406.02352v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.02352v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.02352",
+  "source_sha256": "49105d3f081f42090245a2605bb19b35ddebe32bd146e77924d462fa50eae84d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a few-shot Bayesian Optimization framework based on the system's prior information to optimize initial conditions and termination time in dynamical systems.",
+    "motivation": "to optimize initial conditions and termination time in dynamical systems",
+    "conclusion": "We develop a few-shot Bayesian Optimization framework based on the system's prior information.",
+    "key_insight": "A few-shot Bayesian Optimization framework based on the system's prior information",
+    "contributions": "Few-shot Bayesian Optimization",
+    "key_findings": "We propose a few-shot Bayesian Optimization framework based on the system's prior information."
+  }
+}

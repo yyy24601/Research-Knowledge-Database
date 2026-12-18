@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2401.10526",
+  "doi": null,
+  "title": "On mitigating stability-plasticity dilemma in CLIP-guided image morphing via geodesic distillation loss",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model",
+    "regularization"
+  ],
+  "paper_id": "696357e647e4ea59549f6ec3",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2401.10526v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2401.10526v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2401.10526",
+  "source_sha256": "a8b187c356e5ee16d8df64e2aecb211846109101c40a389a2403aa38e0d73b41",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new method for morphing photorealistic images using a geodesic cosine similarity loss and a latent regularization loss.",
+    "research_problem": "A method for morphing photorealistic images",
+    "motivation": "To improve CLIP-guided image morphing results",
+    "research_gap": "nave directional CLIP loss",
+    "key_insight": "A proper regularization loss",
+    "methodology": "a geodesic cosine similarity loss"
+  }
+}

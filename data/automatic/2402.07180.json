@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2402.07180",
+  "doi": null,
+  "title": "MAGNETO: Edge AI for Human Activity Recognition -- Privacy and Personalization",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "62f43a3d74cc47a4a4a477a9",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2402.07180v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.07180v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.07180",
+  "source_sha256": "1a8afeca67c04a99a60e9565e904ca59d40a12004a374e3e8fb6f0f7878d7cbf",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose MAGNETO, an Edge AI platform that pushes human activity recognition directly from the Cloud to the Edge."
+  }
+}

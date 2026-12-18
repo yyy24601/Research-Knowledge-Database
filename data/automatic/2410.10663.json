@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2410.10663",
+  "doi": null,
+  "title": "Cross-Modal Few-Shot Learning: a Generative Transfer Learning Framework",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "678a7a52f9425f9892efa762",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2410.10663v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2410.10663v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2410.10663",
+  "source_sha256": "87bfdcb5ecb39296d4b4a7a25ce69552c70001e45c72d61e074704f39793b5d1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a generative transfer learning framework that enables the transfer of knowledge from unimodal to novel multimodal data.",
+    "research_problem": "Cross-modal Few-Shot Learning",
+    "research_question": "A generative transfer learning framework",
+    "motivation": "to bridge the gap between few-shot learning and multimodal learning",
+    "novelty": "A generative transfer learning framework",
+    "conclusion": "We propose a Generative Transfer Learning framework by simulating how humans abstract and generalize concepts.",
+    "key_findings": "A generative transfer learning framework"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2409.19750",
+  "doi": null,
+  "title": "AstroMLab 2: AstroLLaMA-2-70B Model and Benchmarking Specialised LLMs for Astronomy",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "631e1d4228faa40fc94a260f",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2409.19750v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.19750v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.19750",
+  "source_sha256": "99ecb265523c3f2e9117facdc84b3b0ae8bf4b578d85787b9193816414c70d94",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new set of specialized LLMs in astronomy, AstroLLaMA-3-8B and AstroLLaMA-2-70B, based on LLaMA-2-7B.",
+    "research_problem": "Continual pretraining of large language models on domain-specific data",
+    "research_question": "specialized LLMs in astronomy",
+    "motivation": "Continual pretraining of large language models",
+    "conclusion": "We demonstrate that continual pretraining on the 70B model can yield significant improvements.",
+    "key_insight": "Continual pretraining of large language models on domain-specific data",
+    "contributions": "Continual pretraining of large language models on domain-specific data can improve performance on downstream tasks",
+    "methodology": "Continual pretraining of large language models"
+  }
+}

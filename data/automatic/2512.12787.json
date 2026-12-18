@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2512.12787",
+  "doi": null,
+  "title": "Unveiling Statistical Significance of Online Regression over Multiple Datasets",
+  "year": 2024,
+  "venue": "IEEE 7th International Conference on Multimedia Information Processing and Retrieval (MIPR)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "652d1ca03177691c1f5057d5",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2512.12787v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.12787v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.12787",
+  "source_sha256": "411c387ff7af95bff06402e6583fd2ca58c8d29a4fa53b9ebf1a7f8f02423071",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A state-of-the-art statistical test to compare multiple online regression models across various datasets.",
+    "research_question": "The state-of-the-art online regression models",
+    "motivation": "to evaluate multiple algorithms across various datasets",
+    "conclusion": "The Friedman test and post-hoc tests are adequate for evaluating multiple online regression models across various datasets.",
+    "key_insight": "A state-of-the-art online regression model",
+    "contributions": "Statistical testing to compare multiple algorithms across various datasets",
+    "methodology": "A state-of-the-art online regression model"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2403.12014",
+  "doi": null,
+  "title": "EnvGen: Generating and Adapting Environments via LLMs for Training Embodied Agents",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "68740a26aea3627f2ec9c4b8",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2403.12014v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.12014v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.12014",
+  "source_sha256": "1841f654dd5813e47183a09e7452619e798c2066e4b0a3ff808a0abc184f0d8c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose EnvGen, a novel framework to address the problem of adaptively creating training environments for RL agents.",
+    "research_question": "We propose EnvGen, a novel framework to address this question",
+    "motivation": "To improve RL agents' weaker skills",
+    "conclusion": "We propose EnvGen, a novel framework to address this question.",
+    "research_gap": "We propose EnvGen, a novel framework to address this question.",
+    "key_findings": "We propose EnvGen, a novel framework to address this question."
+  }
+}

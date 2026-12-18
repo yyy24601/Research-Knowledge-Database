@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2410.06550",
+  "doi": null,
+  "title": "Investigating Cost-Efficiency of LLM-Generated Training Data for Conversational Semantic Frame Analysis",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "662231351403beb83f899038",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2410.06550v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2410.06550v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2410.06550",
+  "source_sha256": "f9fd9878808211c63252be28d1643cc300cd9e92bc2ee4d9b2fa531ce572977c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We synthesize training data for conversational semantic frame analysis using GPT-4 and explored how to allocate budgets optimally to achieve the best performance.",
+    "research_question": "How to allocate budgets optimally to achieve the best performance",
+    "motivation": "to achieve the best performance",
+    "methodology": "Synthesized training data for conversational semantic frame analysis using GPT-4"
+  }
+}
