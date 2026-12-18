@@ -1,0 +1,35 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1177/26349833261496289",
+  "title": "Empirical scaling relationships and a catastrophic damage-transition threshold surface for composite laminates under repeated low-velocity impact",
+  "year": 2026,
+  "venue": "Composites and Advanced Materials",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "3b1844d632e710678289701f",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://www.semanticscholar.org/paper/846d3fbad1990c3d43649769f12dbea312ddb8ba",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/846d3fbad1990c3d43649769f12dbea312ddb8ba",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "846d3fbad1990c3d43649769f12dbea312ddb8ba",
+  "source_sha256": "de6eba6b6046e8a05b7f27c7be6280b7d132a5ccb46b0a2cea0e0413454e0386",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new approach to predict catastrophic damage in composite laminates.",
+    "research_problem": "Predicting the transition from stable damage accumulation to rapidly accelerating damage",
+    "research_question": "Predicting the transition from stable damage accumulation to rapidly accelerating damage",
+    "motivation": "To interpret the impact-tolerance model",
+    "research_gap": "A mechanical derivation of the catastrophic damage-transition threshold",
+    "key_insight": "A mechanical derivation of the catastrophic damage-transition threshold",
+    "contributions": "A physical interpretable tool for interpolating, preliminary impact-tolerance assessment, and test planning",
+    "key_findings": "The unified threshold surface captures the coupled geometric and energetic trends within the calibrated range."
+  }
+}

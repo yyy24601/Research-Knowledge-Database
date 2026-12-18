@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "1608.00621",
+  "doi": "10.1016/j.future.2017.08.053",
+  "title": "Efficient multiple incremental computation for Kernel Ridge Regression with Bayesian uncertainty modeling",
+  "year": 2018,
+  "venue": "Future Generation Computer Systems",
+  "ccf": "C",
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "uncertainty"
+  ],
+  "paper_id": "cb306daab70e844b2dc7e922",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://www.semanticscholar.org/paper/2ad5e96a8e7c318024f603ebe8729ce3d863ae24",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/2ad5e96a8e7c318024f603ebe8729ce3d863ae24",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "2ad5e96a8e7c318024f603ebe8729ce3d863ae24",
+  "source_sha256": "8eea96781f378b7e0e451c31b180196b2b44f8a7a92f78182ae6ad50f1d70431",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel incremental/decremental approach for big streams based on Kernel Ridge Regression.",
+    "research_problem": "A method for big streams based on Kernel Ridge Regression",
+    "research_question": "A method for big streams based on Kernel Ridge Regression",
+    "motivation": "A frequently used data analysis in cloud centers",
+    "conclusion": "The proposed method is efficient and can be applied to big streams.",
+    "research_gap": "A nonincremental design and the typical single incremental method",
+    "contributions": "The proposed method is efficient and can be applied to big streams.",
+    "methodology": "A single-instance mechanism for updating an existing system"
+  }
+}

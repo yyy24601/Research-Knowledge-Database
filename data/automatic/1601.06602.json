@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "1601.06602",
+  "doi": "10.1007/s10994-016-5567-7",
+  "title": "Expected similarity estimation for large-scale batch and streaming anomaly detection",
+  "year": 2016,
+  "venue": "Machine Learning",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "634feaf8f012b947df76aedb",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://www.semanticscholar.org/paper/52c2ad0f3b3d350d222b5e8027c2c77290ffec64",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/52c2ad0f3b3d350d222b5e8027c2c77290ffec64",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "52c2ad0f3b3d350d222b5e8027c2c77290ffec64",
+  "source_sha256": "63b99b3898f37258ab8fabaf0a54e791d65194c5b7426a80fa581bd1cf1e511e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "key_findings": "Anomaly detection using a kernel-based approach"
+  }
+}

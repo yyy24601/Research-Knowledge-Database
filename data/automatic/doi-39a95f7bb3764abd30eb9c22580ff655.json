@@ -1,0 +1,32 @@
+{
+  "arxiv_id": null,
+  "doi": "10.3390/bioengineering13121569",
+  "title": "Personalization of a Cross-Subject Surface Electromyography Encoder Under a Small Calibration Budget",
+  "year": 2026,
+  "venue": "Bioengineering",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "20a77eea626a8d04d973c2dc",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://doi.org/10.3390/bioengineering13121569",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.3390/bioengineering13121569",
+  "source_provider": "crossref",
+  "source_identifier": "10.3390/bioengineering13121569",
+  "source_sha256": "2fdfe423a6823576595394329620260afb32f33251b55eca3310a4ee3641b000",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "Full fine-tuning is the most accurate strategy",
+    "conclusion": "Full fine-tuning is the most accurate strategy",
+    "contributions": "Full fine-tuning is the most accurate strategy",
+    "key_findings": "Full fine-tuning is the most accurate strategy"
+  }
+}

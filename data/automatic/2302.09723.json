@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2302.09723",
+  "doi": "10.1016/j.neunet.2023.01.027",
+  "title": "Emphasizing Unseen Words: New Vocabulary Acquisition for End-to-End Speech Recognition",
+  "year": 2023,
+  "venue": "Neural Networks",
+  "ccf": "B",
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "d6941ad86f7c338b54eda19e",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://www.semanticscholar.org/paper/4d77ee1bf6a97a58eaa9590c2f2d0e063c0c90e7",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/4d77ee1bf6a97a58eaa9590c2f2d0e063c0c90e7",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "4d77ee1bf6a97a58eaa9590c2f2d0e063c0c90e7",
+  "source_sha256": "28c2c7e255ca33b8e3d6804501076507eb2ae59ac696f28049c3b95bd07beb8c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a loss rescaling approach to improve the recall rate and accuracy of automatic speech recognition systems.",
+    "research_problem": "Out-Of-Vocabulary words",
+    "motivation": "To overcome catastrophic forgetting",
+    "conclusion": "We propose loss rescaling and model regularization to overcome catastrophic forgetting.",
+    "contributions": "We propose loss rescaling and model regularization to overcome catastrophic forgetting",
+    "key_findings": "We propose loss rescaling and model regularization to overcome catastrophic forgetting"
+  }
+}

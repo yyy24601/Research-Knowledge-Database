@@ -1,0 +1,28 @@
+{
+  "arxiv_id": null,
+  "doi": "10.21437/interspeech.2026-3422",
+  "title": "Avoiding Catastrophic Forgetting in Text-Only Adaptation of LLM-based ASR via Multi-View Text Denoising",
+  "year": 2026,
+  "venue": "INTERSPEECH",
+  "ccf": "B",
+  "icore": "A",
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "d52e658776686cb3d59b1e7b",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://www.semanticscholar.org/paper/4a13922dbcfce132f01bc51ca780b1bf9fc83f4a",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/4a13922dbcfce132f01bc51ca780b1bf9fc83f4a",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "4a13922dbcfce132f01bc51ca780b1bf9fc83f4a",
+  "source_sha256": "31fa85ce3ed64893c48a516ff99413f8cba378fb5082439a0fde1e8e692f0fb9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A lightweight text-only adaptation strategy"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1186/s12939-026-03026-3",
+  "title": "Low catastrophic expenditure, high unmet need in Lesotho: Rethinking financial protection indicators for universal health coverage",
+  "year": 2026,
+  "venue": "International Journal for Equity in Health",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "4aa0ef478b0f85a963bc4401",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://www.semanticscholar.org/paper/77e3699054759f4fc9524899af5cda80d128c9f1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/77e3699054759f4fc9524899af5cda80d128c9f1",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "77e3699054759f4fc9524899af5cda80d128c9f1",
+  "source_sha256": "60a8d74a62b672f2b556765915388887f2cc7ad80fbaef07d40f010c5ac5b3a7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A comprehensive universal health coverage index for Lesotho.",
+    "research_problem": "Achieving universal health coverage",
+    "research_question": "Achieving universal health coverage",
+    "motivation": "Achieving universal health coverage",
+    "novelty": "The index is comparable to other lower-middle-income countries.",
+    "conclusion": "The index provides the first comprehensive UHC assessment for Lesotho",
+    "research_gap": "A comprehensive UHC index for Lesotho",
+    "key_insight": "A comprehensive universal health coverage index for Lesotho",
+    "contributions": "The first comprehensive UHC assessment for Lesotho",
+    "methodology": "A comprehensive UHC assessment for Lesotho"
+  }
+}

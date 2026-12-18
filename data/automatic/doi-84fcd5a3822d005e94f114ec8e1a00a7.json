@@ -1,0 +1,30 @@
+{
+  "arxiv_id": null,
+  "doi": "10.21203/rs.3.rs-10937955/v1",
+  "title": "Quantum-Driven Phenotypic Plasticity Via QM/MM Simulations of Proton Tunneling and Tautomeric Genomic Shifts for Caste Differentiation, Defense, and Response to Catastrophic Environmental Shifts in Apis Mellifera vs. Apis Cerana",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "0ee0ccfb32f12ed63d2a482f",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://doi.org/10.21203/rs.3.rs-10937955/v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.21203/rs.3.rs-10937955/v1",
+  "source_provider": "crossref",
+  "source_identifier": "10.21203/rs.3.rs-10937955/v1",
+  "source_sha256": "36c30ce2a7b1e16616c28b5a7fb40a4f327d1b364c12a401c60ee655a2e05550",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A quantum–biophysical framework for quantification of proton transfer and tautomeric genomic shifts in Apis mellifera and Apis cerana.",
+    "motivation": "A quantum–biophysical framework for quantitative genomic regulation of Apis mellifera and Apis cerana",
+    "novelty": "Quantum biophysical analysis of proton transfer and tautomeric genomic shifts in Apis mellifera and Apis cerana"
+  }
+}
