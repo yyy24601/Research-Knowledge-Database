@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2405.00715",
+  "doi": null,
+  "title": "Towards Adapting Open-Source Large Language Models for Expert-Level Clinical Note Generation",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model",
+    "modular"
+  ],
+  "paper_id": "e1d9eeef229598f6e0708b8a",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2405.00715v6",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.00715v6",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.00715",
+  "source_sha256": "9b148acd413cdf9396fd73570a1bd98b6a95eeaa55de296e9ce57a091cb1a473",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to generate high-quality clinical notes",
+    "methodology": "LLaMA-2 13 billion parameter model"
+  }
+}

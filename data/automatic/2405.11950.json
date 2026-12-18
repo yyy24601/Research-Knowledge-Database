@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2405.11950",
+  "doi": null,
+  "title": "WisPerMed at BioLaySumm: Adapting Autoregressive Large Language Models for Lay Summarization of Scientific Articles",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "e20b32cec0ae0682cc01211f",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2405.11950v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.11950v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.11950",
+  "source_sha256": "0109331c7356d594417b30b4009e50e05e6ce85ea4a115c787123918f7d2c6c2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A paper on automatic lay summarization in the biomedical domain.",
+    "research_problem": "Automatic lay summarization in the biomedical domain",
+    "motivation": "To make scientific publications accessible to non-specialists",
+    "key_insight": "A novel approach to automatic lay summarization in the biomedical domain",
+    "key_findings": "The WisPerMed team achieved the 4th place in the BioLaySumm2024 Shared Task"
+  }
+}

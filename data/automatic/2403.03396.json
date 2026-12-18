@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2403.03396",
+  "doi": null,
+  "title": "Japanese-English Sentence Translation Exercises Dataset for Automatic Grading",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "e5c93450ab4308eddec8cbb0",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2403.03396v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.03396v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.03396",
+  "source_sha256": "e58f16237a78e5b613d48f3a069632718d6aea0f6e83109b89fb518cd49ccfe1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a task of automatic assessment of Sentence Translation Exercises (STEs) in the early stage of L2 language learning.",
+    "research_problem": "A task to evaluate Sentence Translation Exercises",
+    "research_question": "A task of automatic assessment of Sentence Translation Exercises",
+    "motivation": "To evaluate the performance of Sentence Translation Exercises",
+    "novelty": "A task to evaluate Sentence Translation Exercises",
+    "conclusion": "A task to evaluate Sentence Translation Exercises",
+    "key_insight": "A task of automatic assessment of Sentence Translation Exercises (STEs)",
+    "contributions": "A task to evaluate Sentence Translation Exercises",
+    "methodology": "A task of automatic assessment of Sentence Translation Exercises (STEs)",
+    "key_findings": "A task to evaluate Sentence Translation Exercises"
+  }
+}

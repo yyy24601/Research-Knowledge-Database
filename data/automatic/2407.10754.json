@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2407.10754",
+  "doi": null,
+  "title": "An Autonomous Drone Swarm for Detecting and Tracking Anomalies among Dense Vegetation",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "ed8bd8269ef11093581adfc4",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2407.10754v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.10754v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.10754",
+  "source_sha256": "e04dd577810c07b420ae89d90b9362eb506ede47e8db5a5dfc800137448c0639",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel approach to detecting and tracking heavily occluded targets using a synthetic aperture integral image.",
+    "research_problem": "Detecting and tracking heavily occluded targets",
+    "research_question": "Detecting and tracking heavily occluded targets",
+    "motivation": "Adapted particle swarm optimization",
+    "key_insight": "Anomaly detection applied to synthetic aperture integral images",
+    "contributions": "Anomaly detection applied to synthetic aperture integral images",
+    "methodology": "Anomaly detection applied to synthetic aperture integral images"
+  }
+}

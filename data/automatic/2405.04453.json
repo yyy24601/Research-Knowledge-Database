@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2405.04453",
+  "doi": null,
+  "title": "Towards Continual Knowledge Graph Embedding via Incremental Distillation",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "regularization"
+  ],
+  "paper_id": "edccbd23018adfcc1d8501e6",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2405.04453v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.04453v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.04453",
+  "source_sha256": "5add7ba6980790947a341f3e125350fa70e6292b2114a549bcf23375feb6664c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A competitive method for continual knowledge graph embedding",
+    "research_question": "We propose a competitive method for continual knowledge graph embedding based on incremental distillation (IncDE)",
+    "motivation": "A competitive method for continual knowledge graph embedding",
+    "novelty": "The incremental distillation mechanism provides a competitive method for continuous knowledge graph embedding.",
+    "research_gap": "A competitive method for continual knowledge graph embedding based on incremental distillation",
+    "key_insight": "A competitive method for continual knowledge graph embedding based on incremental distillation",
+    "contributions": "A competitive method for continual knowledge graph embedding",
+    "methodology": "A competitive method for continual knowledge graph embedding based on incremental distillation",
+    "key_findings": "We propose a competitive method for continual knowledge graph embedding based on incremental distillation (IncDE)"
+  }
+}

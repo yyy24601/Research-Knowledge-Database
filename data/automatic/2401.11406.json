@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2401.11406",
+  "doi": "10.1007/978-981-97-8702-9_13",
+  "title": "Adversarial Augmentation Training Makes Action Recognition Models More Robust to Realistic Video Distribution Shifts",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "ee1eff052642266bab5adaa1",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2401.11406v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2401.11406v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2401.11406",
+  "source_sha256": "a5d47246af8e520f71fbba00fc541eca68d69e5f6bad4a3986edc5552dbb05b3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose two novel evaluation methods to assess model robustness to distribution shifts.",
+    "research_problem": "A novel evaluation method to assess model robustness to distribution shifts",
+    "research_question": "We propose two novel evaluation methods to assess model robustness to distribution shifts",
+    "motivation": "To improve video action recognition performance",
+    "novelty": "A novel evaluation method to assess model robustness to distribution shifts",
+    "conclusion": "We propose two novel evaluation methods to assess model robustness to distribution shifts.",
+    "research_gap": "A novel evaluation method to assess model robustness to distribution shifts",
+    "key_insight": "A novel evaluation method to assess model robustness to distribution shifts",
+    "contributions": "A novel evaluation method to assess model robustness to distribution shifts",
+    "methodology": "A novel evaluation method to assess model robustness to distribution shifts",
+    "key_findings": "A novel evaluation method to assess model robustness to distribution shifts"
+  }
+}

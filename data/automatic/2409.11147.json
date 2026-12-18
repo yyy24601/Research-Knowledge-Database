@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2409.11147",
+  "doi": null,
+  "title": "Reasoning Graph Enhanced Exemplars Retrieval for In-Context Learning",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "e984e937e36f7957d67c4675",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2409.11147v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.11147v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.11147",
+  "source_sha256": "ba3dcfe3f03a44a7c42b3a92e8e8333303328000399cc4e781a8b0c8d052c5f1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel method for exemplar selection in large language models.",
+    "research_problem": "Reasoning Graph-enhanced Exemplar Retrieval",
+    "research_question": "A novel method called Reasoning Graph-enhanced Exemplar Retrieval",
+    "motivation": "to improve the quality of the exemplars",
+    "novelty": "A novel method called Reasoning Graph-enhanced Exemplar Retrieval",
+    "conclusion": "We propose a novel method named Reasoning Graph-enhanced Exemplar Retrieval (RGER).",
+    "key_insight": "Reasoning Graph-enhanced Exemplar Retrieval",
+    "contributions": "Reasoning Graph-enhanced Exemplar Retrieval",
+    "methodology": "Reasoning Graph-enhanced Exemplar Retrieval",
+    "key_findings": "A novel method called Reasoning Graph-enhanced Exemplar Retrieval"
+  }
+}

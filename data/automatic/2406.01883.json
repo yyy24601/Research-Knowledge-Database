@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2406.01883",
+  "doi": null,
+  "title": "Context Gating in Spiking Neural Networks: Achieving Lifelong Learning through Integration of Local and Global Plasticity",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "ebf1e8b8e1ca6691ed55025b",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2406.01883v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.01883v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.01883",
+  "source_sha256": "680f55fb82833212b488a0ed8cbd6bc25928f38a06003268a39de7b5bea94928",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a spiking neural network with context gating trained by the local plasticity rule for lifelong learning.",
+    "motivation": "to overcome catastrophic forgetting",
+    "conclusion": "We propose a spiking neural network with context gating trained by the local plasticity rule for lifelong learning.",
+    "key_findings": "We propose a spiking neural network with context gating trained by the local plasticity rule for lifelong learning."
+  }
+}

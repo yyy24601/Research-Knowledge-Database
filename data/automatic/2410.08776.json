@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2410.08776",
+  "doi": "10.1007/978-981-95-7078-2_47",
+  "title": "FATS: A Prompt Injection Attack Utilizing Feign Security Agents with Deceptive Few-shots Learning",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "e0d26bc444ecdfb75a718d3d",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2410.08776v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2410.08776v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2410.08776",
+  "source_sha256": "f9e3d021c4c3ba97d203da04bbce63363955a5014453d7cd6a4a6065cd00f254",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To develop more secure and reliable LLMs",
+    "conclusion": "FATS is a novel attack method",
+    "key_findings": "FATS is a novel attack method"
+  }
+}

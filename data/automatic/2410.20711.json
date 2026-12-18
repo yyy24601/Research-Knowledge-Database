@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2410.20711",
+  "doi": null,
+  "title": "Contextual Representation Anchor Network to Alleviate Selection Bias in Few-Shot Drug Discovery",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "e793bb02cea951c02d1e3d94",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2410.20711v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2410.20711v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2410.20711",
+  "source_sha256": "b3c128e62e86a1b4f8c787822c9ffae0cdfe595feb4bdce86da78ef1f986256b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel method for few-shot molecular property prediction.",
+    "research_problem": "few-shot molecular property prediction",
+    "research_question": "A novel method named contextual representation anchor Network (CRA)",
+    "motivation": "to overcome the sample selection bias",
+    "novelty": "A novel method named contextual representation anchor Network (CRA)",
+    "research_gap": "A novel method named contextual representation anchor Network (CRA)",
+    "key_insight": "A novel method named contextual representation anchor Network",
+    "contributions": "A novel method for few-shot molecular property prediction",
+    "key_findings": "A novel method named contextual representation anchor Network (CRA)"
+  }
+}

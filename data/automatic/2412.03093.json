@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2412.03093",
+  "doi": null,
+  "title": "Expanding Event Modality Applications through a Robust CLIP-Based Encoder",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "ecbd1628ade8735a4ad768f4",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2412.03093v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2412.03093v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2412.03093",
+  "source_sha256": "9949682ededc3a438db2461c0a98e5f08cc018c45cda0a1613346bf7074d3d32",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A powerful encoder that transfers CLIPs capabilities to event-based data",
+    "motivation": "A powerful encoder that transfers CLIPs capabilities to event-based data",
+    "novelty": "A powerful encoder that transfers CLIPs capabilities to event-based data",
+    "conclusion": "A powerful encoder that transfers CLIPs capabilities to event-based data",
+    "key_insight": "A powerful encoder that transfers CLIPs capabilities to event-based data",
+    "contributions": "A powerful encoder that transfers CLIPs capabilities to event-based data",
+    "methodology": "A powerful encoder that transfers CLIPs capabilities to event-based data",
+    "key_findings": "A powerful encoder that transfers CLIPs capabilities to event-based data"
+  }
+}

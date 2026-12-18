@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2305.09824",
+  "doi": null,
+  "title": "On the Costs and Benefits of Adopting Lifelong Learning for Software Analytics -- Empirical Study on Brown Build and Risk Prediction",
+  "year": 2024,
+  "venue": "Proceedings of the 46th International Conference on Software Engineering: Software Engineering in Practice",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "e596abe5355c0002737f9354",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2305.09824v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2305.09824v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2305.09824",
+  "source_sha256": "7686bb28112799581774442254c4918c4491865661a8fdd330ee6b45f18841b5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A lifelong learning approach for ML-based software analytics tools.",
+    "motivation": "to evaluate lifelong learning"
+  }
+}

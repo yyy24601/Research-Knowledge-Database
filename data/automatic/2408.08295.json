@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2408.08295",
+  "doi": null,
+  "title": "SLCA++: Unleash the Power of Sequential Fine-tuning for Continual Learning with Pre-training",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "foundation-model"
+  ],
+  "paper_id": "e39ffc261d36fa877f4dedf8",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2408.08295v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2408.08295v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2408.08295",
+  "source_sha256": "40f1bec6f5faa930ccf4c969076f0be8f847339b49faaf76cb2cbaa28d18d1fc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new framework for continuous learning with pre-training that leverages the power of Seq FT and a symmetric cross-entropy loss to optimize the performance of the model.",
+    "research_problem": "progressive overfitting of pre-trained knowledge into specific downstream tasks",
+    "motivation": "to improve the performance of continual learning with pre-training",
+    "research_gap": "Slow Learner with Classifier Alignment",
+    "key_insight": "Slow Learner with Classifier Alignment",
+    "methodology": "Slow Learner with Classifier Alignment",
+    "key_findings": "We propose a new framework for continuous learning with pre-training that leverages the power of Seq FT."
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2404.08761",
+  "doi": null,
+  "title": "`Eyes of a Hawk and Ears of a Fox': Part Prototype Network for Generalized Zero-Shot Learning",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "e73d9afe83fad22f82b31e0e",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2404.08761v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.08761v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.08761",
+  "source_sha256": "31e7f7efa11122b3611e077c1b9392e2aa71207125c109463eab048d04c2ba46",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel approach to generalized zero-shot learning",
+    "research_problem": "Generalized Zero-Shot Learning",
+    "research_question": "A fundamentally different approach",
+    "novelty": "A fundamentally different approach",
+    "key_insight": "Generalized Zero-Shot Learning",
+    "contributions": "A novel approach to GZSL",
+    "methodology": "A pre-trained Vision-Language detector",
+    "key_findings": "A novel approach to GZSL"
+  }
+}

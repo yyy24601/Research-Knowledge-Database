@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2401.13462",
+  "doi": null,
+  "title": "Growing from Exploration: A self-exploring framework for robots based on foundation models",
+  "year": 2024,
+  "venue": "CAAI Artificial Intelligence Research",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "e7dc3d028ebe84c5d2f28161",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2401.13462v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2401.13462v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2401.13462",
+  "source_sha256": "edabeb880c97a315d007780fecca5e02ef5c9a5a26e956e42cc64c42426c9e5d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a framework called GExp that enables robots to explore and learn autonomously without human intervention.",
+    "conclusion": "GExp allows robots to explore and learn autonomously without human intervention"
+  }
+}

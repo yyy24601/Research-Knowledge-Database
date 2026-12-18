@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2403.10461",
+  "doi": null,
+  "title": "Introducing Adaptive Continuous Adversarial Training (ACAT) to Enhance ML Robustness",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "e94290c643c2f64959a38936",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2403.10461v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.10461v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.10461",
+  "source_sha256": "9538739f39719f5ebb31e99e27fb8d4532f64ba16d2a264bbde1867aad9bcf0a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Adaptive Continuous Adversarial Training",
+    "research_question": "Adaptive Continuous Adversarial Training",
+    "key_insight": "Adaptive Continuous Adversarial Training",
+    "contributions": "Adaptive Continuous Adversarial Training"
+  }
+}

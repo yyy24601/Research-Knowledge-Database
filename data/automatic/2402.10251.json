@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2402.10251",
+  "doi": null,
+  "title": "BrainWave: A Brain Signal Foundation Model for Clinical Applications",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "e1a0d63ea5753bf444379b15",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2402.10251v8",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.10251v8",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.10251",
+  "source_sha256": "3bd99c8d4ac101e015a5e72c41072e2006d37a49cd50004f6760347e777e4451",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the accuracy of brain recordings"
+  }
+}

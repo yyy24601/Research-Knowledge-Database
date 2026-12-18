@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2405.03033",
+  "doi": null,
+  "title": "Discovery of an accretion streamer and a slow wide-angle outflow around FU Orionis",
+  "year": 2024,
+  "venue": "The Astrophysical Journal",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "e153314b5be3676fa16c32af",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2405.03033v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.03033v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.03033",
+  "source_sha256": "ac99d9173a3e7a07e3546221cfd5a36b17c5f1e6b789704ab3f8e4244ffff922",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A carbon monoxide molecular outflow from the FU Ori outburst system.",
+    "research_problem": "FU Ori's outburst",
+    "research_question": "FU Ori's outburst",
+    "motivation": "FU Ori's outburst",
+    "conclusion": "Observations of the FU Ori outburst system",
+    "key_insight": "FU Ori's outburst",
+    "contributions": "a massive carbon monoxide molecular outflow",
+    "methodology": "FU Ori's outburst"
+  }
+}

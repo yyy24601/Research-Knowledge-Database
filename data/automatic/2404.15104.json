@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2404.15104",
+  "doi": null,
+  "title": "Identifying Fairness Issues in Automatically Generated Testing Content",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "e9b3e676732d405fff22b407",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2404.15104v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.15104v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.15104",
+  "source_sha256": "4a39bd1b6745972267ae3f27aea2f3f60485cde470cd4f958b32f43cf8148cd9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We analyze the content generated for a large-scale standardized English proficiency test and explore methods for classification.",
+    "research_problem": "Fairness issues impact automated test content",
+    "research_question": "We focus on how fairness issues impact automated test content",
+    "motivation": "To identify content that is upsetting or distracting to test takers.",
+    "conclusion": "We find that prompt self-correction and few-shot learning perform best on a large-scale standardized English proficiency test.",
+    "key_insight": "Fairness issues impact automated test content",
+    "contributions": "Fairness issues impact automated test content",
+    "methodology": "A few-shot and self-correcting prompts",
+    "key_findings": "We find that prompt self-correction and few-shot learning perform best on a large-scale standardized English proficiency test."
+  }
+}

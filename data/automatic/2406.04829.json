@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2406.04829",
+  "doi": null,
+  "title": "IOR: Inversed Objects Replay for Incremental Object Detection",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "replay"
+  ],
+  "paper_id": "e622046c0a56c641c516a484",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2406.04829v5",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.04829v5",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.04829",
+  "source_sha256": "a0cc6be518d0e123dc86c9a70f7bfa611aa638b1ded6880ed50c601cedf5fdf4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose Inversed Objects Replay (IOR) to eliminate redundancy in the use of generative models.",
+    "conclusion": "Inversed Objects Replay (IOR) eliminates redundancy"
+  }
+}

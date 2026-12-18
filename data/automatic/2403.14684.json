@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2403.14684",
+  "doi": null,
+  "title": "Self-Regulated Neurogenesis for Online Data-Incremental Learning",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "e5097fcf5140f5ea573f739f",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2403.14684v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.14684v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.14684",
+  "source_sha256": "b8593fef00e586628b74a1a0b1155dbf9a717cd2f5c26b4bb62517c9efca7a59",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel approach to continuous learning of neural networks.",
+    "motivation": "to emulate catastrophic forgetting",
+    "research_gap": "neural networks often struggle with catastrophic forgetting"
+  }
+}

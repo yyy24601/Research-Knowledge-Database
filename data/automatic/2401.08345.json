@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2401.08345",
+  "doi": null,
+  "title": "Multi-view Distillation based on Multi-modal Fusion for Few-shot Action Recognition(CLIP-$\\mathrm{M^2}$DF)",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "meta-learning"
+  ],
+  "paper_id": "e811e536cf44253c988a2dae",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2401.08345v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2401.08345v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2401.08345",
+  "source_sha256": "fb0e0bba6d132d0e77e1d55a74b3d6cd2dda7ca2882802e93c448068d930b157",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "overcoming the overlapping distribution of classes and outliers",
+    "research_question": "overcoming the overlapping distribution of classes and outliers",
+    "motivation": "to improve few-shot action recognition",
+    "research_gap": "overlapping distribution of classes and outliers",
+    "key_insight": "Multi-modal and Multi-view",
+    "methodology": "Multi-modal and Multi-view"
+  }
+}

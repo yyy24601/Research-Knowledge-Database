@@ -1,0 +1,41 @@
+{
+  "arxiv_id": "2409.01207",
+  "doi": null,
+  "title": "Towards General Industrial Intelligence: A Survey of Continual Large Models in Industrial IoT",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "model-merging",
+    "survey"
+  ],
+  "paper_id": "e552cb64d88e1804d531a136",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2409.01207v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.01207v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.01207",
+  "source_sha256": "195851d00c20a2312dbba1fbe16055a64b302800f134d5c5db5862c188031300",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "The Industrial Internet of Things (IIoT) is a key component of the evolution of industrial AI.",
+    "research_problem": "The evolution of industrial intelligence with large models",
+    "research_question": "The integration of IIoT with large models and their potential applications in industrial environments",
+    "motivation": "to explore the integration of IIoT with large models",
+    "novelty": "The integration of IIoT with large models and their potential applications in industrial environments",
+    "conclusion": "The integration of IIoT with large models and their potential applications in industrial environments",
+    "key_insight": "The Industrial Internet of Things",
+    "contributions": "The integration of IIoT with large models",
+    "methodology": "The Industrial Internet of Things (IIoT)",
+    "key_findings": "The integration of IIoT with large models",
+    "future_work": "Integrated Industrial Internet of Things with Large Models"
+  }
+}

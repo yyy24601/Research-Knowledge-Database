@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2408.09838",
+  "doi": null,
+  "title": "Mitigating the Stability-Plasticity Dilemma in Adaptive Train Scheduling with Curriculum-Driven Continual DQN Expansion",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "modular"
+  ],
+  "paper_id": "e398c6a4f1ac365f971326fc",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2408.09838v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2408.09838v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2408.09838",
+  "source_sha256": "759ed56fd41db23ec142df3e03bd2afdcbfa51ccc7bea1cf4bcd88ab92d7504f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a curriculum learning approach to manage the stability-plasticity dilemma in the adaptive train scheduling problem.",
+    "research_question": "We propose a new algorithm: Continual Deep Q-Network Expansion (CDE)",
+    "motivation": "to address the stability-plasticity dilemma in the adaptive train scheduling setting",
+    "novelty": "We propose a new algorithm: Continual Deep Q-Network Expansion (CDE).",
+    "conclusion": "We propose a new algorithm: Continual Deep Q-Network Expansion (CDE).",
+    "key_insight": "Continual Deep Q-Network Expansion",
+    "contributions": "A curriculum learning algorithm",
+    "methodology": "Continual Deep Q-Network Expansion",
+    "key_findings": "We propose a new algorithm: Continual Deep Q-Network Expansion (CDE)."
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2404.09163",
+  "doi": null,
+  "title": "GeMQuAD : Generating Multilingual Question Answering Datasets from Large Language Models using Few Shot Learning",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "e907aad2bcb0ec2e3e245140",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2404.09163v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.09163v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.09163",
+  "source_sha256": "a9ab849ae6829d5f70a6cd5807fdebe624397c2daaca5e646953f02a8965e1bb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a semi-supervised learning approach to improve the performance of large language models in In-Context Learning."
+  }
+}

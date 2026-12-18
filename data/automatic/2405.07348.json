@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2405.07348",
+  "doi": null,
+  "title": "MedConceptsQA: Open Source Medical Concepts QA Benchmark",
+  "year": 2024,
+  "venue": "Computers in Biology and Medicine",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "e6ff9149995f63714238d198",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2405.07348v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.07348v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.07348",
+  "source_sha256": "59a8df3b651ae9b9140379af3ed86853f10fe17b9c33b04523baf50547588e8a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A benchmark for medical concepts question answering.",
+    "conclusion": "The benchmark achieves an absolute average improvement of nearly 27%-37%",
+    "research_gap": "Pre-trained clinical Large Language Models"
+  }
+}

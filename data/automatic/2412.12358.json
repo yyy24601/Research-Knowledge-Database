@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2412.12358",
+  "doi": null,
+  "title": "BioRAGent: A Retrieval-Augmented Generation System for Showcasing Generative Query Expansion and Domain-Specific Search for Scientific Q&A",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "eb4ddadd95834524cce3d894",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2412.12358v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2412.12358v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2412.12358",
+  "source_sha256": "b48547f6c08538511363e7295036af715d709d2a8cba2718d49fd54e98488161",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "BioRAGent is an interactive web-based retrieval-augmented generation system for biomedical question answering."
+  }
+}

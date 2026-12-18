@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2405.18241",
+  "doi": null,
+  "title": "Active Use of Latent Constituency Representation in both Humans and Large Language Models",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "e755d524c5ee0315fdafb485",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2405.18241v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.18241v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.18241",
+  "source_sha256": "8aa6bc18ff868dc46293e5fc31917e5f48ebb95d1069190f90f8f22a67820a29",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a latent tree-structured constituency representation of a sentence in both humans and large language models.",
+    "motivation": "A latent tree-structured constituency representation of a sentence",
+    "novelty": "We propose that the latent representation of a sentence can be constructed by analyzing its behavior during a novel one-shot learning task.",
+    "research_gap": "We propose a latent tree-structured constituency representation of a sentence in both humans and LLMs.",
+    "methodology": "A latent tree-structured constituency representation of a sentence can emerge in both humans and LLMs."
+  }
+}

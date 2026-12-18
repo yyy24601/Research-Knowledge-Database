@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2608.01252",
+  "doi": "10.1007/978-3-031-70352-2_9",
+  "title": "AdaHAT: Adaptive Hard Attention to the Task in Task-Incremental Learning",
+  "year": 2024,
+  "venue": "Lecture Notes in Computer Science",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "task-il"
+  ],
+  "paper_id": "e64f5d42b94c2db4496a528f",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2608.01252v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.01252v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.01252",
+  "source_sha256": "29d85115e2c6a27d2de931e1ae0cc1b4c5cda917b0e5e32946dd3e546b51c266",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve task-incremental learning",
+    "key_insight": "Adaptive Hard Attention to the Task",
+    "contributions": "Adaptive Hard Attention to the Task",
+    "methodology": "Adaptive Hard Attention to the Task"
+  }
+}

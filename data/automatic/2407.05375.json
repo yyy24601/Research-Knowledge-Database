@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2407.05375",
+  "doi": null,
+  "title": "Online Drift Detection with Maximum Concept Discrepancy",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "e0a26299a6682fa6fba6c8e2",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2407.05375v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.05375v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.05375",
+  "source_sha256": "1d2fcc97e41f25ed9990ce9cb4697cc140f8de988ac66ab8208c4b9067195109",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A novel concept drift detection method based on maximum concept discrepancy"
+  }
+}

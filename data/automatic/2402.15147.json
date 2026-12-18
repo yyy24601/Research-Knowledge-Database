@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2402.15147",
+  "doi": "10.1145/3658644.3690221",
+  "title": "TREC: APT Tactic / Technique Recognition via Few-Shot Provenance Subgraph Learning",
+  "year": 2024,
+  "venue": "Proceedings of the  on ACM SIGSAC Conference on Computer and Communications Security",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "e622720b8343c79ff90cad7e",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2402.15147v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.15147v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.15147",
+  "source_sha256": "3d177cf6053ac67064398dfb78311b2496dd36f4f283c8bc4021e2c954638df3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To identify advanced persistent threats"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2406.02166",
+  "doi": null,
+  "title": "Whistle: Data-Efficient Multilingual and Crosslingual Speech Recognition via Weakly Phonetic Supervision",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "e64aeb4dcefb918ee2aba009",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2406.02166v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.02166v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.02166",
+  "source_sha256": "3a858c43edaa8a4a1d9920b79c06c691f21848bb30c5821b69b5dc31d272f7b9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new approach to multilingual and crosslingual automatic speech recognition, Whistle.",
+    "motivation": "to improve data-efficiency",
+    "conclusion": "Whistle is a data-efficient MCL-ASR"
+  }
+}

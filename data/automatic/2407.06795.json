@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2407.06795",
+  "doi": null,
+  "title": "CycleSAM: Few-Shot Surgical Scene Segmentation with Cycle- and Scene-Consistent Feature Matching",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "few-shot-learning",
+    "representation-similarity"
+  ],
+  "paper_id": "e376e1538100b4df0e9e7b46",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2407.06795v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.06795v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.06795",
+  "source_sha256": "24b9f3edc092608d11e06a69610afd141cfaf879ea51e3c755644d4a57bd90c7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel approach to segmentation that addresses the scarcity of annotated data and improves the accuracy of the segmentation model.",
+    "motivation": "to improve image annotation efficiency",
+    "research_gap": "Robustly addressing domain gap"
+  }
+}

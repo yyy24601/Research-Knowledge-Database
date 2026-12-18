@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2404.16879",
+  "doi": null,
+  "title": "Learning Control Barrier Functions and their application in Reinforcement Learning: A Survey",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "survey"
+  ],
+  "paper_id": "e309e179a37bddd47e33c466",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2404.16879v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.16879v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.16879",
+  "source_sha256": "81159388028311c30717cee96ccd9ae44a03a4f98300f59367dc554053b8f7ea",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "Using control barrier functions",
+    "key_insight": "synthesising control barrier functions",
+    "contributions": "The use of control barrier functions",
+    "methodology": "synthesising control barrier functions",
+    "key_findings": "The control barrier functions are a promising approach within safe reinforcement learning"
+  }
+}

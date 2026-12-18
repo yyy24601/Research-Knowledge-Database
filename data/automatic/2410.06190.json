@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2410.06190",
+  "doi": null,
+  "title": "Neural-Bayesian Program Learning for Few-shot Dialogue Intent Parsing",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "e252fc202c0786859c70bb4c",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2410.06190v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2410.06190v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2410.06190",
+  "source_sha256": "b905fa284387979bec58bd893cc5bd6aca00dcd5446ab167a96eab8b146051f5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A novel Neural-Bayesian Program Learning model named Dialogue-Intent Parser",
+    "motivation": "A novel Neural-Bayesian Program Learning model",
+    "novelty": "A novel Neural-Bayesian Program Learning model named Dialogue-Intent Parser",
+    "research_gap": "A novel Neural-Bayesian Program Learning model named Dialogue-Intent Parser",
+    "key_insight": "A novel Neural-Bayesian Program Learning model named Dialogue-Intent Parser",
+    "contributions": "A novel Neural-Bayesian Program Learning model",
+    "methodology": "A novel Neural-Bayesian Program Learning model named Dialogue-Intent Parser",
+    "key_findings": "A novel Neural-Bayesian Program Learning model named Dialogue-Intent Parser"
+  }
+}

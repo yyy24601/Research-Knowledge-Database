@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2405.17779",
+  "doi": null,
+  "title": "Online Analytic Exemplar-Free Continual Learning with Large Models for Imbalanced Autonomous Driving Task",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "e3d4e5b21b42eb5588a31174",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2405.17779v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.17779v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.17779",
+  "source_sha256": "443c91e2d6f158c1e1b214426524976ba58b7b1e0e80cca8898f7c95761212bc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel Analytic Exemplar-Free Online Continual Learning algorithm for autonomous driving.",
+    "research_problem": "Analytic Exemplar-Free Online Continual Learning algorithm",
+    "research_question": "Analytic Exemplar-Free Online Continual Learning algorithm",
+    "conclusion": "AEF-OCL solves the OCL problem by recursively calculating the analytical solution",
+    "research_gap": "Analytic Exemplar-Free Online Continual Learning algorithm",
+    "key_insight": "Analytic Exemplar-Free Online Continual Learning algorithm",
+    "contributions": "Analytic Exemplar-Free Online Continual Learning",
+    "methodology": "Analytic Exemplar-Free Online Continual Learning algorithm",
+    "key_findings": "Analytic Exemplar-Free Online Continual Learning algorithm"
+  }
+}
