@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2408.17070",
+  "doi": null,
+  "title": "Novel-WD: Exploring acquisition of Novel World Knowledge in LLMs Using Prefix-Tuning",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "c953fdc27c0006203c9c0c4b",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2408.17070v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2408.17070v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2408.17070",
+  "source_sha256": "25236d74e1a919e147e6506463a23fae479fdd2f370c413e8444c3eba1be73bf",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to explore the use of prefix-tuning for novel information learning"
+  }
+}

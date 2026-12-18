@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2403.07015",
+  "doi": null,
+  "title": "Adaptive Hyperparameter Optimization for Continual Learning Scenarios",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "d07a10cb9ac9751d7b5a421a",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2403.07015v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.07015v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.07015",
+  "source_sha256": "68d634bec0cc65c53001c0967167be62c405b0cae70805c106c8658c62138447",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel approach to hyperparameter optimization in continual learning.",
+    "research_problem": "Hyperparameter Optimization in Continuous Learning",
+    "research_question": "The role of hyperparameter selection in continual learning",
+    "motivation": "to improve hyperparameter optimization efficiency",
+    "novelty": "Agnostic to continual learning methodologies",
+    "key_insight": "Agnostic to continual learning methodologies",
+    "contributions": "Agnostic to continual learning methodologies",
+    "methodology": "Agnostic to continual learning methodologies"
+  }
+}

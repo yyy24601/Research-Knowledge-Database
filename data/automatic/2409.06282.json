@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2409.06282",
+  "doi": null,
+  "title": "ReAugment: Model Zoo-Guided RL for Few-Shot Time Series Augmentation and Forecasting",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "cdc5b8d5888a23546a6fd9ce",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2409.06282v5",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.06282v5",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.06282",
+  "source_sha256": "2715c0dbe2c18ac07ede41243ebe92469e133b27544573b4089a176d887506be",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A pilot study on using reinforcement learning for time series data augmentation",
+    "research_gap": "A pilot study on using reinforcement learning for time series data augmentation",
+    "key_findings": "A pilot study on using reinforcement learning for time series data augmentation"
+  }
+}

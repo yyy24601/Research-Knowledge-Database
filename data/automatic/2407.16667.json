@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2407.16667",
+  "doi": null,
+  "title": "RedAgent: Red Teaming Large Language Models with Context-aware Autonomous Language Agent",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "c97b43b3d23f15a0f890e61d",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2407.16667v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.16667v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.16667",
+  "source_sha256": "6d485e7cfcf6d159855ac853af11a54c69ae0e6f89031c4e1d9c104947522ff1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "The effectiveness of existing red teaming methods",
+    "motivation": "to enable context-aware and efficient red teaming",
+    "novelty": "RedAgent can jailbreak most black-box LLMs in just five queries",
+    "conclusion": "RedAgent can jailbreak most black-box LLMs in just five queries",
+    "research_gap": "existing red teaming methods do not consider the unique vulnerabilities of LLMs in different scenarios",
+    "contributions": "RedAgent can leverage context-aware and efficient red teaming",
+    "key_findings": "RedAgent can jailbreak most black-box LLMs in just five queries"
+  }
+}

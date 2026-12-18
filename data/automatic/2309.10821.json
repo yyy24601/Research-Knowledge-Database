@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2309.10821",
+  "doi": "10.3389/fncir.2024.1280604",
+  "title": "An Operating Principle of the Cerebral Cortex, and a Cellular Mechanism for Attentional Trial-and-Error Pattern Learning and Useful Classification Extraction",
+  "year": 2024,
+  "venue": "Frontiers in Neural Circuits",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "cbde74a5c7dcbbc0fa4beffd",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2309.10821v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2309.10821v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2309.10821",
+  "source_sha256": "11632653b591a2f37df78a1108dff4819531d41d1b800e1278a842cb6df1ce6d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to learn to respond to an ensemble of active neuronal inputs",
+    "key_insight": "pyramidal neuron burst firing can be involuntary",
+    "contributions": "We propose that pyramidal neurons can learn to classify their inputs in a surprisingly intelligent manner"
+  }
+}

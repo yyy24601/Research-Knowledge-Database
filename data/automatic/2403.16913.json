@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2403.16913",
+  "doi": null,
+  "title": "New Intent Discovery with Attracting and Dispersing Prototype",
+  "year": 2024,
+  "venue": "Proceedings of the Language Resources and Evaluation Conference",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "cee9cd544a3109614d0795b1",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2403.16913v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.16913v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.16913",
+  "source_sha256": "ca53218a0effe1c9c3188f18dd46f7a4c5ee091467c803963e0b38f8ae02c8fc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Robust and Adaptive Prototypical Learning",
+    "motivation": "To improve cluster-friendly representations",
+    "novelty": "Robust and Adaptive Prototypical learning",
+    "research_gap": "Robust and Adaptive Prototypical learning",
+    "key_insight": "Robust and Adaptive Prototypical learning",
+    "contributions": "Robust and Adaptive Prototypical Learning",
+    "methodology": "Robust and Adaptive Prototypical learning",
+    "key_findings": "Robust and Adaptive Prototypical Learning"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2402.17733",
+  "doi": null,
+  "title": "Tower: An Open Multilingual Large Language Model for Translation-Related Tasks",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "cf145e7cf32c7d7558199709",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2402.17733v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.17733v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.17733",
+  "source_sha256": "e992d14989dde9083e787c1e3583ced7830e76513a66765c6a0a5f0b5f98c6d4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve translation workflows"
+  }
+}

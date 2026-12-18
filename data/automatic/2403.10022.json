@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2403.10022",
+  "doi": null,
+  "title": "Lifelong Person Re-Identification with Backward-Compatibility",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "ceffe2918bc4086e2a9970f5",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2403.10022v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.10022v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.10022",
+  "source_sha256": "343a0984d36faf6433d1350710f1a08582a8a78fa064ea7d68d63e1998100f6c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A method for lifelong person re-identification",
+    "motivation": "to train the model on continuously incoming datasets without re-computing the features of the old gallery images",
+    "conclusion": "We propose a new method for the backward-compatibility of LReID for the first time.",
+    "research_gap": "A novel backward-compatibility method for lifelong person re-identification",
+    "key_insight": "A method for learning the shared representation across different datasets for the backward-compatibility",
+    "contributions": "A promising tool for more practical scenarios of LReID",
+    "methodology": "A backward-compatibility method for lifelong person re-identification",
+    "key_findings": "We propose a new method for the backward-compatibility of LReID."
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2402.01439",
+  "doi": null,
+  "title": "From Words to Molecules: A Survey of Large Language Models in Chemistry",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model",
+    "survey"
+  ],
+  "paper_id": "cbf4db58980b81e726b6bf2c",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2402.01439v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.01439v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.01439",
+  "source_sha256": "037b7b29afa6211b8c2388a8500735184c76b7690cd04276e52b8d85fa4ece40",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to explore the complexities and innovations at this interdisciplinary juncture",
+    "novelty": "A comprehensive analysis of the nuanced methodologies employed in integrating large language models into the field of chemistry",
+    "key_insight": "A comprehensive analysis of the nuanced methodologies employed in integrating large language models into the field of chemistry",
+    "contributions": "A comprehensive exploration of the nuanced methodologies employed in integrating Large Language Models into the field of chemistry",
+    "methodology": "A comprehensive analysis of the nuanced methodologies employed in integrating Large Language Models into the field of chemistry",
+    "key_findings": "A comprehensive analysis of the nuanced methodologies employed in integrating large language models into the field of chemistry"
+  }
+}

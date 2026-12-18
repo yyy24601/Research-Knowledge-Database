@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2404.07110",
+  "doi": null,
+  "title": "Wild Visual Navigation: Fast Traversability Learning via Pre-Trained Models and Online Self-Supervision",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "cc4ec78e0b21cb9ed50fef67",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2404.07110v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.07110v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.07110",
+  "source_sha256": "060082a8faf0d89c9d1c0afed541d3c22d3bc9a39b08b2151e63022825e6c4d6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Wild Visual Navigation (WVN) is an online self-supervised learning system for visual traversability estimation.",
+    "motivation": "to learn in the wild"
+  }
+}

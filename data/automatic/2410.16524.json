@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2410.16524",
+  "doi": null,
+  "title": "Supervised Learning without Backpropagation using Spike-Timing-Dependent Plasticity for Image Recognition",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "ca408781a6a7bbca847414ae",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2410.16524v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2410.16524v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2410.16524",
+  "source_sha256": "55ecac71f73e672ee335980b576c9de5a548d32b0300872a7b8940c8e8fbab64",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "supervised learning for spiking neural networks",
+    "research_question": "A novel supervised learning approach for spiking neural networks",
+    "motivation": "A novel supervised learning approach for spiking neural networks"
+  }
+}

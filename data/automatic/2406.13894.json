@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2406.13894",
+  "doi": null,
+  "title": "Using Multimodal Large Language Models for Automated Detection of Traffic Safety Critical Events",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "cad675c049c43c41746e039b",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2406.13894v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.13894v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.13894",
+  "source_sha256": "3426590545fd8634f1bbc7dd21bf9e13ffa7512d49cbb77609ea6978278d6d01",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel approach to safety event analysis in autonomous systems.",
+    "research_problem": "Multimodal Large Language Models",
+    "motivation": "to improve safety event detecting and understanding the interaction with complex environments",
+    "conclusion": "A novel approach to safety event analysis in autonomous systems",
+    "key_insight": "Multimodal Large Language Models",
+    "contributions": "Multimodal Large Language Models",
+    "methodology": "Multimodal Large Language Models"
+  }
+}

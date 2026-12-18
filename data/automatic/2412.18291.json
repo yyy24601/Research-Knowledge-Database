@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2412.18291",
+  "doi": null,
+  "title": "DeepCRCEval: Revisiting the Evaluation of Code Review Comment Generation",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "cbab2120eabc81b3ca3cd18c",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2412.18291v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2412.18291v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2412.18291",
+  "source_sha256": "73a79f71e0a80688d77152ed83a47e3d5eb4bfebc393253edc7ba3dfd2e52d34",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel evaluation framework for code review comments.",
+    "conclusion": "We propose a novel evaluation framework for code review comments.",
+    "key_insight": "A novel set of criteria"
+  }
+}

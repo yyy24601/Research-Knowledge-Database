@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2402.09613",
+  "doi": null,
+  "title": "Quantified Task Misalignment to Inform PEFT: An Exploration of Domain Generalization and Catastrophic Forgetting in CLIP",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model",
+    "parameter-efficient"
+  ],
+  "paper_id": "cfb12ec14ed61029f9f22d4a",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2402.09613v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.09613v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.09613",
+  "source_sha256": "d62a76152dccfd213b5237c59836d463fa423959a98fdcee83c84bb1457c5036",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "A-CLIP yields a balance between domain generalization and catastrophic forgetting.",
+    "key_findings": "A-CLIP yields a balance between domain generalization and catastrophic forgetting"
+  }
+}

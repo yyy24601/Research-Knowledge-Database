@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2407.17467",
+  "doi": null,
+  "title": "CMR Scaling Law: Predicting Critical Mixture Ratios for Continual Pre-training of Language Models",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "ce66bdfe70b598bc45c0d88d",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2407.17467v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.17467v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.17467",
+  "source_sha256": "8f7f198b6f6e424f6f0cfd4f1994b01a54b649b8c8ce5865a02d410442865411",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to optimize LLM training in specialized domains",
+    "contributions": "We propose a CMR scaling law and propose CMR scaling law"
+  }
+}

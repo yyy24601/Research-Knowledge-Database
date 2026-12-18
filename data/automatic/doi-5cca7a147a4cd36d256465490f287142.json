@@ -1,0 +1,31 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1016/j.ecoinf.2026.104192",
+  "title": "Supervised contrastive representation learning for few-shot classification of marine species",
+  "year": 2026,
+  "venue": "Ecological Informatics",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "0c89e92f5330117bd5104f4e",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://www.semanticscholar.org/paper/a36d4c3dece04c121f05f62f49330a9087dbed5e",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://www.semanticscholar.org/paper/a36d4c3dece04c121f05f62f49330a9087dbed5e",
+  "source_provider": "semantic_scholar",
+  "source_identifier": "a36d4c3dece04c121f05f62f49330a9087dbed5e",
+  "source_sha256": "f8ed8a900995adeb22668a65525a007e29a086f8788b83970ffc50396f657c9b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Supervised Contrastive Learning (SupCon) for a Transferable Feature Embedding of Underwater Species",
+    "motivation": "to develop transferable feature embeddings of underwater species",
+    "novelty": "Supervised Contrastive Learning (SupCon)"
+  }
+}

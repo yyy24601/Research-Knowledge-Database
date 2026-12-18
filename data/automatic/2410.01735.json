@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2410.01735",
+  "doi": null,
+  "title": "LASeR: Learning to Adaptively Select Reward Models with Multi-Armed Bandits",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "ccc06c8d29a430394fb60af9",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2410.01735v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2410.01735v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2410.01735",
+  "source_sha256": "4765335c897db37cba0b73fd7cd3fb2b2582df80163d2939548992cc5381c06d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "LASeR improves iterative reward model selection by identifying the most well-suited reward model for each task.",
+    "research_question": "LASeR improves iterative LLM training",
+    "motivation": "LASeR improves iterative LLM training",
+    "novelty": "LASeR improves iterative LLM training by adjusting reward model selection to a multi-armed bandit problem",
+    "conclusion": "LASeR improves iterative LLM training by identifying the most well-suited reward model for each instance.",
+    "research_gap": "LASeR improves iterative LLM training by identifying the most well-suited RM for each instance.",
+    "contributions": "LASeR improves iterative LLM training"
+  }
+}

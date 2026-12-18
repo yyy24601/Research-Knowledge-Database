@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2407.04996",
+  "doi": null,
+  "title": "The Solution for the sequential task continual learning track of the 2nd Greater Bay Area International Algorithm Competition",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "cff8299de8deb051ca1f1c15",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2407.04996v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.04996v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.04996",
+  "source_sha256": "23949b066d8c3087c8146c5856cc35bedc4eea8541299690e54f6dea45179d6b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A data-free, parameter-isolation-based continual learning algorithm for sequential task continual learning.",
+    "research_problem": "A data-free, parameter-isolation-based continual learning algorithm",
+    "research_question": "A data-free, parameter-isolation-based continual learning algorithm",
+    "motivation": "A data-free, parameter-isolation-based continual learning algorithm",
+    "novelty": "A data-free, parameter-isolation-based continual learning algorithm",
+    "conclusion": "A data-free, parameter-isolation-based continual learning algorithm",
+    "research_gap": "Parameter-isolation-based continual learning algorithm",
+    "key_insight": "Parameter-isolation-based continual learning algorithm",
+    "contributions": "A data-free, parameter-isolation-based continual learning algorithm",
+    "methodology": "Parameter-isolation-based continual learning algorithm",
+    "key_findings": "A data-free, parameter-isolation-based continual learning algorithm"
+  }
+}

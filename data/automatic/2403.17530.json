@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2403.17530",
+  "doi": null,
+  "title": "Boosting Few-Shot Learning with Disentangled Self-Supervised Learning and Meta-Learning for Medical Image Classification",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "meta-learning"
+  ],
+  "paper_id": "cfcf2bfb652b5145c02ee9da",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2403.17530v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.17530v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.17530",
+  "source_sha256": "03aa73975d516e7ddfe68f11d1ae8067a290ab01ac5635c3b19aaf729306178d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A meta-fine-tuning approach to improve the generalization capabilities of deep learning models in low-data regimes.",
+    "research_problem": "A strategy for improving the performance and generalization capabilities of deep learning models trained in low-data regimes",
+    "research_question": "A strategy for improving the performance and generalization capabilities of deep learning models trained in low-data regimes",
+    "motivation": "to improve the performance and generalization capabilities of deep learning models trained in low-data regimes",
+    "novelty": "A meta-fine-tuning approach to improve the generalization capabilities of deep learning models trained in low-data regimes",
+    "conclusion": "A meta-fine-tuning approach to improve the generalization capabilities of deep learning models in low-data regimes.",
+    "research_gap": "A strategy for improving the performance and generalization capabilities of deep learning models trained in low-data regimes",
+    "key_insight": "A strategy for improving the performance and generalization capabilities of deep learning models trained in low-data regimes",
+    "contributions": "A strategy for improving the performance and generalization capabilities of deep learning models trained in low-data regimes",
+    "methodology": "A meta-fine-tuning approach",
+    "key_findings": "A meta-fine-tuning approach to improve the generalization capabilities of deep learning models in low-data regimes"
+  }
+}
