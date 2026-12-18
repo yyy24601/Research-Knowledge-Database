@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2402.08420",
+  "doi": "10.1145/3654777.3676378",
+  "title": "Vision-Based Hand Gesture Customization from a Single Demonstration",
+  "year": 2024,
+  "venue": "Proceedings of the 37th Annual ACM Symposium on User Interface Software and Technology",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "meta-learning"
+  ],
+  "paper_id": "11fa7a264a08ebc07baa8362",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2402.08420v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.08420v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.08420",
+  "source_sha256": "63739e7ba3d6513733924099bf437d6b17a9e5120a3aca129149e0eb65a7d116",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A method for bespoke gesture customization",
+    "motivation": "to develop a novel method for hand gesture recognition",
+    "research_gap": "Despite continued progress in this field, gesture customization is often underexplored",
+    "contributions": "A viable path for vision-based gesture customization"
+  }
+}

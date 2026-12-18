@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2410.10923",
+  "doi": null,
+  "title": "ATLAS: Adapter-Based Multi-Modal Continual Learning with a Two-Stage Learning Strategy",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "parameter-efficient"
+  ],
+  "paper_id": "09dcec3df299e27a36ac4372",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2410.10923v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2410.10923v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2410.10923",
+  "source_sha256": "5e925f651bf6f5df4a9a4e33a338d1d9909829248cc8514127166badbf030f2d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "adapter-based two-stage learning paradigm",
+    "motivation": "to alleviate catastrophic forgetting",
+    "research_gap": "adapter-based two-stage learning paradigm",
+    "key_insight": "adapter-based two-stage learning paradigm",
+    "contributions": "adapter-based two-stage learning paradigm",
+    "methodology": "adapter-based two-stage learning paradigm"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2404.12171",
+  "doi": null,
+  "title": "Stance Detection on Social Media with Fine-Tuned Large Language Models",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "09d76f713826eb79b6cd8dd1",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2404.12171v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.12171v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.12171",
+  "source_sha256": "6f32922cee1939a8dfb1d5958ece01ae41f69f69507a9ed65d9450ce3e57266f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A review of the evolution of stance detection methods.",
+    "research_question": "LLaMa-2 and Mistral-7B",
+    "motivation": "to evaluate the evolution of stance detection methods",
+    "conclusion": "The evolution of stance detection methods",
+    "contributions": "A comprehensive comparison of Large Language Models"
+  }
+}

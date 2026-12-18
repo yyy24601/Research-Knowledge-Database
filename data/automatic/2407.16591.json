@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2407.16591",
+  "doi": null,
+  "title": "Real-Time Interactions Between Human Controllers and Remote Devices in Metaverse",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "0d066be275e7ab819de9009a",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2407.16591v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.16591v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.16591",
+  "source_sha256": "b4a5a556d90da698cf7d0a26f33fbd3fcc4ead621dac2ceb8175f34c46f73395",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel framework for real-time interactions between human controllers and remote devices",
+    "research_question": "A novel framework for real-time interactions between human controllers and remote devices",
+    "motivation": "A novel framework for real-time interactions between human controllers and remote devices",
+    "key_insight": "A novel framework for real-time interactions between human controllers and remote devices",
+    "methodology": "A novel framework for real-time interactions between human controllers and remote devices"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2405.15155",
+  "doi": null,
+  "title": "CLIP model is an Efficient Online Lifelong Learner",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "0c4417537efe5cb363a074ee",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2405.15155v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.15155v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.15155",
+  "source_sha256": "3d23a4c3cbd9e4f2bcde3934ba35c14323df5ae6a6c47d70c6adf659b2b514fc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the quality of lifelong learning"
+  }
+}

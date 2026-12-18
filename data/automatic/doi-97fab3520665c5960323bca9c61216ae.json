@@ -1,0 +1,31 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/tip.2026.3750824",
+  "title": "Masked Image Modeling Advanced Spatial Prototype Contrastive Learning For Limited-Source Domain Adaptation",
+  "year": 2026,
+  "venue": "IEEE Transactions on Image Processing",
+  "ccf": "A",
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "distribution-alignment",
+    "prototype-learning"
+  ],
+  "paper_id": "06e6ebe45721db2be2671b25",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://openalex.org/W7252406562",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7252406562",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7252406562",
+  "source_sha256": "6adb4ae280ddb1c9bf6b229a358ca1bee7654fe7dae5933c061aca1a45056e86",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve domain adaptation ability under limited labeled source domain",
+    "conclusion": "MIM-SPCL is a novel Masked Image Modeling advanced Spatial Prototype Contrastive Learning framework"
+  }
+}

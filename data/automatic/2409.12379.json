@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2409.12379",
+  "doi": null,
+  "title": "Enhancing 3D Robotic Vision Robustness by Minimizing Adversarial Mutual Information through a Curriculum Training Approach",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "0b3062489cd7d438e925b995",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2409.12379v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.12379v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.12379",
+  "source_sha256": "bbae057bf0f666fcfc8a9e85fba52d70b3edafc0cd2663800f42f1b54f5c4ad7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to enhance 3D vision's adversarial robustness",
+    "contributions": "Improve 3D vision's adversarial robustness",
+    "key_findings": "Improve 3D vision's adversarial robustness"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2407.07664",
+  "doi": null,
+  "title": "A Coding-Theoretic Analysis of Hyperspherical Prototypical Learning Geometry",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "126eb9139140e0b1d4ff59ca",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2407.07664v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.07664v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.07664",
+  "source_sha256": "8c0db8bb7a8993e34a0ef96e0e7b5c3a03c2cf91fe84923e95110562439e5f3e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A principled optimisation procedure whose solution we show is optimal",
+    "motivation": "to improve representation learning",
+    "conclusion": "We address both shortcomings of HPL",
+    "contributions": "We address both shortcomings",
+    "key_findings": "We propose a principled optimisation procedure whose solution we show is optimal"
+  }
+}

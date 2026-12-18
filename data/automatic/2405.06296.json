@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2405.06296",
+  "doi": null,
+  "title": "Fast Evaluation of DNN for Past Dataset in Incremental Learning",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "0e11bb2982fd4e21010a4aed",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2405.06296v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.06296v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.06296",
+  "source_sha256": "f56ae1951e619891de5a6fdbce9ac2346355f7eef5ea9b435cad1e384572d614",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A method to evaluate the effect of additional training on the accuracy for the past dataset.",
+    "research_problem": "A method to evaluate the effect of additional training on the accuracy for the past dataset",
+    "research_question": "The effect of additional training on the accuracy for the past dataset",
+    "motivation": "A method to evaluate the effect of additional training on the accuracy for the past dataset",
+    "research_gap": "A method to evaluate the effect of additional training on the accuracy for the past dataset",
+    "key_insight": "A method to evaluate the effect of additional training on the accuracy for the past dataset",
+    "contributions": "A method to estimate the effect on the accuracy for the past dataset"
+  }
+}

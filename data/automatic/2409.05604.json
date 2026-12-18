@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2409.05604",
+  "doi": "10.7566/jpsj.91.124601",
+  "title": "Structural Analysis of Amorphous GeO$_2$ under High Pressure Using Reverse Monte Carlo Simulations",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "15691300ec84aefe1cd81be3",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2409.05604v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2409.05604v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2409.05604",
+  "source_sha256": "03cab8efd6a5e999250f31ecf3d0cfbd0a4558305bb36f0d8c7a481919d6916a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "The structure of amorphous GeO$_2$ is characterized by a tetrahedral topological structure containing predominantly tetrahedral GeO$_4$ units up to",
+    "research_problem": "The structural properties of amorphous GeO$_2$",
+    "research_question": "The structural properties of amorphous GeO$_2$",
+    "motivation": "to investigate the structural properties of amorphous GeO$_2$",
+    "contributions": "The structural properties of amorphous GeO$_2$",
+    "key_findings": "The structural properties of amorphous GeO$_2$"
+  }
+}

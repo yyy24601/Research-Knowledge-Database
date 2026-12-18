@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2402.18599",
+  "doi": null,
+  "title": "Meta-Task: A Method-Agnostic Framework for Learning to Regularize in Few-Shot Learning",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "meta-learning"
+  ],
+  "paper_id": "0f6a05aa65d2419b10f90365",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2402.18599v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.18599v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.18599",
+  "source_sha256": "189a769dcc672d6c2f275e88d4e890f03ecab0ccc36d834c48e87712fdd3dc5f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "Meta-Task's effectiveness on standard benchmarks",
+    "key_findings": "Meta-Task's effectiveness on standard benchmarks"
+  }
+}

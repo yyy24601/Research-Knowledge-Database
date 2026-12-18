@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2403.07887",
+  "doi": null,
+  "title": "Neural Slot Interpreters: Grounding Object Semantics in Emergent Slot Representations",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "09d36471949488d3275fccbe",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2403.07887v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.07887v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.07887",
+  "source_sha256": "c636e2bb5e778ebf79937ac6383d6cbe18cf9a05ccfc488521d8d77fb767f519",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a neural slot interpreter that learns to ground object semantics in slots.",
+    "research_problem": "A neural slot interpreter that learns to ground object semantics in slots",
+    "motivation": "A neural slot interpreter",
+    "novelty": "A neural slot interpreter that learns to ground object semantics in slots.",
+    "conclusion": "We propose a neural slot interpreter that learns to ground object semantics in slots.",
+    "key_insight": "A neural slot interpreter that learns to ground object semantics in slots",
+    "contributions": "A Neural Slot Interpreter",
+    "methodology": "A neural slot interpreter",
+    "key_findings": "We propose a neural slot interpreter that learns to ground object semantics in slots."
+  }
+}

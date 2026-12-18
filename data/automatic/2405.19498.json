@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2405.19498",
+  "doi": null,
+  "title": "Machine Psychology: Integrating Operant Conditioning with the Non-Axiomatic Reasoning System for Advancing Artificial General Intelligence Research",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "08f2eec6b39ed56a300a32a8",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2405.19498v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.19498v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.19498",
+  "source_sha256": "a2c86b324416f5234ee500740831ebd33c7cc36133b32e9e529825cff1656ce2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A framework for enhancing artificial general intelligence.",
+    "research_problem": "A framework for creating adaptive AGI systems",
+    "motivation": "to enhance Artificial General Intelligence research",
+    "novelty": "A framework for creating adaptive AGI systems",
+    "conclusion": "A framework for creating adaptive AGI systems",
+    "key_insight": "A framework for creating adaptive AGI systems",
+    "contributions": "A framework for creating adaptive AGI systems",
+    "methodology": "A framework for creating adaptive AGI systems",
+    "key_findings": "A framework for creating adaptive AGI systems"
+  }
+}

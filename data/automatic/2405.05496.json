@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2405.05496",
+  "doi": null,
+  "title": "Boosting Large Language Models with Continual Learning for Aspect-based Sentiment Analysis",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "foundation-model"
+  ],
+  "paper_id": "083acd0d7455edaa6bdc3239",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2405.05496v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.05496v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.05496",
+  "source_sha256": "f8196e6d75f8766074cfdac18227e67352b492af85c0eeddddd8d0d2a9e8fa39",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a Large Language Model-based Continual Learning model for Aspect-Based Sentiment Analysis.",
+    "research_problem": "Aspect-based sentiment analysis",
+    "research_question": "We propose a Large Language Model-based Continual Learning model for ABSA",
+    "motivation": "Aspect-based sentiment analysis",
+    "novelty": "We propose a Large Language Model-based Continual Learning model for ABSA.",
+    "conclusion": "We propose a Large Language Model-based Continual Learning model for ABSA.",
+    "key_insight": "A Large Language Model-based Continual Learning model for Aspect-based Sentiment Analysis",
+    "key_findings": "We propose a Large Language Model-based Continual Learning model for ABSA."
+  }
+}

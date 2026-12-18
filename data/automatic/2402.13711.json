@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2402.13711",
+  "doi": "10.1145/3589334.3645561",
+  "title": "DSLR: Diversity Enhancement and Structure Learning for Rehearsal-based Graph Continual Learning",
+  "year": 2024,
+  "venue": "Proceedings of the ACM Web Conference",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "1178b027f546d7038c9aaa76",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2402.13711v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.13711v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.13711",
+  "source_sha256": "55a24ca7e955b32043b9629bd8f660f0df5ab3b1ba58b1ec066622c76d0afc44",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Replay buffer in rehearsal-based approaches for graph continual learning methods",
+    "research_question": "We propose a GCL model named DSLR",
+    "motivation": "to improve model performance",
+    "key_insight": "A GCL model named DSLR",
+    "contributions": "We propose a GCL model named DSLR",
+    "methodology": "Rehearsal-based approaches for graph continual learning"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2402.16486",
+  "doi": null,
+  "title": "Intelligent Known and Novel Aircraft Recognition -- A Shift from Classification to Similarity Learning for Combat Identification",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "138f04a732090fd91b414610",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2402.16486v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.16486v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.16486",
+  "source_sha256": "73fda914e8daab20e6203b235f7a67d9cc00414a0337754a9585ee3d2352fa10",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel, scalable, and AI-driven solution to combat identification in low-resolution remote sensing imagery.",
+    "research_problem": "Precise aircraft recognition in low-resolution remote sensing imagery",
+    "research_question": "Precise aircraft recognition in low-resolution remote sensing imagery",
+    "motivation": "To address the challenge of combat identification in low-resolution remote sensing imagery",
+    "novelty": "A novel, scalable, and AI-driven solution",
+    "conclusion": "A novel, scalable, and AI-driven solution to combat identification in low-resolution remote sensing imagery",
+    "key_insight": "A novel, scalable, and AI-driven solution",
+    "contributions": "A novel, scalable, and AI-driven solution",
+    "methodology": "A novel, scalable, and AI-driven solution",
+    "key_findings": "A novel, scalable, and AI-driven solution"
+  }
+}

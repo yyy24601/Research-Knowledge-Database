@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2410.09176",
+  "doi": null,
+  "title": "Cross-Domain Evaluation of Few-Shot Classification Models: Natural Images vs. Histopathological Images",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "0dd0c578442d800934c221f0",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2410.09176v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2410.09176v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2410.09176",
+  "source_sha256": "34fa1734329a73686ec6f075acd39ac776f7a7ed8a515e9e7021724e0e895f99",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We train few-shot classification models across diverse image domains, specifically natural images and histopathological images.",
+    "research_problem": "Few-shot classification models",
+    "research_question": "A study of few-shot classification models across diverse domains",
+    "motivation": "to explore the transferability and generalization capabilities of few-shot classification models across diverse image domains",
+    "novelty": "A review of few-shot classification models in image classification across diverse domains",
+    "contributions": "A review of few-shot classification models across diverse domains",
+    "methodology": "A few-shot classification model",
+    "key_findings": "A review of few-shot classification models in diverse image domains"
+  }
+}

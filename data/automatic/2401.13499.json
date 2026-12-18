@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2401.13499",
+  "doi": null,
+  "title": "LDCA: Local Descriptors with Contextual Augmentation for Few-Shot Learning",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "0ff52a66e3a2d92b336b1efe",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2401.13499v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2401.13499v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2401.13499",
+  "source_sha256": "1258374e6b7cce4ec485d7f1e82b24cca6618a7d098ceadc3e5b9283aa4682a5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We introduce a novel approach to local descriptors with contextual enhancement.",
+    "research_problem": "Few-shot image classification",
+    "motivation": "to bridge the gap between local and global understanding",
+    "conclusion": "We introduce a novel approach termed \"Local Descriptor with Contextual Augmentation\"",
+    "key_insight": "Local Descriptor with Contextual Augmentation",
+    "methodology": "Local Descriptor with Contextual Augmentation",
+    "key_findings": "We introduce a novel approach termed \"Local Descriptor with Contextual Augmentation\""
+  }
+}

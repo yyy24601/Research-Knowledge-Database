@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2408.13991",
+  "doi": null,
+  "title": "Dual-CBA: Improving Online Continual Learning via Dual Continual Bias Adaptors from a Bi-level Optimization Perspective",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "0999f540717f05ff4f0bfb19",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2408.13991v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2408.13991v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2408.13991",
+  "source_sha256": "8564dfaf91ec93f043a361c52bff6e80a1eddf62a826afa18bfaf75aa2f94258",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to address the need for continual testing in online continual learning"
+  }
+}

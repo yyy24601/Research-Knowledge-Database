@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2408.04649",
+  "doi": null,
+  "title": "Chain of Stance: Stance Detection with Large Language Models",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "12de74fc1b7b81d4a4df2fc1",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2408.04649v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2408.04649v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2408.04649",
+  "source_sha256": "4a5a0c16ddaabacf75f30efa68d0a10efd10bd5dc4ffdfa14f4032c8e89b12f7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to explore the potential of large language models in stance detection",
+    "conclusion": "textitChain of Stance (CoS)",
+    "key_findings": "79.84 in the few-shot setting"
+  }
+}

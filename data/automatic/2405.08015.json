@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2405.08015",
+  "doi": null,
+  "title": "A Methodology-Oriented Study of Catastrophic Forgetting in Incremental Deep Neural Networks",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "0da9ba435417d191929edc67",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2405.08015v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.08015v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.08015",
+  "source_sha256": "8810fd9a9e71a508500caede5c658d80efd6d2dbaf8a6269f8476d40b3ca9031",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A method for catastrophic forgetting in incremental deep neural network is proposed.",
+    "motivation": "to address catastrophic forgetting",
+    "key_insight": "A methodology oriented study for catastrophic forgetting in incremental deep neural network"
+  }
+}

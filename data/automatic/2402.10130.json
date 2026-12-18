@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2402.10130",
+  "doi": null,
+  "title": "Is Continual Learning Ready for Real-world Challenges?",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "121a1235ab53e5a159313a80",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2402.10130v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.10130v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.10130",
+  "source_sha256": "44be3df424a0cf38918bb50c475dbe2dc40766807de3236660f29e871dd07f16",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new 3D semantic segmentation benchmark, OCL-3DSS, is used to evaluate the effectiveness of continual learning in real-world scenarios.",
+    "research_question": "The applicability of existing methods in realistic settings",
+    "motivation": "to initiate a paradigm shift"
+  }
+}

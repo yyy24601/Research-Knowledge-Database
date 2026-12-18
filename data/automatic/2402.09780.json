@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2402.09780",
+  "doi": null,
+  "title": "TinyCL: An Efficient Hardware Architecture for Continual Learning on Autonomous Systems",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "0dcef0622f25206010ff78c1",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2402.09780v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.09780v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.09780",
+  "source_sha256": "ee2dc001ab1b12384bee089c880117d29bca4173d723692c0488c2d0ef46d749",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a hardware architecture, TinyCL, to execute Continuous Learning on resource-constrained autonomous systems.",
+    "research_problem": "A hardware architecture that executes CL on resource-constrained autonomous systems",
+    "motivation": "to execute CL on resource-constrained autonomous systems",
+    "novelty": "The TinyCL architecture is the first hardware accelerator that executes CL on resource-constrained autonomous systems",
+    "research_gap": "a few prior architectures execute the backpropagation and weight update",
+    "contributions": "The first hardware architecture that executes CL on resource-constrained autonomous systems",
+    "methodology": "A hardware architecture, TinyCL"
+  }
+}

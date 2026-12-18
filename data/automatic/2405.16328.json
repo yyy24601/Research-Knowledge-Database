@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2405.16328",
+  "doi": null,
+  "title": "A Classifier-Free Incremental Learning Framework for Scalable Medical Image Segmentation",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "082298bc3aded4a93e0bbe54",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2405.16328v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.16328v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.16328",
+  "source_sha256": "8b55c26a3650fc44597b1f97b0718195d4ce04ac50278f3c8b2e86578faf88ce",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel classifier-free network for medical image segmentation",
+    "motivation": "to develop a foundation model for medical image segmentation",
+    "research_gap": "A novel classifier-free network for medical image segmentation",
+    "contributions": "A novel classifier-free network for medical image segmentation",
+    "key_findings": "A novel classifier-free network for medical image segmentation"
+  }
+}

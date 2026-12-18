@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2404.13428",
+  "doi": null,
+  "title": "Text-dependent Speaker Verification (TdSV) Challenge 2024: Challenge Evaluation Plan",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "multi-task-learning"
+  ],
+  "paper_id": "1192ddc8106ae59da60f9551",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2404.13428v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.13428v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.13428",
+  "source_sha256": "0862dbe98382a03e152fd42f33312f0bced24d94fed8dad4b57603e5ca8c51ec",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Text-dependent speaker verification",
+    "research_problem": "Text-dependent speaker verification",
+    "motivation": "Motivate participants to develop single yet competitive systems",
+    "contributions": "Text-dependent speaker verification"
+  }
+}

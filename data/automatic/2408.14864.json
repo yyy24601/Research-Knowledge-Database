@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2408.14864",
+  "doi": null,
+  "title": "Dynamic operator management in meta-heuristics using reinforcement learning: an application to permutation flowshop scheduling problems",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "161cdb63ef8272635142a44b",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2408.14864v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2408.14864v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2408.14864",
+  "source_sha256": "ece75262a3110c1d515989b65c73ea42f110b6db8b11e9f4bf9ae8af3cd3e407",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "methodology": "A framework based on reinforcement learning"
+  }
+}

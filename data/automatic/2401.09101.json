@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2401.09101",
+  "doi": null,
+  "title": "PIN-SLAM: LiDAR SLAM Using a Point-Based Implicit Neural Representation for Achieving Global Map Consistency",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "representation"
+  ],
+  "paper_id": "1216ecc62079c90186a6aa19",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2401.09101v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2401.09101v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2401.09101",
+  "source_sha256": "411a4d11c31740820fa0a1f35bc21fdbcd1e25e8efe1aa40cc9825362f6b843a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A SLAM system for building globally consistent maps"
+  }
+}

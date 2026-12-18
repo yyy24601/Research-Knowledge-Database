@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2402.00092",
+  "doi": null,
+  "title": "Episodic-free Task Selection for Few-shot Learning",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "138a8282803334a9e23ba37b",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2402.00092v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.00092v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.00092",
+  "source_sha256": "75e415d066a0e61c7ff702a9a58962425b0e1b9be624c63080637ab8574ef22d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel meta-training framework beyond episodic training.",
+    "research_problem": "A novel meta-training framework beyond episodic training",
+    "research_question": "A novel meta-training framework beyond episodic training",
+    "motivation": "A novel meta-training framework beyond episodic training",
+    "novelty": "A novel meta-training framework beyond episodic training",
+    "conclusion": "A novel meta-training framework beyond episodic training",
+    "research_gap": "A novel meta-training framework beyond episodic training",
+    "key_insight": "A novel meta-training framework beyond episodic training",
+    "contributions": "A novel meta-training framework beyond episodic training",
+    "key_findings": "A novel meta-training framework beyond episodic training"
+  }
+}

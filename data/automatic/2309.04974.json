@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2309.04974",
+  "doi": "10.1109/tcds.2023.3315513",
+  "title": "Continual Robot Learning using Self-Supervised Task Inference",
+  "year": 2024,
+  "venue": "IEEE Transactions on Cognitive and Developmental Systems",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "0921e4939af81870705866f4",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2309.04974v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2309.04974v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2309.04974",
+  "source_sha256": "f87af4c23d336b9527e080222f3f708355dc06739f098810748c272aefad9e0f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a self-supervised task inference approach to learning tasks.",
+    "research_problem": "A self-supervised task inference approach",
+    "research_question": "We propose a self-supervised task inference approach to learning tasks.",
+    "motivation": "A self-supervised task inference approach",
+    "novelty": "We propose a self-supervised task inference approach to learning tasks.",
+    "conclusion": "We propose a self-supervised task inference approach to learning tasks.",
+    "key_insight": "A self-supervised task inference approach",
+    "contributions": "A self-supervised task inference approach",
+    "methodology": "A self-supervised task inference approach",
+    "key_findings": "We propose a self-supervised task inference approach to learning tasks."
+  }
+}

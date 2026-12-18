@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2404.00360",
+  "doi": null,
+  "title": "Reusable Architecture Growth for Continual Stereo Matching",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "07eeabf4dddd3e3393a95ec5",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2404.00360v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.00360v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.00360",
+  "source_sha256": "e52c28ea1c644f5d7b6528310a55802acd5d0fe0c64cbb9b4ae8be57b6464b2a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a Reusable Architecture Growth framework for continuous stereo matching.",
+    "research_question": "Reusable Architecture Growth (RAG) framework",
+    "motivation": "To learn new scenes continuously",
+    "conclusion": "We propose a Reusable Architecture Growth framework to learn new scenes continuously in both supervised and self-supervised manners."
+  }
+}

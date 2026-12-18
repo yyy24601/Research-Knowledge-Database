@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2403.08718",
+  "doi": null,
+  "title": "Probabilistic Metaplasticity for Continual Learning with Memristors",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "082ea0638cb9dae7a681289d",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2403.08718v5",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.08718v5",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.08718",
+  "source_sha256": "fae315b7fdc865fff9cea7c855b2fd7034c987b43f680e5853f30b67676436c7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "energy-efficient continual learning",
+    "novelty": "Probabilistic metaplasticity consolidates weights by modulating their update probability rather than magnitude",
+    "key_findings": "Probabilistic metaplasticity consolidates weights by modulating their update probability rather than magnitude"
+  }
+}

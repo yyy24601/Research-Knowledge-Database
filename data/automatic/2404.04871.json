@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2404.04871",
+  "doi": null,
+  "title": "Data Stream Sampling with Fuzzy Task Boundaries and Noisy Labels",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "13ca3dbbea85e1a86552ed67",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2404.04871v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.04871v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.04871",
+  "source_sha256": "7f9d27d03096b69dbf5f88961d206c8099df68916097b8f35e9b6438c714fbf5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Noisy Test Debiasing (NTD) is a novel sampling method for continuous learning in data streams with noisy labels.",
+    "motivation": "to address noisy labels in data streams"
+  }
+}

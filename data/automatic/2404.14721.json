@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2404.14721",
+  "doi": null,
+  "title": "Dynamically Anchored Prompting for Task-Imbalanced Continual Learning",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "parameter-efficient"
+  ],
+  "paper_id": "119c56f0c4b815ef5c28ade1",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2404.14721v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.14721v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.14721",
+  "source_sha256": "093e028093b0ba301d1b49747f70545ab36bdba4fc96b9bc7eaa97f4267a39f4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "task-imbalanced continual learning",
+    "motivation": "to improve task-imbalanced continual learning"
+  }
+}

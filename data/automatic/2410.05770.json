@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2410.05770",
+  "doi": null,
+  "title": "Efficient Few-shot Learning for Multi-label Classification of Scientific Documents with Many Classes",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "10c14b48db5892d9e1ac122f",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2410.05770v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2410.05770v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2410.05770",
+  "source_sha256": "fcad0e36b1b7791df55c07528ff80087d5a1d6c5597ee78aac9a6af19b51d8d6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "FusionSent is a novel sentence embedding model for few-shot classification of scientific documents with many classes.",
+    "motivation": "to improve the accuracy of few-shot classification",
+    "novelty": "FusionSent significantly outperforms strong baselines by an average of $6.0$ $F_1$ points across multiple scientific document classification datasets",
+    "conclusion": "FusionSent significantly outperforms strong baselines by an average of $6.0$ $F_1$ points across multiple scientific document classification datasets",
+    "key_findings": "FusionSent significantly outperforms strong baselines by an average of $6.0$ $F_1$ points across multiple scientific document classification datasets"
+  }
+}

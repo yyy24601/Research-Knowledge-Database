@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2405.19010",
+  "doi": null,
+  "title": "Evaluating the External and Parametric Knowledge Fusion of Large Language Models",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "155c462994717b9b3a5b5046",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2405.19010v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.19010v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.19010",
+  "source_sha256": "2227798e4f9ddfb894c294fbbcb5b2b048010a76b178e83df6a53af198e95c39",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a systematic pipeline for data construction and knowledge infusion to simulate knowledge fusion scenarios.",
+    "research_problem": "Knowledge fusion in large language models",
+    "research_question": "A systematic pipeline for data construction and knowledge infusion",
+    "motivation": "to explore the effectiveness of LLMs in blending external and parametric knowledge",
+    "novelty": "A systematic pipeline for data construction and knowledge infusion to simulate knowledge fusion scenarios",
+    "key_insight": "A systematic pipeline for data construction and knowledge infusion",
+    "methodology": "A systematic pipeline for data construction and knowledge infusion"
+  }
+}

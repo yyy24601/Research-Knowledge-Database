@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2407.12470",
+  "doi": null,
+  "title": "Continual Learning for Temporal-Sensitive Question Answering",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "0ff9eab22c7f419d5cc1fdf6",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2407.12470v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.12470v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.12470",
+  "source_sha256": "b6680a4327a263545130230d6785374b52bb1d0015c20fb830cbb52702cf7e28",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Continual Learning for Temporal Sensitive Question Answering",
+    "research_question": "Continual Learning for Temporal Sensitive Question Answering",
+    "motivation": "to explore an emerging research area",
+    "novelty": "Continual Learning for Temporal Sensitive Question Answering",
+    "research_gap": "Continual Learning for Temporal Sensitive Question Answering",
+    "key_insight": "Continual Learning for Temporal Sensitive Question Answering",
+    "contributions": "Continual Learning for Temporal Sensitive Question Answering",
+    "methodology": "Continual Learning for Temporal Sensitive Question Answering",
+    "key_findings": "Continual Learning for Temporal Sensitive Question Answering"
+  }
+}

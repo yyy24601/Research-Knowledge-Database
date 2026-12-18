@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2405.08008",
+  "doi": "10.1145/3649217.3653543",
+  "title": "Iris: An AI-Driven Virtual Tutor For Computer Science Education",
+  "year": 2024,
+  "venue": "Proceedings of the  on Innovation and Technology in Computer Science Education V. 1",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "159e1c610374358242ff19ed",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2405.08008v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.08008v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.08008",
+  "source_sha256": "4badd638b2babde718d5a54792bda58dcfd288d7dec38cfb1c961da4ba97e4f6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "Iris provides context-aware assistance in large-scale educational settings",
+    "key_insight": "AI-driven tools in higher education",
+    "key_findings": "Iris provides relevant support, and contributes to the learning process"
+  }
+}
