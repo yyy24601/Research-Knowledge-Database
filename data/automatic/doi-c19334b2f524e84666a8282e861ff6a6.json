@@ -1,0 +1,33 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1053/j.jvca.2026.06.037",
+  "title": "Catastrophic Carbon Dioxide Gas Embolism During Endoscopic Vein Harvesting for Coronary Artery Bypass Graft Surgery",
+  "year": 2026,
+  "venue": "Journal of Cardiothoracic and Vascular Anesthesia",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "9ab8ba8f11a16e46a9532e96",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://openalex.org/W7166293294",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7166293294",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7166293294",
+  "source_sha256": "73996bc1e4581ebeac19f8e86ae9454e1807f72c42e3f0f45aa53b506b4e323b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A CO 2 embolism during endoscopic vein harvesting during coronary artery bypass graft surgery.",
+    "research_problem": "CO 2 embolism during coronary artery bypass graft surgery",
+    "research_question": "A CO 2 embolism during coronary artery bypass graft surgery",
+    "motivation": "To identify CO 2 embolism during endoscopic vein harvesting",
+    "novelty": "TEE is more sensitive than other monitors",
+    "conclusion": "A CO 2 embolism during endoscopic vein harvesting"
+  }
+}

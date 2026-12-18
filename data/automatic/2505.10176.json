@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2505.10176",
+  "doi": null,
+  "title": "Incorporating brain-inspired mechanisms for multimodal learning in artificial intelligence",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "fd411be615ca292d779e1014",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2505.10176v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.10176v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.10176",
+  "source_sha256": "94ae6762bc21ba626e6dac9c977524b7ef6533e7c9fc5f8a6e825bb6fda11453",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose an inverse effectiveness driven multimodal fusion strategy for neural networks.",
+    "research_problem": "inverse effectiveness driven multimodal fusion",
+    "research_question": "The relationship between multimodal output and information from individual modalities",
+    "motivation": "to integrate biologically inspired mechanisms into multimodal networks",
+    "conclusion": "We propose an inverse effectiveness driven multimodal fusion strategy",
+    "key_insight": "inverse effectiveness driven multimodal fusion"
+  }
+}

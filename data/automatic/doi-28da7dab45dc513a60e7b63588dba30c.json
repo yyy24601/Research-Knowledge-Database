@@ -1,0 +1,34 @@
+{
+  "arxiv_id": null,
+  "doi": "10.9728/dcs.2026.27.11.3351",
+  "title": "Generative Pseudo-Coreset-Based Continual Learning Algorithm to Mitigate Catastrophic Forgetting",
+  "year": 2026,
+  "venue": "Journal of Digital Contents Society",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "a1526323624cbc9e6d709135",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://openalex.org/W7248769028",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7248769028",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7248769028",
+  "source_sha256": "9f00e73041bcf708339ae7210a540746f3c613782c0c7e09a112dd1f04a4c585",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A Pseudo-Coreset Generator framework for continuous learning.",
+    "research_question": "A Pseudo-Coreset Generator framework",
+    "motivation": "to overcome the problem of Catastrophic Forgetting",
+    "novelty": "A Pseudo-Coreset Generator framework",
+    "conclusion": "A Pseudo-Coreset Generator framework",
+    "key_findings": "A Pseudo-Coreset Generator framework"
+  }
+}

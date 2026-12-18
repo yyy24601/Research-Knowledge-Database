@@ -1,0 +1,38 @@
+{
+  "arxiv_id": null,
+  "doi": "10.17605/osf.io/ymf9r",
+  "title": "Meta-Learning for Neurological Diseases Using EEG: Few-Shot Algorithms, Evaluation Paradigms, and Clinical Viability",
+  "year": 2026,
+  "venue": "Open Science Framework",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "meta-learning"
+  ],
+  "paper_id": "ca321236b61173e2459245ef",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://openalex.org/W7250109209",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7250109209",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7250109209",
+  "source_sha256": "285a68464dd36b344aca9b51f5a701b937c0799486cd998c0abb0a481e4f3cf1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Meta-learning families, EEG representations, and neurological diseases have been studied.",
+    "research_question": "1. meta-learning families, EEG representations, datasets, and neurological diseases 2. how well evaluation practices support the reported results 3. what still stands in the way of clinical use?",
+    "motivation": "to describe what has been studied",
+    "novelty": "meta-learning family and model architecture;",
+    "conclusion": "meta-learning families, EEG representations, and neurological diseases",
+    "key_insight": "meta-learning family and model architecture; meta-learning family and model architecture; meta-learning family and model architecture; meta-learning family and model architecture; meta-learning family and model architecture; meta-learning family and model architecture;",
+    "contributions": "meta-learning family and model architecture;",
+    "methodology": "meta-learning family and model architecture",
+    "key_findings": "meta-learning family and model architecture"
+  }
+}

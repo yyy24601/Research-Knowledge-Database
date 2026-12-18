@@ -1,0 +1,34 @@
+{
+  "arxiv_id": null,
+  "doi": "10.7185/geochemlet.2644",
+  "title": "Zinc isotope evidence for catastrophic disruption of the winonaite-IAB parent body",
+  "year": 2026,
+  "venue": "Geochemical Perspectives Letters",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "cae501771babe14e64aec5ce",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://openalex.org/W7250367106",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7250367106",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7250367106",
+  "source_sha256": "5668e36e918893e9f8dab80188d664d48ebefc697d88481ed13595dab6c1fe97",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "The zinc isotopic composition of winonaites and IAB irons isotopicly different from those of silicate inclusions in IAB irons.",
+    "research_problem": "Origin of winonaites and IAB irons",
+    "research_question": "Origin of winonaites and IAB irons",
+    "key_insight": "Zinc isotopic composition measurements for winonaites",
+    "contributions": "Zinc isotopic composition measurements for winonaites",
+    "methodology": "Zinc isotopic composition measurements",
+    "key_findings": "Zinc isotopic composition measurements for winonaites"
+  }
+}

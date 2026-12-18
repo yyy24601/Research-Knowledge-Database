@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2502.14884",
+  "doi": "10.1145/3676536.3676752",
+  "title": "SEM-CLIP: Precise Few-Shot Learning for Nanoscale Defect Detection in Scanning Electron Microscope Image",
+  "year": 2024,
+  "venue": "Proceedings of the 43rd IEEE/ACM International Conference on Computer-Aided Design",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "00ad5b1bd9a25a4657e1ce19",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2502.14884v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.14884v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.14884",
+  "source_sha256": "e6cf3e641da8863854e1f82db2a210669435ea3ea629b8b37cb6dff4880cac47",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A few-shot learning approach for defect classification and segmentation",
+    "conclusion": "SEM-CLIP improves defect classification and segmentation accuracy"
+  }
+}

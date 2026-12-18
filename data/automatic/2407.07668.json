@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2407.07668",
+  "doi": null,
+  "title": "How to Leverage Predictive Uncertainty Estimates for Reducing Catastrophic Forgetting in Online Continual Learning",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "uncertainty"
+  ],
+  "paper_id": "06c773bc1b2b6216edda1d45",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2407.07668v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.07668v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.07668",
+  "source_sha256": "28787e312d4a1b46472c30c920a0b0c1612284423a56fe7d15212546b77a6f7d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A study of different uncertainty estimates and strategies for populating the memory.",
+    "research_problem": "A study of different uncertainty estimates and strategies for populating the memory",
+    "research_question": "The use of predictive uncertainty measures helps in reducing catastrophic forgetting",
+    "motivation": "to tackle catastrophic forgetting"
+  }
+}

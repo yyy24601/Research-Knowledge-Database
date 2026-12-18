@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2401.12713",
+  "doi": null,
+  "title": "Generating Zero-shot Abstractive Explanations for Rumour Verification",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "00861e1d6df63818d4500596",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2401.12713v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2401.12713v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2401.12713",
+  "source_sha256": "54361a1ab9c5d3fc97173a75034d39fee55ad9687e72da70714038dfc40e52dd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a GNN-based rumour verification model.",
+    "research_problem": "A novel GNN-based rumour verification model",
+    "research_question": "A novel GNN-based rumour verification model",
+    "motivation": "A novel GNN-based rumour verification model",
+    "novelty": "A novel GNN-based rumour verification model",
+    "conclusion": "We propose a novel GNN-based rumour verification model.",
+    "research_gap": "A novel GNN-based rumour verification model",
+    "key_insight": "A novel GNN-based rumour verification model",
+    "contributions": "A novel GNN-based rumour verification model",
+    "methodology": "GNN-based rumour verification model",
+    "key_findings": "We propose a novel GNN-based rumour verification model."
+  }
+}

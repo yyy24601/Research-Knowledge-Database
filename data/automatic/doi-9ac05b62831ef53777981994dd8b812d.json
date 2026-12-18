@@ -1,0 +1,31 @@
+{
+  "arxiv_id": null,
+  "doi": "10.5281/zenodo.24972211",
+  "title": "Null-Calibrated Cycle Consistency of Cross-Human and Brain–AI Representation Alignment and Few-Shot Inductive Calibration",
+  "year": 2026,
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "covariance-estimation",
+    "distribution-alignment",
+    "few-shot-learning"
+  ],
+  "paper_id": "de62e819c11863aac10fa137",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://openalex.org/W7248797289",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7248797289",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7248797289",
+  "source_sha256": "e7c973a527122b192ee8c1ad9667c24677066cd55ce1a9d07b1815de77a752cf",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To test the polar properties of human brains and artificial neural networks."
+  }
+}

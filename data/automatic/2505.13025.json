@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2505.13025",
+  "doi": null,
+  "title": "LiBOG: Lifelong Learning for Black-Box Optimizer Generation",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "fc9d84dfd2d2f248494c29f8",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2505.13025v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.13025v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.13025",
+  "source_sha256": "35958ae98885872e7f88b644fc2e2493d1bd85e51f7468cfad0fc62250a65f1e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to learn from sequentially encountered problems and generate high-performance optimizers"
+  }
+}

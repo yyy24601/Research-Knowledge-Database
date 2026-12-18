@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2504.08792",
+  "doi": null,
+  "title": "Enhancing NER Performance in Low-Resource Pakistani Languages using Cross-Lingual Data Augmentation",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "fe99f7003c108b10ecc860af",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2504.08792v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.08792v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.08792",
+  "source_sha256": "dd6b5d3fe5a4f00407b08278242e55bc5797321d3f5ce81744cbb9cdfcce43ac",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve NER performance",
+    "novelty": "NER performance for Urdu, Shahmukhi, Sindhi, and Pashto",
+    "contributions": "NER and data augmentation"
+  }
+}

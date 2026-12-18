@@ -1,0 +1,31 @@
+{
+  "arxiv_id": null,
+  "doi": "10.5281/zenodo.25042242",
+  "title": "行为时间尺度突触可塑性(BTSP)——大脑\"单次学习\"的物理机制及其对情绪达尔文主义的支撑[(BTSP) Support for Emotional Darwinism",
+  "year": 2026,
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "f658acb60ddaf761e8612120",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://openalex.org/W7250236534",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7250236534",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7250236534",
+  "source_sha256": "ca0b6be4c292e609fb1760cd93b15f34923b3c97805f09542ba5598588a37f97",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "BTSP is the hardware-level instruction for my Emotional Darwinism theory",
+    "conclusion": "BTSP is the hardware-level instruction for my Emotional Darwinism theory",
+    "research_gap": "formulated a memory formula"
+  }
+}

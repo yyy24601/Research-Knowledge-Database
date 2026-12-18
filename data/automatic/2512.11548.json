@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2512.11548",
+  "doi": null,
+  "title": "SSL-MedSAM2: A Semi-supervised Medical Image Segmentation Framework Powered by Few-shot Learning of SAM2",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "fde8b2b53fe56fd61a2dd0ac",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2512.11548v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.11548v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.11548",
+  "source_sha256": "33b8d16b24780f8988694f3dbcc8a659ec22640014f29ef4519c5afc4a7d5fc8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel SSL framework SSL-MedSAM2 based on Segment Anything Model 2 for pseudo label generation and FSL-nnUNet for pseudo label refinement.",
+    "research_question": "We propose a novel SSL framework SSL-MedSAM2 among other methods",
+    "motivation": "to improve the performance of semi-supervised learning",
+    "conclusion": "We propose a novel SSL framework SSL-MedSAM2 among other methods.",
+    "research_gap": "We propose a novel SSL framework SSL-MedSAM2 among other methods."
+  }
+}

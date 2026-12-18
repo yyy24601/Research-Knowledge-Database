@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2407.08153",
+  "doi": null,
+  "title": "Lifelong Histopathology Whole Slide Image Retrieval via Distance Consistency Rehearsal",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "replay"
+  ],
+  "paper_id": "0350b2e6e2360db4f3dd491f",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2407.08153v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.08153v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.08153",
+  "source_sha256": "a0f53f699abcc5fd681b449f854606cadb018c10350d57ed5231ece644aa92ef",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A Lifelong Whole Slide Retrieval framework",
+    "research_question": "A Lifelong Whole Slide Retrieval framework",
+    "motivation": "to address the challenges of catastrophic forgetting",
+    "novelty": "A Lifelong Whole Slide Retrieval framework",
+    "research_gap": "A Lifelong Whole Slide Retrieval framework",
+    "key_insight": "A Lifelong Whole Slide Retrieval framework",
+    "contributions": "A Lifelong Whole Slide Retrieval framework",
+    "methodology": "LIFELONG Whole Slide Retrieval",
+    "key_findings": "A Lifelong Whole Slide Retrieval framework"
+  }
+}

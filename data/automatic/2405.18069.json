@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2405.18069",
+  "doi": null,
+  "title": "An Empirical Analysis of Forgetting in Pre-trained Models with Incremental Low-Rank Updates",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model",
+    "parameter-efficient"
+  ],
+  "paper_id": "02f5c41c3e121195e9b782ab",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2405.18069v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.18069v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.18069",
+  "source_sha256": "987b1ad21425da0baa08b5030f0b85fe801d9fa27aedc6e6f7e5061309567617",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to investigate the impact of Low-Rank Adaptation on forgetting of the pretraining and downstream tasks"
+  }
+}

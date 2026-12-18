@@ -1,0 +1,30 @@
+{
+  "arxiv_id": null,
+  "doi": "10.5281/zenodo.25129936",
+  "title": "Induction heads: a mechanistic explanation of in-context learning",
+  "year": 2026,
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "efe4bd7034bb7957547f54cd",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://openalex.org/W7250713863",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7250713863",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7250713863",
+  "source_sha256": "216adea2c709f4a8eb252770883349d4d05b005989fca58f2ca37872b8384c20",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to explain in-context learning",
+    "key_findings": "Induction heads are a mechanistic explanation for in-context learning."
+  }
+}

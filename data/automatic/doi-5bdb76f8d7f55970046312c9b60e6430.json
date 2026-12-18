@@ -1,0 +1,41 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1016/j.cjme.2025.100031",
+  "title": "Decoupling incremental classifier and representation learning based continual learning machinery fault diagnosis framework under long-tailed distribution",
+  "year": 2026,
+  "venue": "Chinese Journal of Mechanical Engineering",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "continual-learning",
+    "representation",
+    "representation-learning"
+  ],
+  "paper_id": "9c0c12c2eef01febb47d4e33",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://openalex.org/W7133843966",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7133843966",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7133843966",
+  "source_sha256": "9606cf06850b2522c6cd7648684cadeb100c33a4c3536fd18f7c6aefb15243ed",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Decoupling incremental classifier and representation learning is proposed to address the dual challenges of catastrophic forgetting and long-tailed distribution in continuous learning fault diagnosis.",
+    "research_problem": "Decoupling incremental classifier and representation learning",
+    "research_question": "Decoupling incremental classifier and representation learning",
+    "motivation": "To improve the performance of continuous learning fault diagnosis",
+    "novelty": "Decoupling incremental classifier and representation learning",
+    "research_gap": "Decoupling incremental classifier and representation learning",
+    "key_insight": "Decoupling incremental classifier and representation learning",
+    "contributions": "Decoupling incremental classifier and representation learning",
+    "methodology": "Decoupling incremental classifier and representation learning",
+    "key_findings": "Decoupling incremental classifier and representation learning"
+  }
+}

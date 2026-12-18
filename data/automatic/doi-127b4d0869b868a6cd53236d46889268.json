@@ -1,0 +1,30 @@
+{
+  "arxiv_id": null,
+  "doi": "10.5281/zenodo.24827736",
+  "title": "Passive RFID Static Sitting Posture Recognition Across Deployments via Structured Relation Transfer: Dataset and Code",
+  "year": 2026,
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "f146fd1e10498a9d99cc8062",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://openalex.org/W7243854658",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7243854658",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7243854658",
+  "source_sha256": "181c0068ce25b5708ee0082c2fdcf0d3b7f41790c95deef60d9293f11d0e77e2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to explore the validity of static sitting posture recognition",
+    "key_insight": "RFID Static Sitting Posture Recognition Across Deployments via Structured Relation Transfer"
+  }
+}

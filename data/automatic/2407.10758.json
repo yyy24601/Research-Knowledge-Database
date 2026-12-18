@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2407.10758",
+  "doi": null,
+  "title": "Continual Deep Learning on the Edge via Stochastic Local Competition among Subnetworks",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "060adcc92cae097762b5b3c8",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2407.10758v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.10758v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.10758",
+  "source_sha256": "7368205580e747145213d126ef1c2add02076318d42c29dc49810dfc227ed877",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A novel method that leverages stochastic competition principles to promote sparsity",
+    "novelty": "A novel method that leverages stochastic competition principles to promote sparsity",
+    "conclusion": "A novel method that leverages stochastic competition principles to promote sparsity",
+    "research_gap": "A novel method that leverages stochastic competition principles to promote sparsity",
+    "key_insight": "A novel method that leverages stochastic competition principles to promote sparsity",
+    "contributions": "A novel method that leverages stochastic competition principles to promote sparsity",
+    "methodology": "A novel method that leverages stochastic competition principles to promote sparsity",
+    "key_findings": "A novel method that leverages stochastic competition principles to promote sparsity"
+  }
+}

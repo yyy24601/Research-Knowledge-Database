@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2411.07959",
+  "doi": null,
+  "title": "On the Convergence of Continual Federated Learning Using Incrementally Aggregated Gradients",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "04876dcbd014230674b8f85c",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2411.07959v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2411.07959v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2411.07959",
+  "source_sha256": "bac29b86b24dff5bd33336208017cdbd7ecdd38d93ac2e9935a5d493cad134db",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Continual Federated Learning with Aggregated Gradients",
+    "research_question": "We propose Continual Federated Learning with Aggregated Gradients (C-FLAG)",
+    "conclusion": "We propose Continual Federated Learning with Aggregated Gradients (C-FLAG)",
+    "key_insight": "Continual Federated Learning with Aggregated Gradients",
+    "contributions": "Continual Federated Learning with Aggregated Gradients",
+    "methodology": "Continual Federated Learning with Aggregated Gradients"
+  }
+}

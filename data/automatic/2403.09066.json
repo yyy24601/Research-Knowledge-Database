@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2403.09066",
+  "doi": null,
+  "title": "Hyperparameters in Continual Learning: A Reality Check",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "01a69bc0b4430a8f5ef260f4",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2403.09066v5",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2403.09066v5",
+  "source_provider": "arxiv",
+  "source_identifier": "2403.09066",
+  "source_sha256": "1abaf5efa2ffd3adea57f2c68bed6771da64015d3f01236d2a2cefbc501def99",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Generalizable Two-phase Evaluation Protocol",
+    "research_question": "Generalizable Two-phase Evaluation Protocol",
+    "motivation": "to evaluate continuous learning algorithms",
+    "novelty": "Generalizable Two-phase Evaluation Protocol",
+    "conclusion": "Generalizable Two-phase Evaluation Protocol",
+    "research_gap": "overestimates the CL capacity of algorithms",
+    "key_insight": "Generalizable Two-phase Evaluation Protocol",
+    "contributions": "Generalizable Two-phase Evaluation Protocol",
+    "methodology": "Generalizable Two-phase Evaluation Protocol",
+    "key_findings": "Generalizable Two-phase Evaluation Protocol"
+  }
+}

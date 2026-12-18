@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2510.03895",
+  "doi": null,
+  "title": "NoTVLA: Semantics-Preserving Robot Adaptation via Narrative Action Interfaces",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "fe67ba3eb6bc185ac685ae04",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2510.03895v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.03895v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.03895",
+  "source_sha256": "45205df85e945017148c009ab14c344d0b70d0faf13b65f76dbf3552ffb59604",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel approach to minimizing the trajectory of a vision-language-action model.",
+    "research_problem": "Narrowing of Trajectory VLA",
+    "research_question": "Narrowing of Trajectory VLA",
+    "motivation": "To tackle critical barriers to real-world deployment",
+    "novelty": "Narrowing of Trajectory VLA",
+    "conclusion": "Narrowing of Trajectory VLA",
+    "key_insight": "Narrowing of Trajectory VLA",
+    "contributions": "Narrowing of Trajectory VLA",
+    "methodology": "Narrowing of Trajectory VLA",
+    "key_findings": "Narrowing of Trajectory VLA"
+  }
+}

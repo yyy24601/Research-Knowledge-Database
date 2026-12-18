@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2404.07507",
+  "doi": null,
+  "title": "Learning to Classify New Foods Incrementally Via Compressed Exemplars",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "compression",
+    "replay"
+  ],
+  "paper_id": "0414f3d35fa7d84f3e9f0141",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2404.07507v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.07507v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.07507",
+  "source_sha256": "d9eed9241c68a19d101a0b2b5bcf976892796604b366c8751d8de365d5586506",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A neural image compression model for continuous learning of food classification data",
+    "research_problem": "Continuously learning neural image compression",
+    "research_question": "Continuously learning a neural compression model to improve the quality of compressed data",
+    "motivation": "to improve classification accuracy",
+    "conclusion": "Continuously learning neural image compression model to improve classification accuracy",
+    "key_insight": "Continuously learning a neural compression model",
+    "contributions": "Continuously learning neural image compression model to improve classification accuracy",
+    "methodology": "Continuously learning a neural compression model"
+  }
+}

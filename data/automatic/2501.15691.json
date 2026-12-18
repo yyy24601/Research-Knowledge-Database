@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2501.15691",
+  "doi": null,
+  "title": "An Empirical Study on Decision-Making Aspects in Responsible Software Engineering for AI",
+  "year": 2025,
+  "venue": "IEEE/ACM 47th International Conference on Software Engineering: Software Engineering in Practice (ICSE-SEIP)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "ff964deb9858d490028a7b6b",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2501.15691v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.15691v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.15691",
+  "source_sha256": "10708e0b84cfe3ef63488f40890de0eb65f688573e3faf695d4b3b1b2eb5d988",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "This study explores the ethical challenges and complexities inherent in responsible software engineering for AI.",
+    "research_problem": "ethical challenges and complexities inherent in responsible software engineering for AI"
+  }
+}

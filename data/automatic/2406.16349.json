@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2406.16349",
+  "doi": null,
+  "title": "AnnotatedTables: A Large Tabular Dataset with Language Model Annotations",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "040c616c5c5e281a68f82960",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2406.16349v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.16349v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.16349",
+  "source_sha256": "b1f95091d91635b03f3159372a1633c5b123e49e387d14204dc60666707c2e26",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel method for generating annotations of large amounts of tabular data using LLMs.",
+    "motivation": "to automate the annotation of large volumes of tabular data",
+    "conclusion": "We demonstrate the utility of LLMs in automated tabular machine learning",
+    "key_insight": "A new method for generating annotations of large amounts of tabular data"
+  }
+}

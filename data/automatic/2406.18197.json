@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2406.18197",
+  "doi": null,
+  "title": "Human-Free Automated Prompting for Vision-Language Anomaly Detection: Prompt Optimization with Meta-guiding Prompt Scheme",
+  "year": 2024,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "01df906cf36dccf321694b0c",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2406.18197v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2406.18197v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2406.18197",
+  "source_sha256": "5b5f0d0d35a37c2a22b8ed53686d9b41f1cb563bdddda8cabfbaf3e3cbf13b39",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Anomaly detection using data-driven methods",
+    "motivation": "to develop a human-free prompt-based anomaly detection framework",
+    "key_findings": "Anomaly detection is a promising approach"
+  }
+}

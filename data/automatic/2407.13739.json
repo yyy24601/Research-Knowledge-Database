@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2407.13739",
+  "doi": null,
+  "title": "Scaling Granite Code Models to 128K Context",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "0561378c34a0c57b49b053a3",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2407.13739v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2407.13739v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2407.13739",
+  "source_sha256": "8ee05c6b1adbf364ec014bf8bcc88e1aedd9145426162a9ad7abd40ce3162f6b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to scale context length",
+    "contributions": "Long-context Granite code models"
+  }
+}

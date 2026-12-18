@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2509.23592",
+  "doi": null,
+  "title": "Toward a Holistic Approach to Continual Model Merging",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "fec6cccb176201360386a226",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2509.23592v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.23592v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.23592",
+  "source_sha256": "5e3b6b1b5e8911ecd3cd89d09986e794f7f882f0e33a088a38159259997aad51",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a holistic framework for Continual Model Merging (CMM) that addresses two fundamental challenges in continual learning.",
+    "motivation": "to address two fundamental challenges in continual learning"
+  }
+}

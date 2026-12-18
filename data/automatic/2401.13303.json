@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2401.13303",
+  "doi": null,
+  "title": "MaLA-500: Massive Language Adaptation of Large Language Models",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "01ad7c45a472675b249d78a8",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2401.13303v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2401.13303v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2401.13303",
+  "source_sha256": "f924d350bb9e7b98babeeaec314086c1600fc466aa6b6981cff03306d90bb5c9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to bridge the gap in their effectiveness for low-resource languages"
+  }
+}

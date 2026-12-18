@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2512.09910",
+  "doi": null,
+  "title": "Efficient Continual Learning in Neural Machine Translation: A Low-Rank Adaptation Approach",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "parameter-efficient"
+  ],
+  "paper_id": "fcdaef1b76cbf34a6f9cd722",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2512.09910v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.09910v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.09910",
+  "source_sha256": "1ea7a0fb1fca74ba7d279c10210fb3fe0045b2e82c144a5c02f160c31fa76b4b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a parameter-efficient framework for continuous neural machine translation.",
+    "research_problem": "Continual learning in Neural Machine Translation",
+    "novelty": "Using LoRA-based fine-tuning and interactive adaptation methods, we propose a novel gradient-based regularization strategy for low-rank decomposition matrices.",
+    "key_findings": "A parameter-efficient framework for continuous learning in neural machine translation"
+  }
+}

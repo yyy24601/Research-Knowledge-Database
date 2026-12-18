@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2405.13482",
+  "doi": null,
+  "title": "Continual Learning in Medical Imaging: A Survey and Practical Analysis",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "survey"
+  ],
+  "paper_id": "02a95c30738c88138614a918",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2405.13482v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.13482v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.13482",
+  "source_sha256": "a47ca832a388f3f1f366d512b6f78bc3a70fb1f6fd17c584bfa579c3366892c4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A comprehensive review of the literature on continuous learning in the medical domain.",
+    "research_problem": "Continual Learning in the medical domain",
+    "research_question": "Continual Learning in the medical domain",
+    "motivation": "to provide a useful overview of the developments in the field",
+    "novelty": "Continual Learning in the Medical Domain",
+    "future_work": "Continual Learning in the Medical Domain"
+  }
+}

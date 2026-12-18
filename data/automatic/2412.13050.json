@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2412.13050",
+  "doi": null,
+  "title": "Modality-Inconsistent Continual Learning of Multimodal Large Language Models",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "foundation-model"
+  ],
+  "paper_id": "00cf2701230a28a40b792c21",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2412.13050v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2412.13050v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2412.13050",
+  "source_sha256": "6db1af8ddd59b4f3825d6e24365e1b8f0913ff0c439379be98dd24e31bc6250f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Modality-Inconsistent Continual Learning",
+    "motivation": "to address catastrophic forgetting",
+    "research_gap": "MODALITY-INCONSISTENT Continual Learning",
+    "key_insight": "Modality-Inconsistent Continual Learning",
+    "contributions": "Modality-Inconsistent Continual Learning",
+    "methodology": "MODALITY-INCONSISTENT Continual Learning"
+  }
+}

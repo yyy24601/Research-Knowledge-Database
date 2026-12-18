@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2405.20900",
+  "doi": "10.1007/s00607-024-01331-9",
+  "title": "Large Language Models: A New Approach for Privacy Policy Analysis at Scale",
+  "year": 2024,
+  "venue": "Computing",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "02db6965ea77b193f04996a1",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2405.20900v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.20900v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.20900",
+  "source_sha256": "b951d89dd1c005a6f1469f5d3fc14a565a04d1c96460d577efa49c13cb5b89ba",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel approach to the automatic analysis of privacy policies at scale.",
+    "research_question": "A novel approach to the automated analysis of privacy policies at scale.",
+    "motivation": "to provide a sound alternative to traditional NLP techniques"
+  }
+}

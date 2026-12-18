@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2402.13916",
+  "doi": "10.1088/1742-6596/2767/9/092061",
+  "title": "Bias correction of wind power forecasts with SCADA data and continuous learning",
+  "year": 2024,
+  "venue": "Journal of Physics: Conference Series",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "046c8ba3504496f5c1b2f8d4",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2402.13916v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.13916v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.13916",
+  "source_sha256": "e8c60299c1d1bc5ec5e13f6fba09abecd4e1d7aa62b76e5865ff86119f69ed57",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A convolutional neural network-based forecasting model for wind power",
+    "motivation": "to improve forecasting accuracy and mean bias",
+    "key_insight": "A convolutional neural network",
+    "contributions": "A convolutional neural network model for forecasting accuracy and mean bias",
+    "methodology": "A convolutional neural network",
+    "future_work": "A convolutional neural network model for forecasting wind power"
+  }
+}

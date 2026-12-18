@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2404.14999",
+  "doi": null,
+  "title": "A Unified Replay-based Continuous Learning Framework for Spatio-Temporal Prediction on Streaming Data",
+  "year": 2024,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "replay"
+  ],
+  "paper_id": "0352ec1908c320ac1d0c4947",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2404.14999v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2404.14999v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2404.14999",
+  "source_sha256": "3488646df513268246c3f13b6bf5740a3ca6efe1b082f20a8f495dd94b1e6678",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A unified replay-based continuous learning framework for spatio-temporal prediction on streaming data.",
+    "research_question": "A unified replay-based continuous learning framework",
+    "motivation": "To enable spatio-temporal prediction on streaming data",
+    "conclusion": "We propose a unified replay-based continuous learning framework",
+    "key_insight": "unified replay-based continuous learning framework",
+    "contributions": "A unified replay-based continuous learning framework",
+    "methodology": "replay-based continuous learning framework",
+    "key_findings": "a unified replay-based continuous learning framework"
+  }
+}

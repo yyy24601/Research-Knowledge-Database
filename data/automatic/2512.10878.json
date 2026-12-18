@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2512.10878",
+  "doi": null,
+  "title": "Classifier Reconstruction Through Counterfactual-Aware Wasserstein Prototypes",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "ff97472423557abacb07bfe3",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2512.10878v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.10878v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.10878",
+  "source_sha256": "bb66227486e7a8fda1e110f359f494cd0c610871c298192ea8a197a0a5e9e3ef",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve model reconstruction"
+  }
+}

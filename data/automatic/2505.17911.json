@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2505.17911",
+  "doi": null,
+  "title": "Object-level Cross-view Geo-localization with Location Enhancement and Multi-Head Cross Attention",
+  "year": 2025,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "fce528e12dc2a64c66171377",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2505.17911v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.17911v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.17911",
+  "source_sha256": "e5882234b1135c4ef5b675f73d68db55830b994c2a6f1f55189105e936df28a9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel Object-level Cross-view Geo-localization Network",
+    "research_problem": "Object-level Cross-view Geo-localization Network",
+    "research_question": "Object-level Cross-view Geo-localization Network",
+    "motivation": "to provide object-level accuracy",
+    "novelty": "Object-level Cross-view Geo-localization Network",
+    "conclusion": "Object-level Cross-view Geo-localization Network",
+    "key_insight": "Object-level Cross-view Geo-localization Network",
+    "contributions": "Object-level Cross-view Geo-localization Network",
+    "methodology": "Object-level Cross-view Geo-localization Network",
+    "key_findings": "Object-level Cross-view Geo-localization Network"
+  }
+}

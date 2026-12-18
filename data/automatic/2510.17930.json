@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2510.17930",
+  "doi": null,
+  "title": "Diagnosing Representation Dynamics in NER Model Extension",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "representation"
+  ],
+  "paper_id": "fd7592aef2af21d28c0aac6e",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2510.17930v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.17930v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.17930",
+  "source_sha256": "c0dd6c4a6b61f683fc2d71bc77fd60e568bc121df7a383e435329189819ee0b2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve NER model adaptation",
+    "conclusion": "The model is adapted to new PII entities, highlighting feature independence, representation overlap, and 'O' tag plasticity.",
+    "contributions": "Mechanistic diagnosis of NER model adaptation"
+  }
+}

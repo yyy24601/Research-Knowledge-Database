@@ -1,0 +1,31 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/tte.2026.3758343",
+  "title": "A Human Sleep-Inspired Unsupervised Spiking Continual Learning Method for Fault Diagnosis of High-Speed Train Integrated Motor-Transmission Systems",
+  "year": 2026,
+  "venue": "IEEE Transactions on Transportation Electrification",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "f1585c6d27c9e3200f4026d4",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://openalex.org/W7241599437",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7241599437",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7241599437",
+  "source_sha256": "1550611b2568db333bf943a3dded823fc1a5648138c9020303e9cba9ed78cd9c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A biologically inspired unsupervised continual learning framework for intelligent diagnostics in electrified transportation systems is proposed.",
+    "motivation": "to improve the accuracy and energy efficiency of unsupervised continual learning",
+    "methodology": "Sleep-inspired dual-phase consolidation mechanism"
+  }
+}

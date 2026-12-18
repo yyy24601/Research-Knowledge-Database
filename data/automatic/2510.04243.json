@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2510.04243",
+  "doi": null,
+  "title": "The 1st Solution for CARE Liver Task Challenge 2025: Contrast-Aware Semi-Supervised Segmentation with Domain Generalization and Test-Time Adaptation",
+  "year": 2025,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "domain-adaptation",
+    "domain-generalization"
+  ],
+  "paper_id": "fd5fd4c3d0b7673702bf890b",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://arxiv.org/abs/2510.04243v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.04243v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.04243",
+  "source_sha256": "fbde17e3cb2d2e28e11b85a6b852f1d6ccf681cad9b29d3558d5c4a479420ee4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Accurate liver segmentation from contrast-enhanced MRI",
+    "motivation": "To address domain generalization challenges",
+    "research_gap": "A compact segmentation framework for GED4 (Gd-EOB-DTPA enhanced hepatobiliary phase MRI) modality"
+  }
+}

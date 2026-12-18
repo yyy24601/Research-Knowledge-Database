@@ -1,0 +1,35 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1016/j.rineng.2026.114674",
+  "title": "Intelligent monitoring and early warning of crop diseases and pests based on sensing technologies and field applications: A review",
+  "year": 2026,
+  "venue": "Results in Engineering",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "eec5440e8f4f0d8fde78f3b1",
+  "source_catalog_revision": "1d52e7ff7903d977287250cf17b617aa5e59beb3",
+  "source_url": "https://openalex.org/W7250258700",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7250258700",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7250258700",
+  "source_sha256": "78d14d343121a943012cb22ec7a472a0e8b04230facb03720b5e23b1dacfdcad",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A narrative review of the field surveillance of crop diseases and pests.",
+    "research_problem": "A credible warning system",
+    "research_question": "A credible warning system",
+    "motivation": "A credible warning system",
+    "key_insight": "A credible warning system",
+    "contributions": "A credible warning system",
+    "methodology": "A credible warning system"
+  }
+}
