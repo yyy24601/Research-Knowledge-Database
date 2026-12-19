@@ -41980,8 +41980,8 @@
     "quality_retries": 0
   },
   "doi:10.1109/globecom52923.2024.10901105": {
-    "time": 1797653116.445016,
-    "retry_at": 1797654916.445016,
+    "time": 1797655163.6233227,
+    "retry_at": 1797656963.6233227,
     "state": "source_temporarily_unavailable"
   },
   "2408.11523": {
@@ -49425,8 +49425,8 @@
     "quality_retries": 0
   },
   "doi:10.1007/s12652-023-04561-5": {
-    "time": 1797653116.4449973,
-    "retry_at": 1797654916.4449975,
+    "time": 1797655163.6233094,
+    "retry_at": 1797656963.6233094,
     "state": "source_temporarily_unavailable"
   },
   "doi:10.1016/j.tins.2022.06.002": {
@@ -52740,93 +52740,93 @@
     "quality_retries": 0
   },
   "1910.01526": {
-    "time": 1797653116.4450176,
-    "retry_at": 1797654916.4450176,
+    "time": 1797655163.6233041,
+    "retry_at": 1797656963.6233044,
     "state": "source_temporarily_unavailable"
   },
   "2010.02500": {
-    "time": 1797653116.4450097,
-    "retry_at": 1797654916.4450097,
+    "time": 1797655163.6233118,
+    "retry_at": 1797656963.6233122,
     "state": "source_temporarily_unavailable"
   },
   "2007.14196": {
-    "time": 1797653116.4450066,
-    "retry_at": 1797654916.4450066,
+    "time": 1797655163.6233156,
+    "retry_at": 1797656963.6233158,
     "state": "source_temporarily_unavailable"
   },
   "2012.09477": {
-    "time": 1797653116.445007,
-    "retry_at": 1797654916.4450073,
+    "time": 1797655163.6232996,
+    "retry_at": 1797656963.6232998,
     "state": "source_temporarily_unavailable"
   },
   "2011.04783": {
-    "time": 1797653116.4450102,
-    "retry_at": 1797654916.4450102,
+    "time": 1797655163.623303,
+    "retry_at": 1797656963.623303,
     "state": "source_temporarily_unavailable"
   },
   "2004.13414": {
-    "time": 1797653116.445008,
-    "retry_at": 1797654916.4450083,
+    "time": 1797655163.623315,
+    "retry_at": 1797656963.623315,
     "state": "source_temporarily_unavailable"
   },
   "2004.14448": {
-    "time": 1797653116.4450018,
-    "retry_at": 1797654916.4450018,
+    "time": 1797655163.623321,
+    "retry_at": 1797656963.623321,
     "state": "source_temporarily_unavailable"
   },
   "2012.13483": {
-    "time": 1797653116.4450042,
-    "retry_at": 1797654916.4450042,
+    "time": 1797655163.6233234,
+    "retry_at": 1797656963.6233234,
     "state": "source_temporarily_unavailable"
   },
   "2004.13903": {
-    "time": 1797653116.444988,
-    "retry_at": 1797654916.4449883,
+    "time": 1797655163.6233144,
+    "retry_at": 1797656963.6233144,
     "state": "source_temporarily_unavailable"
   },
   "2011.13553": {
-    "time": 1797653116.4450004,
-    "retry_at": 1797654916.4450004,
+    "time": 1797655163.6233172,
+    "retry_at": 1797656963.6233175,
     "state": "source_temporarily_unavailable"
   },
   "2007.12723": {
-    "time": 1797653116.444998,
-    "retry_at": 1797654916.444998,
+    "time": 1797655163.6233187,
+    "retry_at": 1797656963.6233187,
     "state": "source_temporarily_unavailable"
   },
   "2009.10951": {
-    "time": 1797653116.4450026,
-    "retry_at": 1797654916.4450026,
+    "time": 1797655163.623313,
+    "retry_at": 1797656963.623313,
     "state": "source_temporarily_unavailable"
   },
   "2005.03490": {
-    "time": 1797653116.4449937,
-    "retry_at": 1797654916.444994,
+    "time": 1797655163.6233056,
+    "retry_at": 1797656963.6233056,
     "state": "source_temporarily_unavailable"
   },
   "2004.00900": {
-    "time": 1797653116.444992,
-    "retry_at": 1797654916.4449923,
+    "time": 1797655163.623307,
+    "retry_at": 1797656963.623307,
     "state": "source_temporarily_unavailable"
   },
   "2004.04498": {
-    "time": 1797653116.4449959,
-    "retry_at": 1797654916.4449959,
+    "time": 1797655163.6232958,
+    "retry_at": 1797656963.6232963,
     "state": "source_temporarily_unavailable"
   },
   "2012.06956": {
-    "time": 1797653116.4450142,
-    "retry_at": 1797654916.4450142,
+    "time": 1797655163.6233077,
+    "retry_at": 1797656963.623308,
     "state": "source_temporarily_unavailable"
   },
   "2012.06739": {
-    "time": 1797653116.4450133,
-    "retry_at": 1797654916.4450133,
+    "time": 1797655163.6233063,
+    "retry_at": 1797656963.6233063,
     "state": "source_temporarily_unavailable"
   },
   "2011.07801": {
-    "time": 1797653116.4450054,
-    "retry_at": 1797654916.4450054,
+    "time": 1797655163.6233163,
+    "retry_at": 1797656963.6233163,
     "state": "source_temporarily_unavailable"
   },
   "2009.07624": {
