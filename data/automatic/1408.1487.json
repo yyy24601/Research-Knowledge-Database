@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "1408.1487",
+  "doi": null,
+  "title": "Robust Feature Selection by Mutual Information Distributions",
+  "year": 2014,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "ef30d37861e05109d7f5eccb",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/1408.1487v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1408.1487v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1408.1487",
+  "source_sha256": "ecde40aca2d82e0082e13861aed09bdc35dbe8a5cfa3cb44329e5a5a9be88d46",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A method for sampling mutual information is proposed.",
+    "research_problem": "A method for sampling features for incremental learning and classification of the naive Bayes classifier.",
+    "research_question": "The distribution of mutual information",
+    "motivation": "A method for sampling features for incremental learning and classification of the naive Bayes classifier.",
+    "key_findings": "The distribution of mutual information"
+  }
+}

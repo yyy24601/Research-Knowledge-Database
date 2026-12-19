@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "1208.3185",
+  "doi": "10.1073/pnas.1213113110",
+  "title": "Genealogies of rapidly adapting populations",
+  "year": 2012,
+  "venue": "Proceedings of the National Academy of Sciences",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "de187183267ce3be754e0136",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/1208.3185v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1208.3185v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1208.3185",
+  "source_sha256": "52081dbb3b1310770055011b1e58377ba608c6ca678d0390324026b42995f719",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a null-model for adaptation in asexual populations.",
+    "research_problem": "A statistical framework for inference from diversity data of such populations",
+    "conclusion": "We argue that multiple merger coalescents emerge in many models of rapid adaptation.",
+    "contributions": "We propose that multiple merger coalescents emerge in many models of rapid adaptation",
+    "key_findings": "Multiple merger coalescents emerge in many models of rapid adaptation"
+  }
+}

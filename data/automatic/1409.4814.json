@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "1409.4814",
+  "doi": null,
+  "title": "ICE: Enabling Non-Experts to Build Models Interactively for Large-Scale Lopsided Problems",
+  "year": 2014,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "modular"
+  ],
+  "paper_id": "c5863ddf744e88a1bcc39a4b",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/1409.4814v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1409.4814v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1409.4814",
+  "source_sha256": "09a5aef37237dc274f95b011647ae52ad166f76e3b47ae041664b6cdecdf4229",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A platform for interactive learning",
+    "research_question": "The interactive learning problem",
+    "motivation": "to provide a platform for research",
+    "novelty": "A dedicated, low-latency, distributed, in-memory architecture",
+    "research_gap": "A dedicated, low-latency, distributed, in-memory architecture",
+    "key_insight": "A dedicated, low-latency, distributed, in-memory architecture",
+    "methodology": "A dedicated, low-latency, distributed, in-memory architecture",
+    "key_findings": "A dedicated, low-latency, distributed, in-memory architecture"
+  }
+}

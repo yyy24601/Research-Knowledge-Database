@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "1109.5325",
+  "doi": null,
+  "title": "Online Sum-Radii Clustering",
+  "year": 2011,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "b1a39b10c991d041545916bb",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/1109.5325v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1109.5325v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1109.5325",
+  "source_sha256": "290fa73a362f2b9a70d0e2f074499037da13befcbbfe7a17a6fd0b73c08b4ff1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Online Sum-Radii Clustering in metric spaces",
+    "research_question": "We present a lower bound of loglog n on the deterministic competitive ratio of Online Sum-Radii Clustering in tree metrics.",
+    "conclusion": "We present a lower bound on the deterministic competitive ratio of Online Sum-Radii Clustering in tree metrics.",
+    "contributions": "We present a lower bound on the deterministic competitive ratio of Online Sum-Radii Clustering in tree metrics",
+    "methodology": "A simple randomized O(loglog n)-competitive algorithm",
+    "key_findings": "We present a lower bound on the deterministic competitive ratio of Online Sum-Radii Clustering in tree metrics."
+  }
+}

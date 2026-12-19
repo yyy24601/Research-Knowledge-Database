@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "1309.2350",
+  "doi": null,
+  "title": "Exponentially Fast Parameter Estimation in Networks Using Distributed Dual Averaging",
+  "year": 2013,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "4ad3ec831e5482562a879340",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/1309.2350v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1309.2350v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1309.2350",
+  "source_sha256": "863869699e724fc17a0af0cdfd87e7e5bb7fe8331e9b3ddb8ddc24688d2c9347",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Distributed parameter estimation and observational social learning in networks",
+    "motivation": "A distributed, online variant of Nesterov's dual averaging method",
+    "key_insight": "A distributed, online variant of Nesterov's dual averaging method",
+    "methodology": "A distributed, online variant of Nesterov's dual averaging method"
+  }
+}

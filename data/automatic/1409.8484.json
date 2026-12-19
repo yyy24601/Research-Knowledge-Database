@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "1409.8484",
+  "doi": "10.13140/2.1.1446.7843",
+  "title": "An agent-driven semantical identifier using radial basis neural networks and reinforcement learning",
+  "year": 2014,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "4451a39bef39053e97a136a4",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/1409.8484v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1409.8484v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1409.8484",
+  "source_sha256": "65c8b5dd755fb9be65326e2c97ee16c001e3f58e54d294bf14fcdbbf16a86a7f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel machine learning technique for authorship attribution."
+  }
+}

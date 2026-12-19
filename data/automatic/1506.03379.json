@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "1506.03379",
+  "doi": null,
+  "title": "The Online Coupon-Collector Problem and Its Application to Lifelong Reinforcement Learning",
+  "year": 2015,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "c8ac31bfe01ef1c16cc03a72",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/1506.03379v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1506.03379v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1506.03379",
+  "source_sha256": "1510e20d75f7f794d59884ff3c6dfea913761700a03ed30d994498c6df726be1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We develop a novel coupon-collector problem and give an optimal algorithm for lifelong RL.",
+    "research_question": "A class of lifelong RL problems",
+    "motivation": "to develop a novel lifelong RL algorithm",
+    "novelty": "A novel coupon-collector problem",
+    "conclusion": "We develop a novel online coupon-collector problem and give an optimal algorithm",
+    "research_gap": "A novel coupon-collector problem",
+    "key_insight": "A novel coupon-collector problem",
+    "contributions": "A novel coupon-collector problem",
+    "methodology": "A novel online coupon-collector problem",
+    "key_findings": "A novel coupon-collector problem"
+  }
+}

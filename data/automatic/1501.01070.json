@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "1501.01070",
+  "doi": null,
+  "title": "Elastic Processing of Analytical Query Workloads on IaaS Clouds",
+  "year": 2015,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "f3dcd1c3e9e66f3513d4f418",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/1501.01070v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1501.01070v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1501.01070",
+  "source_sha256": "cffa27a150caab4b93a885d6e71be10790d8c6bc737187ea4a37416682fb7472",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We develop an efficient and efficient tree execution plan engine for analytical query processing.",
+    "research_problem": "A tree-based query engine for analytical query processing",
+    "research_question": "A tree-based query processing engine",
+    "motivation": "to evaluate analytical queries"
+  }
+}

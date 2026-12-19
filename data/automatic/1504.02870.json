@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "1504.02870",
+  "doi": null,
+  "title": "Quick sensitivity analysis for incremental data modification and its application to leave-one-out CV in linear classification problems",
+  "year": 2015,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "c78d1c559578d6d7c3e1c84b",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/1504.02870v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1504.02870v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1504.02870",
+  "source_sha256": "39ffe353fe4a6ba371cd6070bb4109e6ef6da4794fab45c76b25ba92e760e96f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel sensitivity analysis framework for large scale classification problems",
+    "research_question": "A novel sensitivity analysis framework for large scale classification problems",
+    "motivation": "A novel sensitivity analysis framework for large scale classification problems",
+    "key_insight": "A novel sensitivity analysis framework for large scale classification problems",
+    "contributions": "A novel sensitivity analysis framework for large scale classification problems",
+    "methodology": "A novel sensitivity analysis framework for large scale classification problems",
+    "key_findings": "A novel sensitivity analysis framework for large scale classification problems"
+  }
+}

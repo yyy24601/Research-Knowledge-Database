@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "1408.2478",
+  "doi": null,
+  "title": "Learning to see like children: proof of concept",
+  "year": 2014,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "dda6526a022426ba0c78ab86",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/1408.2478v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1408.2478v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1408.2478",
+  "source_sha256": "9686331de4557c078c131a8edc9a79a5d8b77db8b092d65eddb1fbb7a81ad191",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A paradigm shift in methodologies and algorithms for computer vision",
+    "novelty": "Learning to see like children",
+    "conclusion": "Learning to see like children",
+    "contributions": "Learning to see like children",
+    "methodology": "Learning to see like children",
+    "key_findings": "Learning to see like children"
+  }
+}

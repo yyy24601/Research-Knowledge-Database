@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "1302.2465",
+  "doi": null,
+  "title": "RIO: Minimizing User Interaction in Debugging of Knowledge Bases",
+  "year": 2013,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "0a1f5bc6e2cd975df3991e88",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/1302.2465v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1302.2465v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1302.2465",
+  "source_sha256": "d9d0bd6e1830973e482a17e824893ab1288f90380a6616f87aad0986a73bc22d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve interactive debugging systems"
+  }
+}

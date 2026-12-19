@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "1302.2550",
+  "doi": null,
+  "title": "Online Regret Bounds for Undiscounted Continuous Reinforcement Learning",
+  "year": 2013,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "ede8782df42b2ee2f02b1fb4",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/1302.2550v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1302.2550v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1302.2550",
+  "source_sha256": "e0eefc12fcdb43447dc19170050b074132b390b2ae5a07f93bf8f3961653beae",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "contributions": "A unified state space"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "1303.0093",
+  "doi": null,
+  "title": "Multidimensional Social Network in the Social Recommender System",
+  "year": 2013,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "e64de7db962dabf6eff4a970",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/1303.0093v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1303.0093v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1303.0093",
+  "source_sha256": "a6a9129c50a0a642066ad06f029bf29ffef64a5d1a2dcf6290b1a6c9f02d738f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A multidimensional social network based on layers and their profiles.",
+    "research_question": "The complexity of the multidimensional social network",
+    "motivation": "to create personalized suggestions",
+    "conclusion": "The results of the study confirm the usefulness of the proposed model.",
+    "contributions": "The multidimensional social network proposed in the paper",
+    "methodology": "A social recommender system"
+  }
+}

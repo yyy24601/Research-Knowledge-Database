@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "1405.3382",
+  "doi": null,
+  "title": "Active Mining of Parallel Video Streams",
+  "year": 2014,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "4d11b87514966ecab3d76c3b",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/1405.3382v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1405.3382v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1405.3382",
+  "source_sha256": "778adf9f1be7ddfddfcdfebeed62a0e59be518ff8490f55f17f3061a07a6c7f3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A semi-supervised incremental learning framework for evolving visual streams",
+    "research_problem": "A robust and flexible track classification system",
+    "research_question": "A robust and flexible track classification system",
+    "novelty": "A robust and flexible track classification system",
+    "key_insight": "A semi-supervised incremental learning framework for evolving visual streams",
+    "contributions": "A robust and flexible track classification system",
+    "methodology": "Semi-supervised incremental learning framework",
+    "key_findings": "A robust and flexible track classification system"
+  }
+}

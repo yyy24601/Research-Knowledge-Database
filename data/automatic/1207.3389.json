@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "1207.3389",
+  "doi": null,
+  "title": "Incremental Learning of 3D-DCT Compact Representations for Robust Visual Tracking",
+  "year": 2012,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "representation"
+  ],
+  "paper_id": "2dd1b04ffc6b116cdde543ec",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/1207.3389v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1207.3389v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1207.3389",
+  "source_sha256": "160f56fd5ef998b56e802042fa6bb0bddf195a7a057063968b72162141516ed6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We construct an object appearance model using the 3D discrete cosine transform (3D-DCT).",
+    "research_problem": "A compact 3D-DCT based object representation",
+    "key_insight": "A compact 3D-DCT based object representation",
+    "methodology": "A compact 3D-DCT based object representation"
+  }
+}

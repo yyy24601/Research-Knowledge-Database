@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "1010.2106",
+  "doi": "10.1214/09-aop487",
+  "title": "A Dirichlet process characterization of a class of reflected diffusions",
+  "year": 2010,
+  "venue": "The Annals of Probability",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "01b2d66b01d63a7f2d45b02a",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/1010.2106v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1010.2106v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1010.2106",
+  "source_sha256": "2d24dea38f7ba24b891485c608305b406dc7b326b87e162e4025e11904695fd9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "a certain $mathbbLp$ continuity condition holds with $p>1$"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "1312.7606",
+  "doi": null,
+  "title": "Distributed Policy Evaluation Under Multiple Behavior Strategies",
+  "year": 2013,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "39c3cb989ff2cb149adc506b",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/1312.7606v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1312.7606v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1312.7606",
+  "source_sha256": "f92b2d7365b25da63fde6f751b56c68c64710eb457662929141d5fe1cc2bd8dc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A distributed cooperative reinforcement learning algorithm that can be applied to off-policy learning.",
+    "research_problem": "A fully-distributed cooperative reinforcement learning algorithm",
+    "motivation": "to improve predictions about their environment",
+    "key_insight": "a fully-distributed cooperative reinforcement learning algorithm",
+    "contributions": "A fully-distributed cooperative reinforcement learning algorithm",
+    "methodology": "Distributed cooperative reinforcement learning algorithm"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "1407.0547",
+  "doi": null,
+  "title": "Understanding Repository Growth at the University of North Texas: A Case Study",
+  "year": 2014,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "60c37213a2d1e68bfee7cdb8",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/1407.0547v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1407.0547v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1407.0547",
+  "source_sha256": "b8b4845fb54e8fbb0946a018c1ff9d99561290f31dd69ed73a9f124dacffaa98",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A case study of the characteristics of the UNT Libraries' archival repository Coda.",
+    "research_problem": "The characteristics of the repository itself",
+    "research_question": "The characteristics of the repository itself",
+    "methodology": "UNT Libraries' archival repository Coda"
+  }
+}

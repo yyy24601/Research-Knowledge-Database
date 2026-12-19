@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "1206.3666",
+  "doi": null,
+  "title": "Unsupervised adaptation of brain machine interface decoders",
+  "year": 2012,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "be519b3d369c27bf9f9ff34d",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/1206.3666v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1206.3666v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1206.3666",
+  "source_sha256": "e1ba83e4127b41592fee15fc4de1b21249ed55224285218ee1a269d45b8d5690",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose an efficient method for unsupervised training of brain-machine interfaces for continuous movement control.",
+    "research_problem": "A method for unsupervised training of brain-machine interfaces for continuous movement control",
+    "motivation": "to continuously adapt in an unsupervised manner during autonomous BMI operation",
+    "conclusion": "We present an efficient method for unsupervised training of brain-machine interfaces for continuous movement control.",
+    "contributions": "We present an efficient method for unsupervised training of brain-machine interfaces for continuous movement control",
+    "methodology": "A cost function derived from neuronal recordings",
+    "key_findings": "We present an efficient method for unsupervised training of brain-machine interfaces for continuous movement control."
+  }
+}

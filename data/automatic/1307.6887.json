@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "1307.6887",
+  "doi": null,
+  "title": "Sequential Transfer in Multi-armed Bandit with Finite Set of Models",
+  "year": 2013,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "transfer"
+  ],
+  "paper_id": "d4330c039e8174dd476b6379",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/1307.6887v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1307.6887v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1307.6887",
+  "source_sha256": "63b3eb4537e29854265269288bb412e873e920230efcefa760767cb425536823",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "textitsequential transfer in online learning",
+    "research_question": "The problem of textitsequential transfer in online learning",
+    "motivation": "to improve learning performance"
+  }
+}

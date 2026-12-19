@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "1402.5988",
+  "doi": null,
+  "title": "Incremental Learning of Event Definitions with Inductive Logic Programming",
+  "year": 2014,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "91b3ca75cb45fa9ac3a057b7",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/1402.5988v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1402.5988v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1402.5988",
+  "source_sha256": "1484344c9fa702e2d01dec5b6602b705e76819145a2050684cbfeb8c6e80dedb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A scalable clause refinement algorithm for learning and revising event-based knowledge.",
+    "research_problem": "A method for learning and revising event-based knowledge",
+    "research_question": "A method for learning and revising event-based knowledge",
+    "motivation": "A method for learning and revising event-based knowledge",
+    "novelty": "A scalable clause refinement methodology",
+    "key_insight": "A scalable clause refinement methodology",
+    "contributions": "A scalable clause refinement methodology",
+    "key_findings": "A scalable clause refinement methodology"
+  }
+}

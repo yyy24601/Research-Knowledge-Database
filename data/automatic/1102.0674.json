@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "1102.0674",
+  "doi": "10.1016/j.physa.2011.02.005",
+  "title": "Effective Mechanism for Social Recommendation of News",
+  "year": 2011,
+  "venue": "Physica A: Statistical Mechanics and its Applications",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "93767ead3c41b3a1dbfea6d1",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/1102.0674v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1102.0674v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1102.0674",
+  "source_sha256": "727f32a0ec234902ca7d3436739b514b73b2174f395a7eea63d509be41b9b3d1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new stochastic algorithm for a social recommendation model that is scalable with respect to the network's size.",
+    "motivation": "to improve the topology of a news recommendation model",
+    "contributions": "A new social recommendation model"
+  }
+}

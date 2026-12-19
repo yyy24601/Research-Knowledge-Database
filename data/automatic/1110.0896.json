@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "1110.0896",
+  "doi": "10.1112/jlms/jds066",
+  "title": "General Extinction Results for Stochastic Partial Differential Equations and Applications",
+  "year": 2012,
+  "venue": "Journal of the London Mathematical Society",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "59127afa173cc4f90d93d35f",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/1110.0896v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1110.0896v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1110.0896",
+  "source_sha256": "4c029e7405437a20d579663ed256a6b1e4246f8aad6b2f455d11f53e6247e0ca",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "extinction results for continuous adapted processes on $H$",
+    "motivation": "to prove integrability of the extinction time for all space dimensions",
+    "key_insight": "integrability of the extinction time for all space dimensions",
+    "contributions": "integrability of the extinction time for all space dimensions"
+  }
+}

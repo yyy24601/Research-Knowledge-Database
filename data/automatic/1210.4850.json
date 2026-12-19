@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "1210.4850",
+  "doi": null,
+  "title": "Markov Determinantal Point Processes",
+  "year": 2012,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "4ee2a2b2f1d82ac3aadf34d7",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/1210.4850v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1210.4850v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1210.4850",
+  "source_sha256": "839538f8e7497ec44cb8f73139876e1da5d44f7894e5bc4b85c2acc91c6582bb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We construct a Markov DPP that models a sequence of random sets Yt."
+  }
+}
