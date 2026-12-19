@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2602.03733",
+  "doi": null,
+  "title": "RegionReasoner: Region-Grounded Multi-Round Visual Reasoning",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "90e90000bfbb3eb51d999500",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.03733v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.03733v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.03733",
+  "source_sha256": "0baecb36906ef49c172a21ce413bf2c643b74426892ca28b8ad929bbf81b020b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A reinforcement learning framework that enforces grounded reasoning"
+  }
+}

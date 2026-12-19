@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2601.21296",
+  "doi": null,
+  "title": "Grounding and Enhancing Informativeness and Utility in Dataset Distillation",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-compression"
+  ],
+  "paper_id": "96bcd2cb8f23bc7614a851dc",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.21296v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.21296v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.21296",
+  "source_sha256": "d786cf5d7cfa68e970bd9e6505a3e61a935e3e84e1b13c02f9c1cf3a196a0152",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel knowledge distillation-based dataset distillation framework.",
+    "motivation": "A solid theoretical framework for knowledge distillation",
+    "contributions": "A framework for knowledge distillation"
+  }
+}

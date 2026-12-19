@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2607.06765",
+  "doi": null,
+  "title": "When and How to Ask: Dynamic Preference Elicitation Strategies for Conversational Recommendation",
+  "year": 2026,
+  "venue": "SIGIR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "8f7252ab7f88bfcdbf03f3d0",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2607.06765v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.06765v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.06765",
+  "source_sha256": "d47802fa1ec8a8de3978d8b6fa8f126cbf7359723dfd4652ce44edc939a0a313",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel architecture for strategy modeling based on context-aware preference elicitation strategies.",
+    "research_problem": "Evaluating the use of contextual preference elicitation strategies in conversational recommendation systems",
+    "motivation": "to explore the use of preference elicitation strategies",
+    "conclusion": "We propose COPE (COnversational Preference Elicitation via Mixture of Experts)",
+    "contributions": "Evaluating the effectiveness of preference elicitation strategies",
+    "key_findings": "Evaluating the InPE dataset"
+  }
+}

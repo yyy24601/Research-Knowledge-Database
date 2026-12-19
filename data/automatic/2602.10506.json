@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2602.10506",
+  "doi": null,
+  "title": "Learning Structure-Semantic Evolution Trajectories for Graph Domain Adaptation",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "92053804c7b70135688d08fa",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.10506v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.10506v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.10506",
+  "source_sha256": "139b7075fd03d3963e708afcd79e7f81c9d38ebe158f24ee5c49464e5cebc11b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "We propose textbfDiffGDA, a textbfDiffusion-based textbfGDA method that models the domain adaptation process as a continuous",
+    "conclusion": "We propose textbfDiffGDA, a textbfDiffusion-based textbfGDA method that models the domain adaptation process as a continuous",
+    "key_findings": "We propose textbfDiffGDA, a textbfDiffusion-based textbfGDA method that models the domain adaptation process as a continuous"
+  }
+}

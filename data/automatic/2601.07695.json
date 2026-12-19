@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2601.07695",
+  "doi": null,
+  "title": "Smooth Operator: Smooth Verifiable Reward Activates Spatial Reasoning Ability of Vision-Language Model",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "958d521ab310b95bb09bfa9b",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.07695v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.07695v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.07695",
+  "source_sha256": "b167189d95533d310879e84f2d18c01e1bc7fe2573acd95571236d7eced4ec6a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new approach to RL that effectively exploits the verifiable signals provided by 3D physical constraints.",
+    "research_question": "We propose a novel generative reinforcement learning framework that effectively activates latent 3D reasoning in vision-language models",
+    "motivation": "To address a bottleneck in 3D visual reasoning",
+    "conclusion": "We propose a new approach to RL that effectively exploits the verifiable signals provided by 3D physical constraints."
+  }
+}

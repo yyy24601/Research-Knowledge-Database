@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2601.20704",
+  "doi": null,
+  "title": "Structurally Human, Semantically Biased: Detecting LLM-Generated References with Embeddings and GNNs",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "92895d7f73c88577dd66be21",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.20704v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.20704v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.20704",
+  "source_sha256": "d08fea2a0b807cfd3b2c9c7a5a14979fcc8fd40bcb87dc8b29e66e45bf5db14a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Identifying the citation graphs of large language models",
+    "research_question": "ARE THERE SENSE FEW OTHER CHARACTERISTICS IN LLM Bibliographies?",
+    "novelty": "Using a field-matched random baseline, we show that LLM bibliographies closely mimic human citation topology, but leave detectable semantic fingerprints.",
+    "key_insight": "Claude Sonnet 4.5",
+    "contributions": "a robustness of their findings",
+    "key_findings": "GPT-4o-generated (from parametric knowledge) bibliographies closely mimic human citation topology, but leave detectable semantic fingerprints"
+  }
+}

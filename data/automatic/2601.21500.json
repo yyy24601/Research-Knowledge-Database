@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2601.21500",
+  "doi": null,
+  "title": "Task-Awareness Improves LLM Generations and Uncertainty",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "8fe7f25aa2b7210a00bb80e2",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.21500v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.21500v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.21500",
+  "source_sha256": "c0973e197153a4d22080663cc6a469970b403e03e2042050f98300ccf45dd93d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Bayesian-optimal responses are derived from task-dependent latent response structures.",
+    "motivation": "To improve accuracy and accuracy of LLM outputs"
+  }
+}

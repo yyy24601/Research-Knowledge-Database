@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2605.14251",
+  "doi": "10.1109/icmla69890.2026.00029",
+  "title": "Generative Deep Learning for Computational Destaining and Restaining of Unregistered Digital Pathology Images",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "9030016ade8a78fd3c4a177f",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.14251v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.14251v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.14251",
+  "source_sha256": "afd44a389b628dc591187f100e493de6335851eb8447e7c0807a416fc87d0f31",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A preprocessing pipeline for cGAN-based computational H&E staining and destaining of whole-slide images is feasible and feasible.",
+    "research_problem": "Preprocessing of cGAN-based computational H&E staining and destaining models for external pathology whole-slide images",
+    "research_question": "cGAN-based computational H&E staining and destaining",
+    "motivation": "To mitigate domain shift without retraining",
+    "novelty": "A preprocessing pipeline for cGAN-based H&E staining and destaining of whole-slide images",
+    "conclusion": "Preprocessing-based adaptation of cGAN-based computational H&E staining and destaining models to external whole-slide images",
+    "research_gap": "A preprocessing pipeline for cGAN-based computational H&E staining and destaining of whole-slide images",
+    "key_insight": "Conditional generative adversarial networks",
+    "contributions": "Preprocessing of cGAN-based computational H&E staining and destaining models for external pathology whole-slide images",
+    "methodology": "Conditional generative adversarial networks",
+    "key_findings": "Preprocessing quality may be more limiting than model capacity"
+  }
+}

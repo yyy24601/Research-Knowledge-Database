@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2603.01070",
+  "doi": null,
+  "title": "How RL Unlocks the Aha Moment in Geometric Interleaved Reasoning",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "distribution-alignment",
+    "reinforcement-learning"
+  ],
+  "paper_id": "91ba8c376a46bc3e8383ca7f",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.01070v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.01070v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.01070",
+  "source_sha256": "38c7f49cbde3e516e89fcbc8df84ccc109c072da6586c7332da4f6fd5bee1247",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "a fundamental limitation of Supervised Fine-Tuning",
+    "research_question": "We propose Faire (Functional alignment for interleaved reasoning)",
+    "motivation": "To overcome a fundamental limitation of Supervised Fine-Tuning"
+  }
+}

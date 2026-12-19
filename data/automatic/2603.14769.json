@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2603.14769",
+  "doi": null,
+  "title": "POLCA: Stochastic Generative Optimization with LLM",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "94732859263205e702da3728",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.14769v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.14769v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.14769",
+  "source_sha256": "beb30c2e87f8ebf5e1a0254cb7438eb53efb1ce602e3e5ec7a993161105e9336",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A scalable framework for stochastic optimization.",
+    "research_problem": "Prioritized Optimization with Local Contextual Aggregation",
+    "research_question": "Prioritized Optimization with Local Contextual Aggregation",
+    "motivation": "to optimize complex systems",
+    "novelty": "Prioritized Optimization with Local Contextual Aggregation",
+    "conclusion": "Prioritized Optimization with Local Contextual Aggregation",
+    "key_insight": "Prioritized Optimization with Local Contextual Aggregation",
+    "contributions": "Prioritized Optimization with Local Contextual Aggregation",
+    "methodology": "Prioritized Optimization with Local Contextual Aggregation",
+    "key_findings": "Prioritized Optimization with Local Contextual Aggregation"
+  }
+}

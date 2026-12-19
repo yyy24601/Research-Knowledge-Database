@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2602.15029",
+  "doi": null,
+  "title": "Symmetry in language statistics shapes the geometry of model representations",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-learning"
+  ],
+  "paper_id": "8f28d8cc9e859ae4a5d8030c",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.15029v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.15029v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.15029",
+  "source_sha256": "34782ee6c8f5c26a81044b302b3b0dfda3a1c5a71b8399d327ccb25f31787b18",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a neural code for the geometric structure of language representations.",
+    "research_problem": "We propose that language statistics exhibit translation symmetry",
+    "motivation": "To explain neural code",
+    "novelty": "We prove that language statistics exhibit translation symmetry",
+    "conclusion": "We prove that these geometric structures originate in the statistical symmetries of natural language",
+    "key_insight": "We propose that language statistics exhibit translation symmetry",
+    "contributions": "We derive the manifold geometry of word representations"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2505.11035",
+  "doi": null,
+  "title": "Deep Latent Variable Model based Vertical Federated Learning with Flexible Alignment and Labeling Scenarios",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "965af02d80d0012b2676231f",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2505.11035v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.11035v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.11035",
+  "source_sha256": "db36e90713c1c0cd5d030f734bb9287a526168bf76b88e3d35b27d49f8d29f84",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "reinterpret alignment gaps in vertical federated learning as missing data problems",
+    "motivation": "to reinterpret alignment gaps in vertical federated learning",
+    "key_insight": "reinterpret alignment gaps in vertical federated learning as missing data problems"
+  }
+}

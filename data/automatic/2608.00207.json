@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2608.00207",
+  "doi": null,
+  "title": "Bridging the English-Arabic Medical Knowledge Gap: Targeted Low-Rank Adaptation via Causal Layer Selection",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "966f8816b3442c8acd7d1da6",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2608.00207v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.00207v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.00207",
+  "source_sha256": "8220f14ac271409ca5660193459111dbacc3241ef2b60b882d972a9487cbbb7f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose targeted adaptation in large language models, based on a mechanistic diagnosis.",
+    "research_problem": "Targeted adaptation in large language models",
+    "novelty": "We propose Targeted Low-Rank Adaptation (TLoRA) to address the gap in Arabic medical knowledge.",
+    "conclusion": "We propose Targeted Low-Rank Adaptation (TLoRA)",
+    "research_gap": "We propose Targeted Low-Rank Adaptation (TLoRA)",
+    "key_insight": "Targeted Low-Rank Adaptation",
+    "methodology": "Targeted Low-Rank Adaptation"
+  }
+}

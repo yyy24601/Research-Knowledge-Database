@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2601.14330",
+  "doi": null,
+  "title": "LURE: Latent Space Unblocking for Multi-Concept Reawakening in Diffusion Models",
+  "year": 2026,
+  "venue": "IJCAI",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "gradient-conflict"
+  ],
+  "paper_id": "8ff2584541d09cac1166c56c",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.14330v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.14330v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.14330",
+  "source_sha256": "2afd29c90df215599a6cc1988b0306d6c5eb1d01a2de24b6b6a8c3dec50c37a5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To re-encode concepts",
+    "key_insight": "Latent space Unblocking for concept REawakening",
+    "methodology": "Latent space Unblocking for concept REawakening"
+  }
+}

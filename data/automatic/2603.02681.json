@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2603.02681",
+  "doi": null,
+  "title": "VisionCreator: A Native Visual-Generation Agentic Model with Understanding, Thinking, Planning and Creation",
+  "year": 2026,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "93161a0ca172156042a7fabb",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.02681v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.02681v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.02681",
+  "source_sha256": "3340199dea7782d65f907b6f10fe65372d1c3be6d37a0191b21fae5faa2179ed",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "Visual content creation tasks",
+    "conclusion": "VisionCreator provides a foundation for future research in visual-generation agentic systems"
+  }
+}

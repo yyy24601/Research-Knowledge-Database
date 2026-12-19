@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2602.10357",
+  "doi": null,
+  "title": "Theoretical Analysis of Contrastive Learning under Imbalanced Data: From Training Dynamics to a Pruning Solution",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "90283f010be9473576023a5a",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.10357v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.10357v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.10357",
+  "source_sha256": "e0971fe90da343551c1e5d732f7b188bd427e20526ce26fc044afe04b374fef3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Contrastive learning under imbalanced data distributions",
+    "motivation": "To analyze the training dynamics of contrastive learning with Transformer encoders under imbalanced data distributions",
+    "key_findings": "We demonstrate that pruning restores performance degraded by imbalance and enhances feature separation"
+  }
+}

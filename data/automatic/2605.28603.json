@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2605.28603",
+  "doi": null,
+  "title": "Online Irregular Multivariate Time Series Forecasting via Uncertainty-Driven Dual-Expert Calibration",
+  "year": 2026,
+  "venue": "KDD",
+  "ccf": null,
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "online-learning",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "9057184f3c5c67efaa6565ff",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.28603v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.28603v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.28603",
+  "source_sha256": "028d5ada509223151cf16072764bb9dedae45be557049b986b6a61291f991ccd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a uncertainty-driven dual-expert calibration framework for online IMTS forecasting.",
+    "research_question": "The problem of online IMTS forecasting",
+    "motivation": "To study the problem of online IMTS forecasting",
+    "novelty": "Under-Cali is an uncertainty-driven dual-expert calibration framework",
+    "conclusion": "Under-Cali is an uncertainty-driven dual-expert calibration framework",
+    "research_gap": "Regular multivariate time series forecasting",
+    "key_findings": "Under-Cali is an uncertainty-driven dual-expert calibration framework"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2601.22068",
+  "doi": null,
+  "title": "Quantifying the Uncertainty of Foundation Models with Singular Value Ensembles",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "96edf2e10af8da0dbd0db521",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.22068v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.22068v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.22068",
+  "source_sha256": "e39bc9e3c5bbf98f543bb79ff930502768918df44894ca6b3a3e44b04cb272d6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Singular Value Ensemble improves baseline accuracy while maintaining accuracy.",
+    "motivation": "parameter-efficient implicit ensembling method",
+    "novelty": "Singular Value Ensemble improves calibration while maintaining predictive accuracy",
+    "conclusion": "Singular Value Ensemble improves calibration while maintaining predictive accuracy"
+  }
+}

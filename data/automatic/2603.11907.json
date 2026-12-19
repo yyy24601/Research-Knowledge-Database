@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2603.11907",
+  "doi": null,
+  "title": "Causal Representation Learning with Optimal Compression under Complex Treatments",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-learning"
+  ],
+  "paper_id": "93ac703635167013a4e47be7",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.11907v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.11907v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.11907",
+  "source_sha256": "8e612264820c1bf7584ef82180bb4e622e82bad82ef7e65d806c6929d6f6ecec",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A theoretical estimator for optimal balancing weights in multi-treatment scenarios.",
+    "research_problem": "Estimating Individual Treatment Effects (ITE) in multi-treatment scenarios",
+    "research_question": "A theoretical estimator for the optimal balancing weight $$",
+    "motivation": "A theoretical estimator for optimal balancing weights",
+    "novelty": "A novel multi-treatment generalization bound and a theoretical estimator for the optimal balancing weight $$",
+    "conclusion": "We propose a theoretical estimator for the optimal balancing weight $$, eliminating expensive heuristic tuning",
+    "research_gap": "A novel multi-treatment generalization bound and a theoretical estimator for the optimal balancing weight $$",
+    "key_insight": "A theoretical estimator for the optimal balancing weight $$",
+    "contributions": "A theoretical estimator for the optimal balancing weight $$",
+    "methodology": "A theoretical estimator for the optimal balancing weight $$",
+    "key_findings": "A theoretical estimator for the optimal balancing weight $$"
+  }
+}

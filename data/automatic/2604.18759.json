@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2604.18759",
+  "doi": null,
+  "title": "Model-Agnostic Meta Learning for Class Imbalance Adaptation",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "96182c4cb704aa591afdb525",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2604.18759v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.18759v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.18759",
+  "source_sha256": "f8ebe2407775136449dd6d9f18f4e65f1caf53fd3e670293ba0f86e0624316ed",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve performance across diverse domains and applications",
+    "conclusion": "HAMR is a flexible and generalizable approach for class imbalance adaptation"
+  }
+}

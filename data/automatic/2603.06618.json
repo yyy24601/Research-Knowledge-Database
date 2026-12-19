@@ -1,0 +1,42 @@
+{
+  "arxiv_id": "2603.06618",
+  "doi": null,
+  "title": "Distilling and Adapting: A Topology-Aware Framework for Zero-Shot Interaction Prediction in Multiplex Biological Networks",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "model-compression",
+    "representation-learning",
+    "self-supervised-learning"
+  ],
+  "paper_id": "8fb24c82672808317cc25db3",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.06618v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.06618v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.06618",
+  "source_sha256": "6713d16505121863a111d53025916daa92cca288d6b1fba11a983ffd386afde4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel framework for zero-shot interaction prediction in multiplex Biological Networks.",
+    "research_problem": "Zero-shot interaction prediction in multiplex Biological Networks",
+    "research_question": "A novel framework for zero-shot interaction prediction in Multiplex Biological Networks",
+    "motivation": "to explore biological interactions and advancing personalized therapeutics",
+    "novelty": "A novel framework for zero-shot interaction prediction in Multiplex Biological Networks",
+    "conclusion": "We propose a novel framework for zero-shot interaction prediction in multiplex Biological Networks by leveraging context-aware representation learning and knowledge distillation.",
+    "research_gap": "A novel framework for zero-shot interaction prediction in Multiplex Biological Networks",
+    "key_insight": "A novel framework for zero-shot interaction prediction in Multiplex Biological Networks",
+    "contributions": "A novel framework for zero-shot interaction prediction in multiplex Biological Networks",
+    "methodology": "A novel framework for zero-shot interaction prediction in Multiplex Biological Networks",
+    "key_findings": "A novel framework for zero-shot interaction prediction in multiplex Biological Networks"
+  }
+}

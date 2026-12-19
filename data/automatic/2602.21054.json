@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2602.21054",
+  "doi": null,
+  "title": "VAUQ: Vision-Aware Uncertainty Quantification for LVLM Self-Evaluation",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "94f84e2f8e9eea1cfae7ad32",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.21054v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.21054v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.21054",
+  "source_sha256": "5c374117ab44867b7fccd9cbd876de834064fbf866f1c028353e6665d7174b48",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose VAUQ, a vision-aware uncertainty quantification framework for large vision-language models.",
+    "motivation": "A vision-aware uncertainty quantification framework for large vision-language models",
+    "conclusion": "VAUQ is a vision-aware uncertainty quantification framework for large Vision-Language Models"
+  }
+}

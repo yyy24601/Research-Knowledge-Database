@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2601.08430",
+  "doi": null,
+  "title": "RubricHub: A Comprehensive and Highly Discriminative Rubric Dataset via Automated Coarse-to-Fine Generation",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "91d6168e8b5367bdc9e9832b",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.08430v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.08430v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.08430",
+  "source_sha256": "48b3afa4dabb710aa18f967eab7180d95258de5ccdbf1c590d581b1447891ea9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose an automated Coarse-to-Fine Rubric Generation framework.",
+    "research_problem": "Coarse-to-Fine Rubric Generation",
+    "research_question": "We propose an automated Coarse-to-Fine Rubric Generation framework",
+    "motivation": "to optimize open-ended generation",
+    "conclusion": "We propose an automated Coarse-to-Fine Rubric Generation framework",
+    "contributions": "Coarse-to-Fine Rubric Generation"
+  }
+}

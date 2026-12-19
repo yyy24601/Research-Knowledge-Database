@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2606.27829",
+  "doi": null,
+  "title": "CSD: Content-aware Speculative Decoding for Efficient Image Generation",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "distribution-alignment"
+  ],
+  "paper_id": "903e6a444efbef7cddcbaea3",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.27829v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.27829v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.27829",
+  "source_sha256": "b4502d0f64a264ae51967be54b7cdd65f74bf2aed29e17b20c4b7af2d0292f81",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A novel content-aware speculative decoding algorithm",
+    "motivation": "content-aware speculative decoding",
+    "conclusion": "CSD improves the inference efficiency for autoregressive image generation",
+    "key_findings": "A content-aware speculative decoding algorithm"
+  }
+}

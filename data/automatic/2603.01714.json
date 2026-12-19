@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2603.01714",
+  "doi": null,
+  "title": "TopoCurate:Modeling Interaction Topology for Tool-Use Agent Training",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "93316ac8feffff130f3ca733",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.01714v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.01714v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.01714",
+  "source_sha256": "64a2fbf548114ac6bf220d37ec525a771888591c3544e9f94acb9d8a332d2045",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a semantic quotient topology that combines trajectories from different tasks into a single semantic quotient.",
+    "motivation": "A tool-use agent that combines outcome-based filtering with interaction dynamics"
+  }
+}

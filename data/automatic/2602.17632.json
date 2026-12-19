@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2602.17632",
+  "doi": null,
+  "title": "SMAC: Score-Matched Actor-Critics for Robust Offline-to-Online Transfer",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "95769eade6cfbf356af77666",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.17632v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.17632v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.17632",
+  "source_sha256": "0c1569669ad0363ea8a7f0365f666d8a75383bd320df0e12551ea9813a138e8b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new method for offline reinforcement learning that avoids valleys between offline and online maxima.",
+    "research_problem": "Score Matched Actor-Critic",
+    "key_insight": "Score Matched Actor-Critic",
+    "contributions": "Score Matched Actor-Critic",
+    "methodology": "Score Matched Actor-Critic"
+  }
+}

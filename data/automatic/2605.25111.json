@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2605.25111",
+  "doi": null,
+  "title": "Revisiting Pre-Propagation GNNs: Robust Diffusion Operators and Hidden-State Re-Propagation",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "966ee40588afe5e1db344cf2",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.25111v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.25111v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.25111",
+  "source_sha256": "6107857301d9227a9b36e33524b5d127fe182ff194aa962a1dc2071bb66b5e98",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the validation and test accuracy of pre-propagation graph neural networks",
+    "contributions": "Improve the validation and test accuracy of pre-propagation graph neural networks",
+    "methodology": "A few-shot hidden-state re-propagation scheme during training"
+  }
+}

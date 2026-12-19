@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2605.03348",
+  "doi": null,
+  "title": "Toward Structural Multimodal Representations: Specialization, Selection, and Sparsification via Mixture-of-Experts",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "expert-routing",
+    "self-supervised-learning"
+  ],
+  "paper_id": "90886f888281a5287cc3058c",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.03348v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.03348v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.03348",
+  "source_sha256": "a861595065a3089dffb4529bcdda3a58e5a3c30947a8223ff56961522fe7e978",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "S3 (Specialization, Selection, Sparsification)"
+  }
+}

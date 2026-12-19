@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2604.27759",
+  "doi": null,
+  "title": "Learning to Reason: Targeted Knowledge Discovery and Fuzzy Logic Update for Robust Image Recognition",
+  "year": 2026,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "95335825f7ccacf64f93abca",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2604.27759v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.27759v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.27759",
+  "source_sha256": "a238066548d9e00b01b162379d702c8e48b0aecc0629cd34b9eebf73487399f7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a method for targeted knowledge discovery and integration that enables modulating the classifier logits, yielding refined class probabilities.",
+    "research_problem": "A method for targeted knowledge discovery",
+    "research_question": "We propose a method for targeted knowledge discovery",
+    "motivation": "A method for targeted knowledge discovery",
+    "novelty": "We propose a method for targeted knowledge discovery and integration that enables modulating the classifier logits, yielding refined class probabilities.",
+    "conclusion": "We propose a method for targeted knowledge discovery and integration that outperforms the baseline.",
+    "research_gap": "We propose a method for targeted knowledge discovery and integration that enables modulating the classifier logits, yielding refined class probabilities.",
+    "key_insight": "A method for targeted knowledge discovery",
+    "contributions": "We propose a method for targeted knowledge discovery and integration",
+    "methodology": "A method for targeted knowledge discovery",
+    "key_findings": "We propose a method for targeted knowledge discovery and integration that outperforms the baseline."
+  }
+}

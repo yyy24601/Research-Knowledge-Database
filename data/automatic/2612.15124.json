@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2612.15124",
+  "doi": "10.18653/2026.emnlp-main.295",
+  "title": "A Survey on Representing Linguistic Style: Challenges and Opportunities",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-learning"
+  ],
+  "paper_id": "93f0b91c4833a13878c8ecbf",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2612.15124v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.15124v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.15124",
+  "source_sha256": "831abb212029a673150de47714c2b2d8f3a88fa7e26f414ed4a754c09289ad10",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A review of style representations in NLP and (socio-)linguistics.",
+    "motivation": "To provide a framework for defining style for NLP and (socio-)linguistics",
+    "novelty": "A description of style",
+    "key_insight": "A definition of style",
+    "contributions": "A definition of style",
+    "methodology": "A definition of style",
+    "key_findings": "A definition of style"
+  }
+}

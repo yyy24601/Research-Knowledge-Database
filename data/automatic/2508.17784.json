@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2508.17784",
+  "doi": null,
+  "title": "Proximal Supervised Fine-Tuning",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "92cb7dcaefaa20622bf17f5b",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2508.17784v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.17784v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.17784",
+  "source_sha256": "fb7fdab66ab055b37cd11237a4d46e3d4565fc20b62e212cc1c419cd3bcbde11",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the generalization of foundation models",
+    "conclusion": "Proximal SFT provides a stronger foundation for the subsequent optimization"
+  }
+}

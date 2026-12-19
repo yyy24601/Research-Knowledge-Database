@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2602.00797",
+  "doi": null,
+  "title": "Zero-Flow Encoders",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "representation-learning",
+    "self-supervised-learning"
+  ],
+  "paper_id": "955314d0f86e7c55d8103eea",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.00797v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.00797v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.00797",
+  "source_sha256": "ae501bdd912274ce7ad588145ccc94414a3c8cae5faaab5807a0ef8f3e0988ae",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A flow-inspired framework for representation learning",
+    "research_problem": "flow-inspired representation learning",
+    "conclusion": "We propose a flow-inspired framework for representation learning",
+    "research_gap": "a flow-inspired framework for representation learning",
+    "key_insight": "a flow-inspired framework for representation learning",
+    "contributions": "a flow-inspired framework for representation learning",
+    "methodology": "flow-inspired representation learning"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2605.08978",
+  "doi": null,
+  "title": "Learning to Explore: Scaling Agentic Reasoning via Exploration-Aware Policy Optimization",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "bayesian-learning"
+  ],
+  "paper_id": "90e3adbe57cedf48a5de7331",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.08978v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.08978v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.08978",
+  "source_sha256": "d54fbe27c204e10736661c6ad74c5bf3a2808f76cbfa9d3a21c2c2dbe978d358",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Exploration-aware reinforcement learning framework",
+    "research_question": "exploration-aware reinforcement learning",
+    "motivation": "Exploration-aware reinforcement learning",
+    "research_gap": "Exploration-aware reinforcement learning framework",
+    "key_insight": "Exploration-aware reinforcement learning framework",
+    "contributions": "Exploration-aware reinforcement learning",
+    "methodology": "exploration-aware reinforcement learning framework"
+  }
+}
