@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2111.09475",
+  "doi": null,
+  "title": "Lifelong Reinforcement Learning with Temporal Logic Formulas and Reward Machines",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "ea6ba722d9ead42fdcb65c3d",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2111.09475v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2111.09475v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2111.09475",
+  "source_sha256": "ad4876c8a15ed53283b992c3fbc261013c5a9161e0520bbac826f6056c09b562",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A Lifelong Reinforcement Learning with Sequential Linear Temporal Logic and Reward Machines",
+    "motivation": "A lifelong reinforcement learning framework",
+    "novelty": "We propose Lifelong Reinforcement Learning with Sequential Linear Temporal Logic and Reward Machines (LSRM)",
+    "conclusion": "We propose Lifelong Reinforcement Learning with Sequential Linear Temporal Logic and Reward Machines (LSRM)",
+    "research_gap": "A Lifelong Reinforcement Learning with Sequential Linear Temporal Logic and Reward Machines",
+    "key_insight": "A Lifelong Reinforcement Learning with Sequential Linear Temporal Logic and Reward Machines",
+    "key_findings": "We propose Lifelong Reinforcement Learning with Sequential Linear Temporal Logic and Reward Machines (LSRM)"
+  }
+}

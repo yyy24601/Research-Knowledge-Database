@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2101.06977",
+  "doi": null,
+  "title": "Semi-Automatic Annotation For Visual Object Tracking",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "e94c14347a60d15764158446",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2101.06977v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2101.06977v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2101.06977",
+  "source_sha256": "d11854518335de7bb7eec400fe1ff1a0eb8494e635a5c624c828102cb01c35e2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A semi-automatic bounding box annotation method for visual object tracking",
+    "motivation": "A semi-automatic bounding box annotation method for visual object tracking",
+    "contributions": "A semi-automatic bounding box annotation method for visual object tracking"
+  }
+}

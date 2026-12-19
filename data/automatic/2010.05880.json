@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2010.05880",
+  "doi": null,
+  "title": "Continual learning using hash-routed convolutional neural networks",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "1f54da0659b9588c78285fbc",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2010.05880v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2010.05880v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2010.05880",
+  "source_sha256": "49749e9392a3263bbea6260286571ee523ce0eb03316e99d67946764a9ac87e6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A continuous learning framework for supervised tasks with encouraging results.",
+    "research_problem": "A continual learning framework",
+    "research_question": "A continual learning framework",
+    "motivation": "A continual learning framework for supervised tasks with encouraging results",
+    "novelty": "Hash-routed convolutional neural networks",
+    "conclusion": "A continual learning framework for supervised tasks with encouraging results",
+    "key_insight": "A continual learning framework",
+    "contributions": "Hash-routed convolutional neural networks",
+    "methodology": "Hash-routed convolutional neural networks",
+    "key_findings": "Hash-routed convolutional neural networks achieve excellent plasticity thanks to its routed nature"
+  }
+}

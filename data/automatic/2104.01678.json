@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2104.01678",
+  "doi": null,
+  "title": "Understanding Continual Learning Settings with Data Distribution Drift Analysis",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "e8ec879554b30a4f7555654c",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2104.01678v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2104.01678v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2104.01678",
+  "source_sha256": "959738f11b2747435877518a63e8b0046ad0f14ec80d306af0a0fa907fe6b537",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A framework for identifying and categorizing context drifts and their potential assumptions about them.",
+    "research_problem": "A drift in $c$ leads to a data distribution drift",
+    "research_question": "A drift in $c$ leads to a data distribution drift",
+    "novelty": "A context variable $c$",
+    "conclusion": "A context variable $c$",
+    "research_gap": "A context variable $c$",
+    "key_insight": "A distribution drift framework",
+    "contributions": "A framework for defining context drifts",
+    "methodology": "A context variable $c$",
+    "key_findings": "A drift in $c$ leads to a data distribution drift"
+  }
+}

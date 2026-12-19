@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2110.05797",
+  "doi": null,
+  "title": "Zero-bias Deep Neural Network for Quickest RF Signal Surveillance",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "f015c363c6fffe41a5607f58",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2110.05797v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2110.05797v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2110.05797",
+  "source_sha256": "3c663510425364eb749f29c260adaab9a6ffa53962b4842ed04142dc0c003bfc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a deep learning framework for RF signal surveillance.",
+    "research_problem": "A deep learning framework for RF signal surveillance",
+    "research_question": "We provide a deep learning framework for RF signal surveillance",
+    "motivation": "We provide a deep learning framework for RF signal surveillance",
+    "conclusion": "We propose a neural network classification framework for RF signal surveillance.",
+    "research_gap": "We provide a deep learning framework for RF signal surveillance",
+    "key_insight": "A deep learning framework for RF signal surveillance",
+    "contributions": "We provide a deep learning framework for RF signal surveillance",
+    "methodology": "A deep learning framework for RF signal surveillance",
+    "key_findings": "We propose a neural network classification framework for RF signal surveillance"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2104.10228",
+  "doi": null,
+  "title": "Concept Drift Detection from Multi-Class Imbalanced Data Streams",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "f0af3f957166f5d43a7ce20b",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2104.10228v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2104.10228v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2104.10228",
+  "source_sha256": "88ab7222813c94d95ce5958c3a636098e32a56ab7fe0fa315126856c4d59271b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "concept drift in multi-class imbalanced data streams",
+    "motivation": "to train a concept drift detector",
+    "novelty": "A novel trainable concept drift detector based on Restricted Boltzmann Machine",
+    "research_gap": "A novel trainable concept drift detector based on Restricted Boltzmann Machine",
+    "key_insight": "A novel trainable concept drift detector based on Restricted Boltzmann Machine",
+    "key_findings": "A novel concept drift detector based on Restricted Boltzmann Machine"
+  }
+}

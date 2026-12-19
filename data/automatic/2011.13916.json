@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2011.13916",
+  "doi": null,
+  "title": "Deep Representation for Connected Health: Semi-supervised Learning for Analysing the Risk of Urinary Tract Infections in People with Dementia",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "representation"
+  ],
+  "paper_id": "1ec76b369559837b1a06e919",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2011.13916v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2011.13916v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2011.13916",
+  "source_sha256": "bac6a74b19621d63e081d8d886303d246c1c3ac2169f9d5e69cf06370f1b8837",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A semi-supervised learning framework for detecting urinary tract infections in dementia.",
+    "research_problem": "A semi-supervised learning framework for detecting urinary tract infections in dementia",
+    "research_question": "A semi-supervised learning framework for detecting urinary tract infections in dementia",
+    "motivation": "A semi-supervised learning framework for detecting and predicting urinary tract infections in dementia",
+    "conclusion": "A semi-supervised learning framework for detecting urinary tract infections in dementia",
+    "contributions": "A semi-supervised learning framework for detecting and predicting urinary tract infections in dementia",
+    "key_findings": "A semi-supervised learning framework for detecting urinary tract infections in dementia"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2009.02653",
+  "doi": null,
+  "title": "A Survey on Machine Learning from Few Samples",
+  "year": 2020,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "00c124a423185141bf675028",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2009.02653v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2009.02653v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2009.02653",
+  "source_sha256": "e7d22a62a15ecdf534f6ffbfa1669b96740d6b466517914026c0bcb9bf6000dc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A survey of 300+ papers of FSL from the 2000s to 2019",
+    "research_question": "A timely and comprehensive survey for FSL",
+    "motivation": "to provide guidance and insights to follow-up researches",
+    "novelty": "A timely and comprehensive survey for FSL",
+    "contributions": "A timely and comprehensive survey for FSL",
+    "methodology": "A timely and comprehensive survey for FSL",
+    "key_findings": "A timely and comprehensive survey for FSL"
+  }
+}

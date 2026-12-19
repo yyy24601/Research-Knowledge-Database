@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2004.14252",
+  "doi": null,
+  "title": "Task-Projected Hyperdimensional Computing for Multi-Task Learning",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "1ca8f74c9cc2cc2936b942b2",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2004.14252v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2004.14252v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2004.14252",
+  "source_sha256": "b50c2db714df4d564391ee2cd26c11f710668de4c0ef16c5ff2af53cdc5824b2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A Task-Projected Hyperdimensional Computing (TP-HDC)",
+    "motivation": "To improve the accuracy of HD computing",
+    "key_insight": "Task-Projected Hyperdimensional Computing",
+    "contributions": "A new method for multi-task learning",
+    "methodology": "Task-Projected Hyperdimensional Computing"
+  }
+}

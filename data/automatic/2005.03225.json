@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2005.03225",
+  "doi": "10.1109/embc44109.2020.9176662",
+  "title": "Deeply Supervised Active Learning for Finger Bones Segmentation",
+  "year": 2020,
+  "venue": "42nd Annual International Conference of the IEEE Engineering in Medicine &amp; Biology Society (EMBC)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "15cbdd3cb82a57161597c7aa",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2005.03225v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2005.03225v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2005.03225",
+  "source_sha256": "f8b56c3c7b62385c899f02f3d19ea1fa2add684bb1519aa2b96378948fc245d0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel deep supervised active learning approach for finger bones segmentation.",
+    "research_problem": "A novel deep supervised active learning approach for finger bones segmentation",
+    "research_question": "A novel deep supervised active learning approach for finger bones segmentation",
+    "motivation": "A novel active learning approach for finger bones segmentation",
+    "novelty": "A novel deep supervised active learning approach for finger bones segmentation",
+    "conclusion": "A novel deep supervised active learning approach for finger bones segmentation",
+    "key_insight": "A novel deep supervised active learning approach for finger bones segmentation",
+    "contributions": "A novel active learning approach for finger bones segmentation",
+    "methodology": "A novel deep supervised active learning approach for finger bones segmentation",
+    "key_findings": "A novel deep supervised active learning approach for finger bones segmentation"
+  }
+}

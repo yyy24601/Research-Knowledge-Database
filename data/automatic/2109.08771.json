@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2109.08771",
+  "doi": null,
+  "title": "Search-Based Task Planning with Learned Skill Effect Models for Lifelong Robotic Manipulation",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "f6ad11d8fc2b66acf1e79980",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2109.08771v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2109.08771v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2109.08771",
+  "source_sha256": "0bb672fe37359b5c73534d5f0674957d53f5753d45a306c79fc39a0f5eeba84f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a method for integrating new skills into lifelong learning in general-purpose domains.",
+    "motivation": "to integrate new skills in a lifelong manner"
+  }
+}

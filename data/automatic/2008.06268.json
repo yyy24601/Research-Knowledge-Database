@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2008.06268",
+  "doi": null,
+  "title": "An Efficient Model Inference Algorithm for Learning-based Testing of Reactive Systems",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "1c9d5f2485ac4be4d9cace7b",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2008.06268v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2008.06268v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2008.06268",
+  "source_sha256": "757b04045201be5ef7f4fce8329f386e6eb52832739eaca87c1e8b8f0330ef40",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "We formally prove the correctness of IKL learning algorithm",
+    "key_findings": "a black box heuristic for test termination"
+  }
+}

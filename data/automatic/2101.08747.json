@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2101.08747",
+  "doi": null,
+  "title": "Knowledge-Preserving Incremental Social Event Detection via Heterogeneous GNNs",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "fa282f7dbc2464120abe5fcb",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2101.08747v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2101.08747v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2101.08747",
+  "source_sha256": "a1cb83a6c49f2e5af5574371cbe2216b53c51de654502157f06e547d80a964e4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Knowledge-Preserving Incremental Heterogeneous Graph Neural Network",
+    "research_question": "A novel Knowledge-Preserving Incremental Heterogeneous Graph Neural Network",
+    "motivation": "A novel Knowledge-Preserving Incremental Heterogeneous Graph Neural Network",
+    "novelty": "A novel Knowledge-Preserving Incremental Heterogeneous Graph Neural Network",
+    "research_gap": "A novel Knowledge-Preserving Incremental Heterogeneous Graph Neural Network",
+    "key_insight": "Knowledge-Preserving Incremental Heterogeneous Graph Neural Network",
+    "contributions": "Knowledge-Preserving Incremental Heterogeneous Graph Neural Network",
+    "methodology": "A novel Knowledge-Preserving Incremental Heterogeneous Graph Neural Network",
+    "key_findings": "A novel Knowledge-Preserving Incremental Heterogeneous Graph Neural Network"
+  }
+}

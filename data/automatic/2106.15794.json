@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2106.15794",
+  "doi": null,
+  "title": "Real-Time Regression Analysis of Streaming Clustered Data With Possible Abnormal Data Batches",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "fa5e65f00237bb50eefed971",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2106.15794v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2106.15794v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2106.15794",
+  "source_sha256": "7abc6e2af8763d5e1ba7e40d250170ccbcd2bab3d902d53485e737e4929b3cdf",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A renewable QIF method for incremental learning and data quality diagnosis.",
+    "research_problem": "A renewable QIF method for incremental learning",
+    "research_question": "A renewable QIF method",
+    "motivation": "A renewable QIF method for incremental learning",
+    "novelty": "A renewable QIF method",
+    "research_gap": "A renewable QIF method",
+    "key_insight": "A renewable QIF method",
+    "contributions": "A renewable QIF method for incremental learning",
+    "methodology": "A renewable QIF (RenewQIF) method",
+    "key_findings": "A renewable QIF method for incremental learning"
+  }
+}

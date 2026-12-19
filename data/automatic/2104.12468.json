@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2104.12468",
+  "doi": null,
+  "title": "Dynamic VAEs with Generative Replay for Continual Zero-shot Learning",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "replay"
+  ],
+  "paper_id": "e7ab99c7ab3525a72f24f3c0",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2104.12468v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2104.12468v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2104.12468",
+  "source_sha256": "45d40e23f56d1fa3c423cd5893b0b2df6f1d79dd500c1d6b490bafc5550ec008",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel continual zero-shot learning model",
+    "research_question": "A novel continual zero-shot learning model",
+    "motivation": "A novel continual zero-shot learning model",
+    "research_gap": "Continual zero-shot learning",
+    "key_insight": "A novel continual zero-shot learning model",
+    "contributions": "Continual zero-shot learning",
+    "methodology": "Continual zero-shot learning"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2101.06162",
+  "doi": null,
+  "title": "Learning Invariant Representation for Continual Learning",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "representation"
+  ],
+  "paper_id": "f0124d2f9e1259a20628ed4c",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2101.06162v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2101.06162v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2101.06162",
+  "source_sha256": "2e0c377b19042da1729fcab5c7f2618b4cb335757329b793ae161650f4798fb1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new pseudo-rehearsal-based method for continuous learning, called learning Invariant Representation for Continual Learning (IRCL).",
+    "research_problem": "A new pseudo-rehearsal-based method for continuous learning",
+    "motivation": "A new pseudo-rehearsal-based method for continuous learning",
+    "research_gap": "A new pseudo-rehearsal-based method for continuous learning",
+    "key_insight": "A new pseudo-rehearsal-based method for continuous learning",
+    "contributions": "A new pseudo-rehearsal-based method for continuous learning",
+    "methodology": "A new pseudo-rehearsal-based method"
+  }
+}

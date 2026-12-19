@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2108.05698",
+  "doi": null,
+  "title": "Preventing Catastrophic Forgetting and Distribution Mismatch in Knowledge Distillation via Synthetic Data",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "regularization"
+  ],
+  "paper_id": "e88beaa4f9f43ce309aaea01",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2108.05698v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2108.05698v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2108.05698",
+  "source_sha256": "463f562d2dd2305d3bd829727ddd42db118510c4c3055a985cee61ea7d3155be",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a data-free knowledge distillation framework that maintains a dynamic collection of generated samples over time.",
+    "research_question": "A data-free knowledge distillation framework",
+    "motivation": "to improve the accuracy of the student models obtained via KD"
+  }
+}

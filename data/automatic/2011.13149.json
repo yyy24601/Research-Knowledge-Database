@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2011.13149",
+  "doi": null,
+  "title": "Better Knowledge Retention through Metric Learning",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "08c111fc71d1a45c2cf973f5",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2011.13149v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2011.13149v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2011.13149",
+  "source_sha256": "7dbef9564df4ed49c547a77720d9c376eefb3018cf93b751519f1876f9cf468e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to leverage the expressive power of deep neural nets"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2104.08604",
+  "doi": null,
+  "title": "Lifelong Learning with Sketched Structural Regularization",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "regularization"
+  ],
+  "paper_id": "f2dedc499f2f189f483c8567",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2104.08604v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2104.08604v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2104.08604",
+  "source_sha256": "7e0353531499c46c4a1b59bb7c28d051a6e490e51e850370f9ffe72638d39cc4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new approach to compress the importance matrices used for regularizing in structural regularization algorithms.",
+    "motivation": "To improve the performance of structural regularization algorithms",
+    "methodology": "A new approach to compress the importance matrices used for regularizing in structural regularization methods"
+  }
+}

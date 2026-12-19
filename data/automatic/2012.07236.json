@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2012.07236",
+  "doi": null,
+  "title": "Multi-Domain Multi-Task Rehearsal for Lifelong Learning",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "replay"
+  ],
+  "paper_id": "12e5c966d70544a90b682574",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2012.07236v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2012.07236v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2012.07236",
+  "source_sha256": "f435cc4a3098483f9e0b38d0c9e1b769938d13c5340ef1bac9f767e67e205c46",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Multi-Domain Multi-Task (MDMT) rehearsal",
+    "motivation": "to mitigate catastrophic forgetting",
+    "novelty": "Multi-Domain Multi-Task (MDMT) rehearsal",
+    "key_insight": "Multi-Domain Multi-Task",
+    "methodology": "Multi-Domain Multi-Task (MDMT) rehearsal"
+  }
+}

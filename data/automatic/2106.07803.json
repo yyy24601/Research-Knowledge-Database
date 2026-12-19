@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2106.07803",
+  "doi": null,
+  "title": "SynthASR: Unlocking Synthetic Data for Speech Recognition",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "e90c9001bff70bbd61f266c9",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2106.07803v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2106.07803v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2106.07803",
+  "source_sha256": "cfdda2bc73b70951e9d9dea0c76a8423f867e8b5e9a5ecef9a67c23346d7814d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to train end-to-end automatic speech recognition models"
+  }
+}

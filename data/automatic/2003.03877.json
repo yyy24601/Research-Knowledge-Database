@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2003.03877",
+  "doi": null,
+  "title": "FoCL: Feature-Oriented Continual Learning for Generative Models",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "1246245c321c09c6f8add168",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2003.03877v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2003.03877v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2003.03877",
+  "source_sha256": "d1452dc21e3a10dfe8d8404d2459997cb1d1c8abdc76d80fdc31aac91f340b22",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Feature-oriented Continual Learning",
+    "research_question": "A general framework in continual learning for generative models",
+    "motivation": "A general framework in continual learning for generative models",
+    "key_insight": "Feature-oriented Continual Learning",
+    "contributions": "Feature-oriented Continual Learning",
+    "methodology": "Feature-oriented Continual Learning"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2007.02443",
+  "doi": null,
+  "title": "Pseudo-Rehearsal for Continual Learning with Normalizing Flows",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "103a509654892ecdb93ad47f",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2007.02443v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2007.02443v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2007.02443",
+  "source_sha256": "6cafab57ccac29d848877b03c91eda09d2da187bdabb630f2199a0c6831484af",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A novel method to handle catastrophic forgetting"
+  }
+}

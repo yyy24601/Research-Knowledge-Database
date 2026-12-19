@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2105.10424",
+  "doi": null,
+  "title": "Low-Memory Implementations of Ridge Solutions for Broad Learning System with Incremental Learning",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "ea6e384d7be25621e9f31824",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2105.10424v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2105.10424v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2105.10424",
+  "source_sha256": "d08e91715f65fcbc48c210e521a16a1e16a067e1a1c2df2f06afc1838423604b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "The current low-memory BLS implementation",
+    "motivation": "to achieve efficient usage of memories",
+    "key_insight": "The existing low-memory BLS implementation",
+    "contributions": "The development of low-memory BLS implementations",
+    "methodology": "A low-memory BLS implementation"
+  }
+}

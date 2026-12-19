@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2110.05329",
+  "doi": null,
+  "title": "Avoiding Forgetting and Allowing Forward Transfer in Continual Learning via Sparse Networks",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "compression",
+    "continual-learning",
+    "transfer"
+  ],
+  "paper_id": "ef667348acd22ca4c2f56220",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2110.05329v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2110.05329v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2110.05329",
+  "source_sha256": "5ac4d65cc6b83caa29ef2bc65a619567e7b6b27f6645ca5bfcfe3a6dad83dfe5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new method for continuous learning is proposed."
+  }
+}

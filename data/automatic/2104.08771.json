@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2104.08771",
+  "doi": null,
+  "title": "Cross-Attention is All You Need: Adapting Pretrained Transformers for Machine Translation",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "e5fe32b308114d08adcc96a5",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2104.08771v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2104.08771v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2104.08771",
+  "source_sha256": "51a5e6c37fd9a04ae7c21606c17db160333d7be05077d2175970a07eb15ff81f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "limiting fine-tuning in this manner yields cross-lingually aligned embeddings",
+    "novelty": "limiting fine-tuning in this manner yields cross-lingually aligned embeddings",
+    "key_insight": "limiting fine-tuning in this manner yields cross-lingually aligned embeddings",
+    "contributions": "The power of cross-attention in the Transformer architecture",
+    "key_findings": "limiting fine-tuning in this manner yields cross-lingually aligned embeddings"
+  }
+}

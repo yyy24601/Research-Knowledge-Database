@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2008.12775",
+  "doi": null,
+  "title": "On the model-based stochastic value gradient for continuous reinforcement learning",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "0f86568f4cc1ce4a29435f21",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2008.12775v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2008.12775v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2008.12775",
+  "source_sha256": "daea725c602573792f1e8cb61ecc30758b7866daabdf66c0068ca9539b78ee51",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a model-free soft value estimate and a model-based stochastic value gradient for policy evaluation.",
+    "research_problem": "Model-based reinforcement learning",
+    "research_question": "model-based reinforcement learning agents",
+    "novelty": "Model-based agents outperform state-of-the-art model-free agents in terms of sample-efficiency and final reward",
+    "key_insight": "Model-based reinforcement learning",
+    "contributions": "Model-based policy evaluation deserves closer attention"
+  }
+}

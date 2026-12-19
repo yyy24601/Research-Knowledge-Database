@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2101.00509",
+  "doi": null,
+  "title": "Regularization-based Continual Learning for Anomaly Detection in Discrete Manufacturing",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "regularization"
+  ],
+  "paper_id": "f0676b26f9ce2dd1a9b7a5d7",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2101.00509v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2101.00509v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2101.00509",
+  "source_sha256": "aa53b95e9cfce8a65a3db4db45304aa8bd840789858e0f214fbdc57b5b5c9744",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A continuous learning approach for metal forming",
+    "conclusion": "Continuous learning promises flexibility"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2105.07627",
+  "doi": null,
+  "title": "Shared and Private VAEs with Generative Replay for Continual Learning",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "f50e4effecf4e3968134fc38",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2105.07627v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2105.07627v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2105.07627",
+  "source_sha256": "ff74bd5ee9b6ed92406c8d58b7cb141364e7e07459792129df31a83690a6bc79",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to learn new tasks without forgetting previously learned ones",
+    "methodology": "generative replay and architectural growth"
+  }
+}

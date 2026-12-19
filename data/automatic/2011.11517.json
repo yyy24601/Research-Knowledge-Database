@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2011.11517",
+  "doi": null,
+  "title": "Consolidation via Policy Information Regularization in Deep RL for Multi-Agent Games",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "regularization"
+  ],
+  "paper_id": "02476f8238cd4a860b222e92",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2011.11517v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2011.11517v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2011.11517",
+  "source_sha256": "6fa81472223297ebdcb368ec72870bedaa26b53f4e47c77a5df925521d8dce38",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A Capacity-Limited MADDPG Learning Approach",
+    "research_question": "A new reinforcement learning algorithm",
+    "motivation": "A new reinforcement learning algorithm",
+    "conclusion": "Capacity-Limited MADDPG is a good candidate for improving learning performance in these environments."
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2107.04689",
+  "doi": null,
+  "title": "Lifelong Teacher-Student Network Learning",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "f97f5a1a6fa0de7914ac59b0",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2107.04689v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2107.04689v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2107.04689",
+  "source_sha256": "f6fd42afb461056ae9877b9dd6e9e4640b212ae06eea0bd21725eb03f81acb7e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to learn new knowledge and skills",
+    "novelty": "The framework is applied in supervised, semi-supervised and unsupervised training.",
+    "conclusion": "Learning with a Teacher-Student Network",
+    "contributions": "A novel lifelong learning methodology"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2011.11757",
+  "doi": null,
+  "title": "Learning Translation Invariance in CNNs",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "125f75109c4d62e942b75932",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2011.11757v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2011.11757v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2011.11757",
+  "source_sha256": "9be67d2f169e4e9699979c28f6850a15236dd2dcdc04e4afb15ba25ae24d7c9e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Pretraining a network on an environment with the right 'latent' characteristics",
+    "research_question": "How this pretraining affected the internal network representations",
+    "motivation": "to learn deep perceptual rules",
+    "research_gap": "not 'architecturally invariant' to translation",
+    "key_insight": "Pretraining a network on an environment with the right 'latent' characteristics",
+    "contributions": "Pretraining a network on an environment with the right 'latent' characteristics"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2004.10862",
+  "doi": null,
+  "title": "Continual Learning of Object Instances",
+  "year": 2020,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "1241f2885f383ca12289510b",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2004.10862v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2004.10862v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2004.10862",
+  "source_sha256": "2f0080e987e651634419901596a2943827ab91ff96d2ba559bd5275c4f0008fe",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve existing methods"
+  }
+}

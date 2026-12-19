@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2005.09748",
+  "doi": null,
+  "title": "The Virtual Block Interface: A Flexible Alternative to the Conventional Virtual Memory Framework",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "11e0170f662d031c56f8e1c6",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2005.09748v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2005.09748v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2005.09748",
+  "source_sha256": "da2b23806839f3a28454fd4accc45c8bc6a576435996803f6325dc3e22296214",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_gap": "A new virtual memory framework",
+    "contributions": "VBI significantly improves performance over conventional virtual memory"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2007.07400",
+  "doi": null,
+  "title": "Anatomy of Catastrophic Forgetting: Hidden Representations and Task Semantics",
+  "year": 2020,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "representation"
+  ],
+  "paper_id": "1b675d8343ddae39ad373d7c",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2007.07400v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2007.07400v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2007.07400",
+  "source_sha256": "f949a1fb122811e971889db46d82ca796d45d36cb233e200788cf361c429578d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We investigate how catastrophic forgetting affects representations in neural network models.",
+    "motivation": "To develop versatile machine learning systems",
+    "conclusion": "We investigate how forgetting affects representations in neural network models.",
+    "key_insight": "We investigate how forgetting affects representations in neural network models.",
+    "contributions": "We investigate how forgetting affects representations in neural network models",
+    "methodology": "A study of methods to mitigate forgetting",
+    "key_findings": "Maximum forgetting occurs for task sequences with intermediate similarity"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2112.09006",
+  "doi": null,
+  "title": "Bioacoustic Event Detection with prototypical networks and data augmentation",
+  "year": 2021,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "fe1333a5d8a92d88aa3e387b",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2112.09006v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2112.09006v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2112.09006",
+  "source_sha256": "87e44ca0a7203aaff240bc9c38cf1cb0359dbe543d7d3ecc3d40a32c1c4f6e8d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A few-shot bioacoustic event detection system for animal vocalisations.",
+    "research_problem": "A few-shot bioacoustic event detection system for animal (mammal and bird) vocalisations",
+    "research_question": "A few-shot bioacoustic event detection system for animal (mammal and bird) vocalisations",
+    "novelty": "A few-shot bioacoustic event detection system",
+    "conclusion": "A few-shot bioacoustic event detection system for animal (mammal and bird) vocalisations",
+    "key_insight": "A few-shot bioacoustic event detection system for animal (mammal and bird) vocalisations",
+    "contributions": "A few-shot bioacoustic event detection system for animal (mammal and bird) vocalisations",
+    "methodology": "A few-shot bioacoustic event detection system",
+    "key_findings": "A few-shot bioacoustic event detection system for animal (mammal and bird) vocalisations"
+  }
+}

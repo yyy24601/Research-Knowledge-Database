@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2005.14149",
+  "doi": null,
+  "title": "Evolving to learn: discovering interpretable plasticity rules for spiking networks",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "117c370ada6828961d827f4a",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2005.14149v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2005.14149v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2005.14149",
+  "source_sha256": "85d2a51bffa037854bc21c4d4b7b7ea2efea5ffc7e19aa8e3dcf1be1a7000e21",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Discovering biophysically plausible plasticity rules",
+    "motivation": "to develop cognitively performant artificial systems",
+    "key_insight": "A automated approach for discovering biophysically plausible plasticity rules",
+    "contributions": "Discovering biophysically plausible plasticity rules"
+  }
+}

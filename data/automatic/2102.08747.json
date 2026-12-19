@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2102.08747",
+  "doi": null,
+  "title": "Learning Visual Models using a Knowledge Graph as a Trainer",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "f8876568a0c61034e7d8df60",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2102.08747v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2102.08747v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2102.08747",
+  "source_sha256": "a5eb4f83bc2591629b7079adf4a0075464b8e6c0b45978d5ae0de505dd041d24",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A neuro-symbolic approach to learn a more robust neural network to domain shifts.",
+    "research_problem": "knowledge graph neural network",
+    "motivation": "to learn a more robust NN to domain shifts",
+    "conclusion": "Learning a more robust NN to domain shifts",
+    "key_insight": "knowledge graph neural network",
+    "contributions": "Learning a more robust NN to domain shifts",
+    "methodology": "knowledge graph neural network",
+    "key_findings": "Learning a more robust NN to domain shifts"
+  }
+}

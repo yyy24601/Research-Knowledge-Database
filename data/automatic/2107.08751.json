@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2107.08751",
+  "doi": null,
+  "title": "Adversarial Continual Learning for Multi-Domain Hippocampal Segmentation",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "eb46fdb90d54c3977046d8ac",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2107.08751v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2107.08751v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2107.08751",
+  "source_sha256": "d0a5e2aed530d32269634cf52a97e3ad742e11dbe012989a5683d39f33f39d22",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Continuous learning for medical imaging",
+    "research_question": "A disentanglement between the content and domain in an adversarial fashion",
+    "motivation": "to train in sequential order, as and when data is available",
+    "novelty": "A disentanglement between the content and domain",
+    "key_insight": "A disentanglement between the content and domain in an adversarial fashion",
+    "contributions": "A disentanglement between the content and domain",
+    "key_findings": "A disentanglement between the content and domain in an adversarial fashion"
+  }
+}
