@@ -4,20 +4,22 @@
     "P0": 26,
     "P1": 8,
     "P2": 117,
-    "P3": 382,
-    "P4": 9139,
-    "P5": 39720
+    "P3": 383,
+    "P4": 9140,
+    "P5": 39894
   },
   "pending_high_rank_by_priority": {
     "P0": 11,
     "P1": 3,
-    "P2": 35,
-    "P3": 111,
-    "P4": 1872,
+    "P2": 36,
+    "P3": 112,
+    "P4": 1877,
     "P5": 5775
   },
-  "source_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
   "counts": {
+    "semantic_scholar_requests": 1,
+    "semantic_scholar_http_429": 1,
     "crossref_requests": 20,
     "crossref_http_404": 6,
     "returned": 0
@@ -29,13 +31,13 @@
       "last_result": "ok"
     },
     "semantic_scholar": {
-      "failures": 7,
-      "next_allowed": 1797685838.9198844,
+      "failures": 8,
+      "next_allowed": 1797705977.614451,
       "last_result": "429"
     },
     "crossref": {
       "failures": 0,
-      "next_allowed": 1797671273.5385945,
+      "next_allowed": 1797686822.4684916,
       "last_result": "ok"
     },
     "openalex": {
@@ -44,5 +46,5 @@
       "last_result": "ok"
     }
   },
-  "elapsed_seconds": 41.5
+  "elapsed_seconds": 42.9
 }
