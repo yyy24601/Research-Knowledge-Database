@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2108.06947",
+  "doi": null,
+  "title": "Contextual Mood Analysis with Knowledge Graph Representation for Hindi Song Lyrics in Devanagari Script",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "representation"
+  ],
+  "paper_id": "e2803290970f6c88701eb584",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2108.06947v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2108.06947v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2108.06947",
+  "source_sha256": "5feafb5d0277837f37ae9245298e5d5e85e6d8a159afa81b1cc24a3e49b0656c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A system for Devanagari text analysis of Hindi song lyrics is proposed.",
+    "research_problem": "A system for Devanagari text analysis",
+    "motivation": "to develop a system for Devanagari text analysis",
+    "key_insight": "A system for Devanagari text analysis",
+    "contributions": "A system for Devanagari text analysis",
+    "methodology": "A system for Devanagari text analysis",
+    "key_findings": "64% accuracy for mood prediction"
+  }
+}

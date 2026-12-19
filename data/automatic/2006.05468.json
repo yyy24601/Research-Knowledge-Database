@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2006.05468",
+  "doi": null,
+  "title": "Variational Auto-Regressive Gaussian Processes for Continual Learning",
+  "year": 2021,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "db0d8a0526394ffb02492d5f",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2006.05468v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2006.05468v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2006.05468",
+  "source_sha256": "1a9ee5b8706cc360abe27dce1074c6fd4ef1393851d8df9443aa274bf564f160",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We develop Variational Auto-Regressive Gaussian Processes (VAR-GPs) to solve sequential tasks in continual learning.",
+    "research_problem": "Variational Auto-Regressive Gaussian Processes",
+    "research_question": "We develop Variational Auto-Regressive Gaussian Processes (VAR-GPs)",
+    "motivation": "to improve continuous learning",
+    "novelty": "VAR-GPs prevent catastrophic forgetting",
+    "conclusion": "We develop Variational Auto-Regressive Gaussian Processes (VAR-GPs)",
+    "key_insight": "Variational Auto-Regressive Gaussian Processes",
+    "contributions": "Variational Auto-Regressive Gaussian Processes",
+    "methodology": "Variational Auto-Regressive Gaussian Processes",
+    "key_findings": "We develop Variational Auto-Regressive Gaussian Processes (VAR-GPs)"
+  }
+}

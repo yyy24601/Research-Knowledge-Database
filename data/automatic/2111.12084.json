@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2111.12084",
+  "doi": null,
+  "title": "Self-Supervised Pre-Training for Transformer-Based Person Re-Identification",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "e1cccc4ef504878eb318590d",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2111.12084v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2111.12084v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2111.12084",
+  "source_sha256": "8c1d67173334cacc4c4684ad9c3ee905ebf60b9fc4eeecd53cf0530934f55326",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Self-supervised learning methods with Vision Transformer",
+    "motivation": "to improve the performance of Transformer-based supervised pre-training",
+    "novelty": "significantly surpasses ImageNet supervised pre-training models on ReID tasks",
+    "key_findings": "significantly surpasses ImageNet supervised pre-training models on ReID tasks"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2111.14609",
+  "doi": null,
+  "title": "An Investigation on Learning, Polluting, and Unlearning the Spam Emails for Lifelong Learning",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "e0f88ca7ca4891fc82d8b6e1",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2111.14609v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2111.14609v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2111.14609",
+  "source_sha256": "05373dc497456d31e698e345e01c80e1e0d3e4db05b5677d94e6016de3707bb4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A method for unlearning spam detection models.",
+    "research_problem": "Machine unlearning for security",
+    "research_question": "This research is about machine unlearning for security.",
+    "motivation": "To evaluate the benefits of unlearning over retraining",
+    "novelty": "Aims to improve spam detection accuracy and true positive rates",
+    "conclusion": "Unlearning is considerably superior to retraining",
+    "contributions": "Unlearning is considerably superior to retraining",
+    "key_findings": "unlearning is considerably superior to retraining"
+  }
+}

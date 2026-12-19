@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2110.11190",
+  "doi": null,
+  "title": "On Hard Episodes in Meta-Learning",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "e249f109589a0e65fd8662c6",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2110.11190v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2110.11190v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2110.11190",
+  "source_sha256": "5f54f4d87dd8cc8af01a9fecbc4633989094b0da64d70aada97244bb35e28532",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A wide gap in meta-learner performance across multiple episodes",
+    "motivation": "Aim to improve prediction performance on hard episodes",
+    "key_insight": "A meta-learner's performance on hard episodes is a wide gap in accuracy across multiple episodes.",
+    "contributions": "A new meta-training strategy for improving prediction performance on hard episodes",
+    "methodology": "A meta-learner's performance on hard episodes is a wide gap in accuracy across multiple episodes."
+  }
+}

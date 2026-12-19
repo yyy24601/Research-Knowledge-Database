@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2101.08579",
+  "doi": null,
+  "title": "Monitoring nonstationary processes based on recursive cointegration analysis and elastic weight consolidation",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "regularization"
+  ],
+  "paper_id": "db1318a0b25f9eabd806a742",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2101.08579v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2101.08579v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2101.08579",
+  "source_sha256": "30b423c349beac8531d80a634c2671f3c4edced01b24c93763ada71cd5432293",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new approach to nonstationary process monitoring under frequently varying operating conditions is proposed.",
+    "research_problem": "Nonstationary process monitoring under frequently varying operating conditions",
+    "research_question": "The problem of nonstationary process monitoring under frequently varying operating conditions",
+    "motivation": "to improve the accuracy of nonstationary process monitoring"
+  }
+}

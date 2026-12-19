@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2106.13687",
+  "doi": null,
+  "title": "panda-gym: Open-source goal-conditioned environments for robotic learning",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "e1cda216dcbfc9270d3038e9",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2106.13687v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2106.13687v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2106.13687",
+  "source_sha256": "573bbfb1c9ba94462e071cdc3365b22c8a17fcd784677b9d4f06663ba1591663",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A set of Reinforcement Learning environments for the Franka Emika Panda robot integrated with OpenAI Gym.",
+    "motivation": "to foster open-research"
+  }
+}

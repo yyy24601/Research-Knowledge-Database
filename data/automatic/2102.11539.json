@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2102.11539",
+  "doi": "10.1145/3397481.3450682",
+  "title": "Decision Rule Elicitation for Domain Adaptation",
+  "year": 2021,
+  "venue": "26th International Conference on Intelligent User Interfaces",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "ddff046284eabfe3dacdcb61",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2102.11539v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2102.11539v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2102.11539",
+  "source_sha256": "17afa84cd28e358b4759d0c9b20de156e2dfaed58e68f8eb0267524f9bdd7f5d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a method for eliciting decision rules from experts.",
+    "research_problem": "elicitation of decision rules",
+    "research_question": "elicitation of decision rules",
+    "key_insight": "elicitation of decision rules",
+    "contributions": "Improves domain adaptation of the algorithm",
+    "methodology": "Human-in-the-loop machine learning"
+  }
+}

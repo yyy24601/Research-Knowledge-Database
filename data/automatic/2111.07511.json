@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2111.07511",
+  "doi": null,
+  "title": "Lifelong Vehicle Trajectory Prediction Framework Based on Generative Replay",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "replay"
+  ],
+  "paper_id": "dbd6c8388fbb83539322bfb9",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2111.07511v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2111.07511v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2111.07511",
+  "source_sha256": "b55defac7efd82b3c22b81960e563beb25163e4cccaa7c845617fa9b4c76e733",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel lifelong trajectory prediction framework is developed based on conditional Kullback-Leibler divergence.",
+    "research_problem": "A novel lifelong vehicle trajectory prediction framework",
+    "research_question": "A novel lifelong vehicle trajectory prediction framework",
+    "motivation": "A novel lifelong trajectory prediction framework",
+    "novelty": "A novel lifelong trajectory prediction framework is developed.",
+    "conclusion": "A novel lifelong trajectory prediction framework is developed.",
+    "research_gap": "A novel lifelong trajectory prediction framework is developed.",
+    "key_insight": "A novel lifelong trajectory prediction framework",
+    "contributions": "A novel lifelong trajectory prediction framework",
+    "methodology": "A novel lifelong vehicle trajectory prediction framework",
+    "key_findings": "A novel lifelong trajectory prediction framework is developed."
+  }
+}
