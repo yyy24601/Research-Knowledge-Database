@@ -1,0 +1,30 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1016/j.aquaeng.2026.102769",
+  "title": "AI-enabled system modeling for early detection of catastrophic loss: a conceptual framework for aquaculture sustainability",
+  "year": 2026,
+  "venue": "Aquacultural Engineering",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "52a3229aaf23dd580f5e89be",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://openalex.org/W7164747493",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7164747493",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7164747493",
+  "source_sha256": "df1f83b4f8a99d762b06063dd5879a34359f145519d15d574d50283d6c1a00cd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A Generative Artificial Intelligence framework for aquaculture",
+    "research_question": "A Generative Artificial Intelligence framework",
+    "novelty": "Generative Artificial Intelligence (GenAI) framework"
+  }
+}

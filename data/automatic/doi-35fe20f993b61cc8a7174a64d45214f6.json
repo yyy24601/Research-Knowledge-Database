@@ -1,0 +1,33 @@
+{
+  "arxiv_id": null,
+  "doi": "10.5281/zenodo.24563448",
+  "title": "When Does Few-Shot Learning Beat Supervised Learning? A Data-Efficiency Study on Omniglot and CIFAR-FS",
+  "year": 2026,
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "504809f84333654636f5c886",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://openalex.org/W7240030447",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7240030447",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7240030447",
+  "source_sha256": "31604a250cbf4bba6c527455a79243575e3500e8de774fa03b9c9f3228e4b3ac",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "The number of labelled examples per class",
+    "motivation": "to evaluate the performance of episodic meta-learning",
+    "novelty": "A difference in accuracy",
+    "conclusion": "negative for episodic meta-learning in this regime",
+    "key_insight": "A few-shot classification"
+  }
+}

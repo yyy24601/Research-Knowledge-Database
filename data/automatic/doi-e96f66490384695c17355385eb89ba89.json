@@ -1,0 +1,31 @@
+{
+  "arxiv_id": null,
+  "doi": "10.5281/zenodo.24741354",
+  "title": "Class-Wise Prototype-Based Analytical Radial Mapping for Explainable Classification",
+  "year": 2026,
+  "venue": "CEUR Workshop Proceedings",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "817be6fcf5d6addbabcb49b4",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://openalex.org/W7242328947",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7242328947",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7242328947",
+  "source_sha256": "0d91cfd26b322b389df160532cf9f917ab11b138fe93bee37e233540359bf830",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel method for evaluating linear classifiers.",
+    "research_problem": "A novel method for supervised clustering of class prototypes",
+    "motivation": "to improve theanalytical radial mapping method"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2111.10078",
+  "doi": null,
+  "title": "Defeating Catastrophic Forgetting via Enhanced Orthogonal Weights Modification",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "d6d21bb1d64f52e9e97d7a3a",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2111.10078v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2111.10078v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2111.10078",
+  "source_sha256": "4804cb0e7bf575f78676fddf73992a8f7b079e23e1b39541788523bbf6d46473",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "The upper bound of the learningable tasks sequentially of our EOWM"
+  }
+}

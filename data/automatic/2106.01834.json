@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2106.01834",
+  "doi": null,
+  "title": "Continual Learning in Deep Networks: an Analysis of the Last Layer",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "c8f4f6f05996487605a3581b",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2106.01834v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2106.01834v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2106.01834",
+  "source_sha256": "eb21f64b71d3ebef02b7a89daef2e91fca045de736f261f3f7d9c8a3021bf77d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new parameterization for the output layer in continuous learning.",
+    "research_problem": "A method for evaluating the performance of a continuous learning model",
+    "novelty": "A method for evaluating the best output layer for a continuous learning scenario.",
+    "research_gap": "A method for evaluating the performance of a continuous learning model",
+    "methodology": "A continuous learning algorithm"
+  }
+}

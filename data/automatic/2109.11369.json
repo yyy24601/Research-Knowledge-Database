@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2109.11369",
+  "doi": null,
+  "title": "Recent Advances of Continual Learning in Computer Vision: An Overview",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "c4e1a3eb3590ad2622f238fd",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2109.11369v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2109.11369v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2109.11369",
+  "source_sha256": "d20badc51a90344cec600128964df67084a551b94c81be0c009b9a0cd1cd30fe",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Continuous learning in computer vision",
+    "novelty": "Continuous learning in computer vision",
+    "conclusion": "Continuous learning in computer vision",
+    "contributions": "Continuous learning in computer vision"
+  }
+}

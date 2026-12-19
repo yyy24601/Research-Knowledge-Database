@@ -1,0 +1,32 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1016/j.ejrh.2026.103841",
+  "title": "Assessment of 1000-year and catastrophic flood waves for the Liptovská Mara reservoir (Slovakia) using historical data and rainfall-runoff modeling",
+  "year": 2026,
+  "venue": "Journal of Hydrology: Regional Studies",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "4c53b9d2ecdbe64ba026a264",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://openalex.org/W7202153209",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7202153209",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7202153209",
+  "source_sha256": "e56c28c62023b7e0af0cdbf2acd1b61d9a9586000a30c974b605c8a34faf63ef",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new method for estimating catastrophic flood waves for the Liptovská Mara reservoir.",
+    "research_problem": "Identify 1000 -year and catastrophic flood waves for the Liptovská Mara reservoir",
+    "key_insight": "BILAN rainfall-runoff model",
+    "contributions": "A new hydrological insight for the Liptovská Mara reservoir",
+    "methodology": "BILAN rainfall-runoff model"
+  }
+}

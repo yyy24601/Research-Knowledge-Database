@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2111.10831",
+  "doi": null,
+  "title": "Learning by Active Forgetting for Neural Networks",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "d267d258886fab4fc6c28aa0",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2111.10831v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2111.10831v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2111.10831",
+  "source_sha256": "52b321cf096576f0eb6cc0788b90b5465c62ad7efe5de7c4d1d75a2187ab6a35",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A neural network learning model by active forgetting mechanism with artificial neural networks.",
+    "research_problem": "A learning model by active forgetting mechanism with artificial neural networks",
+    "research_question": "A learning model by active forgetting mechanism with artificial neural networks",
+    "motivation": "To understand the underlying mechanisms of neural networks",
+    "novelty": "A learning model by active forgetting mechanism with artificial neural networks",
+    "conclusion": "A learning model by active forgetting mechanism with artificial neural networks",
+    "key_insight": "A learning model by active forgetting mechanism with artificial neural networks",
+    "contributions": "A learning model by active forgetting mechanism with artificial neural networks",
+    "methodology": "A learning model by active forgetting mechanism with artificial neural networks",
+    "key_findings": "A neural network with a \"plug-and-play\" forgetting layer"
+  }
+}

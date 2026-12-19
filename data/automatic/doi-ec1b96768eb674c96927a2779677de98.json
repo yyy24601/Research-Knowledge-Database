@@ -1,0 +1,34 @@
+{
+  "arxiv_id": null,
+  "doi": "10.3390/s21196622",
+  "title": "An Incremental Class-Learning Approach with Acoustic Novelty Detection for Acoustic Event Recognition",
+  "year": 2021,
+  "venue": "Sensors",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "ce0554fa60036c2609ecd02b",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://doi.org/10.3390/s21196622",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.3390/s21196622",
+  "source_provider": "crossref",
+  "source_identifier": "10.3390/s21196622",
+  "source_sha256": "76cd51bf84664d41c0301a6fd134a051e8a93531c0da8b115a804f2bc9841759",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A self-learning-based ASA for acoustic event recognition",
+    "novelty": "A self-learning-based ASA for acoustic event recognition",
+    "conclusion": "A self-learning-based ASA for acoustic event recognition",
+    "key_insight": "Self-learning-based ASA for acoustic event recognition",
+    "contributions": "Self-learning-based ASA for acoustic event recognition",
+    "methodology": "Self-learning-based ASA for acoustic event recognition",
+    "key_findings": "A self-learning-based ASA for acoustic event recognition"
+  }
+}

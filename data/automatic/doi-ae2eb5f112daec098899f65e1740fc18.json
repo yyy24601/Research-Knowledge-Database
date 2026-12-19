@@ -1,0 +1,38 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/tmech.2026.3667729",
+  "title": "Few-Shot Adversarial Domain Generalization: An Out-of-Distribution Generalization Method for Fault Diagnosis Based on Lightweight Models",
+  "year": 2026,
+  "venue": "IEEE/ASME Transactions on Mechatronics",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "domain-generalization",
+    "few-shot-learning"
+  ],
+  "paper_id": "83994769729aaffe2a7a4877",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://openalex.org/W7134810012",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7134810012",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7134810012",
+  "source_sha256": "d58bd9198fc4fe7b7b1febe687f265c3f3a2beed1e32bf5be405d0390709bea6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A few-shot adversarial domain generalization framework for cross-device fault diagnosis.",
+    "research_question": "A few-shot adversarial domain generalization framework for cross-device fault diagnosis",
+    "motivation": "A few-shot adversarial domain generalization framework for cross-device fault diagnosis",
+    "novelty": "A few-shot adversarial domain generalization framework for cross-device fault diagnosis",
+    "conclusion": "A few-shot adversarial domain generalization framework for cross-device fault diagnosis",
+    "research_gap": "A few-shot adversarial domain generalization framework for cross-device fault diagnosis",
+    "key_insight": "A few-shot adversarial domain generalization framework for cross-device fault diagnosis",
+    "contributions": "A few-shot adversarial domain generalization framework for cross-device fault diagnosis",
+    "key_findings": "A few-shot adversarial domain generalization framework for cross-device fault diagnosis"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2110.11292",
+  "doi": null,
+  "title": "OpenABC-D: A Large-Scale Dataset For Machine Learning Guided Integrated Circuit Synthesis",
+  "year": 2021,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "ca1b0761eb5aee56f4af4c9f",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2110.11292v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2110.11292v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2110.11292",
+  "source_sha256": "231fa9f0ff800319d9a96031dec795d02b894a952a67f4a8ea4b97fef4ed556b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to develop, evaluate and benchmark ML-guided logic synthesis"
+  }
+}

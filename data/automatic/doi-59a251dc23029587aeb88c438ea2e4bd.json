@@ -1,0 +1,37 @@
+{
+  "arxiv_id": null,
+  "doi": "10.18720/spbpu/2/id26-521",
+  "title": "Анализ достоверности новостей с применением больших языковых моделей",
+  "year": 2026,
+  "venue": "Системный анализ в проектировании и управлении",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "53f9ec784925c6cd65ff6367",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://openalex.org/W7251539500",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7251539500",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7251539500",
+  "source_sha256": "e8a23ff19b216ccd203ae1d3eb0ec26674933dbf29d3ecd18fb26a03213432bb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "авление авлени авлени оединени оединени о",
+    "research_problem": "аии ролем автоматиированно роверки новосте и редлоенн си",
+    "research_question": "аии аиировани ое осте о ролем ое о",
+    "novelty": "аии аео ировоо ировоо ировоо ировоо",
+    "conclusion": "аии ролем уа ролема автоматиированно роверки новосте",
+    "key_insight": "аии аиировани ое ое аиировани ое",
+    "contributions": "аии ролем автоматиированно роверки новосте и редлоенн си",
+    "methodology": "аии аео ировоо ировоо ировоо ировоо",
+    "key_findings": "аии аиировани ое ое аиировани ое"
+  }
+}

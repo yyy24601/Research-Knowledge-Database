@@ -1,0 +1,31 @@
+{
+  "arxiv_id": null,
+  "doi": "10.57760/sciencedb.01e1i",
+  "title": "Spacecraft Classification Dataset",
+  "year": 2026,
+  "venue": "ScienceDB",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "66c64281ae91dfba06cb32da",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://openalex.org/W7250204192",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7250204192",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7250204192",
+  "source_sha256": "62a68e45bd49107aeaa08b672042f8ed623c32fcfec142d989d76a58be7a444a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A collection of few-shot classification images from spacecraft.",
+    "conclusion": "Missing-data and error rates have not been systematically assessed",
+    "key_findings": "Missing-data and error rates have not been systematically assessed"
+  }
+}

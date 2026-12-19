@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2102.03778",
+  "doi": null,
+  "title": "Adversarial Training of Variational Auto-encoders for Continual Zero-shot Learning(A-CZSL)",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "c14fb3114da2168dec66b930",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2102.03778v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2102.03778v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2102.03778",
+  "source_sha256": "da94a0b281292c8567fcb271d5b8d134982bf76fad2d26f6519195ded04eb574",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A continual zero-shot learning model",
+    "motivation": "A continual zero-shot learning model",
+    "research_gap": "A continual zero-shot learning model",
+    "key_insight": "A continual zero-shot learning model",
+    "contributions": "A continual zero-shot learning model"
+  }
+}

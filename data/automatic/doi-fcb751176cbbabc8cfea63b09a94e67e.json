@@ -1,0 +1,35 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1016/j.jnlssr.2026.100304",
+  "title": "Stochastic resilience thresholds and early warning signals in water-energy-food systems: A safety science framework for preventing catastrophic transitions",
+  "year": 2026,
+  "venue": "Journal of Safety Science and Resilience",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "51387b11a65956e75991de22",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://openalex.org/W7134120854",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7134120854",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7134120854",
+  "source_sha256": "3e7867369b3a6a5113af7e7a7441dda2f96b7f743cf2781363f249e043760a3f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Stochastic Resilience and Early Warning Framework (SREWF) is a framework for catastrophic transition prevention.",
+    "research_problem": "Stochastic Resilience and Early Warning Framework",
+    "research_question": "A framework for catastrophic transition prevention",
+    "motivation": "To provide a safe, effective, and effective response to catastrophic transition risks.",
+    "conclusion": "Stochastic Resilience and Early Warning Framework (SREWF)",
+    "research_gap": "Stochastic Resilience and Early Warning Framework",
+    "key_insight": "Stochastic Resilience and Early Warning Framework",
+    "contributions": "Stochastic Resilience and Early Warning Framework"
+  }
+}

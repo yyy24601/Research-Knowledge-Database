@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2110.14941",
+  "doi": null,
+  "title": "A Novel Sample-efficient Deep Reinforcement Learning with Episodic Policy Transfer for PID-Based Control in Cardiac Catheterization Robots",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "transfer"
+  ],
+  "paper_id": "cec8179a79723107a94278f2",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2110.14941v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2110.14941v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2110.14941",
+  "source_sha256": "36db078c907a22c9df9149f492fd2dcdbe3cd9f74eedcb6da9e6992d9fcfd489",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A deep reinforcement learning model for motion control robotic catheterization is developed and validated.",
+    "research_problem": "A deep reinforcement learning with episodic policy transfer for motion control during robotic catheterization",
+    "research_question": "A deep reinforcement learning with episodic policy transfer for motion control during robotic catheterization",
+    "motivation": "A deep reinforcement learning with episodic policy transfer for motion control during robotic catheterization",
+    "key_insight": "Deep reinforcement learning with episodic policy transfer",
+    "contributions": "A deep reinforcement learning with episodic policy transfer for motion control during robotic catheterization",
+    "methodology": "Deep reinforcement learning with episodic policy transfer",
+    "key_findings": "A deep reinforcement learning model for motion control robotic catheterization"
+  }
+}

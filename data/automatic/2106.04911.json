@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2106.04911",
+  "doi": null,
+  "title": "Memory-Based Optimization Methods for Model-Agnostic Meta-Learning and Personalized Federated Learning",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "cd304fc5ea6eafb745416e58",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2106.04911v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2106.04911v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2106.04911",
+  "source_sha256": "7253175d97def0f59f54fdf7523ad11e51368d7739399972519083d3405ac2b4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A memory-based stochastic optimization for model-agnostic meta-learning.",
+    "research_problem": "memory-based stochastic algorithms for MAML",
+    "research_question": "A memory-based stochastic algorithm for model-agnostic meta-learning",
+    "motivation": "to improve the optimization theory for MAML",
+    "novelty": "memory-based stochastic algorithms for MAML that converge with vanishing error",
+    "conclusion": "converge with vanishing error",
+    "research_gap": "memory-based stochastic algorithms for MAML",
+    "key_insight": "memory-based stochastic optimization",
+    "contributions": "memory-based stochastic algorithms for MAML that converge with vanishing error",
+    "methodology": "memory-based stochastic algorithms for MAML",
+    "key_findings": "converge with vanishing error"
+  }
+}

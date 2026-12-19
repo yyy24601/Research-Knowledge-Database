@@ -1,0 +1,35 @@
+{
+  "arxiv_id": null,
+  "doi": "10.22105/scfa.v3i4.116",
+  "title": "Replay-Based Continual Learning on Sequential Digit Tasks: Buffer Size, Task Similarity, and the Effect of Interleaving",
+  "year": 2026,
+  "venue": "Soft Computing Fusion with Applications",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "continual-learning",
+    "transferability-estimation"
+  ],
+  "paper_id": "3e5cc9f5a77ee5cfc6c73294",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://openalex.org/W7249846760",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7249846760",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7249846760",
+  "source_sha256": "514f9b1fcaf3ca2c2b2f8c8347c49c3e23e915abec91e85dcc6cf2562eef2637",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A replay-based mitigation of forgetting on binary digit tasks using UCI Optical Recognition of Handwritten Digits distributed by scikit-learn.",
+    "research_problem": "Memorization of forgetting on binary digit tasks",
+    "research_question": "A task-increasing benchmark",
+    "motivation": "To improve memory recall",
+    "key_insight": "A replay-based mitigation of forgetting on five binary digit tasks",
+    "contributions": "Replay-based mitigation of forgetting"
+  }
+}

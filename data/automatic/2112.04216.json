@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2112.04216",
+  "doi": null,
+  "title": "Specializing Versatile Skill Libraries using Local Mixture of Experts",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "modular"
+  ],
+  "paper_id": "c469a01a0434288f95d30fba",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2112.04216v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2112.04216v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2112.04216",
+  "source_sha256": "da822fec29d70043d27eca5c8d4d66594c90aaccfca1adf6cefa65ead05fd2c2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a modular MoE model of high accuracy and versatility.",
+    "research_problem": "Learning Mixture of Experts",
+    "motivation": "A long-cherished vision in robotics",
+    "key_insight": "A modular MoE model of high accuracy and versatility",
+    "contributions": "Learning Mixture of Experts"
+  }
+}

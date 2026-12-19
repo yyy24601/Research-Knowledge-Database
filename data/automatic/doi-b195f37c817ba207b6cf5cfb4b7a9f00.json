@@ -1,0 +1,32 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1016/j.iswa.2026.200697",
+  "title": "Overcoming catastrophic forgetting in continuous image classification tasks with adapters",
+  "year": 2026,
+  "venue": "Intelligent Systems with Applications",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "3e530c6f0009d4b7c54965bf",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://openalex.org/W7168145767",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7168145767",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7168145767",
+  "source_sha256": "e09e03dc80da3d4f0543365e17ad71faf4ff2117f890e9c8eb980bd63929bfd8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "ConvLoRA is a convolutional adaptation of Low-Rank Adaptation to mitigate catastrophic forgetting in continuous learning with CNNs.",
+    "motivation": "To address catastrophic forgetting",
+    "conclusion": "ConvLoRA is a parameter-efficient, scalable solution for continual image classification",
+    "contributions": "ConvLoRA mitigates catastrophic forgetting"
+  }
+}

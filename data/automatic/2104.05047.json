@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2104.05047",
+  "doi": "10.1145/3450613.3456830",
+  "title": "Dynamic Modeling of User Preferences for Stable Recommendations",
+  "year": 2021,
+  "venue": "Proceedings of the 29th ACM Conference on User Modeling, Adaptation and Personalization",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "c469f97af85d4fea49ea8d5f",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2104.05047v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2104.05047v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2104.05047",
+  "source_sha256": "551e795d3011021539a609d53a40f1da2bb402d2f53766dde993a7922ad71dba",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose an incremental learning scheme that mitigates unstable recommendations through the dynamic modeling approach.",
+    "research_problem": "A dynamic modeling scheme that mitigates unstable recommendations",
+    "research_question": "A dynamic modeling scheme that mitigates unstable recommendations",
+    "motivation": "A dynamic modeling approach",
+    "novelty": "A dynamic modeling scheme that mitigates unstable recommendations",
+    "key_insight": "A dynamic modeling approach",
+    "contributions": "A dynamic modeling scheme that mitigates unstable recommendations",
+    "methodology": "A dynamic modeling scheme",
+    "key_findings": "A dynamic modeling scheme that mitigates unstable recommendations"
+  }
+}

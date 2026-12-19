@@ -1,0 +1,35 @@
+{
+  "arxiv_id": null,
+  "doi": "10.2172/3012392",
+  "title": "Continual Learning for Particle Accelerators",
+  "year": 2026,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "69d98c7c45cda1b6f71e9668",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://openalex.org/W7125696242",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7125696242",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7125696242",
+  "source_sha256": "90ab3b217540de7281dd11a735dd2cb470f705294d3f1141a446a84550624482",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a continuous learning model for particle accelerators that can mitigate data distribution drifts.",
+    "research_problem": "Continuous learning can help mitigate drift-induced performance degradation",
+    "research_question": "A practical use case",
+    "novelty": "Continuous learning can help mitigate drift-induced performance degradation",
+    "key_insight": "Continuous learning can help mitigate drift-induced performance degradation",
+    "contributions": "Continuous learning can help mitigate drift-induced performance degradation",
+    "key_findings": "Continuous learning can help mitigate drift-induced performance degradation"
+  }
+}

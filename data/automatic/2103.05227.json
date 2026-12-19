@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2103.05227",
+  "doi": null,
+  "title": "Uncertainty-aware Incremental Learning for Multi-organ Segmentation",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "uncertainty"
+  ],
+  "paper_id": "d776151927d61fbef3346146",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2103.05227v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2103.05227v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2103.05227",
+  "source_sha256": "b5f0536cccc83367820484057f6954eced68584ce72bd7d241bc5b4df46a350b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A data-free incremental organ segmentation scenario",
+    "research_question": "A data-free incremental organ segmentation scenario",
+    "conclusion": "We propose a novel incremental training framework to solve a data-free incremental organ segmentation scenario.",
+    "research_gap": "A novel incremental training framework to solve a data-free incremental organ segmentation scenario",
+    "key_insight": "A novel incremental training framework to solve a data-free incremental organ segmentation scenario",
+    "methodology": "A novel incremental training framework to solve a data-free incremental organ segmentation scenario",
+    "key_findings": "We propose a novel incremental training framework to solve a data-free incremental organ segmentation scenario."
+  }
+}

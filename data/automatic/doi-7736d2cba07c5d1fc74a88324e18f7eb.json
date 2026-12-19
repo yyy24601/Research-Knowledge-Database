@@ -1,0 +1,30 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1109/les.2026.3664451",
+  "title": "Enabling Efficient Integer-Only Few-Shot Learning on Edge Devices",
+  "year": 2026,
+  "venue": "IEEE Embedded Systems Letters",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "c8b9385c6ffe8f73f55cc746",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://openalex.org/W7128807544",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7128807544",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7128807544",
+  "source_sha256": "bebaa5ad7d93ba601dd51083f24803bd7041e622a30dfff5fc907562123024a8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To improve the accuracy of few-shot learning",
+    "key_insight": "Integer-Only Few-shot Adaptation"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2105.13775",
+  "doi": null,
+  "title": "Incremental Learning of Probabilistic Movement Primitives (ProMPs) for Human-Robot Cooperation",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "d555c4a26c9fc8706729ad03",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2105.13775v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2105.13775v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2105.13775",
+  "source_sha256": "ab633382940c149bc21bef963b0bc73f4a64c8f97120c3e2184a6f947589b875",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new learning algorithm to learn ProMPs incrementally in pHRC settings.",
+    "research_problem": "A new learning algorithm to learn ProMPs incrementally in pHRC settings",
+    "research_question": "A new learning algorithm to learn ProMPs incrementally in pHRC settings",
+    "motivation": "A new learning algorithm to learn ProMPs incrementally in pHRC settings",
+    "novelty": "A new learning algorithm to learn ProMPs incrementally in pHRC settings",
+    "research_gap": "A new learning algorithm to learn ProMPs incrementally in pHRC settings",
+    "key_insight": "A new learning algorithm to learn ProMPs incrementally in pHRC settings",
+    "contributions": "A new learning algorithm to learn ProMPs incrementally in pHRC settings",
+    "methodology": "A new learning algorithm to learn ProMPs incrementally in pHRC settings",
+    "key_findings": "A new learning algorithm to learn ProMPs incrementally in pHRC settings"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": null,
+  "doi": "10.25259/ijmr_4630_2026",
+  "title": "In conversation with Dr Anant Madabhushi: The ‘empathetic AI’ in healthcare",
+  "year": 2026,
+  "venue": "The Indian Journal of Medical Research",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "9698ef2186fde1c9f94eb0b7",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://openalex.org/W7250720619",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7250720619",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7250720619",
+  "source_sha256": "31c52056345604afea5703c99c39cb44a529a0f564e95c1fa8cc4fa341d949b4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "AI that detects a user's emotional state and responds with kindness, care or concern",
+    "conclusion": "This agentic orchestration is now an inevitable reality"
+  }
+}

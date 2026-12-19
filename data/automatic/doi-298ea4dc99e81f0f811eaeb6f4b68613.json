@@ -1,0 +1,28 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1016/j.kintcr.2026.100032",
+  "title": "Rescue of Renal Function After Novel RNA Interference Therapy (Lumasiran) for Catastrophic Post–Kidney Transplant Recurrent Oxalate Nephropathy in Primary Hyperoxaluria Type 1",
+  "year": 2026,
+  "venue": "Kidney International Case Reports",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "93f1afa5b2b70541a2ec4e40",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://openalex.org/W7161853439",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7161853439",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7161853439",
+  "source_sha256": "55ddace7809f495e47869c042fbe134da1c580c3ddd65ea888cba8aca8caad86",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to provide a model for the management of PH1"
+  }
+}

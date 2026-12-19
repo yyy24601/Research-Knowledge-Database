@@ -1,0 +1,38 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1038/s41598-026-84401-6",
+  "title": "A continual learning diagnostic framework for prostate cancer based on joint modeling of MRI and clinical information",
+  "year": 2026,
+  "venue": "Scientific Reports",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "continual-learning",
+    "domain-generalization"
+  ],
+  "paper_id": "6a250114f2ce1b4f1987c56c",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://openalex.org/W7252423879",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7252423879",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7252423879",
+  "source_sha256": "53f24bd6b9b9873126f032dbaa96ae90ab22200af2de295d62b260fde837a501",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A continuous learning strategy-based domain-incremental learning framework",
+    "research_question": "A continuous learning strategy-based domain-incremental learning framework",
+    "motivation": "A noninvasive approach to prostate cancer diagnosis",
+    "novelty": "A hybrid continual learning strategy (HCLS)-based domain-incremental learning framework",
+    "conclusion": "A continuous learning strategy-based domain-incremental learning framework incorporating three complementary mechanisms",
+    "key_insight": "A hybrid continual learning strategy (HCLS)-based domain-incremental learning framework",
+    "contributions": "A continuous learning strategy based on a continuous continual learning strategy",
+    "methodology": "A continuous learning strategy (HCLS)-based domain-incremental learning framework",
+    "key_findings": "A continuous learning strategy-based domain-incremental learning framework"
+  }
+}

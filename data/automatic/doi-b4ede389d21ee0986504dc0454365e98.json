@@ -1,0 +1,31 @@
+{
+  "arxiv_id": null,
+  "doi": "10.57760/sciencedb.j00240.000bb",
+  "title": "Source Code for “Self-Supervised Learning for Synthetic Aperture Radar Image Classification Assisted by Semantic Information from Unpaired Optical Imagery”",
+  "year": 2026,
+  "venue": "ScienceDB",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "879e40f97ac1aa3e5fee7621",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://openalex.org/W7241997118",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7241997118",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7241997118",
+  "source_sha256": "a298fbe40687ea79f095c151796e532ccdd9fe6338494d40d9d2c66fa7af2288",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A few-shot classification of synthetic aperture radar images.",
+    "research_problem": "few-shot classification of synthetic aperture radar (SAR) images",
+    "motivation": "to provide the source code accompanying the ROSA paper"
+  }
+}

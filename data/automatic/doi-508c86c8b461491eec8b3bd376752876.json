@@ -1,0 +1,32 @@
+{
+  "arxiv_id": null,
+  "doi": "10.25405/ncl.35040190",
+  "title": "Deep learning approaches for railway maintenance operations",
+  "year": 2026,
+  "venue": "Newcastle University research repository",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "653b4aebe14b2bd853b3f57e",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://openalex.org/W7235410389",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7235410389",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7235410389",
+  "source_sha256": "ffccfa96cb2873b31053e54d8c51ee3508523a0800adfbfe8c71d1023760f798",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel deep learning framework for classifying heterogeneous rail maintenance records",
+    "motivation": "A novel one-shot learning framework for classifying heterogeneous maintenance records",
+    "key_insight": "A novel deep learning framework for classifying heterogeneous rail maintenance records",
+    "key_findings": "A novel deep learning framework for classifying heterogeneous rail maintenance records"
+  }
+}

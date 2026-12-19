@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2103.09233",
+  "doi": null,
+  "title": "Towards Fair Affective Robotics: Continual Learning for Mitigating Bias in Facial Expression and Action Unit Recognition",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "c48de39cbd2afb17c8592de0",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2103.09233v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2103.09233v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2103.09233",
+  "source_sha256": "0ac2f765dd7bcd0b25153891603a1cfb7e05318c824a6da0ed9c9a176ac0a016",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve fairness in Facial Expression Recognition"
+  }
+}

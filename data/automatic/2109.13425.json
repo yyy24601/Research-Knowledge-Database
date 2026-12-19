@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2109.13425",
+  "doi": null,
+  "title": "The JHU submission to VoxSRC-21: Track 3",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "c752234764af19a0968caf29",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2109.13425v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2109.13425v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2109.13425",
+  "source_sha256": "93cd5dbc7eda2e957020eee4a22dacc78736e94d300e7bb1a53213d5798f1b20",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new system for speaker recognition that outperforms the last year's contrastive learning based on momentum contrast.",
+    "motivation": "to compete in the VoxCeleb Speaker Recognition Challenge 2021",
+    "contributions": "A new non-contrastive self-supervised method in computer vision",
+    "methodology": "Self-supervised speaker verification",
+    "key_findings": "EER(%) in voxceleb1 test o, VoxSRC-21 validation, and test trials"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2111.11113",
+  "doi": null,
+  "title": "Case-based off-policy policy evaluation using prototype learning",
+  "year": 2021,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "d618e8681b888a3437e2981f",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2111.11113v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2111.11113v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2111.11113",
+  "source_sha256": "71f73f3c1fbbdd1b768ad0b8f31cf429be8f669f5446d0f7a703485fa8aae98f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel approach to estimate the behavior policy for sepsis treatment using prototype learning.",
+    "research_problem": "Estimating the behavior policy for IS using prototype learning",
+    "research_question": "The evaluation of policies for sepsis treatment",
+    "motivation": "to evaluate policies for sepsis treatment",
+    "key_insight": "estimating the behavior policy for IS using prototype learning",
+    "contributions": "Using prototype learning to estimate the behavior policy for IS",
+    "key_findings": "A prototype learning approach to estimate the behavior policy for sepsis treatment"
+  }
+}

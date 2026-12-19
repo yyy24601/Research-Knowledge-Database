@@ -1,0 +1,37 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1016/j.ecoinf.2026.104209",
+  "title": "Determining wildfire inventory sufficiency for susceptibility modeling: A few-shot learning framework with environmental stratification in western Iran",
+  "year": 2026,
+  "venue": "Ecological Informatics",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "825e38b2bc1cdd047c5340c9",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://openalex.org/W7252412846",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7252412846",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7252412846",
+  "source_sha256": "8cdcb6281dc7104ddde53be2c847e9675fe150ad6bf4ed9d4c31531870f5a605",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A few-shot learning framework for modeling wildfire susceptibility in Iran.",
+    "research_problem": "Reliable wildfire susceptibility modeling",
+    "motivation": "To evaluate the performance of a few-shot learning framework for assessing wildfire susceptibility in Lorestan Province, Iran.",
+    "novelty": "A few-shot learning framework",
+    "conclusion": "Reliable wildfire susceptibility modeling can be derived from a few-shot learning framework.",
+    "key_insight": "A few-shot learning framework",
+    "contributions": "Reliable wildfire susceptibility modeling",
+    "methodology": "A few-shot learning framework",
+    "key_findings": "AUC increases from 0.936 at 5% sampling to 0.965 at 45%"
+  }
+}

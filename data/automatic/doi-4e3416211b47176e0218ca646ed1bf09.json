@@ -1,0 +1,38 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1016/j.simpa.2026.100888",
+  "title": "AI-assisted security bug report prediction",
+  "year": 2026,
+  "venue": "Software Impacts",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "757582259f7b88ee13a01dc7",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://openalex.org/W7250242125",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://openalex.org/W7250242125",
+  "source_provider": "openalex",
+  "source_identifier": "https://openalex.org/W7250242125",
+  "source_sha256": "de01abe23fe5a1809217d61f2737ccd07280a954d25889c62d57fb25dc28d789",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A tool for automatically identifying security-related bug reports.",
+    "research_problem": "identifying security-related bug reports",
+    "research_question": "identifying security-related bug reports",
+    "motivation": "to support the early identification of security-related bug reports",
+    "novelty": "A tool for automatically identifying security-related bug reports",
+    "conclusion": "A tool for automatically identifying security-related bug reports",
+    "key_insight": "A tool for automatically identifying security-related bug reports",
+    "contributions": "A tool for automatically identifying security-related bug reports",
+    "methodology": "A tool for automatically identifying security-related bug reports",
+    "key_findings": "A tool for automatically identifying security-related bug reports"
+  }
+}

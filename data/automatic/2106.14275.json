@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2106.14275",
+  "doi": null,
+  "title": "Learning without Forgetting for 3D Point Cloud Objects",
+  "year": 2021,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "d5b0b70c3b829ab6225355f9",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2106.14275v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2106.14275v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2106.14275",
+  "source_sha256": "8e1385f25bc38e117669ee570c0831c036b69b87d4f7638f729a05b6dc3212d3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We investigate knowledge distillation techniques on 3D point cloud object data to reduce catastrophic forgetting of the previous training.",
+    "research_problem": "Learning without forgetting for 3D point cloud object data",
+    "research_question": "Knowledge distillation techniques on 3D point cloud object data",
+    "motivation": "to improve the distillation process",
+    "novelty": "We investigate knowledge distillation techniques on 3D point cloud object data to reduce catastrophic forgetting of the previous training.",
+    "conclusion": "We investigate knowledge distillation techniques on 3D point cloud object data to reduce catastrophic forgetting of the previous training",
+    "research_gap": "We investigate knowledge distillation techniques on 3D point cloud object data to reduce catastrophic forgetting of the previous training",
+    "key_insight": "Learning without forgetting for 3D point cloud object data",
+    "contributions": "Learning without forgetting for 3D point cloud object data",
+    "key_findings": "Learning without forgetting for 3D point cloud object data"
+  }
+}
