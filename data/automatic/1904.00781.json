@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "1904.00781",
+  "doi": null,
+  "title": "RILOD: Near Real-Time Incremental Learning for Object Detection at the Edge",
+  "year": 2019,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "93e11d0b13d8d37265076fd8",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1904.00781v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1904.00781v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1904.00781",
+  "source_sha256": "cfee569d727861e9d7c6722d3fbefeacbd91a82769ed1efa875e1f7f8937f7d5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to train an existing object detection model"
+  }
+}

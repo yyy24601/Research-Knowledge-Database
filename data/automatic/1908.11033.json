@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "1908.11033",
+  "doi": null,
+  "title": "An Auto-ML Framework Based on GBDT for Lifelong Learning",
+  "year": 2019,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "9aae154c7f6b61c14c0df88f",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1908.11033v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1908.11033v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1908.11033",
+  "source_sha256": "80d4d1b98dd57b6d576f01edc3241276f5ec1840e3e5067bdf1cb43aeba9e5c2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A method for a problem of data drift.",
+    "research_question": "The problem of data drift",
+    "motivation": "to solve the problem of data drift",
+    "contributions": "The problem of data drift"
+  }
+}

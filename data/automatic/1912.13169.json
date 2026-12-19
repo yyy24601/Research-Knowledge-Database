@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "1912.13169",
+  "doi": null,
+  "title": "Efficient Decremental Learning Algorithms for Broad Learning System",
+  "year": 2019,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "c02921991bd8a20963186e7c",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1912.13169v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1912.13169v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1912.13169",
+  "source_sha256": "cb71471a704c1ddfc2cb7a2be13551c239c301a65111157d00cf158be3aaa0ee",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A decremented learning algorithm for reduced inputs is proposed.",
+    "research_problem": "A decremented learning algorithm to prune redundant nodes and remove obsolete inline training samples",
+    "research_question": "A decremented learning algorithm to prune redundant nodes and remove obsolete inline training samples",
+    "motivation": "to prune redundant nodes and remove obsolete inline training samples",
+    "key_insight": "A decremented learning algorithm to prune redundant nodes",
+    "contributions": "A efficient decremented learning algorithm to prune redundant nodes and remove obsolete inline training samples"
+  }
+}

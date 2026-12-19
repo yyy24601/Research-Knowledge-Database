@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "1905.12628",
+  "doi": null,
+  "title": "Personalizing human activity recognition models using incremental learning",
+  "year": 2019,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "d18f5228ffb4cceaa93a5240",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1905.12628v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1905.12628v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1905.12628",
+  "source_sha256": "b6e28b3ba5d558555a2db195f347a590c34fab5894265794f24c459b32c95709",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A study on incremental learning to personalize inertial sensor data-based human activity recognition models."
+  }
+}

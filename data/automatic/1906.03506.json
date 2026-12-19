@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "1906.03506",
+  "doi": null,
+  "title": "Forward and Backward Knowledge Transfer for Sentiment Classification",
+  "year": 2019,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "transfer"
+  ],
+  "paper_id": "a7fe81eb875a0b6940fe8106",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1906.03506v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1906.03506v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1906.03506",
+  "source_sha256": "f62c7cd2049d2e4349f5d60581cd28ac55019d47e94a769c3b8bc571c2af7712",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the model of a previous task",
+    "contributions": "A novel method for naive Bayesian classification"
+  }
+}

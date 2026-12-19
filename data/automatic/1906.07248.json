@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "1906.07248",
+  "doi": null,
+  "title": "Iterative Model-Based Reinforcement Learning Using Simulations in the Differentiable Neural Computer",
+  "year": 2019,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "be6c8f38ab3135a6cc5e5301",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1906.07248v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1906.07248v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1906.07248",
+  "source_sha256": "0e16da38eb6abbb35229d231266477ad230594cb68ae527abca0cde352868f84",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A lifelong learning architecture for reinforcement learning.",
+    "research_problem": "A lifelong learning architecture",
+    "research_question": "A lifelong learning architecture",
+    "motivation": "A lifelong learning architecture",
+    "novelty": "A lifelong learning architecture",
+    "conclusion": "A lifelong learning architecture",
+    "key_insight": "A lifelong learning architecture",
+    "contributions": "A lifelong learning architecture"
+  }
+}

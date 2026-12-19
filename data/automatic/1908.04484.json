@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "1908.04484",
+  "doi": null,
+  "title": "Reinforcement Learning based Interconnection Routing for Adaptive Traffic Optimization",
+  "year": 2019,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "modular"
+  ],
+  "paper_id": "e12f32f4dd86c5964a730860",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1908.04484v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1908.04484v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1908.04484",
+  "source_sha256": "2a6072250a1fab622b0fe646465515313af9f115bff10732fddfae4ebf1ec65a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Reinforcement learning (RL) is a reinforcement learning framework for learning optimal routing algorithms.",
+    "motivation": "to optimize NoC runtime performance",
+    "novelty": "RL-based methods for learning optimal routing algorithms",
+    "conclusion": "We present three RL-based methods for learning optimal routing algorithms",
+    "key_findings": "Reinforcement learning (RL) can learn optimal routing algorithms"
+  }
+}

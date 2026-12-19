@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "1912.09539",
+  "doi": null,
+  "title": "Interactive Open-Ended Learning for 3D Object Recognition",
+  "year": 2019,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "a717f0def09fbd515c95de14",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1912.09539v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1912.09539v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1912.09539",
+  "source_sha256": "5115c60e12e4b84d58db1418afe7a559b7c95793b055267730272689e58af46c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "3D object category learning and recognition",
+    "motivation": "to learn 3D object categories in an open-ended fashion",
+    "contributions": "Learning 3D object categories in an open-ended fashion"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "1910.04040",
+  "doi": null,
+  "title": "Fast Task-Adaptation for Tasks Labeled Using Natural Language in Reinforcement Learning",
+  "year": 2019,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "ae7a87cab47f00a1644ab8a6",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1910.04040v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1910.04040v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1910.04040",
+  "source_sha256": "f285ecce93ad1294cbf47af9ef8a0247eaabb365f573e633e8758b6354dfbbeb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We develop a method for assessing the effectiveness of a reinforcement learning agent's control policies in a lifelong learning setting.",
+    "research_problem": "Adapting a previously learned control policy from one task to another",
+    "research_question": "Adapting a previously learned control policy from one task to another",
+    "motivation": "To develop language instructed skills",
+    "novelty": "a natural language instruction",
+    "conclusion": "Adapting a previously learned control policy from one task to another",
+    "key_insight": "Adapting a previously learned control policy from one task to another",
+    "contributions": "Adapting a previously learned control policy from one task to another",
+    "methodology": "a reinforcement learning agent",
+    "key_findings": "A natural language instruction can enable faster and more effective task adaptation"
+  }
+}

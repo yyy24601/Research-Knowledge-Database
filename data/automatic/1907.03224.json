@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "1907.03224",
+  "doi": null,
+  "title": "Joint Lifelong Topic Model and Manifold Ranking for Document Summarization",
+  "year": 2019,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "c6a4a174b5b93d866afa87d0",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1907.03224v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1907.03224v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1907.03224",
+  "source_sha256": "b5c007e856fa14c53433dcb851aff2cf3f462ecd4c830d403ce9a58d3078ec9d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose two improved models based on the manifold ranking method.",
+    "research_problem": "Abstract: We propose two improved models based on the manifold ranking method.",
+    "research_question": "The effect of adding feedback to our model is significant.",
+    "motivation": "to improve the manifold ranking method",
+    "novelty": "Abstract: We propose two improved models based on the manifold ranking method.",
+    "conclusion": "We propose two improved models based on the manifold ranking method.",
+    "research_gap": "Abstract: We propose two improved models based on the manifold ranking method.",
+    "key_insight": "Abstract: We propose two improved models based on the manifold ranking method.",
+    "contributions": "A novel model for document summarization",
+    "methodology": "A manifold ranking method",
+    "key_findings": "We propose two improved models based on the manifold ranking method."
+  }
+}

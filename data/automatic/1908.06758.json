@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "1908.06758",
+  "doi": null,
+  "title": "Iterative Update and Unified Representation for Multi-Agent Reinforcement Learning",
+  "year": 2019,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "representation"
+  ],
+  "paper_id": "c983eb995a51f54b6ccf598a",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1908.06758v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1908.06758v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1908.06758",
+  "source_sha256": "5f55b4b1affa0abba6d77d14b5a0c45767706c5eeaa9e4af8db927e20c3199c8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Iterative update method to stabilize nonstationary environment",
+    "research_problem": "Iterative update method to stabilize the nonstationary environment",
+    "motivation": "Iterative update method to stabilize the nonstationary environment",
+    "novelty": "Iterative update method can greatly alleviate the nonstationary environment",
+    "conclusion": "Iterative update can greatly alleviate the nonstationary environment",
+    "contributions": "Iterative update method to stabilize the nonstationary environment",
+    "key_findings": "Iterative update can greatly alleviate the nonstationary environment"
+  }
+}

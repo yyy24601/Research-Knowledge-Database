@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "1904.08039",
+  "doi": null,
+  "title": "A Multi-Task Learning Framework for Overcoming the Catastrophic Forgetting in Automatic Speech Recognition",
+  "year": 2019,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "b4d3dcaa29a748b28414c08e",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1904.08039v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1904.08039v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1904.08039",
+  "source_sha256": "04b5c3881d15d3ca8b524acb1e3ec0faca140578ddc5b94b3f9adb4f4c2ef0c4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel multi-task learning framework for automatic speech recognition.",
+    "research_problem": "CF problem with lifelong learning",
+    "research_question": "We propose a novel multi-task learning framework for automatic speech recognition",
+    "motivation": "to solve the CF problem with lifelong learning",
+    "novelty": "We propose a novel multi-task learning framework for ASR",
+    "conclusion": "We propose a novel multi-task learning framework for automatic speech recognition",
+    "key_insight": "A novel multi-task learning framework for automatic speech recognition",
+    "contributions": "We propose a novel multi-task learning framework for automatic speech recognition",
+    "methodology": "A novel multi-task learning framework for automatic speech recognition",
+    "key_findings": "We propose a novel multi-task learning framework for automatic speech recognition"
+  }
+}

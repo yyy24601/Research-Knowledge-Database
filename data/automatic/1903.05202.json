@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "1903.05202",
+  "doi": null,
+  "title": "Continual Learning in Practice",
+  "year": 2019,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "c7519d94c7fd8c3274238704",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1903.05202v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1903.05202v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1903.05202",
+  "source_sha256": "d4722f730bd4c57c5c1170d3d256c80199668c77bda26f9f11c8e255fc474abd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "AI-based machine learning",
+    "motivation": "to describe a reference architecture for self-maintaining systems"
+  }
+}

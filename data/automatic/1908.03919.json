@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "1908.03919",
+  "doi": null,
+  "title": "GAN-Tree: An Incrementally Learned Hierarchical Generative Framework for Multi-Modal Data Distributions",
+  "year": 2019,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "873834ebd23af73e48a6beaa",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1908.03919v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1908.03919v3",
+  "source_provider": "arxiv",
+  "source_identifier": "1908.03919",
+  "source_sha256": "24f6f09dba6402672e640bb98e60739ad6faff7e38743af17675337521d260ff",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "GAN-Tree is a hierarchical divisive strategy to address discontinuous multi-modal data.",
+    "conclusion": "GAN-Tree is superior to prior approaches"
+  }
+}

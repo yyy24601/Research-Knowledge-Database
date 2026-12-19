@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "1909.05233",
+  "doi": null,
+  "title": "The Neural State Pushdown Automata",
+  "year": 2019,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "a43398be75d6fa3076cae8ab",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1909.05233v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1909.05233v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1909.05233",
+  "source_sha256": "decc40f62c3d40d0d4337cc4a11de6bc0ab99b26f421c132b876a14ecb2a1415",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A neural state pushdown automaton",
+    "research_question": "We empirically show its effectiveness in recognizing various context-free grammars",
+    "motivation": "A neural state pushdown automaton",
+    "novelty": "We empirically show its effectiveness in recognizing context-free grammars",
+    "conclusion": "We empirically show its effectiveness in recognizing context-free grammars.",
+    "key_insight": "A \"neural state\" pushdown automaton",
+    "contributions": "We empirically show its effectiveness in recognizing context-free grammars",
+    "methodology": "A \"neural state\" pushdown automaton",
+    "key_findings": "We empirically show its effectiveness in recognizing various context-free grammars"
+  }
+}

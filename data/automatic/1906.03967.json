@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "1906.03967",
+  "doi": null,
+  "title": "Autonomous Goal Exploration using Learned Goal Spaces for Visuomotor Skill Acquisition in Robots",
+  "year": 2019,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "a845d7cc6cfae455c8f7e995",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1906.03967v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1906.03967v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1906.03967",
+  "source_sha256": "afa9b230f415e51a06da185878f188fbeb6e20cfe28c05188e496c5de71f1abb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new perspective on the lifelong learning problem.",
+    "motivation": "A human-inspired mechanism to sequentially select goals to achieve",
+    "methodology": "Intrinsically Motivated Goal Exploration Processes"
+  }
+}

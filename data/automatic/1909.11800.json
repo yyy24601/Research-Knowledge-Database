@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "1909.11800",
+  "doi": null,
+  "title": "Deep Learning for RF Signal Classification in Unknown and Dynamic Spectrum Environments",
+  "year": 2019,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "cdf03aeb696f03276c663450",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1909.11800v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1909.11800v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1909.11800",
+  "source_sha256": "01710d8665e444854400ac25a894e4cec0773fc40cdf0f2ef3e790de0c58d2c6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a deep learning based signal classification solution in a realistic wireless network setting.",
+    "research_problem": "A deep learning based signal classification solution for dynamic spectrum access",
+    "motivation": "A deep learning based signal classification solution for dynamic spectrum access",
+    "key_insight": "A deep learning based signal classification solution in a realistic wireless network setting",
+    "methodology": "A deep learning based signal classification solution in a realistic wireless network setting"
+  }
+}

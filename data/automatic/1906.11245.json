@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "1906.11245",
+  "doi": "10.1109/icoias.2019.00018",
+  "title": "A Tractable Algorithm For Finite-Horizon Continuous Reinforcement Learning",
+  "year": 2019,
+  "venue": "2nd International Conference on Intelligent Autonomous Systems (ICoIAS)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "b6a739996ccaa9b1d0108ff3",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1906.11245v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1906.11245v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1906.11245",
+  "source_sha256": "bd5b566fcaad1240f64f26274f942e055a083f338954290e668b9627e416354e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a finite horizon continuous reinforcement learning problem.",
+    "research_problem": "finite horizon continuous reinforcement learning problem",
+    "research_question": "A finite horizon continuous reinforcement learning problem",
+    "methodology": "A tractable algorithm based on optimistic value iteration for the problem"
+  }
+}

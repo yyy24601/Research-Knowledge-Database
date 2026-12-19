@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "1909.04138",
+  "doi": null,
+  "title": "Self-reinforcing Unsupervised Matching",
+  "year": 2019,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "d85cfb69b26a4c25c90f8e77",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1909.04138v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1909.04138v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1909.04138",
+  "source_sha256": "e0ffa05014af5d19e5c506e0e2ecdc05829fdfeb0682088ef81340c60a752d29",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Self-reinforcing unsupervised matching",
+    "motivation": "to improve deep learning",
+    "novelty": "Self-reinforcing unsupervised matching (SUM)",
+    "conclusion": "Self-reinforcing unsupervised matching (SUM)",
+    "key_insight": "Self-reinforcing unsupervised matching",
+    "contributions": "Self-reinforcing unsupervised matching",
+    "methodology": "Self-reinforcing unsupervised matching",
+    "key_findings": "Self-reinforcing unsupervised matching (SUM)"
+  }
+}

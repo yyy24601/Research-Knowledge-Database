@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "1903.04476",
+  "doi": null,
+  "title": "Continual Learning via Neural Pruning",
+  "year": 2019,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "compression",
+    "continual-learning"
+  ],
+  "paper_id": "dd5bcbac9f588d103c12b9dc",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1903.04476v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1903.04476v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1903.04476",
+  "source_sha256": "0ebc3414aa4de251569092b9b254db30a24b7056a414298eba32afbc6c2b025f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Continual Learning via Neural Pruning",
+    "research_question": "Continual Learning via Neural Pruning",
+    "motivation": "Continual Learning via Neural Pruning",
+    "novelty": "Continual Learning via Neural Pruning",
+    "research_gap": "Continual Learning via Neural Pruning",
+    "key_insight": "Continual Learning via Neural Pruning",
+    "contributions": "Continual Learning via Neural Pruning",
+    "methodology": "Continual Learning via Neural Pruning"
+  }
+}

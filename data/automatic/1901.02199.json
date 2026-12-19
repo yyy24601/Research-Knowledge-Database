@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "1901.02199",
+  "doi": null,
+  "title": "FIGR: Few-shot Image Generation with Reptile",
+  "year": 2019,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "meta-learning"
+  ],
+  "paper_id": "82f337892c77316bd805afa2",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1901.02199v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1901.02199v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1901.02199",
+  "source_sha256": "e95815bc2db6dd80d7d68b440e488f99ce246e81a384f9814e820fdb3a3c3df3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Few-shot Image Generation using Reptile",
+    "research_question": "A GAN meta-trained with Reptile",
+    "motivation": "to set a new benchmark for future work in the domain",
+    "novelty": "A GAN meta-trained with Reptile",
+    "conclusion": "We propose Few-shot Image Generation using Reptile (FIGR)",
+    "key_insight": "GAN meta-trained with Reptile",
+    "contributions": "Few-shot Image Generation using Reptile",
+    "methodology": "GAN meta-trained with Reptile",
+    "key_findings": "A meta-trained GAN for few-shot image generation"
+  }
+}

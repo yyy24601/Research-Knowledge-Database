@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "1903.00058",
+  "doi": null,
+  "title": "Non-Parametric Adaptation for Neural Machine Translation",
+  "year": 2019,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "94794e94028ffc393c0e7195",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1903.00058v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1903.00058v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1903.00058",
+  "source_sha256": "ad96f63cd94270774a06480d8c28a3afcf5db4a2ef9c6ea562c9d399502e3450",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel semi-parametric approach to neural machine translation that relies on local phrase level similarities.",
+    "motivation": "A novel semi-parametric approach to neural machine translation",
+    "methodology": "A novel semi-parametric NMT approach that relies on local phrase level similarities"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "1902.10486",
+  "doi": null,
+  "title": "On Tiny Episodic Memories in Continual Learning",
+  "year": 2019,
+  "venue": "ICMLW 19",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "8401d5e113ee33816c43ba2b",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1902.10486v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1902.10486v4",
+  "source_provider": "arxiv",
+  "source_identifier": "1902.10486",
+  "source_sha256": "282ff5cb2f773c1585272f50418dae2a2837b7aabdb15a4c9901f33a40c9b4e4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "key_insight": "A very small episodic memory",
+    "methodology": "A very simple baseline"
+  }
+}

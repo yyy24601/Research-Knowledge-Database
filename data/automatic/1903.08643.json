@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "1903.08643",
+  "doi": null,
+  "title": "Online Gaussian Process State-Space Model: Learning and Planning for Partially Observable Dynamical Systems",
+  "year": 2019,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "b0428f8badceeff3a75423a3",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1903.08643v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1903.08643v4",
+  "source_provider": "arxiv",
+  "source_identifier": "1903.08643",
+  "source_sha256": "75950a86b9492c9a3f02e00f7c9a021e3209cc808f95fc813aba86c92555eac6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel online learning method of Gaussian process state-space model.",
+    "research_problem": "A method for learning Gaussian process state-space model",
+    "research_question": "A method for learning Gaussian process state-space model",
+    "motivation": "A method for learning Gaussian process state-space model",
+    "conclusion": "A practical method of Gaussian process state-space model learning",
+    "key_insight": "A method for learning Gaussian process state-space model",
+    "contributions": "A practical method of Gaussian process state-space model",
+    "key_findings": "A practical method of Gaussian process state-space model"
+  }
+}

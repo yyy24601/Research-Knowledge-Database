@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "1905.05881",
+  "doi": null,
+  "title": "Resource-aware Elastic Swap Random Forest for Evolving Data Streams",
+  "year": 2019,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "9a460b37641897253c8729ef",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1905.05881v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1905.05881v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1905.05881",
+  "source_sha256": "f2934f4bb2dd60efe80f82e51c2fcddee3fd4c08c5fdbc23e15ee59785625bff",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Elastic Swap Random Forest (em ESRF) is a method for reducing the number of classifiers in the ARF ensemble while providing similar accuracy.",
+    "research_problem": "Elastic Swap Random Forest",
+    "motivation": "A method for continual learning",
+    "conclusion": "Elastic Swap Random Forest",
+    "key_insight": "Elastic Swap Random Forest",
+    "contributions": "Elastic Swap Random Forest",
+    "methodology": "Elastic Swap Random Forest",
+    "key_findings": "Elastic Swap Random Forest"
+  }
+}

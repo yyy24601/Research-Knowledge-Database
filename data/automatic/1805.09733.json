@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "1805.09733",
+  "doi": null,
+  "title": "Towards Robust Evaluations of Continual Learning",
+  "year": 2019,
+  "venue": "ICML Workshop",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "9b0f5d50226b604181648714",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1805.09733v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1805.09733v3",
+  "source_provider": "arxiv",
+  "source_identifier": "1805.09733",
+  "source_sha256": "3a8eec81036537decc9e5e0f790a29afa1af69b163f4522f2bd4a616ada285e7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a desiderata for continual learning evaluations and propose new experiment designs.",
+    "research_question": "The desiderata for continual learning evaluations",
+    "motivation": "to reprioritize research effort",
+    "novelty": "Desiderata for continual learning evaluations",
+    "research_gap": "Continuous learning approaches do not faithfully assess fundamental challenges of learning continually",
+    "key_insight": "Desiderata for continual learning evaluations",
+    "contributions": "Desiderata for continual learning evaluations",
+    "key_findings": "Desiderata for continual learning evaluations"
+  }
+}

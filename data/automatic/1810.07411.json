@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "1810.07411",
+  "doi": null,
+  "title": "Continual Learning of Recurrent Neural Networks by Locally Aligning Distributed Representations",
+  "year": 2019,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "representation"
+  ],
+  "paper_id": "92dfdc305099b0cd45b62805",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1810.07411v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1810.07411v4",
+  "source_provider": "arxiv",
+  "source_identifier": "1810.07411",
+  "source_sha256": "18ae226a7f7aae61008c57f535e6bdba4291adf0557c15498024d6b935c4e2e0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Parallel Temporal Neural Coding Network",
+    "research_question": "We propose the Parallel Temporal Neural Coding Network (P-TNCN)",
+    "motivation": "to solve the difficulties and problems that plague recurrent neural networks trained by back-propagation through time",
+    "conclusion": "We propose the Parallel Temporal Neural Coding Network (P-TNCN)",
+    "research_gap": "We propose the Parallel Temporal Neural Coding Network (P-TNCN)",
+    "key_insight": "Parallel Temporal Neural Coding Network",
+    "contributions": "Parallel Temporal Neural Coding Network",
+    "methodology": "Parallel Temporal Neural Coding Network",
+    "key_findings": "We propose the Parallel Temporal Neural Coding Network (P-TNCN)"
+  }
+}
