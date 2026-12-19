@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2602.02477",
+  "doi": null,
+  "title": "Training LLMs for Divide-and-Conquer Reasoning Elevates Test-Time Scalability",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "029d9de319f1b17ab6cbb8bc",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.02477v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.02477v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.02477",
+  "source_sha256": "f70b792922b85a99ed1a37fc786f9bab2357e19c1651bba2e5601d5b67f58ff4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose an end-to-end reinforcement learning framework to enhance LLM reasoning capabilities.",
+    "research_problem": "A potential alternative to divide-and-conquer reasoning",
+    "research_question": "A potential alternative to divide-and-conquer reasoning",
+    "motivation": "to bridge the gap between general-purpose post-training and DAC-style inference",
+    "novelty": "A DAC-style reasoning framework",
+    "conclusion": "We propose an end-to-end reinforcement learning framework to enhance their DAC-style reasoning capacity",
+    "key_insight": "A DAC-style reasoning framework",
+    "contributions": "A DAC-style reasoning framework",
+    "methodology": "A DAC-style reasoning framework"
+  }
+}

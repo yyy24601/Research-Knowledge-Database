@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2607.03334",
+  "doi": null,
+  "title": "FedAvg for HAR: Exploring the Tradeoff Between Personalized and Generalization Accuracy",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "0301ee6f4aa2aac4c372c5ae",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2607.03334v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.03334v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.03334",
+  "source_sha256": "8c7a8039dc611953c351a02d3231e17499a058f7aba0d627d4ea5e0029389052",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "The trade-off between personalized and generalized accuracy",
+    "motivation": "to understand the trade-off between personalized and generalized accuracy",
+    "novelty": "a trade-off between personalized and generalized accuracy",
+    "conclusion": "The trade-off between personalized and generalized accuracy is not so obvious under stressful conditions.",
+    "contributions": "a trade-off between personalized and generalized accuracy"
+  }
+}

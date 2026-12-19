@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2605.23960",
+  "doi": null,
+  "title": "Learning Protein Structure-Function Relationships through Knowledge-guided Representation Decomposition",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "037662096dcc9b6d8837b18a",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.23960v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.23960v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.23960",
+  "source_sha256": "8b4b754e1667607babbb6a407608047eeaf52442e624cfb8bd94e50785edc76d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "ProtDiS is a knowledge-guided framework that decomposes pre-trained protein micro-environment embeddings into biologically grounded and task-relevant dimensions."
+  }
+}

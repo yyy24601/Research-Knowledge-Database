@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2603.29384",
+  "doi": null,
+  "title": "Causality-inspired Federated Learning for Dynamic Spatio-Temporal Graphs",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "distribution-alignment",
+    "federated-learning",
+    "graph-learning",
+    "self-supervised-learning",
+    "transfer-learning"
+  ],
+  "paper_id": "017e7ec91892374f2773e9de",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.29384v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.29384v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.29384",
+  "source_sha256": "243ca8ad39abc8edee4a95cf5d486d366f0feb1ea4044c2d9873a067bf29fd29",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to decouple transferable causal knowledge from client-specific noise",
+    "novelty": "SC-FSGL explicitly decouples transferable causal knowledge from client-specific noise",
+    "key_findings": "SC-FSGL outperforms state-of-the-art methods"
+  }
+}

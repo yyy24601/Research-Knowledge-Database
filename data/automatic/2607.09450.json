@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2607.09450",
+  "doi": null,
+  "title": "Robustifying Vision-Language Models via Test-Time Prompt Adaptation",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "distribution-alignment"
+  ],
+  "paper_id": "04893c852011ddc026aa016f",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2607.09450v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.09450v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.09450",
+  "source_sha256": "1d113525664eb448b7db662a48baca900e2bc3414693cbb09f130ca588116124",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A Robust test-tIme prompt-TAdaptation framework"
+  }
+}

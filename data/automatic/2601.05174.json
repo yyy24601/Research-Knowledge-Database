@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2601.05174",
+  "doi": "10.1145/3770854.3780165",
+  "title": "FaST: Efficient and Effective Long-Horizon Forecasting for Large-Scale Spatial-Temporal Graphs via Mixture-of-Experts",
+  "year": 2026,
+  "venue": "KDD",
+  "ccf": null,
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "00967ae2fb86fce3cffa56d5",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.05174v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.05174v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.05174",
+  "source_sha256": "1cfef1d27137f2b373c7f9e149874d35e0501bd4fcbd750c341fdf0a90679f74",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "Targeting the above challenges"
+  }
+}

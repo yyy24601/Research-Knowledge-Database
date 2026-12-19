@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2602.07376",
+  "doi": null,
+  "title": "Do Large Language Models Reflect Demographic Pluralism in Safety?",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "04630ba0279493eb80521fde",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.07376v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.07376v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.07376",
+  "source_sha256": "717ac4de48de79f61e51d004e55dae9198a67fa8153c8d50fadb0ea5449961b4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Demo-SafetyBench combines a large language model with a demographically robust approach to evaluate safety perception across communities."
+  }
+}

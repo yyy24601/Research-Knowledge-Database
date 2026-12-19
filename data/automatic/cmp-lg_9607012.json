@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "cmp-lg/9607012",
+  "doi": null,
+  "title": "MBT: A Memory-Based Part of Speech Tagger-Generator",
+  "year": 1996,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "1ed2d4372e89fcce24e0bb71",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/cmp-lg/9607012v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/cmp-lg/9607012v1",
+  "source_provider": "arxiv",
+  "source_identifier": "cmp-lg/9607012",
+  "source_sha256": "81fd28a63206f0947843a3581359044ad835822af117a2f613c64a9a461e0c6d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We introduce a memory-based approach to part of speech tagging.",
+    "research_problem": "A memory-based approach to part of speech tagging",
+    "research_question": "Abstract: We introduce a memory-based approach to part of speech tagging.",
+    "motivation": "A memory-based approach to part of speech tagging",
+    "novelty": "A memory-based approach to part of speech tagging",
+    "conclusion": "We introduce a memory-based approach to part of speech tagging.",
+    "key_insight": "A memory-based approach to part of speech tagging",
+    "contributions": "A memory-based approach to part of speech tagging",
+    "methodology": "A memory-based approach to part of speech tagging",
+    "key_findings": "A memory-based approach to part of speech tagging"
+  }
+}

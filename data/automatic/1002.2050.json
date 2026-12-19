@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "1002.2050",
+  "doi": null,
+  "title": "Intrinsic dimension estimation of data by principal component analysis",
+  "year": 2010,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "92116990780fae96cdc87fca",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/1002.2050v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1002.2050v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1002.2050",
+  "source_sha256": "8acf751b2d6c3ef2697d1dd3b5b87c89842e4f8614442d03ad934d0a10b75c2b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new method to estimate intrinsic dimension of nonlinear data sets.",
+    "motivation": "A new method to estimate intrinsic dimension of data with nonlinear structures",
+    "contributions": "A new method to estimate intrinsic dimension of data with nonlinear structures"
+  }
+}

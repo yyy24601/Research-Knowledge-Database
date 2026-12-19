@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2609.30802",
+  "doi": null,
+  "title": "Understanding the Role of Prompt Template in Knowledge Distillation for Safety Alignment",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-compression"
+  ],
+  "paper_id": "0492df6bdff31f19bc2459c5",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2609.30802v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.30802v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.30802",
+  "source_sha256": "35e32cf215c65f7f9444b687ebd1d1f0104e340c58a0d94a54a583d53667500e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new approach to learning safety alignment in Knowledge Distillation.",
+    "research_problem": "The influence of template configurations on the pre-existing safety alignment of the student",
+    "research_question": "The influence of template configurations during Knowledge Distillation",
+    "motivation": "to explore the influence of template configurations on safety alignment",
+    "conclusion": "The use of chat templates during knowledge distillation improves the safety alignment of the base instruct-tuned model.",
+    "key_insight": "The influence of template configurations on the pre-existing safety alignment of the student",
+    "contributions": "The influence of template configurations on the safety alignment of the student",
+    "key_findings": "The use of chat templates during knowledge distillation improves the safety alignment of the base instruct-tuned model."
+  }
+}

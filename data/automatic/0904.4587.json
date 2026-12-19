@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "0904.4587",
+  "doi": null,
+  "title": "Adaptive Learning with Binary Neurons",
+  "year": 2009,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "d37a0397989277e03874f8fd",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/0904.4587v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/0904.4587v1",
+  "source_provider": "arxiv",
+  "source_identifier": "0904.4587",
+  "source_sha256": "a5e3d30c9c61dcef0b64588f24c9f0e32a60fdb7e9510c7f412aeaea59cdade3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel incremental learning algorithm for classification tasks is proposed.",
+    "motivation": "to improve classification performance"
+  }
+}

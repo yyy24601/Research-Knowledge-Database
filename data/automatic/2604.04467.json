@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2604.04467",
+  "doi": null,
+  "title": "Group-DINOmics: Incorporating People Dynamics into DINO for Self-supervised Group Activity Feature Learning",
+  "year": 2026,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-learning"
+  ],
+  "paper_id": "011a8eb80acc67e77adb0570",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2604.04467v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.04467v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.04467",
+  "source_sha256": "17b4dba069871eaa43e1c101e63adc8c20e3398df3a192e03f13e1f7e3bbb723",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A method for group-dynamics-aware GAF learning without group activity annotations.",
+    "research_problem": "Group Activity Feature learning without group activity annotations",
+    "research_question": "A method for group-dynamics-aware GAF learning without group activity annotations",
+    "motivation": "to learn group dynamics and global group features",
+    "key_insight": "Group Activity Feature learning without group activity annotations",
+    "contributions": "Group Activity Feature Learning without group activity annotations",
+    "methodology": "group-dynamics-aware GAF learning",
+    "key_findings": "A method for group-dynamics-aware GAF learning without group activity annotations"
+  }
+}

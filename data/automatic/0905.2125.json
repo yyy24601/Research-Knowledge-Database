@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "0905.2125",
+  "doi": "10.3389/neuro.10.015.2009",
+  "title": "Experience-driven formation of parts-based representations in a model of layered visual memory",
+  "year": 2009,
+  "venue": "Frontiers in Computational Neuroscience",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "representation"
+  ],
+  "paper_id": "f2642a832ff50bd64aa76671",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/0905.2125v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/0905.2125v3",
+  "source_provider": "arxiv",
+  "source_identifier": "0905.2125",
+  "source_sha256": "bad19f6a87f032473b3cf2e8a3645a9a08e07a7156331d9e14b7ad85af84b595",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A hierarchical memory structure for storing and retrieving parts-based representations",
+    "motivation": "to develop a hierarchical memory structure",
+    "contributions": "A Hierarchical Memory Structure"
+  }
+}

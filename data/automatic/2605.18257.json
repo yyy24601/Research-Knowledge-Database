@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2605.18257",
+  "doi": null,
+  "title": "CodeBind: Decoupled Representation Learning for Multimodal Alignment with Unified Compositional Codebook",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-learning"
+  ],
+  "paper_id": "00c9e69db3240461b1c26379",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.18257v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.18257v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.18257",
+  "source_sha256": "cebc13eaad406f07691859358beb782099c38df87bad22a060a1e479dd02d1c5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "CodeBind optimizes multimodal representation spaces through a modality-shared-specific codebook design",
+    "key_findings": "CodeBind optimizes multimodal representation spaces through a modality-shared-specific codebook design"
+  }
+}

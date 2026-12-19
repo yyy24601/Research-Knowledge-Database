@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2602.12087",
+  "doi": null,
+  "title": "Geometry of Uncertainty: Learning Metric Spaces for Multimodal State Estimation in RL",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "00c1fed70c351f6fc47c55f4",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.12087v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.12087v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.12087",
+  "source_sha256": "9325b21f6ce82ffaf9e57e1d8e9e9fdaa6c151b41f49a9e4f784ec3f3b2fac7c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new method to learn a structured latent representation without explicit noise assumptions.",
+    "research_problem": "A novel method to learn a structured latent representation",
+    "research_question": "A novel method to learn a structured latent representation",
+    "motivation": "A new method to learn a structured latent representation",
+    "novelty": "A new method to learn a structured latent representation without explicit noise assumptions",
+    "research_gap": "A new method to learn a structured latent representation without explicit noise assumptions",
+    "key_insight": "A novel method to learn a structured latent representation",
+    "contributions": "A new method to learn a structured latent representation",
+    "methodology": "A novel method to learn a structured latent representation"
+  }
+}

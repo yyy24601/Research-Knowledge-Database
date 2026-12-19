@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2603.21022",
+  "doi": null,
+  "title": "Knowledge Boundary Discovery for Large Language Models",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "00656696cd8d85f33b57fcc8",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.21022v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.21022v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.21022",
+  "source_sha256": "28a73c009786924b2d34f10dbc3d60a4ca42336c06467c17b22d6465fc4aff66",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A reinforcement learning framework to explore the knowledge boundaries of the Large Language Models",
+    "novelty": "A reinforcement learning framework to explore the knowledge boundaries of the Large Language Models"
+  }
+}

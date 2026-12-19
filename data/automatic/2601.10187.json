@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2601.10187",
+  "doi": null,
+  "title": "HOMURA: Taming the Sand-Glass for Time-Constrained LLM Translation via Reinforcement Learning",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "035082935990455b8db44834",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.10187v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.10187v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.10187",
+  "source_sha256": "e4a5ab4ac5229ac89a9e872e54d275133a8df80de1bf4167b85c10dc64e6a521",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "Homura effectively \"tames\" the output length",
+    "conclusion": "Homura effectively \"tames\" the output length",
+    "key_findings": "Homura effectively \"tames\" the output length"
+  }
+}

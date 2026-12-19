@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2606.03338",
+  "doi": null,
+  "title": "IdEst: Assessing Self-Supervised Learning Representations via Intrinsic Dimension",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "0503f5d2da4a7c31e8effdb2",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.03338v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.03338v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.03338",
+  "source_sha256": "a8c7a2cb5ff9303a2e95b16348d805c3f2c8f8b994dcc161d84f4a9ab2a4322c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose IdEst, a method for estimating the ID of self-supervised learning representations via the Minimum Spanning Tree dimension estimator ($mathrmdim_mathrmM",
+    "motivation": "motivated by connections between neural network generalization and intrinsic dimension"
+  }
+}

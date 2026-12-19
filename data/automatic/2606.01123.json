@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2606.01123",
+  "doi": null,
+  "title": "From Reward-Free Representations to Preferences: Rethinking Offline Preference-Based Reinforcement Learning",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-learning"
+  ],
+  "paper_id": "04cc23c411f2e6b807b8db1f",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.01123v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.01123v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.01123",
+  "source_sha256": "83b76c1476aa8d06e28a7035cd25b35c46f746b10c7ad6f98a0d56bf673f5cd6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Offline Preference-Based Reinforcement Learning",
+    "motivation": "A new training framework that learns latent successor-measure representations from reward-free offline data",
+    "key_insight": "Reward-free representation learning",
+    "key_findings": "superior preference efficiency over offline PbRL baselines"
+  }
+}

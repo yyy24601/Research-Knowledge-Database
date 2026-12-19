@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2602.02405",
+  "doi": null,
+  "title": "Making Expert Reasoning Learnable with Self-Distillation",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "distribution-alignment",
+    "domain-generalization"
+  ],
+  "paper_id": "03ffd52cf2dd780a429ebc2a",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.02405v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.02405v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.02405",
+  "source_sha256": "9c0bda18b2f89bba551f1225c533cf3a7132ee221d1f6fbe9dd5fabc29be7db7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Distribution Aligned Imitation Learning",
+    "research_question": "We propose Distribution Aligned Imitation Learning (DAIL)",
+    "motivation": "to bridge the distributional gap",
+    "conclusion": "We propose Distribution Aligned Imitation Learning (DAIL)",
+    "key_insight": "Distribution Aligned Imitation Learning",
+    "contributions": "Distribution Aligned Imitation Learning",
+    "methodology": "Distribution Aligned Imitation Learning",
+    "key_findings": "We propose Distribution Aligned Imitation Learning (DAIL)"
+  }
+}

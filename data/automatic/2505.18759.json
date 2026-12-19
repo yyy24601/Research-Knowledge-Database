@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2505.18759",
+  "doi": null,
+  "title": "The Quest for Efficient Reasoning: A Data-Centric Benchmark to CoT Distillation",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "transfer-learning"
+  ],
+  "paper_id": "002b08a5a7d9c4957d73a693",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2505.18759v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.18759v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.18759",
+  "source_sha256": "268047113d1b7d3d8b063b80c5652d4e3829cbe52ac7da0c6b08aa72c2e4ab77",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "DC-CoT is the first data-centric benchmark to evaluate data manipulation in chain-of-thought distillation."
+  }
+}

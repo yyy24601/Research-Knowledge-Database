@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2604.09529",
+  "doi": null,
+  "title": "VL-Calibration: Decoupled Confidence Calibration for Large Vision-Language Models Reasoning",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "047bb7d00c4bfea359cb5c46",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2604.09529v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.09529v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.09529",
+  "source_sha256": "d3b8f203c80f668bb8a253d363bfac571c66af855d5c62e802dd97f69d30c204",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "VL-Calibration effectively improves calibration while boosting visual reasoning accuracy",
+    "key_findings": "VL-Calibration effectively improves calibration while boosting visual reasoning accuracy"
+  }
+}

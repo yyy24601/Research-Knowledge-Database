@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2605.21913",
+  "doi": null,
+  "title": "Multi-scale interaction network for stereo image super-resolution",
+  "year": 2026,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "distribution-alignment"
+  ],
+  "paper_id": "0393958e85cfeb7ce3eb2589",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.21913v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.21913v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.21913",
+  "source_sha256": "8dcf1e4c5cc534c5497a2f41795202f0cf4964340801ef4327ce7d41ce7ce6ab",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel multi-scale interaction network for stereo image super-resolution.",
+    "research_problem": "Stereo image super-resolution",
+    "research_question": "A novel multi-scale interaction network for stereo image super-resolution",
+    "novelty": "Multi-scale Spatial-Channel Attention Module",
+    "research_gap": "A novel multi-scale interaction network for stereo image super-resolution",
+    "key_insight": "Multi-scale Spatial-Channel Attention Module",
+    "contributions": "Multi-scale Spatial-Channel Attention Module",
+    "methodology": "Multi-scale Spatial-Channel Attention Module",
+    "key_findings": "A novel multi-scale interaction network for stereo image super-resolution"
+  }
+}

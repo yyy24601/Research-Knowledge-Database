@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "cs/0306126",
+  "doi": null,
+  "title": "Bayesian Treatment of Incomplete Discrete Data applied to Mutual Information and Feature Selection",
+  "year": 2003,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "9a79d76686f81fe280cd161a",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/cs/0306126v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/cs/0306126v1",
+  "source_provider": "arxiv",
+  "source_identifier": "cs/0306126",
+  "source_sha256": "f721d012d7018775cf25b1591b3a5cb0fd19f96248a77b04c59b0847ab5f611c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "The unimodality of the posterior distribution",
+    "key_insight": "A fast filter based on the distribution of mutual information",
+    "contributions": "We prove the unimodality of the posterior distribution",
+    "key_findings": "unimodality of the posterior distribution"
+  }
+}

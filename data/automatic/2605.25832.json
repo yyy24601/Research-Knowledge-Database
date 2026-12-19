@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2605.25832",
+  "doi": null,
+  "title": "When Search Becomes Memory: Accelerating Robot Design Discovery with Self-Evolving Skills",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "transfer-learning"
+  ],
+  "paper_id": "02b07a83362e80144a86f9dd",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.25832v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.25832v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.25832",
+  "source_sha256": "7d7650992e5f97c9f01cc550404bafa282f8a28568ca6fdbda5afb99fb791b7e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to be a proposal generator"
+  }
+}

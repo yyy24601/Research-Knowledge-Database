@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2602.07588",
+  "doi": null,
+  "title": "Unified Biomolecular Trajectory Generation via Pretrained Variational Bridge",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "052784046b2f363be3289ae7",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.07588v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.07588v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.07588",
+  "source_sha256": "bce801f3c0185d936556d39997a02a94f2885be4d63823a5cf36440771ba3a30",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel encoder-decoder architecture for generative dynamics training.",
+    "motivation": "to improve generative dynamics",
+    "novelty": "We propose a novel encoder-decoder architecture that enables consistent use of cross-domain structural knowledge across training stages.",
+    "conclusion": "We propose a novel encoder-decoder architecture that enables consistent use of cross-domain structural knowledge across training stages."
+  }
+}

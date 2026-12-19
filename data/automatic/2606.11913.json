@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2606.11913",
+  "doi": null,
+  "title": "From Content to Knowledge: Lightning Fast Long-Video Understanding with Neural Knowledge Representations",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-compression"
+  ],
+  "paper_id": "0639c31d9f9d999d96ce33b7",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.11913v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.11913v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.11913",
+  "source_sha256": "486bf35ac99345ae9535e50570541bb7ac020a9eeb39f34cacd27f2f31e88519",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel neural knowledge representation for long video understanding.",
+    "research_problem": "A new paradigm for long video understanding",
+    "research_question": "A new paradigm for long video understanding",
+    "motivation": "A new paradigm for long video understanding",
+    "key_insight": "A new paradigm for long video understanding",
+    "contributions": "A new paradigm for long video understanding",
+    "methodology": "A new paradigm for long video understanding",
+    "key_findings": "A novel agentic knowledge distillation process"
+  }
+}

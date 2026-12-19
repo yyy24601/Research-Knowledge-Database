@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2602.14147",
+  "doi": null,
+  "title": "LaViDa-R1: Advancing Reasoning for Unified Multimodal Diffusion Language Models",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "02a5e87d10af381e7b10cf52",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.14147v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.14147v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.14147",
+  "source_sha256": "dba3e74074085c117f32bbebc83f0b822f0a88153c1a8419d5794854d2699a31",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose LaViDa-R1 as a multimodal, general-purpose reasoning dLLM.",
+    "research_problem": "We propose LaViDa-R1",
+    "research_question": "We propose LaViDa-R1",
+    "motivation": "To extend the existing dLLM to multimodal understanding and generation tasks.",
+    "novelty": "We propose LaViDa-R1 a multimodal, general-purpose reasoning dLLM.",
+    "conclusion": "We propose LaViDa-R1",
+    "research_gap": "We propose LaViDa-R1",
+    "methodology": "We propose LaViDa-R1",
+    "key_findings": "We propose LaViDa-R1"
+  }
+}

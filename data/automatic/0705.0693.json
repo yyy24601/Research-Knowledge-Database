@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "0705.0693",
+  "doi": null,
+  "title": "Learning to Bluff",
+  "year": 2007,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "1fc85b89071e29a397dfc7dc",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/0705.0693v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/0705.0693v1",
+  "source_provider": "arxiv",
+  "source_identifier": "0705.0693",
+  "source_sha256": "e813b30a8986ce9bf0c24f6fbb9b6855876bebd47e7e21fd11d5f7271ba772fc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A neural network agent intelligence algorithm is used to learn to bluff its opponents.",
+    "novelty": "The very nature of bluffing is even open for debate",
+    "conclusion": "bluffing is often viewed as an act of maximising returns through an effective statistical optimisation",
+    "methodology": "tee dee lambda learning algorithm"
+  }
+}

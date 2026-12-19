@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2601.22975",
+  "doi": null,
+  "title": "Golden Goose: A Simple Trick to Synthesize Unlimited RLVR Tasks from Unverifiable Internet Text",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "064639b964268a0606f81d81",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.22975v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.22975v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.22975",
+  "source_sha256": "0e7d3b2f66f00b07f5f425ee4027a350c6984abb6d867151b62a34f6b2dc6811",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To overcome bottlenecks in RL training"
+  }
+}

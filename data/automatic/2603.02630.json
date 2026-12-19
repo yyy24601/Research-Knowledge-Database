@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2603.02630",
+  "doi": null,
+  "title": "MASPOB: Bandit-Based Prompt Optimization for Multi-Agent Systems with Graph Neural Networks",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "059f255b5198af6eb61cebf7",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.02630v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.02630v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.02630",
+  "source_sha256": "2cf39142e115c2888d8161a14b8ea14d82a0e8a0bb99a0ad5a68b730832c4ef0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel sample-efficient framework for multi-agent system prompt optimization via bandits.",
+    "motivation": "to optimize multi-agent systems",
+    "novelty": "MASPOB balances exploration and exploitation, maximizing gains within a strictly limited budget.",
+    "conclusion": "MASPOB achieves state-of-the-art performance, consistently outperforming existing baselines.",
+    "key_findings": "MASPOB achieves state-of-the-art performance, consistently outperforming existing baselines"
+  }
+}

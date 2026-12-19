@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "0705.2310",
+  "doi": null,
+  "title": "On-Line Condition Monitoring using Computational Intelligence",
+  "year": 2007,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "ec9af7c7ea6c5cf221c8cc2f",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/0705.2310v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/0705.2310v1",
+  "source_provider": "arxiv",
+  "source_identifier": "0705.2310",
+  "source_sha256": "2eece67e6b6adf7ad2c901ea6ad08011424584246d18815a08ed9d87ea90e1e8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A framework for bushing condition monitoring.",
+    "research_problem": "bushing condition monitoring frameworks",
+    "research_question": "if the bushing is faulty or not",
+    "motivation": "A framework for bushing condition monitoring",
+    "conclusion": "The framework is able to adapt to new classes that are introduced by incoming data.",
+    "key_insight": "A bushing condition monitoring framework",
+    "contributions": "A framework for bushing condition monitoring",
+    "methodology": "A bushing condition monitoring framework"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2601.22156",
+  "doi": null,
+  "title": "Hybrid Linear Attention Done Right: Efficient Distillation and Effective Architectures for Extremely Long Contexts",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-compression"
+  ],
+  "paper_id": "05dab0e6db4943fb524e6109",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.22156v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.22156v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.22156",
+  "source_sha256": "5d46b912655807587fdb023da7a5e2f3997bff3f29f797489c533c6567688b4a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We present HALO, a pipeline for distilling Transformer models into RNN-attention hybrid models.",
+    "motivation": "to improve long-context modeling",
+    "novelty": "The Qwen3 series is a hybrid architecture with superior long-context performance and efficiency."
+  }
+}

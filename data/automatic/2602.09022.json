@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2602.09022",
+  "doi": null,
+  "title": "WorldCompass: Reinforcement Learning for Long-Horizon World Models",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "0360138b7d4caca550313ab0",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.09022v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.09022v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.09022",
+  "source_sha256": "aecfdcc23f00e272ab6832712049a2f93c108717b441dde12055d8e9b4682944",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to \"steer\" the world model's exploration",
+    "conclusion": "The WorldCompass framework improves interaction accuracy and visual fidelity across various scenarios.",
+    "contributions": "WorldCompass significantly improves interaction accuracy and visual fidelity across various scenarios"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "0705.1757",
+  "doi": null,
+  "title": "Scalability and Optimisation of a Committee of Agents Using Genetic Algorithm",
+  "year": 2007,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "481d8dbca087f6d41b52e021",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/0705.1757v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/0705.1757v1",
+  "source_provider": "arxiv",
+  "source_identifier": "0705.1757",
+  "source_sha256": "91d9237dd14862667cde8a369b75c082d4946506ce8b21b8a962b5ef6b2a7de6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to simulate the stock market",
+    "novelty": "No player has a monopolistic advantage"
+  }
+}

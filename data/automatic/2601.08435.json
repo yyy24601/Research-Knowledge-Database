@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2601.08435",
+  "doi": null,
+  "title": "Fine-Mem: Fine-Grained Feedback Alignment for Long-Horizon Memory Management",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "046fb21073fa560a0979175d",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.08435v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.08435v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.08435",
+  "source_sha256": "97c1aa37b31664af5a10d8e35edfcf84c3375cd1bf07276ba50524e1e939e7d1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A unified framework designed for fine-grained feedback alignment",
+    "conclusion": "Fine-Mem is a unified framework designed for fine-grained feedback alignment",
+    "research_gap": "A unified framework designed for fine-grained feedback alignment"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2602.02103",
+  "doi": null,
+  "title": "How Far Ahead Do LLMs Plan? Uncovering the Latent Horizon in Chain-of-Thought Reasoning",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "012fc9f0f08ba14ec1830593",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.02103v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.02103v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.02103",
+  "source_sha256": "d8c691f8379ff5f532340223d77c0362a4c7c005213fff9bd0622d929ca98e01",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Latent planning strength of Large Language Models",
+    "research_question": "Latent planning strength of Large Language Models",
+    "novelty": "Latent planning strength of Large Language Models",
+    "key_insight": "Latent planning strength of Large Language Models",
+    "key_findings": "LLMs exhibit a myopic horizon"
+  }
+}

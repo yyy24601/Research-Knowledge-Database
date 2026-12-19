@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2605.28066",
+  "doi": null,
+  "title": "PromptEmbedder: Efficient and Transferable Text Embedding via Dual-LLM Soft Prompting",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-learning"
+  ],
+  "paper_id": "038637807533899354bb21c7",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.28066v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.28066v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.28066",
+  "source_sha256": "99d424321e81e502ebfbe7a6d4013524df92fc8866f8a9560b8e2669698fa3ab",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To address bottlenecks in computational efficiency and cross-architecture transferability"
+  }
+}

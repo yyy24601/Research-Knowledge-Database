@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2605.29716",
+  "doi": null,
+  "title": "NaRA: Noise-Aware LoRA for Parameter-Efficient Fine-Tuning of Diffusion LLMs",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "017cd669307eb8635ae6bea5",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.29716v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.29716v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.29716",
+  "source_sha256": "f68643af66da4089b4e77e155dd79ac00bd50746d73e3a58940f47402c8f5090",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Noise-aware Low-Rank Adaptation (NaRA) is a novel architecture for noise-agnostic generative models.",
+    "research_problem": "Noise-aware Low-Rank Adaptation",
+    "research_question": "Noise-aware Low-Rank Adaptation",
+    "motivation": "Noise-aware Low-Rank Adaptation",
+    "novelty": "Noise-aware Low-Rank Adaptation",
+    "conclusion": "Noise-aware Low-Rank Adaptation",
+    "research_gap": "Noise-aware Low-Rank Adaptation",
+    "key_insight": "Noise-aware Low-Rank Adaptation",
+    "contributions": "Noise-aware Low-Rank Adaptation",
+    "methodology": "Noise-aware Low-Rank Adaptation",
+    "key_findings": "Noise-aware Low-Rank Adaptation"
+  }
+}

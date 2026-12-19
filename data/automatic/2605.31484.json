@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2605.31484",
+  "doi": null,
+  "title": "Balanced LoRA: Removing Parameter Invariance to Accelerate Convergence",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "05fedbbadbd8b51a31ca66d0",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.31484v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.31484v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.31484",
+  "source_sha256": "0483e42d368e816306a9df9b961939bc523298031e4ebd2a1c8d0ac8598f88f7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Balanced Low-Rank Adaptation",
+    "research_question": "We propose Balanced Low-Rank Adaptation (BaLoRA)",
+    "motivation": "to improve the performance of low-rank adapted loss models",
+    "novelty": "Balanced Low-Rank Adaptation",
+    "key_insight": "Balanced Low-Rank Adaptation",
+    "contributions": "Balanced Low-Rank Adaptation",
+    "methodology": "Balanced Low-Rank Adaptation",
+    "key_findings": "Balanced Low-Rank Adaptation (BaLoRA) converges faster than standard LoRA"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "1005.5305",
+  "doi": null,
+  "title": "Growth-induced mass flows in fungal networks",
+  "year": 2010,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "c91231b2373f7beff6c02f66",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/1005.5305v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1005.5305v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1005.5305",
+  "source_sha256": "3d3d9861f6a84683f30d320dcdaf3ad1c919c0c321a81a895687a689bb2dcda0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "The development of efficient, adaptive, biological transport networks",
+    "motivation": "to develop efficient, adaptive, biological transport networks",
+    "key_insight": "The coupling of growth and mass flow",
+    "contributions": "The development of efficient, adaptive, biological transport networks"
+  }
+}

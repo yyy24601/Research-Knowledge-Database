@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "0704.3453",
+  "doi": null,
+  "title": "An Adaptive Strategy for the Classification of G-Protein Coupled Receptors",
+  "year": 2007,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "13116e87fcf7f729df9729ae",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/0704.3453v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/0704.3453v1",
+  "source_provider": "arxiv",
+  "source_identifier": "0704.3453",
+  "source_sha256": "87dfcab89375c5ddce3c2a54d0602ce6f2062a32bd81e745f2826443a59c83ec",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "This paper is a paper on the introduction of incremental learning for bioinformatics.",
+    "motivation": "to introduce incremental learning for bioinformatics",
+    "methodology": "A neural network or support vector machine"
+  }
+}

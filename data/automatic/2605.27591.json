@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2605.27591",
+  "doi": null,
+  "title": "Gradient Transformer: Learning to Generate Updates for LLMs",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-compression"
+  ],
+  "paper_id": "05093f1cf9b64ec47764e448",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.27591v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.27591v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.27591",
+  "source_sha256": "0aeb093db6dc6f26ffd8287e4f289edb6dd4507b1138cb3d690c2d23fb69ddcd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve language modeling performance and cost-efficiency"
+  }
+}

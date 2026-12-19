@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2601.07698",
+  "doi": null,
+  "title": "Stress-Testing Emotional Support Models: Moving from Homogeneous to Diverse Help Seekers",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "00ae6da582ca5c7562464577",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.07698v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.07698v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.07698",
+  "source_sha256": "28dd7cced458761bddd8525503ad7adeeda8033ed55fc001fe871c3e7b0da2fe",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to provide a more faithful and stress-tested evaluation for emotional support chatbots",
+    "novelty": "Our approach achieves superior profile adherence and behavioral diversity compared to existing approaches",
+    "contributions": "A controllable seeker simulator driven by nine psychological and linguistic features"
+  }
+}

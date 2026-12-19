@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "0901.0597",
+  "doi": null,
+  "title": "On the Optimal Convergence Probability of Univariate Estimation of Distribution Algorithms",
+  "year": 2009,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "52e7659ecc1ddcda9cdf06b4",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/0901.0597v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/0901.0597v4",
+  "source_provider": "arxiv",
+  "source_identifier": "0901.0597",
+  "source_sha256": "ef2de696e9b30b8ac49866d9a683e2ab250c2c448ce1b7e1acfa7de2bcc6366f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to obtain bounds on the probability of convergence to the optimal solution",
+    "novelty": "cGA and Population Based Incremental Learning"
+  }
+}

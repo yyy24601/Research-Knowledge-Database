@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2602.10997",
+  "doi": "10.1109/icra57385.2026.11697450",
+  "title": "Multi-Task Reinforcement Learning of Drone Aerobatics by Exploiting Geometric Symmetries",
+  "year": 2026,
+  "venue": "ICRA",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "059ce5bdfde56d2e465eeeff",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.10997v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.10997v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.10997",
+  "source_sha256": "9f2d7b6ff9b596831c6fb1f747721d20d834fa06f38eb2d210d83b56d82f8256",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "GEAR achieves both efficiency and flexibility in learning diverse aerobatic maneuvers",
+    "contributions": "GEAR achieves both efficiency and flexibility in learning diverse aerobatic maneuvers"
+  }
+}

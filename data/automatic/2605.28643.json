@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2605.28643",
+  "doi": null,
+  "title": "GraphLit: Learning Text-Enriched Dynamic Character Network Representations for Literary Study",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "055f5d8af9d2d0cabc0eda91",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.28643v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.28643v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.28643",
+  "source_sha256": "e924619ba345603ae657ea96155658a726eac556a4b787f2a19d678c1498f71b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A self-supervised learning framework for novel character representations",
+    "novelty": "GraphLit improves over text-only, graph-only and prior hybrid baselines",
+    "key_findings": "GraphLit improves over text-only, graph-only and prior hybrid baselines"
+  }
+}

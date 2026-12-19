@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2508.09945",
+  "doi": null,
+  "title": "VisCodex: Unified Multimodal Code Generation via Merging Vision and Coding Models",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "03cdac1ed0cb883b4ca27ca1",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2508.09945v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.09945v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.09945",
+  "source_sha256": "6ad51b06b79b02aa72197ee77a402a7c8a3c3848b23d3e2ff7b617d991e4372a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to empower multimodal code generation abilities"
+  }
+}

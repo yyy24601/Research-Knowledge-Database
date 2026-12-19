@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "0709.3965",
+  "doi": null,
+  "title": "Evolving Classifiers: Methods for Incremental Learning",
+  "year": 2007,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "a87a3bfbc7457d757ba8a7c8",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/0709.3965v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/0709.3965v2",
+  "source_provider": "arxiv",
+  "source_identifier": "0709.3965",
+  "source_sha256": "de7862c47b7f97df996921b4317106928c5d13faf9a12b68b522cb8a799b7b0a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A comparison of incremental learning algorithms and ILUGA.",
+    "research_problem": "A comparison between Learn++ and ILUGA",
+    "research_question": "A comparison between Learn++ and ILUGA",
+    "motivation": "to compare Learn++ and ILUGA",
+    "novelty": "A comparison between Learn++ and ILUGA",
+    "conclusion": "A comparison between Learn++ and ILUGA",
+    "key_insight": "A comparison between Learn++ and ILUGA",
+    "methodology": "Learning Using Genetic Algorithm",
+    "key_findings": "A comparison between Learn++ and ILUGA"
+  }
+}
