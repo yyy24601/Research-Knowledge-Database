@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2605.05133",
+  "doi": null,
+  "title": "Transformed Latent Variable Multi-Output Gaussian Processes",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "bayesian-learning"
+  ],
+  "paper_id": "15f53a787e9c72b3f5297887",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.05133v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.05133v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.05133",
+  "source_sha256": "b0200f7f2eefcffc6b1a071e6d854637c1f7a76bc3216b59b5ab639f3fa14cad",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Scalable Multi-Output Gaussian Processes",
+    "research_question": "We propose the Transformed Latent Variable MOGP (T-LVMOGP)",
+    "motivation": "To scale multi-output Gaussian processes to a massive number of outputs",
+    "novelty": "We propose the Transformed Latent Variable MOGP (T-LVMOGP)",
+    "conclusion": "We propose the Transformed Latent Variable MOGP (T-LVMOGP)",
+    "research_gap": "We propose the Transformed Latent Variable MOGP (T-LVMOGP)",
+    "key_insight": "Transformed Latent Variable MOGP",
+    "contributions": "Transformed Latent Variable MOGP",
+    "key_findings": "We propose the Transformed Latent Variable MOGP (T-LVMOGP)"
+  }
+}

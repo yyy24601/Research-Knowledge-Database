@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2607.13432",
+  "doi": null,
+  "title": "Local Redundancy: An Information-Theoretic Measure of Plasticity from Synthetic Memorization",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "transfer-learning"
+  ],
+  "paper_id": "14843910addfdfe9d92c01cb",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2607.13432v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.13432v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.13432",
+  "source_sha256": "d2c60bbf66e6b103826cb7e060d9139d9d2da4bf2221fcab45231865f4b0936b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the performance of continuous and transfer learning",
+    "novelty": "Local redundancy predicts downstream performance better than existing measures",
+    "conclusion": "Local redundancy predicts downstream performance better than existing measures",
+    "contributions": "Local redundancy predicts downstream performance better than existing measures",
+    "key_findings": "Local redundancy predicts downstream performance better than existing measures"
+  }
+}

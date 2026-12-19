@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2509.19078",
+  "doi": null,
+  "title": "Diffusion Bridge Variational Inference for Deep Gaussian Processes",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "bayesian-learning"
+  ],
+  "paper_id": "076d2d7ce50b3f10fd55a1df",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2509.19078v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.19078v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.19078",
+  "source_sha256": "5daf3d4796a2e72f91c1f25991049fed9ebd56c4d1e2b26be2f985e3d17e7211",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Denoising diffusion variational inference",
+    "research_question": "We propose Diffusion Bridge Variational Inference (DBVI) for scalable inference in large-scale DGPs.",
+    "motivation": "a principled extension of DDVI",
+    "novelty": "We propose Diffusion Bridge Variational Inference (DBVI) for scalable inference in large-scale DGPs.",
+    "conclusion": "We propose Diffusion Bridge Variational Inference (DBVI) for scalable inference in large-scale DGPs.",
+    "research_gap": "Denoising diffusion variational inference",
+    "key_insight": "Diffusion Bridge Variational Inference",
+    "contributions": "Diffusion Bridge Variational Inference",
+    "methodology": "A principled extension of DDVI",
+    "key_findings": "We propose Diffusion Bridge Variational Inference (DBVI) for scalable inference in large-scale DGPs."
+  }
+}

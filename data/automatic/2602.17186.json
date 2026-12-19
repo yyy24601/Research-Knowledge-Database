@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2602.17186",
+  "doi": null,
+  "title": "Focusing Where Vision Matters: Selective Training for Large Vision Language Models via Visual Information Gain",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "1300b07fed9dd50fc1d8e67e",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.17186v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.17186v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.17186",
+  "source_sha256": "1ecbe77c4e7717d80085c738de6b0ebeb26c3c95c5820baf2f299b804d943a2b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a visual information gain-guided selective training scheme that prioritizes high-VIG samples and tokens."
+  }
+}

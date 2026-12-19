@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2604.16391",
+  "doi": null,
+  "title": "Disentangled Robot Learning via Separate Forward and Inverse Dynamics Pretraining",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "1174d1f3e70289d6b4dff22b",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2604.16391v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.16391v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.16391",
+  "source_sha256": "c05657429467f2dfb0eac7258b0635fda39e33dd98a6e618db3547b019c19ace",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "key_findings": "DeFI achieves state-of-the-art performance on CALVIN ABC-D and SimplerEnv"
+  }
+}

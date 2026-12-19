@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2601.10029",
+  "doi": null,
+  "title": "PaperScout: An Autonomous Agent for Academic Paper Search with Process-Aware Sequence-Level Policy Optimization",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "076d7324d925e001396092aa",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.10029v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.10029v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.10029",
+  "source_sha256": "ad7c4767408445277b3ab0d1bee24d71ddf2def24a39a6f825e445223dfa620d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the quality of paper search",
+    "contributions": "Proximal Sequence Policy Optimization",
+    "key_findings": "Proximal Sequence Policy Optimization"
+  }
+}

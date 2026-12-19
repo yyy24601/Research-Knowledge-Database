@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2601.17858",
+  "doi": null,
+  "title": "MergeMix: Optimizing Mid-Training Data Mixtures via Learnable Model Merging",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "07e84a3f63261c6462641dd1",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.17858v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.17858v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.17858",
+  "source_sha256": "5d304c97148197f4eda1be8de2b97c056a1d0c0e1d6d8863c6086f52c5f6c3e2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to optimize data mixtures"
+  }
+}

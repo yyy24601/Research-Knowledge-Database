@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2510.25983",
+  "doi": null,
+  "title": "Contrastive Predictive Coding Done Right for Mutual Information Estimation",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "07b93e0a7d85760c2f0f8d17",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2510.25983v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.25983v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.25983",
+  "source_sha256": "ab90836004e23760c525a0752d4e7dd361e7a696d5aa56bdb896a5b7d1204f18",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a simple modification to the InfoNCE objective for accurate mutual information estimation.",
+    "research_problem": "Abstract: We propose a simple modification to the InfoNCE objective, which is a plug-in MI estimator with significantly reduced bias.",
+    "motivation": "A simple modification to the InfoNCE objective",
+    "novelty": "A simple modification of InfoNCE-anchor for accurate MI estimation",
+    "conclusion": "We propose a simple modification to the InfoNCE objective, InfoNCE-anchor, for accurate MI estimation.",
+    "key_insight": "A simple modification to the InfoNCE objective",
+    "contributions": "A simple modification to the InfoNCE objective for accurate MI estimation",
+    "methodology": "A simple modification, InfoNCE-anchor"
+  }
+}

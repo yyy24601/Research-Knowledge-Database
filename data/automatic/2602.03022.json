@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2602.03022",
+  "doi": null,
+  "title": "STAR: Similarity-guided Teacher-Assisted Refinement for Super-Tiny Function Calling Models",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-compression"
+  ],
+  "paper_id": "10a47960879027fdae806071",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.03022v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.03022v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.03022",
+  "source_sha256": "d979979c91f2deceeaaeb7ac808f81fe2040a506ff6ce92d2c5e333fa17dbaed",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "STAR: Similarity-guided Teacher-Assisted Refinement",
+    "research_question": "STAR: Similarity-guided Teacher-Assisted Refinement",
+    "motivation": "STAR: Similarity-guided Teacher-Assisted Refinement",
+    "novelty": "STAR: Similarity-guided Teacher-Assisted Refinement",
+    "conclusion": "STAR: Similarity-guided Teacher-Assisted Refinement",
+    "research_gap": "STAR: Similarity-guided Teacher-Assisted Refinement",
+    "key_insight": "STAR: Similarity-guided Teacher-Assisted Refinement",
+    "contributions": "STAR: Similarity-guided Teacher-Assisted Refinement",
+    "key_findings": "STAR: Similarity-guided Teacher-Assisted Refinement"
+  }
+}

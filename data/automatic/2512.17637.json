@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2512.17637",
+  "doi": null,
+  "title": "About Time: Model-free Reinforcement Learning with Timed Reward Machines",
+  "year": 2026,
+  "venue": "IJCAI",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "108fbc6c4ffe8087c5d1aa0a",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2512.17637v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.17637v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.17637",
+  "source_sha256": "72091a651ebfaf763d29b23c8a85ccdf9a5c7367c9e4a9225a66d30e6af49168",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose timed reward machines (TRMs) for learning optimal policies with timed automata.",
+    "research_problem": "We propose timed reward machines (TRMs) that incorporate timing constraints into the reward structure.",
+    "motivation": "We propose timed reward machines (TRMs) that incorporate timing constraints into the reward structure.",
+    "novelty": "We propose timed reward machines (TRMs) that incorporate timing constraints into the reward structure.",
+    "conclusion": "We propose timed reward machines (TRMs) that incorporate timing constraints into the reward structure.",
+    "research_gap": "We propose timed reward machines (TRMs) that incorporate timing constraints into the reward structure.",
+    "contributions": "We propose timed reward machines (TRMs) that incorporate timing constraints into the reward structure.",
+    "methodology": "We propose timed reward machines (TRMs) that incorporate timing constraints into the reward structure.",
+    "key_findings": "We propose timed reward machines (TRMs) that incorporate timing constraints into the reward structure."
+  }
+}

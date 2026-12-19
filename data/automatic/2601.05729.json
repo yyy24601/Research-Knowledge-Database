@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2601.05729",
+  "doi": null,
+  "title": "TAGRPO: Boosting GRPO on Image-to-Video Generation with Direct Trajectory Alignment",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "10a48a4b21bbe28917b6757b",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.05729v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.05729v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.05729",
+  "source_sha256": "4897e9d12ee181afcd6a152dc1b91bcb117045a9bc25325efb8cfed089ef8f8e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "TAGRPO is a robust post-training framework for image-to-video models inspired by contrastive learning.",
+    "motivation": "to improve image-to-video generation",
+    "conclusion": "TAGRPO achieves significant improvements over DanceGRPO in I2V generation"
+  }
+}

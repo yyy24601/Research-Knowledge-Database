@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2509.23582",
+  "doi": null,
+  "title": "RobuQ: Pushing DiTs to W1.58A2 via Robust Activation Quantization",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "06699d439900d6b8e4442adc",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2509.23582v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.23582v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.23582",
+  "source_sha256": "bea12f6eb8345ad5b0b225124fca3c6c4c7e7cc0297194f169c885003b3eebbd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "RobuQ is a systematic QAT framework for Diffusion Transformers.",
+    "motivation": "to address the primary bottleneck for pushing DiTs to extremely low-bit settings"
+  }
+}

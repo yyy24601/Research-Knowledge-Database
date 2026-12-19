@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2506.05233",
+  "doi": null,
+  "title": "MesaNet: Sequence Modeling by Locally Optimal Test-Time Training",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "12fe7d5da335a15f3184fe71",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2506.05233v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.05233v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.05233",
+  "source_sha256": "6cf2f422accf5b81208acc75e0b5d6b603bed3e1d994d9cd59e411c2eea5bfd8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "recurrent neural network model"
+  }
+}

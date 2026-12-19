@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2601.23064",
+  "doi": null,
+  "title": "HierLoc: Hyperbolic Entity Embeddings for Hierarchical Visual Geolocation",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "11b8103d51b5f45511c7297c",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.23064v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.23064v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.23064",
+  "source_sha256": "4253019e4f27d0d5fd458b3602ccb560548dbbfc4d6ea6fa8965c5724cad7d45",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A hierarchical representation of geolocation that enables interpretable predictions and efficient inference with 240k entity embeddings.",
+    "research_problem": "A hierarchical representation of geographic entities embedded in hyperbolic space",
+    "research_question": "A hierarchical representation of geographic entities embedded in Hyperbolic space",
+    "motivation": "A new state-of-the-art performance",
+    "conclusion": "A Hierarchical Geolocation Approach",
+    "research_gap": "A hierarchical representation of geographic entities embedded in hyperbolic space",
+    "key_insight": "A hierarchical representation of geographic entities embedded in hyperbolic space",
+    "contributions": "A Hierarchical Geolocation Approach",
+    "key_findings": "A hierarchical representation of geographic entities embedded in hyperbolic space"
+  }
+}

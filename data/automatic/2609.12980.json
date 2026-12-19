@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2609.12980",
+  "doi": "10.1609/aaaiss.v10i1.43479",
+  "title": "Transpilation-Aware Runtime Prediction for Noisy Quantum Circuit Simulation",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "11c84b58459f1f6b5969eb9b",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2609.12980v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.12980v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.12980",
+  "source_sha256": "bd8e54b9f50b0a6e5d768121098eb11097144ba593e4843ba8d5073c5270d87b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_gap": "A benchmark pool of 1,402 unique circuits"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2606.13671",
+  "doi": null,
+  "title": "Understanding Truncated Positional Encodings for Graph Neural Networks",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "114eaf4b920f5ac52464e7fe",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.13671v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.13671v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.13671",
+  "source_sha256": "54108641464b69a5ab6a3a826894a0761babb265c1c2c3dd227d7b3f9b3b19b8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We study the properties of truncated positional encodings.",
+    "research_problem": "We initiate the study of these truncated PEs",
+    "research_question": "Theoretical properties of truncated PEs",
+    "motivation": "to explore the theoretical properties of positional encodings",
+    "novelty": "Theoretical properties of truncated PEs",
+    "research_gap": "Theoretical properties of truncated PEs",
+    "key_insight": "truncated variants of positional encodings",
+    "contributions": "Theoretical properties of truncated positional encodings",
+    "methodology": "truncated variants of positional encodings",
+    "key_findings": "We study truncated spectral PEs"
+  }
+}

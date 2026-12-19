@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2605.29715",
+  "doi": null,
+  "title": "User-Aware Active Knowledge Acquisition for Emotional Support Dialogue",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "14d1685568e2e644c358fc5f",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.29715v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.29715v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.29715",
+  "source_sha256": "5b2f5a788e0472217dc01fbb2652a1e1ae764f802ff5fede357d1c006cef5ebb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "User-Aware Active Knowledge Acquisition",
+    "research_question": "User-Aware Active Knowledge Acquisition",
+    "motivation": "User-Aware Active Knowledge Acquisition",
+    "novelty": "User-Aware Active Knowledge Acquisition",
+    "conclusion": "User-Aware Active Knowledge Acquisition",
+    "key_insight": "User-Aware Active Knowledge Acquisition",
+    "contributions": "User-Aware Active Knowledge Acquisition",
+    "methodology": "User-Aware Active Knowledge Acquisition",
+    "key_findings": "User-Aware Active Knowledge Acquisition"
+  }
+}

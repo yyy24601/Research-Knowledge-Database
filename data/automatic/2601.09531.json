@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2601.09531",
+  "doi": null,
+  "title": "Bipartite Mode Matching for Vision Training Set Search from a Hierarchical Data Server",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "136ee496bc5854d936ca5b72",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.09531v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.09531v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.09531",
+  "source_sha256": "b264e18004eb7f36f493aa4278b08d3ae743952541175f9752941aac0da3fc8e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a hierarchical data server and a bipartite mode matching algorithm to optimize the structure of the data server.",
+    "research_problem": "A hierarchical data server with a bipartite mode matching algorithm",
+    "motivation": "to improve the model performance",
+    "conclusion": "We propose a hierarchical data server and a bipartite mode matching algorithm to optimize the structure of the data server.",
+    "research_gap": "A hierarchical data server and a bipartite mode matching algorithm",
+    "key_insight": "Bipartite mode matching algorithm",
+    "contributions": "We propose a hierarchical data server and a bipartite mode matching algorithm to optimize the structure of the data server.",
+    "methodology": "A hierarchical data server, together with a bipartite mode matching algorithm",
+    "key_findings": "We propose a hierarchical data server and a bipartite mode matching algorithm to optimize the structure of the data server."
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2602.08404",
+  "doi": null,
+  "title": "TEAM: Temporal-Spatial Consistency Guided Expert Activation for MoE Diffusion Language Model Acceleration",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "14d911d7eda0e0fb1b39a087",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.08404v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.08404v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.08404",
+  "source_sha256": "67fcb531feb95c3098a9a3ca0063328036eb91c9231e66f159ef96d3b70c42f7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose TEAM, a plug-and-play framework that accelerates Mixture-of-Experts dLLMs by enabling more accepted tokens with fewer activated experts."
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2601.08282",
+  "doi": null,
+  "title": "D$^2$Plan: Dual-Agent Dynamic Global Planning for Complex Retrieval-Augmented Reasoning",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "1418c6cd237cba1d3947d34d",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.08282v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.08282v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.08282",
+  "source_sha256": "908365bbc24923fd0e05f626f2b937a883cfa4503efac869ec49f9a05f16412b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve search-augmented reasoning"
+  }
+}

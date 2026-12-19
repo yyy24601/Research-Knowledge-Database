@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2604.23267",
+  "doi": null,
+  "title": "Fine-tuning vs. In-context Learning in Large Language Models: A Formal Language Learning Perspective",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "11d2bc76f6acc1b72688bce4",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2604.23267v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.23267v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.23267",
+  "source_sha256": "e2055585dce13fb7b2ab0700839ee3baa7ddc7d18aed2bbdabba7d19a9dab5ad",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "formal language learning task",
+    "motivation": "to provide a rigorous comparison of language learning modes",
+    "key_insight": "formal language learning task",
+    "contributions": "The promise of formal languages as a controlled testbed for evaluating large language models",
+    "methodology": "formal language learning task"
+  }
+}

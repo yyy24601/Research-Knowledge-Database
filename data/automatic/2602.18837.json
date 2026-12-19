@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2602.18837",
+  "doi": null,
+  "title": "L2G-Net: Local to Global Spectral Graph Neural Networks via Cauchy Factorizations",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "1486523009dacc09151043bf",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.18837v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.18837v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.18837",
+  "source_sha256": "64be91729b2ff42e6b8eb2fd88436c18c24533cefdbb421ecb0c91b18a8d98b8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "contributions": "We propose a new class of spectral GNNs, termed L2G-Net"
+  }
+}

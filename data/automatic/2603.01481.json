@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2603.01481",
+  "doi": null,
+  "title": "Harmonizing Dense and Sparse Signals in Multi-turn RL: Dual-Horizon Credit Assignment for Industrial Sales Agents",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "10d9d8d80904ba0321329193",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.01481v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.01481v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.01481",
+  "source_sha256": "292fe5f61263977964ab3610a109860863f566cfbc149434e36d88401cd89308",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Dual-Horizon Credit Assignment (DuCA) is a framework that disentangles optimization across time scales.",
+    "research_problem": "Dual-Horizon Credit Assignment",
+    "research_question": "Dual-Horizon Credit Assignment",
+    "motivation": "to optimize large language models for industrial sales",
+    "novelty": "Dual-Horizon Credit Assignment",
+    "conclusion": "Dual-Horizon Credit Assignment (DuCA) outperforms the state-of-the-art GRPO baseline",
+    "key_insight": "Dual-Horizon Credit Assignment",
+    "contributions": "Dual-Horizon Credit Assignment",
+    "methodology": "Dual-Horizon Credit Assignment",
+    "key_findings": "Dual-Horizon Credit Assignment"
+  }
+}

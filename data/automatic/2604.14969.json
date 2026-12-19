@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2604.14969",
+  "doi": null,
+  "title": "Discovering Novel LLM Experts via Task-Capability Coevolution",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "10b6c7c7cd6424ffbb5bb231",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2604.14969v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.14969v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.14969",
+  "source_sha256": "f2d93ddd5bc36f40f6946ad31c5aac5f8547e26340b9c262914db39987e95de8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Coevolution to large language model discovery",
+    "key_findings": "Coevolution can discover models with increasingly novel skills in a single run"
+  }
+}

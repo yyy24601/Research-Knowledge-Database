@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2602.09953",
+  "doi": null,
+  "title": "ATTNPO: Attention-Guided Process Supervision for Efficient Reasoning",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "10426b8b7f26960df1dccad2",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.09953v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.09953v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.09953",
+  "source_sha256": "18c82b9d4ffbdeb4812e87ac7e08cbd237889e8ef0f8b406c390eefaca8973da",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "key_findings": "ATTNPO significantly reduces reasoning length while significantly improving performance across 9 benchmarks"
+  }
+}

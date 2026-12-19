@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2609.03330",
+  "doi": null,
+  "title": "Less Is Moral: A CHARMing Framework for Moral Foundations Detection in Endorsement Behaviour",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "147542b9228601d7f98ac723",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2609.03330v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.03330v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.03330",
+  "source_sha256": "490588555938510ae431ef3f30d2579f0e97ee53cd557a37fac1e63822db0dd4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "CHARM provides a practical tool for studying the spread of morally charged misinformation",
+    "contributions": "CHARM provides a practical tool for studying the spread of morally charged misinformation"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2602.16125",
+  "doi": null,
+  "title": "On the Power of Source Screening for Learning Shared Feature Extractors",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-learning"
+  ],
+  "paper_id": "1543a603cab7cb6f8f67ea9f",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.16125v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.16125v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.16125",
+  "source_sha256": "c74d1b4bdd7cf7874df7ce92aa1fe2d3245b954dd7608fe9fd698789e2a8f407",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a method for identifying informative subsets of data that can be trained jointly to achieve optimal representation learning.",
+    "research_problem": "A problem of which data sources should be learned jointly",
+    "motivation": "to learn with shared representation",
+    "novelty": "We propose a method for identifying informative subpopulations of data, and propose a method for identifying such subpopulations.",
+    "conclusion": "We propose a method for identifying informative subpopulations of data and demonstrate their effectiveness in achieving minimax optimality.",
+    "research_gap": "A good collection of sources",
+    "key_insight": "A good collection of sources",
+    "contributions": "Learning with shared representation",
+    "methodology": "A method for identifying informative subpopulations of data"
+  }
+}

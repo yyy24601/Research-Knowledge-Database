@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2502.16840",
+  "doi": "10.1145/3770854.3780305",
+  "title": "In-context Learning of Evolving Data Streams with Tabular Foundational Models",
+  "year": 2026,
+  "venue": "KDD",
+  "ccf": null,
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "080604b6207ef61148a50e13",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2502.16840v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.16840v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.16840",
+  "source_sha256": "17a6bdf654c5f9fd07474993b0f318b2c629e3acebb704471e3ad6778eff8465",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to bridge advances from both areas"
+  }
+}

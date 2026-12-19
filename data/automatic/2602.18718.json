@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2602.18718",
+  "doi": null,
+  "title": "Stochastic Gradient Variational Inference with Price's Gradient Estimator from Bures-Wasserstein to Parameter Space",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "bayesian-learning"
+  ],
+  "paper_id": "14bf96b73fbe5bc6c4d5e7e2",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.18718v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.18718v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.18718",
+  "source_sha256": "a20c7dbaf6f5408b598f04c2abd771b03c72d897bc9e41fd64e8a120ae5cc3b7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a stochastic gradient-based variational inference algorithm for estimating the log-density distribution.",
+    "key_insight": "stochastic gradient-based variational inference",
+    "methodology": "stochastic gradient-based variational inference"
+  }
+}

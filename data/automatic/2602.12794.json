@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2602.12794",
+  "doi": null,
+  "title": "SafeFlowMPC: Predictive and Safe Trajectory Planning for Robot Manipulators with Learning-based Policies",
+  "year": 2026,
+  "venue": "ICRA",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "16a2b70bb91cff566b793ae6",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.12794v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.12794v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.12794",
+  "source_sha256": "ccee548b0209a38cf3cbe7fb89cb0416cb56b3e3e56c500ef8dbb8b071a6e531",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to combine the strengths of learning and optimization"
+  }
+}

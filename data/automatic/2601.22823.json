@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2601.22823",
+  "doi": null,
+  "title": "Offline Reinforcement Learning of High-Quality Behaviors Under Robust Style Alignment",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "11ccde9c26cf37149a050539",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.22823v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.22823v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.22823",
+  "source_sha256": "b88692fc0b4a06aa5495cd74280818b04adc153eee75c6b93ec029fb26827d42",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Style-Conditioned Implicit Q-Learning",
+    "motivation": "to optimize task performance while preserving style alignment",
+    "novelty": "superior performance on both objectives compared to prior offline methods",
+    "key_insight": "Style-Conditioned Implicit Q-Learning",
+    "contributions": "Style-Conditioned Implicit Q-Learning",
+    "methodology": "Gated Advantage Weighted Regression",
+    "key_findings": "A unified definition of behavior style"
+  }
+}

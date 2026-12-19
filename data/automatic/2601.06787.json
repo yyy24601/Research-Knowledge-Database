@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2601.06787",
+  "doi": null,
+  "title": "Garbage Attention in Large Language Models: BOS Sink Heads and Sink-aware Pruning",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-compression"
+  ],
+  "paper_id": "0756136c89378ecc98c4ce8b",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.06787v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.06787v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.06787",
+  "source_sha256": "969e9e1cb24690d21bdeb5036e270670a05ec55d215b5b4eefb91b40723a35e6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a pruning strategy that removes high-BOS sink heads.",
+    "research_question": "We propose a pruning strategy that removes high-BOS sink heads.",
+    "motivation": "To identify redundant transformer components",
+    "novelty": "We propose a pruning strategy that removes high-BOS sink heads.",
+    "conclusion": "We propose a pruning strategy that removes high-BOS sink heads.",
+    "key_insight": "A pruning strategy that removes high-BOS sink heads",
+    "contributions": "We propose a pruning strategy that removes high-BOS sink heads",
+    "key_findings": "We propose a pruning strategy that removes high-BOS sink heads"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2601.09269",
+  "doi": null,
+  "title": "RISER: Orchestrating Latent Reasoning Skills for Adaptive Activation Steering",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "0758eb749a29c8a1280488ac",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.09269v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.09269v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.09269",
+  "source_sha256": "be97df934a0c5027b7854298f7fe9bba0aa270389eafbf2cbfc3d8d49ac879cd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "RISER adaptively steers LLM reasoning in activation space"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2601.05547",
+  "doi": null,
+  "title": "VIB-Probe: Detecting and Mitigating Hallucinations in Vision-Language Models via Variational Information Bottleneck",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "07ae01323ec8f04aeae1932c",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.05547v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.05547v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.05547",
+  "source_sha256": "be564389b53467a1126fab6d4b2aee06db41d0e5e569dd4581f6cfac89c61eb8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "The outputs of internal attention heads",
+    "motivation": "to investigate the outputs of internal attention heads",
+    "novelty": "VIB-Probe significantly outperforms existing baselines in both settings"
+  }
+}

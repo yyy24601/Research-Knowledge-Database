@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2606.27527",
+  "doi": null,
+  "title": "Large Language Model Teaches Visual Students: Cross-Modality Transfer of Fine-Grained Conceptual Knowledge",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-compression"
+  ],
+  "paper_id": "125bf0bda30b43bd01c60479",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.27527v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.27527v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.27527",
+  "source_sha256": "b5460372cd04a068b257bbcf5436afe15c5cf57d11263e4dfb8115ddecc81b53",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "LaViD consistently outperforms state-of-the-art visual distillation methods",
+    "key_findings": "LaViD consistently outperforms state-of-the-art visual distillation methods"
+  }
+}

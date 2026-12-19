@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2605.26894",
+  "doi": null,
+  "title": "SIMPC: Learning Self-Induced Mirror-Point Consistency for Unsupervised Point Cloud Denoising",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "distribution-alignment"
+  ],
+  "paper_id": "105b5dbe7838d76fd959d2da",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.26894v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.26894v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.26894",
+  "source_sha256": "d11a6f924512920be2f6e2e169978623dcf09a4f1d9f8b0fd48ee15698a178f2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Self-Induced Mirror-Point Consistency",
+    "motivation": "to learn deterministic correspondences between points and the underlying surface",
+    "novelty": "Self-Induced Mirror-Point Consistency",
+    "key_insight": "Self-Induced Mirror-Point Consistency",
+    "contributions": "Self-Induced Mirror-Point Consistency",
+    "methodology": "Self-Induced Mirror-Point Consistency",
+    "key_findings": "Self-Induced Mirror-Point Consistency"
+  }
+}

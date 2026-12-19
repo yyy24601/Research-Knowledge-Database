@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2506.00859",
+  "doi": null,
+  "title": "FlowNIB: An Information Bottleneck Analysis of Bidirectional vs. Unidirectional Language Models",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "15531b622b6498dc7714e608",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2506.00859v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.00859v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.00859",
+  "source_sha256": "8693d9750cb2ea3affbad92da69ccc4097611f78f18ad0297af357a800b84220",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to explore the effectiveness of bidirectional language models"
+  }
+}
