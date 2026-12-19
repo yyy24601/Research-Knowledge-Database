@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2603.01626",
+  "doi": null,
+  "title": "Towards OOD Generalization in Dynamic Graphs via Causal Invariant Learning",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "61faf79778516aa835e3fcff",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.01626v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.01626v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.01626",
+  "source_sha256": "7da2e4d2ea94a59589deb949513895dde10fbef0b6adc918a9172bf5e8a04a23",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Dynamic graph Causal Invariant Learning",
+    "motivation": "To address the challenges of dynamic graph OOD generalization",
+    "key_insight": "Dynamic graph Causal Invariant Learning",
+    "contributions": "A Dynamic graph Causal Invariant Learning model for OOD generalization",
+    "methodology": "Dynamic graph Causal Invariant Learning"
+  }
+}

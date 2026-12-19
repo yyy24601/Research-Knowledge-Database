@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2602.16802",
+  "doi": null,
+  "title": "References Improve LLM Alignment in Non-Verifiable Domains",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "60888beea7566a5a7e2ef98a",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.16802v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.16802v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.16802",
+  "source_sha256": "7d4417f09380bc0671ebdcd0eff59201205740d7e0cf9003a7ec70a51eaf60de",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a reference-guided approach to improve LLM alignment using reference outputs.",
+    "novelty": "We propose a reference-guided approach to improve LLM alignment using reference outputs.",
+    "conclusion": "We demonstrate the utility of high-quality references in alignment tuning.",
+    "research_gap": "We propose a reference-guided approach to LLM alignment that improves accuracy of less capable LLM-judges using references from frontier models.",
+    "key_insight": "We propose a reference-guided approach to LLM alignment that improves accuracy of less capable LLM-judges using references from frontier models.",
+    "contributions": "We propose a reference-guided approach to improve LLM alignment using reference outputs.",
+    "methodology": "Reference-guided LLM-evaluators"
+  }
+}

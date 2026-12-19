@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2602.00994",
+  "doi": null,
+  "title": "Reasoning and Tool-use Compete in Agentic RL:From Quantifying Interference to Disentangled Tuning",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "parameter-efficient-adaptation",
+    "reinforcement-learning"
+  ],
+  "paper_id": "614c04e5f73cf5ddb6bccf8e",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.00994v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.00994v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.00994",
+  "source_sha256": "8bddbf4fd68c1962517afc4f5939b8be395aeec1530468b2a2a000bfb5d71640",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose Disentangled Action--Reasoning Tuning (DART) to address the problem of training interference under shared optimization.",
+    "research_problem": "Disentangled Action--Reasoning Tuning",
+    "research_question": "Disentangled Action--Reasoning Tuning",
+    "motivation": "to investigate the assumption that joint training leads to improved overall agent performance",
+    "novelty": "Disentangled Action--Reasoning Tuning (DART)",
+    "research_gap": "Disentangled Action--Reasoning Tuning",
+    "key_insight": "Disentangled Action--Reasoning Tuning",
+    "contributions": "Disentangled Action--Reasoning Tuning",
+    "methodology": "Disentangled Action--Reasoning Tuning",
+    "key_findings": "Disentangled Action--Reasoning Tuning"
+  }
+}

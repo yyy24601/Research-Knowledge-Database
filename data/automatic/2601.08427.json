@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2601.08427",
+  "doi": null,
+  "title": "Silence the Judge: Reinforcement Learning with Self-Verifier via Latent Geometric Clustering",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "652040225adb679501e72768",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.08427v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.08427v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.08427",
+  "source_sha256": "1a2087c6d4194d35072a5485b661efea8aa2e142b4ec19975a884c8eb33c5bf1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "Iterative Robust Centroid Estimation"
+  }
+}

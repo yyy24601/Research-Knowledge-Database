@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2504.05342",
+  "doi": null,
+  "title": "MASS: MoErging through Adaptive Subspace Selection",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "638d88e7e12411323198b24c",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2504.05342v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.05342v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.05342",
+  "source_sha256": "4cd90f3b00a0be019201d847bd0c6568497b61f0e8e8fa0963529aa9658c56ea",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "MASS (MoErging through Adaptive Subspace Selection)",
+    "motivation": "MASS (MoErging through Adaptive Subspace Selection)",
+    "novelty": "MASS (MoErging through Adaptive Subspace Selection)",
+    "contributions": "MASS (MoErging through Adaptive Subspace Selection)",
+    "key_findings": "MASS (MoErging through Adaptive Subspace Selection)"
+  }
+}

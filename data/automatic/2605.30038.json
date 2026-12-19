@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2605.30038",
+  "doi": null,
+  "title": "Alignment-Guided Score Matching for Text-to-Image Alignment in Diffusion Models",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "parameter-efficient-adaptation",
+    "self-supervised-learning"
+  ],
+  "paper_id": "62f7dd2be7cdc8b7c3e67180",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.30038v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.30038v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.30038",
+  "source_sha256": "ab412fffe86d5addaac3e2519f4b3b588330204f36719f9a3869d446437ab26d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "RL-based diffusion model",
+    "contributions": "Improves text-image representation alignment"
+  }
+}

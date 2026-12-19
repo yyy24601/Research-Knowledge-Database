@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2608.04446",
+  "doi": "10.24963/ijcai.2026/701",
+  "title": "Taming Treewidth DP with Modulators: A General Booster for Graph Heuristics",
+  "year": 2026,
+  "venue": "IJCAI",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "61aaf90559e2ac24408ff600",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2608.04446v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.04446v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.04446",
+  "source_sha256": "17d1bd25ba8071781dabb32942a0413c913fe12109cdf88234abc0e217efd456",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a treewidth dynamic programming framework that enhances graph combinatorial optimization algorithms."
+  }
+}

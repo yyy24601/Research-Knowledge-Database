@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2508.12132",
+  "doi": null,
+  "title": "TriQDef: Disrupting Semantic and Gradient Alignment to Prevent Adversarial Patch Transferability in Quantized Neural Networks",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "gradient-conflict"
+  ],
+  "paper_id": "626e380ed4e2124f5753450f",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2508.12132v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.12132v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.12132",
+  "source_sha256": "6d710dab2e8acc2ae44a35cdb6381c3dd8badbba852a82b700b65c9b2827146a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To mitigate patch transferability in Quantized Neural Networks"
+  }
+}

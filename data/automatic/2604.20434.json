@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2604.20434",
+  "doi": "10.1145/3805712.3809552",
+  "title": "Discrete Preference Learning for Personalized Multimodal Generation",
+  "year": 2026,
+  "venue": "SIGIR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "63e5986cb657c54453bf0880",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2604.20434v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.20434v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.20434",
+  "source_sha256": "eeb5489a08d9eef89f82bd4fb8b404223c60b0a68b95096ab235b69a7b94476e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a two-stage framework for personalized multimodal generation.",
+    "methodology": "Discrete Preference learning for Personalized Multimodal Generation"
+  }
+}

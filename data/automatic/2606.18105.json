@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2606.18105",
+  "doi": null,
+  "title": "OmniPlan: An Adaptive Framework for Timely and Near-Optimal Network Planning Optimization",
+  "year": 2026,
+  "venue": "KDD",
+  "ccf": null,
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "617dbd619377eac6540e77d6",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.18105v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.18105v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.18105",
+  "source_sha256": "ae954bc4f243997b3bdaab1101bcc34a246313af89d9032331f159856e2bd355",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To achieve both timeliness and near-optimality in network planning optimization",
+    "contributions": "OmniPlan achieves both timeliness and near-optimality in network planning optimization"
+  }
+}

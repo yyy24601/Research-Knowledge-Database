@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2602.06204",
+  "doi": null,
+  "title": "Learning Rate Scaling across LoRA Ranks and Transfer to Full Finetuning",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "parameter-efficient-adaptation",
+    "reinforcement-learning"
+  ],
+  "paper_id": "5fcdfde27df657c4cfe0f4ff",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.06204v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.06204v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.06204",
+  "source_sha256": "70fc4033abb1d9b0d4d777f1835e6d7169bdf1103646052e608130df03577c50",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "We introduce Maximal-Update Adaptation ($$A)"
+  }
+}

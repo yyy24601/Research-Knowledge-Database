@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2602.17531",
+  "doi": null,
+  "title": "Position: Evaluation of ECG Representations Must Be Fixed",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-learning"
+  ],
+  "paper_id": "64d773c60ffb0704fcdf3bfe",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.17531v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.17531v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.17531",
+  "source_sha256": "54b9b22de3b099ab7e2ec93bbaebe976ff9693f5240ed49117052c5bed2a073e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A review of the current benchmarking practice in 12-lead ECG representation learning.",
+    "conclusion": "We propose a random encoder with linear evaluation as a reasonable baseline model for 12-lead ECG representation learning.",
+    "methodology": "A random encoder with linear evaluation"
+  }
+}

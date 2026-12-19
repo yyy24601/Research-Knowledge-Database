@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2604.24393",
+  "doi": null,
+  "title": "Complexity of Linear Regions in Self-supervised Deep ReLU Networks",
+  "year": 2026,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "609607e6e46bf91ab7abec86",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2604.24393v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.24393v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.24393",
+  "source_sha256": "465e2d2a3ca766a44e505c230ddddd8b82103fe1a3ac7c5672fcd13819955b3d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We investigate the local distribution of linear regions produced by Self-Supervised Learning (SSL) models.",
+    "research_problem": "Using SplineCam to extract two-dimensional polytopes",
+    "research_question": "Local distribution of linear regions produced by SSL models",
+    "motivation": "to improve model performance",
+    "novelty": "Self-Supervised Learning (SSL)"
+  }
+}

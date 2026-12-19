@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2606.25761",
+  "doi": null,
+  "title": "Bridging Spherical Black-Box Optimizers",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "6548ba8376d2dfb394d8fbef",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.25761v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.25761v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.25761",
+  "source_sha256": "a4f30e6c40513e8a67524c14eded59a55d12e87a53d47e3d2ac4d5add683bfbe",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a hybrid optimization approach that interpolates between existing methods.",
+    "motivation": "to unify existing methods",
+    "novelty": "We introduce hybrid optimizers that interpolate between existing methods",
+    "key_findings": "We propose hybrid optimization methods that interpolate between existing methods."
+  }
+}

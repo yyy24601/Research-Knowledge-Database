@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2501.17377",
+  "doi": null,
+  "title": "ASAP: Exploiting the Satisficing Generalization Edge in Neural Combinatorial Optimization",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "6010e234179764c2c628e6f1",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2501.17377v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.17377v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.17377",
+  "source_sha256": "fae61501f968f6e8c6531a48d5b51a6230f419a5a68d33aa28170596af8df45e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Adaptive Selection After Proposal",
+    "research_question": "Adaptive Selection After Proposal",
+    "motivation": "to exploit the Satisficing Generalization Edge",
+    "novelty": "Adaptive Selection After Proposal",
+    "conclusion": "We propose Adaptive Selection After Proposal (ASAP)",
+    "key_insight": "Adaptive Selection After Proposal",
+    "contributions": "Adaptive Selection After Proposal",
+    "methodology": "Adaptive Selection After Proposal",
+    "key_findings": "We propose Adaptive Selection After Proposal (ASAP)"
+  }
+}

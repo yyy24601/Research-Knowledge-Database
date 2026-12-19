@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2605.18083",
+  "doi": null,
+  "title": "A Data-Efficient Path to Multilingual LLMs: Language Expansion via Post-training PARAM$Δ$ Integration into Upcycled MoE",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "603a45999bad6351c32f2bf6",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.18083v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.18083v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.18083",
+  "source_sha256": "4bbe98d54fa21b13033715040059e9a9b157b4f70e4cdc64521435c23620fafd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a method for a data-intensive alignment of large language models.",
+    "motivation": "to improve performance on expanded languages",
+    "conclusion": "We propose a method to overcome parameter conflicts to preserve original abilities.",
+    "key_findings": "We propose a method to improve performance on expanded languages while effectively preserving original capabilities"
+  }
+}

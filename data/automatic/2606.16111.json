@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2606.16111",
+  "doi": null,
+  "title": "Towards Pareto-Optimal Tool-Integrated Agents with Pareto Ranking Policy Optimization",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "gradient-conflict"
+  ],
+  "paper_id": "632db9290747896609e7963c",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.16111v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.16111v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.16111",
+  "source_sha256": "ea34537a3f49910215cee31f5e176b0d13d4b9feff34eba6f2d52722bc3d89e2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "ParetoPO is a two-stage multi-objective optimization framework for tool-using large language models.",
+    "motivation": "to optimize tool-using large language models",
+    "novelty": "ParetoPO enables fine-grained, action-level optimization across multiple conflicting objectives"
+  }
+}

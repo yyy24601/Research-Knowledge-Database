@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2601.04767",
+  "doi": null,
+  "title": "AT$^2$PO: Agentic Turn-based Policy Optimization via Tree Search",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "60843092bf3a873f34191c4b",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.04767v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.04767v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.04767",
+  "source_sha256": "d9ebd792ab5451028e19615af666fab9202d713c4412f4b4c36036d00605660b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "Agentic Turn-based Policy Optimization via Tree Search",
+    "conclusion": "AT$2$PO is orthogonal to tree search"
+  }
+}

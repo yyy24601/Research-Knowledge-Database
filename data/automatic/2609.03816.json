@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2609.03816",
+  "doi": null,
+  "title": "When Vision Meets Graphs: A Survey on Graph Reasoning and Learning",
+  "year": 2026,
+  "venue": "IJCAI",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "621301185c17f904cba08c80",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2609.03816v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.03816v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.03816",
+  "source_sha256": "23edbe32d3896d430599d2de90308a38a525b5addf9dbb346019b452d2d42963",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Vision meets graphs: a new field of study",
+    "research_question": "Vision for Graph Reasoning",
+    "motivation": "to explore the gap in graph understanding"
+  }
+}

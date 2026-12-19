@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2611.15346",
+  "doi": "10.18653/2026.findings-emnlp.1273",
+  "title": "Towards Better Legal Reasoning LLMs: Signal Balancing and Reward Scheduling",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "64bca2d32effe0dd0a252595",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2611.15346v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.15346v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.15346",
+  "source_sha256": "a0a79b4e4d30882cf6ca4208d806fa810d75bf519cf84f835f96a08e93c25761",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A two-stage training framework for LLMs to produce high-quality reasoning traces.",
+    "research_problem": "A two-stage training framework for LLMs to produce high-quality reasoning traces",
+    "research_question": "A two-stage training framework for LLMs",
+    "motivation": "A two-stage training framework for LLMs",
+    "novelty": "A two-stage training framework for LLMs to produce high-quality reasoning traces",
+    "conclusion": "A two-stage training framework for LLMs",
+    "research_gap": "A two-stage training framework for LLMs",
+    "key_insight": "A two-stage training framework for LLMs",
+    "contributions": "A two-stage training framework for LLMs",
+    "key_findings": "A two-stage training framework for LLMs"
+  }
+}

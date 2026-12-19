@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2605.24782",
+  "doi": null,
+  "title": "The Perception-Physics Paradox: Probing Scientific Alignment with TC-Bench",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-learning"
+  ],
+  "paper_id": "6003a513e2395892ae148f44",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.24782v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.24782v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.24782",
+  "source_sha256": "f71a4a889ebcfabc42dc971509ca8f3920dfb6d7a0c0c70d564b9905420b5c2e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a structural isomorphism framework for scientific alignment in scientific domains."
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2608.10850",
+  "doi": null,
+  "title": "Diffract: Spectral View of LLM Domain Adaptation",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "61810deb9e7b0e51b885600a",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2608.10850v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.10850v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.10850",
+  "source_sha256": "7c0286ccecfd85807c1ca5e9b91eecf8db014ecace16a13b8b4b9c73535c8664",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to adapt large language models to specialized domains"
+  }
+}

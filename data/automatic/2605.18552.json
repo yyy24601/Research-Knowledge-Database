@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2605.18552",
+  "doi": null,
+  "title": "Protein Fold Classification at Scale: Benchmarking and Pretraining",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-learning"
+  ],
+  "paper_id": "613c0f0145eb557bad50ed2a",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.18552v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.18552v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.18552",
+  "source_sha256": "7802c873567136709e755b8d2e2e3a79d8fbfd2d771cb6315c90b809718afa3d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve protein topology classification"
+  }
+}

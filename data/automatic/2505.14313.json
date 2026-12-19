@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2505.14313",
+  "doi": null,
+  "title": "Teaching Small Language Models to Learn Logic through Meta-Learning",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "62eda614a023e7cbad54bc9c",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2505.14313v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.14313v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.14313",
+  "source_sha256": "f1e9ac3690aa05cdb5004627a9985feb1d68456119152c65591a60bbd269fffd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose few-shot meta-learning to improve syllogistic reasoning.",
+    "novelty": "Meta-learning is effective",
+    "conclusion": "Meta-learning is effective",
+    "key_findings": "meta-learning is effective"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2605.00068",
+  "doi": null,
+  "title": "Human-in-the-Loop Meta Bayesian Optimization for Fusion Energy and Scientific Applications",
+  "year": 2026,
+  "venue": "IJCAI",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "621e2a3bb774f13e87b25c3f",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.00068v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.00068v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.00068",
+  "source_sha256": "661917257319604c835d2de2ff02fdd924ff2a7fd4b1174e38152ea7c7d4ad15",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to accelerate discovery in data-scarce, high-stakes scientific domains"
+  }
+}

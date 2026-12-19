@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2606.12498",
+  "doi": null,
+  "title": "From Parameters to Feature Space: Task Arithmetic for Backdoor Mitigation in Model Merging",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-merging",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "646d6b02513d8bf5c88af5c5",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.12498v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.12498v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.12498",
+  "source_sha256": "8902f29b360e9ac130915b0c82fb16443de2fc1e772454ecb5beb1c57ddb4513",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Linear Feature Path Minimization",
+    "research_question": "We propose Linear Feature Path Minimization (LFPM)",
+    "motivation": "to address the backdoor vulnerability of model merging",
+    "novelty": "Linear Feature Path Minimization",
+    "key_insight": "Linear Feature Path Minimization",
+    "contributions": "Linear Feature Path Minimization",
+    "methodology": "Linear Feature Path Minimization"
+  }
+}

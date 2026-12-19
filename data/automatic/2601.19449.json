@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2601.19449",
+  "doi": null,
+  "title": "Fixed Aggregation Features Can Rival GNNs",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "graph-learning",
+    "representation-learning"
+  ],
+  "paper_id": "656dc3a51540c72317674b07",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.19449v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.19449v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.19449",
+  "source_sha256": "e1304161c709ce3bbb973d5d1ebbf771986cd8a620ebdf865ec773af8874eeb7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a training-free approach to graph learning that transforms graph learning tasks into tabular problems.",
+    "research_question": "We challenge this view by introducing Fixed Aggregation Features (FAFs)",
+    "motivation": "to learn tabular graphs",
+    "conclusion": "We challenge this view by introducing Fixed Aggregation Features (FAFs)",
+    "key_findings": "Fixed Aggregation Features (FAFs)"
+  }
+}

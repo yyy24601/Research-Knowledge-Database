@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2509.22295",
+  "doi": null,
+  "title": "Aurora: Towards Universal Generative Multimodal Time Series Forecasting",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "60d87a23f7a95c3941d0bcf9",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2509.22295v6",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.22295v6",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.22295",
+  "source_sha256": "833f250e07f0086c00b7e7e8826d5ed508bf74cdb5e9befb5559ddf4dc88043e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to provide cross-domain generalization capability",
+    "contributions": "Aurora, a Multimodal Time Series Foundation Model, supports multimodal inputs and zero-shot inference"
+  }
+}

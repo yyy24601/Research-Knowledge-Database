@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2602.05089",
+  "doi": null,
+  "title": "Beware Untrusted Simulators -- Reward-Free Backdoor Attacks in Reinforcement Learning",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "62f2b524762d60fc08c2531b",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.05089v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.05089v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.05089",
+  "source_sha256": "cb2efd0c4afa359477038d1dd3f888c51a538650a20fcf820a91f0f06dd9c6e7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "RL training pipeline to prevent malicious attacks",
+    "contributions": "A novel threat to Reinforcement Learning",
+    "key_findings": "A novel attack 'Daze'"
+  }
+}

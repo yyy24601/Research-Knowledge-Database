@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2601.21999",
+  "doi": null,
+  "title": "Negatives-Dominant Contrastive Learning for Generalization in Imbalanced Domains",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization",
+    "self-supervised-learning"
+  ],
+  "paper_id": "5f9abd4432c9a284949c6990",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.21999v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.21999v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.21999",
+  "source_sha256": "072dec9dd5b6989899f9e48e1f741d069bf5b0fa6356208b2743b27be8b07b45",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel Negative-Dominant Contrastive Learning for Imbalanced Domain Generalization to enhance discriminability while enforce posterior consistency across domains.",
+    "research_question": "We propose a novel Negative-Dominant Contrastive Learning for Imbalanced Domain Generalization",
+    "motivation": "to enhance discriminability while enforce posterior consistency across domains",
+    "novelty": "Negative-Dominant Contrastive Learning",
+    "conclusion": "We propose a novel Negative-Dominant Contrastive Learning for Imbalanced Domain Generalization",
+    "key_insight": "Negative-Dominant Contrastive Learning",
+    "contributions": "Negative-Dominant Contrastive Learning",
+    "methodology": "Negative-Dominant Contrastive Learning",
+    "key_findings": "Negative-Dominant Contrastive Learning"
+  }
+}

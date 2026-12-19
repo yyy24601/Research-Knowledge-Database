@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2602.10090",
+  "doi": null,
+  "title": "Agent World Model: Infinity Synthetic Environments for Agentic Reinforcement Learning",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization",
+    "reinforcement-learning"
+  ],
+  "paper_id": "61f9ad9f333ec9184ad17e13",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.10090v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.10090v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.10090",
+  "source_sha256": "a13a50cf2e57ffed24c9f76c03e40127b9b176c4647722b3f5f319cdc9fa3aac",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to scale agent training",
+    "novelty": "A fully synthetic environment generation pipeline",
+    "research_gap": "A fully synthetic environment generation pipeline",
+    "key_findings": "We propose Agent World Model (AWM)"
+  }
+}

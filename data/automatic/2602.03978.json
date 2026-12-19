@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2602.03978",
+  "doi": null,
+  "title": "Monitorability as a Free Gift: How RLVR Spontaneously Aligns Reasoning",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "64167484e8727d04dc903615",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.03978v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.03978v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.03978",
+  "source_sha256": "29a6d2d3c622ca9362041cd890046cd92b8b9beb0326c7f8c00b1646e77885f5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We show that monitorability is not universal: monitorability gains are strongly data-dependent.",
+    "motivation": "Monitorability gains are strongly data-dependent",
+    "novelty": "Monitorability is orthogonal to capability",
+    "conclusion": "Monitorability is orthogonal to capability",
+    "key_insight": "Monitorability is orthogonal to capability",
+    "contributions": "Monitorability gains are strongly data-dependent",
+    "methodology": "Monitorability is strongly data-dependent",
+    "key_findings": "Monitorability is orthogonal to capability"
+  }
+}

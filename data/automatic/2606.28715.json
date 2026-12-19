@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2606.28715",
+  "doi": "10.18653/2026.findings-emnlp.502",
+  "title": "SEATauBench: Progressively Adapting Tool-Agent-User Evaluation Into Low-Resource Southeast Asian Languages",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "5f3e7e801b06867226dd426c",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.28715v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.28715v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.28715",
+  "source_sha256": "7e89bce7445030b1f8581a8545737a21712ef08476f4848b489a1016e97cb3ae",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "agent capabilities in regional languages",
+    "research_question": "agent capabilities in regional languages",
+    "motivation": "to fill this gap"
+  }
+}

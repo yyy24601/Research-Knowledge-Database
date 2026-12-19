@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2602.24180",
+  "doi": null,
+  "title": "Learning Flexible Job Shop Scheduling under Limited Buffers and Material Kitting Constraints",
+  "year": 2026,
+  "venue": "ICRA",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "60a3f5e684891577d06a7fc1",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.24180v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.24180v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.24180",
+  "source_sha256": "7056ce3e3d971e6f3fc9c761434262931fc3922d40468c53168ffbaf9fca1e76",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a graph network to model the global state of a flexible job shop scheduling problem.",
+    "research_problem": "Flexible Job Shop Scheduling Problem with Limited Buffers and Material Kitting",
+    "motivation": "to improve the performance of the DRL framework",
+    "novelty": "A heterogeneous graph network",
+    "research_gap": "capacity for state modeling",
+    "key_insight": "A heterogeneous graph network",
+    "contributions": "A novel deep reinforcement learning framework for scheduling",
+    "methodology": "A heterogeneous graph network",
+    "key_findings": "A heterogeneous graph network"
+  }
+}

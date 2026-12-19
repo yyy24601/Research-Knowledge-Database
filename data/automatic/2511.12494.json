@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2511.12494",
+  "doi": null,
+  "title": "Towards Better IncomLDL: We Are Unaware of Hidden Labels in Advance",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "6404fb2369e805e14f2cdcfb",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2511.12494v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.12494v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.12494",
+  "source_sha256": "ffba9b4766b391168937f7991eef70b02ae0bbdd8def727d9d45a83a91d496db",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "We solve a challenging problem: LDL with hidden labels (HidLDL)",
+    "conclusion": "We provide a novel model for a novel label distribution learning paradigm.",
+    "methodology": "LDL with hidden labels"
+  }
+}
