@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2602.18716",
+  "doi": null,
+  "title": "Temporal Action Representation Learning for Tactical Resource Control and Subsequent Maneuver Generation",
+  "year": 2026,
+  "venue": "ICRA",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "representation-learning",
+    "self-supervised-learning"
+  ],
+  "paper_id": "4e0187602403b3d6d6747821",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.18716v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.18716v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.18716",
+  "source_sha256": "f59ad9ff2757a937a744a97663900c8ad5cb8c30ad14c827e37813063aabb5b1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To understand the causal dependencies between resource usage and maneuvers"
+  }
+}

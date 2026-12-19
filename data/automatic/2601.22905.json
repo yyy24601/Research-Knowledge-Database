@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2601.22905",
+  "doi": null,
+  "title": "FlexLoRA: Entropy-Guided Flexible Low-Rank Adaptation",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "4f8a81797be37b5863bd71dc",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.22905v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.22905v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.22905",
+  "source_sha256": "0b12032dc8c32d02aef7950ffc4fea010fd44517f7a37241553e73cebc4db403",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "FlexLoRA is a flexible low-rank adaptation framework that addresses granularity, flexibility, and stability limitations.",
+    "motivation": "entropy-guided flexible low-rank adaptation framework",
+    "novelty": "FlexLoRA provides a more principled solution for parameter-efficient fine-tuning",
+    "conclusion": "FlexLoRA provides a more principled solution for parameter-efficient fine-tuning",
+    "key_findings": "FlexLoRA consistently outperforms state-of-the-art baselines across benchmarks"
+  }
+}

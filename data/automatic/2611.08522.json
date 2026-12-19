@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2611.08522",
+  "doi": null,
+  "title": "What Are LLM Agents Actually Learning on Low-Budget Molecular Optimization Benchmarks?",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "4e9e4273d6e4577fbb93d266",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2611.08522v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.08522v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.08522",
+  "source_sha256": "ec857cbb77832a890a855ca69ffbdc15c34755346ce160150fcc924cecded208",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A deterministic oracle-only baseline with no LLM achieves a high AUC budget at 50 oracle calls.",
+    "research_problem": "Low-budget molecular optimization",
+    "research_question": "AUC budgets at 50 oracle calls",
+    "methodology": "A deterministic retrieval-only baseline with no LLM"
+  }
+}

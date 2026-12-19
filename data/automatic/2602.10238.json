@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2602.10238",
+  "doi": null,
+  "title": "Learning to Evict from Key-Value Cache",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "4da1b12cb987fd982edbbc17",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.10238v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.10238v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.10238",
+  "source_sha256": "90527fd2fdd552a75839c6115b60eb3b173350dfa97550d739f966db47f5faf9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a framework for RL agents to learn to predict future token utility.",
+    "motivation": "A reinforcement learning paradigm for adaptive KV cache management",
+    "conclusion": "We introduce KV Policy (KVP)",
+    "contributions": "Learning to predict future token utility",
+    "key_findings": "We introduce KV Policy (KVP)"
+  }
+}

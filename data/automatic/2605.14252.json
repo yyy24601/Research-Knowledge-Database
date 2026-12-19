@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2605.14252",
+  "doi": null,
+  "title": "Not All Timesteps Matter Equally: Selective Alignment Knowledge Distillation for Spiking Neural Networks",
+  "year": 2026,
+  "venue": "IJCAI",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-compression"
+  ],
+  "paper_id": "4ee7874d90a6f17fcd4c290d",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.14252v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.14252v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.14252",
+  "source_sha256": "c088e10f7797170dac11c4496a952f7edfa389768dfad33e8007f664f87d56d8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Selective Alignment Knowledge Distillation (SeAl-KD) is a novel knowledge distillation method for reweighting temporal and class-level knowledge.",
+    "research_problem": "Selective Alignment Knowledge Distillation",
+    "research_question": "Selective Alignment Knowledge Distillation",
+    "novelty": "Selective Alignment Knowledge Distillation",
+    "conclusion": "Selective Alignment Knowledge Distillation",
+    "research_gap": "performance gap between SNNs and artificial neural networks",
+    "key_insight": "Selective Alignment Knowledge Distillation",
+    "contributions": "Selective Alignment Knowledge Distillation",
+    "methodology": "Selective Alignment Knowledge Distillation",
+    "key_findings": "Selective Alignment Knowledge Distillation"
+  }
+}

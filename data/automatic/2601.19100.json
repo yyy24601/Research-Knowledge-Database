@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2601.19100",
+  "doi": null,
+  "title": "Reward Engineering for Software Tasks: A Survey of Reinforcement Learning Approaches",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "50b7b7d32ce498c642d5d4be",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.19100v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.19100v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.19100",
+  "source_sha256": "ccf8e15f3a1098fa1348df639cb07ae89d91eaa90bef566c0e4fa12c8cee4380",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A systematic review of reward engineering for RL in software tasks.",
+    "research_problem": "RL-for-SE systems",
+    "research_question": "RL-for-SE systems",
+    "motivation": "to provide practical guidance",
+    "conclusion": "RL-for-SE systems rely on heterogeneous signals",
+    "contributions": "systematic review of reward engineering for RL in software tasks",
+    "methodology": "RL-for-SE systems",
+    "key_findings": "RL-for-SE systems rely on heterogeneous signals"
+  }
+}

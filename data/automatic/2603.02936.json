@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2603.02936",
+  "doi": null,
+  "title": "Self-supervised Domain Adaptation for Visual 3D Pose Estimation of Nano-drone Racing Gates by Enforcing Geometric Consistency",
+  "year": 2026,
+  "venue": "ICRA",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "504a8e6f95ac934ead04da21",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.02936v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.02936v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.02936",
+  "source_sha256": "269a045f9a78f118654a395a20f4efcbda8cbd3a5484b5c870fef1a2250455d1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel domain adaptation approach",
+    "novelty": "A low mean absolute error in position and 37% in orientation",
+    "key_insight": "A novel domain adaptation approach",
+    "contributions": "A novel domain adaptation approach",
+    "methodology": "A self-supervised domain adaptation approach",
+    "key_findings": "A novel domain adaptation approach"
+  }
+}

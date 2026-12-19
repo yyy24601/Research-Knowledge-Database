@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2606.19002",
+  "doi": null,
+  "title": "Enhancing Multilingual Reasoning via Steerable Model Merging",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "4b1f7a453d7539834e898ea2",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.19002v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.19002v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.19002",
+  "source_sha256": "8c1e490382a321883406c1eb41f50d24921c238fef6d25cb6932b626993d2b83",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A Steerable Model Merging framework to modulate the contribution of each source model.",
+    "research_problem": "A Steerable Model Merging framework",
+    "research_question": "We propose a Steerable Model Merging framework to modulate the contribution of each source model",
+    "motivation": "to optimize the contribution of each source model",
+    "novelty": "A Steerable Model Merging framework",
+    "conclusion": "We propose a Steerable Model Merging framework to modulate the contribution of each source model.",
+    "research_gap": "A Steerable Model Merging framework",
+    "methodology": "A gated cross-attention mechanism",
+    "key_findings": "We propose a Steerable Model Merging framework to modulate the contribution of each source model"
+  }
+}

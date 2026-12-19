@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2605.27310",
+  "doi": null,
+  "title": "How and What to Imagine? Visual Thinking in Unified Multimodal Models for Cross-View Spatial Reasoning",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "4bb46692b4ab568764ea053e",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.27310v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.27310v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.27310",
+  "source_sha256": "3cf4abf2813635e5acf5fdce51fec30316fa705ca1899f8b39aa5995c9a07019",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "We propose View Dropout (VDrop)",
+    "research_question": "What kind of visual thinking works best",
+    "motivation": "To learn how to make visual thinking matter",
+    "novelty": "We propose View Dropout (VDrop)",
+    "conclusion": "We propose View Dropout (VDrop)",
+    "methodology": "Visual Thinking with Images",
+    "key_findings": "We propose View Dropout (VDrop)"
+  }
+}

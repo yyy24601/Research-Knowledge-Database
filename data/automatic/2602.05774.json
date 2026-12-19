@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2602.05774",
+  "doi": null,
+  "title": "Variational Speculative Decoding: Rethinking Draft Training from Token Likelihood to Sequence Acceptance",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "bayesian-learning"
+  ],
+  "paper_id": "4de0fdf0390d601c932045b0",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.05774v6",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.05774v6",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.05774",
+  "source_sha256": "c9889abd396d07248e3fc722cb2448e34cf95130c77a5ec90c4717e6ad466e02",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Variational Speculative Decoding (VSD) improves expected acceptance length and speedup for LLMs and MLLMs.",
+    "research_question": "We propose Variational Speculative Decoding (VSD)",
+    "motivation": "We propose Variational Speculative Decoding (VSD)",
+    "conclusion": "Variational Speculative Decoding (VSD) increases expected acceptance length and speedup",
+    "key_findings": "Variational Speculative Decoding (VSD) increases expected acceptance length and speedup"
+  }
+}

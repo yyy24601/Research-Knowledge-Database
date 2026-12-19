@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2601.18731",
+  "doi": null,
+  "title": "One Adapts to Any: Meta Reward Modeling for Personalized LLM Alignment",
+  "year": 2026,
+  "venue": "SIGIR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "4a7225a1923ca3c6a57a51ed",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.18731v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.18731v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.18731",
+  "source_sha256": "6cb22dabd7b68b843e18326c80d0829eb77ce5e71a55e52d4f7c3a978c699266",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Meta Reward Modeling (MRM) improves few-shot personalization, improves user robustness, and consistently outperforms baselines.",
+    "motivation": "to learn preference adaptation"
+  }
+}

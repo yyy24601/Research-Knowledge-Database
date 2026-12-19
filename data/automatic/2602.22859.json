@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2602.22859",
+  "doi": null,
+  "title": "From Blind Spots to Gains: Diagnostic-Driven Iterative Training for Large Multimodal Models",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "4ca0219dbd168ed4a13ddd1a",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.22859v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.22859v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.22859",
+  "source_sha256": "285d59466f8f0e27e5dbf26b37c8e001b74e404487fc87743cacea838b6c6a16",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Diagnostic-driven Progressive Evolution (DPE) is a spiral loop that enables continuous reinforcement learning.",
+    "research_problem": "Diagnostic-driven Progressive Evolution",
+    "research_question": "Diagnostic-driven Progressive Evolution",
+    "novelty": "Diagnostic-driven Progressive Evolution",
+    "conclusion": "Diagnostic-driven Progressive Evolution",
+    "research_gap": "Diagnostic-driven Progressive Evolution",
+    "key_insight": "Diagnostic-driven Progressive Evolution",
+    "contributions": "Diagnostic-driven Progressive Evolution",
+    "methodology": "Diagnostic-driven Progressive Evolution",
+    "key_findings": "Diagnostic-driven Progressive Evolution"
+  }
+}

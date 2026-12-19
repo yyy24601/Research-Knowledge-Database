@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2606.00757",
+  "doi": null,
+  "title": "RADE: Random Add-Drop Edge as a Regularizer",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "4e0d2c38ee17a122a051d040",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.00757v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.00757v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.00757",
+  "source_sha256": "e08ea8c9f659a8835bcee859a3250fc8bf3d6f068e093eb6a62302579bb8a59b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Random Add-Drop Edge",
+    "research_question": "Random Add-Drop Edge",
+    "motivation": "Random Add-Drop Edge",
+    "novelty": "Random Add-Drop Edge",
+    "key_insight": "Random Add-Drop Edge",
+    "contributions": "Random Add-Drop Edge",
+    "methodology": "Random Add-Drop Edge",
+    "key_findings": "Random Add-Drop Edge (RADE) is a strong regularizer and mitigates over-squashing"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2604.27786",
+  "doi": null,
+  "title": "On the Expressive Power of GNNs to Solve Linear SDPs",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "4cf1c6a4ca04f0475bb6cad5",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2604.27786v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.27786v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.27786",
+  "source_sha256": "e5c24b2d0ea8f4c6e92085b1ada1cfe7ce775405b5f7e7cf677bff2665bf01e4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "We study what expressive power is sufficient to recover optimal semidefinite programs",
+    "research_question": "We study what expressive power is sufficient to recover optimal semidefinite programs",
+    "motivation": "to learn optimal SDP solutions",
+    "novelty": "We study what expressive power is sufficient to recover optimal semidefinite programs",
+    "conclusion": "We study what expressive power is sufficient to recover optimal semidefinite programs",
+    "research_gap": "We study what expressive power is sufficient to recover optimal semidefinite programs",
+    "key_insight": "A more expressive architecture that captures the key structure of semidefinite programs",
+    "contributions": "We study what expressive power is sufficient to recover optimal semidefinite programs"
+  }
+}

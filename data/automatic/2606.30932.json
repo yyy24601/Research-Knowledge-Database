@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2606.30932",
+  "doi": "10.1145/3770855.3818460",
+  "title": "Personalizing Marketplace Policies with Competing Objectives and Constrained Experiments: Evidence from a Job Marketplace",
+  "year": 2026,
+  "venue": "KDD",
+  "ccf": null,
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "gradient-conflict"
+  ],
+  "paper_id": "4b8a49fdd4398ab8b25617e5",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.30932v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.30932v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.30932",
+  "source_sha256": "43f31eabc08643faaf0632b9e608fb12c026e5fba2fb77635792b4ee89a635b0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A framework for personalizing free-value thresholds across a two-sided job marketplace.",
+    "research_problem": "A framework for personalizing free-value thresholds across a two-sided job marketplace",
+    "research_question": "A framework for personalizing free-value thresholds",
+    "motivation": "to personalize free-value thresholds",
+    "novelty": "A personalized policy for free-value thresholds",
+    "research_gap": "Direct application of standard uplift methods",
+    "key_insight": "A framework for personalizing free-value thresholds",
+    "contributions": "A framework for personalized free-value thresholds",
+    "key_findings": "A personalized policy for free-value thresholds"
+  }
+}

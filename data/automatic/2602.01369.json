@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2602.01369",
+  "doi": null,
+  "title": "Exposing and Defending the Achilles' Heel of Video Mixture-of-Experts",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "50bb6454d07cb3051960c805",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.01369v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.01369v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.01369",
+  "source_sha256": "57fbdcf780526f45267a12c023b1b8a04516939bfdcd124489301d1f99428a94",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Joint Temporal Lipschitz-Guided Attacks",
+    "research_question": "Joint Temporal Lipschitz-Guided Attacks",
+    "motivation": "To improve adversarial robustness",
+    "novelty": "Joint Temporal Lipschitz-Guided Attacks",
+    "conclusion": "Joint Temporal Lipschitz-Guided Attacks (J-TLAT)",
+    "research_gap": "Joint Temporal Lipschitz-Guided Attacks",
+    "key_insight": "Joint Temporal Lipschitz-Guided Attacks",
+    "contributions": "Joint Temporal Lipschitz-Guided Attacks",
+    "methodology": "Joint Temporal Lipschitz-Guided Attacks",
+    "key_findings": "Joint Temporal Lipschitz-Guided Attacks"
+  }
+}

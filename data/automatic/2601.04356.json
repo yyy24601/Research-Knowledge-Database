@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2601.04356",
+  "doi": null,
+  "title": "UNIC: Learning Unified Multimodal Extrinsic Contact Estimation",
+  "year": 2026,
+  "venue": "ICRA",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-learning"
+  ],
+  "paper_id": "4c1899d7bb0f0b959b822f51",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.04356v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.04356v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.04356",
+  "source_sha256": "4ee067bce4424bf7d1c0fecfb451a7435b52672a8481d84edbc0b2a31be2f6ca",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "UNIC is a unified multimodal framework for extrinsic contact estimation that operates without prior knowledge or camera calibration.",
+    "motivation": "to provide reliable estimation of extrinsic contacts",
+    "conclusion": "UNIC is a unified multimodal framework for extrinsic contact estimation that operates without prior knowledge or camera calibration."
+  }
+}

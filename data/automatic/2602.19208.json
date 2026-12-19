@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2602.19208",
+  "doi": null,
+  "title": "How to Allocate, How to Learn? Dynamic Rollout Allocation and Advantage Modulation for Policy Optimization",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "4f72efb48eef531a057fe093",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.19208v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.19208v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.19208",
+  "source_sha256": "ea5cea67a262243e02bf7da4cc707f8ac7d2b43d8e03834370fa564245fd044c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose DynaMO, a theoretically-grounded dual-pronged optimization framework.",
+    "novelty": "uniform rollout allocation ignores gradient variance heterogeneity across problems",
+    "conclusion": "DynaMO is a theoretically-grounded dual-pronged optimization framework",
+    "research_gap": "uniform rollout allocation ignores gradient variance heterogeneity across problems"
+  }
+}

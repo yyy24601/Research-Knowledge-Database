@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2602.01511",
+  "doi": null,
+  "title": "Alternating Reinforcement Learning for Rubric-Based Reward Modeling in Non-Verifiable LLM Post-Training",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "4b4cb2888e93105a5370b38b",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.01511v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.01511v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.01511",
+  "source_sha256": "7abfdb5c5f9820dc7d33dc3252aad051853b3da9b2897795cf4718d7ee277825",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve response quality"
+  }
+}

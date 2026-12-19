@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2606.08491",
+  "doi": null,
+  "title": "What Makes a Desired Graph for Relational Deep Learning?",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "4c6c4664445d203ee8e344d4",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.08491v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.08491v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.08491",
+  "source_sha256": "ceea97e9cd88f2ec80d7eb9f80dd40d0ce177e49830c79b4ae7c8a3588331472",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a structural optimizer that combines information overload and semantic fragmentation to improve relational graph performance.",
+    "research_question": "What makes a relational graph suitable for deep learning",
+    "motivation": "to improve relational reasoning"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2603.08185",
+  "doi": null,
+  "title": "SERQ: Saliency-Aware Low-Rank Error Reconstruction for LLM Quantization",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "508768f6a2551e61c0aba4fb",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.08185v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.08185v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.08185",
+  "source_sha256": "4918dae9a67847332df7595bc0483080c33ffb0ac0700b8275ba85f7ef697170",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "SERQ is a saliency-aware error reconstruction method for low-bit LLM inference"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2601.00488",
+  "doi": null,
+  "title": "Noise-Aware Named Entity Recognition for Historical VET Documents",
+  "year": 2026,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "transfer-learning"
+  ],
+  "paper_id": "4abcdb74aa74bf8ef2aeaa67",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.00488v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.00488v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.00488",
+  "source_sha256": "b488f26d6f7e7dbda214a697697096dfc28f0c49d33ae3b031bd9a3852d2023e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A robust Named Entity Recognition approach leveraging noise-aware training and noise-aware fine-tuning.",
+    "motivation": "A robust Named Entity Recognition approach leveraging Noise-Aware Training",
+    "novelty": "A robust Named Entity Recognition approach leveraging Noise-Aware Training",
+    "conclusion": "A robust Named Entity Recognition approach leveraging Noise-Aware Training",
+    "key_insight": "A robust Named Entity Recognition approach leveraging Noise-Aware Training",
+    "contributions": "A robust Named Entity Recognition",
+    "key_findings": "A robust Named Entity Recognition approach leveraging Noise-Aware Training"
+  }
+}

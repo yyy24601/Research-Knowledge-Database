@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2601.03087",
+  "doi": null,
+  "title": "Audit Me If You Can: Query-Efficient Active Fairness Auditing of Black-Box LLMs",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "4ce00a62936abec86734e2ff",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.03087v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.03087v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.03087",
+  "source_sha256": "04031b41e21758f9b93267138442ce2359c10f7ffcfe39109d771f3782a64ba9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "BAFA, the Bounded Active Fairness Auditor, is a query-efficient auditing tool for large language models.",
+    "research_problem": "BAFA, the Bounded Active Fairness Auditor",
+    "motivation": "A tool for accountability",
+    "conclusion": "BAFA is an efficient query-efficient auditing tool for black-box LLMs.",
+    "contributions": "BAFA, the Bounded Active Fairness Auditor"
+  }
+}

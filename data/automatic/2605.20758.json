@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2605.20758",
+  "doi": null,
+  "title": "Conflict-Aware Additive Guidance for Flow Models under Compositional Rewards",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "gradient-conflict"
+  ],
+  "paper_id": "4f1f59369f960a316d1696ef",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.20758v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.20758v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.20758",
+  "source_sha256": "715042192407481ea9d00ac906ec44ca2041f11770a2223259e4025f982b50c8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Conflict-Aware Additive Guidance",
+    "motivation": "to improve the quality of the output",
+    "conclusion": "Conflict-Aware Additive Guidance",
+    "key_insight": "Conflict-Aware Additive Guidance",
+    "contributions": "Conflict-Aware Additive Guidance",
+    "methodology": "Conflict-Aware Additive Guidance",
+    "key_findings": "Conflict-Aware Additive Guidance"
+  }
+}

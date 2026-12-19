@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2602.05847",
+  "doi": null,
+  "title": "OmniVideo-R1: Reinforcing Audio-visual Reasoning with Query Intention and Modality Attention",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "50a2db4c288c2ba69931b36d",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.05847v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.05847v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.05847",
+  "source_sha256": "ddf2fcf158f1234e78683e6895a69b88d53067d515af17e02d202a2b6da0e755",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "IMPROVES MIND WITH IMMEDIATE MULTILITY",
+    "motivation": "to improve mixed-modality reasoning",
+    "novelty": "IMPROVES MIND WITH IMMEDIATE MULTIFUL CUES",
+    "key_insight": "A novel reinforced framework that improves mixed-modality reasoning",
+    "key_findings": "A novel reinforced framework that improves mixed-modality reasoning"
+  }
+}

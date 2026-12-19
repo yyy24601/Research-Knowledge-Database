@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2602.11057",
+  "doi": null,
+  "title": "Divide, Harmonize, Then Conquer It: Shooting Multi-Commodity Flow Problems with Multimodal Language Models",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "4c986f2011211bcc08e751a9",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.11057v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.11057v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.11057",
+  "source_sha256": "fe4793a6386d979e31d4ab9c86ec32cffc0a00c813b9ed9ac15774adfd568056",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Multi-commodity flow (MCF)",
+    "motivation": "to solve the trade-off dilemma",
+    "novelty": "Pram is objective-agnostic and seamlessly integrates with mainstream allocation systems"
+  }
+}

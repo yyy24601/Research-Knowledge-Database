@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2602.21119",
+  "doi": null,
+  "title": "Cooperative-Competitive Team Play of Real-World Craft Robots",
+  "year": 2026,
+  "venue": "ICRA",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "4df40d530ec326e63ecfae19",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.21119v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.21119v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.21119",
+  "source_sha256": "d377348e12c42a6b1326f66e78b0ddd1651a905cf4cdf86bf07d100c661f6bbf",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the Sim2Real performance",
+    "methodology": "A comprehensive robotic system"
+  }
+}

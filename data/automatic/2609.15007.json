@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2609.15007",
+  "doi": null,
+  "title": "ABSOL: Aggregated Bayesian Subsampling Orchestrated with LLMs",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "4bf51b7bea5960cd1f5e1d4f",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2609.15007v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.15007v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.15007",
+  "source_sha256": "24eba091185d6656f9d8a3bbb64ebc792efc27871e8536282fdb9caf65041fee",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Learning useful structures from structured data",
+    "motivation": "to improve scalable probabilistic structure learning",
+    "contributions": "Learning useful structures from structured data",
+    "key_findings": "Learning useful structures from structured data remains costly and fragile at scale."
+  }
+}

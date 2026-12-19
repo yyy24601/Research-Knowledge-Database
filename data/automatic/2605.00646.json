@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2605.00646",
+  "doi": null,
+  "title": "A Replicability Study of XTR",
+  "year": 2026,
+  "venue": "SIGIR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-compression"
+  ],
+  "paper_id": "4d3c4ea32995bdbce4141282",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.00646v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.00646v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.00646",
+  "source_sha256": "b03fe51f27dd73a1d899606575703a45a8e3eab7cc7dcd626cf9b478f467a91f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "XTR (conteXtual Token Retrieval) algorithm",
+    "motivation": "to improve the effectiveness of XTR"
+  }
+}

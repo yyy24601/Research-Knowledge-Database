@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2605.16704",
+  "doi": null,
+  "title": "Convex Dataset Valuation for Post-Training",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "gradient-conflict"
+  ],
+  "paper_id": "4c31a6b4c0a555e05bc14857",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.16704v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.16704v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.16704",
+  "source_sha256": "612f5170e77e7bf62023cc7431a8146a47769304efa0b647aa3f42a6131c97dd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to optimize target task performance",
+    "key_insight": "Convex dataset-level valuation",
+    "contributions": "A scalable convex dataset-level valuation method",
+    "methodology": "Convex dataset-level valuation"
+  }
+}

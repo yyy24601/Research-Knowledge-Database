@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2601.05787",
+  "doi": null,
+  "title": "From Off-Policy to On-Policy: Enhancing GUI Agents via Bi-level Expert-to-Policy Assimilation",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "4f2a15d1285dc6ca564b63f0",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.05787v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.05787v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.05787",
+  "source_sha256": "e342723078b50e612df749df80eadfd16e0fe29f5875777c1b3189d8b5981512",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "BEPA is a bi-level expert-to-policy assimilation framework that leverages expert trajectories to train end-to-end policies."
+  }
+}

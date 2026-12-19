@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2605.14346",
+  "doi": null,
+  "title": "Learning with Semantic Priors: Stabilizing Point-Supervised Infrared Small Target Detection via Hierarchical Knowledge Distillation",
+  "year": 2026,
+  "venue": "IJCAI",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-compression"
+  ],
+  "paper_id": "4db842e2ba5b155813d35312",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.14346v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.14346v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.14346",
+  "source_sha256": "985e3a85ec5c80aafe6658d68374784c82dbbedcb4a5b8ed8db3981d45043965",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a hierarchical knowledge distillation framework that uses a frozen Vision Foundation Model during training.",
+    "research_problem": "Hierarchical knowledge distillation framework for single-frame Infrared Small Target Detection",
+    "motivation": "to improve detection accuracy and training stability",
+    "research_gap": "lightweight CNN detectors often lack sufficient semantics",
+    "key_insight": "Hierarchical VFM-driven knowledge distillation framework",
+    "contributions": "Learning to detect weak targets",
+    "methodology": "Hierarchical VFM-driven knowledge distillation framework"
+  }
+}

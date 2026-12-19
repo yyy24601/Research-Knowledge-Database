@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2606.10369",
+  "doi": null,
+  "title": "PADD: Path-Aligned Decompression Distillation for Non-Router Teacher to Guide MoE Student Learning",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing",
+    "model-compression"
+  ],
+  "paper_id": "4e98cf2ef4fbe01d0a3c84c7",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.10369v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.10369v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.10369",
+  "source_sha256": "6727a1c1086aacbb69c3155ace071aa04b1febd7d75c4769e10e9bc28b5f1bea",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "Path-Aligned Decompression Distillation",
+    "motivation": "to grow model capacity under fixed computation budgets",
+    "novelty": "Path-Aligned Decompression Distillation",
+    "conclusion": "Path-Aligned Decompression Distillation",
+    "key_insight": "Path-Aligned Decompression Distillation",
+    "contributions": "Path-Aligned Decompression Distillation",
+    "methodology": "Path-Aligned Decompression Distillation",
+    "key_findings": "Path-Aligned Decompression Distillation"
+  }
+}

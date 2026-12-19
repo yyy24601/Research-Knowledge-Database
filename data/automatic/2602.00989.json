@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2602.00989",
+  "doi": null,
+  "title": "Optimal Decision-Making Based on Prediction Sets",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "4cc47a9a4ea31b4a6688b0b5",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.00989v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.00989v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.00989",
+  "source_sha256": "af78f9e79f20ce16494d8922866e0f8e23181d012496e9febf63262202c72753",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "key_findings": "Risk-Optimal Conformal Prediction"
+  }
+}

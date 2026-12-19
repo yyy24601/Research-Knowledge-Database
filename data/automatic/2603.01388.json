@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2603.01388",
+  "doi": null,
+  "title": "Invariant-Stratified Propagation for Expressive Graph Neural Networks",
+  "year": 2026,
+  "venue": "KDD",
+  "ccf": null,
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "4f5a5de3fd93a9c73085c24d",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.01388v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.01388v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.01388",
+  "source_sha256": "33d5deb8c1c9426acd0ef5ec846a80556762f87e7af2d061d04e00db7116f9f6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel WL variant and its efficient neural network implementation, ISP, to improve the expressiveness of graph neural networks.",
+    "motivation": "To address fundamental limitations in expressivity and capturing structural heterogeneity"
+  }
+}
