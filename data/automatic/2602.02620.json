@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2602.02620",
+  "doi": null,
+  "title": "CryoLVM: Self-supervised Learning from Cryo-EM Density Maps with Large Vision Models",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "distribution-alignment",
+    "self-supervised-learning"
+  ],
+  "paper_id": "307bcd4ba0c003cf71947ac5",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.02620v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.02620v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.02620",
+  "source_sha256": "d2402892f44bb126b1ec47214edd0fb818e6dae77f793775e5d95d89a7148a59",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "CryoLVM is a foundation model for deep learning in cryo-electron microscopy"
+  }
+}

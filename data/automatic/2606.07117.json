@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2606.07117",
+  "doi": null,
+  "title": "Native3D: End-to-End 3D Scene Generation via Unified Mesh-Texture Modeling and Semantic Alignment",
+  "year": 2026,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation",
+    "self-supervised-learning"
+  ],
+  "paper_id": "33d8ac0e11dac352752f481d",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.07117v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.07117v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.07117",
+  "source_sha256": "f90aa6c9c05efb4fb7ee6d57330bdc1d20115d0cecd2d3a2ab75d1ff11a5d43a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new 3D scene generation framework that completely bypasses 2D intermediate representations.",
+    "motivation": "A new 3D scene generation framework",
+    "novelty": "The 3D Representation Alignment Loss (REPA Loss) is a novel method for 3D scene editing.",
+    "conclusion": "A novel 3D scene generation framework",
+    "research_gap": "A novel solution for 3D scene editing",
+    "key_findings": "A novel 3D scene generation framework"
+  }
+}

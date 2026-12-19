@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2603.08824",
+  "doi": null,
+  "title": "SoftJAX & SoftTorch: Empowering Automatic Differentiation Libraries with Informative Gradients",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "distribution-alignment"
+  ],
+  "paper_id": "36388953b9f6732f582d52c3",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.08824v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.08824v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.08824",
+  "source_sha256": "3b308ee688b0f9c204100d0df792e9f03324de47ecb3f469b0f1b0962eab1bcc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "SoftJAX and SoftTorch are open-source, feature-complete libraries for soft differentiable programming.",
+    "motivation": "to provide a toolbox of soft relaxations"
+  }
+}

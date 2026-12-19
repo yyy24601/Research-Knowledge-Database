@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2606.07818",
+  "doi": null,
+  "title": "Representational Similarity and Model Behavior in Multi-Agent Interaction",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "33d72aa5bd12ce4cbe121415",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.07818v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.07818v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.07818",
+  "source_sha256": "80ac815502698cd41542066bcc5f307f97b5f010986d9b1a5cad62dc7dbb578b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We investigate the effect of representational similarity on cooperation and novelty in multi-agent systems.",
+    "motivation": "to explore the implications of neural similarity for multi-agent systems",
+    "methodology": "A neural similarity model"
+  }
+}

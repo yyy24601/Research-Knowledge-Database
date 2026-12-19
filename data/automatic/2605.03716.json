@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2605.03716",
+  "doi": null,
+  "title": "Unified Multimodal Visual Tracking with Dual Mixture-of-Experts",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing",
+    "model-compression"
+  ],
+  "paper_id": "3162f3e280029d14fb95acd2",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.03716v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.03716v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.03716",
+  "source_sha256": "ba8277f611821b1c0a8206ec39470c7cb1115b9f759117263dee7c0d4f7c801a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_gap": "unified multi-modal tracking framework"
+  }
+}

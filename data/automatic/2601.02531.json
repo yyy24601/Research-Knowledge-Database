@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2601.02531",
+  "doi": "10.18653/v1/2026.findings-acl.1318",
+  "title": "Losses that Cook: Topological Optimal Transport for Structured Recipe Generation",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "distribution-alignment"
+  ],
+  "paper_id": "36fb72ef6849d78d087d17ea",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.02531v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.02531v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.02531",
+  "source_sha256": "cabc29dfac076e2a63755e9c1734b2791fef9ac7210b0b57c7011dffacffef8a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve recipe accuracy",
+    "contributions": "Topological loss of ingredient lists"
+  }
+}

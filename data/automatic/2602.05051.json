@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2602.05051",
+  "doi": null,
+  "title": "ReFORM: Reflected Flows for On-support Offline RL via Noise Manipulation",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "36d137c0ba22617baeb08ca9",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.05051v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.05051v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.05051",
+  "source_sha256": "e252feb7b2f023d30402e8be1b013b92c78b3ac4f72d131d0b789a2e13a899dd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A method for offline reinforcement learning"
+  }
+}

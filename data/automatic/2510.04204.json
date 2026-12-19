@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2510.04204",
+  "doi": null,
+  "title": "CALM Before the STORM: Unlocking Native Reasoning for Optimization Modeling",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "31e94cdde4d574a0fca4c734",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2510.04204v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.04204v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.04204",
+  "source_sha256": "1f24caa762324ee4e8f18769a30526a7d5d6ac0f3aa830ab4f4012a8b5a01a8a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to fully leverage LRMs' inherent reasoning abilities"
+  }
+}

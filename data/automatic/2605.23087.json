@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2605.23087",
+  "doi": null,
+  "title": "The Implicit Bias of Depth: From Neural Collapse to Softmax Codes",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-learning"
+  ],
+  "paper_id": "33f11c80590adb69082450d9",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.23087v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.23087v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.23087",
+  "source_sha256": "3181192ad060b7b3747c7a9bd4bc7e24d9ec35f900a23f877645ce5982ba09ce",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Deep unconstrained feature models with unregularized multiclass cross-entropy are trained with implicit bias.",
+    "research_problem": "Deep unconstrained feature model",
+    "motivation": "Deep unconstrained feature model",
+    "novelty": "Deep unconstrained feature model with orthogonal inputs-trained without regularization",
+    "conclusion": "Deep unconstrained feature model with orthogonal inputs-trained without regularization",
+    "research_gap": "Deep unconstrained feature model",
+    "key_insight": "Deep unconstrained feature model",
+    "contributions": "Deep unconstrained feature model",
+    "methodology": "Deep unconstrained feature model",
+    "key_findings": "Deep unconstrained feature model with orthogonal inputs-trained without regularization"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2606.04351",
+  "doi": null,
+  "title": "Frames2LoRA: Parametric Video Internalization for Vision-Language Models",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "3557ea2f9fdfc741a1e70696",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.04351v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.04351v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.04351",
+  "source_sha256": "d633ac92f7da278b9cbb1de7550afd48f6d0c91cd888c97bfacf72d02bd1c365",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Frames2LoRA is a method for parametric video internalization.",
+    "research_question": "A method for parametric video internalization",
+    "motivation": "A method for parametric video internalization",
+    "novelty": "Frames2LoRA is a method for parametric video internalization",
+    "conclusion": "We introduce Frames2LoRA, a method for parametric video internalization.",
+    "contributions": "Frames2LoRA is a method for parametric video internalization",
+    "key_findings": "We introduce Frames2LoRA, a method for parametric video internalization."
+  }
+}

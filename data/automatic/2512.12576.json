@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2512.12576",
+  "doi": null,
+  "title": "Coupled Variational Reinforcement Learning for Language Model General Reasoning",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "bayesian-learning"
+  ],
+  "paper_id": "371cb580a2c1ca75c1e2fafa",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2512.12576v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.12576v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.12576",
+  "source_sha256": "37fcb3dd6f03320ac6898c72079c6ddb08a81491d59897be5b74cc187036cd56",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose textitbCoupled bVvariational bReinforcement bLearning (CoVRL), which bridge",
+    "research_problem": "We propose textitbCoupled bVvariational bReinforcement bLearning (CoVRL),",
+    "research_question": "We propose textitbCoupled bVvariational bReinforcement bLearning (CoVRL)",
+    "motivation": "We propose textitbCoupled bVvariational bReinforcement bLearning (CoVRL),",
+    "novelty": "We propose textitbCoupled bVvariational bReinforcement bLearning (CoVRL),",
+    "conclusion": "We propose textitbCoupled bVvariational bReinforcement bLearning (CoVRL),",
+    "research_gap": "We propose textitbCoupled bVvariational bReinforcement bLearning (CoVRL),",
+    "key_insight": "We propose textitbCoupled bVvariational bReinforcement bLearning (CoVRL),",
+    "key_findings": "We propose textitbCoupled bVvariational bReinforcement bLearning (CoVRL),"
+  }
+}

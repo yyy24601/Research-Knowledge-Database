@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2509.21543",
+  "doi": null,
+  "title": "Self-CriTeach: LLM Self-Teaching and Self-Critiquing for Improving Robotic Planning via Automated Domain Generation",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "30aff1614a68f71bee297cd0",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2509.21543v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.21543v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.21543",
+  "source_sha256": "09be8edf6b6c2de85dc0adeafe9d222024f552983ba3df9f8da1082ab8e43fe9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Self-CriTeach is a self-teaching and self-critiquing framework for large language models that provides a dual role for reasoning supervision and reinforcement learning without manual reward engineering."
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2605.20891",
+  "doi": null,
+  "title": "HDMoE: A Hierarchical Decoupling-Fusion Mixture-of-Experts Framework for Multimodal Cancer Survival Prediction",
+  "year": 2026,
+  "venue": "KDD",
+  "ccf": null,
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "35d9a8859f19331aeb21d3a9",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.20891v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.20891v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.20891",
+  "source_sha256": "e75ab5a69a3220a653594587261eaf80d5aa520af13ba149f1ddc4e466d80c54",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel feature decoupling-fusion framework with two levels of MoE and two RFR modules.",
+    "research_question": "A novel feature decoupling-fusion framework",
+    "motivation": "to achieve accurate prognostic modeling",
+    "novelty": "The HDMoE framework is a novel approach to multimodal survival prediction.",
+    "conclusion": "We propose a underlineHierarchical underlineDecoupling-Fusion underlineMixture-underlineof-underline",
+    "research_gap": "underlineHierarchical underlineDecoupling-Fusion underlineMixture-underlineof-underlineEx",
+    "key_insight": "underlineHierarchical underlineDecoupling-Fusion underlineMixture-underlineof-underlineEx",
+    "contributions": "The effectiveness of our proposed method",
+    "key_findings": "We propose a underlineHierarchical underlineDecoupling-Fusion underlineMixture-underlineof-underline"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2606.20544",
+  "doi": null,
+  "title": "Toward Calibrated Mixture-of-Experts Under Distribution Shift",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "30e32ae490d7dc9dbd36480b",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.20544v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.20544v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.20544",
+  "source_sha256": "97116726dbc1d420162cb27b125f0d5a2568f6aced312b4798c6d3f66e31d1e2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve ensemble accuracy and calibration"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2602.06746",
+  "doi": null,
+  "title": "Semantically Labelled Automata for Multi-Task Reinforcement Learning with LTL Instructions",
+  "year": 2026,
+  "venue": "IJCAI",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "3327790997dd88512d9f1c75",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.06746v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.06746v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.06746",
+  "source_sha256": "0172bc15338e11488891216b895f8e3094e0cef6a7194ce1859d6ad0f5ea434a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "We study multi-task reinforcement learning (RL)",
+    "motivation": "A novel task embedding technique",
+    "contributions": "A novel task embedding technique"
+  }
+}

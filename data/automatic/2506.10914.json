@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2506.10914",
+  "doi": null,
+  "title": "Foundation Models for Causal Inference via Prior-Data Fitted Networks",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "bayesian-learning"
+  ],
+  "paper_id": "33cc84f01812bc7c381a7815",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2506.10914v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.10914v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.10914",
+  "source_sha256": "734330071dad4eb4ccaf29bf4b078c96f868663eb4d8acd1415d5dc553ba944d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We introduce CausalFM, a comprehensive framework for training prior-data fitted networks in causal inference settings.",
+    "motivation": "to train foundation models for causal inference settings",
+    "conclusion": "CausalFM is a comprehensive framework for training prior-data fitted networks in various causal inference settings.",
+    "contributions": "CausalFM provides a general recipe for training foundation models for various causal inference settings"
+  }
+}

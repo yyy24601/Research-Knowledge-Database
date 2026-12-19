@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2608.27286",
+  "doi": null,
+  "title": "MM-Spectrum: Multimodal Multi-spectral Molecular Structural Elucidation with a Stable MoE Framework",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "30e45ea8362adc7ef23a6eb3",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2608.27286v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.27286v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.27286",
+  "source_sha256": "35d4bd934241370e919589392e3630db1fc31014bf2cdde8fd46b7f380910bed",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "MM-Spectrum is a sparse Mixture-of-Experts framework for multimodal multispectral spectra-to-structure elucidation.",
+    "motivation": "MM-Spectrum is a sparse Mixture-of-Experts framework"
+  }
+}

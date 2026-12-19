@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2511.16110",
+  "doi": null,
+  "title": "Multi-Faceted Attack: Exposing Cross-Model Vulnerabilities in Defense-Equipped Vision-Language Models",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "transferability-estimation"
+  ],
+  "paper_id": "361845e0e7786fd5d808b218",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2511.16110v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.16110v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.16110",
+  "source_sha256": "56fcf6212d84eeeb470ce5fabdc461976e6b92c4fffbfc90b23bfc354da36840",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Multi-Faceted Attack (MFA) exposes general safety vulnerabilities in leading defense-equipped VLMs.",
+    "motivation": "To expose general safety vulnerabilities in leading defense-equipped VLMs",
+    "novelty": "Multi-Faceted Attack achieves a 58.5% success rate and consistently outperforms existing methods"
+  }
+}

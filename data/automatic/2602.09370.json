@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2602.09370",
+  "doi": null,
+  "title": "Phase-Aware Policy Learning for Skateboard Riding of Quadruped Robots via Feature-wise Linear Modulation",
+  "year": 2026,
+  "venue": "ICRA",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "3847eafa7f14f397607cd14d",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.09370v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.09370v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.09370",
+  "source_sha256": "c6df1a4647497d3b3242d4048f334e7654cd8454a19817fae775f177f8c8650a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Phase-Aware Policy Learning (PAPL) is a reinforcement-learning framework for skateboarding with quadruped robots.",
+    "research_problem": "Phase-Aware Policy Learning",
+    "research_question": "Phase-Aware Policy Learning",
+    "motivation": "to improve policy learning",
+    "novelty": "Phase-Aware Policy Learning",
+    "conclusion": "Phase-Aware Policy Learning",
+    "key_insight": "Phase-Aware Policy Learning",
+    "contributions": "Phase-Aware Policy Learning",
+    "methodology": "Phase-Aware Policy Learning",
+    "key_findings": "Phase-Aware Policy Learning"
+  }
+}

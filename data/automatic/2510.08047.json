@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2510.08047",
+  "doi": "10.18653/v1/2026.findings-acl.59",
+  "title": "Pseudo2Real: Task Arithmetic for Pseudo-Label Correction in Automatic Speech Recognition",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "329261fd09a485c9f876caf8",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2510.08047v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.08047v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.08047",
+  "source_sha256": "98f643ad205465238a89b06f3bc034b5c261dbd87fdee15b171335091268510f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a parameter-space correction vector that captures pseudo-label biases.",
+    "motivation": "A simple parameter-space correction",
+    "novelty": "A simple parameter-space correction",
+    "research_gap": "A simple parameter-space correction",
+    "key_insight": "A simple parameter-space correction",
+    "contributions": "A simple parameter-space correction",
+    "methodology": "A simple parameter-space correction",
+    "key_findings": "A simple parameter-space correction"
+  }
+}

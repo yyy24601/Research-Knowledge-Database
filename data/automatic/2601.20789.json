@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2601.20789",
+  "doi": null,
+  "title": "SERA: Soft-Verified Efficient Repository Agents",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "3361b4dcb2ba9a830ebc747d",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.20789v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.20789v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.20789",
+  "source_sha256": "bb4b90c8ad1b95812dd465e8a90c6b35c5489ad40ed158d3d6ef9ff8680da321",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Soft-Verified Efficient Repository Agents",
+    "research_question": "Soft-Verified Efficient Repository Agents",
+    "motivation": "to accelerate research on open coding agents",
+    "novelty": "Soft-Verified Efficient Repository Agents",
+    "conclusion": "Soft-Verified Efficient Repository Agents",
+    "key_insight": "Soft-Verified Efficient Repository Agents",
+    "contributions": "Soft-Verified Efficient Repository Agents",
+    "methodology": "Soft-Verified Efficient Repository Agents",
+    "key_findings": "Soft-Verified Efficient Repository Agents"
+  }
+}

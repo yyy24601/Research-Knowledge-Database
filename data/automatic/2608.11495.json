@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2608.11495",
+  "doi": "10.1145/3770855.3817983",
+  "title": "Defending against Model Extraction for GNNs with Model Reprogramming",
+  "year": 2026,
+  "venue": "KDD",
+  "ccf": null,
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "32ee9c29cc8e341324baa333",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2608.11495v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.11495v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.11495",
+  "source_sha256": "5c695338a4fa0ff7704844d659d3627e0e6adce92a99bb1926edd8d4f693c87b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "GraphRP is a proactive defense framework that repurposes Model Reprogramming for security.",
+    "motivation": "GraphRP (Graph Reprogramming Protection) is a proactive defense framework that repurposes Model Reprogramming for security.",
+    "novelty": "GraphRP significantly degrades attack effectiveness while preserving benign utility",
+    "conclusion": "GraphRP significantly degrades attack effectiveness while preserving benign utility",
+    "key_findings": "GraphRP significantly degrades attack effectiveness while preserving benign utility"
+  }
+}

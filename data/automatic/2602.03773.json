@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2602.03773",
+  "doi": null,
+  "title": "Reasoning Cache: Continual Improvement Over Long Horizons via Short-Horizon RL",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "373b181f05f721334e7e3a07",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.03773v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.03773v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.03773",
+  "source_sha256": "1336a833f29732b7652aa1ffa0928bb4a3baf0b8829856e85377f419de5047bf",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve large language models"
+  }
+}

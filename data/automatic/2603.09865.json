@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2603.09865",
+  "doi": null,
+  "title": "GAST: Gradient-aligned Sparse Tuning of Large Language Models with Data-layer Selection",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "gradient-conflict",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "30b032cf62a58ed11ea5972e",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.09865v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.09865v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.09865",
+  "source_sha256": "1d50a62c8bdb4f7d9cd38f3318b20006c0dfbf935d6b8f19f4ece68535f21de5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose Gradient-aligned Sparse Tuning (GAST) to optimize parameter-efficient fine-tuning for parameter-efficient training.",
+    "research_problem": "Gradient-aligned Sparse Tuning",
+    "motivation": "GAST is a promising direction for future research in parameter-efficient fine-tuning strategies.",
+    "novelty": "GAST consistently outperforms baseline methods",
+    "conclusion": "Gradient-aligned Sparse Tuning (GAST) consistently outperforms baseline methods",
+    "key_insight": "Gradient-aligned Sparse Tuning",
+    "contributions": "Gradient-aligned Sparse Tuning",
+    "methodology": "Gradient-aligned Sparse Tuning",
+    "key_findings": "Gradient-aligned Sparse Tuning (GAST) consistently outperforms baseline methods",
+    "future_work": "Gradient-aligned Sparse Tuning"
+  }
+}

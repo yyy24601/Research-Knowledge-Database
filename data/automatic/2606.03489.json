@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2606.03489",
+  "doi": null,
+  "title": "Learn from Your Mistakes: Tree-like Self-Play for Secure Code LLMs",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "3183c3de1c9a5fe17aa36669",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.03489v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.03489v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.03489",
+  "source_sha256": "90554744f4907b5ca11ac9cf4e0d22a2263a9354137c58a8e122f3b589100be5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Tree-like Self-Play",
+    "research_question": "Tree-like Self-Play",
+    "motivation": "Tree-like Self-Play",
+    "novelty": "Tree-like Self-Play",
+    "conclusion": "Tree-like Self-Play improves model reliability",
+    "research_gap": "Tree-like Self-Play",
+    "key_insight": "Tree-like Self-Play",
+    "contributions": "Tree-like Self-Play",
+    "methodology": "Tree-like Self-Play",
+    "key_findings": "Tree-like Self-Play"
+  }
+}

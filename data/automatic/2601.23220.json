@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2601.23220",
+  "doi": null,
+  "title": "Med-Scout: Curing MLLMs' Geometric Blindness in Medical Perception via Geometry-Aware RL Post-Training",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "38519ffee434fed4158b18b3",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.23220v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.23220v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.23220",
+  "source_sha256": "901050098002da548ce4836e15f75d2fcd2015153915f7da1f3c8a0f98069cb0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel framework that \"cures\" geometric blindness through Reinforcement Learning.",
+    "research_problem": "A novel framework that \"cures\" geometric blindness",
+    "research_question": "A novel framework that \"cures\" geometric blindness",
+    "motivation": "A new benchmark to measure geometric perception",
+    "novelty": "A novel framework that \"cures\" geometric blindness",
+    "conclusion": "Med-Scout-Bench significantly mitigates geometric blindness",
+    "research_gap": "A novel framework that \"cures\" geometric blindness",
+    "key_findings": "A novel framework that \"cures\" geometric blindness"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2603.19221",
+  "doi": null,
+  "title": "Online Learning and Equilibrium Computation with Ranking Feedback",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "36d92bf7a671f2fca19c6a5e",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.19221v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.19221v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.19221",
+  "source_sha256": "e0cf79413d323eecc43e16080aa70fa77e5fb6a71ebc7395a1b57ceb53b13d56",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a learning model in which the learner observes a emphranking over a set of proposed actions at each timestep. We propose a new algorithm that achieves sublinear regret",
+    "research_problem": "Sublinear regret is impossible with instantaneous-utility ranking feedback",
+    "novelty": "Sublinear regret is impossible with instantaneous-utility ranking feedback in general. Sublinear regret is also impossible with time-average utility ranking feedback.",
+    "conclusion": "Sublinear regret is impossible with instantaneous-utility ranking feedback in general.",
+    "research_gap": "We propose a new algorithm for learning a large-language-model routing task.",
+    "key_insight": "We propose a learning model in which the learner observes a emphranking over a set of proposed actions at each timestep. We propose a new algorithm that achieves sublinear regret",
+    "contributions": "Sublinear regret is impossible with instantaneous-utility ranking feedback in general",
+    "key_findings": "Sublinear regret is impossible with instantaneous-utility ranking feedback in general"
+  }
+}

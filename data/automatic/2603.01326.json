@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2603.01326",
+  "doi": null,
+  "title": "Truth as a Trajectory: What Internal Representations Reveal About Large Language Model Reasoning",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "311eca0977dd7519fa356466",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.01326v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.01326v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.01326",
+  "source_sha256": "6940357de26d5247c6864b77a7f29bde78dee4e94ce5d854076f2a7a95fe7519",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Truth as a Trajectory",
+    "research_question": "Truth as a Trajectory",
+    "motivation": "To improve explainability of Large Language Models",
+    "novelty": "Truth as a Trajectory",
+    "conclusion": "Truth as a Trajectory",
+    "key_insight": "Truth as a Trajectory",
+    "contributions": "Truth as a Trajectory",
+    "methodology": "Truth as a Trajectory",
+    "key_findings": "Truth as a Trajectory"
+  }
+}

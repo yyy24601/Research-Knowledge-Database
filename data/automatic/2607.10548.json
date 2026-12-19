@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2607.10548",
+  "doi": null,
+  "title": "Beyond Looking Up, Try Looking Around: Harmonizing Global Structure and Local Consistency in Optimal Transport for Short Text Clustering",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "distribution-alignment"
+  ],
+  "paper_id": "361324b0e5276eceb2ef80d8",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2607.10548v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.10548v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.10548",
+  "source_sha256": "98325df203db96656abe2df406d52b4d04a2239d1e7196ab6858a4918e034d23",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel short text clustering framework is proposed.",
+    "research_problem": "A novel short text clustering framework",
+    "research_question": "A novel short text clustering framework",
+    "motivation": "A novel short text clustering framework",
+    "novelty": "A novel short text clustering framework",
+    "conclusion": "A novel short text clustering framework",
+    "research_gap": "A novel short text clustering framework",
+    "key_insight": "A novel short text clustering framework",
+    "contributions": "A novel short text clustering framework",
+    "methodology": "A novel short text clustering framework",
+    "key_findings": "A novel short text clustering framework"
+  }
+}

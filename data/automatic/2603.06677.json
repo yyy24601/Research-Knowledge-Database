@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2603.06677",
+  "doi": null,
+  "title": "Chart Deep Research in LVLMs via Parallel Relative Policy Optimization",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "gradient-conflict"
+  ],
+  "paper_id": "31d702c09b0c6b48d203ffcf",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.06677v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.06677v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.06677",
+  "source_sha256": "9160f1d5ca2768fde6f2e360b6148f40ad020537d95a3666c1760244d116c2fb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel training and evaluation framework for deep research.",
+    "motivation": "to address the training challenge"
+  }
+}

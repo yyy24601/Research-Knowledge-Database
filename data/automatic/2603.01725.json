@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2603.01725",
+  "doi": null,
+  "title": "Learning Domain-Aware Task Prompt Representations for Multi-Domain All-in-One Image Restoration",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-learning"
+  ],
+  "paper_id": "31b7f41ec75c84684de34c99",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.01725v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.01725v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.01725",
+  "source_sha256": "c3148fa09da3f01523569703288f55da54f22d31b3f9a1a4e125d36c7a0216e0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a multi-domain all-in-one image restoration method based on our proposed Domain-Aware Task Prompt Representation Learning.",
+    "motivation": "to extend AiOIR to multiple domains",
+    "key_insight": "Domain-Aware Task Prompt Representation Learning"
+  }
+}

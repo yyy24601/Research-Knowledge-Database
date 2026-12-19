@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2602.07573",
+  "doi": null,
+  "title": "Graph Domain Adaptation via Homophily-Agnostic Reconstructing Structure",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "31c9add625fb8b124336b9bf",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.07573v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.07573v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.07573",
+  "source_sha256": "45bdefb7c193fdfea17cace108bec9099eb4e3d7b7e3b8c67189261866fe10ff",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel homophily-agnostic approach to transfer knowledge between graphs with varying degrees of homophily.",
+    "motivation": "to address the challenge of label scarcity"
+  }
+}

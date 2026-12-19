@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2604.04055",
+  "doi": null,
+  "title": "DINO-VO: Learning Where to Focus for Enhanced State Estimation",
+  "year": 2026,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-learning"
+  ],
+  "paper_id": "34e141cb4b1f6b187fd9b986",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2604.04055v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.04055v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.04055",
+  "source_sha256": "00f19395c1bdbaf8fbf05871a537a22e0edb3df1a0e1b2c332053b8826403846",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "DINO Patch Visual Odometry",
+    "research_question": "A system with strong scene generalization",
+    "motivation": "to improve visual odometry accuracy",
+    "key_insight": "DINO Patch Visual Odometry",
+    "contributions": "A strong scene generalization",
+    "methodology": "DINO Patch Visual Odometry",
+    "key_findings": "A strong generalization of the image"
+  }
+}

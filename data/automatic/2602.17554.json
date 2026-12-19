@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2602.17554",
+  "doi": null,
+  "title": "A Theoretical Framework for Modular Learning of Robust Generative Models",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "gradient-conflict"
+  ],
+  "paper_id": "30ff8f3fa9a0a7b445859ed0",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.17554v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.17554v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.17554",
+  "source_sha256": "3ee898410013fbc357f45b921668ac9554b87263d83a2dc788e2abb08f381ff0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a modular framework for large-scale generative modeling that combines pre-trained experts to match monolithic performance."
+  }
+}

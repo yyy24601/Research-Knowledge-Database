@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2606.03600",
+  "doi": null,
+  "title": "Set-Preserving Calibration from Conformal P-Values to E-Values",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "320f889cd83aaebaaea50385",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.03600v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.03600v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.03600",
+  "source_sha256": "796b8daa17388a0a0f59aef14e85bf8eb7732b76983d3f20271b99eaadfe60e4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the accuracy of conformal prediction"
+  }
+}

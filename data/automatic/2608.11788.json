@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2608.11788",
+  "doi": "10.18653/v1/2026.findings-eacl.84",
+  "title": "TELLME: Test-Enhanced Learning for Language Model Enrichment",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "30c40cf894cedf69477eaeed",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2608.11788v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.11788v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.11788",
+  "source_sha256": "82067b27936154dbd04fea3f8a57ef464a6f8e3c290735aa596ecf748f5bb7fe",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel method for domain-specific knowledge acquisition and long-term memory retention.",
+    "research_problem": "A novel method called Test-Enhanced Learning for Language Model Enrichment",
+    "research_question": "A novel method called Test-Enhanced Learning for Language Model Enrichment",
+    "motivation": "To improve domain-specific knowledge acquisition and long-term memory retention",
+    "research_gap": "A novel method called Test-Enhanced Learning for Language Model Enrichment",
+    "key_insight": "A novel method called Test-Enhanced Learning for Language Model Enrichment",
+    "key_findings": "A novel method called Test-Enhanced Learning for Language Model Enrichment"
+  }
+}

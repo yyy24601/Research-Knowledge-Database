@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2605.26854",
+  "doi": null,
+  "title": "RAPNet: Accelerating Algebraic Multigrid with Learned Sparse Corrections",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "30a6954437e0c46a2383ecce",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.26854v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.26854v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.26854",
+  "source_sha256": "7280367b7d173e6952ebd484e786ab12b2758ebade33210a05540b6897f109fa",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose RAPNet, a graph neural network framework that overcomes the bottlenecks of classical neural AMG heuristics.",
+    "motivation": "A neural network framework that overcomes the bottlenecks of classical AMG heuristics"
+  }
+}

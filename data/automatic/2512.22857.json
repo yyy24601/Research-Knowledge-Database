@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2512.22857",
+  "doi": null,
+  "title": "AutoForge: Automated Environment Synthesis for Agentic Reinforcement Learning",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "340ba4e344a99c92d45c251e",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2512.22857v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.22857v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.22857",
+  "source_sha256": "a66ee186e08c76aa6249efe28c2137f60b39b0d57eca429101d054e4983cdff4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve language-based agents"
+  }
+}

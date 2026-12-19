@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2601.09693",
+  "doi": null,
+  "title": "Contrastive Geometric Learning Unlocks Unified Structure- and Ligand-Based Drug Design",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "31c3e5b142af82751294c532",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.09693v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.09693v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.09693",
+  "source_sha256": "e3af2f60ae502ca2871b62254cf08cab9dd4ab719f78255506b5b19490271c70",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Contrastive Geometric Learning for Unified Computational Drug Design",
+    "research_question": "Contrastive Geometric Learning for Unified Computational Drug Design",
+    "motivation": "To unify structure- and ligand-based training",
+    "novelty": "Contrastive Geometric Learning for Unified Computational Drug Design",
+    "key_insight": "Contrastive Geometric Learning for Unified Computational Drug Design",
+    "contributions": "Contrastive Geometric Learning for Unified Computational Drug Design",
+    "methodology": "Contrastive Geometric Learning for Unified Computational Drug Design",
+    "key_findings": "Contrastive Geometric Learning for Unified Computational Drug Design"
+  }
+}
