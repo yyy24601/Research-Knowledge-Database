@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2605.24977",
+  "doi": null,
+  "title": "Universal Boosts, Specific Suppressors: Sparse Autoencoder Steering of Medical Vision-Language Models",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "distribution-alignment"
+  ],
+  "paper_id": "843e915d785550b8735f6c46",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.24977v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.24977v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.24977",
+  "source_sha256": "30040c96f75b04fc7f58e5e50261c58289306b68add9984ef49539ba1934f328",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Decoding-time residual steering on a per-token sparse autoencoder basis",
+    "research_question": "hallucinate findings when generating chest X-ray reports",
+    "motivation": "to improve the quality of X-ray reports",
+    "key_insight": "Decoding-time residual steering on a per-token sparse autoencoder basis",
+    "contributions": "Improves quality of X-ray reports",
+    "methodology": "Decoding-time residual steering on a per-token sparse autoencoder basis",
+    "key_findings": "GREEN gains on all backbones"
+  }
+}

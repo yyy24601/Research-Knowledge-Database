@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2601.09770",
+  "doi": null,
+  "title": "GUI-Eyes: Tool-Augmented Perception for Visual Grounding in GUI Agents",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "84417e9ffacd1a77722d54b6",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.09770v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.09770v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.09770",
+  "source_sha256": "0d5ed7e72534fc55d028d4f25cb98b2373c88b622cf76396933d7a49d8ecf2e8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A reinforcement learning framework for active visual perception in GUI tasks",
+    "contributions": "A reinforcement learning framework for active visual perception in GUI tasks"
+  }
+}

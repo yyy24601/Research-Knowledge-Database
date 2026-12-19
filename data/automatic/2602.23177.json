@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2602.23177",
+  "doi": null,
+  "title": "Phys-3D: Physics-Constrained Real-Time Crowd Tracking and Counting on Railway Platforms",
+  "year": 2026,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "transfer-learning"
+  ],
+  "paper_id": "85ad45bb23b4eed6aaf01e49",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.23177v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.23177v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.23177",
+  "source_sha256": "380d5aa7c8e19f19a072756bb993a3f25492b4f38bc01135a54478ac21e23575",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Accurate, real-time crowd counting on railway platforms",
+    "motivation": "A physics-constrained tracking framework",
+    "methodology": "A physics-constrained tracking framework"
+  }
+}

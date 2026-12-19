@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2602.16176",
+  "doi": "10.1145/3770855.3819014",
+  "title": "Reinforcement learning for path integrals in quantum statistical physics",
+  "year": 2026,
+  "venue": "KDD",
+  "ccf": null,
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "84762fbef2bf724659d2eebc",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.16176v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.16176v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.16176",
+  "source_sha256": "e216626f07757404b0da16d772044fb1441206da8e2fd8f9cf472623004d5f62",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a two-step approach to the path integral formulation of neural networks that yield the thermal density matrix of a quantum system.",
+    "motivation": "Aim to leverage machine learning in physics",
+    "research_gap": "A two-step approach"
+  }
+}

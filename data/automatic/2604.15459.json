@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2604.15459",
+  "doi": null,
+  "title": "RelativeFlow: Taming Medical Image Denoising Learning with Noisy Reference",
+  "year": 2026,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "844023d2cb2a7a31355c3ab8",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2604.15459v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.15459v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.15459",
+  "source_sha256": "8cadb514e400280375a30ca3b55100361a0cfeb58875be6c921784ecfe162a8f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To improve flow matching",
+    "novelty": "RelativeFlow significantly outperforms existing methods, taming MID with noisy references",
+    "key_findings": "RelativeFlow significantly outperforms existing methods, taming medical image denoising with noisy references"
+  }
+}

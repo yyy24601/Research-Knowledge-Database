@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2601.05049",
+  "doi": null,
+  "title": "How to Set the Learning Rate for Large-Scale Pre-training?",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing",
+    "representation-learning"
+  ],
+  "paper_id": "808423305257ae827cbfc11c",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.05049v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.05049v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.05049",
+  "source_sha256": "c136c789dd81d6fb0e5e10ab2f39d9bb8b2d2c31ee1703115cd6c75c52b40660",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new approach to the problem of maximizing the optimal learning rate in large-scale pre-training.",
+    "research_problem": "Optimal configuration of the learning rate",
+    "research_question": "Optimal configuration of the learning rate",
+    "motivation": "To evaluate the scalability of the widely adopted $$ Transfer in large-scale pre-training scenarios.",
+    "novelty": "We propose a Scaling Law for search factor and a Transfer Law for Mixture of Experts architecture.",
+    "conclusion": "We propose a new approach to parameter tuning for large-scale pre-training.",
+    "research_gap": "A new theoretical perspective on pre-training",
+    "key_insight": "A Scaling Law for Search Factor",
+    "methodology": "A Scaling Law for Search Factor",
+    "key_findings": "We challenge the scalability of the widely adopted $$ Transfer in large-scale pre-training scenarios."
+  }
+}

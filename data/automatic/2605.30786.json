@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2605.30786",
+  "doi": null,
+  "title": "AbstainGNN: Teaching Graph Neural Networks to Abstain for Graph Classification",
+  "year": 2026,
+  "venue": "KDD",
+  "ccf": null,
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "83a6d774d93931fe6d715422",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.30786v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.30786v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.30786",
+  "source_sha256": "62d966f276f9ab461b5062e194745470f804e0cc5c4bf5daaa402333cfff20ef",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To address this critical limitation",
+    "key_findings": "AbstainGNN outperforms existing abstention methods"
+  }
+}

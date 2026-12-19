@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2605.11774",
+  "doi": null,
+  "title": "From Token to Token Pair: Efficient Prompt Compression for Large Language Models in Clinical Prediction",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "840536e9342fdf4a392b0df9",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.11774v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.11774v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.11774",
+  "source_sha256": "e98ce0220a11435edbce19edfd7dee11e8cc0996833b54ee9277fe22956c2d87",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose Medical Token-Pair Encoding (MedTPE) to achieve lossless compression of EHR sequences without additional cost or loss of performance.",
+    "research_problem": "Medical Token-Pair Encoding",
+    "novelty": "Medical Token-Pair Encoding",
+    "conclusion": "We propose Medical Token-Pair Encoding (MedTPE)",
+    "key_insight": "Medical Token-Pair Encoding",
+    "contributions": "Medical Token-Pair Encoding",
+    "methodology": "Medical Token-Pair Encoding",
+    "key_findings": "Medical Token-Pair Encoding"
+  }
+}

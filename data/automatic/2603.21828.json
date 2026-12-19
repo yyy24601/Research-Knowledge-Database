@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2603.21828",
+  "doi": null,
+  "title": "CoRA: Boosting Time Series Foundation Models for Multivariate Forecasting through Correlation-aware Adapter",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "813d50ae21360a9a1d589a23",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.21828v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.21828v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.21828",
+  "source_sha256": "a1cebf3deee9ad989cc89445a83316655db7ed590ad8187060bdb4c51f00735c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve forecast performance"
+  }
+}

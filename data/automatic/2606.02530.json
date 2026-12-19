@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2606.02530",
+  "doi": null,
+  "title": "SafeSteer: Localized On-Policy Distillation for Efficient Safety Alignment",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "distribution-alignment"
+  ],
+  "paper_id": "844704f2d7810fed2c73b5e5",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.02530v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.02530v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.02530",
+  "source_sha256": "8365957e01546eea2e7802980d4ee801e0f0ca01a3129f5c39a894fe74e42497",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to optimize the general capabilities of large language models"
+  }
+}

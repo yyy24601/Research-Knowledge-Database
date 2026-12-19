@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2611.03350",
+  "doi": null,
+  "title": "Certifying Graph Neural Networks Against Label and Structure Poisoning",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "87d080cd0a73c519d439f4e6",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2611.03350v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.03350v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.03350",
+  "source_sha256": "cb2b6d37374bd4a31c73c7d8cea3f0e3722d98079d3c3de0af3c1e289fcd8d68",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve robustness to poisoning",
+    "key_insight": "Deep Self-Training Graph Partition Aggregation",
+    "contributions": "A novel semi-supervised learning framework"
+  }
+}

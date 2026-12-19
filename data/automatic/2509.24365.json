@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2509.24365",
+  "doi": null,
+  "title": "Uni-X: Mitigating Modality Conflict with a Two-End-Separated Architecture for Unified Multimodal Models",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "gradient-conflict"
+  ],
+  "paper_id": "82bcc81b291733888dfc4450",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2509.24365v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.24365v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.24365",
+  "source_sha256": "669f39518ea674952e9b9c2c67919d5d8b358bb052692c790e2c55e2ff581464",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Uni-X is a parameter-efficient and scalable foundation for future unified multimodal modeling.",
+    "motivation": "Parameter-efficient and scalable foundation for future unified multimodal modeling",
+    "novelty": "Uni-X achieves superior training efficiency compared to strong baselines",
+    "conclusion": "Uni-X is a parameter-efficient and scalable foundation for future unified multimodal modeling.",
+    "key_findings": "Uni-X overcomes gradient conflicts in mid-layer UMMs"
+  }
+}

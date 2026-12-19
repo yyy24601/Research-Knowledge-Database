@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2606.03780",
+  "doi": null,
+  "title": "Expert-Aware Causal Tracing of Factual Recall in Sparse MoE Language Models",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "8020d39cee3f9fe76198c4eb",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.03780v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.03780v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.03780",
+  "source_sha256": "1cc1c39e54c33f2618f72bd398caa22527672a03f49654acb8c412264156c668",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We study the effect of a recurrent routed contributor on the recurrent top-2 set of a mixture-of-experts block.",
+    "research_problem": "Activation patching can identify a mixture-of-experts block whose clean output restores a corrupted factual prediction",
+    "research_question": "Activation patching can identify a mixture-of-experts block whose clean output restores a corrupted factual prediction",
+    "motivation": "to investigate the effect of Activation Patching on the recovery of a corrupted factual prediction",
+    "research_gap": "Activation patching can identify a mixture-of-experts block whose clean output restores a corrupted factual prediction",
+    "key_insight": "Activation patching can identify a mixture-of-experts block whose clean output restores a corrupted factual prediction",
+    "contributions": "Activation patching can identify a mixture-of-experts block whose clean output restores a corrupted factual prediction"
+  }
+}

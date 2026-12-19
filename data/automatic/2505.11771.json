@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2505.11771",
+  "doi": null,
+  "title": "Residual Feature Integration is Sufficient to Prevent Negative Transfer",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "transfer-learning"
+  ],
+  "paper_id": "84afe7bd65b338464cf28c1a",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2505.11771v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.11771v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.11771",
+  "source_sha256": "4dd8f4edc39df965c9c8f28c09476140eb707a2f42274afc6b317e71b981aa62",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a simple yet remarkably effective strategy for preserving the source-side features of a pre-trained model.",
+    "motivation": "To prove that a residual feature integration strategy is sufficient to prevent negative transfer",
+    "conclusion": "We prove that this strategy is sufficient to provably prevent negative transfer",
+    "key_findings": "We prove that this strategy is sufficient to provably prevent negative transfer"
+  }
+}

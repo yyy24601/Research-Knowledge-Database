@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2602.16305",
+  "doi": null,
+  "title": "BAT: Better Audio Transformer Guided by Convex Gated Probing",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "7fe7c8d4c1c8989cbfd5430a",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.16305v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.16305v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.16305",
+  "source_sha256": "197ae4c90a0862668306f52203c0269516ed5264944a742e9d2c15b4b8e4c57d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "We introduce Convex Gated Probing (CGP)",
+    "motivation": "A robust and efficient probing mechanism"
+  }
+}

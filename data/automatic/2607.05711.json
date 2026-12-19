@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2607.05711",
+  "doi": null,
+  "title": "FourTune: Towards Fully 4-Bit Efficient Post-Training for Diffusion Models",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "872ad7876fd17071e3d5cbce",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2607.05711v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.05711v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.05711",
+  "source_sha256": "a280062bfb45d7c2641dd9176b6ca0764c13e1f4130b75f8eb283218e3f1ef7e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to overcome the prohibitive memory footprints and slow training speed",
+    "novelty": "FourTune improves training under native 4-bit computation",
+    "key_findings": "FourTune improves training performance and improves training speed"
+  }
+}

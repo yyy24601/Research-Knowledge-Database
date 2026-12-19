@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2604.00445",
+  "doi": null,
+  "title": "Towards Reliable Truth-Aligned Uncertainty Estimation in Large Language Models",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "804e1652112aa722a0569f1d",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2604.00445v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.00445v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.00445",
+  "source_sha256": "e3c90263c0a1fe090925815594a8078d4705471da957b07e4db53b4898f6b46b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to quantify uncertainty in large language model outputs"
+  }
+}

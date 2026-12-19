@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2606.00944",
+  "doi": null,
+  "title": "PRISM: Gauge-Invariant Tangent-Space Differentially Private LoRA",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "81d4bf7cc7c28f3008c7825c",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.00944v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.00944v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.00944",
+  "source_sha256": "0045928680f343be0f67b28b0c743450b1588e0e89460dfb89ad0591d055abf8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "Privacy-preserving fine-tuning"
+  }
+}

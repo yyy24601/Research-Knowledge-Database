@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2605.12195",
+  "doi": null,
+  "title": "Fair Conformal Classification via Learning Representation-Based Groups",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "82e4998db66d355e86a86008",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.12195v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.12195v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.12195",
+  "source_sha256": "ba715830f7861c9b0e789f609b298a8d1f21fae954ac11ab6a7e4da7dd6568cf",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A fair conformal inference framework for classification tasks.",
+    "research_problem": "A fair conformal inference framework for classification tasks",
+    "research_question": "A fair conformal inference framework for classification tasks",
+    "motivation": "A fair conformal inference framework for classification tasks",
+    "novelty": "A fair conformal inference framework for classification tasks",
+    "conclusion": "A fair conformal inference framework for classification tasks",
+    "research_gap": "A fair conformal inference framework for classification tasks",
+    "key_insight": "A fair conformal inference framework for classification tasks",
+    "contributions": "A fair conformal inference framework for classification tasks",
+    "methodology": "A fair conformal inference framework for classification tasks",
+    "key_findings": "A fair conformal inference framework for classification tasks"
+  }
+}

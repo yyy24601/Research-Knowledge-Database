@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2602.08999",
+  "doi": null,
+  "title": "CLUE: Crossmodal disambiguation via Language-vision Understanding with attEntion",
+  "year": 2026,
+  "venue": "ICRA",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "8473db36b723d80ac72d0ad4",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.08999v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.08999v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.08999",
+  "source_sha256": "0868f27a430fc1e32e0bc579f25f0493be61bece39c8571c69b08be75e721802",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to understand human intentions and resolve ambiguity"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2602.00747",
+  "doi": null,
+  "title": "Decouple Searching from Training: Scaling Data Mixing via Model Merging for Large Language Model Pre-training",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "83b2d779b20162c3c289da09",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.00747v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.00747v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.00747",
+  "source_sha256": "66faebc01725af8e33464783fc399a941c013e6e88df344a5cd728daf2ce6675",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Determining an optimal mixture",
+    "research_question": "Decouple Searching from Training Mix",
+    "motivation": "Decouple Searching from Training Mix",
+    "novelty": "Decouple Searching from Training Mix",
+    "conclusion": "Decouple Searching from Training Mix",
+    "research_gap": "Decouple Searching from Training Mix",
+    "key_insight": "Decouple Searching from Training Mix",
+    "contributions": "Decouple Searching from Training Mix",
+    "methodology": "Decouple Searching from Training Mix",
+    "key_findings": "Decouple Searching from Training Mix"
+  }
+}

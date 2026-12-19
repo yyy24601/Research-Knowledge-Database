@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2609.24083",
+  "doi": null,
+  "title": "From Content Generation to Learning Support: Pedagogy-Guided Generative Video Tutors for STEM Learning",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "84ffa227f6e40918c4898457",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2609.24083v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.24083v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.24083",
+  "source_sha256": "67a3633e825c277873c52bf038733be2f4cbe8aa7455e8c105844d7ebff501de",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "Pedagogy-guided Instructional VideO Tutoring",
+    "research_gap": "Pedagogy-guided Instructional VideO Tutoring",
+    "key_findings": "PIVOT (Pedagogy-guided Instructional VideO Tutoring)"
+  }
+}

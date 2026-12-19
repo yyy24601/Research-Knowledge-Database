@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2603.13282",
+  "doi": null,
+  "title": "FedTreeLoRA: Reconciling Statistical and Functional Heterogeneity in Federated LoRA Fine-Tuning",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "federated-learning",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "80f88572696bdcd52d505a02",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.13282v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.13282v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.13282",
+  "source_sha256": "19ee4f84a9c4a8e17fa0f203cd9800f0119fdfc109bebf0b20c48049d97dba56",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a framework for federated learning with low rank adapted to the context of a client-side textitstatistical heterogeneity.",
+    "motivation": "to improve the quality of learning",
+    "novelty": "A tree-structured aggregation hierarchy"
+  }
+}

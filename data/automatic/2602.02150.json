@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2602.02150",
+  "doi": null,
+  "title": "ECHO: Entropy-Confidence Hybrid Optimization for Test-Time Reinforcement Learning",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "84afd0ca8e73bd5dd257cfc1",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.02150v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.02150v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.02150",
+  "source_sha256": "c343063b4109a320ca662870a3309c5e243a8180dee274b600f0064691ede463",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose Entropy Confidence Hybrid Group Relative Policy Optimization (ECHO) to optimize branch width and branch width for reinforcement learning.",
+    "research_problem": "Entropy Confidence Hybrid Group Relative Policy Optimization",
+    "research_question": "We propose Entropy Confidence Hybrid Group Relative Policy Optimization (ECHO)",
+    "motivation": "To improve training robustness and mitigate early stage bias",
+    "novelty": "Entropy Confidence Hybrid Group Relative Policy Optimization",
+    "conclusion": "We propose Entropy Confidence Hybrid Group Relative Policy Optimization (ECHO) to address two challenges: (1) high entropy branching can trigger rollout collapse; (2) early pseudo-labels are",
+    "research_gap": "High entropy branching can trigger rollout collapse",
+    "key_insight": "Entropy Confidence Hybrid Group Relative Policy Optimization",
+    "contributions": "Entropy Confidence Hybrid Group Relative Policy Optimization",
+    "methodology": "Entropy Confidence Hybrid Group Relative Policy Optimization",
+    "key_findings": "Entropy Confidence Hybrid Group Relative Policy Optimization"
+  }
+}

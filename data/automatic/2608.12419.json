@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2608.12419",
+  "doi": null,
+  "title": "LoKiFormer: Locality-aware Attention with Decoupled Knowledge Memory for Efficient Large Language Model Pretraining",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "84ce6abee1e7089a73eb2738",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2608.12419v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.12419v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.12419",
+  "source_sha256": "63f8aceda0dcb6a23a39fbc15e5cefe86a5d9dd4f759e2f3b75150c0b0682323",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to overcome two main limitations",
+    "novelty": "1.33x faster in pre-training than baseline models",
+    "conclusion": "LoKiFormer converges 1.33x faster in pre-training than baseline models",
+    "contributions": "LoKiFormer converges 1.33x faster in pre-training than baseline models",
+    "key_findings": "LoKiFormer converges 1.33x faster in pre-training than baseline models"
+  }
+}

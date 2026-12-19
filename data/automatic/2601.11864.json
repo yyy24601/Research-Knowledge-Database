@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2601.11864",
+  "doi": null,
+  "title": "AGGC: Adaptive Group Gradient Clipping for Stabilizing Large Language Model Training",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "85c6b53c9e4a13f7ff9ab099",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.11864v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.11864v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.11864",
+  "source_sha256": "4f26e844f842ba65619012b233a92398ca5ba5fc0a5f40ba40a89d13eb9f5491",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Adaptive Group-wise Gradient Clipping (AGGC) is a modular, adaptive clipping strategy to stabilize the training of large language models.",
+    "research_problem": "Adaptive Group-wise Gradient Clipping",
+    "research_question": "Adaptive Group-wise Gradient Clipping",
+    "motivation": "Adaptive Group-wise Gradient Clipping",
+    "novelty": "Adaptive Group-wise Gradient Clipping",
+    "conclusion": "Adaptive Group-wise Gradient Clipping (AGGC)",
+    "research_gap": "Adaptive Group-wise Gradient Clipping",
+    "key_insight": "Adaptive Group-wise Gradient Clipping",
+    "contributions": "Adaptive Group-wise Gradient Clipping",
+    "methodology": "Adaptive Group-wise Gradient Clipping",
+    "key_findings": "Adaptive Group-wise Gradient Clipping"
+  }
+}

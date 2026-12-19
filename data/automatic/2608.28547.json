@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2608.28547",
+  "doi": null,
+  "title": "DARTS: Decoder-Aware Representation Tuning via Surgery for Model Merging",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "85c98b1dba1b918d4e2e4aab",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2608.28547v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.28547v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.28547",
+  "source_sha256": "3a0d3313e9a4a292cb225dede03093e362658b313442e46eb4d4a5b636f054c7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose Decoder-Aware Representation Tuning via Surgery (DARTS) to address the problem of representation bias in decoder models.",
+    "research_problem": "Decoder-Aware Representation Tuning via Surgery",
+    "research_question": "We analyze the problem of representation bias in decoder models",
+    "motivation": "to improve decoder models",
+    "novelty": "We propose Decoder-Aware Representation Tuning via Surgery (DARTS)",
+    "conclusion": "We propose Decoder-Aware Representation Tuning via Surgery (DARTS)",
+    "research_gap": "We analyze the problem of representation bias in decoder models",
+    "key_insight": "Decoder-Aware Representation Tuning via Surgery",
+    "contributions": "Decoder-Aware Representation Tuning via Surgery",
+    "methodology": "Decoder-Aware Representation Tuning via Surgery",
+    "key_findings": "We propose Decoder-Aware Representation Tuning via Surgery (DARTS)"
+  }
+}

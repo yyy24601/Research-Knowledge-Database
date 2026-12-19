@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2602.04328",
+  "doi": null,
+  "title": "Multiview Self-Representation Learning across Heterogeneous Views",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "representation-learning",
+    "transfer-learning"
+  ],
+  "paper_id": "85ec000f54ae17aee17722e0",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.04328v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.04328v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.04328",
+  "source_sha256": "b2f62849681aef16a9db3ba4e05ec25050f8df0966c7a470093f1338ebffc97d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A multiview self-representation learning method",
+    "key_insight": "A multiview self-representation learning method",
+    "methodology": "A multiview self-representation learning method"
+  }
+}

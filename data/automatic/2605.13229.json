@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2605.13229",
+  "doi": null,
+  "title": "Improving Code Translation with Syntax-Guided and Semantic-aware Preference Optimization",
+  "year": 2026,
+  "venue": "IJCAI",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "gradient-conflict",
+    "self-supervised-learning"
+  ],
+  "paper_id": "83956214d2040c4e6c506c3d",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.13229v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.13229v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.13229",
+  "source_sha256": "2ebc14d5bb3fe83999d2ebd7b8715996a1c824dfe87632f995b8d0acd6f2e9fc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A robust semantic reward for code translation",
+    "conclusion": "CTO improves code translation with syntax-guided and semantic-aware preference optimization"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2603.06987",
+  "doi": null,
+  "title": "Foundational World Models Accurately Detect Bimanual Manipulator Failures",
+  "year": 2026,
+  "venue": "ICRA",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "80128fa678f53463c4c681cd",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.06987v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.06987v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.06987",
+  "source_sha256": "8e3723eb114893218b82cee142df06c90c28a478d331009966e059394de50839",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A probabilistic, history informed, world model",
+    "research_question": "A probabilistic, history informed, world model",
+    "motivation": "A probabilistic, history informed, world model",
+    "novelty": "A probabilistic, history informed, world model",
+    "research_gap": "A probabilistic, history informed, world model",
+    "key_insight": "A probabilistic, history informed, world model",
+    "contributions": "A probabilistic, history informed, world model",
+    "methodology": "A probabilistic, history informed, world model",
+    "key_findings": "A probabilistic, history informed, world model"
+  }
+}

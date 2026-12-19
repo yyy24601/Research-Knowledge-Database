@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2604.15741",
+  "doi": null,
+  "title": "Learning Uncertainty from Sequential Internal Dispersion in Large Language Models",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-learning",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "8200e61d77d7c264857acd1c",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2604.15741v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.15741v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.15741",
+  "source_sha256": "dda7afdf7b4f1a027d11d0ef51eb90ea614041ff724850871f63664b7c3da8a8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Sequential Internal Variance Representation",
+    "motivation": "a promising approach to detect hallucinations in large language models",
+    "novelty": "Sequential Internal Variance Representation",
+    "conclusion": "Sequential Internal Variance Representation",
+    "key_insight": "Sequential Internal Variance Representation",
+    "contributions": "Sequential Internal Variance Representation",
+    "methodology": "Sequential Internal Variance Representation",
+    "key_findings": "Sequential Internal Variance Representation"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2601.17982",
+  "doi": null,
+  "title": "SD-E$^2$: Semantic Exploration for Reasoning Under Token Budgets",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "86f56aa4f351782b5ba6c938",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.17982v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.17982v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.17982",
+  "source_sha256": "4172fa9fb957c20e36c5fec29babcd5f859c40f46da95b90ef6067375eb43e9f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Semantic Diversity-Exploration-Exploitation",
+    "motivation": "Exploration is expensive under tight compute budgets",
+    "conclusion": "We introduce Semantic Diversity-Exploration-Exploitation (SD-E$2$)",
+    "key_insight": "Semantic Diversity-Exploration-Exploitation",
+    "contributions": "Semantic Diversity-Exploration-Exploitation"
+  }
+}

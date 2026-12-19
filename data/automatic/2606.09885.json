@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2606.09885",
+  "doi": null,
+  "title": "TENP: Trapezoidal Expert Neuron Pruning For Mixture-of-Experts",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "8254bd7c176e3ccee1ebb8df",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.09885v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.09885v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.09885",
+  "source_sha256": "eee545c473cfe9ff7a2636ea943c9be97b628662767e2486ae44c31ffcd099ec",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose TENP, a structured Trapezoidal ExpertNeuron Pruning framework.",
+    "motivation": "to address the limitations of existing compression approaches",
+    "conclusion": "We propose TENP, a structured Trapezoidal ExpertNeuron Pruning framework."
+  }
+}

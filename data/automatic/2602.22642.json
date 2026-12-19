@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2602.22642",
+  "doi": null,
+  "title": "Compress the Easy, Explore the Hard: Difficulty-Aware Entropy Regularization for Efficient LLM Reasoning",
+  "year": 2026,
+  "venue": "KDD",
+  "ccf": null,
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "800752c2b10697a123ec61b9",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.22642v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.22642v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.22642",
+  "source_sha256": "ebfb6066337de68e46cbce09234cf9c2a9af66b1ca7ab0f7a01ae1221ef9a48c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a dynamic optimization-length penalty anchored to the historically shortest correct response to optimize RL-based efficient reasoning.",
+    "research_problem": "Compress responses for Easy questions and Explore Hard ones",
+    "research_question": "Compress responses for Easy questions and Explore Hard ones",
+    "motivation": "To address a critical failure mode in existing compression methods",
+    "novelty": "Compress responses for Easy questions and Explore Hard ones",
+    "key_insight": "Compress responses for Easy questions and Explore Hard ones",
+    "contributions": "Compress responses for Easy questions and Explore Hard ones",
+    "methodology": "Compress responses for Easy questions and Explore Hard ones"
+  }
+}
