@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2606.25821",
+  "doi": null,
+  "title": "SARA: Unlocking Multilingual Knowledge in Mixture-of-Experts via Semantically Anchored Routing Alignment",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "185b4061cdd8f79c6e0f5183",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.25821v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.25821v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.25821",
+  "source_sha256": "1cf3c0187bcf907a0902cbd9932bee028ab7c0b372f4500d19740f8042224515",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "SARA effectively addresses performance bottlenecks in low-resource languages",
+    "contributions": "SARA effectively addresses performance bottlenecks in low-resource languages",
+    "key_findings": "SARA effectively addresses performance bottlenecks in low-resource languages"
+  }
+}

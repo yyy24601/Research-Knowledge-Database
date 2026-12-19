@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2602.01222",
+  "doi": null,
+  "title": "FutureMind: Equipping Small Language Models with Strategic Thinking-Pattern Priors via Adaptive Knowledge Distillation",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-compression"
+  ],
+  "paper_id": "19e9fa23a9649004d272d11c",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.01222v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.01222v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.01222",
+  "source_sha256": "7f1710f1f6f124021cc8f528c7540b34a7863445d9e17c48119cd8d2a43f17ce",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "FutureMind provides new perspectives on the transferability of reasoning skills",
+    "novelty": "FutureMind provides new perspectives on the transferability of reasoning skills",
+    "key_findings": "FutureMind provides new perspectives on the transferability of reasoning skills"
+  }
+}

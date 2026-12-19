@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2601.18418",
+  "doi": null,
+  "title": "daVinci-Dev: Agent-native Mid-training for Software Engineering",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "1a8597ab2fb79e6408d96f89",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.18418v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.18418v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.18418",
+  "source_sha256": "113546b6f84274fb5c1db6b81cb86d39331305a869a2237e5d5d25fb1c8161b2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A systematic study of agentic mid-training",
+    "motivation": "to improve agentic mid-training",
+    "key_insight": "A systematic study of agentic mid-training",
+    "contributions": "A systematic study of agentic mid-training",
+    "methodology": "A systematic study of agentic mid-training"
+  }
+}

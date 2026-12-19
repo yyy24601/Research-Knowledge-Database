@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2603.06656",
+  "doi": null,
+  "title": "GameVerse: Can Vision-Language Models Learn from Video-based Reflection?",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "1c51ec021d316e1b764c3823",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.06656v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.06656v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.06656",
+  "source_sha256": "a62a53a6f704f4374e1b2dfa20e9acff57e605806c7a103912e04a08540ff37a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "Can Vision-Language Models (VLMs) also learn from video-based reflection?",
+    "motivation": "to evaluate visual experience",
+    "key_findings": "Video-based reflection improves visual interaction"
+  }
+}

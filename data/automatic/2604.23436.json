@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2604.23436",
+  "doi": null,
+  "title": "Inference of Online Newton Methods with Nesterov's Accelerated Sketching",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "covariance-estimation"
+  ],
+  "paper_id": "1d058b61dfe43968124c5423",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2604.23436v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.23436v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.23436",
+  "source_sha256": "b231afcec39d3eaa7affd154116ef63227363b3572e86821ebb489f6529564e1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose an online Newton method with Hessian averaging, which is a fully online Newton estimator with non-asymptotic convergence guarantees.",
+    "research_problem": "Online Newton methods with Hessian averaging",
+    "research_question": "We quantify the uncertainty of an online Newton method with Hessian averaging",
+    "motivation": "To improve the accuracy of online methods",
+    "novelty": "A fully online Newton method with Nesterov's acceleration",
+    "research_gap": "A robust second-order method with Nesterov's acceleration",
+    "key_insight": "A Newton method with Hessian averaging",
+    "methodology": "Online Newton method with Hessian averaging"
+  }
+}

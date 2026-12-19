@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2602.13235",
+  "doi": null,
+  "title": "Lang2Act: Fine-Grained Visual Reasoning through Self-Emergent Linguistic Toolchains",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "19eecff4b6a27dfdfd7f914e",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.13235v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.13235v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.13235",
+  "source_sha256": "8890a181962987a1dc0a0191f66dba7d08b8e98bb07757700ade2a894778057c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To enhance visual perception and reasoning through self-emergent linguistic toolchains"
+  }
+}

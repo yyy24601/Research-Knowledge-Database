@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2605.21852",
+  "doi": null,
+  "title": "Seizure-Semiology-Suite (S3): A Clinically Multimodal Dataset, Benchmark, and Models for Seizure Semiology Understanding",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "171427e1272a6f28d95b4c7c",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.21852v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.21852v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.21852",
+  "source_sha256": "a4928a707f425efbae8b008726afeaecf424c95018981d488861ecd8544079ab",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Seizure-Semiology-Suite is a clinically grounded, structured, and reliable benchmark for fine-grained, structured seizure semiology understanding.",
+    "motivation": "Seizure-Semiology-Suite is a clinically grounded, structured, and reliable benchmark for fine-grained, structured seizure semiology understanding.",
+    "novelty": "Seizure-Semiology-Suite is a clinically grounded, structured, and reliable benchmark for fine-grained, structured seizure semiology understanding."
+  }
+}

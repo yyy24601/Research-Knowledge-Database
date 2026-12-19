@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2601.07164",
+  "doi": null,
+  "title": "Offline Meta-Reinforcement Learning with Flow-Based Task Inference and Adaptive Correction of Feature Overgeneralization",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "19b87c68505327f8b893e527",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.07164v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.07164v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.07164",
+  "source_sha256": "afd3fe1a5816b17695ef40bdbdb44bf01724f16772a3cbff9cdb40bdf1cf528e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve offline meta-reinforcement learning",
+    "novelty": "A novel meta-reinforcement learning framework that identifies OOD samples",
+    "research_gap": "A novel meta-reinforcement learning framework"
+  }
+}

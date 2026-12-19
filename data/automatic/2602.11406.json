@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2602.11406",
+  "doi": null,
+  "title": "The Cost of Learning Under Multiple Change Points",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "176404e75714eb621f852e1a",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.11406v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.11406v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.11406",
+  "source_sha256": "b5c3486564a32b5c82998c2385c85a0f182f2374b3f572740117143729f83644",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A new class of learning algorithms dubbed Anytime Tracking CUSUM (ATC)",
+    "novelty": "ATC is nearly minimax-optimal",
+    "conclusion": "ATC is nearly minimax-optimal",
+    "contributions": "A new class of learning algorithms dubbed Anytime Tracking CUSUM (ATC)"
+  }
+}

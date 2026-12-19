@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2606.00506",
+  "doi": "10.1145/3770855.3818841",
+  "title": "EnergyMamba: An Uncertainty-Aware Graph-Enhanced Selective State Space Model for Energy Consumption Prediction",
+  "year": 2026,
+  "venue": "KDD",
+  "ccf": null,
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "1f28d885dda9b1836bafc794",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.00506v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.00506v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.00506",
+  "source_sha256": "4160350b84da022256c17c3dfcc708c7de63c381534627d23a8198a18881e7ba",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to advance existing research",
+    "novelty": "5% improvement in prediction accuracy and 6% improvement in uncertainty quantification"
+  }
+}

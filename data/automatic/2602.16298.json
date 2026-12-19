@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2602.16298",
+  "doi": null,
+  "title": "MultiCW: A Large-Scale Balanced Benchmark Dataset for Training Robust Check-Worthiness Detection Models",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "18f6e195988150d189d3befd",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.16298v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.16298v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.16298",
+  "source_sha256": "bdc085a31a83484387758b1e6a154e58f03227663036d113520086e6dfb60082",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A rigorous multilingual benchmark for check-worthy claim detection"
+  }
+}

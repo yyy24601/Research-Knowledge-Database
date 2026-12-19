@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2603.18426",
+  "doi": null,
+  "title": "Prune-then-Quantize or Quantize-then-Prune? Understanding the Impact of Compression Order in Joint Model Compression",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-compression"
+  ],
+  "paper_id": "1af750203f5e9c1d40a9fad5",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.18426v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.18426v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.18426",
+  "source_sha256": "d36198be57719a5b680f791dd8c8a007d451e2f61f674e244a911fe634d3e9b5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a theoretical and empirical analysis of the compression order in joint model compression.",
+    "research_problem": "The Progressive Intensity Hypothesis",
+    "research_question": "The Progressive Intensity Hypothesis",
+    "motivation": "To address the underexplored problem of compression order",
+    "novelty": "The Progressive Intensity Hypothesis",
+    "conclusion": "The Progressive Intensity Hypothesis",
+    "research_gap": "The Progressive Intensity Hypothesis",
+    "key_insight": "The Progressive Intensity Hypothesis",
+    "contributions": "The Progressive Intensity Hypothesis",
+    "methodology": "The Progressive Intensity Hypothesis",
+    "key_findings": "The Progressive Intensity Hypothesis"
+  }
+}

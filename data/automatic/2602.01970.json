@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2602.01970",
+  "doi": null,
+  "title": "Small Generalizable Prompt Predictive Models Can Steer Efficient RL Post-Training of Large Reasoning Models",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "1c5f5b587ab3ab212d1d8d83",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.01970v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.01970v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.01970",
+  "source_sha256": "794101d5fc5dba514198b782012d3cfe36345fa154e5e472b53a3dda84d299f2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A lightweight generative model that generalizes to batch acquisition for efficient training efficiency.",
+    "research_problem": "Generalizable Predictive Prompt Selection",
+    "research_question": "Generalizable Predictive Prompt Selection",
+    "motivation": "to improve training efficiency",
+    "novelty": "Generalizable Predictive Prompt Selection",
+    "conclusion": "Generalizable Predictive Prompt Selection improves training efficiency, final performance, and test-time efficiency",
+    "research_gap": "Generalizable Predictive Prompt Selection",
+    "key_insight": "Generalizable Predictive Prompt Selection",
+    "contributions": "Generalizable Predictive Prompt Selection",
+    "methodology": "Generalizable Predictive Prompt Selection",
+    "key_findings": "Generalizable Predictive Prompt Selection"
+  }
+}

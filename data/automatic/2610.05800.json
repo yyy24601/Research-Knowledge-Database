@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2610.05800",
+  "doi": null,
+  "title": "Adaptive Utilization of Low-Rank Adaptation via Conditioned Gating",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "1b4a7b71f6767c37990c4a04",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2610.05800v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.05800v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.05800",
+  "source_sha256": "d00fabac9400fbbea85ae7abc4a0877feec783fa091df1a90aa7ab18ec5a1507",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "adaptive utilization of Low-Rank Adaptation",
+    "research_question": "We propose an adaptive utilization of Low-Rank Adaptation (U-LoRA)",
+    "motivation": "adaptive utilization of Low-Rank Adaptation",
+    "research_gap": "adaptive utilization of Low-Rank Adaptation",
+    "key_insight": "adaptive utilization of Low-Rank Adaptation",
+    "contributions": "adaptive utilization of Low-Rank Adaptation",
+    "methodology": "adaptive utilization of Low-Rank Adaptation",
+    "key_findings": "adaptive utilization of Low-Rank Adaptation"
+  }
+}

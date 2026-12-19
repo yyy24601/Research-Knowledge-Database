@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2602.00596",
+  "doi": null,
+  "title": "Kernelized Edge Attention: Addressing Semantic Attention Blurring in Temporal Graph Neural Networks",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "1f05e213f4cca333b2cd5c41",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.00596v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.00596v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.00596",
+  "source_sha256": "11a2dd01e277d8f0cffc58412d7c9528ce3ed8d34872bea6609b4e48a9ad8cc7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the accuracy and interpretability of message passing in TGNNs",
+    "conclusion": "KEAT (Kernelized Edge Attention for Temporal Graphs)"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2605.13511",
+  "doi": null,
+  "title": "Many-Shot CoT-ICL: Making In-Context Learning Truly Learn",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "1a49f0aae56aa821594c2cb9",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.13511v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.13511v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.13511",
+  "source_sha256": "092a19923dda9c067ff7bb35c2fdc2cfae81766296d160f539253b36e25bd7b3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Many-shot chain-of-thought in-context learning",
+    "novelty": "We identify several distinctive properties of many-shot CoT-ICL",
+    "conclusion": "We propose Curvilinear Demonstration Selection (CDS)",
+    "key_insight": "We propose Curvilinear Demonstration Selection (CDS)",
+    "contributions": "We propose Curvilinear Demonstration Selection (CDS)",
+    "methodology": "A simple ordering method",
+    "key_findings": "We identify several distinctive properties of many-shot CoT-ICL"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2603.01986",
+  "doi": null,
+  "title": "Accurate, private, secure, federated U-statistics with higher degree",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "1d3d1f20325646eb3c12106f",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.01986v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.01986v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.01986",
+  "source_sha256": "e4a42fb9d1f49b2975949517a01fac63c3cf3bd4cd4f2f130ee7fd40aa9f7116",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A federated learning method"
+  }
+}

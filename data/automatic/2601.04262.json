@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2601.04262",
+  "doi": null,
+  "title": "Safety-Utility Conflicts Are Not Global: Surgical Alignment via Head-Level Diagnosis",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "gradient-conflict"
+  ],
+  "paper_id": "1e7fa46270b7383432a65d08",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.04262v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.04262v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.04262",
+  "source_sha256": "8fddd3b47acc91a7cf41a4556858999fea2a478a5918a133037758d18d2f4d26",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A framework that integrates head-level diagnosis with sparse fine-tuning.",
+    "research_problem": "Conflict-Aware Sparse Tuning",
+    "research_question": "Conflict-Aware Sparse Tuning",
+    "motivation": "to improve safety alignment in Large Language Models",
+    "novelty": "We propose Conflict-Aware Sparse Tuning (CAST)",
+    "conclusion": "We propose Conflict-Aware Sparse Tuning (CAST)",
+    "key_insight": "Conflict-Aware Sparse Tuning",
+    "contributions": "Conflict-Aware Sparse Tuning",
+    "methodology": "Conflict-Aware Sparse Tuning",
+    "key_findings": "Conflict-Aware Sparse Tuning"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2601.14525",
+  "doi": null,
+  "title": "Towards Execution-Grounded Automated AI Research",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "1a0394ff5356bad8184420d2",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.14525v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.14525v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.14525",
+  "source_sha256": "8a086e95bd3cee7dfa15c1c4c5442bb1f13cef41ff39cf4d4985059c859321a0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We analyze the execution dynamics of frontier LLMs and explore the potential of automated execution.",
+    "research_problem": "Automated AI research holds great potential to accelerate scientific discovery",
+    "motivation": "to accelerate scientific discovery",
+    "novelty": "Execution-guided evolutionary search is sample-efficient",
+    "contributions": "Automated AI research holds great potential to accelerate scientific discovery"
+  }
+}

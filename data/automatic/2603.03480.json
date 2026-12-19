@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2603.03480",
+  "doi": null,
+  "title": "Minimax Optimal Strategy for Delayed Observations in Online Reinforcement Learning",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "1c98851c69872497f49550ed",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.03480v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.03480v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.03480",
+  "source_sha256": "a8e6948d795d948db47439679f860497608d1c96add11d18ffa8508fff012e11",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "We study reinforcement learning with delayed state observation",
+    "motivation": "A general case of a broader class of MDPs",
+    "key_findings": "A regret bound of $tildemathcalO(H sqrtD_max SAK)$"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2604.18963",
+  "doi": null,
+  "title": "Distillation Traps and Guards: A Calibration Knob for LLM Distillability",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-compression"
+  ],
+  "paper_id": "17591fe24f2fd5137a3be574",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2604.18963v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.18963v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.18963",
+  "source_sha256": "8aaafc40b88bdca18d0b1c8e9615ec5b41ed3b3ec26aead632670a777b32e0fd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to provide a practical safety lever for foundation models",
+    "novelty": "The distillability of a teacher's distillability is a practical safety lever for foundation models",
+    "key_insight": "Post-hoc calibration method"
+  }
+}

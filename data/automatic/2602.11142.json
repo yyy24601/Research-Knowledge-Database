@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2602.11142",
+  "doi": null,
+  "title": "Data-Efficient Hierarchical Goal-Conditioned Reinforcement Learning via Normalizing Flows",
+  "year": 2026,
+  "venue": "ICRA",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "1ceb4376a6108608bc44a89b",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.11142v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.11142v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.11142",
+  "source_sha256": "1608bb6c8660290fcbb76cb9b4590ecaeeffc99d908cedb2a971b9ecc2307847",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Normalizing flow-based hierarchical implicit Q-learning",
+    "research_question": "Normalizing flow-based hierarchical implicit Q-learning",
+    "motivation": "Normalizing flow-based hierarchical implicit Q-learning",
+    "novelty": "Normalizing flow-based hierarchical implicit Q-learning",
+    "conclusion": "Normalizing flow-based hierarchical implicit Q-learning",
+    "research_gap": "Normalizing flow-based hierarchical implicit Q-learning",
+    "key_insight": "Normalizing flow-based hierarchical implicit Q-learning",
+    "contributions": "Normalizing flow-based hierarchical implicit Q-learning",
+    "methodology": "Normalizing flow-based hierarchical implicit Q-learning",
+    "key_findings": "Normalizing flow-based hierarchical implicit Q-learning"
+  }
+}

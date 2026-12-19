@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2601.08790",
+  "doi": null,
+  "title": "Aggregating Diverse Cue Experts for AI-Generated Image Detection",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-learning"
+  ],
+  "paper_id": "1996592a2b93d7df0ea87739",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.08790v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.08790v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.08790",
+  "source_sha256": "8ae18df0688fddcb0cd4c4a760439f00ff47fcf2b01f7443df11119190f27abe",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "We introduce the Multi-Cue Aggregation Network (MCAN)",
+    "novelty": "MCAN utilizes spatial, frequency-domain, and chromaticity-based information for enhanced representation learning",
+    "conclusion": "We introduce the Multi-Cue Aggregation Network (MCAN)",
+    "contributions": "Multi-Cue Aggregation Network",
+    "key_findings": "We introduce the Multi-Cue Aggregation Network (MCAN)"
+  }
+}

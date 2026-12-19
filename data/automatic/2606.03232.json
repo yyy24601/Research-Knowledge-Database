@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2606.03232",
+  "doi": null,
+  "title": "GFFMERGE: Efficient Merging of Graph Neural Force Fields and Beyond",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "graph-learning",
+    "model-merging"
+  ],
+  "paper_id": "1a84ee5b0351c4d6f28af980",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.03232v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.03232v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.03232",
+  "source_sha256": "42303a46fa5a4bcc97c895a3cef3fdf687c90eb8a7ffe300913e7827d35bd93c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "GFFMERGE is the first principled framework for closed-form model merging in GNNs",
+    "novelty": "GFFMERGE and GNNMERGE outperform all baseline methods before fine-tuning and provide superior initialization for faster, data-efficient convergence",
+    "key_findings": "GFFMERGE and GNNMERGE outperform existing methods before fine-tuning and provide superior initialization for faster, data-efficient convergence."
+  }
+}

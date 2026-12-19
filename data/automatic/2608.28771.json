@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2608.28771",
+  "doi": null,
+  "title": "ERR+: Sequential Entropy Resolution for Efficient and Decisive LLM Reasoning",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "gradient-conflict"
+  ],
+  "paper_id": "1b254b6893f146967c576d08",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2608.28771v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.28771v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.28771",
+  "source_sha256": "2701d004324b9389b91a419ab8a6cd781755f85229d4b4e23603ee5694dd71a5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the quality of reasoning",
+    "research_gap": "RLVR methods have achieved strong results with correctness-based reward signals",
+    "methodology": "Reinforcement learning with verifiable rewards"
+  }
+}

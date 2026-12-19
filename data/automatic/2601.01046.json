@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2601.01046",
+  "doi": null,
+  "title": "KV-Embedding: Training-free Text Embedding via Internal KV Re-routing in Decoder-only LLMs",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-learning"
+  ],
+  "paper_id": "184c4c40af29f336d3f28f84",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.01046v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.01046v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.01046",
+  "source_sha256": "447d0260b87d0d0101494046268a4e2e9e833f369d2d99a30685256f2459e00a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve training-free representations"
+  }
+}

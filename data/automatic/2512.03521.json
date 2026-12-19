@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2512.03521",
+  "doi": "10.1609/aaai.v40i29.39602",
+  "title": "Cross-Space Synergy: A Unified Framework for Multimodal Emotion Recognition in Conversation",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "gradient-conflict"
+  ],
+  "paper_id": "1ef6942dedea8eeb7b21aabd",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2512.03521v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.03521v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.03521",
+  "source_sha256": "c5c95ecf191be3becf0c80490b5d6a455b939ddbaefb8e5ac979464c4d7edc49",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose Cross-Space Synergy (CSS) to combine representation and optimization to capture high-order cross-modal interactions.",
+    "motivation": "to capture complex cross-modal interactions"
+  }
+}

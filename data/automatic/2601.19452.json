@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2601.19452",
+  "doi": null,
+  "title": "APC-RL: Exceeding Data-Driven Behavior Priors with Adaptive Policy Composition",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "16d11fdafe371dab8ba254dd",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.19452v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.19452v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.19452",
+  "source_sha256": "7cb5f3b510fd329685ef4f7706a99d1e428fc5e3b43ad836ae5ee0d60c4091f1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose Adaptive Policy Composition (APC) to optimize learning when demonstrations are aligned, remain robust under severe misalignment, and leverage suboptimal demonstrations to bootstrap exploration.",
+    "motivation": "A hierarchical model that adaptively composes multiple data-driven Normalizing Flow priors",
+    "novelty": "A hierarchical model that adaptively composes multiple data-driven Normalizing Flow priors"
+  }
+}

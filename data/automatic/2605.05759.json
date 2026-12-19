@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2605.05759",
+  "doi": null,
+  "title": "Full-Spectrum Graph Neural Networks: Expressive and Scalable",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "1ac02d82e9ae8dcc312ac14d",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.05759v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.05759v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.05759",
+  "source_sha256": "cc5dfa2bde0d35ecb3bc8da6359d8d694c4cb3a4713885ca75afb0c741604c57",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "We propose the Full-Spectrum GNNs (FSpecGNNs)",
+    "motivation": "to go beyond the 1-dimensional Weisfeiler-Lehman test",
+    "conclusion": "We propose the Full-Spectrum GNNs (FSpecGNNs)"
+  }
+}

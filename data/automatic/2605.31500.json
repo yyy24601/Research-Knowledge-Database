@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2605.31500",
+  "doi": null,
+  "title": "On Efficient Scaling of GNNs via IO-Aware Layers Implementations",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "181514c4c13ef7f6e0a15f29",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.31500v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.31500v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.31500",
+  "source_sha256": "0120050e5229a4de0190558bf50b52aa7258eedd5bb0cff1a16d9827f66b6d9c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We develop a kernel architecture that improves locality and scalability across graphs."
+  }
+}

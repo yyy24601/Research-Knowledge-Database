@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2601.20364",
+  "doi": null,
+  "title": "RAW-Flow: Advancing RGB-to-RAW Image Reconstruction with Deterministic Latent Flow Matching",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "distribution-alignment"
+  ],
+  "paper_id": "1d9444753e9b638e5afefc8f",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.20364v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.20364v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.20364",
+  "source_sha256": "97357ee7f5a0a5b869f11e351748af40e51c5703260dea2868bcf6ae2eff1079",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a generative approach to reconstructing RGB-to-RAW reconstruction as a deterministic latent transport problem.",
+    "research_problem": "RGB-to-RAW reconstruction",
+    "motivation": "to bridge the gap between RGB and RAW representations"
+  }
+}

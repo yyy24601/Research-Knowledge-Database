@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2601.07309",
+  "doi": null,
+  "title": "ARM: Role-Conditioned Neuron Transplantation for Training-Free Generalist LLM Agent Merging",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "domain-generalization",
+    "model-merging"
+  ],
+  "paper_id": "1d9be86606ce1c991e4bec10",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.07309v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.07309v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.07309",
+  "source_sha256": "0f85d657a39e5b2325249ec01ff45a97c1374f79934e204b2487417ed6141428",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "We propose Agent-Role Merging (ARM)",
+    "motivation": "A training-free alternative to training-free model merging"
+  }
+}

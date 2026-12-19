@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2602.17038",
+  "doi": null,
+  "title": "Phase-Aware Mixture of Experts for Agentic Reinforcement Learning",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "expert-routing",
+    "reinforcement-learning"
+  ],
+  "paper_id": "1ab8642c20a803b48f457eed",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.17038v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.17038v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.17038",
+  "source_sha256": "816484b3d78f2223404622f369a8cdf02ddcee15bce36affecc1587cd95a0319",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel method for reinforcement learning",
+    "motivation": "to improve reinforcement learning",
+    "key_insight": "A novel method for reinforcement learning",
+    "contributions": "The proposed PA-MoE allows experts to preserve phase-specific expertise",
+    "methodology": "A novel method for reinforcement learning",
+    "key_findings": "A novel method for reinforcement learning that avoids the emphsimplicity bias"
+  }
+}

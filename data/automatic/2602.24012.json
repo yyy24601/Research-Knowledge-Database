@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2602.24012",
+  "doi": null,
+  "title": "InfoNCE Induces Gaussian Distribution",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "representation-learning",
+    "self-supervised-learning"
+  ],
+  "paper_id": "1c4eb1127cfaf2a5f60b0bdd",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.24012v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.24012v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.24012",
+  "source_sha256": "1818082ff5f03b0f537599f2c86859c6656dd3d53eaa1b836cc09b1dac4a140c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We show that InfoNCE induces Gaussian structure in representations that emerge from contrastive training.",
+    "research_problem": "Gaussian structure in contrastive representations",
+    "research_question": "Gaussian structure in contrastive representations",
+    "motivation": "to provide a principled explanation for commonly observed Gaussianity in contrastive representations",
+    "novelty": "Gaussian structure in contrastive representations",
+    "conclusion": "Gaussian structure in contrastive representations",
+    "key_insight": "Gaussian structure in contrastive representations",
+    "contributions": "Gaussian structure in contrastive representations",
+    "methodology": "Gaussian structure in contrastive representations",
+    "key_findings": "Gaussian structure in contrastive representations"
+  }
+}

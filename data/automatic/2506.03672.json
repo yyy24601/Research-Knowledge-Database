@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2506.03672",
+  "doi": null,
+  "title": "Latent Guided Sampling for Combinatorial Optimization",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "1dcc0a4134934b347c616f10",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2506.03672v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.03672v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.03672",
+  "source_sha256": "7b9561a152712b6e1b9bae5f1e573ed0b79e61995232715d21b0cbbd0d100462",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the performance of neural combinatorial optimization",
+    "methodology": "A novel latent space model that conditions on problem instances"
+  }
+}

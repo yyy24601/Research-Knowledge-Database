@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2602.01058",
+  "doi": null,
+  "title": "Good SFT Optimizes for SFT, Better SFT Prepares for Reinforcement Learning",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "18ece6f958365c627a4f7612",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.01058v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.01058v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.01058",
+  "source_sha256": "e79325f9b1d6dcc3874fa6fe96b8b2dc5be1b8d0e18e5bf966d61c1a2675a715",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new SFT-stage method that corrects the mismatch between the offline and online SFT data.",
+    "motivation": "A policy-inspired algorithm for offline learning loss re-weighting"
+  }
+}

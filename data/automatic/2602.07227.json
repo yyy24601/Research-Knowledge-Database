@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2602.07227",
+  "doi": null,
+  "title": "Cerebellar-Inspired Residual Control for Fault Recovery: From Inference-Time Adaptation to Structural Consolidation",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "1d9357fd42f13ebb780be6cc",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.07227v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.07227v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.07227",
+  "source_sha256": "37acec24243d81d94825970360057b1032c97aadfebdd64763f2f2f0316ea5d8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A cerebellar-inspired residual control framework for reinforcement learning that augments a frozen reinforcement learning policy with online corrective actions.",
+    "research_problem": "Residual control for robots",
+    "motivation": "A cerebellar-inspired residual control framework",
+    "key_findings": "Recurrent residual corrections can be applied to a frozen reinforcement learning policy without modifying policy parameters."
+  }
+}

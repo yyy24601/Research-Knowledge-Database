@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2602.02001",
+  "doi": null,
+  "title": "Preserve-Then-Quantize: Balancing Rank Budgets for Quantization Error Reconstruction in LLMs",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "18afdf28af2aa3be285a9e94",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.02001v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.02001v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.02001",
+  "source_sha256": "cfb4276e1ca71555a3c296fd6445ee47c6a90c1ad36f2e2d9baa71219b7be514",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "We propose Structured Residual Reconstruction (SRR)",
+    "motivation": "to reduce accuracy loss",
+    "key_findings": "We propose Structured Residual Reconstruction (SRR)"
+  }
+}

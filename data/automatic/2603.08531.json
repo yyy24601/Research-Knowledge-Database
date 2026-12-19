@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2603.08531",
+  "doi": null,
+  "title": "CRED: Counterfactual Reasoning and Environment Design for Active Preference Learning",
+  "year": 2026,
+  "venue": "ICRA",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "1db6c68efe01175c5b6f15a3",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.08531v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.08531v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.08531",
+  "source_sha256": "f7f2f2e1b7d03f8b9d483ad2311a7c6c293c58f5b51bfea4b18dc4f5772e7452",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A novel trajectory generation method for active preference learning"
+  }
+}

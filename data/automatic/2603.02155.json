@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2603.02155",
+  "doi": null,
+  "title": "Near-Optimal Regret for KL-Regularized Multi-Armed Bandits",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning",
+    "reinforcement-learning"
+  ],
+  "paper_id": "17256313fcd872e745ff7349",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.02155v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.02155v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.02155",
+  "source_sha256": "d0dba298d3449d00cddd16a3af93a52cfa4f4235429766d1c09bfb3a4b0556d8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new tildeO(Klog2T)$ upper bound for KL-UCB learning in the low-regularization regime.",
+    "research_problem": "KL-regularized regret for multi-armed bandits",
+    "motivation": "A new analysis of KL-UCB",
+    "contributions": "A sharp analysis of KL-UCB",
+    "methodology": "A new peeling argument",
+    "key_findings": "We propose a new peeling argument for KL-UCB"
+  }
+}

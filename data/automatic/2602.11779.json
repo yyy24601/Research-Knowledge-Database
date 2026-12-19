@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2602.11779",
+  "doi": null,
+  "title": "Temperature as a Meta-Policy: Adaptive Temperature in LLM Reinforcement Learning",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "18c3e2ecf430d8eb88f74567",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.11779v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.11779v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.11779",
+  "source_sha256": "771bc2bb32478c616a5de3f703a86e7eb2f48e0931f680cacc38d8aef6b35fd7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Temperature Adaptive Meta Policy Optimization (TAMPO) is a novel meta-policy for adaptive exploration in large language models.",
+    "research_problem": "Temperature Adaptive Meta Policy Optimization",
+    "research_question": "Temperature Adaptive Meta Policy Optimization",
+    "novelty": "Temperature Adaptive Meta Policy Optimization",
+    "key_insight": "Temperature Adaptive Meta Policy Optimization",
+    "contributions": "Temperature Adaptive Meta Policy Optimization",
+    "key_findings": "Temperature Adaptive Meta Policy Optimization"
+  }
+}

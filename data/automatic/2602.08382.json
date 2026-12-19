@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2602.08382",
+  "doi": null,
+  "title": "Dynamic Long Context Reasoning over Compressed Memory via End-to-End Reinforcement Learning",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "1967a8ccb01e3d8ae934bda8",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.08382v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.08382v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.08382",
+  "source_sha256": "0ff89e5378cf9541fc369c1814cf0f3cd5173f3a35a4c0fa2716493ae24e96f7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A cognitively inspired framework for efficient long-context inference",
+    "motivation": "A cognitively inspired framework for long-context inference",
+    "research_gap": "A cognitively inspired framework for efficient long-context inference",
+    "contributions": "A cognitively inspired framework for efficient long-context inference",
+    "key_findings": "A cognitively inspired framework for efficient long-context inference"
+  }
+}
