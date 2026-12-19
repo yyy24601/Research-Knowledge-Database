@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2602.10699",
+  "doi": null,
+  "title": "Spend Search Where It Pays: Value-Guided Structured Sampling and Optimization for Generative Recommendation",
+  "year": 2026,
+  "venue": "KDD",
+  "ccf": null,
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "388ad6775fd850d2441cb61c",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.10699v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.10699v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.10699",
+  "source_sha256": "31680add49cbfdf48b102bd30f1d9e9f61bc3c50c287a19fc605f6519d298eff",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "V-STAR is a Value-guided Sampling and Tree-structured Advantage Reinforcement framework"
+  }
+}

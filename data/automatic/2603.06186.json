@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2603.06186",
+  "doi": null,
+  "title": "SpaCRD: Multimodal Deep Fusion of Histology and Spatial Transcriptomics for Cancer Region Detection",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "transfer-learning"
+  ],
+  "paper_id": "3865a48cfc60c1cc1dec92a0",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.06186v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.06186v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.06186",
+  "source_sha256": "890dbdada8c49e6fb98da548a7c6e1072a4ab7c7b35c11dd5e98c6a167ee3d2c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A transfer learning-based method for accurate detection of cancer tissue regions.",
+    "motivation": "to improve the detection accuracy of cancer tissue regions",
+    "research_gap": "unable to effectively integrate histology images with ST data"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2605.19133",
+  "doi": null,
+  "title": "Knowing When Not to Predict: Self Supervised Learning and Abstention for Safer DR Screening",
+  "year": 2026,
+  "venue": "IJCAI",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "3b104e0c16205b504159aad8",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.19133v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.19133v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.19133",
+  "source_sha256": "f5385e671e8cf64e914dbc01c5123733a5e9d6b5b0bd71c5705956b5c43e1501",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We evaluate the length of self-supervised learning and evaluate its influence on confidence behavior under calibration confidence-based abstention.",
+    "research_problem": "Self-supervised learning (SSL)",
+    "research_question": "length of self-supervised learning",
+    "motivation": "to evaluate safety-critical screening tasks",
+    "novelty": "Longer pretraining does not consistently improve reliability",
+    "conclusion": "We analyze how the length of SSL pretraining influences confidence behavior under calibrated confidence-based abstention.",
+    "contributions": "We analyze how the length of SSL pretraining influences confidence behavior under calibrated confidence-based abstention.",
+    "key_findings": "Longer pretraining does not consistently improve reliability"
+  }
+}

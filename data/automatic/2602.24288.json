@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2602.24288",
+  "doi": null,
+  "title": "DARE-bench: Evaluating Modeling and Instruction Fidelity of LLMs in Data Science",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "3a1e56644da1a98fe9dc5482",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.24288v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.24288v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.24288",
+  "source_sha256": "b16137c337e2ef269bb4f3ed04ff81b6c3b6df1dcd8b898e93d985f8ef10c6f5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A benchmark for machine learning modeling and data science instruction following.",
+    "conclusion": "DARE-bench is an accurate evaluation benchmark and critical training data",
+    "key_findings": "DARE-bench improves model performance"
+  }
+}

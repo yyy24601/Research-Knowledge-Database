@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2605.07099",
+  "doi": null,
+  "title": "InfoGeo: Information-Theoretic Object-Centric Learning for Cross-View Generalizable UAV Geo-Localization",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "distribution-alignment",
+    "information-theory"
+  ],
+  "paper_id": "39501897841da11b2bf0576c",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.07099v5",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.07099v5",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.07099",
+  "source_sha256": "df47d37f8530f9e1395116334c4f54e3d18692aed4544c20445220f200fd0b0a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel information-theoretic framework for UAV-based geo-localization.",
+    "research_problem": "Cross-view geo-localization",
+    "motivation": "to improve robustness and generalization",
+    "novelty": "InfoGeo significantly outperforms state-of-the-art methods",
+    "conclusion": "InfoGeo significantly outperforms state-of-the-art methods",
+    "key_findings": "InfoGeo significantly outperforms state-of-the-art methods"
+  }
+}

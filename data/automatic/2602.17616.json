@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2602.17616",
+  "doi": null,
+  "title": "Stable Asynchrony: Variance-Controlled Off-Policy RL for LLMs",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "3b8be4c4b544303715f08082",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.17616v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.17616v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.17616",
+  "source_sha256": "e932dec134b8639beafd0937933154c61d9a815aeb471b76ba8f63e72c9d252b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a dynamically scaled learning rate with ESS to dampen unreliable updates and apply a closed-form minimum-variance baseline for off-policy settings.",
+    "research_question": "We introduce $textbfV$ariance $textbfC$ontrolled $textbfP$olicy $textbfO$ptimization",
+    "novelty": "Dynamicly scales the learning rate with ESS to dampen unreliable updates",
+    "conclusion": "We introduce $textbfV$ariance $textbfC$ontrolled $textbfP$olicy $textbfO$ptimization",
+    "key_insight": "$textbfV$ariance $textbfC$ontrolled $textbfP$olicy $textbfO$ptimization ($",
+    "key_findings": "We introduce $textbfV$ariance $textbfC$ontrolled $textbfP$olicy $textbfO$ptimization"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2602.11618",
+  "doi": null,
+  "title": "How Well Do Large-Scale Chemical Language Models Transfer to Downstream Tasks?",
+  "year": 2026,
+  "venue": "IJCAI",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "transferability-estimation"
+  ],
+  "paper_id": "390cb0545e6c88ec5c786cee",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.11618v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.11618v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.11618",
+  "source_sha256": "35303b332d605e019647e6c6539aebcd3a093d2fe88c2e19bec139a4b6b05b97",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We evaluate the assumptions that increasing training resources improves pretraining loss and downstream task performance in chemical language models.",
+    "research_problem": "We evaluate the assumption that increasing training resources improves both pretraining loss and downstream task performance",
+    "motivation": "Increased training resources and downstream performance",
+    "novelty": "We find that pretraining loss and downstream performance are not improved with increased training resources.",
+    "conclusion": "We find that pretraining loss and downstream performance are not systematically validated in the chemical domain.",
+    "key_insight": "We evaluate the assumption that increasing training resources improves both pretraining loss and downstream task performance.",
+    "contributions": "We show that pretraining loss and downstream performance are not systematically validated in the chemical domain.",
+    "methodology": "Pretraining chemical language models",
+    "key_findings": "We find that pretraining loss and downstream performance are not correlated with pretraining resources."
+  }
+}

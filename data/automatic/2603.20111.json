@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2603.20111",
+  "doi": null,
+  "title": "Var-JEPA: A Variational Formulation of the Joint-Embedding Predictive Architecture - Bridging Predictive and Generative Self-Supervised Learning",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "bayesian-learning",
+    "representation-learning",
+    "self-supervised-learning"
+  ],
+  "paper_id": "3876c21d96ec3f497a5ddd9a",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.20111v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.20111v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.20111",
+  "source_sha256": "6bf06d014e945b1251bf8f358434d04d948db58a1fdede9f4095d953a8b22748",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Joint-Embedding Predictive Architecture",
+    "research_question": "We derive the Variational JEPA framework for tabular data",
+    "motivation": "We propose a non-generative alternative to probabilistic generative modeling",
+    "conclusion": "We propose a variantal JEPA framework for tabular data and achieve strong representation learning and downstream performance",
+    "key_insight": "Joint-Embedding Predictive Architecture",
+    "methodology": "Joint-Embedding Predictive Architecture"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2604.07562",
+  "doi": null,
+  "title": "Reasoning-Based Refinement of Unsupervised Text Clusters with LLMs",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-learning"
+  ],
+  "paper_id": "3bbadce1c9a432f97a020a8d",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2604.07562v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.07562v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.07562",
+  "source_sha256": "216bba0aadaeaa1574f0a3f5298829eb8bd1c0ee013c28fa060055ef4de8ce2a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A reasoning-based refinement framework for unsupervised clustering"
+  }
+}

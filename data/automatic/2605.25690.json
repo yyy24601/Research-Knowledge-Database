@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2605.25690",
+  "doi": null,
+  "title": "GCIB: Graph Contrastive Information Bottleneck for Multi-Behavior Recommendation",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "information-theory",
+    "self-supervised-learning"
+  ],
+  "paper_id": "38bc0c46038dbf994bd59cdd",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.25690v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.25690v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.25690",
+  "source_sha256": "f5a0b352a9c4418a5b3e2436be0508d127a06f7ae5b7cd30156942c735807145",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To improve multi-behavior learning"
+  }
+}

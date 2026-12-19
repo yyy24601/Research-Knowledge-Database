@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2603.04364",
+  "doi": null,
+  "title": "Dual-Modality Multi-Stage Adversarial Safety Training: Robustifying Multimodal Web Agents Against Cross-Modal Attacks",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "3b0e707b0232c958ce2724de",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.04364v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.04364v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.04364",
+  "source_sha256": "971770e61bf0af91ad1f17b197f09fc166b26bfb4953d3f2c74d457a87e25f3a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A framework for dual-mode multi-stage adversarial safety training that combines imitation learning with reinforcement learning.",
+    "research_problem": "Dual-Modality Multi-Stage Adversarial Safety Training",
+    "motivation": "To explore the underexplored attack surface of multimodal web agents",
+    "conclusion": "We propose Dual-Modality Multi-Stage Adversarial Safety Training (DMAST)",
+    "key_insight": "Dual-Modality Multi-Stage Adversarial Safety Training"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2601.09285",
+  "doi": null,
+  "title": "Enhancing Spatial Reasoning in Large Language Models for Metal-Organic Frameworks Structure Prediction",
+  "year": 2026,
+  "venue": "KDD",
+  "ccf": null,
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "38b9ba997b62d24ecf0ddf39",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.09285v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.09285v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.09285",
+  "source_sha256": "ce0a8d28bc7e9ead7abe7faf353635ad505de1adb83b6445dcfb2e5236761fae",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "predicting metal-organic frameworks' 3D structures",
+    "motivation": "to improve the spatial reasoning in a Qwen-3 8B model for metal-organic framework structure prediction"
+  }
+}
