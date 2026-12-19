@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2605.01967",
+  "doi": null,
+  "title": "MER-DG: Modality-Entropy Regularization for Multimodal Domain Generalization",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "3b5f2c1805595edc6953c477",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.01967v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.01967v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.01967",
+  "source_sha256": "c031c71d49e09a3f9c91141b6034cf700df57fc51f1ea97a0e309a7eed1e8620",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to address the problem of multimodal domain generalization",
+    "conclusion": "We propose Modality-Entropy Regularization for Domain Generalization (MER-DG)",
+    "key_insight": "Modality-Entropy Regularization for Domain Generalization",
+    "contributions": "Modality-Entropy Regularization for Domain Generalization",
+    "methodology": "MODALITY-ENROYALization for Domain Generalization"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2605.17033",
+  "doi": null,
+  "title": "Generalizable and Actionable Parts Pose Estimation with Symmetry Annotation-Free Learning Strategy",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "3d26dd41f80314bd50f866b8",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.17033v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.17033v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.17033",
+  "source_sha256": "23c887d791d7cce2fa8451877b896d2fa55f611d5dcead7aa5aed60fc0582526",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve GAPart pose estimation"
+  }
+}

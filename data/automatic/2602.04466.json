@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2602.04466",
+  "doi": null,
+  "title": "Is Micro Domain-Adaptive Pre-Training Effective for Real-World Operations? Multi-Step Evaluation Reveals Potential and Bottlenecks",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "3cf9ac5c6fe3727a8c4efdd8",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.04466v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.04466v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.04466",
+  "source_sha256": "dc4403bfe350fa5ef4bec03dd46abaf762f5e224ad6e20f3eaa3c486f0737a32",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a micro domain-adaptive pre-training model for generative tasks in IT technical support operations.",
+    "research_problem": "Micro domain-adaptive pre-training",
+    "motivation": "to clarify the potential and bottlenecks of micro domain-adaptive pre-training",
+    "novelty": "mDAPT is effective in generating questions",
+    "contributions": "mDAPT for generative tasks",
+    "methodology": "Micro domain-adaptive pre-training",
+    "key_findings": "mDAPT resolves the elicitation task that the base model struggled with"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2602.24027",
+  "doi": null,
+  "title": "GuardAlign: Test-time Safety Alignment in Multimodal Large Language Models",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "distribution-alignment"
+  ],
+  "paper_id": "3dea5c4c277b0dba48391f91",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.24027v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.24027v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.24027",
+  "source_sha256": "a581c0a42de959059f3eee80032c2e7a5d190731c46be5761e21005fe622a053",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A training-free defense framework that integrates two strategies to reduce unsafe response rates.",
+    "research_question": "A training-free defense framework that integrates two strategies",
+    "motivation": "To address training-free defense"
+  }
+}

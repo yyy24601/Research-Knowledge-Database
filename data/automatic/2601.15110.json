@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2601.15110",
+  "doi": null,
+  "title": "Pb4U-GNet: Resolution-Adaptive Garment Simulation via Propagation-before-Update Graph Network",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "4022f0aab0e50055d38f2f73",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.15110v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.15110v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.15110",
+  "source_sha256": "2e60bf05ac2fcfc34bd9b58abc1b93cefdf84fb9140ce00c27f9436aa32f42f0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Propagation-before-Update Graph Network (Pb4U-GNet) is a resolution-adaptive framework that decouples message propagation from feature updates.",
+    "research_problem": "Propagation-before-Update Graph Network",
+    "research_question": "Propagation-before-Update Graph Network",
+    "motivation": "To address a fundamental challenge in neural garment simulation",
+    "novelty": "Propagation-before-Update Graph Network",
+    "conclusion": "Propagation-before-Update Graph Network (Pb4U-GNet) decouples message propagation from feature updates",
+    "research_gap": "Propagation-before-Update Graph Network",
+    "key_insight": "Propagation-before-Update Graph Network",
+    "contributions": "Propagation-before-Update Graph Network",
+    "methodology": "Propagation-before-Update Graph Network",
+    "key_findings": "Propagation-before-Update Graph Network"
+  }
+}

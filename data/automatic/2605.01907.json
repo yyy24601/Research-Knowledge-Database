@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2605.01907",
+  "doi": null,
+  "title": "Adaptive Estimation and Inference in Semi-parametric Heterogeneous Clustered Multitask Learning via Neyman Orthogonality",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "multi-task-learning"
+  ],
+  "paper_id": "3d9e3da9e117712c0b04a5fc",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.01907v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.01907v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.01907",
+  "source_sha256": "abd6db3b764f6fc925699784e1c3a2c0416b3b263aeda395c243245a190fde01",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Clustered multitask learning in a semiparametric setting",
+    "motivation": "A method for clustering multitask learning",
+    "methodology": "A adaptive fused orthogonal estimator"
+  }
+}

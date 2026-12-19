@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2602.01203",
+  "doi": null,
+  "title": "Attention Sink Forges Native MoE in Attention Layers: Sink-Aware Training to Address Head Collapse",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "3eda64316823632f05a6bd22",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.01203v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.01203v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.01203",
+  "source_sha256": "8695cc94b13689dcbb9949b8d973b6983af7f52236ec0b6d6a6cc5dccea20bb4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To mitigate head collapse",
+    "key_insight": "A Sink-aware Training Algorithm with An auxiliary Load Balancing Loss",
+    "contributions": "A new perspective on attention mechanisms"
+  }
+}

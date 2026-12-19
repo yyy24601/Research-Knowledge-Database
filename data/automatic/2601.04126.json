@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2601.04126",
+  "doi": null,
+  "title": "InfiniteWeb: Scalable Web Environment Synthesis for GUI Agent Training",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "3d93713abed7c360c0602a60",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.04126v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.04126v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.04126",
+  "source_sha256": "d4d0a59f1eb8197b4d389f5f40957fb8aeb1e22d0739f9877b26d57ed70fe59b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A promising direction for practical AI assistants"
+  }
+}

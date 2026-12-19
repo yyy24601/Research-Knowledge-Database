@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2607.10130",
+  "doi": "10.24963/ijcai.2026/177",
+  "title": "TextGaze: Prompting Gaze Target Estimation with Textual Scene Cues",
+  "year": 2026,
+  "venue": "IJCAI",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "transfer-learning"
+  ],
+  "paper_id": "40c21b55c00f48d485b709c1",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2607.10130v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.10130v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.10130",
+  "source_sha256": "58c3b67006eaf23b67dcf4132707f81d1a7dd487d164571577f4fa7b2ddbd29a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To address this issue"
+  }
+}

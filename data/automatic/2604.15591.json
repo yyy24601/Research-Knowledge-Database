@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2604.15591",
+  "doi": null,
+  "title": "BioHiCL: Hierarchical Multi-Label Contrastive Learning for Biomedical Retrieval with MeSH Labels",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "404cd7f79e5fffb0e9ffc6a8",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2604.15591v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.15591v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.15591",
+  "source_sha256": "1f51b6b1fe17e12f215e47c1e6742ec73b3967190fbda97e80a56188c63a164c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "BioHiCL is a biomedical information retrieval with hierarchical multi-label contrastive learning"
+  }
+}

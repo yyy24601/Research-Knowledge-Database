@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2609.03213",
+  "doi": null,
+  "title": "LLMs Learn Better In-Context from Rules than from Examples",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "3ad089f46a2e01d551370711",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2609.03213v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.03213v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.03213",
+  "source_sha256": "d4d7c92672759ffe417a780914435c3e1ed6cd1a2edaf8a1a0cb02b63976488b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We compare the learning efficacy of rules over examples in large language models.",
+    "research_problem": "Learning from rules and examples in large language models",
+    "research_question": "We find that rules are more reliable than examples, and that rules are more efficient than examples.",
+    "motivation": "to evaluate the learning efficacies of two prominent modes of in-context learning",
+    "novelty": "Learning from rules over examples is more reliable than from examples alone.",
+    "conclusion": "We find that rules over examples are more effective than examples in algebraic task domains.",
+    "contributions": "Learning from rules and examples",
+    "key_findings": "Learning from rules over examples is more reliable than from examples alone."
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2602.00387",
+  "doi": null,
+  "title": "Singular Bayesian Neural Networks",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "bayesian-learning"
+  ],
+  "paper_id": "3c436503c11c9eefba255c19",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.00387v5",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.00387v5",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.00387",
+  "source_sha256": "480a6f5105f123477bac7c82b4833d4707a19289723c334ad7306fd4b40b951b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a Bayesian method for estimating the likelihood of a mean-field Gaussian posterior using PAC-Bayes generalization bounds.",
+    "research_question": "We propose a Bayesian predictive method that uses up to $33times$ fewer parameters than 5-member Deep Ensembles",
+    "motivation": "We propose a cost-effective method for estimating the likelihood of a Bayesian posterior.",
+    "novelty": "We propose a new method for estimating the variance of a Bayesian posterior using a Gaussian parameterization framework.",
+    "conclusion": "We propose a Bayesian predictive method that uses up to $33times$ fewer parameters than 5-member Deep Ensembles",
+    "key_insight": "We propose a Bayesian neural network that uses a Gaussian singularity to encode structured weight correlations.",
+    "key_findings": "We propose a Bayesian predictive method that uses up to $33times$ fewer parameters than 5-member Deep Ensembles"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2601.22450",
+  "doi": null,
+  "title": "Tuning the Implicit Regularizer of Masked Diffusion Language Models: Enhancing Generalization via Insights from $k$-Parity",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-learning"
+  ],
+  "paper_id": "3d2b73f10e905f57bc58aec7",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.22450v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.22450v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.22450",
+  "source_sha256": "7e0037d4c326ef535eca1568d68c58f2aa0a0c2ae6de03cba8a50ea4156ff021",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel method for generating nanoGPT using a signal-based approach to the $k$-parity problem.",
+    "research_problem": "We investigate the generalization properties of Masked Diffusion Language Models within the $k$-parity problem",
+    "motivation": "to improve the generalization properties of nanoGPT"
+  }
+}

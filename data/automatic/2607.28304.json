@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2607.28304",
+  "doi": null,
+  "title": "Semi-Supervised Learning for Molecular Graphs via Ensemble Consensus",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "graph-learning",
+    "model-compression"
+  ],
+  "paper_id": "4108e89bebf2b41214284218",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2607.28304v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.28304v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.28304",
+  "source_sha256": "85007acb4f58a4e954cb0346305d9152be849b63737ebd38058a38eaf5ee1b9a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We show that semi-supervised learning with an ensemble consensus objective improves robustness in models and exhibits an effect similar to knowledge distillation.",
+    "research_problem": "A semi-supervised learning approach that rely on an ensemble consensus",
+    "research_question": "A recurrent ensemble consensus",
+    "motivation": "to improve predictive accuracy",
+    "key_insight": "A semi-supervised learning approach that rely on an ensemble consensus",
+    "contributions": "A Boost in Predictability",
+    "key_findings": "A semi-supervised learning approach that rely on an ensemble consensus objective increases robustness in models"
+  }
+}

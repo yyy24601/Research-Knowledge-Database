@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2601.02762",
+  "doi": null,
+  "title": "Unified Meta-Representation and Feedback Calibration for General Disturbance Estimation",
+  "year": 2026,
+  "venue": "ICRA",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning",
+    "online-learning"
+  ],
+  "paper_id": "3a11531a5fcc3dafbc68b9cb",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.02762v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.02762v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.02762",
+  "source_sha256": "ccd5d8421ac17fba9f91156ffac8c7cc85459b606315488f7c1870237aff7d8b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "generalizable disturbance estimation framework",
+    "research_question": "generalizable disturbance estimation framework",
+    "motivation": "to learn non-structural disturbances",
+    "research_gap": "generalizable disturbance estimation framework"
+  }
+}

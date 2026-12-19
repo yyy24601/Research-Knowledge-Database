@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2602.07218",
+  "doi": null,
+  "title": "Collaborative and Efficient Fine-tuning: Leveraging Task Similarity",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "parameter-efficient-adaptation",
+    "transferability-estimation"
+  ],
+  "paper_id": "3feceec8b627ba96b2e38ec3",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.07218v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.07218v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.07218",
+  "source_sha256": "897d73b63f28701d09db69c25ba8b67543c578ce14a20d51955aca9bf75cd4c1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Collaborative Low-Rank Adaptation",
+    "motivation": "To mitigate data scarcity in fine-tuning of foundation models",
+    "novelty": "Collaborative Low-Rank Adaptation",
+    "key_insight": "Collaborative Low-Rank Adaptation",
+    "contributions": "Collaborative Low-Rank Adaptation",
+    "methodology": "Collaborative Low-Rank Adaptation",
+    "key_findings": "Collaborative Low-Rank Adaptation"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2508.01310",
+  "doi": "10.1609/aaai.v40i45.41178",
+  "title": "GraphVSSM: Graph Variational State-Space Model for Probabilistic Spatiotemporal Inference of Dynamic Exposure and Vulnerability for Regional Disaster Resilience Assessment",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "bayesian-learning"
+  ],
+  "paper_id": "3eea5908b6279c5036fc1a94",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2508.01310v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.01310v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.01310",
+  "source_sha256": "c3b60b410f39c72835a602a673691c049114fdd39234257b0637bab590288092",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "Graph Variational State-Space Model",
+    "motivation": "Graph Variational State-Space Model",
+    "novelty": "Graph Variational State-Space Model",
+    "conclusion": "Graph Variational State-Space Model",
+    "research_gap": "Graph Variational State-Space Model",
+    "key_insight": "Graph Variational State-Space Model",
+    "contributions": "Graph Variational State-Space Model",
+    "methodology": "Graph Variational State-Space Model",
+    "key_findings": "Graph Variational State-Space Model"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2606.25743",
+  "doi": null,
+  "title": "Black-Box Assisted Regression: Phase Transitions and Minimax Optimality",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "transfer-learning"
+  ],
+  "paper_id": "3f62dad2b1631acc67e913df",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.25743v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.25743v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.25743",
+  "source_sha256": "0f098dc66dae649d87f7762f091ba1ec4095e3cf201886a71c89acfbcae10a5d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a safe residual estimator for black-box nonparametric regression.",
+    "research_problem": "A nonparametric nonparametric regression framework for black-box prediction",
+    "motivation": "A nonparametric nonparametric regression framework for black-box prediction",
+    "novelty": "A Safe Residual Estimator",
+    "conclusion": "We study the black-box nonparametric regression setting through black-box assisted nonparametric regression.",
+    "research_gap": "A Safe Residual Estimator",
+    "contributions": "A Safe Residual Estimator",
+    "methodology": "A Safe Residual Estimator",
+    "key_findings": "A Safe Residual Estimator"
+  }
+}

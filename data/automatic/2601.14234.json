@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2601.14234",
+  "doi": null,
+  "title": "Q-learning with Adjoint Matching",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "40ac019a1a6ef41906be4d98",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.14234v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.14234v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.14234",
+  "source_sha256": "db47b30b0efe490f179760e86000c0d893eaf14eb57d4e9107f0766c9fa946af",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Q-learning with Adjoint Matching",
+    "motivation": "A novel TD-based reinforcement learning algorithm",
+    "key_insight": "Q-learning with Adjoint Matching",
+    "contributions": "Q-learning with Adjoint Matching",
+    "methodology": "Q-learning with Adjoint Matching"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2606.14512",
+  "doi": null,
+  "title": "Fodor and Pylyshyn's Systematicity Challenge Still Stands",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "3f5fccfdd8bd591d60d96474",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.14512v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.14512v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.14512",
+  "source_sha256": "79be120f55029588b278e3915c1d7b323fd5e49866516706b91528adc05f1a0e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A meta-learning for compositionality protocol that matches and perhaps explains human systematicity.",
+    "conclusion": "Fodor and Pylyshyn's challenge to neural networks remains unmet"
+  }
+}

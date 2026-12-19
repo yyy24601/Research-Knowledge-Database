@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2609.09241",
+  "doi": null,
+  "title": "Distribution-Consistent Inference for Dynamic Sparse Mixture-of-Experts",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "distribution-alignment",
+    "expert-routing"
+  ],
+  "paper_id": "3dc412d9d73ae79df701dc60",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2609.09241v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.09241v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.09241",
+  "source_sha256": "a68c63cb1dec2864388860c4fbb54315647e3c4b5390a9eefc09f599436fe6ff",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose Layer-wise Distribution Alignment (LDA) to correct the distributional shift caused by deviating from training-time routing configuration.",
+    "research_problem": "We propose Layer-wise Distribution Alignment (LDA)",
+    "research_question": "We propose Layer-wise Distribution Alignment (LDA)",
+    "motivation": "To address the distributional shift caused by deviating from training-time routing configuration",
+    "conclusion": "We propose Layer-wise Distribution Alignment (LDA) to correct the distributional shift caused by deviating from training-time routing configuration.",
+    "research_gap": "We propose Layer-wise Distribution Alignment (LDA)",
+    "key_insight": "Layer-wise Distribution Alignment",
+    "contributions": "We propose Layer-wise Distribution Alignment (LDA)",
+    "methodology": "Layer-wise Distribution Alignment"
+  }
+}

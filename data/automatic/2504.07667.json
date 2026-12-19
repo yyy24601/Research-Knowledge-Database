@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2504.07667",
+  "doi": null,
+  "title": "S2R-HDR: A Large-Scale Rendered Dataset for HDR Fusion",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "3d3fe6609285051b441746ff",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2504.07667v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.07667v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.07667",
+  "source_sha256": "1e638b79045e996f603dc49deeba3e6bc1d119d502d77f829d5495e4f742fdfd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to address the challenges of collecting large-scale HDR images"
+  }
+}

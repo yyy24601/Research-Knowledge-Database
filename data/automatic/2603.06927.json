@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2603.06927",
+  "doi": null,
+  "title": "A Contrastive Fewshot RGBD Traversability Segmentation Framework for Indoor Robotic Navigation",
+  "year": 2026,
+  "venue": "ICRA",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "403bf908664a50ee16dbf8d6",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.06927v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.06927v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.06927",
+  "source_sha256": "4a83c7078e5b3097eeba763405738dc0d7a28f81801b2ddd33fb5a5e71a56896",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To identify safe, navigable free space for autonomous agents"
+  }
+}

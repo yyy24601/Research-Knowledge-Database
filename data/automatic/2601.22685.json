@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2601.22685",
+  "doi": null,
+  "title": "OOVDet: Low-Density Prior Learning for Zero-Shot Out-of-Vocabulary Object Detection",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "3d96346df5f921efa267f2d8",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.22685v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.22685v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.22685",
+  "source_sha256": "d2c4ff845bbe412cf9f2069ae25cd5a83c5563d2615e978b28f1e09dd0953bac",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel zero-shot out-of-vocabulary detection framework that effectively detects predefined classes while reliably rejecting out-of-vocabulary classes in zero-shot scenes.",
+    "research_problem": "Zero-shot out-of-vocabulary detection",
+    "motivation": "to detect predefined classes while rejecting out-of-vocabulary ones",
+    "novelty": "A novel zero-shot OOV detector",
+    "conclusion": "A novel zero-shot OOV detector",
+    "methodology": "zero-shot OOV detector",
+    "key_findings": "A novel zero-shot OOV detector"
+  }
+}

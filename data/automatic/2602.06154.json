@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2602.06154",
+  "doi": null,
+  "title": "MoSE: Mixture of Slimmable Experts for Efficient and Adaptive Language Models",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "3f4034ccff62bb320e59f00f",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.06154v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.06154v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.06154",
+  "source_sha256": "cc9411578aa9060825a8a26fd29df8582cafff17ede7c4ab4289557f89bcd844",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Mixture of Slimmable Experts",
+    "motivation": "to scale large language models efficiently by sparsely activating experts",
+    "key_insight": "Mixture of Slimmable Experts",
+    "contributions": "Mixture of Slimmable Experts",
+    "methodology": "Mixture of Slimmable Experts"
+  }
+}

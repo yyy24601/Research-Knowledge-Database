@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2601.02871",
+  "doi": "10.18653/v1/2026.acl-industry.95",
+  "title": "SimRPD: Optimizing Recruitment Proactive Dialogue Agents through Simulator-Based Data Evaluation and Selection",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "41a3de2f6299a4f94d4fa866",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.02871v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.02871v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.02871",
+  "source_sha256": "83c989dd3c6c84172cb8323d996653f48432340a04bef818a1dc84747e20aceb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "SimRPD is a three-stage framework for training recruitment proactive dialogue agents.",
+    "motivation": "to train proactive dialogue agents",
+    "novelty": "SimRPD outperforms existing simulator-based data selection strategies",
+    "conclusion": "SimRPD outperforms existing simulator-based data selection strategies",
+    "key_findings": "SimRPD outperforms existing simulator-based data selection strategies"
+  }
+}

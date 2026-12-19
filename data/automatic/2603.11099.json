@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2603.11099",
+  "doi": null,
+  "title": "Graph Tokenization for Bridging Graphs and Transformers",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "3ec7053c099e9aa61deff6f8",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.11099v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.11099v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.11099",
+  "source_sha256": "cd6ff6e97f6c7b78de426fdff941ba431602f5c32987a0b46733517ac5ab51a9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A graph tokenization framework for graph-structured data."
+  }
+}

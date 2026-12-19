@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2601.20355",
+  "doi": null,
+  "title": "CURVE: Learning Causality-Inspired Invariant Representations for Robust Scene Understanding via Uncertainty-Guided Regularization",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "domain-generalization",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "3c8675333f128417b66ef336",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.20355v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.20355v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.20355",
+  "source_sha256": "5d26198ada95d4b739d9cf36f7392f9db0667c8bfc38790ea2e340f1b796fd63",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to support risk prediction under distribution shifts"
+  }
+}

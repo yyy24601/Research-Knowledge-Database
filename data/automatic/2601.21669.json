@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2601.21669",
+  "doi": null,
+  "title": "Expected Return Causes Outcome-Level Mode Collapse in Reinforcement Learning and How to Fix It with Inverse Probability Scaling",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "3b9f7d11bb997cf987ce6439",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.21669v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.21669v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.21669",
+  "source_sha256": "d54bb856f7b36d944bf0fc8f1109417589161613c8c778cfeae599acbb44cba3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a minimal correction to the expected-return objective, IPS-GRPO, that corrects outcome-level mode collapse in multimodal settings.",
+    "motivation": "to improve multimodal policy optimization",
+    "conclusion": "We propose a minimal correction to the expected-return objective and propose a minimal correction to the expected-return objective."
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2609.04975",
+  "doi": "10.18653/2026.findings-emnlp.962",
+  "title": "One-Stage Multi-Task Instruction-Guided 3D Spatial Audio Editing",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "3c3147d2a1041af1ca84d524",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2609.04975v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.04975v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.04975",
+  "source_sha256": "7e997edbf4da85e1614c2cfec1bf2c1525248e589caa6c288e374179dc447b3e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "SwanWeave is the first one-stage multi-task framework for instruction-guided 3D spatial audio editing.",
+    "motivation": "to improve natural-language grounding"
+  }
+}

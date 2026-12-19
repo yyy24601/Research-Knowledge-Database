@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2602.03689",
+  "doi": null,
+  "title": "Rethinking the Reranker: Boundary-Aware Evidence Selection for Robust Retrieval-Augmented Generation",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "3c67994f38e85ad9a1b97370",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.03689v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.03689v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.03689",
+  "source_sha256": "6d31b4b418751eff452935a41db0e75a2580d5fd0063d76f1df81c732fda6b9b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "BAR-RAG consistently improves end-to-end performance under noisy retrieval",
+    "key_findings": "BAR-RAG consistently improves end-to-end performance under noisy retrieval"
+  }
+}

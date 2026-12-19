@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2605.19539",
+  "doi": null,
+  "title": "Trust It or Not: Evidential Uncertainty for Feed-Forward 3D Reconstruction with Trust3R",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "3da4f347e0eeb9c96365d924",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.19539v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.19539v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.19539",
+  "source_sha256": "4a4356c3dd15db2189fbf26e82b5c8165f2590e03496bb6add5e91af8191f9ea",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Trust3R is a lightweight evidential uncertainty framework for feed-forward 3D reconstruction.",
+    "novelty": "Trust3R provides probabilistically grounded pointmap uncertainty estimates while adding moderate inference overhead",
+    "conclusion": "Trust3R provides probabilistically grounded pointmap uncertainty estimates while adding moderate inference overhead"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2603.22198",
+  "doi": null,
+  "title": "Mixture of Mini Experts: Overcoming the Linear Layer Bottleneck in Multiple Instance Learning",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "3ed9b46aacf0b2345c41cd6c",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.22198v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.22198v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.22198",
+  "source_sha256": "a1246e7a8617627864f0d919b43a28c80e7d4c8efccdb624c5e3ad116a872fdc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "contributions": "MAMMOTH improves performance in any MIL model"
+  }
+}

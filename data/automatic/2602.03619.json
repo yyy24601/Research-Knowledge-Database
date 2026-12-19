@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2602.03619",
+  "doi": null,
+  "title": "Learning Query-Specific Rubrics from Human Preferences for DeepResearch Report Generation",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "3ea0bf50540f87d21f83d958",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.03619v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.03619v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.03619",
+  "source_sha256": "5267e0c485fb62298205df41cbb39987898e1cf4b2ea41ab86abc1549e4386c7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We train preference-grounded query-specific rubric generators for DeepResearch-style long-form report generation.",
+    "novelty": "We train preference-grounded query-specific rubric generators for DeepResearch-style long-form report generation."
+  }
+}

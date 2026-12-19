@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2601.22678",
+  "doi": null,
+  "title": "Full-Graph vs. Mini-Batch Training: Comprehensive Analysis from a Batch Size and Fan-Out Size Perspective",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "3954425a1a02e69dbc773c28",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.22678v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.22678v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.22678",
+  "source_sha256": "93ef2d3903df391a7c0845f2c039c4be7c16c14960922b112282b3c1e2e3421b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Full-graph vs. mini-batch Graph Neural Network training",
+    "research_question": "The impact of the batch size and fan-out size on GNN convergence and generalization",
+    "motivation": "to compare full-graph vs. mini-batch training of GNNs",
+    "conclusion": "The non-isotropic effects of the batch size and fan-out size in GNN convergence and generalization",
+    "key_findings": "Non-isotropic effects of the batch size and fan-out size in GNN convergence and generalization"
+  }
+}

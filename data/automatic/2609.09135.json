@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2609.09135",
+  "doi": null,
+  "title": "Entropy-Regularized Rank-Masked Policy Optimization for Test-Time Reinforcement Learning in Code Generation",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "3c2849f30997e7e803d8fca1",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2609.09135v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.09135v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.09135",
+  "source_sha256": "06a314b92723932257b852ec6af87a434e948a94710a10a4ce5ebcf26858b6d3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Entropy-Regularized Rank-Masked Policy Optimization",
+    "motivation": "To make TTRL applicable to code generation",
+    "key_insight": "Entropy-Regularized Rank-Masked Policy Optimization",
+    "contributions": "Entropy-Regularized Rank-Masked Policy Optimization",
+    "key_findings": "Entropy-Regularized Rank-Masked Policy Optimization"
+  }
+}

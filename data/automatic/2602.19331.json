@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2602.19331",
+  "doi": null,
+  "title": "Partial Soft-Matching Distance for Neural Representational Comparison with Partial Unit Correspondence",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "distribution-alignment",
+    "representation-similarity"
+  ],
+  "paper_id": "3d86765e7ea16995a785124c",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.19331v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.19331v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.19331",
+  "source_sha256": "c20751a94ab077b342da5d2941b31f75afb3fe9487695161a37c088432c8aad3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To improve representational similarity",
+    "contributions": "Soft-matching distance provides theoretical advantages"
+  }
+}

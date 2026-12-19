@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2601.13262",
+  "doi": null,
+  "title": "CURE-Med: Curriculum-Informed Reinforcement Learning for Multilingual Medical Reasoning",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "3e08f9bbf84fd18405bc024a",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.13262v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.13262v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.13262",
+  "source_sha256": "e21dd9806ac2e080533334aa4775a7a97e90f3f22742f6a0291d88e8e9bebbfe",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve logical correctness and language stability"
+  }
+}

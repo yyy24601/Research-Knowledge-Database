@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2604.18423",
+  "doi": null,
+  "title": "BhashaSutra: A Task-Centric Unified Survey of Indian NLP Datasets, Corpora, and Resources",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "3add6873728c44ea151779af",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2604.18423v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.18423v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.18423",
+  "source_sha256": "2acdb68ddcd916afcec3b74e539c8c1d697459e557b204cdc1c0228c48f3b261",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A unified survey of Indian NLP resources.",
+    "research_problem": "unified survey of Indian NLP resources",
+    "research_question": "The Indian linguistic ecosystem",
+    "motivation": "to address the gap in NLP resources",
+    "novelty": "A unified survey of Indian NLP resources",
+    "conclusion": "The first unified survey of Indian NLP resources",
+    "key_insight": "unified survey of Indian NLP resources",
+    "contributions": "unified survey of Indian NLP resources",
+    "methodology": "A unified survey of Indian NLP resources",
+    "key_findings": "The first unified survey of Indian NLP resources"
+  }
+}

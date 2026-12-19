@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2601.07782",
+  "doi": null,
+  "title": "Beyond Single-Shot: Multi-step Tool Retrieval via Query Planning",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "3c81c977d0bb4e0b85658bcc",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.07782v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.07782v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.07782",
+  "source_sha256": "7ec4d243bd4a747db7d65744de2e03b4a648a7010cfdc417f92654867aefd339",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "TOOLQP is a lightweight framework that models retrieval as iterative query planning."
+  }
+}
