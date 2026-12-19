@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "1805.00457",
+  "doi": null,
+  "title": "Viscovery: Trend Tracking in Opinion Forums based on Dynamic Topic Models",
+  "year": 2018,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "30bbc1b1ddedb6a0fa946612",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1805.00457v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1805.00457v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1805.00457",
+  "source_sha256": "70cb40f69341138aeb04375247ffcaac2cb321baab55c1ee30becd4b1fe45485",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To bridge the gap between user needs/expectations and organizations actions"
+  }
+}

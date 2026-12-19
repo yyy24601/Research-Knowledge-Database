@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "1908.10223",
+  "doi": null,
+  "title": "Learning Continually from Low-shot Data Stream",
+  "year": 2019,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "f5990b46c1fc5a113a2abfb7",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1908.10223v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1908.10223v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1908.10223",
+  "source_sha256": "57b1f6371c9c1b03346d453543a6860c03ed9b0435eb63bb8d32a6665afec5fa",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to learn meta knowledge from low-shot data stream without catastrophic forgetting",
+    "conclusion": "MetaCL is a novel approach"
+  }
+}

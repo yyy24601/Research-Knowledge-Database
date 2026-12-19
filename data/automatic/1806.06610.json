@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "1806.06610",
+  "doi": null,
+  "title": "Evaluating and Characterizing Incremental Learning from Non-Stationary Data",
+  "year": 2018,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "1bff6afe9bc435988faff9a7",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1806.06610v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1806.06610v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1806.06610",
+  "source_sha256": "ad4f4970da641e692596bcb5a27c28c6c99f708d419ce67f068c112ef6e3de14",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A testbed for incremental non-stationary learning algorithms.",
+    "research_question": "evaluating future contributions in the field",
+    "motivation": "to provide a common basis for evaluating future contributions in the field",
+    "novelty": "a lack of common testing practices",
+    "conclusion": "The proposed methodology is effective at characterizing their strengths and weaknesses",
+    "key_insight": "A testbed for incremental non-stationary learning algorithms",
+    "contributions": "A testbed for incremental non-stationary learning algorithms",
+    "methodology": "A testbed for incremental non-stationary learning algorithms",
+    "key_findings": "The proposed methodology is effective at characterizing their strengths and weaknesses"
+  }
+}

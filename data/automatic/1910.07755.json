@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "1910.07755",
+  "doi": null,
+  "title": "Reducing the Computational Complexity of Pseudoinverse for the Incremental Broad Learning System on Added Inputs",
+  "year": 2019,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "fcb3d4dfc039bef56ef34ccd",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1910.07755v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1910.07755v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1910.07755",
+  "source_sha256": "94ef81072fd74b958510465d2a31a925618928efca935b8e3addffe2fd950c8f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "methodology": "A new algorithm for the inverse of a row-partitioned matrix"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "1806.07937",
+  "doi": null,
+  "title": "A Dissection of Overfitting and Generalization in Continuous Reinforcement Learning",
+  "year": 2018,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "300f299c2795a10c2d937df7",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1806.07937v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1806.07937v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1806.07937",
+  "source_sha256": "4ec76058d472c76bf70dcca14a8d41cab2a1dd9f20c89d2bc76451cf313af886",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new perspective on the characterization and prevention of overfitting in deep Reinforcement Learning methods.",
+    "research_question": "characterization and prevention of overfitting in deep Reinforcement Learning methods",
+    "conclusion": "characterization and prevention of overfitting in deep Reinforcement Learning methods",
+    "contributions": "characterization and prevention of overfitting in deep Reinforcement Learning methods"
+  }
+}

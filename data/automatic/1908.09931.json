@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "1908.09931",
+  "doi": null,
+  "title": "Multi-stage Deep Classifier Cascades for Open World Recognition",
+  "year": 2019,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "ed6262b3fd8f4c36b8c0bd36",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1908.09931v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1908.09931v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1908.09931",
+  "source_sha256": "07400d2417ef6aa5cf277aa3eb6f4fb340718e256478e2acba2e853e87dcc554",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to address the challenges of object recognition"
+  }
+}

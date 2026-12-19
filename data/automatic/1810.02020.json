@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "1810.02020",
+  "doi": null,
+  "title": "Transfer Incremental Learning using Data Augmentation",
+  "year": 2018,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "transfer"
+  ],
+  "paper_id": "2ede704b95bf0c6d6f414012",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1810.02020v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1810.02020v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1810.02020",
+  "source_sha256": "06d38227deec679edb2bdccff270ea78a368e4bf295d09b10d1c21f60b5fc4e4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose Transfer Incremental Learning using Data Augmentation (TILDA) for deep learning.",
+    "research_problem": "Transfer Incremental Learning using Data Augmentation",
+    "research_question": "a major open machine learning problem",
+    "motivation": "to combine the outstanding performances of Deep Neural Networks with the flexibility of incremental learning techniques",
+    "novelty": "achieving significantly better accuracy than existing incremental counterparts",
+    "conclusion": "Transfer Incremental Learning using Data Augmentation",
+    "key_insight": "Transfer Incremental Learning using Data Augmentation",
+    "contributions": "Transfer Incremental Learning using Data Augmentation",
+    "methodology": "Transfer Incremental Learning using Data Augmentation",
+    "key_findings": "Transfer Incremental Learning using Data Augmentation"
+  }
+}

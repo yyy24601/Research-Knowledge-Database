@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "1903.05937",
+  "doi": null,
+  "title": "Incremental Learning of Discrete Planning Domains from Continuous Perceptions",
+  "year": 2019,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "e76886af697d7abdde55d4c0",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1903.05937v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1903.05937v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1903.05937",
+  "source_sha256": "56d814bd202ba486aeba4bcaa3a7d8e3ca139a44fcb3ed73e6f63ca0ae982995",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A framework for learning discrete deterministic planning domains.",
+    "research_problem": "A framework for learning discrete deterministic planning domains",
+    "research_question": "A framework for learning discrete deterministic planning domains",
+    "motivation": "A framework for learning discrete deterministic planning domains",
+    "novelty": "A framework for learning discrete deterministic planning domains",
+    "key_insight": "A framework for learning discrete deterministic planning domains",
+    "contributions": "A framework for learning discrete deterministic planning domains",
+    "methodology": "A framework for learning discrete deterministic planning domains",
+    "key_findings": "A framework for learning discrete deterministic planning domains"
+  }
+}

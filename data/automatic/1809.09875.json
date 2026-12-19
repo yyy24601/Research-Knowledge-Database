@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "1809.09875",
+  "doi": null,
+  "title": "Active Learning for Deep Object Detection",
+  "year": 2018,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "2db141379db30da3ba8db504",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1809.09875v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1809.09875v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1809.09875",
+  "source_sha256": "d8841f97d25aa4a5e370f7f939c9b79605ba54827496e291e810c22fc5d0e049",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Active learning for object detection",
+    "research_question": "A novel method of active learning for object detection",
+    "motivation": "to enable continuous exploration of new unlabeled datasets",
+    "research_gap": "A novel method of active learning for object detection",
+    "key_insight": "Active learning for object detection",
+    "contributions": "Active learning for object detection",
+    "methodology": "Active learning for object detection",
+    "key_findings": "A novel method of active learning for object detection"
+  }
+}

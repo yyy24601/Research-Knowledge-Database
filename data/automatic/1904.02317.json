@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "1904.02317",
+  "doi": null,
+  "title": "Comparison Network for One-Shot Conditional Object Detection",
+  "year": 2019,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "f2b843b8cf5f8924a34f424f",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1904.02317v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1904.02317v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1904.02317",
+  "source_sha256": "dcb0e908cb60b5f573de4261365b6b017a3dc65619365ba15b325379aa75f001",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel one-shot conditional object detection framework is proposed.",
+    "research_problem": "One-shot conditional object detection",
+    "research_question": "A novel one-shot conditional object detection framework",
+    "motivation": "to get good performance"
+  }
+}

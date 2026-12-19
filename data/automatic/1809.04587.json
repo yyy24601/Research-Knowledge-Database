@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "1809.04587",
+  "doi": null,
+  "title": "Distributed Chernoff Test: Optimal decision systems over networks",
+  "year": 2018,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "404cef3395b0c1518580ed84",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1809.04587v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1809.04587v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1809.04587",
+  "source_sha256": "d1885cfb50b7668536b7573bb46a23ff9fe42c9d6e952fba103cda004dc2b78d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose sequential and adaptive hypothesis tests extending the Chernoff test.",
+    "research_problem": "A sequential and adaptive hypothesis test for decision making over sensor networks",
+    "key_insight": "A sequential and adaptive hypothesis test",
+    "methodology": "A sequential and adaptive hypothesis test"
+  }
+}

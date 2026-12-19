@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "1809.00510",
+  "doi": null,
+  "title": "Flatland: a Lightweight First-Person 2-D Environment for Reinforcement Learning",
+  "year": 2018,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "4095d8ec6a9fa58fc2fd5d68",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1809.00510v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1809.00510v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1809.00510",
+  "source_sha256": "20309197192e845aa1c2e48b3dbaea939eb531e7862bd4c76ff3e2e291fa1e32",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "The properties of the agent",
+    "key_findings": "The agents can rapidly solve a navigation task in Flatland"
+  }
+}

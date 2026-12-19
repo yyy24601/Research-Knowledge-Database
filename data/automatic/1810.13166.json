@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "1810.13166",
+  "doi": null,
+  "title": "Don't forget, there is more than forgetting: new metrics for Continual Learning",
+  "year": 2018,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "4f7d00bd2adad692e2c8f8c0",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1810.13166v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1810.13166v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1810.13166",
+  "source_sha256": "825b7db4157315583ce178a26feed285abbcefc678f402583de76fd57b444972",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A set of implementation independent metrics for continual learning."
+  }
+}

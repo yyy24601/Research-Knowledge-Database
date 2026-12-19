@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "1903.06070",
+  "doi": null,
+  "title": "Attention-Based Structural-Plasticity",
+  "year": 2019,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "fcac7c608e90894423604721",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1903.06070v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1903.06070v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1903.06070",
+  "source_sha256": "323330f2e3fd1016b5b425cbffa372f39debd0d76f9b04163d0fbf834852574f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a biologically inspired method toward overcoming catastrophic forgetting in neural networks.",
+    "research_question": "We propose a biologically inspired method toward overcoming catastrophic forgetting in neural networks",
+    "motivation": "to overcome catastrophic forgetting",
+    "conclusion": "We propose a biologically inspired method toward overcoming catastrophic forgetting in neural networks.",
+    "key_insight": "Attention-based selective plasticity of synapses",
+    "contributions": "Biologically inspired method toward overcoming catastrophic forgetting",
+    "methodology": "Attention-based selective plasticity of synapses",
+    "key_findings": "Attention-based selective plasticity of synapses"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "1808.02234",
+  "doi": null,
+  "title": "Deep Stacked Stochastic Configuration Networks for Lifelong Learning of Non-Stationary Data Streams",
+  "year": 2018,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "1ada747f50336b76b2fe4b8c",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1808.02234v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1808.02234v3",
+  "source_provider": "arxiv",
+  "source_identifier": "1808.02234",
+  "source_sha256": "4a12ee6e69c0dfc52417d502e7a7767b05847cf7e24f96b38bba65316dfb42e3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A self-constructing methodology of deep stacked stochastic configuration network (DSSCN) for continuous learning of non-stationary data streams.",
+    "research_problem": "A self-constructing methodology of deep stacked network structure",
+    "research_question": "A self-constructing methodology of deep stacked network structure",
+    "motivation": "A self-constructing methodology of deep stacked network structure",
+    "key_insight": "Deep Stack Stochastic Configuration Network",
+    "methodology": "Deep stacked stochastic configuration network"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "1904.07734",
+  "doi": null,
+  "title": "Three scenarios for continual learning",
+  "year": 2019,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "continual-learning",
+    "online-learning"
+  ],
+  "paper_id": "fa95b7a40530a6bacd16d9a0",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1904.07734v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1904.07734v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1904.07734",
+  "source_sha256": "2c88596c154c630e346c754a94b4ec0287476edd6e6649dc4ede7b7f4323cf41",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We describe three continual learning scenarios based on task identity and whether it must be inferred.",
+    "motivation": "To enable more structured comparisons",
+    "novelty": "The three scenarios are based on whether task identity is provided and whether it must be inferred.",
+    "contributions": "A comparison of continual learning methods",
+    "methodology": "A continual learning scenario"
+  }
+}

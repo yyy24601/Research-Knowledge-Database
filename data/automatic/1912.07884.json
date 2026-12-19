@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "1912.07884",
+  "doi": null,
+  "title": "Patient-specific predictions of aneurysm growth and remodeling in the ascending thoracic aorta using the homogenized constrained mixture model",
+  "year": 2019,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "eee9a7d219b8c3bb5981a563",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1912.07884v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1912.07884v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1912.07884",
+  "source_sha256": "dbadb956ea1a0c4968f24cada676d4b5f699bb389271beebc6339975031be086",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A patient-specific computational modeling framework for ascending thoracic aortic aneurysm evolution",
+    "research_problem": "patient-specific computational modeling of ascending thoracic aortic aneurysm evolution",
+    "research_question": "A patient-specific computational modeling of ascending thoracic aortic aneurysm evolution",
+    "motivation": "to model the evolution of ascending thoracic aortic aneurysm",
+    "novelty": "A patient-specific CMM-based FEM of G&R in ascending thoracic aortic aneurysm evolution",
+    "conclusion": "A patient-specific computational modeling of ascending thoracic aortic aneurysm evolution",
+    "research_gap": "A patient-specific computational modeling of ascending thoracic aortic aneurysm evolution",
+    "key_insight": "Computational modeling of vascular growth and remodeling",
+    "contributions": "Computational modeling of vascular growth and remodeling",
+    "key_findings": "A patient-specific CMM-based FEM of G&R in ascending thoracic aortic aneurysm evolution",
+    "future_work": "A patient-specific computational modeling of ascending thoracic aortic aneurysm evolution"
+  }
+}

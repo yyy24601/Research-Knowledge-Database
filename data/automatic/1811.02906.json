@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "1811.02906",
+  "doi": null,
+  "title": "Transfer Learning from LDA to BiLSTM-CNN for Offensive Language Detection in Twitter",
+  "year": 2018,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "transfer"
+  ],
+  "paper_id": "0ad69363fe8e5f44d4440d40",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1811.02906v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1811.02906v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1811.02906",
+  "source_sha256": "099f0a25c47827615f2fa5d5e68b12c8a70cca76c1d9c7a5f151dc5ef3604497",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A neural network for automatic classification of offensive language",
+    "motivation": "A neural network for automatic classification of offensive language",
+    "novelty": "A sequentially combined BiLSTM-CNN neural network.",
+    "contributions": "A sequentially combined neural network",
+    "methodology": "A sequentially combined BiLSTM-CNN neural network."
+  }
+}

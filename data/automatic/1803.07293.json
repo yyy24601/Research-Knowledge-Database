@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "1803.07293",
+  "doi": null,
+  "title": "Unsupervised Cross-dataset Person Re-identification by Transfer Learning of Spatial-Temporal Patterns",
+  "year": 2018,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "transfer"
+  ],
+  "paper_id": "08c4c6119febad290fadea80",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1803.07293v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1803.07293v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1803.07293",
+  "source_sha256": "348b10eaec647e1c3029bdbce6f625f78cc1027a9fb10483734fe28ca317f881",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "contributions": "A novel unsupervised incremental learning algorithm"
+  }
+}

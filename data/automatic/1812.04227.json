@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "1812.04227",
+  "doi": null,
+  "title": "Learning What to Remember: Long-term Episodic Memory Networks for Learning from Streaming Data",
+  "year": 2018,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "0dd7938d77d0b8d4b93617dd",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1812.04227v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1812.04227v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1812.04227",
+  "source_sha256": "00f4d34c9c6101664b1db96fc017eb1b12fa9ddd51f6e56029aecebb26974bc6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A memory network fit for long-term lifelong learning scenario",
+    "motivation": "A memory network fit for long-term lifelong learning scenario",
+    "research_gap": "A memory network fit for long-term lifelong learning scenario",
+    "key_insight": "A memory network fit for long-term lifelong learning scenario",
+    "contributions": "A memory network fit for long-term lifelong learning scenario",
+    "methodology": "A memory network fit for long-term lifelong learning scenario"
+  }
+}

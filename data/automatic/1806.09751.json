@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "1806.09751",
+  "doi": null,
+  "title": "A Practical Incremental Learning Framework For Sparse Entity Extraction",
+  "year": 2018,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "compression",
+    "continual-learning"
+  ],
+  "paper_id": "4d438be374a948edf0e8d7a3",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1806.09751v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1806.09751v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1806.09751",
+  "source_sha256": "4d9236e76d91b5897756b850ee11660e0ac8aa5970914a2fc62d8a1bb1839840",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A framework that integrates Entity Set Expansion and Active Learning to reduce the annotation cost of sparse data",
+    "research_question": "A framework that integrates Entity Set Expansion and Active Learning to reduce the annotation cost of sparse data",
+    "motivation": "A framework that integrates Entity Set Expansion and Active Learning",
+    "research_gap": "A framework that integrates Entity Set Expansion and Active Learning",
+    "contributions": "A framework that integrates Entity Set Expansion and Active Learning to reduce the annotation cost of sparse data",
+    "methodology": "Entity Set Expansion (ESE) and Active Learning (AL)",
+    "key_findings": "A framework that integrates Entity Set Expansion and Active Learning to reduce the annotation cost of sparse data"
+  }
+}

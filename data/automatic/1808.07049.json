@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "1808.07049",
+  "doi": null,
+  "title": "Catastrophic Importance of Catastrophic Forgetting",
+  "year": 2018,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "36889588ca784886267de73c",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1808.07049v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1808.07049v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1808.07049",
+  "source_sha256": "444c34f0b55586bdeae0176f19f77d0b3925dc4fb28d0c489b135876d9f058f6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "contributions": "A simple model and reinforcement learning applications of existing methods",
+    "methodology": "A simple model and reinforcement learning"
+  }
+}

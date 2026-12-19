@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "1908.02974",
+  "doi": null,
+  "title": "Incremental Reinforcement Learning --- a New Continuous Reinforcement Learning Frame Based on Stochastic Differential Equation methods",
+  "year": 2019,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "ef94ae01f65a46fb48ca038f",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1908.02974v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1908.02974v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1908.02974",
+  "source_sha256": "b4e2686faad6911ee4eb5d8fbbe4d8fa5760ea405104520fda93ba2dd6ea4a80",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to address theoretical weaknesses"
+  }
+}

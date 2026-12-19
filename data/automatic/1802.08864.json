@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "1802.08864",
+  "doi": null,
+  "title": "One Big Net For Everything",
+  "year": 2018,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "28b0e61b8e6b480362de8e7a",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1802.08864v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1802.08864v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1802.08864",
+  "source_sha256": "bc9803946d2902e13e6bc76757991021e0d6a1163cd391927b27bfea43d66e34",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A neural network is trained to learn new skills without forgetting previous skills."
+  }
+}

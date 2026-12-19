@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "1809.10124",
+  "doi": null,
+  "title": "Learning Navigation Behaviors End-to-End with AutoRL",
+  "year": 2018,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "220b4823389691aba1d0009e",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1809.10124v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1809.10124v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1809.10124",
+  "source_sha256": "3c50b95c63f6954f09e8d96516be7ba7a5dbd940ecc710eae3f970c7888e4b2c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "path-following and point-to-point policies",
+    "motivation": "to learn a deep reinforcement learning architecture",
+    "conclusion": "AutoRL policies are robust to sensor, actuator, and localization noise",
+    "contributions": "AutoRL policies are robust to sensor, actuator, and localization noise"
+  }
+}

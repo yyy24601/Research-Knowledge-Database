@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "1810.11598",
+  "doi": null,
+  "title": "Self-Supervised GAN to Counter Forgetting",
+  "year": 2018,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "4285d91527c79a183f4bf945",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1810.11598v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1810.11598v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1810.11598",
+  "source_sha256": "cc8de5e823bbbca0895400d62b2673a065aa95dd67e98c99523d621e6ae02e94",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a self-supervised GAN that improves the performance of GANs.",
+    "research_problem": "GAN training as an online or continual learning problem",
+    "key_insight": "We introduce a self-supervised GAN to counter forgetting"
+  }
+}

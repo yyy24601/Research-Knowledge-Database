@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "1810.09391",
+  "doi": null,
+  "title": "A neuro-inspired architecture for unsupervised continual learning based on online clustering and hierarchical predictive coding",
+  "year": 2018,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "2eae5f19887e763b1ed0a570",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1810.09391v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1810.09391v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1810.09391",
+  "source_sha256": "03aa150ac772f7162ec9caa0157731d95795851841ecf0bee9a97c01c3e6c639",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A neuro-inspired architecture for continuous learning."
+  }
+}

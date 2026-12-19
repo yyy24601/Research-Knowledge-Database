@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "1812.10568",
+  "doi": null,
+  "title": "QuickSel: Quick Selectivity Learning with Mixture Models",
+  "year": 2018,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "33e78580b85196be25d64516",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1812.10568v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1812.10568v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1812.10568",
+  "source_sha256": "411c068c5b223ef90e9d01c8727a6cfd9048a0bc72e619b64fbec4f978d84161",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A selectivity learning framework",
+    "motivation": "to improve selectivity estimates"
+  }
+}

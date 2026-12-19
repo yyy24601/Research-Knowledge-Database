@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "1808.07330",
+  "doi": null,
+  "title": "Multidomain Document Layout Understanding using Few Shot Object Detection",
+  "year": 2018,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "transfer-learning"
+  ],
+  "paper_id": "398f4c0d8988e4b774fe3a60",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1808.07330v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1808.07330v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1808.07330",
+  "source_sha256": "7a7b8ee8f41bbf9ea694630387ccbc99acf9e7a56b5d0bda34a23e393879db11",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a transfer learning method for document layout understanding.",
+    "research_question": "The problem of document layout understanding",
+    "motivation": "to address the problem of document layout understanding",
+    "novelty": "A method to overcome the requirement of large datasets",
+    "key_insight": "A method to overcome the requirement of large datasets",
+    "contributions": "A method to overcome the requirement of large datasets",
+    "key_findings": "A method to overcome the requirement of large datasets"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "1805.12388",
+  "doi": null,
+  "title": "Sample Reuse via Importance Sampling in Information Geometric Optimization",
+  "year": 2018,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "370f6984db9b7c3a77abb3b5",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1805.12388v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1805.12388v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1805.12388",
+  "source_sha256": "ae4367392bd1d2f629e45b736811714a2ab6e7aae3c4ec0e4fc8138bc5a9f4a9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a technique to reduce the number of function evaluations in the information geometric optimization framework.",
+    "research_problem": "A technique to reduce the number of function evaluations",
+    "motivation": "A technique to reduce the number of function evaluations",
+    "key_insight": "A technique to reduce the number of function evaluations",
+    "contributions": "A technique to reduce the number of function evaluations",
+    "methodology": "A technique to reduce the number of function evaluations"
+  }
+}

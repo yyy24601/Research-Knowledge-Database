@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "1811.11083",
+  "doi": null,
+  "title": "Generative Adversarial Network Training is a Continual Learning Problem",
+  "year": 2018,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "3a03cdf686be94ff489e9a8a",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1811.11083v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1811.11083v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1811.11083",
+  "source_sha256": "3d6b70987718a20370a7d42b922d87715fa4103598e83e6758d233b39a085c58",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a GAN training framework that improves the discriminator's ability to recognize previous generator samples.",
+    "motivation": "to improve the performance of continuous learning methods"
+  }
+}

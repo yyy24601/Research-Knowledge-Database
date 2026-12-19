@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "1903.05263",
+  "doi": null,
+  "title": "AutoML @ NeurIPS 2018 challenge: Design and Results",
+  "year": 2019,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "e42b45fdfc2c3ce0d2a4a242",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1903.05263v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1903.05263v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1903.05263",
+  "source_sha256": "617eeabd2b6033c681be2f9c7f8d8bab6d0ec1741206ca5a6465d7e3a8f6a523",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A competition on Autonomous Lifelong Machine Learning with Drift",
+    "research_problem": "Autonomous Lifelong Machine Learning with Drift",
+    "key_insight": "Autonomous Lifelong Machine Learning with Drift"
+  }
+}
