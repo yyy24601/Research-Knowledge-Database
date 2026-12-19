@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2606.25285",
+  "doi": null,
+  "title": "EPTS: Elastic Post-Training Sparsity for Efficient Large Language Model Compression",
+  "year": 2026,
+  "venue": "KDD",
+  "ccf": null,
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-compression"
+  ],
+  "paper_id": "6c92b936aecf2c9a69f64949",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.25285v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.25285v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.25285",
+  "source_sha256": "fdd03e7726864221a6039407488431352c5ed6bd22e6b74d4b5b82eb0d8a1109",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Elastic Post-Training Sparsity",
+    "research_question": "Elastic Post-Training Sparsity",
+    "motivation": "to optimize large language models",
+    "novelty": "Elastic Post-Training Sparsity",
+    "conclusion": "Elastic Post-Training Sparsity",
+    "key_insight": "Elastic Post-Training Sparsity",
+    "contributions": "Elastic Post-Training Sparsity",
+    "methodology": "Elastic Post-Training Sparsity",
+    "key_findings": "Elastic Post-Training Sparsity"
+  }
+}

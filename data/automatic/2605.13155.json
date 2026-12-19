@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2605.13155",
+  "doi": null,
+  "title": "Pareto-Guided Optimal Transport for Multi-Reward Alignment",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "distribution-alignment"
+  ],
+  "paper_id": "66ebb8c00961dbbf2b347cee",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.13155v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.13155v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.13155",
+  "source_sha256": "4938d8595e3d4cc98b170f98032ee8dd5561dcd790b3f2d99e7a81e499ae1afe",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a Pareto Frontier-Guided Optimal Transport framework to mitigate the risk of reward hacking.",
+    "research_problem": "Pareto Frontier-Guided Optimal Transport",
+    "research_question": "We propose a Pareto Frontier-Guided Optimal Transport framework to mitigate the risk of reward hacking",
+    "motivation": "To mitigate the inherent instability of weak reward models",
+    "novelty": "We propose a Pareto Frontier-Guided Optimal Transport framework to mitigate the risk of reward hacking.",
+    "conclusion": "We propose a Pareto Frontier-Guided Optimal Transport framework to mitigate the risk of reward hacking.",
+    "research_gap": "We propose a Pareto Frontier-Guided Optimal Transport framework to mitigate the inherent instability of weak reward models.",
+    "key_insight": "Pareto Frontier-Guided Optimal Transport",
+    "contributions": "We propose a Pareto Frontier-Guided Optimal Transport framework to mitigate the risk of reward hacking",
+    "methodology": "Pareto Frontier-Guided Optimal Transport",
+    "key_findings": "We propose a Pareto Frontier-Guided Optimal Transport framework"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2605.30729",
+  "doi": "10.1145/3770855.3817963",
+  "title": "SemStruct: Contextualizing Semantic Embeddings with Structural Information for Schema Matching",
+  "year": 2026,
+  "venue": "KDD",
+  "ccf": null,
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "65c3f4f1a7833a52e925f73c",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.30729v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.30729v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.30729",
+  "source_sha256": "01ceeae0cf501a13d7cb115971540e2b29ceefe09f65d26791ef2e23be0f9d82",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "SemStruct maintains the language model frozen and trains only a lightweight structural encoder."
+  }
+}

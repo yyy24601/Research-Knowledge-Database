@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2601.06305",
+  "doi": null,
+  "title": "Why LoRA Fails to Forget: Regularized Low-Rank Adaptation Against Backdoors in Language Models",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "68403c4c5008bfaab8244bdc",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.06305v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.06305v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.06305",
+  "source_sha256": "1a79e430f807340414f6a456e2c3a2b153012d0cf177222a23cfccc805ea19dc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Regularized Low-Rank Adaptation (RLRA) improves forgetting by increasing spectral strength and correcting alignment through clean regularization, trigger-insensitive constraints, and post-training spectral rescal",
+    "research_problem": "Regularized Low-Rank Adaptation",
+    "research_question": "We propose Regularized Low-Rank Adaptation (RoRA)",
+    "motivation": "Regularized Low-Rank Adaptation",
+    "novelty": "Regularized Low-Rank Adaptation (RoRA) significantly reduces attack success rates while maintaining clean accuracy",
+    "conclusion": "Regularized Low-Rank Adaptation (RoRA) significantly reduces attack success rates while maintaining clean accuracy",
+    "key_insight": "Regularized Low-Rank Adaptation",
+    "contributions": "Regularized Low-Rank Adaptation",
+    "methodology": "Regularized Low-Rank Adaptation",
+    "key_findings": "Regularized Low-Rank Adaptation (RoRA)"
+  }
+}

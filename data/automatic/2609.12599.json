@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2609.12599",
+  "doi": "10.1145/3770855.3818042",
+  "title": "SIMS: Scale-Invariant Merit-Function-Based Scalarization for Multi-Task Learning",
+  "year": 2026,
+  "venue": "KDD",
+  "ccf": null,
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "gradient-conflict",
+    "multi-task-learning"
+  ],
+  "paper_id": "6b1caba74ad3d1b0301a1cff",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2609.12599v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.12599v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.12599",
+  "source_sha256": "ba5c03ce1681465d2a0dc4049b2d3adb590541b9711623d52d5f94fa989165c3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose Scale-Invariant Merit-function-based Scalarization for Multi-Task Learning.",
+    "research_problem": "Scale-Invariant Merit-function-based Scalarization for Multi-Task Learning",
+    "motivation": "We propose Scale-Invariant Merit-function-based Scalarization for Multi-Task Learning",
+    "novelty": "We propose Scale-Invariant Merit-function-based Scalarization for Multi-Task Learning",
+    "conclusion": "We propose Scale-Invariant Merit-function-based Scalarization for Multi-Task Learning",
+    "key_insight": "Scale-Invariant Merit-function-based Scalarization",
+    "contributions": "Scale-Invariant Merit-function-based Scalarization for Multi-Task Learning",
+    "methodology": "Scale-Invariant Merit-function-based Scalarization"
+  }
+}

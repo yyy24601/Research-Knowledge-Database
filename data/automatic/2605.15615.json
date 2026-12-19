@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2605.15615",
+  "doi": null,
+  "title": "Neutral-Reference Prompting for Vision-Language Models",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "transfer-learning"
+  ],
+  "paper_id": "6ab8af6b01731305573b7652",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.15615v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.15615v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.15615",
+  "source_sha256": "884714beeae179c677671d4c52d87c1a3565188df895da192e7d63c46cfe16f2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "NeRP improves discrimination on unseen classes without modifying model parameters",
+    "conclusion": "NeRP improves discrimination on unseen classes without modifying model parameters",
+    "contributions": "NeRP improves discrimination on unseen classes without modifying model parameters",
+    "key_findings": "NeRP improves discrimination on unseen classes without modifying model parameters"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2602.10687",
+  "doi": null,
+  "title": "OmniVL-Guard: Towards Unified Vision-Language Forgery Detection and Grounding via Balanced RL",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "gradient-conflict",
+    "reinforcement-learning"
+  ],
+  "paper_id": "6c54a916883247ff9b320377",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.10687v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.10687v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.10687",
+  "source_sha256": "1746223ddc4559ace9c4971627e74819a04516c19c020b668d6529fb63297b28",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A unified framework for omnibus vision-language forgery detection and grounding.",
+    "research_problem": "omnibus vision-language forgery detection and grounding",
+    "research_question": "omnibus vision-language forgery detection and grounding",
+    "motivation": "to bridge the gap between uni-modal and bi-modal settings",
+    "research_gap": "unified framework for omnibus vision-language forgery detection and grounding",
+    "contributions": "unified framework for omnibus vision-language forgery detection and grounding",
+    "methodology": "omnibus vision-language forgery detection and grounding"
+  }
+}

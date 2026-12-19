@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2601.22589",
+  "doi": null,
+  "title": "FedCARE: Federated Unlearning with Conflict-Aware Projection and Relearning-Resistant Recovery",
+  "year": 2026,
+  "venue": "IJCAI",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "68ae2a8809a594c45b84d05e",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.22589v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.22589v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.22589",
+  "source_sha256": "f10af3f90c6ac32fd96c7cadae06153b651c2c35893df69e5007c0359677510d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "FedCARE is a low-cost, conflict-aware, and adversarial federated unlearning framework that enables conflict-aware unlearning and relearning-resistant recovery.",
+    "research_question": "We propose FedCARE, a unified and low overhead federated unlearning framework that enables conflict-aware unlearning and relearning-resistant recovery.",
+    "novelty": "FedCARE is a low-cost, conflict-aware, and low-overhead federated unlearning framework that enables conflict-aware unlearning and relearning-resistant recovery."
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2611.27050",
+  "doi": null,
+  "title": "Towards Text-Mask Consistency in Medical Image Segmentation",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "6c3692d1f1c17c3c7c110a41",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2611.27050v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2611.27050v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2611.27050",
+  "source_sha256": "a6f7824e06a3af1a64c99320ec0d7e93a4d063fdd98165df065959c412c86e5c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Consistency-enhanced Two-stage Segmentation",
+    "research_question": "Consistency-enhanced Two-stage Segmentation",
+    "motivation": "Consistency-enhanced Two-stage Segmentation",
+    "novelty": "Consistency-enhanced Two-stage Segmentation",
+    "conclusion": "Consistency-enhanced Two-stage Segmentation",
+    "research_gap": "Consistency-enhanced Two-stage Segmentation",
+    "key_insight": "Consistency-enhanced Two-stage Segmentation",
+    "contributions": "Consistency-enhanced Two-stage Segmentation",
+    "methodology": "Consistency-enhanced Two-stage Segmentation",
+    "key_findings": "Consistency-enhanced Two-stage Segmentation"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2601.01123",
+  "doi": null,
+  "title": "Learning from Historical Activations in Graph Neural Networks",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "6ae94ad5379e6f7705dd11a1",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.01123v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.01123v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.01123",
+  "source_sha256": "7b70b852d618f802735159834b51cf9b1f42f7ced267f2d2ae517edadc393d69",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To bridge the gap in graph classification"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2603.03072",
+  "doi": null,
+  "title": "TikZilla: Scaling Text-to-TikZ with High-Quality Data and Reinforcement Learning",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "6b3bc30494b701e6f2f29ea5",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.03072v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.03072v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.03072",
+  "source_sha256": "2440e26d68b911c668255dcbe9e5bb68d250c725618980da931a0f0da9a7dba9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We train TikZilla with a two-stage pipeline of SFT followed by reinforcement learning.",
+    "research_question": "We construct DaTikZ-V4",
+    "novelty": "We construct DaTikZ-V4",
+    "conclusion": "We train TikZilla with a two-stage pipeline of SFT followed by reinforcement learning.",
+    "research_gap": "We construct DaTikZ-V4",
+    "key_insight": "We construct DaTikZ-V4",
+    "contributions": "We train TikZilla with a two-stage pipeline of SFT followed by reinforcement learning",
+    "methodology": "We construct DaTikZ-V4",
+    "key_findings": "We construct DaTikZ-V4"
+  }
+}

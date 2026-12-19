@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2602.07832",
+  "doi": null,
+  "title": "rePIRL: Learn PRM with Inverse RL for LLM Reasoning",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "69f2d7dbc210766f3d8efb9a",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.07832v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.07832v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.07832",
+  "source_sha256": "797328f94b046fbca1986d20de4b0163b316efb4388a0081b3203c261cb10f75",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "key_findings": "rePIRL can learn PRMs with minimal assumptions"
+  }
+}

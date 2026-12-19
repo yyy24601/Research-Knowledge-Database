@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2607.06841",
+  "doi": null,
+  "title": "Tensor Train Diffusion: Leveraging Low-Rank Structures for High-Dimensional Score-Based Sampling",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-compression"
+  ],
+  "paper_id": "68bb057cbdaa22906d8685fe",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2607.06841v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.06841v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.06841",
+  "source_sha256": "7dd1da4d385317f2d1c0d8378abed57cf7690163f7f7f3644f0aa8bfd609c2f9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel and efficient solution for the Hamilton-Jacobi-Bellman equation based on the functional tensor train format.",
+    "research_problem": "A novel and efficient solution for the Hamilton-Jacobi-Bellman equation based on the functional tensor train format",
+    "research_question": "A novel and efficient solver for the underlying Hamilton-Jacobi-Bellman equation based on the functional tensor train format",
+    "motivation": "A novel and efficient solution for the Hamilton-Jacobi-Bellman equation",
+    "novelty": "A novel and efficient solution for the underlying Hamilton-Jacobi-Bellman equation based on the functional tensor train format",
+    "conclusion": "We introduce a novel and efficient solver for the underlying Hamilton-Jacobi-Bellman equation based on the functional tensor train (FTT) format.",
+    "research_gap": "A novel and efficient solver for the underlying Hamilton-Jacobi-Bellman equation based on the functional tensor train format",
+    "key_insight": "A novel and efficient solver for the underlying Hamilton-Jacobi-Bellman equation based on the functional tensor train format",
+    "contributions": "A novel and efficient solution for the Hamilton-Jacobi-Bellman equation based on the functional tensor train format",
+    "methodology": "A novel and efficient solver for the underlying Hamilton-Jacobi-Bellman equation based on the functional tensor train (FTT) format",
+    "key_findings": "A novel and efficient solution for the Hamilton-Jacobi-Bellman equation based on the functional tensor train format"
+  }
+}

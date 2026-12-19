@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2605.27913",
+  "doi": "10.18653/2026.findings-emnlp.1231",
+  "title": "Where LLM Annotators Fail: Label-Free Learning on Graphs with LLMs",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "67f244b423115cd8ab77f490",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.27913v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.27913v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.27913",
+  "source_sha256": "8ee2e36521ca05c56ce8df4e54de9e5edf789adcbc49f7c9e3bb2b2da4faf566",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Cluster-Aware Noise Estimation",
+    "research_question": "Cluster-Aware Noise Estimation",
+    "motivation": "Cluster-Aware Noise Estimation",
+    "novelty": "CANE improves over the strongest label-free baselines",
+    "conclusion": "Cluster-Aware Noise Estimation",
+    "key_insight": "Cluster-Aware Noise Estimation",
+    "contributions": "Cluster-Aware Noise Estimation",
+    "methodology": "Cluster-Aware Noise Estimation",
+    "key_findings": "Cluster-Aware Noise Estimation"
+  }
+}

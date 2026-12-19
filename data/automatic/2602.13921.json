@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2602.13921",
+  "doi": null,
+  "title": "GREPO: A Benchmark for Graph Neural Networks on Repository-Level Bug Localization",
+  "year": 2026,
+  "venue": "KDD",
+  "ccf": null,
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "692c7057ba04f006aef3fed2",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.13921v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.13921v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.13921",
+  "source_sha256": "cd7de7c2912f4c3a348152b0d34b2ac9bf6568ef7899268c081d83864274669c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "GREPO is the first GNN benchmark for repository-scale bug localization tasks.",
+    "motivation": "to provide a benchmark for bug localization",
+    "conclusion": "GREPO is the first GNN benchmark for repository-scale bug localization tasks"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2604.18722",
+  "doi": null,
+  "title": "Scripts Through Time: A Survey of the Evolving Role of Transliteration in NLP",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "transfer-learning"
+  ],
+  "paper_id": "6c8fcacc08eb862eed1b93e0",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2604.18722v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.18722v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.18722",
+  "source_sha256": "869a6e8960ad51205631703c9741e42b1e30bc27e38582f994969e0567d59870",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A comprehensive survey of the use of transliteration in cross-lingual NLP.",
+    "motivation": "A taxonomy of key motivations to utilize transliteration in language models"
+  }
+}

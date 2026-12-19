@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2603.20679",
+  "doi": null,
+  "title": "Enhancing Vision-Based Policies with Omni-View and Cross-Modality Knowledge Distillation for Mobile Robots",
+  "year": 2026,
+  "venue": "ICRA",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-compression"
+  ],
+  "paper_id": "6a8005c6d1a5efaeedcd972b",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.20679v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.20679v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.20679",
+  "source_sha256": "d044f7ea36218527d4d38cd950bd2751a25696ee5445c766f09052614e8bb727",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Knowledge distillation is a novel knowledge-based policy for lightweight mobile robots."
+  }
+}

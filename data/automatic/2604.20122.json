@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2604.20122",
+  "doi": null,
+  "title": "Adaptive Conformal Anomaly Detection with Time Series Foundation Models for Signal Monitoring",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "683a2896108a821d8dbbaa97",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2604.20122v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.20122v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.20122",
+  "source_sha256": "c686ca80a0fb72138935d011b5337457b79979335a7a830ed604322e2d40fb9a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "methodology": "Post-hoc adaptive conformal anomaly detection method"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2603.00176",
+  "doi": null,
+  "title": "Bridging Policy and Real-World Dynamics: LLM-Augmented Rebalancing for Shared Micromobility Systems",
+  "year": 2026,
+  "venue": "ICRA",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "6647d06b4befb01c8570f1f9",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.00176v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.00176v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.00176",
+  "source_sha256": "ba97df7d31c6f6e268f1a26b3cde40df771a7dffa11b2b724379cb01be578678",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve demand satisfaction and system revenue",
+    "research_gap": "LLM-augmented policy adaptation framework for shared micromobility rebalancing",
+    "key_insight": "LLM-augmented policy adaptation framework for shared micromobility rebalancing"
+  }
+}

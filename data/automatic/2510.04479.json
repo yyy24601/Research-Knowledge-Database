@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2510.04479",
+  "doi": null,
+  "title": "VaseVQA-3D: Benchmarking 3D VLMs on Ancient Greek Pottery",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "65ffcb3e5a73756363c886f1",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2510.04479v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.04479v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.04479",
+  "source_sha256": "65a7d3b3a1a525554448d6543b725ea4ff5acd9547202b78ef05ef9363828df9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve model performance in vase artifact analysis",
+    "conclusion": "VaseVQA-3D improves model performance in vase artifact analysis",
+    "key_findings": "VaseVQA-3D improves model performance in vase artifact analysis"
+  }
+}

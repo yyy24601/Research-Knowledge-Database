@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2602.03086",
+  "doi": null,
+  "title": "Neural Predictor-Corrector: Solving Homotopy Problems with Reinforcement Learning",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "6d59152a1f5959684aedf734",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.03086v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.03086v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.03086",
+  "source_sha256": "624abc17ecb25005bfbc111b29f1ea28adb675c679cc607b0523a8e517b27b82",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new approach to the homotopy paradigm by combining hand-crafted heuristics with automated policies.",
+    "motivation": "to design a general neural solver"
+  }
+}

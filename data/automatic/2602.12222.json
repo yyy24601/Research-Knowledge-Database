@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2602.12222",
+  "doi": null,
+  "title": "Towards On-Policy SFT: Distribution Discriminant Theory and its Applications in LLM Training",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "688cf57e6725112bae2f32fa",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.12222v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.12222v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.12222",
+  "source_sha256": "d0f51537ae79cef11d6d73c536e66724bb283d58691c514035423d4d14858cd2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a framework to bridge the gap between Supervised fine-tuning and reinforcement learning by enabling On-Policy SFT.",
+    "research_question": "We propose a framework to bridge this gap by enabling On-Policy SFT",
+    "motivation": "to bridge the gap between computationally efficient and reinforcement learning",
+    "novelty": "We propose a framework to bridge this gap by enabling On-Policy SFT. We first present textbftextitDistribution Discriminant Theory (DDT), which explains",
+    "conclusion": "We propose a framework to bridge this gap by enabling On-Policy SFT.",
+    "key_insight": "textbftextitDistribution Discriminant Theory (DDT)",
+    "contributions": "We propose a framework to bridge this gap by enabling On-Policy SFT",
+    "key_findings": "We propose a framework to bridge this gap by enabling On-Policy SFT"
+  }
+}

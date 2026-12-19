@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2602.00971",
+  "doi": null,
+  "title": "Unveiling the Cognitive Compass: Theory-of-Mind-Guided Multimodal Emotion Reasoning",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "6c7af7509e0f48ae2673dd7c",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.00971v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.00971v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.00971",
+  "source_sha256": "086a42a8d0a8fc020ce40a0457fce90d6ef603e401adbdf8022c228f30a97732",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a ToM-guided reasoning chain and a reinforcement learning method to improve model reasoning.",
+    "research_question": "The cognitive substrate from which emotions arise",
+    "motivation": "to improve the cognitive substrate from which emotions arise",
+    "research_gap": "Deep emotional reasoning deficits"
+  }
+}

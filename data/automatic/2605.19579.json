@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2605.19579",
+  "doi": "10.1145/3770855.3819052",
+  "title": "TACK: A Statistical Evaluation of Degradation Activity on a Novel TArgeting Chimeras Knowledge Dataset",
+  "year": 2026,
+  "venue": "KDD",
+  "ccf": null,
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "6c245e1cb98032f6d9711e6b",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.19579v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.19579v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.19579",
+  "source_sha256": "4c64ba92b4e543794bc572b4ad169e16f97c841a8ca2f70f8fe2d05885cbcb29",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To evaluate proteolysis-targeting chimeras"
+  }
+}

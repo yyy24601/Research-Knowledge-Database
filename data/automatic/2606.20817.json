@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2606.20817",
+  "doi": null,
+  "title": "Provably Sub-Linear Two-Timescale NeuroEvolution with Online Plasticity",
+  "year": 2026,
+  "venue": "IJCAI",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "6a726446908435a510a9f920",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.20817v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.20817v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.20817",
+  "source_sha256": "b4b200c296faf4a3d9b2848a23045e2dd068a145efd25b205cd2a5a881e7c533",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A general neural network architecture search and an inner loop for online weight adaptation are achieved by a neural network architecture search and inner loop for online weight adaptation.",
+    "research_problem": "Rewardmodulated plasticity can improve sample efficiency and robustness of two-timescale neuroevolution",
+    "motivation": "to improve the sample efficiency and robustness of two-timescale neuroevolution",
+    "research_gap": "A general NeuroEvolutionary Online Learning framework achieves sublinear regret",
+    "key_insight": "A general NeuroEvolutionary Online Learning framework",
+    "contributions": "Rewardmodulated plasticity can improve sample efficiency and robustness of two-timescale neuroevolution",
+    "methodology": "A general NeuroEvolutionary Online Learning framework"
+  }
+}

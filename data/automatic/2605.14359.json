@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2605.14359",
+  "doi": null,
+  "title": "RQ-MoE: Residual Quantization via Mixture of Experts for Efficient Input-Dependent Vector Compression",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "6ca17ce1e7d10ed8330806ba",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.14359v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.14359v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.14359",
+  "source_sha256": "e7e6c31633738e92fd9b469b02215b8689e56f83dd7dc983da4141bcf84e539d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Residual Quantization via Mixture of Experts",
+    "research_question": "Residual Quantization via Mixture of Experts",
+    "novelty": "Residual Quantization via Mixture of Experts",
+    "conclusion": "Residual Quantization via Mixture of Experts",
+    "research_gap": "Residual Quantization via Mixture of Experts",
+    "key_insight": "Residual Quantization via Mixture of Experts",
+    "contributions": "Residual Quantization via Mixture of Experts",
+    "methodology": "Residual Quantization via Mixture of Experts",
+    "key_findings": "Residual Quantization via Mixture of Experts"
+  }
+}

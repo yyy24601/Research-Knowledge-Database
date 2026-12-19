@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2606.02886",
+  "doi": "10.1145/3770855.3818106",
+  "title": "Scalable Uncertainty Quantification for Extreme Weather Forecasting via Empirical Neural Tangent Kernels",
+  "year": 2026,
+  "venue": "KDD",
+  "ccf": null,
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "68963a59fbffc809d0a35fdb",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.02886v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.02886v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.02886",
+  "source_sha256": "9d743cb9ec97172744ba6ae5643a95ab99305827ed2b4fec7074edac5e19e95f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A framework for uncertainty quantification that is architecture-dependent.",
+    "research_problem": "Neural Tangent Kernel-based uncertainty quantification",
+    "motivation": "A critical gap for high-stakes decisions during extreme weather events",
+    "conclusion": "The framework is architecture-dependent",
+    "key_insight": "Neural Tangent Kernel-based uncertainty quantification",
+    "contributions": "Neural Tangent Kernel-based uncertainty quantification",
+    "methodology": "Neural Tangent Kernel-based uncertainty quantification"
+  }
+}

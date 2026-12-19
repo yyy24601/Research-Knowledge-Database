@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2606.31599",
+  "doi": null,
+  "title": "Token-Sparse Medical Multimodal Reasoning via Dual-Stream Reinforcement Learning",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "gradient-conflict"
+  ],
+  "paper_id": "68bb4904be461cc9e0a8790c",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.31599v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.31599v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.31599",
+  "source_sha256": "5da9b1a79deb0ddb251895465c8271a72fc96b1f368cf091ca3ec6b99ed829d6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a dual-stream RL framework for active visual token pruning and medical multimodal reasoning.",
+    "motivation": "To improve multimodal reasoning",
+    "contributions": "ViToS provides superior performance and inference speedup"
+  }
+}

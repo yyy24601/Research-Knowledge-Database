@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2602.12869",
+  "doi": null,
+  "title": "X-VORTEX: Spatio-Temporal Contrastive Learning for Wake Vortex Trajectory Forecasting",
+  "year": 2026,
+  "venue": "KDD",
+  "ccf": null,
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "692a7626a756f33ae2e21f8c",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.12869v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.12869v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.12869",
+  "source_sha256": "92d5942ed6cfb80fc4c9a146265e4667dcdb890cda2e8d1bec0305c711c942fe",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "X-VORTEX achieves superior vortex center localization",
+    "conclusion": "X-VORTEX achieves superior vortex center localization",
+    "key_findings": "X-VORTEX achieves superior vortex center localization"
+  }
+}

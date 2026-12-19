@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2604.14684",
+  "doi": null,
+  "title": "DETR-ViP: Detection Transformer with Robust Discriminative Visual Prompts",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "6686065cb6ac7e5f0f6eb536",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2604.14684v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.14684v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.14684",
+  "source_sha256": "bf37daea585b2faa0a740de64b1546ee369c15b30a8ee66a35618911622b6b40",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To fully unlock the potential of visual-prompted detection"
+  }
+}

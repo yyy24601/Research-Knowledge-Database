@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2604.21097",
+  "doi": null,
+  "title": "Learning to Emulate Chaos: Adversarial Optimal Transport Regularization",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "distribution-alignment"
+  ],
+  "paper_id": "6a617b3780d82e1b4f676179",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2604.21097v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.21097v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.21097",
+  "source_sha256": "81417c926b0cb06809b5a0e252cd59b2c5c9d1ec3d03955c2fa2f3463cc29d46",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to train machine learning emulators to match the statistical properties of chaotic attractors",
+    "key_insight": "A family of adversarial optimal transport objectives",
+    "methodology": "A family of adversarial optimal transport objectives"
+  }
+}

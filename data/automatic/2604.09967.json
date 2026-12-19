@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2604.09967",
+  "doi": null,
+  "title": "Muon$^2$: Boosting Muon via Adaptive Second-Moment Preconditioning",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "6bdd8affbbb69c8c054eb9a1",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2604.09967v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.09967v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.09967",
+  "source_sha256": "99dce04d43b70208f6607fa6dda881f545502cdbfd5ee3e9315474859f3621c3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve both quality and efficiency"
+  }
+}

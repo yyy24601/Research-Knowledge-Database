@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2606.22462",
+  "doi": null,
+  "title": "Adaptive Recurrent Message Passing for Test Time Computing on Graphs",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "6a92b78c631bf26e61961004",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.22462v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.22462v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.22462",
+  "source_sha256": "58d3524b7adfb3ba21776b22d3371b6a8c1e7b89709a0ea97d9e062253df208d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose an adaptive recurrent graph model that can be used to learn graphs without changing model parameters.",
+    "research_problem": "Adaptive Recurrent graph model",
+    "motivation": "Adaptive Recurrent graph model",
+    "research_gap": "Adaptive Recurrent graph model",
+    "key_insight": "Adaptive Recurrent graph model",
+    "contributions": "Adaptive Recurrent graph model",
+    "key_findings": "AdaR consistently outperforms strong baselines in both inductive and transductive settings"
+  }
+}

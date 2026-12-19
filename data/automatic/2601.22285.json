@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2601.22285",
+  "doi": null,
+  "title": "Demystifying Mergeability: Interpretable Properties to Predict Model Merging Success",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "gradient-conflict",
+    "model-merging"
+  ],
+  "paper_id": "6db11c6b45a9c8e735011c7e",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.22285v9",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.22285v9",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.22285",
+  "source_sha256": "b299e29c8469793acfe364e393e429fe514798ee42c932629c451d2e34104cbc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We show that model merging depends on both the merging method and the partner tasks.",
+    "motivation": "to motivate future merge-aware fine-tuning strategies"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2606.07610",
+  "doi": null,
+  "title": "LEAF: Growing Trees Without Branching for Speech-Aware Large Language Model Post-Training",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "6a98b146b7584d59f0340bf5",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.07610v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.07610v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.07610",
+  "source_sha256": "1ffaabff0c43974283a64ef25226280cc7e8031bcd2f268616318e2e4b36c837",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose Low-rank Exploration with Adaptive Forking (LEAF) for speech-aware large language model post-training.",
+    "research_problem": "Low-rank Exploration with Adaptive Forking",
+    "research_question": "We propose Low-rank Exploration with Adaptive Forking (LEAF)",
+    "motivation": "We propose Low-rank Exploration with Adaptive Forking (LEAF)",
+    "novelty": "We propose Low-rank Exploration with Adaptive Forking (LEAF)",
+    "conclusion": "We propose Low-rank Exploration with Adaptive Forking (LEAF)",
+    "key_insight": "Low-rank Exploration with Adaptive Forking",
+    "contributions": "Low-rank Exploration with Adaptive Forking",
+    "key_findings": "We propose Low-rank Exploration with Adaptive Forking (LEAF)"
+  }
+}

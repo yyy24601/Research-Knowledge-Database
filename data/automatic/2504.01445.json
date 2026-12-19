@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2504.01445",
+  "doi": null,
+  "title": "Compositional-ARC: Assessing Systematic Generalization in Abstract Spatial Reasoning",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "6a67138eb79c8f8da71d6272",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2504.01445v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.01445v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.01445",
+  "source_sha256": "82b540e6f3f37f2be688589dafd80001b6bff010fc22fcd6befb71502a1c5d4f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "meta-learning for compositionality",
+    "research_question": "meta-learning for compositionality",
+    "motivation": "meta-learning for compositionality",
+    "research_gap": "Meta-learning for compositionality can enhance systematic generalization beyond linguistic tasks",
+    "key_insight": "Meta-learning for compositionality",
+    "contributions": "meta-learning for compositionality",
+    "methodology": "meta-learning for compositionality",
+    "key_findings": "Meta-learning for compositionality can enhance systematic generalization beyond linguistic tasks"
+  }
+}

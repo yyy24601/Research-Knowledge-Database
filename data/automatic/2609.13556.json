@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2609.13556",
+  "doi": null,
+  "title": "Domain-Specific Jargon in Large Language Models: A Comparative Analysis between General-Purpose and Specialist Models",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "65b81bb718278cb00f015850",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2609.13556v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.13556v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.13556",
+  "source_sha256": "d0f6b9647d146b1d48fadf045ddd7796fb89b455a54790d579dca53727d93fb6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel jargon evaluation benchmark for large language models.",
+    "research_problem": "A case study of domain adaptation in large language models",
+    "research_question": "The general-purpose Llama-3.1 model outperforms the medically fine-tuned model on both tasks.",
+    "motivation": "to improve jargon comprehension",
+    "conclusion": "We propose a novel jargon evaluation benchmark for large language models.",
+    "key_insight": "A case study of domain adaptation in large language models",
+    "contributions": "A case study of domain adaptation in large language models",
+    "methodology": "A medically fine-tuned model does not improve jargon comprehension on materials science jargon."
+  }
+}

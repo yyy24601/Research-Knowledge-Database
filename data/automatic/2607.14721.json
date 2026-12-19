@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2607.14721",
+  "doi": null,
+  "title": "Multimodality as Supervision: Self-Supervised Specialization to the Test Environment via Multimodality",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "6a514134dc985e2a8f31099d",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2607.14721v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.14721v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.14721",
+  "source_sha256": "6711a8afc37a1bd816287661885461ef19fadde919be1b01f06ec7088ae7686e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to learn to predict one modality from another"
+  }
+}

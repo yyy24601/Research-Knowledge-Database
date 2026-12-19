@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2605.20291",
+  "doi": null,
+  "title": "Weasel: Out-of-Domain Generalization for Web Agents via Importance-Diversity Data Selection",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "6a53ae280ecebb5ad9df9ee6",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.20291v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.20291v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.20291",
+  "source_sha256": "aa6e11bae4d952d79276543ced6f81193b36868a6222fe51ee7b0816aa72fbab",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "Weasel improves out-of-domain performance while reducing training cost",
+    "novelty": "Weasel improves out-of-domain performance while reducing training cost",
+    "conclusion": "Weasel improves out-of-domain performance while reducing training cost",
+    "contributions": "Weasel improves out-of-domain performance while reducing training cost",
+    "key_findings": "Weasel improves out-of-domain performance while reducing training cost"
+  }
+}

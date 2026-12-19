@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2601.20815",
+  "doi": null,
+  "title": "GNN Explanations that do not Explain and How to find Them",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "65ac2903d3d977985dc36f63",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.20815v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.20815v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.20815",
+  "source_sha256": "227447796c2e90f6f2eb9ff34badaa395bf5999acf30b3962736d7ce6c1b40b9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A critical failure of SE-GNN explanations",
+    "motivation": "to identify potential misuse of sensitive attributes",
+    "novelty": "A novel faithfulness metric that reliably marks degenerate explanations as unfaithful",
+    "key_insight": "A novel faithfulness metric that reliably marks degenerate explanations as unfaithful",
+    "contributions": "A novel faithfulness metric that reliably marks degenerate explanations as unfaithful"
+  }
+}

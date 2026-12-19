@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2601.08323",
+  "doi": null,
+  "title": "AtomMem : Learnable Dynamic Agentic Memory with Atomic Memory Operation",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning",
+    "reinforcement-learning"
+  ],
+  "paper_id": "68810e2d4f1f130d89d14ed9",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.08323v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.08323v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.08323",
+  "source_sha256": "9c883dd0fd3c578ee2387c648da7a3a5cfcb6a72b2aac2422b3ef74ed3e67c28",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "AtomMem reframes memory management as a dynamic decision-making problem.",
+    "conclusion": "AtomMem is a learning-based memory framework that enables agents to discover structured, task-aligned memory management strategies"
+  }
+}

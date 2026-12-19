@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2608.22898",
+  "doi": "10.18653/v1/2026.acl-long.1008",
+  "title": "SelFusion: Self-distillation for Diffusion Language Models",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-compression"
+  ],
+  "paper_id": "6b3e280ce8b38dcc803e87c3",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2608.22898v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.22898v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.22898",
+  "source_sha256": "65b8e04307a238c415d0e0f9576a50b946d881973ec191ba4614fac8adc50fff",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel self-distillation framework for DLMs, namely SelFusion.",
+    "motivation": "to improve DLM generation quality",
+    "novelty": "SelFusion outperforms other KD methods with external teachers",
+    "conclusion": "SelFusion outperforms other KD methods with external teachers"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2601.03322",
+  "doi": null,
+  "title": "HEEGNet: Hyperbolic Embeddings for EEG",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "66aea75eaf9087059b05fca7",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.03322v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.03322v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.03322",
+  "source_sha256": "a1f17ad59801dd9fd65c8d98dbc50be00b7423ab1f4d4b83afa03d29596a7a9d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "HEEGNet achieves state-of-the-art performance",
+    "key_findings": "EEG data exhibit hyperbolicity and show that hyperbolic embeddings improve generalization"
+  }
+}

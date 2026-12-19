@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2602.20923",
+  "doi": null,
+  "title": "ParkDiffusion++: Ego Intention Conditioned Joint Multi-Agent Trajectory Prediction for Automated Parking using Diffusion Models",
+  "year": 2026,
+  "venue": "ICRA",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-compression"
+  ],
+  "paper_id": "6d95b2db8c721a60a376fe63",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.20923v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.20923v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.20923",
+  "source_sha256": "4a3cef2f100d8651db90071d6b3fb9d2f68ae47eaf1b7ab0f9bbc8051091c27f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "ParkDiffusion++ is a multi-modal ego intention predictor and ego-conditioned multi-agent joint trajectory predictor for automated parking."
+  }
+}

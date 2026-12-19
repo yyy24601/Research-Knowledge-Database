@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2505.20881",
+  "doi": null,
+  "title": "Generalizable Heuristic Generation Through LLMs with Meta-Optimization",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "670e686d8e34abcb39a3c0bd",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2505.20881v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.20881v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.20881",
+  "source_sha256": "bc4b77e716e0ad3dbb0f02f2c78278544d3481592a25fb418aaa30a7aa0939e8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Meta-Optimization of Heuristics",
+    "research_question": "Meta-Optimization of Heuristics",
+    "motivation": "to explore heuristic algorithms",
+    "novelty": "Meta-Optimization of Heuristics",
+    "conclusion": "Meta-Optimization of Heuristics",
+    "research_gap": "Meta-Optimization of Heuristics",
+    "key_insight": "Meta-Optimization of Heuristics",
+    "contributions": "Meta-Optimization of Heuristics",
+    "methodology": "Meta-Optimization of Heuristics",
+    "key_findings": "Meta-Optimization of Heuristics"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2601.02972",
+  "doi": null,
+  "title": "Correct, Concise and Complete: Multi-stage Training for Adaptive Reasoning",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "674b54e391f43d9649e801ca",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.02972v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.02972v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.02972",
+  "source_sha256": "1ecf660b76bfadd855992d3d2884eb29a600fc0b6aa2b412f59ec86a3dcd4ec5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A multi-stage efficient reasoning method",
+    "contributions": "A multi-stage efficient reasoning method"
+  }
+}
