@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2011.14960",
+  "doi": null,
+  "title": "BinPlay: A Binary Latent Autoencoder for Generative Replay Continual Learning",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "2f62687d518d3e670e2f8d59",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2011.14960v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2011.14960v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2011.14960",
+  "source_sha256": "5cce8d754ec8e91251af0023e59568ffb41089882857c0486ccad4d83a787352",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "We introduce a novel generative rehearsal approach called BinPlay",
+    "motivation": "To rehearse training samples for the continual learning of neural networks",
+    "conclusion": "We introduce a novel generative rehearsal approach called BinPlay",
+    "key_findings": "A twofold accuracy improvement of BinPlay versus competing generative replay methods"
+  }
+}

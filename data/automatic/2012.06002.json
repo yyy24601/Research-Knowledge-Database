@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2012.06002",
+  "doi": null,
+  "title": "Overcoming Catastrophic Forgetting in Graph Neural Networks",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "41f112aa5e9898b643b1cfcd",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2012.06002v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2012.06002v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2012.06002",
+  "source_sha256": "43923e685ac534f44b02a881349415c20ac8ad1a5c98ebe046cd2b05a9de7a43",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a generic module that can be used to overcome catastrophic forgetting problem in graph neural networks.",
+    "motivation": "to overcome catastrophic forgetting problem",
+    "key_insight": "Topology-aware weight preserving",
+    "methodology": "Topology-aware weight preserving"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2001.07926",
+  "doi": null,
+  "title": "Optimized Generic Feature Learning for Few-shot Classification across Domains",
+  "year": 2020,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "691e35784da315fcf78c036d",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2001.07926v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2001.07926v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2001.07926",
+  "source_sha256": "9f7c14c5ec374fc43aeabc4938ed2a9069bb0ab9c7729810c4db4c109c74f021",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A meta-learning strategy",
+    "motivation": "to improve on this goal",
+    "research_gap": "A novel approach to learning few-shot image classification",
+    "key_insight": "A novel approach to learning hyper-parameters",
+    "methodology": "A meta-learning approach"
+  }
+}

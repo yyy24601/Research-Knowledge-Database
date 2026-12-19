@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2001.09822",
+  "doi": null,
+  "title": "Uncertainty-based Modulation for Lifelong Learning",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "uncertainty"
+  ],
+  "paper_id": "34b79d6e9b48992310b5d39c",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2001.09822v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2001.09822v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2001.09822",
+  "source_sha256": "e8da6114deba28bb7af0b3b59ae5d12b56e152bd8f2672d5bc62cf0b1646c67f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A neural-based machine learning algorithm for continuous, lifelong learning.",
+    "motivation": "to create machine learning algorithms for intelligent agents capable of continuous, lifelong learning",
+    "novelty": "A neural model for continuous, lifelong learning",
+    "contributions": "A neural model for continuous, lifelong learning",
+    "key_findings": "A neural model for continuous, lifelong learning"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2010.15034",
+  "doi": null,
+  "title": "Learning Objective Functions Incrementally by Inverse Optimal Control",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "3b69e3f16b14c6db29c3e718",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2010.15034v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2010.15034v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2010.15034",
+  "source_sha256": "58159369615f0d271c4287a0e93a9319b4e64a0133145fb77924c83f84d1f01d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A inverse optimal control method for a robot arm.",
+    "research_problem": "inverse optimal control method",
+    "novelty": "inverse optimal control method",
+    "conclusion": "inverse optimal control method",
+    "key_insight": "inverse optimal control method",
+    "contributions": "inverse optimal control method",
+    "methodology": "inverse optimal control method",
+    "key_findings": "inverse optimal control method"
+  }
+}

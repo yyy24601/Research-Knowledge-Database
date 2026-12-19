@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2007.04589",
+  "doi": null,
+  "title": "InfoMax-GAN: Improved Adversarial Image Generation via Information Maximization and Contrastive Learning",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "247fe5368f91bb546ef0996c",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2007.04589v6",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2007.04589v6",
+  "source_provider": "arxiv",
+  "source_identifier": "2007.04589",
+  "source_sha256": "d4074d2b6fbaa848d7691bb895296140f20f2890b5b7709f1f8c3e694682e6af",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to mitigate two fundamental issues in GANs",
+    "contributions": "Improves GAN training and improves GAN performance for image synthesis"
+  }
+}

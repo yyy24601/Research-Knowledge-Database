@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2009.12783",
+  "doi": null,
+  "title": "Machine Learning in Event-Triggered Control: Recent Advances and Open Issues",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "4d166a2a5631c1079c6550ab",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2009.12783v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2009.12783v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2009.12783",
+  "source_sha256": "ba651b34f2c1758f27017609dd149c75fc4e42b676d0cdf98ca20910a2213120",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "a lack of network models",
+    "motivation": "to address the challenges of wireless networked control systems"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2007.08159",
+  "doi": null,
+  "title": "Neuromodulated Neural Architectures with Local Error Signals for Memory-Constrained Online Continual Learning",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "continual-learning",
+    "transferability-estimation"
+  ],
+  "paper_id": "592666358c573197b8b5f166",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2007.08159v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2007.08159v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2007.08159",
+  "source_sha256": "f55b69bff27905a86851ac4c04b2cc3f6dbe786fd8bacc55aa3faf6a59c9bc6e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to overcome well-known shortcomings of stochastic gradient descent methods"
+  }
+}

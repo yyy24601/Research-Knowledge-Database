@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2201.00093",
+  "doi": "10.1109/ssci47803.2020.9308334",
+  "title": "Distributed Evolution Strategies Using TPUs for Meta-Learning",
+  "year": 2020,
+  "venue": "IEEE Symposium Series on Computational Intelligence (SSCI)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning"
+  ],
+  "paper_id": "37b4f21138dca4911251ba30",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2201.00093v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2201.00093v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2201.00093",
+  "source_sha256": "74f9b66abdd346269380e5dfdf841d13a94f9f64a0e2b3ec8ccba3022795b5de",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Distributed evolutionary meta-learning strategy",
+    "motivation": "to improve meta-learning dynamics",
+    "methodology": "Distributed evolutionary meta-learning strategy"
+  }
+}

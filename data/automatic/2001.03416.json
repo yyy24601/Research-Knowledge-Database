@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2001.03416",
+  "doi": "10.1016/j.jcp.2020.109761",
+  "title": "A stable SPH with adaptive B-spline kernel",
+  "year": 2020,
+  "venue": "Journal of Computational Physics",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "40a91daf0302dd0011713a15",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2001.03416v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2001.03416v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2001.03416",
+  "source_sha256": "46bdbfc718b0d4ec54cb90a9e201aa5f77ecde3641534bd47214c497d88bb605",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A stable formulation of smoothed particle hydrodynamics is developed.",
+    "research_question": "The effectiveness of the algorithm",
+    "motivation": "to develop a stable formulation of smoothed particle hydrodynamics",
+    "conclusion": "The effectiveness of the algorithm is demonstrated through some benchmark elastic dynamics problems.",
+    "key_insight": "A stable formulation of smoothed particle hydrodynamics",
+    "contributions": "The effectiveness of the algorithm",
+    "methodology": "A stable formulation of SPH",
+    "key_findings": "The effectiveness of the algorithm is demonstrated through some benchmark elastic dynamics problems"
+  }
+}

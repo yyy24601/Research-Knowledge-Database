@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2009.01803",
+  "doi": null,
+  "title": "Sparse Meta Networks for Sequential Adaptation and its Application to Adaptive Language Modelling",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "compression"
+  ],
+  "paper_id": "269b575a2735321659bfe8f2",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2009.01803v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2009.01803v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2009.01803",
+  "source_sha256": "a0cc9cf6e2e61e643f49bc8d9f24a7b2e9eb2134338e0fca5281b3c5a4808a6b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to learn sequential adaptation algorithms for deep neural networks"
+  }
+}

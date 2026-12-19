@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2004.06963",
+  "doi": null,
+  "title": "Hidden Markov Neural Networks",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "2c2b7d9fd010c568b1a7b243",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2004.06963v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2004.06963v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2004.06963",
+  "source_sha256": "9994e96fe71b52a7889320563a533951f1ebde52e2087e5ab50bda1b9c7b2270",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A Bayesian neural network",
+    "novelty": "A neural network that is evolving in time",
+    "contributions": "A Bayesian neural network that addresses the crucial challenge in time-series forecasting and continual learning"
+  }
+}

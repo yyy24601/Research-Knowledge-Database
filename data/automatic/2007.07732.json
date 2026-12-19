@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2007.07732",
+  "doi": null,
+  "title": "Lifelong Learning of Compositional Structures",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "62847315344af138c9a594b7",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2007.07732v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2007.07732v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2007.07732",
+  "source_sha256": "aff1a15614d01ac79d37f7015561f7b9ba328b2df1db034ebee4f1861682ed60",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to provide a general-purpose framework for lifelong learning of compositional structures",
+    "key_insight": "A general-purpose framework for lifelong learning of compositional structures",
+    "contributions": "A general-purpose framework for lifelong learning of compositional structures",
+    "methodology": "Lifelong Learning of Compositional Structures"
+  }
+}

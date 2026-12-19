@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2009.04374",
+  "doi": null,
+  "title": "Assessing Game Balance with AlphaZero: Exploring Alternative Rule Sets in Chess",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "67471efcc23ad04e19fdd645",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2009.04374v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2009.04374v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2009.04374",
+  "source_sha256": "f8e3dfc5c68aa5533128b686c0ec0eb962b64d025a1b997053c2a256b24fc5aa",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "AlphaZero is an alternative in silico means of game balance assessment.",
+    "motivation": "to explore and design new chess variants",
+    "conclusion": "AlphaZero provides an alternative in silico means of game balance assessment.",
+    "key_findings": "AlphaZero provides an alternative in silico means of game balance assessment"
+  }
+}

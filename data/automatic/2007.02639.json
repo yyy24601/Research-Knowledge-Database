@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2007.02639",
+  "doi": null,
+  "title": "Dynamic memory to alleviate catastrophic forgetting in continuous learning settings",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "25059b8004e29826253982b3",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2007.02639v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2007.02639v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2007.02639",
+  "source_sha256": "33762ef9958d21d94e8daaed2144bd9cf334176e44b150fbc72151ee583ff922",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to mitigate catastrophic forgetting effects",
+    "contributions": "Dynamic memory counteracts catastrophic forgetting"
+  }
+}

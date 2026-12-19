@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2008.06693",
+  "doi": null,
+  "title": "Explainability in Deep Reinforcement Learning",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "61eb0f0cba41894ee6fd7e35",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2008.06693v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2008.06693v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2008.06693",
+  "source_sha256": "2de50c221fe1922641cf9be82c5655e113aeb736ed384286ecc2737592425ce1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to understand models beyond classification tasks"
+  }
+}

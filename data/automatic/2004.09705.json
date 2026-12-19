@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2004.09705",
+  "doi": null,
+  "title": "Explainable Goal-Driven Agents and Robots -- A Comprehensive Review",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "3338189c6e708e2751551c6c",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2004.09705v9",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2004.09705v9",
+  "source_provider": "arxiv",
+  "source_identifier": "2004.09705",
+  "source_sha256": "a34d78463019ae37b623e268607b092bc49d778d14833ff866198f286b863db2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A review of approaches on explainable goal-driven intelligent agents and robots.",
+    "research_problem": "explainability of AI systems",
+    "research_question": "The present paper reviews approaches on explainable goal-driven intelligent agents and robots",
+    "motivation": "to understand and communicate agents perceptual functions and cognitive reasoning",
+    "contributions": "Explainability of AI systems"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2007.08645",
+  "doi": null,
+  "title": "Optimal Control of Port-Hamiltonian Systems: A Time-Continuous Learning Approach",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "37aaf097bc05774e1c7341a5",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2007.08645v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2007.08645v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2007.08645",
+  "source_sha256": "3a333ec7b6643447c3e4c0e381f825d0e45b213b39639840203ed4ea46558fdf",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to close this largely unexplored research area"
+  }
+}

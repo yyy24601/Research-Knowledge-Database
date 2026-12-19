@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2007.16058",
+  "doi": null,
+  "title": "Regional now- and forecasting for data reported with delay: Towards surveillance of COVID-19 infections",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "427f40c57b5ec49d13648ce8",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2007.16058v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2007.16058v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2007.16058",
+  "source_sha256": "1f51ecff0d468b65a0323f93bd45ac2a609ee84005d4e8cb1e640b96f28edd22",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to predict future infections"
+  }
+}

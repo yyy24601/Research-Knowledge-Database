@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2001.11152",
+  "doi": null,
+  "title": "Adversarial Incremental Learning",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "24e982595db3f946b20f0118",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2001.11152v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2001.11152v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2001.11152",
+  "source_sha256": "866d81c7bb06befa4f853473f96cf4ad73d554c3d281ea6583d6e4d6004d242f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the performance of neural networks",
+    "methodology": "adversarial discriminator based method"
+  }
+}

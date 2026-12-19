@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2001.02970",
+  "doi": null,
+  "title": "Closed-loop deep learning: generating forward models with back-propagation",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "5c7aee06d2fbd3f72f8bec87",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2001.02970v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2001.02970v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2001.02970",
+  "source_sha256": "62ff0854e7c699a813e1a4fdb3d6562429dc708f6b05b2b787b24a39f77952db",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We show how deep reinforcement learning can be directly applied to closed loop control in z-space and how gradient based approaches can be applied to such closed loop control.",
+    "motivation": "to achieve error back-propagation",
+    "novelty": "preserving its continuous processing"
+  }
+}

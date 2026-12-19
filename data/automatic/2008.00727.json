@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2008.00727",
+  "doi": null,
+  "title": "Deep Bayesian Bandits: Exploring in Online Personalized Recommendations",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "2bfe28c10508c5c2c012cdba",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2008.00727v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2008.00727v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2008.00727",
+  "source_sha256": "42335d51a4f6d7fdaf6eb91b6693633ad2d123366de984af672d66daa6a1dcb8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a deep Bayesian bandit algorithm for display advertising recommendations.",
+    "novelty": "A deep Bayesian bandit algorithm for display advertising recommendations",
+    "conclusion": "We propose a deep Bayesian bandit algorithm for display advertising recommendations.",
+    "key_findings": "We propose a deep Bayesian bandit algorithm for display advertising recommendations."
+  }
+}

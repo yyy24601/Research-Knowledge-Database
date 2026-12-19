@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2004.03045",
+  "doi": null,
+  "title": "Adversarial Validation Approach to Concept Drift Problem in User Targeting Automation Systems at Uber",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "4ff2638a65b931cdec9aa42f",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2004.03045v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2004.03045v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2004.03045",
+  "source_sha256": "df5323aa999d3e3755478edcb489ac8e6eb1f35128c7ea5f297f32b0a9f76513",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A adversarial validation approach to concept drift in user targeting automation systems.",
+    "motivation": "to improve user targeting automation systems"
+  }
+}

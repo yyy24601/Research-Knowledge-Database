@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2004.13849",
+  "doi": "10.1109/lra.2020.3010753",
+  "title": "Boosting Deep Open World Recognition by Clustering",
+  "year": 2020,
+  "venue": "IEEE Robotics and Automation Letters",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "41a6e9c128f1cd1b3d438e12",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2004.13849v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2004.13849v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2004.13849",
+  "source_sha256": "310fe155f963f8408b2f9b24d31b0a6eb7a58c9af64be09ae8214f7e949d4bf4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "We propose a strategy to learn class-specific rejection thresholds",
+    "motivation": "to improve the performance of deep open world recognition algorithms"
+  }
+}

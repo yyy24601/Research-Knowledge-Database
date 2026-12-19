@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2007.05683",
+  "doi": null,
+  "title": "Batch-level Experience Replay with Review for Continual Learning",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "continual-learning",
+    "domain-adaptation",
+    "replay"
+  ],
+  "paper_id": "26df44d3afd20cd4f398a57c",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2007.05683v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2007.05683v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2007.05683",
+  "source_sha256": "301c843cdae57f0ff45ad1863a1104a2da15f73ea6e21befe631c747059b3f67",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Batch-level Experience Replay with Review",
+    "motivation": "to evaluate and advance the current state-of-the-art continual learning methods",
+    "novelty": "Batch-level Experience Replay with Review",
+    "conclusion": "Batch-level Experience Replay with Review",
+    "key_insight": "Batch-level Experience Replay with Review",
+    "methodology": "Batch-level Experience Replay with Review",
+    "key_findings": "Batch-level Experience Replay with Review"
+  }
+}

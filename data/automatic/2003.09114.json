@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2003.09114",
+  "doi": "10.1007/978-3-030-43883-8_8",
+  "title": "Online Continual Learning on Sequences",
+  "year": 2020,
+  "venue": "Studies in Computational Intelligence",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "65923297d5fa1a2256d5c164",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2003.09114v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2003.09114v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2003.09114",
+  "source_sha256": "5adb4fa7f7df3b4812920dcede7cc411d9a03558fb61d74995f7eca01fc68151",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A review of deep learning models that address online continual learning on sequential input.",
+    "contributions": "A review of deep learning models that address OCL on sequential input",
+    "methodology": "Synaptic regularization, structural plasticity, and experience replay"
+  }
+}

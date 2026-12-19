@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2004.06904",
+  "doi": null,
+  "title": "Continuous learning of face attribute synthesis",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "516cd653c3f773be06a8307e",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2004.06904v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2004.06904v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2004.06904",
+  "source_sha256": "fde32074460da21b649f5494818458a8788bf0fea2cf373624fb0d43ef1023d5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A continuous learning method for face attribute synthesis is proposed.",
+    "research_problem": "A continuous learning method for face attribute synthesis",
+    "research_question": "A continuous learning method for face attribute synthesis",
+    "novelty": "A continuous learning method for face attribute synthesis",
+    "research_gap": "A continuous learning method for face attribute synthesis",
+    "key_insight": "A continuous learning method for face attribute synthesis",
+    "contributions": "Continuous learning method for face attribute synthesis",
+    "methodology": "A continuous learning method for face attribute synthesis",
+    "key_findings": "A continuous learning method for face attribute synthesis"
+  }
+}

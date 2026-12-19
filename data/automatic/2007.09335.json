@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2007.09335",
+  "doi": null,
+  "title": "Drinking from a Firehose: Continual Learning with Web-scale Natural Language",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "51e727c48fc0ec1b106931a8",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2007.09335v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2007.09335v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2007.09335",
+  "source_sha256": "fd0564c651b367198f50271dd8d9532c2628fceb899c994863313bae9d071a46",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We develop a simple algorithm for continual gradient descent that outperforms prior continual learning methods on a massive scale.",
+    "research_problem": "A natural setting for continual learning on a massive scale",
+    "research_question": "A natural setting for continual learning on a massive scale",
+    "motivation": "A large scale benchmark for reproducible research on continual learning",
+    "novelty": "A simple algorithm for continual gradient descent that outperforms prior continual learning methods",
+    "research_gap": "A simple algorithm for continual gradient descent",
+    "key_insight": "A natural setting for continual learning on a massive scale",
+    "contributions": "A benchmark for reproducible research on web-scale continual learning",
+    "methodology": "A simple algorithm for continual gradient descent",
+    "key_findings": "A simple algorithm for continual gradient descent that outperforms prior continual learning methods on the Firehose datasets"
+  }
+}

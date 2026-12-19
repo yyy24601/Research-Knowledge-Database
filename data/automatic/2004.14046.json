@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2004.14046",
+  "doi": null,
+  "title": "Reducing catastrophic forgetting with learning on synthetic data",
+  "year": 2020,
+  "venue": "CVPR Workshop",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "65d7746523cb78dacbc01bb2",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2004.14046v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2004.14046v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2004.14046",
+  "source_sha256": "e4dfeedf745d764e12c1eb1ed08c0f57bedd6c437aa148172ae0e7aead980996",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a method to generate synthetic data in two-step optimisation process via meta-gradients.",
+    "motivation": "To reduce this problem"
+  }
+}

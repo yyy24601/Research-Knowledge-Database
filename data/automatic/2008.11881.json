@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2008.11881",
+  "doi": null,
+  "title": "CLAN: Continuous Learning using Asynchronous Neuroevolution on Commodity Edge Devices",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "61d561179badf96a0671bc81",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2008.11881v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2008.11881v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2008.11881",
+  "source_sha256": "04a48136c0eb46c6aebc829eb491ee8f9365fd0e0492fe940bc47b365a1e7645",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to enable adaptive intelligence on edge devices",
+    "conclusion": "We propose a distributed system of Raspberry Pis communicating via WiFi running NeuroEvolutionary learning and inference.",
+    "methodology": "Distributed system of Raspberry Pis communicating via WiFi"
+  }
+}

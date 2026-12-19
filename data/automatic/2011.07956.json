@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2011.07956",
+  "doi": null,
+  "title": "Pre-training Text-to-Text Transformers for Concept-centric Common Sense",
+  "year": 2020,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "2cd0a4e558499529e698b672",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2011.07956v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2011.07956v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2011.07956",
+  "source_sha256": "10441e9ab20014c253838ac36d049555b7473e7d3917a0e82ff3df7630a0c47b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to augment PTLMs with concept-centric commonsense knowledge",
+    "key_insight": "Concept-aware language model",
+    "methodology": "Concept-aware language model"
+  }
+}

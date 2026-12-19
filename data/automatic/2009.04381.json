@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2009.04381",
+  "doi": null,
+  "title": "Routing Networks with Co-training for Continual Learning",
+  "year": 2020,
+  "venue": "ICML Workshop",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "modular"
+  ],
+  "paper_id": "5bba4c017ce9b24a3b2d9c4b",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2009.04381v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2009.04381v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2009.04381",
+  "source_sha256": "52e465c79ebd427a8c89dd60c7afabc9790167115642dd1dc373fcd93f73836a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose the use of sparse routing networks for continual learning.",
+    "research_question": "We propose the use of sparse routing networks for continual learning",
+    "motivation": "to improve continuous learning",
+    "conclusion": "We propose the use of sparse routing networks for continual learning.",
+    "key_insight": "The use of sparse routing networks for continual learning",
+    "contributions": "The use of sparse routing networks for continual learning",
+    "methodology": "A new training method for routing networks",
+    "key_findings": "We propose the use of sparse routing networks for continual learning"
+  }
+}

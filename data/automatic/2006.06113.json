@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2006.06113",
+  "doi": null,
+  "title": "Continual Learning for Affective Computing",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "4bcfa84270c488d72d5e56e3",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2006.06113v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2006.06113v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2006.06113",
+  "source_sha256": "fd1c6b575904c1ccc6301b617f6a68e48f82006bf70cd88b1c33cf120c536b4c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Continual Learning (CL) for affective computing is a paradigm for developing personalised affect perception.",
+    "research_problem": "Continual Learning (CL) for affective computing",
+    "research_question": "Continual Learning (CL) for affective computing",
+    "motivation": "Continual Learning (CL) for affective computing",
+    "novelty": "Continual Learning (CL) for affective computing",
+    "conclusion": "Continual Learning (CL) for affective computing",
+    "key_findings": "Continual Learning (CL) for affective computing"
+  }
+}

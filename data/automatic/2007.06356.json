@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2007.06356",
+  "doi": null,
+  "title": "Disentanglement of Color and Shape Representations for Continual Learning",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "representation"
+  ],
+  "paper_id": "3cfd6c7de146cfeaa9652fbf",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2007.06356v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2007.06356v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2007.06356",
+  "source_sha256": "85d9cd05975823e4511c085fafeb83553d3953373636cbee785afd30a2aed368",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Disentanglement of color and shape",
+    "research_question": "Disentanglement of color and shape",
+    "motivation": "We hypothesize that disentangled feature representations suffer less from catastrophic forgetting",
+    "novelty": "Disentanglement of color and shape",
+    "conclusion": "We hypothesize that disentanglement of color and shape, by adjusting the network architecture, will improve continuous learning performance.",
+    "key_insight": "Disentanglement of color and shape",
+    "contributions": "Disentanglement of color and shape",
+    "methodology": "Disentanglement of color and shape",
+    "key_findings": "Disentanglement of color and shape positively impacts continual learning performance"
+  }
+}

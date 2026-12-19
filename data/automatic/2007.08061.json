@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2007.08061",
+  "doi": null,
+  "title": "Fast Distributed Bandits for Online Recommendation Systems",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "5b21cd49ec2f125154b20d01",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2007.08061v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2007.08061v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2007.08061",
+  "source_sha256": "04116ece09a23b80ff18afefc2702233781b3f98c1118707d89503d2253e4a77",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel distributed bandit-based algorithm that lazily creates clusters in a distributed manner.",
+    "motivation": "to improve recommendation accuracy",
+    "novelty": "DistCLUB is on average 8.87x faster than DCCB",
+    "research_gap": "state-of-the-art distributed bandit algorithm"
+  }
+}

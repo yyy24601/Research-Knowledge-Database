@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2009.09079",
+  "doi": null,
+  "title": "Problems in AI research and how the SP System may help to solve them",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "38aef8c9f84f551f4482f443",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2009.09079v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2009.09079v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2009.09079",
+  "source_sha256": "bd1ea4f1610e32bde5ceec083f20b5fc36f6fbc86b85307133c8160987fe9595",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "The SP System (described in an appendix) may help to solve problems in AI research.",
+    "motivation": "to solve problems in AI research",
+    "key_findings": "establishing the importance of information compression in AI research"
+  }
+}

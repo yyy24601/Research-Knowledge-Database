@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2005.02544",
+  "doi": null,
+  "title": "AutoScale: Optimizing Energy Efficiency of End-to-End Edge Inference under Stochastic Variance",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "25dfbf86ccd97104a8baa084",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2005.02544v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2005.02544v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2005.02544",
+  "source_sha256": "520af8be71336e98efc93a7a5dc29c52e254d47b168d7674fff5049802863296",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel optimization algorithm for deep learning inference at the edge.",
+    "motivation": "To enable accurate, energy-efficient deep learning inference at the edge"
+  }
+}

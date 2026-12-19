@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2010.08679",
+  "doi": null,
+  "title": "Check-N-Run: A Checkpointing System for Training Deep Learning Recommendation Models",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "5f407e243ec1d5dd3593b1fe",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2010.08679v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2010.08679v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2010.08679",
+  "source_sha256": "b2329b1e5fda430f2d71f64418c29c78031ac337818ca9f37d1d4283841beb63",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Checkpoints play an important role in training long running machine learning models",
+    "motivation": "to improve training accuracy"
+  }
+}
