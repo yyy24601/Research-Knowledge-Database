@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2605.29327",
+  "doi": null,
+  "title": "Reasoning-preserved Efficient Distillation of Large Language Models via Activation-aware Initialization",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-compression"
+  ],
+  "paper_id": "0f76ad7533fef7cbe6b2f482",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.29327v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.29327v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.29327",
+  "source_sha256": "33f4c425e5e364cfbfed9c10fae371c87c11e25b2610382454a08c8c34d51a0f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "RED (Reasoning-preserved Efficient Distillation) for LLMs",
+    "key_findings": "RED (Reasoning-preserved Efficient Distillation) for LLMs"
+  }
+}

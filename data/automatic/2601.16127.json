@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2601.16127",
+  "doi": null,
+  "title": "Improving Training Efficiency and Reducing Maintenance Costs via Language Specific Model Merging",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "0f52b8f6f7c49cfb9bdd002d",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.16127v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.16127v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.16127",
+  "source_sha256": "deb01367975f87fb35283554e80ed466fc017b49650a4493a243aba959ef85a7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new approach to merge multilingual multitask models for industrial use cases.",
+    "research_problem": "a multilingual multitask model",
+    "research_gap": "Efficacy gains while maintaining parity in terms of quality",
+    "key_insight": "Merging multilingual multitask models"
+  }
+}

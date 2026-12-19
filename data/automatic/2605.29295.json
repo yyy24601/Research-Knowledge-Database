@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2605.29295",
+  "doi": null,
+  "title": "EvoGM: Learning to Merge LLMs via Evolutionary Generative Optimization",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "0857defd44cdd77f69884f81",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.29295v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.29295v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.29295",
+  "source_sha256": "e1d44013cd74af8ffc22c4d9212036ecffc7b86d3ec8171f33f180c1d37da4cf",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to optimize the convergence of LLMs"
+  }
+}

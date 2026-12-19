@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2602.03491",
+  "doi": null,
+  "title": "Decoupling Skeleton and Flesh: Efficient Multimodal Table Reasoning with Disentangled Alignment and Structure-aware Guidance",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "0d9852264eac9f65e8cbc15b",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.03491v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.03491v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.03491",
+  "source_sha256": "5d835a4b4165c2cdd7f7fbd35a1a5eb267e438cf747250a8b55c973e3ff34e43",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a Disentangled Structure-Content alignment framework that effectively adapts Large Vision-Language Models to tables structures.",
+    "motivation": "to improve large vision-language models' table understanding and reasoning capabilities"
+  }
+}

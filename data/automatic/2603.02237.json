@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2603.02237",
+  "doi": null,
+  "title": "Concept Heterogeneity-aware Representation Steering",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "distribution-alignment"
+  ],
+  "paper_id": "0c755bb74ae51a8dea269557",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.02237v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.02237v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.02237",
+  "source_sha256": "c066c0626b93a52b2b74f628ea67b6729d22f97fd3f3641b3612200729b0c100",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel method for resolving large language models by utilizing optimal transport.",
+    "research_problem": "Representation steering through the lens of optimal transport",
+    "research_question": "We view representation steering through the lens of optimal transport",
+    "motivation": "To relax the constraint on global steering directions",
+    "novelty": "We use a discrete OT map between semantic latent clusters to achieve a more efficient, kernel-weighted steering map.",
+    "key_insight": "We view representation steering through the lens of optimal transport",
+    "contributions": "We propose a novel method for resolving large language models by utilizing optimal transport.",
+    "key_findings": "We propose a novel method for resolving large language models by utilizing optimal transport."
+  }
+}

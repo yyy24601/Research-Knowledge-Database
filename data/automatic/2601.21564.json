@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2601.21564",
+  "doi": null,
+  "title": "Representation Unlearning: Forgetting through Information Compression",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "0fccb46cd4ec01224fff4d3f",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.21564v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.21564v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.21564",
+  "source_sha256": "866719caf2b0387533aded85b5e44cc2cc2ddd1794d249555da7d4e97f000ad0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Representation Unlearning is a framework that performs machine unlearning directly in the model's representation space."
+  }
+}

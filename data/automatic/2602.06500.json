@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2602.06500",
+  "doi": null,
+  "title": "Can Microcanonical Langevin Dynamics Leverage Mini-Batch Gradient Noise?",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "bayesian-learning"
+  ],
+  "paper_id": "09b3119239aaca5fe717d3fc",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.06500v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.06500v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.06500",
+  "source_sha256": "3f1106e9a77e7ede4b00dbf39ba738f418eb4e9d0c2a44ea77776b45b260f76c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel continuous-time theoretical analysis of stochastic-gradient microcanonical dynamics",
+    "research_question": "A novel continuous-time theoretical analysis of stochastic-gradient microcanonical dynamics",
+    "motivation": "A new systematic study of stochastic-gradient microcanonical dynamics",
+    "novelty": "A novel continuous-time theoretical analysis of stochastic-gradient microcanonical dynamics",
+    "research_gap": "A novel continuous-time theoretical analysis of stochastic-gradient microcanonical dynamics",
+    "key_insight": "A novel continuous-time theoretical analysis of stochastic-gradient microcanonical dynamics",
+    "contributions": "A novel continuous-time theoretical analysis of stochastic-gradient microcanonical dynamics",
+    "methodology": "A novel continuous-time theoretical analysis of stochastic-gradient microcanonical dynamics",
+    "key_findings": "A new continuous-time theoretical analysis of stochastic-gradient microcanonical dynamics"
+  }
+}

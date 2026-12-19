@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2603.03303",
+  "doi": null,
+  "title": "HumanLM: Simulating Users with State Alignment Beats Response Imitation",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "0b15cf19f6d9f8b10371a7fa",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.03303v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.03303v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.03303",
+  "source_sha256": "13949c009e501fa27dc60da6255e04ceaa7a1bf0182760dd7d88a8350cb0dccc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel training framework for large language models that accurately reflect real users.",
+    "motivation": "to improve user-centric applications"
+  }
+}

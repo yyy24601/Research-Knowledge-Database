@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2606.18810",
+  "doi": null,
+  "title": "Learning from Own Solutions: Self-Conditioned Credit Assignment for Reinforcement Learning with Verifiable Rewards",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-compression"
+  ],
+  "paper_id": "0bc2b06a6f8aa55ae0c91c96",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.18810v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.18810v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.18810",
+  "source_sha256": "2aed3fc8a54db1c501092d801c604491cb705e6776eca446007f3f8c2c2b2b5c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a self-conditioned GRPO model that outperforms GRPO and DAPO with stronger OOD performance.",
+    "novelty": "SC-GRPO outperforms GRPO and DAPO with stronger OOD performance",
+    "key_findings": "SC-GRPO outperforms GRPO and DAPO with stronger OOD performance"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2603.05863",
+  "doi": null,
+  "title": "ReflexiCoder: Teaching Large Language Models to Self-Reflect on Generated Code and Self-Correct It via Reinforcement Learning",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "0aacfa090341c41c5d24c73d",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.05863v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.05863v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.05863",
+  "source_sha256": "7cf9a226a4d754f5be3fb06485eb3a55c1b2c15fbaa823fe22b642419f02351a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve code generation",
+    "conclusion": "ReflexiCoder is significantly more token-efficient than base models"
+  }
+}

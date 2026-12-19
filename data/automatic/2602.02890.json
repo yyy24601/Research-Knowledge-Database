@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2602.02890",
+  "doi": null,
+  "title": "Self-Soupervision: Cooking Model Soups without Labels",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "model-merging",
+    "self-supervised-learning"
+  ],
+  "paper_id": "0cfd21e66134791695370d10",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.02890v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.02890v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.02890",
+  "source_sha256": "78a2fd89aa71279e4be50a22d0df3549286b6e80970c29ccc79e07f663743272",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Self-Soupervision is a novel model soup that allows for self-supervised learning."
+  }
+}

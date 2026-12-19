@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2602.14626",
+  "doi": null,
+  "title": "Concepts' Information Bottleneck Models",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "0bad437524ddf8c1ff118872",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.14626v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.14626v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.14626",
+  "source_sha256": "5eb0eb5410fdb75ce17afa31bc2100006ab04bbdc7ac7d17d6e2aa683965767b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A regularizer for concept bottleneck models",
+    "motivation": "A regularizer for concept bottleneck models",
+    "contributions": "Improves both predictive performance and the reliability of concept-level interventions"
+  }
+}

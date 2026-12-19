@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2610.00928",
+  "doi": null,
+  "title": "Efficient Task Adaptation in Large Language Models: A Survey of Weight-Based, Prompt-Based, and Embedding-Based Adaptations",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "0a43fa1ae97c5de3f53bd420",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2610.00928v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.00928v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.00928",
+  "source_sha256": "657a85bc2b4ab32804812a039c5f4699a85845f6053e5df0b60288681ccd6db2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A comprehensive taxonomy of task adaptation methods.",
+    "motivation": "to understand how different adaptation paradigms have evolved",
+    "conclusion": "A comprehensive taxonomy of task adaptation methods",
+    "contributions": "A comprehensive taxonomy of task adaptation methods",
+    "key_findings": "A taxonomy of task adaptation methods"
+  }
+}

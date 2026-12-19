@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2601.06574",
+  "doi": null,
+  "title": "APEX: Learning Adaptive Priorities for Multi-Objective Alignment in Vision-Language Generation",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "gradient-conflict"
+  ],
+  "paper_id": "0a242979ee4a852b8ab56681",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.06574v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.06574v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.06574",
+  "source_sha256": "ef7508e83c34beea8aba8cd06939436180b441c38ebe9dd8d69d89856bcf461a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new approach to optimize multi-objective alignment for text-to-image generation.",
+    "motivation": "APEX (Adaptive Priority-based Efficient X-objective Alignment)",
+    "conclusion": "APEX achieves improved Pareto trade-offs across four heterogeneous objectives, mitigating the instability of multi-objective alignment",
+    "research_gap": "Fixed weights often fail under heterogeneous rewards",
+    "key_findings": "APEX achieves improved Pareto trade-offs across four heterogeneous objectives, mitigating the instability of multi-objective alignment"
+  }
+}

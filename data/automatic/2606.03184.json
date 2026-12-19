@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2606.03184",
+  "doi": "10.1145/3770855.3817578",
+  "title": "FinStressTS: A Parametric Synthetic Benchmark for Time-Series Forecasting in Finance",
+  "year": 2026,
+  "venue": "KDD",
+  "ccf": null,
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "distribution-alignment"
+  ],
+  "paper_id": "0d56c7fe03ed43a87c4a3c38",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.03184v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.03184v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.03184",
+  "source_sha256": "f33d97722610100155262a05b660d43c86c162e31ed13ded41178b795bd08451",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To improve financial forecasting"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2603.13260",
+  "doi": null,
+  "title": "Explain in Your Own Words: Improving Reasoning via Token-Selective Dual Knowledge Distillation",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-compression"
+  ],
+  "paper_id": "0a135a9118186e784e577933",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.13260v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.13260v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.13260",
+  "source_sha256": "bc0222031ebb98f321592030b34292f6eac02c4b5e4349380d7c9bc0b4105e8b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Token-Selective Dual Knowledge Distillation (TSD-KD) is a framework for student-centric distillation.",
+    "research_problem": "Token-Selective Dual Knowledge Distillation",
+    "research_question": "Token-Selective Dual Knowledge Distillation",
+    "motivation": "To distill important tokens for reasoning and encourage the student to explain reasoning in its own words",
+    "novelty": "Token-Selective Dual Knowledge Distillation",
+    "conclusion": "Token-Selective Dual Knowledge Distillation",
+    "research_gap": "Token-Selective Dual Knowledge Distillation",
+    "key_insight": "Token-Selective Dual Knowledge Distillation",
+    "contributions": "Token-Selective Dual Knowledge Distillation",
+    "methodology": "Token-Selective Dual Knowledge Distillation",
+    "key_findings": "Token-Selective Dual Knowledge Distillation"
+  }
+}

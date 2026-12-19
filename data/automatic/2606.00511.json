@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2606.00511",
+  "doi": null,
+  "title": "Saliency-Aware Model Merging",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-compression",
+    "model-merging"
+  ],
+  "paper_id": "0f2719cd63384be21a048587",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.00511v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.00511v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.00511",
+  "source_sha256": "196df900ce3e05d9f03c15eba6531933f6887b7a68d42d5dea1c31a99ae0b73a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "SA-Merging is a data-free model merging approach that systematically removes non-informative updates while preserving end-to-end connectivity.",
+    "conclusion": "SA-Merging is a data-free model merging method that systematically removes non-informative updates while preserving end-to-end connectivity."
+  }
+}

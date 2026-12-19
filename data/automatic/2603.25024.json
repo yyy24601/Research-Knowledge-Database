@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2603.25024",
+  "doi": null,
+  "title": "Improving Infinitely Deep Bayesian Neural Networks with Nesterov's Accelerated Gradient Method",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "bayesian-learning"
+  ],
+  "paper_id": "098c2dc17f790c465d3efeef",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.25024v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.25024v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.25024",
+  "source_sha256": "a12b00acf36a341304a9dc9b5745b1854ed2f0a279ea64ddd8473e84146ad66a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A Nesterov-accelerated gradient-based Bayesian neural network model with a Nesterov-accelerated gradient and a residual skip connection accelerates convergence and substantially reduces NFEs during training and testing.",
+    "research_problem": "A Nesterov-accelerated gradient (NAG) enhanced SDE-BNN model",
+    "research_question": "A Nesterov-accelerated gradient (NAG) enhanced SDE-BNN model",
+    "motivation": "A Nesterov-accelerated gradient (NAG) enhanced SDE-BNN model",
+    "novelty": "A Nesterov-accelerated gradient (NAG) enhanced SDE-BNN model",
+    "conclusion": "We propose a Nesterov-accelerated gradient (NAG) enhanced SDE-BNN model that accelerates convergence and substantially reduces NFEs during both training and testing.",
+    "research_gap": "A Nesterov-accelerated gradient (NAG) enhanced SDE-BNN model",
+    "contributions": "Accelerating convergence and substantially reducing NFEs",
+    "key_findings": "We propose a Nesterov-accelerated gradient (NAG) enhanced SDE-BNN model"
+  }
+}

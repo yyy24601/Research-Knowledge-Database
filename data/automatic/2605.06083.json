@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2605.06083",
+  "doi": null,
+  "title": "Revisiting Uncertainty: On Evidential Learning for Partially Relevant Video Retrieval",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "distribution-alignment"
+  ],
+  "paper_id": "088a99cae1e859b5952ead47",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.06083v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.06083v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.06083",
+  "source_sha256": "a12ff8211698f74972fd89bef549b24342169028bb5791046ee1d19d3b5e40b6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "Holmes outperforms state-of-the-art methods"
+  }
+}

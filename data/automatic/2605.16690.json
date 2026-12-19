@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2605.16690",
+  "doi": null,
+  "title": "UB-SMoE: Universally Balanced Sparse Mixture-of-Experts for Resource-adaptive Federated Fine-tuning of Foundation Models",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "0e1e440792191ec01e887698",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.16690v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.16690v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.16690",
+  "source_sha256": "34a1b1128d63b0a8bffa0dcd6ed134f33b2be9c251bcfbe70518037db074fb0b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose Universally Balanced Sparse Mixture-of-Experts (UB-SMoE) to address the problem of degrading convergence in heterogeneous settings.",
+    "research_problem": "Universally Balanced Sparse Mixture-of-Experts",
+    "motivation": "to address system heterogeneity in federated fine-tuning of foundation models",
+    "novelty": "Universally Balanced Sparse Mixture-of-Experts (UB-SMoE)",
+    "key_insight": "Universally Balanced Sparse Mixture-of-Experts",
+    "contributions": "Universally Balanced Sparse Mixture-of-Experts",
+    "methodology": "Universally Balanced Sparse Mixture-of-Experts",
+    "key_findings": "Universally Balanced Sparse Mixture-of-Experts (UB-SMoE)"
+  }
+}

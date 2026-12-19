@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2603.06256",
+  "doi": null,
+  "title": "GazeMoE: Perception of Gaze Target with Mixture-of-Experts",
+  "year": 2026,
+  "venue": "ICRA",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "09cc15ccd3700825f1091b71",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.06256v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.06256v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.06256",
+  "source_sha256": "fd3e1c85ae441eee4c1228ffa6407638de7391af16f6aa43c750f13f998f8cbb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to address class imbalance in gaze target classification"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2509.26645",
+  "doi": null,
+  "title": "TTT3R: 3D Reconstruction as Test-Time Training",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "08c40e26925443b0992ed0db",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2509.26645v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.26645v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.26645",
+  "source_sha256": "9722ed62294c195c50b39fecad38b45bae44becb0b41234934f14b2d1d1392c4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A test-time training approach to 3D reconstruction.",
+    "research_problem": "3D reconstruction foundation models from a Test-Time Training perspective",
+    "research_question": "3D reconstruction foundation models from a Test-Time Training perspective",
+    "motivation": "to improve length generalization",
+    "conclusion": "TTT3R significantly improves length generalization",
+    "research_gap": "performance degrades significantly when applied beyond the training context length",
+    "key_findings": "TTT3R significantly improves length generalization"
+  }
+}

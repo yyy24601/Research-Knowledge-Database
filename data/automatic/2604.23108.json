@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2604.23108",
+  "doi": null,
+  "title": "Mixture of Heterogeneous Grouped Experts for Language Modeling",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "0aa399d09988807bf1ce4809",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2604.23108v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.23108v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.23108",
+  "source_sha256": "1733ab623db810300c82f5ff23ac0a1b77c4401528d8d60963f7f0eaa966a460",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Mixture of Heterogeneous Grouped Experts (MoHGE) is a scalable paradigm for resource-efficient MoE design.",
+    "research_problem": "Mixture of Heterogeneous Grouped Experts",
+    "research_question": "Mixture of Heterogeneous Grouped Experts",
+    "motivation": "To bridge the gap between theoretical heterogeneity and robust industrial application",
+    "novelty": "Mixture of Heterogeneous Grouped Experts",
+    "conclusion": "Mixture of Heterogeneous Grouped Experts (MoHGE) is a scalable paradigm for resource-efficient MoE design",
+    "key_insight": "Mixture of Heterogeneous Grouped Experts",
+    "contributions": "Mixture of Heterogeneous Grouped Experts",
+    "methodology": "Mixture of Heterogeneous Grouped Experts",
+    "key_findings": "Mixture of Heterogeneous Grouped Experts"
+  }
+}

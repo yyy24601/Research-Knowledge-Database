@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2601.03872",
+  "doi": null,
+  "title": "Atlas: Orchestrating Heterogeneous Models and Tools for Multi-Domain Complex Reasoning",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "0b521db8fe3abe97f87b4a98",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.03872v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.03872v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.03872",
+  "source_sha256": "f98072745c7c483b0adf8235bbf4872a404f8054a628e5737c647450b349f08a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We present ATLAS, a dual-path framework for dynamic tool-LLM alignment and synergistic invocation.",
+    "research_problem": "A dual-path framework for dynamic tool-LLM alignment and synergistic invocation",
+    "research_question": "A dual-path framework for dynamic tool-LLM alignment and synergistic invocation",
+    "motivation": "A dual-path framework for dynamic tool-LLM alignment and synergistic invocation",
+    "research_gap": "A dual-path framework for dynamic tool-LLM alignment and synergistic invocation",
+    "contributions": "A dual-path framework for dynamic tool-LLM alignment and synergistic invocation",
+    "key_findings": "A dual-path framework for dynamic tool-LLM alignment and synergistic invocation"
+  }
+}

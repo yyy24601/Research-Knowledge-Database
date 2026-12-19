@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2502.07027",
+  "doi": null,
+  "title": "Representational Alignment with Chemical Induced Fit for Molecular Relational Learning",
+  "year": 2026,
+  "venue": "KDD",
+  "ccf": null,
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "information-theory",
+    "representation-similarity"
+  ],
+  "paper_id": "095b6afa6696d5ba5479b32a",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2502.07027v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.07027v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.07027",
+  "source_sha256": "737bff82cc59c83cbccfe364056cb0a0a68b74e052c6b7022840f46810679ea5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose the textbfRepresentational textbfAlignment with Chemical Induced textbfFit (ReAlignFit) to",
+    "research_question": "We propose the textbfRepresentational textbfAlignment with Chemical Induced textbfFit (ReAlignFit) to",
+    "motivation": "To enhance the stability of MRL",
+    "novelty": "We propose the textbfRepresentational textbfAlignment with Chemical Induced textbfFit (ReAlignFit) to",
+    "conclusion": "We propose the textbfRepresentational textbfAlignment with Chemical Induced textbfFit (ReAlignFit) to",
+    "research_gap": "We propose the textbfRepresentational textbfAlignment with Chemical Induced textbfFit (ReAlignFit) to",
+    "key_insight": "We propose the textbfRepresentational textbfAlignment with Chemical Induced textbfFit (ReAlignFit) to",
+    "key_findings": "We propose the textbfRepresentational textbfAlignment with Chemical Induced textbfFit (ReAlignFit) to"
+  }
+}

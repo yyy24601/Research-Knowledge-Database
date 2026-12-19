@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2602.02459",
+  "doi": null,
+  "title": "TIC-VLA: A Think-in-Control Vision-Language-Action Model for Robot Navigation in Dynamic Environments",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "0b4148c1ae7ebe6cd51b7c5c",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.02459v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.02459v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.02459",
+  "source_sha256": "caeb128dfe87b06b2e4e3e780babf2d35dfce81c00b18e997e0fd80b15e6d57a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A latency-aware latency-aware framework for latency-aware learning and training.",
+    "research_problem": "Think-in-Control (TIC)-VLA",
+    "research_question": "Think-in-Control (TIC)-VLA",
+    "motivation": "to model delayed semantic reasoning during action generation",
+    "novelty": "Think-in-Control (TIC)-VLA",
+    "key_insight": "Think-in-Control (TIC)-VLA",
+    "contributions": "Think-in-Control (TIC)-VLA",
+    "methodology": "Think-in-Control (TIC)-VLA",
+    "key_findings": "Think-in-Control (TIC)-VLA"
+  }
+}

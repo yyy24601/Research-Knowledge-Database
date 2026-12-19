@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2511.02830",
+  "doi": null,
+  "title": "Densemarks: Learning Canonical Embeddings for Human Heads Images via Point Tracks",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "multi-task-learning"
+  ],
+  "paper_id": "094506d3f5693dcb72a3b066",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2511.02830v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.02830v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.02830",
+  "source_sha256": "aa2c8e3eb5f2d3a2c9d5eba76121e140515e857e0228abaef3f6637468417a7e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A new learned representation for human heads",
+    "motivation": "A new learned representation for human heads",
+    "key_findings": "A new learned representation for human heads"
+  }
+}

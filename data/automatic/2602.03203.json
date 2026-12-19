@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2602.03203",
+  "doi": null,
+  "title": "ForesightKV: Optimizing KV Cache Eviction for Reasoning Models by Learning Long-Term Contribution",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "084995b275b7ec143665020d",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.03203v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.03203v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.03203",
+  "source_sha256": "e7f4a3a2ec9ae85fcda0491fa32bde7af3b9601066f8c31ecc253e00281bda88",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To better balance efficiency and performance",
+    "novelty": "ForesightKV consistently outperforms prior methods under only half the cache budget",
+    "key_findings": "ForesightKV consistently outperforms prior methods under only half the cache budget"
+  }
+}

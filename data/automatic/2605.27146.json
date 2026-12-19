@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2605.27146",
+  "doi": "10.5220/0014436000004084",
+  "title": "Chaos-SSL: An Attention-Based Self-Supervised Learning Framework with Chaotic Transformation for Medical Image Classification",
+  "year": 2026,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "0ec8df34e8d8919c93f89ed6",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.27146v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.27146v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.27146",
+  "source_sha256": "2616ea71597c3f808c3bffc8736ad7a2a07edf6fa82d2511122e3dabbbdd5481",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel two-stage framework for medical image classification.",
+    "research_problem": "A novel two-stage framework for medical image classification",
+    "research_question": "A novel two-stage framework for medical image classification",
+    "motivation": "A novel two-stage framework for medical image classification",
+    "novelty": "A novel two-stage framework for medical image classification",
+    "research_gap": "A novel two-stage framework for medical image classification",
+    "key_insight": "A novel two-stage framework for medical image classification",
+    "key_findings": "A novel two-stage framework for medical image classification"
+  }
+}

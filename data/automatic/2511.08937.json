@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2511.08937",
+  "doi": null,
+  "title": "Boosting Adversarial Transferability via Ensemble Non-Attention",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "0a9233d016004ee9c69b2bac",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2511.08937v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.08937v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.08937",
+  "source_sha256": "e8d76f7423f86055886b75f31b66a5286222432a3fc2af8fc5c1578f5c0877d7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve adversarial transferability",
+    "key_findings": "NAMEA outperforms AdaEA and SMER"
+  }
+}

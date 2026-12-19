@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2605.09993",
+  "doi": null,
+  "title": "Learning Graph Foundation Models on Riemannian Graph-of-Graphs",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "0a873aba8e35a8fd439b932c",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.09993v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.09993v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.09993",
+  "source_sha256": "ae72b8fc55326680174f0dc018f3d1ad7055405eefa5bf8d60c91a7173026969",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "R-GFM achieves state-of-the-art performance",
+    "key_findings": "R-GFM achieves state-of-the-art performance"
+  }
+}

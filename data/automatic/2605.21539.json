@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2605.21539",
+  "doi": null,
+  "title": "DualOptim+: Bridging Shared and Decoupled Optimizer States for Better Machine Unlearning in Large Language Models",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "multi-task-learning"
+  ],
+  "paper_id": "0d5cba538af514d84b182e19",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.21539v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.21539v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.21539",
+  "source_sha256": "7f62a08337416451f264ddb565c984111d6b8d26ca48ad8907dff5c8058786b1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve machine unlearning",
+    "conclusion": "DualOptim+ achieves a superior trade-off between different objectives"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2512.21675",
+  "doi": null,
+  "title": "UniPercept: Towards Unified Perceptual-Level Image Understanding across Aesthetics, Quality, Structure, and Texture",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "0ab4b895c201de028f4e371c",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2512.21675v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.21675v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.21675",
+  "source_sha256": "f41d7f14227d1726f295ffd29272e616a5a641f6a7c366eeb9e8621ea18a8cfe",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve perceptual-level image understanding",
+    "conclusion": "We define Perceptual-Level Image Understanding in the era of MLLMs and provide a solid foundation for advancing perceptual-level multimodal image understanding.",
+    "research_gap": "Aesthetics, Quality, Structure and Texture"
+  }
+}

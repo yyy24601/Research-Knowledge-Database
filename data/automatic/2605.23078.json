@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2605.23078",
+  "doi": null,
+  "title": "GEMQ: Global Expert-Level Mixed-Precision Quantization for MoE LLMs",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "0d636f729e67a93baecc2262",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.23078v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.23078v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.23078",
+  "source_sha256": "d0fedc9057fc78b9c2689eeda8a59788936d9530dfa7a7da029d036b55b73c20",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Global Expert-level Mixed-precision Quantization",
+    "research_question": "Global Expert-level Mixed-precision Quantization",
+    "motivation": "to overcome memory overhead",
+    "novelty": "Global Expert-level Mixed-precision Quantization",
+    "conclusion": "Global Expert-level Mixed-precision Quantization (GEMQ) significantly reduces memory and accelerates inference with minimal accuracy degradation",
+    "key_insight": "Global Expert-level Mixed-precision Quantization",
+    "contributions": "Global Expert-level Mixed-precision Quantization",
+    "methodology": "Global Expert-level Mixed-precision Quantization",
+    "key_findings": "Global Expert-level Mixed-precision Quantization"
+  }
+}

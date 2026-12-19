@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2506.02044",
+  "doi": null,
+  "title": "A Brain Graph Foundation Model: Pre-Training and Prompt-Tuning across Broad Atlases and Disorders",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "0b946b9cfc77a084003cfc31",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2506.02044v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.02044v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.02044",
+  "source_sha256": "f49d1444facbe417b1edafb9e1a90304e9579188daaa23994dd406b94543be3e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Brain Graph Foundation Model",
+    "key_insight": "Brain Graph Foundation Model"
+  }
+}

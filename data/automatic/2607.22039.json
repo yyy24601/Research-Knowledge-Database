@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2607.22039",
+  "doi": null,
+  "title": "Enough is as good as a feast: A Comprehensive Analysis of How Reinforcement Learning Mitigates Task Conflicts in LLMs",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "09cb304c7793a3d07699edca",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2607.22039v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.22039v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.22039",
+  "source_sha256": "42b8ec95fdac4a6792fbed9943bceebcf73d2a51fd52899894579c4f43bd297a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a reinforcement learning approach to model merging that reduces task conflicts and improves performance after merging.",
+    "research_problem": "Reinforcement learning for model merging",
+    "motivation": "to explore the effectiveness of model merging",
+    "novelty": "We find that RL-trained LLMs are particularly well-suited for model merging, resulting in less performance degradation after merging.",
+    "conclusion": "We find that RL-trained LLMs are particularly well-suited for model merging.",
+    "research_gap": "RL-trained LLMs are particularly well-suited for model merging",
+    "contributions": "Reinforcement learning improves model merging performance",
+    "key_findings": "Reinforcement learning (RL) reduces task conflicts and results in less performance degradation after merging"
+  }
+}

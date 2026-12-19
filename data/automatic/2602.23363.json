@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2602.23363",
+  "doi": "10.18653/2026.findings-emnlp.2133",
+  "title": "MediX-R1: Open Ended Medical Reinforcement Learning",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "0cf35b811d17bf364b2f8c32",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.23363v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.23363v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.23363",
+  "source_sha256": "ef10f745e491c883e2112be7bc2aa6dab813ec3671d51d6a777f89f77b667465",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "MediX-R1 is an open-ended reinforcement learning framework for medical vision language models.",
+    "motivation": "to improve medical reasoning",
+    "novelty": "MediX-R1 is an open-ended reinforcement learning framework for medical vision language models.",
+    "conclusion": "MediX-R1 achieves strong performance across standard medical LLM and VLM benchmarks, outperforming existing open-weight medical VLMs.",
+    "key_findings": "A multi-signal design for medical vision language models"
+  }
+}

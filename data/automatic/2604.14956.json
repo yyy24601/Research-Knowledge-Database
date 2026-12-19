@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2604.14956",
+  "doi": null,
+  "title": "FedGUI: Benchmarking Federated GUI Agents across Heterogeneous Platforms, Devices, and Operating Systems",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "0d244b6553a724927cae7c2a",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2604.14956v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.14956v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.14956",
+  "source_sha256": "1e2b5d7149adcbe634df0bfdc9c34ba436e51e6891df5c4836daea9795061164",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to bridge the gap",
+    "research_gap": "Fifteen curated datasets to systematically study four crucial types of heterogeneity"
+  }
+}

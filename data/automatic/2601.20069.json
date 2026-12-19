@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2601.20069",
+  "doi": null,
+  "title": "Domain Expansion: A Latent Space Construction Framework for Multi-Task Learning",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "multi-task-learning"
+  ],
+  "paper_id": "08be54a22431f932d36d6685",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.20069v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.20069v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.20069",
+  "source_sha256": "4e368c0a937f3462a52e7acd9717b7f4eff20dc1641f628c325ec923fa6d772c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Domain Expansion is a framework that prevents latent representation collapse by reorganizing the latent space itself."
+  }
+}
