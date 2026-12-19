@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2601.01885",
+  "doi": null,
+  "title": "Agentic Memory: Learning Unified Long-Term and Short-Term Memory Management for Large Language Model Agents",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "20b8299876b805f7b8dd207b",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.01885v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.01885v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.01885",
+  "source_sha256": "489168843228e1a746d2b4287dd986f461639953773dfffe84a208c972bc3e66",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose Agentic Memory (AgeMem), a unified framework that integrates long-term and short-term memory management directly into the agent's policy.",
+    "research_question": "We propose Agentic Memory (AgeMem)",
+    "motivation": "A unified framework for long-horizon reasoning",
+    "novelty": "We propose Agentic Memory (AgeMem), a unified framework that integrates long-term memory and short-term memory management directly into the agent's policy.",
+    "conclusion": "We propose Agentic Memory (AgeMem)",
+    "research_gap": "We propose Agentic Memory (AgeMem), a unified framework that integrates long-term memory and short-term memory management directly into the agent's policy.",
+    "key_findings": "We propose Agentic Memory (AgeMem), a unified framework that integrates long-term memory and short-term memory management directly into the agent's policy."
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2602.00567",
+  "doi": null,
+  "title": "Forget by Uncertainty: Orthogonal Entropy Unlearning for Quantized Neural Networks",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "262f860e69b287d9950473f1",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.00567v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.00567v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.00567",
+  "source_sha256": "8d7108c805eab4e9f26cedf7f0b4fa9f24a8568e7a19ed69d6ed0e2b7a61cb5a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel Orthogonal Entropy Unlearning framework",
+    "motivation": "A novel Orthogonal Entropy Unlearning framework",
+    "key_insight": "A novel Orthogonal Entropy Unlearning framework",
+    "contributions": "A novel Orthogonal Entropy Unlearning framework",
+    "methodology": "A novel Orthogonal Entropy Unlearning framework"
+  }
+}

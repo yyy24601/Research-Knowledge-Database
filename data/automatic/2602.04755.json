@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2602.04755",
+  "doi": null,
+  "title": "When Silence Is Golden: Can LLMs Learn to Abstain in Temporal QA and Beyond?",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "252bb35f31a7d06cb3059b99",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.04755v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.04755v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.04755",
+  "source_sha256": "296230da311bb4376f138c8a97d77e9973e8e6269c73352b74a8d3cceae9e4b4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a pipeline that couples Chain-of-Thought supervision with Reinforcement Learning (RL) guided by abstention-aware rewards.",
+    "research_problem": "We present the first empirical study of training large language models with an abstention ability while reasoning about temporal QA.",
+    "motivation": "We propose a pipeline that couples Chain-of-Thought supervision with Reinforcement Learning guided by abstention-aware rewards.",
+    "novelty": "We propose a pipeline that couples Chain-of-Thought supervision with Reinforcement Learning (RL) guided by abstention-aware rewards.",
+    "conclusion": "We propose a pipeline that couples Chain-of-Thought supervision with Reinforcement Learning (RL) guided by abstention-aware rewards.",
+    "research_gap": "We present the first empirical study of training large language models with an abstention ability while reasoning about temporal QA.",
+    "key_insight": "We propose a pipeline that couples Chain-of-Thought supervision with Reinforcement Learning (RL) guided by abstention-aware rewards.",
+    "contributions": "We present the first empirical study of training large language models with an abstention ability while reasoning about temporal QA.",
+    "key_findings": "Reinforcement Learning improves reasoning with abstention"
+  }
+}

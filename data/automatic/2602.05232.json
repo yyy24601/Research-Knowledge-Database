@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2602.05232",
+  "doi": null,
+  "title": "Balanced Anomaly-guided Ego-graph Diffusion Model for Inductive Graph Anomaly Detection",
+  "year": 2026,
+  "venue": "KDD",
+  "ccf": null,
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "26b9e94d712926da34449aab",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.05232v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.05232v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.05232",
+  "source_sha256": "25d732c3ea3881dba8f68381da2cb3a72c42d394235ece39305481105bab3f2e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to address two major challenges",
+    "methodology": "curriculum anomaly augmentation mechanism"
+  }
+}

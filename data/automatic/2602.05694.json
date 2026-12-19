@@ -1,0 +1,41 @@
+{
+  "arxiv_id": "2602.05694",
+  "doi": null,
+  "title": "Consensus-Aligned Neuron Efficient Fine-Tuning Large Language Models for Multi-Domain Machine Translation",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "domain-adaptation",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "256a890249a00b3c259e19fe",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.05694v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.05694v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.05694",
+  "source_sha256": "f120ddb0d0b25e98c4fd5c830cd19ce40e5af03a08faf4ef5e214621fb6fb393",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a neuron-efficient fine-tuning framework for multi-domain machine translation that identifies and updates consensus-aligned neurons within LLMs.",
+    "research_problem": "A neuron-efficient fine-tuning framework for multi-domain machine translation",
+    "research_question": "We propose a neuron-efficient fine-tuning framework for multi-domain machine translation that identifies and updates consensus-aligned neurons within LLMs.",
+    "motivation": "A neuron-efficient fine-tuning framework for multi-domain machine translation",
+    "novelty": "We propose a neuron-efficient fine-tuning framework for multi-domain machine translation that identifies and updates consensus-aligned neurons within LLMs.",
+    "conclusion": "We propose a neuron-efficient fine-tuning framework for multi-domain machine translation that identifies and updates consensus-aligned neurons within LLMs.",
+    "research_gap": "A neuron-efficient fine-tuning framework for multi-domain machine translation",
+    "key_insight": "A neuron-efficient fine-tuning framework for multi-domain machine translation",
+    "contributions": "Neuron-efficient fine-tuning framework for multi-domain machine translation",
+    "methodology": "neuron-efficient fine-tuning framework for multi-domain machine translation",
+    "key_findings": "We propose a neuron-efficient fine-tuning framework for multi-domain machine translation that identifies and updates consensus-aligned neurons within LLMs."
+  }
+}

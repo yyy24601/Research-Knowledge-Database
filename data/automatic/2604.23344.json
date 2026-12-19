@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2604.23344",
+  "doi": null,
+  "title": "Exploring Hierarchical Consistency and Unbiased Objectness for Open-Vocabulary Object Detection",
+  "year": 2026,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "2319bcc8325ac287b609a3b9",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2604.23344v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.23344v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.23344",
+  "source_sha256": "67ed13425b8d2d00f8d0250677023c37f9be069c9cd5b40d68449c5665b2beae",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Hierarchical confidence calibration for object detection",
+    "research_problem": "pseudo labeling for open-vocabulary object detection",
+    "research_question": "A novel pseudo labeling framework for Open-vocabulary object detection",
+    "motivation": "to improve open-vocabulary object detection",
+    "conclusion": "We propose a novel pseudo labeling framework for OVD.",
+    "contributions": "A novel pseudo labeling framework for open-vocabulary object detection",
+    "key_findings": "We propose a novel pseudo labeling framework for OVD."
+  }
+}

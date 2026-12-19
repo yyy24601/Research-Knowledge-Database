@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2604.21235",
+  "doi": null,
+  "title": "Learning Dynamic Representations and Policies from Multimodal Clinical Time-Series with Informative Missingness",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-learning"
+  ],
+  "paper_id": "200d713df2f7b0f78a1ebdaa",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2604.21235v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.21235v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.21235",
+  "source_sha256": "8dd53d3a6e7b9e1715831088c5b7b7e0b346455aa03bccbe55e9176e30656e85",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A multimodal representation learning framework for multimodal clinical time series"
+  }
+}

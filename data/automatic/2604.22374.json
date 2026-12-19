@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2604.22374",
+  "doi": null,
+  "title": "Selective Contrastive Learning For Gloss Free Sign Language Translation",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "24046b9df955e8d7d7a70216",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2604.22374v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.22374v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.22374",
+  "source_sha256": "abe92d30f74921be3ed1393b4599b384674e6d0b5aa0b772019037a6f66c8929",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a pair selection strategy for SLT with a baseline trajectory-based analysis that tracks negative video-text similarity over training.",
+    "research_problem": "Selective Contrastive Learning for Sign Language Translation",
+    "motivation": "A strategy for selective contrast",
+    "novelty": "We propose a pair selection strategy for SLT with a baseline trajectory-based analysis that tracks negative video-text similarity over training.",
+    "conclusion": "We propose Selective Contrastive Learning for Sign Language Translation with a Pair Selection strategy.",
+    "key_insight": "Selective Contrastive Learning for Sign Language Translation",
+    "contributions": "Selective Contrastive Learning for Sign Language Translation",
+    "key_findings": "We propose selective contrastive learning for sign language translation with a pair selection strategy."
+  }
+}

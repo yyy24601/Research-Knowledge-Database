@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2605.28200",
+  "doi": null,
+  "title": "Geometry-First Generative Spatial Single-Cell Reconstruction",
+  "year": 2026,
+  "venue": "KDD",
+  "ccf": null,
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "distribution-alignment"
+  ],
+  "paper_id": "20e5de49311f85e475589cb0",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.28200v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.28200v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.28200",
+  "source_sha256": "22005b90aa0f30befb765c0b67369fd45edff21144b074501f4f8120af9d4206",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "GEARS is a geometry-first framework that reconstructs intrinsic single-cell spatial geometry guided by spatial transcriptomics."
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2604.10452",
+  "doi": null,
+  "title": "NOSE: Neural Olfactory-Semantic Embedding with Tri-Modal Orthogonal Contrastive Learning",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "representation-learning",
+    "self-supervised-learning"
+  ],
+  "paper_id": "23825771482a9a29355a8b6d",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2604.10452v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.10452v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.10452",
+  "source_sha256": "0033ba1ae438ca3764402e8efa0fd878e52c738b99b83f969355beb1918e9a86",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "NOSE achieves state-of-the-art performance and excellent zero-shot generalization",
+    "conclusion": "NOSE achieves state-of-the-art performance and excellent zero-shot generalization",
+    "key_findings": "NOSE achieves state-of-the-art performance and excellent zero-shot generalization"
+  }
+}

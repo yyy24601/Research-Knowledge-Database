@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2602.04870",
+  "doi": null,
+  "title": "Multi-Head LatentMoE and Head Parallel: Communication-Efficient and Deterministic MoE Parallelism",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "22cb535a28a467080070f38c",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.04870v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.04870v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.04870",
+  "source_sha256": "6d0cafc1cb16985a9d61bfdf06aa6980cc84fb7d6245babf1d5a1af7d0179eeb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose Multi-Head LatentMoE and Head Parallel (HP) to accelerate Multi-Head LatentMoE.",
+    "research_problem": "Multi-Head LatentMoE and Head Parallel",
+    "research_question": "Multi-Head LatentMoE and Head Parallel",
+    "motivation": "to make multi-billion-parameter foundation model research more accessible",
+    "novelty": "Multi-Head LatentMoE with HP trains up to $1.61times$ faster while having identical performance",
+    "conclusion": "Multi-Head LatentMoE with HP trains up to $1.61times$ faster while still being $1.11times$ faster",
+    "research_gap": "Multi-Head LatentMoE and Head Parallel (HP)",
+    "key_insight": "Multi-Head LatentMoE and Head Parallel",
+    "contributions": "Multi-Head LatentMoE and Head Parallel",
+    "methodology": "Multi-Head LatentMoE and Head Parallel",
+    "key_findings": "Multi-Head LatentMoE with HP trains up to $1.61times$ faster while having identical performance"
+  }
+}

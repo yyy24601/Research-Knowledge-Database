@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2601.21817",
+  "doi": null,
+  "title": "A Judge-Aware Ranking Framework for Evaluating Large Language Models without Ground Truth",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "1f369d9c705ee8ef8d31fd15",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.21817v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.21817v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.21817",
+  "source_sha256": "d6805a5ef60f4fdb8bc2bf3a5b73af36bb7b4583797171a8f1335ca3881326c7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A judge-aware ranking framework",
+    "key_insight": "A judge-aware ranking framework",
+    "contributions": "A judge-aware ranking framework",
+    "methodology": "A judge-aware ranking framework"
+  }
+}

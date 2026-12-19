@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2601.06559",
+  "doi": null,
+  "title": "ArrowGEV: Grounding Events in Video via Learning the Arrow of Time",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "2243c33f69d724cf02f146a8",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.06559v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.06559v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.06559",
+  "source_sha256": "247de5ffdc6f4dd6b5fcf117acc47ac155d27b4d0c1e0e8d621248f19e06c720",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "arrow of time in physics",
+    "research_question": "a reinforcement learning framework that explicitly models temporal directionality in events",
+    "motivation": "to improve both event grounding and temporal directionality understanding in Vision Language Models",
+    "novelty": "ArrowGEV improves grounding precision and temporal directionality recognition in Vision Language Models",
+    "contributions": "Improves grounding precision and temporal directionality understanding in Vision Language Models"
+  }
+}

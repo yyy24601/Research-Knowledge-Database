@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2602.19926",
+  "doi": null,
+  "title": "Rethinking LoRA for Privacy-Preserving Federated Learning in Large Models",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "federated-learning",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "2072c8de3a338cef631ed01e",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.19926v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.19926v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.19926",
+  "source_sha256": "77dcb447436b1a849d2a6da1313897bd2f0a6e08130cc9989dbfe7a9a107ddbe",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "Loss of performance under privacy constraints",
+    "novelty": "LA-LoRA achieves state-of-the-art performance on Swin Transformer and RoBERTa models",
+    "conclusion": "LA-LoRA achieves state-of-the-art performance on Swin Transformer and RoBERTa models",
+    "key_findings": "LA-LoRA achieves state-of-the-art performance on Swin Transformer and RoBERTa models"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2601.21683",
+  "doi": null,
+  "title": "Can Local Learning Match Self-Supervised Backpropagation?",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "2093c5a388d4b0fc37599a91",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.21683v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.21683v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.21683",
+  "source_sha256": "515e90a7da43cd9a79c435b3a919dbe4375605c7b829b1fab06be80fae7e7c15",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Local Self-supervised Learning",
+    "motivation": "to train modern AI systems",
+    "novelty": "Local self-supervised learning (LSL) improves on state-of-the-art for local SSL",
+    "key_insight": "Local self-supervised learning",
+    "methodology": "Local self-supervised learning"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2506.05980",
+  "doi": null,
+  "title": "AMPED: Adaptive Multi-objective Projection for balancing Exploration and skill Diversification",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "gradient-conflict"
+  ],
+  "paper_id": "2340678f5b58e9490a8a8e4d",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2506.05980v5",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.05980v5",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.05980",
+  "source_sha256": "1069ef836c68e56a3b7a9a7b5aa57aaeaa83b2d6a5f5218aa77e6a02e0992829",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Adaptive Multi-objective Projection for balancing Exploration and skill Diversification",
+    "research_problem": "balancing exploration and skill diversity",
+    "research_question": "balancing exploration and diversity",
+    "motivation": "to optimize for both exploration and diversity",
+    "novelty": "AMPED achieves performance that surpasses SBRL baselines across various benchmarks",
+    "conclusion": "AMPED achieves performance that surpasses SBRL baselines across various benchmarks",
+    "key_insight": "Adaptive Multi-objective Projection for balancing Exploration and skill Diversification",
+    "key_findings": "The role of each component in AMPED is contributing to performance"
+  }
+}

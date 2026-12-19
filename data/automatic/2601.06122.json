@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2601.06122",
+  "doi": null,
+  "title": "COVR:Collaborative Optimization of VLMs and RL Agent for Visual-Based Control",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "model-compression",
+    "reinforcement-learning"
+  ],
+  "paper_id": "2364bcd01d4479a8847e6dbf",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.06122v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.06122v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.06122",
+  "source_sha256": "164e969dee249a7736019efcc6d49f4fe07014ee0a98a2745d5eb70199db7544",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "COVR improves visual reinforcement learning",
+    "key_findings": "COVR achieves strong performance across various challenging visual control tasks"
+  }
+}

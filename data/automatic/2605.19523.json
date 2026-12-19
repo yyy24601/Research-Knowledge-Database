@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2605.19523",
+  "doi": null,
+  "title": "Investigating Cross-Modal Skill Injection: Scenarios, Methods, and Hyperparameters",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "21c59aad8f2fd77516fd9fdb",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.19523v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.19523v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.19523",
+  "source_sha256": "9b1b37abdbaaea7937443b482d47ec1b58f565ada642c9835a2bc88fa3c1710b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A systematic and quantitative analysis of cross-modal skill injection.",
+    "research_problem": "cross-modal skill injection",
+    "research_question": "A systematic and quantitative analysis of the applicability and methodology of cross-modal skill injection",
+    "motivation": "to improve vision-language models",
+    "conclusion": "A systematic and quantitative analysis of cross-modal skill injection",
+    "key_insight": "Cross-modal skill injection",
+    "methodology": "Cross-modal skill injection"
+  }
+}

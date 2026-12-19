@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2506.12913",
+  "doi": null,
+  "title": "Jailbreak Transferability Emerges from Shared Representations",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "21f2b8575fccf17906bbfdde",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2506.12913v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.12913v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.12913",
+  "source_sha256": "7e1f8db220b335dac82de830f59b7f71ab60782dca6da5e2dc9a2bdd27fb312a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To understand why transfer is possible",
+    "methodology": "A systematic analysis of the transferability patterns of different types of jailbreaks."
+  }
+}

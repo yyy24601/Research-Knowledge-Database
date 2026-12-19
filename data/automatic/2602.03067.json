@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2602.03067",
+  "doi": null,
+  "title": "FlashSinkhorn: IO-Aware Entropic Optimal Transport on GPU",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "distribution-alignment"
+  ],
+  "paper_id": "2316cd4c329fd5217c184411",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.03067v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.03067v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.03067",
+  "source_sha256": "c6bf7ea213915f3c0f3994f81e768b659a1d167e5379d7f4ca7283039666aa7e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "IO-aware EOT solver",
+    "research_gap": "IO-aware EOT solver"
+  }
+}

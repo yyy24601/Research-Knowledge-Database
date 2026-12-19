@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2602.07616",
+  "doi": null,
+  "title": "SERE: Similarity-based Expert Re-routing for Efficient Batch Decoding in MoE Models",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "23691f9b819214d95efb1fbc",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.07616v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.07616v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.07616",
+  "source_sha256": "1718b2d7df28aac1c14f30db9e4fbf13f0c602e1640ec8ff64a8c4d1a7931161",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to address the fundamental tension between batch decoding and expert sparsity",
+    "novelty": "SERE achieves up to 2.0x speedup with minimal quality loss",
+    "conclusion": "SERE achieves up to 2.0x speedup with minimal quality loss",
+    "key_findings": "SERE achieves up to 2.0x speedup with minimal quality loss"
+  }
+}

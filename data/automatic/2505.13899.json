@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2505.13899",
+  "doi": null,
+  "title": "Causes and Consequences of Representational Similarity in Machine Learning Models",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "1fe370d26614406e858a17c8",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2505.13899v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.13899v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.13899",
+  "source_sha256": "6dd5a92a8573672880cbf37c8c6452c5256287e29e0c4de26214f52ec46f5bf7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A study of how two factors - task overlap and task overlap - influence downstream model similarity.",
+    "motivation": "To advance this line of inquiry",
+    "conclusion": "The strongest effect of task and dataset overlap is combining them.",
+    "methodology": "A study of two factors - dataset overlap and task overlap",
+    "key_findings": "A stronger effect of task and dataset overlap"
+  }
+}

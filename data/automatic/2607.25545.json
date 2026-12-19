@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2607.25545",
+  "doi": null,
+  "title": "OrthKD: Extracting Generalized Clinical Knowledge from Heterogeneous Teachers for Lightweight Deployment",
+  "year": 2026,
+  "venue": "IJCAI",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-compression"
+  ],
+  "paper_id": "211f28ad225e1bfef5c04ac5",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2607.25545v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.25545v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.25545",
+  "source_sha256": "fb90ae117e1510144e57cbbc45f77203caf32b96c3cf32c43b66729c28deaa08",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To improve the accuracy and reliability of DR screening models"
+  }
+}

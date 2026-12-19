@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2602.21204",
+  "doi": null,
+  "title": "Test-Time Training with KV Binding Is Secretly Linear Attention",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "21c4dbd2cf162d72c5eb9ecb",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.21204v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.21204v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.21204",
+  "source_sha256": "e4284622a8a4fc985b6184060eb24c806d6753eb4d6a9e734f418e60a7d05539",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "Learning linear attention with enhanced representational capacity",
+    "key_findings": "Learning linear attention with enhanced representational capacity"
+  }
+}

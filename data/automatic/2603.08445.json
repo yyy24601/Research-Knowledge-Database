@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2603.08445",
+  "doi": null,
+  "title": "Alfa: Attentive Low-Rank Filter Adaptation for Structure-Aware Cross-Domain Personalized Gaze Estimation",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "domain-adaptation",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "256108c9509a223d1c97157e",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.08445v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.08445v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.08445",
+  "source_sha256": "e7a7061bc751476bb73fdb3c0bc64985194fa101272946aeae2910a86cabaf32",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Attentive Low-Rank Filter Adaptation",
+    "research_question": "Attentive Low-Rank Filter Adaptation",
+    "key_insight": "Attentive Low-Rank Filter Adaptation",
+    "contributions": "Attentive Low-Rank Filter Adaptation",
+    "key_findings": "Attentive Low-Rank Filter Adaptation"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2505.11166",
+  "doi": null,
+  "title": "SoLoPO: Unlocking Long-Context Capabilities in LLMs via Short-to-Long Preference Optimization",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "26079def0afafa21197cb528",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2505.11166v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.11166v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.11166",
+  "source_sha256": "026e82ee983bdec43ac1b66e11ba3e2376b779e1067ad3b995cd6c63aff857a7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Long-context preference optimization",
+    "research_question": "A framework called textbfShtextbfort-to-textbfLong textbfPreference textbf",
+    "motivation": "A framework for long-context preference optimization",
+    "novelty": "The framework textbfShtextbfort-to-textbfLong textbfPreference textbf",
+    "conclusion": "We propose a framework named textbfShtextbfort-to-textbfLong textbfPreference",
+    "research_gap": "Insufficient long-context alignment",
+    "key_insight": "A framework named textbfShtextbfort-to-textbfLong textbfPreference textbf",
+    "contributions": "A framework for long-context preference optimization",
+    "methodology": "A framework named textbfShtextbfort-to-textbfLong textbfPreference textbf"
+  }
+}

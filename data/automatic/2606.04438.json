@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2606.04438",
+  "doi": null,
+  "title": "LoopMoE: Unifying Iterative Computation with Mixture-of-Experts for Language Modeling",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "1fb79c429785ebd9d4616791",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.04438v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.04438v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.04438",
+  "source_sha256": "8ad306d29784d26ecbe218d6014b83ae865038103183e21cdb259b36f5a4f3c7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "LoopMoE integrates sparse routing with iterative weight-shared computation",
+    "conclusion": "LoopMoE is a promising architecture for scalable looped language models."
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2605.10603",
+  "doi": null,
+  "title": "Segment Anything with Robust Uncertainty-Accuracy Correlation",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "25f4efe53b822bf89425d100",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.10603v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.10603v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.10603",
+  "source_sha256": "1026002dd1736eab61745b2aa05765a9f07752415b1b9fa44b3889902d84cc2a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Segment Anything with Robust Uncertainty-Accuracy Correlation",
+    "research_question": "Segment Anything with Robust Uncertainty-Accuracy Correlation",
+    "novelty": "Segment Anything with Robust Uncertainty-Accuracy Correlation",
+    "conclusion": "Segment Anything with Robust Uncertainty-Accuracy Correlation",
+    "key_insight": "Segment Anything with Robust Uncertainty-Accuracy Correlation",
+    "contributions": "Segment Anything with Robust Uncertainty-Accuracy Correlation",
+    "methodology": "Segment Anything with Robust Uncertainty-Accuracy Correlation",
+    "key_findings": "Segment Anything with Robust Uncertainty-Accuracy Correlation"
+  }
+}

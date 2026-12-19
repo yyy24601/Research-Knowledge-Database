@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2601.11440",
+  "doi": null,
+  "title": "GenDA: Generative Data Assimilation on Complex Urban Areas via Classifier-Free Diffusion Guidance",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "24639a90781761b5021aefc6",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.11440v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.11440v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.11440",
+  "source_sha256": "b7024b35fdf4a63a45aca0ff9fb2f5f6ff00ee0c0b47d400f3b0a2f46b4bf38f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A generative data assimilation framework for urban wind flow reconstruction.",
+    "motivation": "A generative data assimilation framework for environmental monitoring",
+    "novelty": "GenDA reduces RRMSE by 25-57% and increases the structural similarity index by 23-33% across the tested meshes"
+  }
+}

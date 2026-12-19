@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2608.30609",
+  "doi": "10.18653/2026.emnlp-industry.255",
+  "title": "Reading the News: Adapting Large Language Models to Swedish Journalism Through Continued Pre-Training",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "20ef14794bb488f05cb885d6",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2608.30609v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.30609v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.30609",
+  "source_sha256": "cc62a4a6244119f4ae9a2fd176ce0fb4b5785fd99d92365d43a6fbba7b4b04d6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Adapting large language models to Swedish journalism",
+    "research_question": "Adapting large language models to Swedish journalism",
+    "motivation": "to improve the adaptation efficacy of large language models",
+    "key_insight": "A novel domain-specific benchmark",
+    "methodology": "Continued pre-training for adapting large language models to Swedish journalism"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2602.07671",
+  "doi": null,
+  "title": "Federated Learning with Profile Mapping under Distribution Shifts and Drifts",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "21a28a922e93db35b5dfe39d",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.07671v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.07671v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.07671",
+  "source_sha256": "239b60426b20c8fdd3b1e7e3877547dc951ef327d3afa7b0b536a40096359c19",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We introduce Feroma, a novel FL framework that explicitly handles distribution shift and distribution drift without relying on client or cluster identity.",
+    "novelty": "Feroma improves performance and stability under dynamic data heterogeneity conditions",
+    "key_findings": "Feroma improves performance and stability under dynamic data heterogeneity conditions"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2601.03969",
+  "doi": null,
+  "title": "Anti-Length Shift: Dynamic Outlier Truncation for Training Efficient Reasoning Models",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "20a57d1ee16f38bdde15090a",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.03969v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.03969v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.03969",
+  "source_sha256": "d4e420571401b08170330a281404aa41feade4384e72a67485725bf57288c1e0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a training-time intervention that selectively suppresses redundant tokens during training.",
+    "motivation": "To address the length shift phenomenon",
+    "conclusion": "DOT is a training-time intervention that selectively suppresses redundant tokens."
+  }
+}

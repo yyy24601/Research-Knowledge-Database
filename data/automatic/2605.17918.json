@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2605.17918",
+  "doi": null,
+  "title": "Domain Transfer Becomes Identifiable via a Single Alignment",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "transfer-learning"
+  ],
+  "paper_id": "1f4ed744f4a630d6c7950ade",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.17918v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.17918v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.17918",
+  "source_sha256": "8aa5ba9fcb4f56560de9f3965dd258e0ef7678f1175f3edee5b053c98806fbb1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new way to identify ground truth transfer using a Jacobian sparsity regularizer.",
+    "research_question": "We develop an alternative route to DT identifiability",
+    "motivation": "to identify ground truth transfer",
+    "novelty": "Identifiability of domain transfer",
+    "contributions": "Identifiability of domain transfer"
+  }
+}
