@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2604.23623",
+  "doi": null,
+  "title": "Tandem: Riding Together with Large and Small Language Models for Efficient Reasoning",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "transfer-learning"
+  ],
+  "paper_id": "8ebbf00a5fc753584d205009",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2604.23623v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.23623v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.23623",
+  "source_sha256": "b3806656ae03a52ab26bced65660a2132fdb2a9454d35a002fb1ffe3b102ac03",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Tandem is a collaborative framework that synergizes large and small language models to achieve high-quality reasoning with significantly reduced computational cost.",
+    "motivation": "to achieve high-quality reasoning with significantly reduced computational cost"
+  }
+}

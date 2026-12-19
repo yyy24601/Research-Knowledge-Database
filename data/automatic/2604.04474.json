@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2604.04474",
+  "doi": null,
+  "title": "MAVEN: A Mesh-Aware Volumetric Encoding Network for Simulating 3D Flexible Deformation",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "88ab9fcc1aab36c61d0ea273",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2604.04474v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.04474v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.04474",
+  "source_sha256": "2e19bb2be00365bef35f9e113419273dd317ec0ce02eeb3912af5aeb7676f8da",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "MAVEN is a mesh-aware volumetric encoding network for simulating 3D flexible deformation.",
+    "motivation": "A mesh-aware volumetric encoding network for simulating 3D flexible deformation"
+  }
+}

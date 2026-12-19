@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2602.05495",
+  "doi": null,
+  "title": "Transport and Merge: Cross-Architecture Merging for Large Language Models",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "distribution-alignment",
+    "model-merging"
+  ],
+  "paper_id": "8951dcb4a68ba31510a3c096",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.05495v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.05495v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.05495",
+  "source_sha256": "c3c34b67cf259f9efc18ad4bce833dac9a6d732c7c27e40da0b0b0d18c336331",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a cross-architecture merging framework based on optimal transport that aligns activations to infer cross-neuron correspondences between heterogeneous models.",
+    "key_findings": "OT-based model merging"
+  }
+}

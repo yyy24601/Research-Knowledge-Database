@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2601.20687",
+  "doi": null,
+  "title": "Positive-Unlabeled Reinforcement Learning Distillation for On-Premise Small Models",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "8e6928b4eb8cf39485a0538c",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.20687v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.20687v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.20687",
+  "source_sha256": "0bc13029567fd988aea4555247f599c9a3785604dca2e977a51c0d9b37a4553e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A positive-unlabeled RL distillation method for on-premise small-model deployment",
+    "motivation": "to bridge the gap between supervised fine-tuning and reinforcement learning alignment",
+    "contributions": "A positive-unlabeled RL distillation method for on-premise small-model deployment"
+  }
+}

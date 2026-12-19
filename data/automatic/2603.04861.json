@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2603.04861",
+  "doi": null,
+  "title": "Causally Robust Reward Learning from Reason-Augmented Preference Feedback",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "distribution-alignment"
+  ],
+  "paper_id": "8964e84253961225ba823b37",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.04861v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.04861v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.04861",
+  "source_sha256": "bf9846d8b463da4d325b56670f1c5524589dc41b3300a862f93e0f961e52a883",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "ReCouPLe uses natural language rationales to provide the missing causal signal"
+  }
+}

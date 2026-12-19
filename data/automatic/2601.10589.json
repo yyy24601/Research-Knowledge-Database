@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2601.10589",
+  "doi": null,
+  "title": "Be Your Own Red Teamer: Safety Alignment via Self-Play and Reflective Experience Replay",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "884193b3f995825339c54272",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.10589v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.10589v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.10589",
+  "source_sha256": "83531c2e3f3c3d0b37de791cbfa1b69c079307bc053329a2b495628a413f3c2f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "key_findings": "Safety Self- Play (SSP)"
+  }
+}

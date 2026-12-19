@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2606.06178",
+  "doi": "10.24963/ijcai.2026/673",
+  "title": "Learning to Route LLMs from Implicit Cost-Performance Preferences via Meta-Learning",
+  "year": 2026,
+  "venue": "IJCAI",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "88d56ba12f7f5949f7af4ec0",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.06178v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.06178v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.06178",
+  "source_sha256": "3ef34eba361f0dc304f678800b911f7e6b299eb2a1230704348a66dfb7246ca0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to address the trade-off between performance and cost"
+  }
+}

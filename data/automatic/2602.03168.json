@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2602.03168",
+  "doi": null,
+  "title": "Online Conformal Prediction via Universal Portfolio Algorithms",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "883b93dfeddb43db1d368b7d",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.03168v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.03168v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.03168",
+  "source_sha256": "171033571de08bc898d0e2280b4e4e36124196d6f2866b1e9ba550d660f83eef",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a general regret-to-coverage theory for online conformal prediction based on the $(1-)$-pinball loss.",
+    "key_insight": "General regret-to-coverage theory"
+  }
+}

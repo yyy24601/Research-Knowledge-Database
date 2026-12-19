@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2602.01522",
+  "doi": null,
+  "title": "When Is Rank-1 Enough? Geometry-Guided Initialization for Parameter-Efficient Fine-Tuning",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "8cccb4db7a15f0c12991514f",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.01522v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.01522v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.01522",
+  "source_sha256": "2c8a25b7c13671695e0a7b91343caf651f3553602739ae4274464cce4513086f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Gauge-aware initialization of rank-1 LoRA"
+  }
+}

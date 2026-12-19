@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2606.21973",
+  "doi": null,
+  "title": "SPOTR: Spatio-temporal Pooling One-Token Reconstruction for Universal Physiological Signal Self-supervised Learning",
+  "year": 2026,
+  "venue": "IJCAI",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "8d30e20ebb428a5a10dad2ac",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.21973v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.21973v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.21973",
+  "source_sha256": "03d53092a3a6bbaf3f7976b8234434a3647515d136e4d59c9187258558014505",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "SPOTR is a compress-reconstruct pretraining framework for physiological signals.",
+    "novelty": "SPOTR outperforms the strongest baseline under linear probing",
+    "key_findings": "SPOTR outperforms the strongest baseline under linear probing"
+  }
+}

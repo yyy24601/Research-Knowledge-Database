@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2603.05881",
+  "doi": null,
+  "title": "Confidence Before Answering: A Paradigm Shift for Efficient LLM Uncertainty Estimation",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "reinforcement-learning",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "886f836c21c0f19abdf28d8a",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.05881v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.05881v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.05881",
+  "source_sha256": "90ec0991f45a2168e4bcc792a484f2439900af8911b15f9b6003164a3db44f1a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "CoCA enables stable joint optimization and avoids reward hacking",
+    "conclusion": "CoCA enables stable joint optimization and avoids reward hacking",
+    "key_findings": "CoCA optimizes confidence calibration and answer accuracy via segmented credit assignment."
+  }
+}

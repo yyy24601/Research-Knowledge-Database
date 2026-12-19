@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2509.21504",
+  "doi": null,
+  "title": "Discovering alternative solutions beyond the simplicity bias in recurrent neural networks",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "885845fff754a3096db8922d",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2509.21504v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.21504v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.21504",
+  "source_sha256": "6f923cba926e634e71f6a275b902cf90e366ddf42c72d7598f68e06f17abb1bd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Iterative Neural Similarity Deflation (INSD) is a simple method to break the inductive bias of task-trained neural networks.",
+    "research_problem": "Iterative Neural Similarity Deflation",
+    "research_question": "Iterative Neural Similarity Deflation",
+    "motivation": "Iterative Neural Similarity Deflation",
+    "novelty": "Iterative Neural Similarity Deflation",
+    "conclusion": "Iterative Neural Similarity Deflation",
+    "key_insight": "Iterative Neural Similarity Deflation",
+    "contributions": "Iterative Neural Similarity Deflation",
+    "methodology": "Iterative Neural Similarity Deflation",
+    "key_findings": "Iterative Neural Similarity Deflation"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2603.23919",
+  "doi": null,
+  "title": "Uncertainty-Aware Vision-based Risk Object Identification via Conformal Risk Tube Prediction",
+  "year": 2026,
+  "venue": "ICRA",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "8d39ce376d141cc82a20b958",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.23919v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.23919v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.23919",
+  "source_sha256": "4d028e3d47f5199503df4fbe44d69e30967c7a8cf105c531ab2089a8e10a75c2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Conformal Risk Tube Prediction improves vision-ROI robustness and downstream performance.",
+    "research_problem": "Conformal Risk Tube Prediction",
+    "research_question": "Conformal Risk Tube Prediction",
+    "motivation": "to improve vision-ROI robustness and downstream performance",
+    "novelty": "Conformal Risk Tube Prediction",
+    "conclusion": "Conformal Risk Tube Prediction improves vision-ROI robustness and downstream performance",
+    "research_gap": "Conformal Risk Tube Prediction",
+    "key_insight": "Conformal Risk Tube Prediction",
+    "contributions": "Conformal Risk Tube Prediction",
+    "methodology": "Conformal Risk Tube Prediction",
+    "key_findings": "Conformal Risk Tube Prediction"
+  }
+}

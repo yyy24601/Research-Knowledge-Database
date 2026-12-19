@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2602.05596",
+  "doi": null,
+  "title": "TOLEBI: Learning Fault-Tolerant Bipedal Locomotion via Online Status Estimation and Fallibility Rewards",
+  "year": 2026,
+  "venue": "ICRA",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "8c4076ef3c271c2f46ea450d",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.05596v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.05596v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.05596",
+  "source_sha256": "6067315eb1af58cac8b51faf6296faf5f739a04218920cd71247347b55d874c5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A faulT-tOlerant Learning framework for bipedal locomotion",
+    "motivation": "to foster the development of efficient learning methods in this field",
+    "conclusion": "TOLEBI provides the first learning-based fault-tolerant framework for bipedal locomotion",
+    "research_gap": "A faulT-tOlerant Learning framEwork for Bipedal locomotIon",
+    "key_findings": "A faulT-tOlerant Learning framEwork for Bipedal locomotIon"
+  }
+}

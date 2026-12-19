@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2608.24492",
+  "doi": null,
+  "title": "When Do Supervised UQ Ensembles Improve LLM Hallucination Detection? A Robustness Study",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "transfer-learning"
+  ],
+  "paper_id": "8d7dac993f409524d8f88fe4",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2608.24492v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.24492v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.24492",
+  "source_sha256": "d61814f5d9a8a6f40aea9d39e3db3fddf7dc79bd2e856bbafade87d8a50a7312",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "Robustness analysis of large language models",
+    "motivation": "A supervised ensembling framework for hallucination detection",
+    "contributions": "Robustness analysis of supervised ensembles for hallucination detection",
+    "key_findings": "Robustness analysis of supervised ensembles"
+  }
+}

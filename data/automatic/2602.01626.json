@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2602.01626",
+  "doi": null,
+  "title": "Toward Enhancing Representation Learning in Federated Multi-Task Settings",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "multi-task-learning",
+    "representation-learning",
+    "self-supervised-learning"
+  ],
+  "paper_id": "8a86bb6688e4590983f1818e",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.01626v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.01626v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.01626",
+  "source_sha256": "aa031977b98c7b71f12666228d99e6d3b0d7cbed18bd5f07f5ff234a50bb680c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to learn a shared representation space across tasks",
+    "key_findings": "Muscle loss can effectively capture dependencies across tasks"
+  }
+}

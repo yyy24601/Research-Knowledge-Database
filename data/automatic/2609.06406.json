@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2609.06406",
+  "doi": null,
+  "title": "Hierarchical Wasserstein Merging for Multi-Domain Multi-Task Learning: From Specialists to a Generalist",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "model-merging",
+    "multi-task-learning"
+  ],
+  "paper_id": "89cccc7f348a5916cd73202d",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2609.06406v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.06406v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.06406",
+  "source_sha256": "502b5e2573b4ee70a061cb229f6609116a461144a64c12bd01b1d537fa4b119f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To address the geometric structure of latent representation distributions across domains and tasks"
+  }
+}

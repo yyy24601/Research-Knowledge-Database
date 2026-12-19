@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2602.03214",
+  "doi": null,
+  "title": "FARTrack: Fast Autoregressive Visual Tracking with High Performance",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-compression"
+  ],
+  "paper_id": "8c88bf1b64da225c8d59dab8",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.03214v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.03214v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.03214",
+  "source_sha256": "d11d0e1fb9996a821ba35c1c4703d48f69eb65cbe51cc19cc22c43aac23e81be",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "FARTrack is a Fast Auto-Regressive Tracking framework that optimizes the model's inference speed while minimizing the time-consuming task-specific task-specific token optimization.",
+    "conclusion": "FARTrack demonstrates outstanding speed and competitive performance",
+    "key_findings": "FARTrack demonstrates outstanding speed and competitive performance"
+  }
+}

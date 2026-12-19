@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2606.01885",
+  "doi": null,
+  "title": "Divide and Conquer: Reliable Multi-View Evidential Learning for Deepfake Detection",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "8b9e1ed563815e198139151d",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.01885v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.01885v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.01885",
+  "source_sha256": "dd3ca80ce63f310e9365523a637194e53f05e926bceef90ace3253b72acf3531",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to address the Semantic Masking Effect",
+    "key_insight": "Divide-and-Conquer Multi-View Evidential Learning",
+    "methodology": "Divide-and-Conquer Multi-View Evidential Learning"
+  }
+}

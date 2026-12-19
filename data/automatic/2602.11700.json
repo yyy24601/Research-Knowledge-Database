@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2602.11700",
+  "doi": null,
+  "title": "TabSieve: Explicit In-Table Evidence Selection for Tabular Prediction",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "8b28840a711d095c331bb2f7",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.11700v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.11700v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.11700",
+  "source_sha256": "e8661ad775cedf4969b0db36c18f780013fc6d720703034dfa351e1b6497d3d6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To address the challenge of brittle inference and LLM-based prompting.",
+    "conclusion": "TabSieve improves performance across shot budgets",
+    "contributions": "TabSieve improves performance across shot budgets",
+    "key_findings": "TabSieve consistently improves performance across shot budgets"
+  }
+}

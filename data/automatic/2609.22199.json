@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2609.22199",
+  "doi": null,
+  "title": "Improving Parameter Utilization by Sharing Neural Experts Across Layers in Transformers",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "8a0f1c8bc77985164e3562f4",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2609.22199v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.22199v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.22199",
+  "source_sha256": "2c9bf647697b4c5ee4ab8035c3f690afa4f5c2968d6d1df64073454d4110b8e5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "CS-MoE is a novel transformer architecture featuring cross-layer expert sharing to address inter-layer parameter redundancy."
+  }
+}

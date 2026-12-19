@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2608.12332",
+  "doi": null,
+  "title": "Can Spectral-Clipping Enable Better Learning While Forgetting Less for Low-Rank Adaptation?",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "8de4f6823be11d9ec387821c",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2608.12332v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.12332v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.12332",
+  "source_sha256": "86d6d22dd55808982866bc852fe9b2128b6c69b66fff6d7eddb62e7b4d41be77",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve downstream performance"
+  }
+}

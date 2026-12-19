@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2601.17223",
+  "doi": null,
+  "title": "Beyond Outcome Verification: Verifiable Process Reward Models for Structured Reasoning",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "8d6da7a92e5cb792ca4c5769",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.17223v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.17223v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.17223",
+  "source_sha256": "cb4248bdaf64c8d02e13f15163cb97699c447a129806a90da9b5cd5fb6ae7c23",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Verifiable Process Reward Models",
+    "research_question": "Verifiable Process Reward Models",
+    "motivation": "Verifiable Process Reward Models",
+    "novelty": "Verifiable Process Reward Models",
+    "research_gap": "Verifiable Process Reward Models",
+    "key_insight": "Verifiable Process Reward Models",
+    "contributions": "Verifiable Process Reward Models",
+    "methodology": "Verifiable Process Reward Models",
+    "key_findings": "Verifiable Process Reward Models"
+  }
+}

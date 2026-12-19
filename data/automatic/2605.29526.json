@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2605.29526",
+  "doi": null,
+  "title": "Temporal Motif-aware Graph Test-time Adaptation for OOD Blockchain Anomaly Detection",
+  "year": 2026,
+  "venue": "IJCAI",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "8ba11b187ae5ba9ba3879572",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.29526v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.29526v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.29526",
+  "source_sha256": "998709e0d2a48dd6f66b464771be9225a4160a980e2552552c80bf51202f2be8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel framework for Graph Anomaly Detection on blockchains.",
+    "motivation": "A novel framework for Graph Anomaly Detection"
+  }
+}

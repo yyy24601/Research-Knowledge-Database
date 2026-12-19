@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2601.18296",
+  "doi": null,
+  "title": "Temp-R1: A Unified Autonomous Agent for Complex Temporal KGQA via Reverse Curriculum Reinforcement Learning",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "8da17f8d2011986edb5e9aa5",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.18296v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.18296v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.18296",
+  "source_sha256": "e70ebb5732fa1c72d5d3fd37b9aa3abcb36d95187bb2825b953f4040eb206b90",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to train a new paradigm for autonomous temporal reasoning agents"
+  }
+}

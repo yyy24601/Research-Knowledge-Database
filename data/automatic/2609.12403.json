@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2609.12403",
+  "doi": null,
+  "title": "Beyond ID Embeddings: Process-Grounded Language Modeling for Cognitive Diagnosis",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning",
+    "self-supervised-learning"
+  ],
+  "paper_id": "8926357605661160e6954585",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2609.12403v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.12403v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.12403",
+  "source_sha256": "627a50f6a3248406163d7d672668a8cd2151cce226fffb2b501a08d7fe6506a7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A framework for predicting latent knowledge states",
+    "research_question": "A framework for predicting latent knowledge states",
+    "motivation": "A framework for predicting latent knowledge states",
+    "novelty": "A framework for predicting latent knowledge states",
+    "research_gap": "A framework for predicting latent knowledge states",
+    "contributions": "A framework for predicting latent knowledge states"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2605.24862",
+  "doi": null,
+  "title": "Unifying Value Alignment and Assignment in Cross-Domain Offline Reinforcement Learning with Heterogeneous Datasets",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-learning"
+  ],
+  "paper_id": "8a7c7230fdaa6b5666bc4c2f",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.24862v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.24862v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.24862",
+  "source_sha256": "20bd1701265f692597da613af4ed4e1efa25790f6e83848e18b1fcb7cbc052fe",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "V2A integrates dynamics alignment, value alignment, and value assignment",
+    "contributions": "V2A integrates dynamics alignment, value alignment, and value assignment",
+    "key_findings": "V2A integrates dynamics alignment, value alignment, and value assignment"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2601.13422",
+  "doi": null,
+  "title": "TrustEnergy: A Unified Framework for Accurate and Reliable User-level Energy Usage Prediction",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "8ab3e61222102be5325b4ff5",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.13422v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.13422v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.13422",
+  "source_sha256": "42f22d8493e170507a8c484ed826c838365cef9ce8027b570dc374bc583f5272",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve user-level energy usage prediction"
+  }
+}

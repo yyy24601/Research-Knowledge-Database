@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2606.00494",
+  "doi": null,
+  "title": "ProjQ: Project-and-Quantize for Adapter-Aware LLM Compression",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "8a33d4def62781e403469fd3",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.00494v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.00494v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.00494",
+  "source_sha256": "e34d8a152e3e45f9345c8a4c00a6e1808e5faa91f108ed5921a08342b0b6cf5c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve language modeling"
+  }
+}

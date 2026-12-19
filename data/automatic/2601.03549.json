@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2601.03549",
+  "doi": null,
+  "title": "FEA-SLT: A Gloss-Free End-to-End Framework for Facial-Expression-Aware Sign Language Translation",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "transfer-learning"
+  ],
+  "paper_id": "8e6818ffa8796e569ee5be24",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.03549v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.03549v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.03549",
+  "source_sha256": "6eb81da086849fed7c7bae3c89e615e3613450b72ab37d1944be5517c65d47f2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "FEA-SLT (**Facial-**E**xpression-**A**ware **Sign **Language **T**ranslation) is a gloss-free end-to-end"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2605.04700",
+  "doi": null,
+  "title": "Sparse Tokens Suffice: Jailbreaking Audio Language Models via Token-Aware Gradient Optimization",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "gradient-conflict"
+  ],
+  "paper_id": "8cd49ad1c3e339df2fb8d5c6",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.04700v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.04700v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.04700",
+  "source_sha256": "be0e18d65d5dd33725facec98eaf72fdcf9975d4ff5341c4fbac968392ec4c5d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Token-Aware Gradient Optimization",
+    "motivation": "Token-Aware Gradient Optimization",
+    "novelty": "Token-Aware Gradient Optimization",
+    "conclusion": "Token-Aware Gradient Optimization (TAGO)",
+    "key_insight": "Token-Aware Gradient Optimization",
+    "contributions": "Token-Aware Gradient Optimization",
+    "methodology": "Token-Aware Gradient Optimization"
+  }
+}

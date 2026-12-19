@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2602.05667",
+  "doi": null,
+  "title": "Accelerating Benchmarking of Functional Connectivity Modeling via Structure-aware Core-set Selection",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "8c70213cd56b7a62810a06ec",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.05667v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.05667v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.05667",
+  "source_sha256": "8aa0f51c772a514130ad2b06444dfdf7faf3a99ac295901d7ef26c34a410d770",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Structure-aware Contrastive Learning for Core-set Selection",
+    "research_problem": "Structure-aware Contrastive Learning for Core-set Selection",
+    "novelty": "Structure-aware Contrastive Learning for Core-set Selection",
+    "research_gap": "state-of-the-art core-set selection methods",
+    "key_insight": "Structure-aware Contrastive Learning for Core-set Selection",
+    "contributions": "Structure-aware Contrastive Learning for Core-set Selection",
+    "methodology": "Structure-aware Contrastive Learning for Core-set Selection",
+    "key_findings": "Structure-aware Contrastive Learning for Core-set Selection"
+  }
+}

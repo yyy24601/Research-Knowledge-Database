@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2509.07945",
+  "doi": null,
+  "title": "One Model for All Tasks: Leveraging Efficient World Models in Multi-Task Planning",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "gradient-conflict"
+  ],
+  "paper_id": "8d920a6ed270936b88613b0c",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2509.07945v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.07945v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.07945",
+  "source_sha256": "8a0e99321f815864bf0a34ddad354dc247e872bc9fbaf3385cf34b400618c761",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a Mixture-of-Experts architecture for multi-task multi-task learning.",
+    "research_problem": "A mixture-of-experts architecture",
+    "research_question": "We address gradient conflicts",
+    "motivation": "to address gradient conflicts and loss of model plasticity",
+    "novelty": "A Mixture-of-Experts architecture",
+    "conclusion": "We propose a Mixture-of-Experts architecture as the most effective approach to mitigate gradient conflicts",
+    "research_gap": "a Mixture-of-Experts architecture",
+    "key_insight": "A Mixture-of-Experts architecture",
+    "contributions": "We address gradient conflicts and loss of model plasticity",
+    "methodology": "Mixture-of-Experts architecture"
+  }
+}

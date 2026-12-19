@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2601.23207",
+  "doi": null,
+  "title": "Learning to Execute Graph Algorithms Exactly with Graph Neural Networks",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "8e557f9ece3dfe0dfd7502f6",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.23207v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.23207v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.23207",
+  "source_sha256": "bc57120f5b9e6230cea65758c826334e5f7e342c103016b543b2dc471de7d287",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We train a multi-layer ensemble of multi-layer perceptrons to execute the local instructions of a single node.",
+    "research_problem": "We prove exact learnability results for graph neural networks under bounded-degree and finite-precision constraints.",
+    "research_question": "We prove exact learnability results for graph neural networks under bounded-degree and finite-precision constraints.",
+    "motivation": "to prove learnability results for graph neural networks",
+    "novelty": "We prove exact learnability results for graph neural networks under bounded-degree and finite-precision constraints.",
+    "conclusion": "We prove exact learnability results for graph neural networks under bounded-degree and finite-precision constraints.",
+    "key_insight": "We train an ensemble of multi-layer perceptrons to execute the local instructions of a single node.",
+    "contributions": "We prove exact learnability results for graph neural networks under bounded-degree and finite-precision constraints",
+    "key_findings": "We prove exact learnability results for graph neural networks under bounded-degree and finite-precision constraints."
+  }
+}

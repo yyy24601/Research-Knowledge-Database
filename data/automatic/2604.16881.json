@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2604.16881",
+  "doi": null,
+  "title": "Incentivizing Parametric Knowledge via Reinforcement Learning with Verifiable Rewards for Cross-Cultural Entity Translation",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "8a2da8c886cb56d4d402fee9",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2604.16881v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.16881v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.16881",
+  "source_sha256": "00192998116b07a825d7f1318f5f909cde04782141410513789d023998d0a2fa",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to incentivize the effective use of parametric knowledge",
+    "conclusion": "EA-RLVR improves cross-cultural entity translation accuracy and generalization",
+    "key_findings": "EA-RLVR improves cross-cultural entity translation accuracy and generalization"
+  }
+}

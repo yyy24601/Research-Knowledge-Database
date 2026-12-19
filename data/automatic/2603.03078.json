@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2603.03078",
+  "doi": null,
+  "title": "RAPO: Expanding Exploration for LLM Agents via Retrieval-Augmented Policy Optimization",
+  "year": 2026,
+  "venue": "KDD",
+  "ccf": null,
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "8c7990c44386c39d1b27d550",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.03078v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.03078v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.03078",
+  "source_sha256": "166360ac464e7f88ba952229e4dc841cd82f8e85bafacc5ca92e46061fa7da2f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Retrieval-Augmented Policy Optimization",
+    "motivation": "To improve agentic reasoning",
+    "conclusion": "We propose Retrieval-Augmented Policy Optimization (RAPO) to explicitly expand exploration during training.",
+    "research_gap": "We propose Retrieval-Augmented Policy Optimization (RAPO)",
+    "key_insight": "Retrieval-Augmented Policy Optimization",
+    "contributions": "Retrieval-Augmented Policy Optimization",
+    "methodology": "Retrieval-Augmented Policy Optimization",
+    "key_findings": "We propose Retrieval-Augmented Policy Optimization (RAPO) to explicitly expand exploration during training."
+  }
+}

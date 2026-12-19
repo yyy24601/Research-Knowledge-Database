@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2607.19128",
+  "doi": null,
+  "title": "One Model, Many Graphs: Learning over Attributed Graphs across Heterogeneous Modalities with Vision-Language Models",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "88bfb016f957e1c8ecd2a273",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2607.19128v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.19128v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.19128",
+  "source_sha256": "27dcf2527d7f94f3468e1b688a931ddee553ee22583ee8c4b3fda8ec4e37cd8d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To bridge the gap between graph-structured data and visual representations"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2603.28858",
+  "doi": null,
+  "title": "OptiMer: Optimal Distribution Vector Merging Is Better than Data Mixing for Continual Pre-Training",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "8f01b05097461e45dcfae953",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.28858v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.28858v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.28858",
+  "source_sha256": "96a9dc75d8b6702cb7824294dcda3a6c2ecea871fcd1e40bc847875e37e5140c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "contributions": "OptiMer decouples ratio selection from training"
+  }
+}

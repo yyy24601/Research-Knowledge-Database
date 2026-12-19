@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2606.08814",
+  "doi": null,
+  "title": "STAR: Rethinking MoE Routing as Structure-Aware Subspace Learning",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "8efa0fb3edd1ce43d67484bd",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.08814v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.08814v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.08814",
+  "source_sha256": "84f79ebb822eab93d82b3a92038415cf54815e7df490b7f84f30c4a606381308",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "STAR enables stable expert specialization",
+    "conclusion": "STAR improves routing quality and downstream performance over strong MoE baselines",
+    "key_findings": "STAR improves routing quality and downstream performance over strong MoE baselines"
+  }
+}
