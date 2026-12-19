@@ -56893,5 +56893,105 @@
     "time": 1797688626.9580076,
     "state": "candidate_saved",
     "quality_retries": 0
+  },
+  "2601.10029": {
+    "time": 1797689298.4036052,
+    "retry_at": 1797691098.4036055,
+    "state": "source_temporarily_unavailable"
+  },
+  "2601.06787": {
+    "time": 1797689298.4036078,
+    "retry_at": 1797691098.4036078,
+    "state": "source_temporarily_unavailable"
+  },
+  "2601.09269": {
+    "time": 1797689298.4036088,
+    "retry_at": 1797691098.4036088,
+    "state": "source_temporarily_unavailable"
+  },
+  "2612.13386": {
+    "time": 1797689298.403609,
+    "retry_at": 1797691098.4036093,
+    "state": "source_temporarily_unavailable"
+  },
+  "2502.16840": {
+    "time": 1797689298.4036095,
+    "retry_at": 1797691098.4036098,
+    "state": "source_temporarily_unavailable"
+  },
+  "2605.29726": {
+    "time": 1797689298.4036102,
+    "retry_at": 1797691098.4036105,
+    "state": "source_temporarily_unavailable"
+  },
+  "2606.03290": {
+    "time": 1797689298.4036107,
+    "retry_at": 1797691098.4036107,
+    "state": "source_temporarily_unavailable"
+  },
+  "2605.13151": {
+    "time": 1797689298.403611,
+    "retry_at": 1797691098.4036112,
+    "state": "source_temporarily_unavailable"
+  },
+  "2509.23582": {
+    "time": 1797689298.4036114,
+    "retry_at": 1797691098.4036114,
+    "state": "source_temporarily_unavailable"
+  },
+  "2602.00839": {
+    "time": 1797689298.403612,
+    "retry_at": 1797691098.403612,
+    "state": "source_temporarily_unavailable"
+  },
+  "2509.19078": {
+    "time": 1797689298.4036121,
+    "retry_at": 1797691098.4036121,
+    "state": "source_temporarily_unavailable"
+  },
+  "2508.11205": {
+    "time": 1797689298.4036126,
+    "retry_at": 1797691098.4036126,
+    "state": "source_temporarily_unavailable"
+  },
+  "2602.03352": {
+    "time": 1797689298.4036133,
+    "retry_at": 1797691098.4036133,
+    "state": "source_temporarily_unavailable"
+  },
+  "2601.05547": {
+    "time": 1797689298.4036138,
+    "retry_at": 1797691098.4036138,
+    "state": "source_temporarily_unavailable"
+  },
+  "2602.06038": {
+    "time": 1797689298.4036143,
+    "retry_at": 1797691098.4036143,
+    "state": "source_temporarily_unavailable"
+  },
+  "2601.05656": {
+    "time": 1797689298.4036145,
+    "retry_at": 1797691098.4036145,
+    "state": "source_temporarily_unavailable"
+  },
+  "2608.30005": {
+    "time": 1797689298.4036148,
+    "retry_at": 1797691098.4036148,
+    "state": "source_temporarily_unavailable"
+  },
+  "2510.25983": {
+    "time": 1797689298.4036152,
+    "retry_at": 1797691098.4036152,
+    "state": "source_temporarily_unavailable"
+  },
+  "2605.31580": {
+    "time": 1797689298.4036157,
+    "retry_at": 1797691098.4036157,
+    "state": "source_temporarily_unavailable"
+  },
+  "2601.17858": {
+    "time": 1797689298.403616,
+    "retry_at": 1797691098.4036162,
+    "state": "source_temporarily_unavailable"
   }
 }
