@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2605.04819",
+  "doi": null,
+  "title": "Unsat Core Prediction through Polarity-Aware Representation Learning over Clause-Literal Hypergraphs",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "graph-learning",
+    "representation-learning"
+  ],
+  "paper_id": "740828adfe56aad68a1eb8ae",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.04819v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.04819v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.04819",
+  "source_sha256": "7656e00633e0d80dd8f957c618d2168157b7bd85ac15d0b7c0636c13af49975d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "polarity-aware representation learning framework over clause-literal hypergraphs",
+    "motivation": "A polarity-aware representation learning framework over clause-literal hypergraphs",
+    "research_gap": "A polarity-aware representation learning framework over clause-literal hypergraphs",
+    "key_insight": "polarity-aware representation learning framework",
+    "contributions": "polarity-aware representation learning",
+    "methodology": "polarity-aware representation learning framework"
+  }
+}

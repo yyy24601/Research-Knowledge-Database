@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2602.17342",
+  "doi": null,
+  "title": "From Subtle to Significant: Prompt-Driven Self-Improving Optimization in Test-Time Graph OOD Detection",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "72638fc5fdd7e264ad072033",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.17342v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.17342v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.17342",
+  "source_sha256": "1c7abeef77b7968d05ba87c898e05679b03777c14722f37a199d68444a24a809",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Graph Out-of-Distribution detection",
+    "research_question": "Graph Out-of-Distribution detection",
+    "novelty": "textbfSself-textbfImproving textbfGraph textbfOut-textbfof",
+    "conclusion": "We propose a textbfSself-textbfImproving textbfGraph textbfOut-textbf",
+    "research_gap": "Graph Out-of-Distribution detection",
+    "key_insight": "textbfSself-textbfImproving textbfGraph textbfOut-textbfof",
+    "contributions": "Graph Out-of-Distribution detection",
+    "key_findings": "textbfSself-textbfImproving textbfGraph textbfOut-textbfof"
+  }
+}

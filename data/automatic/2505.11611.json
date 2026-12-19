@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2505.11611",
+  "doi": null,
+  "title": "Signal in the Noise: Polysemantic Interference Transfers and Predicts Cross-Model Influence",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "transferability-estimation"
+  ],
+  "paper_id": "761423d996ba9939671b8df2",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2505.11611v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.11611v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.11611",
+  "source_sha256": "ee3d4a5bb3b5afbbd4fc620e88b6d6423e4b90c1a269d048755c5737455350da",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We map the polysemantic topology of two small models to identify semantically unrelated but interacting features within models.",
+    "motivation": "to map polysemantic topology of two small models"
+  }
+}

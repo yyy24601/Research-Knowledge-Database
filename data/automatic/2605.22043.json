@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2605.22043",
+  "doi": null,
+  "title": "CASE-NET: Deep Spatio-Temporal Representation Learning via Causal Attention and Channel Recalibration for Multivariate Time Series Classification",
+  "year": 2026,
+  "venue": "IJCAI",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "information-theory",
+    "representation-learning"
+  ],
+  "paper_id": "7215eb5ab87756815bb1073a",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.22043v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.22043v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.22043",
+  "source_sha256": "0d61eddd99f3e7ba7f4bd2464ca41626e4d5fce1aced104fca871e2c2e9964bc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a Causal Temporal Encoder Network architecture for structural manifold pre-conditioning.",
+    "research_problem": "Causal Attention and Spatio-temporal Encoder Network",
+    "novelty": "CASE-NET is a structural manifold pre-conditioning architecture designed for structural manifold pre-conditioning.",
+    "conclusion": "CASE-NET is a structural manifold pre-conditioning architecture designed for structural manifold pre-conditioning.",
+    "key_insight": "Causal Attention and Spatio-temporal Encoder Network",
+    "key_findings": "A Causal Temporal Encoder"
+  }
+}

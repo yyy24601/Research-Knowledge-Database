@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2603.08558",
+  "doi": null,
+  "title": "Impact of Connectivity on Laplacian Representations in Reinforcement Learning",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-learning"
+  ],
+  "paper_id": "751832b591e9ed2920cf523f",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.08558v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.08558v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.08558",
+  "source_sha256": "0d3c2e1545994f77237a4f440021ad66d8caf72a4d029631f462b524d9c65c14",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Learning compact state representations in Markov Decision Processes",
+    "methodology": "Learning compact state representations in Markov Decision Processes"
+  }
+}

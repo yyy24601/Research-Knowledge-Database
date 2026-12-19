@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2612.10540",
+  "doi": "10.1109/icra57385.2026.11696227",
+  "title": "X-MOS: A Heterogeneous Cross-LiDAR Generalization Framework for Moving Object Segmentation",
+  "year": 2026,
+  "venue": "ICRA",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-compression"
+  ],
+  "paper_id": "73454d8f7d5755e9a95ca2f9",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2612.10540v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2612.10540v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2612.10540",
+  "source_sha256": "98405781f3bfb00d0ccbf65c631b1f36c6d467d0e254e1a63312e5b5a2cf7717",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "X-MOS is a novel generalization framework based on multi-teacher knowledge distillation.",
+    "motivation": "to achieve cross-sensor generalization"
+  }
+}

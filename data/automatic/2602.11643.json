@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2602.11643",
+  "doi": null,
+  "title": "ViTaS: Visual Tactile Soft Fusion Contrastive Learning for Visuomotor Learning",
+  "year": 2026,
+  "venue": "ICRA",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "768a2043433d339d66141a3a",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.11643v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.11643v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.11643",
+  "source_sha256": "362423f57239cf993516345508bd9ae05afbf7bc13a1a8e5dca54e6987f348cc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the performance of human manipulators",
+    "novelty": "ViTaS significantly outperforms existing baselines",
+    "conclusion": "ViTaS significantly outperforms existing baselines",
+    "methodology": "Soft Fusion Contrastive Learning",
+    "key_findings": "ViTaS significantly outperforms existing baselines"
+  }
+}

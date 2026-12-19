@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2601.20071",
+  "doi": null,
+  "title": "Distributional value gradients for stochastic environments",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "73b15c28b5e307c63dd5f96c",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.20071v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.20071v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.20071",
+  "source_sha256": "f9bf0ec1c98d4c2f3446272fee73ade5f36677db7c3c577b3d8b134f754e4c8e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "We propose a distributional reinforcement learning framework that is based on a global model of reward and transition distributions.",
+    "novelty": "We propose a distributional reinforcement learning framework that is based on a global model of reward and transition distributions.",
+    "conclusion": "We prove that the distributional Bellman operator is a contraction with a unique fixed point",
+    "research_gap": "We propose a distributional reinforcement learning framework that is a contraction with a unique fixed point.",
+    "key_findings": "We propose a distributional reinforcement learning framework that is a contraction with a unique fixed point."
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2601.04411",
+  "doi": null,
+  "title": "Rate or Fate? RLV$^\\varepsilon$R: Reinforcement Learning with Verifiable Noisy Rewards",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "6dee5fb23c9cb5323980f7ac",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.04411v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.04411v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.04411",
+  "source_sha256": "94d6448d7ea2a12ec6e56fef8c252e7074307ece5c404b5005cdd52429c5a767",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Reinforcement learning with verifiable rewards (RLVR)",
+    "motivation": "to explore the dynamics of reinforcement learning with verifiable rewards",
+    "novelty": "Noise primarily rescales convergence time (\"rate, not fate\")",
+    "conclusion": "Noise primarily rescales convergence time (\"rate, not fate\")",
+    "key_insight": "Reinforcement learning with verifiable rewards",
+    "contributions": "Noise primarily rescales convergence time",
+    "key_findings": "Noise primarily rescales convergence time (\"rate, not fate\")"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2606.13061",
+  "doi": null,
+  "title": "LaME: Learning to Think in Latent Space for Multimodal Embedding via Information Bottleneck",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "751d436ca65c1096403ac117",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.13061v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.13061v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.13061",
+  "source_sha256": "14ac8c26d8f860f82cabb491ae6898938fb1452547b243ec78c15a5b0d938718",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "LaME is a novel latent reasoning framework for universal multimodal embedding.",
+    "research_problem": "Latent Reasoning Multimodal Embedding",
+    "motivation": "LaME is a weakly supervised information bottleneck for latent reasoning.",
+    "novelty": "LaME achieves competitive performance, surpassing some explicit CoT methods and 2x faster than latent baselines",
+    "key_findings": "LaME achieves competitive performance, surpassing some explicit CoT methods and 2x faster than latent baselines"
+  }
+}

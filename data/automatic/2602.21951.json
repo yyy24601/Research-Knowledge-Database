@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2602.21951",
+  "doi": null,
+  "title": "RADAR: Reasoning as Discrimination with Aligned Representations for LLM-based Knowledge Graph Reasoning",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization",
+    "reinforcement-learning"
+  ],
+  "paper_id": "720e341a0c4d80098a008492",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.21951v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.21951v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.21951",
+  "source_sha256": "a258a53feaebe5d2e37790667618247416053eb3807d00e336bbd2289e0a1449",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose RADAR, which reformulates knowledge graph reasoning to discriminative relational reasoning."
+  }
+}

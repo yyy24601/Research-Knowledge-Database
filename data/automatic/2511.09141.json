@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2511.09141",
+  "doi": null,
+  "title": "RGMP: Recurrent Geometric-prior Multimodal Policy for Generalizable Humanoid Robot Manipulation",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "704f8f2d716a4ec95186e194",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2511.09141v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.09141v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.09141",
+  "source_sha256": "41171933820395dd8cb1ca0978eac0ea0674d104df16595d4142a38b47daf8ad",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Recurrent Geometric-prior Multimodal Policy",
+    "research_question": "Recurrent Geometric-prior Multimodal Policy",
+    "motivation": "to achieve robust multimodal decision-making capabilities and generalizable visuomotor control",
+    "novelty": "Recurrent Geometric-prior Multimodal Policy",
+    "conclusion": "We present the Recurrent Geometric-prior Multimodal Policy (RGMP)",
+    "key_insight": "Recurrent Geometric-prior Multimodal Policy",
+    "contributions": "Recurrent Geometric-prior Multimodal Policy",
+    "methodology": "Recurrent Geometric-prior Multimodal Policy"
+  }
+}

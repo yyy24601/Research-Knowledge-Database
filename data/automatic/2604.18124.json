@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2604.18124",
+  "doi": null,
+  "title": "TLoRA: Task-aware Low Rank Adaptation of Large Language Models",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "753747cea691921446daa2f0",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2604.18124v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.18124v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.18124",
+  "source_sha256": "98727e285ea354c50ac4330636eba89fada81d5adbbe10b5a1fa68a4f6541753",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Task-aware Low-Rank Adaptation",
+    "research_question": "Task-aware Low-Rank Adaptation",
+    "motivation": "Task-aware Low-Rank Adaptation",
+    "novelty": "Task-aware Low-Rank Adaptation",
+    "conclusion": "Task-aware Low-Rank Adaptation",
+    "key_insight": "Task-aware Low-Rank Adaptation",
+    "contributions": "Task-aware Low-Rank Adaptation",
+    "methodology": "Task-aware Low-Rank Adaptation",
+    "key_findings": "Task-aware Low-Rank Adaptation"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2606.22975",
+  "doi": null,
+  "title": "TaLK: Text-attributed Graph Dataset Distillation via Coupling Language Model with Graph-Aware Kernel",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "73bf1b745823bee8e1232b37",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.22975v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.22975v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.22975",
+  "source_sha256": "5e8fd29b5be0fce0ec5bc4e05260b6619a87c61dd66ad9c6c934bb7632ffe80a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel dataset distillation method for text-attributed graphs that couples a language model with a graph-aware neural tangent kernel.",
+    "motivation": "To reduce training costs",
+    "conclusion": "TaLK is an effective dataset distillation method for text-attributed graphs"
+  }
+}

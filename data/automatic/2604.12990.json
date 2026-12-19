@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2604.12990",
+  "doi": "10.1145/3805712.3809975",
+  "title": "Sparse Contrastive Learning for Content-Based Cold Item Recommendation",
+  "year": 2026,
+  "venue": "SIGIR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "model-compression",
+    "self-supervised-learning"
+  ],
+  "paper_id": "6fadb6823b501e7cc9177c1f",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2604.12990v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.12990v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.12990",
+  "source_sha256": "3827137756b864e78e7660bee96458edef1234cfd29be06c44c7d93cc45ee547",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a content-based model for cold-start prediction, which is a sparse generalization of sampled softmax loss with the $$-entmax family of activation functions.",
+    "motivation": "to improve cold-start prediction accuracy",
+    "key_insight": "purely content-based modeling of cold items",
+    "contributions": "purely content-based modeling of cold items",
+    "methodology": "purely content-based modeling of cold items"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2605.21247",
+  "doi": null,
+  "title": "Graph Navier Stokes Networks",
+  "year": 2026,
+  "venue": "KDD",
+  "ccf": null,
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "724a2e47ab8d11248417814f",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.21247v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.21247v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.21247",
+  "source_sha256": "9e41efd482a370702a8d0a6eff68fb689b956c10f1b852438a37f580ea6cf173",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "Graph Navier Stokes Networks",
+    "motivation": "to overcome the oversmoothing problem",
+    "conclusion": "Graph Navier Stokes Networks (GNSN) consistently outperforms state-of-the-art baselines in classification accuracy",
+    "contributions": "Graph Navier Stokes Networks",
+    "key_findings": "GNSN consistently outperforms state-of-the-art baselines in classification accuracy"
+  }
+}

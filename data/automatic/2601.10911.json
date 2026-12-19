@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2601.10911",
+  "doi": null,
+  "title": "Realistic Curriculum Reinforcement Learning for Autonomous and Sustainable Marine Vessel Navigation",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "6f16106d383f311532f50ab2",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.10911v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.10911v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.10911",
+  "source_sha256": "a17026c389ff29eeaba58df4030ae5f683797d124de0a3147879699f620e6f4d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A curriculum reinforcement learning framework",
+    "research_question": "A curriculum reinforcement learning framework",
+    "motivation": "To enable sustainable and safe vessel navigation",
+    "novelty": "A framework for curriculum reinforcement learning",
+    "research_gap": "A framework for curriculum reinforcement learning",
+    "contributions": "A framework for curriculum reinforcement learning",
+    "methodology": "A curriculum reinforcement learning framework",
+    "key_findings": "A framework for curriculum reinforcement learning"
+  }
+}

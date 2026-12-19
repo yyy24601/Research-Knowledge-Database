@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2601.22709",
+  "doi": null,
+  "title": "Gated Relational Alignment via Confidence-based Distillation for Efficient VLMs",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "information-theory",
+    "model-compression",
+    "representation-similarity"
+  ],
+  "paper_id": "76c651f45e7251e1fbe7fd7c",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.22709v5",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.22709v5",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.22709",
+  "source_sha256": "9176375a5348d432c4f4d0ae7f314f8c751edb3ddea143891402a318caee46e0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the quality of vision-language models"
+  }
+}

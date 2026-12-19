@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2604.21675",
+  "doi": "10.1145/3805712.3809849",
+  "title": "Counterfactual Multi-task Learning for Delayed Conversion Modeling in E-commerce Sales Pre-Promotion",
+  "year": 2026,
+  "venue": "SIGIR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "multi-task-learning"
+  ],
+  "paper_id": "770d0bc7761f58c115ad8820",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2604.21675v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.21675v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.21675",
+  "source_sha256": "8ba727f60ac0715ec41d151622da61f92c6122c0e849ad3471332a7a5903d438",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Counterfactual Multi-task Delayed Conversion Model",
+    "research_question": "The Counterfactual Multi-task Delayed Conversion Model (CM-DCM)",
+    "motivation": "to enhance CVR prediction for promotion days",
+    "key_insight": "Counterfactual Multi-task Delayed Conversion Model",
+    "contributions": "CM-DCM improves CVR prediction for both delayed and direct conversions",
+    "methodology": "Counterfactual Multi-task Delayed Conversion Model",
+    "key_findings": "CM-DCM outperforms baselines in pre-promotion scenarios"
+  }
+}

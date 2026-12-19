@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2602.01062",
+  "doi": null,
+  "title": "SetPO: Set-Level Policy Optimization for Diversity-Preserving LLM Reasoning",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "72535d726cbd04964183f2b4",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.01062v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.01062v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.01062",
+  "source_sha256": "797bf0643507ea0d394ecfec27a61ad26583c21fde2911503866cf34dd17d188",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a set level diversity objective for large language models.",
+    "motivation": "Motivated by diminishing returns principles",
+    "contributions": "A set level diversity objective"
+  }
+}

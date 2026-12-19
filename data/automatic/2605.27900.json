@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2605.27900",
+  "doi": null,
+  "title": "Decoupled Training with Local Reinforcement Fine-Tuning in Federated Learning",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "762f4c1bf33e314a932fbf37",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.27900v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.27900v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.27900",
+  "source_sha256": "e2b045988edafaa4dc7ab9e47d1b960d15af7af235359dc2ed02fda12344ec24",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve task adaptation and generalization"
+  }
+}

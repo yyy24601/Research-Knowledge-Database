@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2510.06448",
+  "doi": null,
+  "title": "How NOT to benchmark your SITE metric: Beyond Static Leaderboards and Towards Realistic Evaluation",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "transferability-estimation"
+  ],
+  "paper_id": "76348a4a980d1b946c0f16ac",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2510.06448v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.06448v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.06448",
+  "source_sha256": "43a0652c2aff766fa755a5830348b4f0540b41e864c71c998297f50ffd1b3923",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We empirically demonstrate that the benchmarks used to evaluate transferability estimation metrics are fundamentally flawed.",
+    "motivation": "to evaluate transferability estimation metrics",
+    "research_gap": "fundamentally flawed benchmark setups"
+  }
+}

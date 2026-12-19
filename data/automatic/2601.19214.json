@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2601.19214",
+  "doi": null,
+  "title": "A Hybrid Supervised-LLM Pipeline for Actionable Suggestion Mining in Unstructured Customer Reviews",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "74cbe58e6e138f0b14880cce",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.19214v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.19214v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.19214",
+  "source_sha256": "382430cf3692dd401dfba1c9ffac7a995e28b8e72869a2aedeb20317d5e56db7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A hybrid pipeline for extracting actionable suggestions from customer reviews",
+    "motivation": "A hybrid reasoning architecture for extracting actionable suggestions from customer reviews",
+    "conclusion": "A hybrid reasoning architecture for extracting actionable suggestions from customer reviews",
+    "research_gap": "A hybrid reasoning architecture for extracting actionable suggestions from customer reviews",
+    "key_insight": "A hybrid reasoning architecture for extracting actionable suggestions from customer reviews",
+    "contributions": "A hybrid reasoning architecture for extracting actionable suggestions from customer reviews",
+    "key_findings": "A hybrid reasoning architecture for extracting actionable suggestions from customer reviews"
+  }
+}

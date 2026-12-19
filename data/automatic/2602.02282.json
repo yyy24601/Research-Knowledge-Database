@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2602.02282",
+  "doi": null,
+  "title": "MoLF: Mixture-of-Latent-Flow for Pan-Cancer Spatial Gene Expression Prediction from Histology",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "74ea83e53d856243812d91f1",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.02282v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.02282v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.02282",
+  "source_sha256": "58034951b8a75f05f8932e002c2946ab0e54b8414623e60fb6c9758662279742",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A generative model for pan-cancer histogenomic prediction.",
+    "research_problem": "A generative model for pan-cancer histogenomic prediction",
+    "research_question": "A generative model for pan-cancer histogenomic prediction",
+    "motivation": "to bridge the gap between specialized and foundation models",
+    "novelty": "MoLF is a generative model for pan-cancer histogenomic prediction",
+    "conclusion": "MoLF is a generative model for pan-cancer histogenomic prediction",
+    "research_gap": "generative model for pan-cancer histogenomic prediction",
+    "key_findings": "MoLF is a generative model for pan-cancer histogenomic prediction"
+  }
+}

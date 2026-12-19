@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2602.02877",
+  "doi": null,
+  "title": "A Geometry-Aware Efficient Algorithm for Compositional Entropic Risk Minimization",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "702824a069c5e35da82d8d7a",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.02877v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.02877v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.02877",
+  "source_sha256": "3c39271e51b034ede2bf5df4f40a19a83603712a3d892944f600764f80d0d28a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A geometry-aware stochastic algorithm for convex optimization.",
+    "research_question": "A geometry-aware stochastic algorithm",
+    "motivation": "A geometry-aware stochastic algorithm for convex optimization",
+    "novelty": "A geometry-aware stochastic algorithm for the dual formulation of entropic risk minimization",
+    "conclusion": "We establish an $O(1/sqrtT)$ convergence rate of the proposed SCENT algorithm for convex problems; (i) we theoretically characterize the advantages of SPMD over standard SGD"
+  }
+}

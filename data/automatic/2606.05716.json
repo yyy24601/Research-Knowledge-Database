@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2606.05716",
+  "doi": null,
+  "title": "Interpreting Style Representations via Style-Eliciting Prompts",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-learning"
+  ],
+  "paper_id": "72a1ad59a671dcd0170575c3",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.05716v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.05716v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.05716",
+  "source_sha256": "e87dc20e8e47c4e6077e19c90249144f9820a437c01c1b4cd480cd12cb411888",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel framework for interpreting style representations through style-eliciting prompts",
+    "motivation": "A novel framework for interpreting style representations through style-eliciting prompts",
+    "novelty": "A novel framework for interpreting style representations through style-eliciting prompts",
+    "research_gap": "A novel framework for interpreting style representations through style-eliciting prompts",
+    "key_insight": "A novel framework for interpreting style representations through style-eliciting prompts",
+    "contributions": "A novel framework for interpreting style representations through style-eliciting prompts",
+    "methodology": "A novel framework for interpreting style representations through style-eliciting prompts"
+  }
+}

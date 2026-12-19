@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2606.03631",
+  "doi": null,
+  "title": "AnchorMoE: Interpretable Time Series Classification via Anchor-Routed MoE",
+  "year": 2026,
+  "venue": "KDD",
+  "ccf": null,
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "6e00c77168e5d6fbef7de6a9",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.03631v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.03631v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.03631",
+  "source_sha256": "a42e35c60d01154bd46d2d59004b0ab3e777ae66782d147a10a54e8a0e3f7be0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "AnchorMoE is an interpretable-by-construction classification framework that is based on a Mixture-of-Experts architecture.",
+    "motivation": "to be interpretable by construction classification",
+    "novelty": "AnchorMoE is an interpretable-by-construction classification framework"
+  }
+}

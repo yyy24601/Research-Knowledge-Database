@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2606.02158",
+  "doi": null,
+  "title": "On the Salience of Low-Probability Tokens for AI-Generated Text Detection: A Multiscale Uncertainty Perspective",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "71bf3e09961c6fde458cf571",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.02158v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.02158v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.02158",
+  "source_sha256": "f5d149e3c34afe1e9d7a4d44fc7dac881d003674bbad168e21b50c2e24d087d7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to address two key limitations"
+  }
+}

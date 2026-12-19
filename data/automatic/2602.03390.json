@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2602.03390",
+  "doi": null,
+  "title": "From Vicious to Virtuous Cycles: Synergistic Representation Learning for Unsupervised Video Object-Centric Learning",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-learning"
+  ],
+  "paper_id": "767b730d6719607270945f77",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.03390v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.03390v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.03390",
+  "source_sha256": "0a88171e937b5d546c34bdeb82368e332fd282f27c0e8e254d8132ebb6919f61",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Synergistic Representation Learning (SRL) is a novel method for bridging the representational gap between encoder and decoder.",
+    "motivation": "to break a vicious cycle"
+  }
+}

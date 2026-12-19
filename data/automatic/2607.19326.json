@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2607.19326",
+  "doi": null,
+  "title": "Selective State-Space Adaptation and Retrieval for Language Model Reasoning",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "7141673a551c7c9ec9693857",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2607.19326v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.19326v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.19326",
+  "source_sha256": "de26ab55de8ea2d3b02bd11d50c00688a68ae929e4caa5ef1a35f3b3b57a206c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A family of adapters",
+    "research_question": "A family of adapters",
+    "motivation": "A family of adapters",
+    "novelty": "The token-level adapter improves over low-rank adaptation",
+    "key_insight": "A family of adapters",
+    "contributions": "A family of adapters",
+    "methodology": "A family of adapters"
+  }
+}

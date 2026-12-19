@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2603.02008",
+  "doi": null,
+  "title": "Temporal Representations for Exploration: Learning Complex Exploratory Behavior without Extrinsic Rewards",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "6df90eb6a5bbbc3fab673f3c",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.02008v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.02008v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.02008",
+  "source_sha256": "6130b0fc8e1bca9f0e243800d3e432769979d18154d9261c513f2af3e114ed82",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "key_insight": "A method for exploration that leverages temporal contrastive representations to guide exploration"
+  }
+}

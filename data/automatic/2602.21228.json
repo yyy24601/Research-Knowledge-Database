@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2602.21228",
+  "doi": null,
+  "title": "ImpRIF: Stronger Implicit Reasoning Leads to Better Complex Instruction Following",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "72146cd7338cb716426ad4d8",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.21228v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.21228v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.21228",
+  "source_sha256": "fc43135f03983307148f3cec75b467d93a3ad9a8fc5651297128175f8aa4626e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "The demand for robust complex instruction following capabilities"
+  }
+}

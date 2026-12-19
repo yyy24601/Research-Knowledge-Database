@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2601.07408",
+  "doi": null,
+  "title": "Outcome-Grounded Advantage Reshaping for Fine-Grained Credit Assignment in Mathematical Reasoning",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "717f9f570ae0c7973d06f22a",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.07408v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.07408v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.07408",
+  "source_sha256": "d8b90ef9dd7938fa7fbb6bc5be05be6dc073a84e8782f6646d100b268694ac8e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Outcome-grounded Advantage Reshaping",
+    "research_question": "Outcome-grounded Advantage Reshaping",
+    "motivation": "A promising critic-free reinforcement learning paradigm for reasoning tasks",
+    "novelty": "Outcome-grounded Advantage Reshaping",
+    "conclusion": "Outcome-grounded Advantage Reshaping (OAR) achieves comparable gains with negligible computational overhead",
+    "research_gap": "Outcome-grounded Advantage Reshaping",
+    "key_insight": "Outcome-grounded Advantage Reshaping",
+    "contributions": "Outcome-grounded Advantage Reshaping",
+    "methodology": "Outcome-grounded Advantage Reshaping",
+    "key_findings": "Outcome-grounded Advantage Reshaping"
+  }
+}

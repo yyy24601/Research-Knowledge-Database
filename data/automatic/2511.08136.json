@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2511.08136",
+  "doi": null,
+  "title": "SafeMIL: Learning Offline Safe Imitation Policy from Non-Preferred Trajectories",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "7340f06ed09562f71575c8fe",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2511.08136v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.08136v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.08136",
+  "source_sha256": "346e008b1e399ec9f3b51716fac995e7452a1ce5cbb82fa300d72d0ae793844f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A novel approach, SafeMIL",
+    "key_insight": "A novel approach, SafeMIL",
+    "contributions": "A novel approach to SafeMIL",
+    "methodology": "A novel approach, SafeMIL"
+  }
+}

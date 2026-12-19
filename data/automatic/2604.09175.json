@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2604.09175",
+  "doi": null,
+  "title": "Generalization and Scaling Laws for Mixture-of-Experts Transformers",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "744ea65ec3e8ccf20f530722",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2604.09175v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.09175v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.09175",
+  "source_sha256": "e65c7c28eaa2dbea699e7354ca1f37c3176121c3c2e9f06b56a85abdb07c3220",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We develop a generalization theory for Mixture-of-Experts Transformers that cleanly separates active capacity from routing combinatorics."
+  }
+}

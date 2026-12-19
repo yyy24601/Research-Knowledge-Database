@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2601.06767",
+  "doi": null,
+  "title": "GanitLLM: Difficulty-Aware Bengali Mathematical Reasoning through Curriculum-GRPO",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "71ea94895513352d65381c35",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.06767v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.06767v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.06767",
+  "source_sha256": "e0e5d1dec51c64129c8a02a78897757b9216eaab27a0d84644508cef56437b91",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "GanitLLM is a Bengali mathematical reasoning model with automatic difficulty tags, a curriculum-based GRPO pipeline, and a Bengali reasoning model.",
+    "research_problem": "Bengali mathematical reasoning model",
+    "research_question": "Bengali mathematical reasoning model",
+    "motivation": "to improve Bengali reasoning"
+  }
+}

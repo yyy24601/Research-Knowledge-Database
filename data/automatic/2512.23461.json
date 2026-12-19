@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2512.23461",
+  "doi": null,
+  "title": "Eliminating Inductive Bias in Reward Models with Information-Theoretic Guidance",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "72d45cb18bd875b91c5c0c16",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2512.23461v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.23461v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.23461",
+  "source_sha256": "374b8022da8a2597d614ae694c8e7cf6e5b0db09f2b8a32c99178c18fdef88b0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel information-theoretic debiasing method for reinforcement learning from human feedback.",
+    "research_question": "We introduce a novel information-theoretic debiasing method called textbfDebiasing via textbfInformation optimization for textbfR",
+    "motivation": "to mitigate more complex and diverse inductive biases in reward modeling",
+    "conclusion": "We introduce a novel information-theoretic debiasing method called textbfDebiasing via textbfInformation optimization for textbfRM",
+    "contributions": "Improves RLHF performance across diverse benchmarks"
+  }
+}

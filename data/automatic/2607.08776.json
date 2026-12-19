@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2607.08776",
+  "doi": null,
+  "title": "A Unified Approach to Interpreting Knowledge Distillation for Large Language Models via Interactions",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-compression"
+  ],
+  "paper_id": "74f8defb6b083e1c2cd65b91",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2607.08776v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.08776v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.08776",
+  "source_sha256": "19237a16c86fc58001429e70211f5d3d4a15899afafb46153408537b2b9ff2c1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A plug-and-play loss function called Complex Interaction Penalty",
+    "motivation": "To explore the common mechanism of knowledge distillation in Large Language Models",
+    "novelty": "A plug-and-play loss function called Complex Interaction Penalty",
+    "key_insight": "A plug-and-play loss function called Complex Interaction Penalty",
+    "methodology": "A plug-and-play loss function called Complex Interaction Penalty"
+  }
+}
