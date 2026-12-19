@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "1912.04508",
+  "doi": null,
+  "title": "Reducing Catastrophic Forgetting in Modular Neural Networks by Dynamic Information Balancing",
+  "year": 2019,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "modular"
+  ],
+  "paper_id": "054c1138c653f60c36e5944c",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1912.04508v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1912.04508v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1912.04508",
+  "source_sha256": "75ee405d0d9ee0a24c80b703138e78fe5a08e5a0b42d17cf02f2c9722a634d2c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a dynamic information balancing technique that combines reinforcement learning with weight consolidation to optimize the routing of different inputs.",
+    "motivation": "To optimize the learning of neural networks"
+  }
+}

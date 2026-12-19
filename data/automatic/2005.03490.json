@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2005.03490",
+  "doi": null,
+  "title": "Generative Feature Replay with Orthogonal Weight Modification for Continual Learning",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "6c37a90516264707a657f508",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2005.03490v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2005.03490v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2005.03490",
+  "source_sha256": "fd6efa4fd856ce7e124464582d38665a250627a750dce9d5a37f4aaa89f1e412",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a generative replay method for class incremental learning.",
+    "research_question": "We propose a generative replay method for class incremental learning",
+    "motivation": "To overcome catastrophic forgetting",
+    "novelty": "We propose a generative replay method which can effectively keep previously learned feature invariant when learning new tasks.",
+    "conclusion": "We propose a generative replay method for class incremental learning",
+    "research_gap": "A novel generative replay method for class incremental learning",
+    "key_findings": "We propose a generative replay method which can approximate the previous learning feature invariant"
+  }
+}

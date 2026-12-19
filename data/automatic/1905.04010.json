@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "1905.04010",
+  "doi": null,
+  "title": "A fast online cascaded regression algorithm for face alignment",
+  "year": 2019,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "059c5a44c980ec4a7381b1c9",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1905.04010v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1905.04010v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1905.04010",
+  "source_sha256": "36b5595c6c1c2f75ac1420f09828ffe38e829d9497250351fde406246bf5aff1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We develop an incremental cascaded neural model for face alignment.",
+    "research_question": "A fast and accurate online learning algorithm for face alignment",
+    "motivation": "A fast and accurate online learning algorithm for face alignment",
+    "novelty": "A fast and accurate online learning algorithm for face alignment",
+    "key_insight": "A fast and accurate online learning algorithm for face alignment",
+    "contributions": "Fast and accurate online learning algorithm for face alignment",
+    "methodology": "A fast and accurate online learning algorithm for face alignment",
+    "key_findings": "A fast and accurate online learning algorithm for face alignment"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "1903.00122",
+  "doi": null,
+  "title": "Improving Grounded Natural Language Understanding through Human-Robot Dialog",
+  "year": 2019,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "25fab35dd372cf2a34e80270",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1903.00122v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1903.00122v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1903.00122",
+  "source_sha256": "bfc92192153f886cfa6228a9e1e6ebfee838da39a83c027bd2c423db9170d633",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A pipeline for translating natural language commands to discrete robot actions.",
+    "research_problem": "A pipeline for translating natural language commands to discrete robot actions",
+    "research_question": "A pipeline for translating natural language commands to discrete robot actions",
+    "motivation": "to improve language understanding for robotics",
+    "novelty": "A pipeline for translating natural language commands to discrete robot actions",
+    "key_insight": "A pipeline for translating natural language commands to discrete robot actions",
+    "contributions": "A pipeline for translating natural language commands to discrete robot actions",
+    "methodology": "A virtual environment on Amazon Mechanical Turk",
+    "key_findings": "A pipeline for translating natural language commands to discrete robot actions"
+  }
+}

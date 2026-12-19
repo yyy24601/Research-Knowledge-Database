@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "1908.09734",
+  "doi": null,
+  "title": "Public engagement as a scientific tool to implement multi-messenger strategies with the Cosmic-Ray Extremely Distributed Observatory",
+  "year": 2019,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "022a7c76a702d4b4100e4b01",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1908.09734v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1908.09734v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1908.09734",
+  "source_sha256": "35b9bd3541179d32ce6b6ff0a36c920a8e2761a210ddbab0e259c0fa53d22426",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "COSMIC-Ray Extremely Distributed Observatory",
+    "research_question": "The Cosmic-Ray Extremely Distributed Observatory"
+  }
+}

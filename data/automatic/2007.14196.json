@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2007.14196",
+  "doi": null,
+  "title": "Lifelong Incremental Reinforcement Learning with Online Bayesian Inference",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "6c7e23eb8ab183f43ac4277f",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2007.14196v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2007.14196v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2007.14196",
+  "source_sha256": "9ccf8edb5db2f70795ff9dd3f6b615d9444220740e7ea1c0f9f36004dabbefa1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose LifeLong Incremental Reinforcement Learning (LLIRL) for efficient lifelong adaptation to dynamic environments.",
+    "research_problem": "A new incremental algorithm for efficient lifelong adaptation to dynamic environments",
+    "research_question": "We propose LifeLong Incremental Reinforcement Learning (LLIRL)",
+    "novelty": "We propose LifeLong Incremental Reinforcement Learning (LLIRL)",
+    "conclusion": "We propose LifeLong Incremental Reinforcement Learning (LLIRL)",
+    "research_gap": "A new incremental algorithm for efficient lifelong adaptation to dynamic environments.",
+    "key_insight": "A new incremental algorithm for efficient lifelong adaptation to dynamic environments.",
+    "contributions": "A new incremental algorithm for efficient lifelong adaptation to dynamic environments",
+    "methodology": "LifeLong Incremental Reinforcement Learning",
+    "key_findings": "We propose LifeLong Incremental Reinforcement Learning (LLIRL)"
+  }
+}

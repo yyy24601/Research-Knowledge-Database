@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "1903.04909",
+  "doi": null,
+  "title": "Towards Software Analytics: Modeling Maintenance Activities",
+  "year": 2019,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "33379b74402f3bdc77057afa",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1903.04909v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1903.04909v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1903.04909",
+  "source_sha256": "131dac52168e0ee48ba3c42595871a6370959e2e6c8b56b956349395c65a180b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A model for software maintenance activities and a classification method for a high quality classification model",
+    "research_problem": "A high quality classification model for software maintenance",
+    "research_question": "A high quality classification model",
+    "motivation": "to model software maintenance activities",
+    "novelty": "A high quality classification model",
+    "conclusion": "We propose a high quality classification model for software maintenance activities",
+    "research_gap": "A high quality classification model",
+    "key_insight": "A high quality classification model",
+    "contributions": "A high quality classification model",
+    "methodology": "A high quality classification model",
+    "key_findings": "A high quality classification model"
+  }
+}

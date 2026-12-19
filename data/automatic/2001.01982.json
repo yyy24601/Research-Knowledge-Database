@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2001.01982",
+  "doi": null,
+  "title": "Intrinsic Motivation and Episodic Memories for Robot Exploration of High-Dimensional Sensory Spaces",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "7e042ed39136f4a035756082",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2001.01982v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2001.01982v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2001.01982",
+  "source_sha256": "b4f06f89cafa51a64d6dc4d6a681f06ce561cf36e394b201970e6561623cc105",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "curiosity-driven goal-directed exploration behaviours",
+    "key_findings": "A neural memory system that prevents catastrophic forgetting"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "1905.11530",
+  "doi": null,
+  "title": "Efficient Network Construction through Structural Plasticity",
+  "year": 2019,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "2918c96e51b0f1921b1ff62f",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1905.11530v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1905.11530v3",
+  "source_provider": "arxiv",
+  "source_identifier": "1905.11530",
+  "source_sha256": "9dadc25252fc2515c363e131a780303c29205fbc72fcbe30e7321e6c386497e0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Continuous growth and pruning for efficient inference",
+    "research_problem": "Continuous Growth and Pruning",
+    "research_question": "Continuous Growth and Pruning",
+    "motivation": "to mitigate over-parameterization",
+    "novelty": "Continuous Growth and Pruning",
+    "conclusion": "Continuous growth and pruning reduces the inference power and latency when deployed on hardware platforms",
+    "key_insight": "Continuous Growth and Pruning",
+    "contributions": "Continuous Growth and Pruning",
+    "methodology": "Continuous Growth and Pruning",
+    "key_findings": "Continuous Growth and Pruning (CGaP)"
+  }
+}

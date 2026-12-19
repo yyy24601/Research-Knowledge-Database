@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "1910.01705",
+  "doi": null,
+  "title": "Is Fast Adaptation All You Need?",
+  "year": 2019,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "23a89f781e264298d778e7a7",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1910.01705v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1910.01705v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1910.01705",
+  "source_sha256": "944982c3462e84e6b9717c6c6f549cc4fd3c67afe3bbf334bbe6db23758a1577",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A second-order training signal",
+    "research_question": "A different training signal",
+    "novelty": "We investigate a different training signal -- robustness to catastrophic interference",
+    "conclusion": "We investigate a different training signal -- robustness to catastrophic interference",
+    "key_insight": "A second-order training signal",
+    "contributions": "Robustness to catastrophic interference",
+    "methodology": "Gradient-based meta-learning",
+    "key_findings": "Robustness to catastrophic interference"
+  }
+}

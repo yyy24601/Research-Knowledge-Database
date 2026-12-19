@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "1905.11775",
+  "doi": null,
+  "title": "Importance of user inputs while using incremental learning to personalize human activity recognition models",
+  "year": 2019,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "30a3f66fbff8ea4a84d63e9d",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1905.11775v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1905.11775v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1905.11775",
+  "source_sha256": "3b1f37e095f16f7f9909bedf01c7962e42b092e7f1c6bd0c8e239b9d03022e96",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A method for incremental learning is proposed.",
+    "research_problem": "importance of user inputs",
+    "research_question": "importance of user inputs",
+    "motivation": "to personalize human activity recognition models using incremental learning",
+    "contributions": "importance of user inputs"
+  }
+}

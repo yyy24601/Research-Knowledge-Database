@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2011.10216",
+  "doi": null,
+  "title": "Sequential Targeting: an incremental learning approach for data imbalance in text classification",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "7f5efc680426b226820d8aca",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2011.10216v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2011.10216v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2011.10216",
+  "source_sha256": "b0a05210f6290c51209b62cb4b6d1dc5ee5cbc9b857709e3383511f5a6d574a0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to address imbalanced datasets"
+  }
+}

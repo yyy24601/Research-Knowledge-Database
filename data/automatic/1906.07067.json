@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "1906.07067",
+  "doi": null,
+  "title": "Rapid online learning and robust recall in a neuromorphic olfactory circuit",
+  "year": 2019,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "02b21c30d5d16aaa195a80fc",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1906.07067v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1906.07067v3",
+  "source_provider": "arxiv",
+  "source_identifier": "1906.07067",
+  "source_sha256": "6a7c6643c0010f27f33b40da2e77900ee7ecee554d2c6c33be32ebb69f941d9a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A neural algorithm for rapid online learning and identification of odorant samples under noise.",
+    "motivation": "A neural algorithm for rapid online learning and identification of odorant samples under noise"
+  }
+}

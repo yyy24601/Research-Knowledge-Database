@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "1909.08745",
+  "doi": null,
+  "title": "ContCap: A scalable framework for continual image captioning",
+  "year": 2019,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "173f9ea4e5afb097e8405729",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1909.08745v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1909.08745v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1909.08745",
+  "source_sha256": "7f68efe8200f1a40542dcbdfbfbc10f0f03c13f2b1b62c12e7edb45b46708c3b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to consolidate continual learning and image captioning"
+  }
+}

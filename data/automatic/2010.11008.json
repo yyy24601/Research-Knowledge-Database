@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2010.11008",
+  "doi": null,
+  "title": "What is Wrong with Continual Learning in Medical Image Segmentation?",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "78eef2a3eec8c5a5d0b07b35",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2010.11008v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2010.11008v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2010.11008",
+  "source_sha256": "492087e601fca933f966c50f68ce0273146342e6c1fc657b45408900589e0883",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve continuous learning",
+    "novelty": "UNEG outperforms several continual learning methods",
+    "key_findings": "UNEG outperforms several continual learning methods"
+  }
+}

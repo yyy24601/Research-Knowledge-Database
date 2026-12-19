@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "1910.10087",
+  "doi": null,
+  "title": "Continual Learning for Infinite Hierarchical Change-Point Detection",
+  "year": 2019,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "195f3b686a0d905ab6e0b6a9",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1910.10087v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1910.10087v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1910.10087",
+  "source_sha256": "47119fe76e2ec0da5dc760ad89fe4a957abf7cf48515632e2936ed04688b1cd4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a hierarchical model for change-point detection.",
+    "research_problem": "A hierarchical model with a lower-dimensional manifold",
+    "motivation": "To circumvent this problem",
+    "contributions": "A Hierarchical Model for Change-Point Detection",
+    "methodology": "A continual learning mechanism"
+  }
+}

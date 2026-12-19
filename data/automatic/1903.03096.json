@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "1903.03096",
+  "doi": null,
+  "title": "Meta-Dataset: A Dataset of Datasets for Learning to Learn from Few Examples",
+  "year": 2019,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "meta-learning"
+  ],
+  "paper_id": "0cc78caed2fdfb837115be2e",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1903.03096v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1903.03096v4",
+  "source_provider": "arxiv",
+  "source_identifier": "1903.03096",
+  "source_sha256": "b27d1da87d6c7c940425fc0940f6fe6015bfa205d6501adca22eca1824295e04",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Meta-Dataset: A New Benchmark for Training and evaluating Models",
+    "motivation": "to explore the limitations of meta-learning"
+  }
+}

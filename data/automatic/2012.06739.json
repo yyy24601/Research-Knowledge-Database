@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2012.06739",
+  "doi": null,
+  "title": "Sampling Training Data for Continual Learning Between Robots and the Cloud",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "71772eb736f3a4bddf10a48f",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2012.06739v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2012.06739v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2012.06739",
+  "source_sha256": "649def34411a4ec358c142f0e4ace4ac8f7d3e08b0229d61afb7580ba200d736",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to steadily improve robotic perception models",
+    "contributions": "HarvestNet significantly improves perception models re-trained in the cloud"
+  }
+}

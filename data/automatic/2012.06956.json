@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2012.06956",
+  "doi": null,
+  "title": "Learn-Prune-Share for Lifelong Learning",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "compression"
+  ],
+  "paper_id": "74289ea052df0f5e798d7cfe",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2012.06956v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2012.06956v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2012.06956",
+  "source_sha256": "294227e3c403da1ce202fb644184bf4ae953ff5996ba0a1c8f4520a93139f536",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel learn-prune-share algorithm",
+    "research_question": "A novel selective knowledge sharing scheme",
+    "motivation": "A lifelong learning algorithm that addresses the challenges of catastrophic forgetting, parsimony, and knowledge reuse simultaneously",
+    "novelty": "A novel selective knowledge sharing scheme",
+    "research_gap": "A novel selective knowledge sharing scheme",
+    "key_insight": "A learn-prune-share algorithm",
+    "contributions": "Learning adaptive knowledge sharing",
+    "methodology": "A learn-prune-share algorithm",
+    "key_findings": "A novel selective knowledge sharing scheme"
+  }
+}

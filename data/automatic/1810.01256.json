@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "1810.01256",
+  "doi": "10.1038/s42256-019-0080-x",
+  "title": "Continual Learning of Context-dependent Processing in Neural Networks",
+  "year": 2019,
+  "venue": "Nature Machine Intelligence",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "121f5d01e47330d866935495",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1810.01256v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1810.01256v3",
+  "source_provider": "arxiv",
+  "source_identifier": "1810.01256",
+  "source_sha256": "8544e9f11f021803e29e591a06d859ef5db67a339823c6b1d774b47e746dcb44",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel learning algorithm with a context-dependent processing module.",
+    "research_problem": "Learning complex but fixed mapping rules",
+    "motivation": "to learn myriad regularities of the real world"
+  }
+}

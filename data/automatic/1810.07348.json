@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "1810.07348",
+  "doi": "10.1137/1.9781611975673.75",
+  "title": "Autonomous Deep Learning: Continual Learning Approach for Dynamic Environments",
+  "year": 2019,
+  "venue": "Proceedings of the  SIAM International Conference on Data Mining",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "04956bd9ec4669a0e2a495ba",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1810.07348v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1810.07348v4",
+  "source_provider": "arxiv",
+  "source_identifier": "1810.07348",
+  "source_sha256": "dfa5d2bd7b492f369c45589eecb72fdb66f49e4193f7674bd069ba6dbdbf9fb4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "key_findings": "ADL consistently outperforms recent continual learning methods"
+  }
+}

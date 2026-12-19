@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2004.00900",
+  "doi": null,
+  "title": "Learning to Segment the Tail",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "6b7872db8df7257175db823a",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2004.00900v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2004.00900v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2004.00900",
+  "source_sha256": "5be66ee597096f70cc735e064942be0cec05081e7180f17af38b103b0f6beefa",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Learning to Segment the Tail",
+    "motivation": "to learn to conquer each one",
+    "key_insight": "Learning to Segment the Tail",
+    "contributions": "Learning to Segment the Tail",
+    "methodology": "Learning to Segment the Tail"
+  }
+}

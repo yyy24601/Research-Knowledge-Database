@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2004.02288",
+  "doi": null,
+  "title": "Continual Domain-Tuning for Pretrained Language Models",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "7b0d5d1a8a81b7a96dced940",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2004.02288v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2004.02288v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2004.02288",
+  "source_sha256": "5c7f081fa05977c38f4e03a603bd2e2997ff57b77564f1338ad4af7062ff6ce0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose continual learning methods to reduce catastrophic forgetting of domain-tuned language models.",
+    "motivation": "to improve the performance of pre-trained language models"
+  }
+}

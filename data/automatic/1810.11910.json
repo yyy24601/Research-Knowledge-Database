@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "1810.11910",
+  "doi": null,
+  "title": "Learning to Learn without Forgetting by Maximizing Transfer and Minimizing Interference",
+  "year": 2019,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "transfer"
+  ],
+  "paper_id": "13b39db12b7d40fb06846971",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1810.11910v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1810.11910v3",
+  "source_provider": "arxiv",
+  "source_identifier": "1810.11910",
+  "source_sha256": "1ec412d96b520692196555e2b31de32728031dc988638868771bcfe4fe209179",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A new conceptualization of the continual learning problem",
+    "key_findings": "A new meta-learning algorithm"
+  }
+}

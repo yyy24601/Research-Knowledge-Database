@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "1909.13080",
+  "doi": null,
+  "title": "On Generalizing Detection Models for Unconstrained Environments",
+  "year": 2019,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "155ed8adc806ab991ac4b9ed",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1909.13080v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1909.13080v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1909.13080",
+  "source_sha256": "78273cea476614b8f8fe86bb8da9394e18013f96f2b76f0dbcd8cb95562be099",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "domain adaptive learning in object detection",
+    "motivation": "to improve the accuracy of object detection",
+    "novelty": "A domain adaptive approach to incremental learning in object detection",
+    "key_findings": "The domain adaptive approach in object detection on the India Driving Dataset (IDD)"
+  }
+}

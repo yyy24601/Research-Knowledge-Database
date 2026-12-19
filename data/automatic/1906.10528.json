@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "1906.10528",
+  "doi": null,
+  "title": "Beneficial perturbation network for continual learning",
+  "year": 2019,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "1f6d82cf12ef9c07ea4ccf78",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1906.10528v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1906.10528v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1906.10528",
+  "source_sha256": "f7dd2532077b811cb391ecb42dddae505421da3575523b3a557ed2faee478748",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To improve the performance of neural networks"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2005.04544",
+  "doi": null,
+  "title": "Unified Models of Human Behavioral Agents in Bandits, Contextual Bandits and RL",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "7e8b72866371976b8b9b989c",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2005.04544v5",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2005.04544v5",
+  "source_provider": "arxiv",
+  "source_identifier": "2005.04544",
+  "source_sha256": "c106004349e5eb676200bb23976b6dc931d838c96425cc4a691e1d39f0094740",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A more general and flexible parametric framework for sequential decision making",
+    "research_question": "A more general and flexible parametric framework for sequential decision making",
+    "contributions": "A more general and flexible parametric framework for sequential decision making",
+    "methodology": "A two-stream reward processing mechanism"
+  }
+}

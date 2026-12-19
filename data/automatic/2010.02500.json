@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2010.02500",
+  "doi": null,
+  "title": "Efficient Meta Lifelong-Learning with Limited Memory",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "7544903799c96bd758615efc",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2010.02500v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2010.02500v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2010.02500",
+  "source_sha256": "965319e85a1ff126abd011ce5a97148ec6a9e1e201a47c908852faa916d02c35",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a meta-lifelong framework that combines the three common principles of lifelong learning and proposes a meta-lifelong framework that alleviates both catastrophic forgetting and negative transfer at the same time.",
+    "research_problem": "A meta-lifelong framework for learning",
+    "research_question": "A meta-lifelong framework for learning",
+    "motivation": "to achieve state-of-the-art performance",
+    "novelty": "A meta-lifelong framework that combines the three common principles of lifelong learning",
+    "research_gap": "A meta-lifelong framework for learning",
+    "key_insight": "A meta-lifelong framework for learning",
+    "contributions": "A meta-lifelong framework for learning",
+    "key_findings": "A meta-lifelong framework for learning"
+  }
+}

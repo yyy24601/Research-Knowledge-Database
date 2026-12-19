@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "1906.00549",
+  "doi": null,
+  "title": "Know More about Each Other: Evolving Dialogue Strategy via Compound Assessment",
+  "year": 2019,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "1880331d4070758e397e6229",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1906.00549v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1906.00549v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1906.00549",
+  "source_sha256": "eb84840f967d53a8032f0ea8015fba4a61daee470f15920d390542978a07e14d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel Generation-Evaluation framework for multi-turn conversations",
+    "motivation": "to let both participants know more about each other",
+    "contributions": "A novel Generation-Evaluation framework"
+  }
+}

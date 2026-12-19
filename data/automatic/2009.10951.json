@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2009.10951",
+  "doi": "10.1145/3340531.3411963",
+  "title": "Streaming Graph Neural Networks via Continual Learning",
+  "year": 2020,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "continual-learning",
+    "graph-learning"
+  ],
+  "paper_id": "70f3b68489fc92b9448ed9af",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2009.10951v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2009.10951v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2009.10951",
+  "source_sha256": "b08f29a2f1f195e6291471a0fa9f88b5fbc5b3e743a9e4adcb77fdace857582d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A streaming GNN model based on continual learning",
+    "motivation": "to train a GNN model to learn new patterns and maintain existing patterns simultaneously",
+    "key_insight": "A streaming GNN model based on continual learning",
+    "contributions": "A continuous learning model for Graph Neural Networks"
+  }
+}

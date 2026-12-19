@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2003.01033",
+  "doi": null,
+  "title": "On robot compliance. A cerebellar control approach",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "7f6b4606847476ac51f0eafc",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2003.01033v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2003.01033v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2003.01033",
+  "source_sha256": "f1c253dee558aac771032c41d067bc7026bfe68800911f963cf5f3de73e65fd9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Compliant control of a robotic arm in real time",
+    "contributions": "Compliant control of a robotic arm in real time"
+  }
+}

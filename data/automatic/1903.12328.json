@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "1903.12328",
+  "doi": null,
+  "title": "Improved Reinforcement Learning with Curriculum",
+  "year": 2019,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "27885d137d04206335ef7a59",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1903.12328v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1903.12328v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1903.12328",
+  "source_sha256": "9e6f382ec77de823d1d4be53f85c388eb1cb812ceaf0aeb4c6a2584ffd088084",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A structured training curriculum is used to train an artificial player for general board games.",
+    "motivation": "to improve the rate of learning of an artificial player",
+    "key_insight": "Learning end-games first"
+  }
+}

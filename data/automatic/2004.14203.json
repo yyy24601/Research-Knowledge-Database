@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2004.14203",
+  "doi": null,
+  "title": "Neural Network Retraining for Model Serving",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "7895b038d0fd0d0ebaa42727",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2004.14203v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2004.14203v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2004.14203",
+  "source_sha256": "cde71778b5d3cf2a74d389f367cdd3dea2a48bb756e0e3841b3251ac68d3017f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "retraining of a neural network model",
+    "motivation": "to tackle catastrophic forgetting and efficient retraining"
+  }
+}
