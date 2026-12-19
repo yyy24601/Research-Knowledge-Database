@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "1607.05822",
+  "doi": null,
+  "title": "Incremental Learning for Fully Unsupervised Word Segmentation Using Penalized Likelihood and Model Selection",
+  "year": 2016,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "e7a1db8f85a28a4d80157026",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1607.05822v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1607.05822v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1607.05822",
+  "source_sha256": "6d638eae84fe2f4269cc2e02581324021ba81e98cf6bcd2a797cde4d0bbf190b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel incremental learning approach for unsupervised word segmentation.",
+    "motivation": "A novel incremental learning approach for unsupervised word segmentation",
+    "novelty": "A novel incremental learning approach for unsupervised word segmentation",
+    "key_insight": "A novel incremental learning approach for unsupervised word segmentation",
+    "contributions": "A novel incremental learning approach for unsupervised word segmentation"
+  }
+}

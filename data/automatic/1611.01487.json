@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "1611.01487",
+  "doi": null,
+  "title": "Morphological Inflection Generation with Hard Monotonic Attention",
+  "year": 2016,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "b8fb8d16594ca602d3fc510d",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1611.01487v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1611.01487v3",
+  "source_provider": "arxiv",
+  "source_identifier": "1611.01487",
+  "source_sha256": "fd628c7386df62ee2ec453a571cfa08389079ccd1c4bbf9bc5e3aced47b991d7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A neural model for morphological inflection generation",
+    "research_question": "A neural model for morphological inflection generation",
+    "motivation": "A neural model for morphological inflection generation",
+    "novelty": "A neural model for morphological inflection generation",
+    "conclusion": "A neural model for morphological inflection generation",
+    "key_insight": "A neural model for morphological inflection generation",
+    "contributions": "A neural model for morphological inflection generation",
+    "methodology": "A neural model for morphological inflection generation",
+    "key_findings": "A neural model for morphological inflection generation"
+  }
+}

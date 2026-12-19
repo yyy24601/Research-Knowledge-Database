@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "1602.08802",
+  "doi": "10.7551/978-0-262-33936-0-ch045",
+  "title": "Exploring the coevolution of predator and prey morphology and behavior",
+  "year": 2016,
+  "venue": "Proceedings of the Artificial Life Conference",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "a3b06e18c1677b1da0a22528",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1602.08802v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1602.08802v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1602.08802",
+  "source_sha256": "3ec256d5ab0e9068e538592f2e5d1f54fcc3c978c1deb42768336dcbb0dec0c3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A Coevolutionary Cycle between Predator Confusion and Predator Visual System",
+    "conclusion": "We provide evidence that the predator's visual system is what drives this coevolutionary cycle",
+    "methodology": "A computational model of evolution"
+  }
+}

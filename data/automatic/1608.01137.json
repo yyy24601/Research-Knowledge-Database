@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "1608.01137",
+  "doi": null,
+  "title": "Cascaded Continuous Regression for Real-time Incremental Face Tracking",
+  "year": 2016,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "2ce5772865f5938ee545ac25",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1608.01137v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1608.01137v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1608.01137",
+  "source_sha256": "3ecd02aa89457b7ddf534f2f6cf3cf0b22eead16dc4d21afc131068920a3d8fb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel real-time algorithm for facial landmark tracking using cascaded continuous regression.",
+    "research_problem": "real-time algorithm for facial landmark tracking",
+    "research_question": "The state-of-the-art approach for facial landmark tracking",
+    "motivation": "to improve facial landmark localisation",
+    "research_gap": "incremental learning for cascaded regression",
+    "contributions": "incremental learning for facial landmark tracking",
+    "key_findings": "incremental learning for cascaded regression"
+  }
+}

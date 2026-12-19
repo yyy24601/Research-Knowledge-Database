@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "1610.06402",
+  "doi": null,
+  "title": "A Growing Long-term Episodic & Semantic Memory",
+  "year": 2016,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "e4bb4c2ee485b5982a2156b9",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1610.06402v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1610.06402v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1610.06402",
+  "source_sha256": "24364fa8b2c9ea523bdae03f1bbbcfe0f868b2108fa679c5f231c6dc4c0510d8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to explore transfer learning",
+    "methodology": "A lifelong learning system"
+  }
+}

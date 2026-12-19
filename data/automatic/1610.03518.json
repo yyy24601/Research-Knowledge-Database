@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "1610.03518",
+  "doi": null,
+  "title": "Transfer from Simulation to Real World through Learning Deep Inverse Dynamics Model",
+  "year": 2016,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "transfer"
+  ],
+  "paper_id": "a2852112efc507096e164816",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1610.03518v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1610.03518v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1610.03518",
+  "source_sha256": "4cfc14a72e74230030093795c73b8a795aabde9076eac894b25224d17ef1ced6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a deep inverse dynamics model for control policies in simulation.",
+    "research_problem": "Simulation-based control policies",
+    "motivation": "to develop control policies in simulation",
+    "novelty": "A deep inverse dynamics model",
+    "key_insight": "A deep inverse dynamics model",
+    "contributions": "A method for learning deep inverse dynamics models",
+    "methodology": "A deep inverse dynamics model",
+    "key_findings": "A deep inverse dynamics model is a good baseline for simulation control."
+  }
+}

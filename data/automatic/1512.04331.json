@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "1512.04331",
+  "doi": null,
+  "title": "What National Examinations Reforms should be made and how may technology be leveraged?",
+  "year": 2015,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "9d7b7e1d5c8b6ab98af482d1",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1512.04331v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1512.04331v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1512.04331",
+  "source_sha256": "30e10fff55ad46b4f1b8c916e61774c776bfd9ba18042c010e01760da83d0479",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "The author proposes a three-prong approach to reforming National Examination.",
+    "research_question": "issues of politics, practicality, security, fairness, accessibility etc.",
+    "novelty": "enhancing test items with multimedia (animation and sound ) technologies",
+    "methodology": "a three prong approach"
+  }
+}

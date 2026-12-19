@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "1606.04350",
+  "doi": null,
+  "title": "Stochastic integrals and BDG's inequalities in Orlicz-type spaces",
+  "year": 2016,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "1df9aa5cdbcb074d1c2e99a2",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1606.04350v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1606.04350v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1606.04350",
+  "source_sha256": "42cd353e9db3897818ad008ba0b381a2adaaaac1121d805875db36eb0e31fa03",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A class of quasi-Banach spaces"
+  }
+}

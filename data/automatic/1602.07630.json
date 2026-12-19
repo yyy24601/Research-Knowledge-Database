@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "1602.07630",
+  "doi": null,
+  "title": "Online Dual Coordinate Ascent Learning",
+  "year": 2016,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "614be76687ec0235b0be9d1b",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1602.07630v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1602.07630v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1602.07630",
+  "source_sha256": "61c98ad98c85aa818a2403f43f4ebfc2736ea27dfd9ca0f66545125cf12e8957",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to solve large-scale optimization problems",
+    "methodology": "A em online dual coordinate-ascent (O-DCA) algorithm"
+  }
+}

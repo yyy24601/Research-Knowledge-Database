@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "1609.02228",
+  "doi": null,
+  "title": "Learning to learn with backpropagation of Hebbian plasticity",
+  "year": 2016,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "0335d8315bf2481f78b9e612",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1609.02228v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1609.02228v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1609.02228",
+  "source_sha256": "4cd12ae264b08c9beff3d1f8b08dfce180510115f387aa44880774443b16256e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Backpropagation of Hebbian plasticity",
+    "motivation": "to learn from their lifetime experience",
+    "novelty": "Hebbian plasticity is currently not amenable to gradient descent",
+    "key_insight": "Backpropagation of Hebbian plasticity",
+    "contributions": "Backpropagation of Hebbian plasticity offers a powerful model for lifelong learning",
+    "key_findings": "Backpropagation of Hebbian plasticity offers a powerful model for lifelong learning"
+  }
+}

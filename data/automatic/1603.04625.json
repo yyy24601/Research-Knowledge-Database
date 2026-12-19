@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "1603.04625",
+  "doi": null,
+  "title": "Observation of Collective Coulomb Blockade in a Gate-controlled Linear Quantum-dot Array",
+  "year": 2016,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "3ced660e54628d217ca62d0f",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1603.04625v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1603.04625v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1603.04625",
+  "source_sha256": "8affbf6100f493ae7a40780ce5cf185e5cd099e5f6f053c9696f2c7760b73cb7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to develop engineered QD materials, qubit systems and artificial molecular devices",
+    "contributions": "Direct evidence for the observation of collective CB in a six-quantum-dot array",
+    "methodology": "a six-quantum-dot array"
+  }
+}

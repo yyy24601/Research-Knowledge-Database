@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "1512.02693",
+  "doi": null,
+  "title": "Reinforcement Control with Hierarchical Backpropagated Adaptive Critics",
+  "year": 2015,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "ae61d21505ff5830b4d342e4",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1512.02693v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1512.02693v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1512.02693",
+  "source_sha256": "ad4dd18ada55d53e61a60f619c4d309e377bee22d497d32d0e4144ee6699de5a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "methodology": "A general approach called Response Induction Learning"
+  }
+}

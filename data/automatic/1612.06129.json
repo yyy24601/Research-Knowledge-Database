@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "1612.06129",
+  "doi": null,
+  "title": "Active and Continuous Exploration with Deep Neural Networks and Expected Model Output Changes",
+  "year": 2016,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "parameter-efficient"
+  ],
+  "paper_id": "24c5ccc62833d7be533d97b0",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1612.06129v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1612.06129v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1612.06129",
+  "source_sha256": "e8c858965b7a3447330aae2f1ab69d3c3067e56e1ac6531b25f0be30764d6e20",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a continuous active learning algorithm for deep neural networks that actively selects unlabeled examples for annotation.",
+    "research_problem": "Continuous active learning and exploration",
+    "research_question": "Activate learning and exploration",
+    "motivation": "to continuously learn and explore",
+    "key_insight": "Activate learning and exploration",
+    "contributions": "Activate learning and exploration"
+  }
+}

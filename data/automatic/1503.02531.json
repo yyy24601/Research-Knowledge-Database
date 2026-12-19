@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "1503.02531",
+  "doi": null,
+  "title": "Distilling the Knowledge in a Neural Network",
+  "year": 2015,
+  "venue": "Jeff Dean. arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "model-compression",
+    "regularization"
+  ],
+  "paper_id": "063000fcd28b1313ef5d79ba",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1503.02531v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1503.02531v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1503.02531",
+  "source_sha256": "642f3201a1a4faa64c2ba2f1a2070621c3358b210fe2d61d4627fb8d0e794663",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "acoustic model of a heavily used commercial system",
+    "research_question": "acoustic model of a heavily used commercial system",
+    "motivation": "to improve the performance of almost any machine learning algorithm",
+    "key_insight": "compress the knowledge in an ensemble into a single model",
+    "contributions": "Improve the acoustic model of a heavily used commercial system",
+    "methodology": "a different compression technique",
+    "key_findings": "We achieve some surprising results on MNIST"
+  }
+}

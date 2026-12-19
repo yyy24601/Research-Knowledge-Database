@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "1606.02689",
+  "doi": null,
+  "title": "Continuously Learning Neural Dialogue Management",
+  "year": 2016,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "6c4d07374c6864a75bd0dd3a",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1606.02689v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1606.02689v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1606.02689",
+  "source_sha256": "97a045b334bdb7a28e26e07000160d2c3357aca88763a811cd2064ea13129f41",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A unified neural network framework for dialogue management in task-oriented spoken dialogue systems.",
+    "research_problem": "A unified neural network framework for dialogue management in task-oriented spoken dialogue systems",
+    "research_question": "A unified neural network framework for dialogue management in task-oriented spoken dialogue systems",
+    "novelty": "A unified neural network framework",
+    "key_insight": "A unified neural network framework",
+    "contributions": "A unified neural network framework for dialogue management in task-oriented spoken dialogue systems",
+    "methodology": "A unified neural network framework",
+    "key_findings": "A unified neural network framework for dialogue management in task-oriented spoken dialogue systems"
+  }
+}

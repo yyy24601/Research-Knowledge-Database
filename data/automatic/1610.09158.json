@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "1610.09158",
+  "doi": null,
+  "title": "Towards a continuous modeling of natural language domains",
+  "year": 2016,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "e3b0769cbadbc536e99e6c82",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1610.09158v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1610.09158v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1610.09158",
+  "source_sha256": "cc56e645c37096e51c6184012a43712d97622a580c7fd620cb8cd6ba74e07433",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new domain-adaptation model that can be used to investigate language variation.",
+    "motivation": "to better understand the change and variation of human language",
+    "research_gap": "A reliable definition of domain' has eluded researchers thus far",
+    "methodology": "representation learning-based models"
+  }
+}

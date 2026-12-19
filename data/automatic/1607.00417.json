@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "1607.00417",
+  "doi": null,
+  "title": "Continuous Adaptation of Multi-Camera Person Identification Models through Sparse Non-redundant Representative Selection",
+  "year": 2016,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "compression"
+  ],
+  "paper_id": "df003387cf225982c6170bad",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1607.00417v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1607.00417v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1607.00417",
+  "source_sha256": "5402687d5837723d4e2760df29db62fd518b2a15f6fe91bcf0412109fb129f2a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A convex optimization based iterative framework for a sparse but informative set of samples for labeling.",
+    "research_problem": "A convex optimization based iterative framework for labeling and classification of multi-sensor data",
+    "research_question": "A convex optimization based iterative framework for labeling",
+    "motivation": "A novel framework for online classification models in multi-camera big data applications",
+    "contributions": "A novel framework for online classification models in multi-camera big data applications"
+  }
+}

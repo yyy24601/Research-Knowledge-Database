@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "1605.05045",
+  "doi": null,
+  "title": "Incremental Robot Learning of New Objects with Fixed Update Time",
+  "year": 2016,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "1f36b8163617d2e824aced23",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1605.05045v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1605.05045v3",
+  "source_provider": "arxiv",
+  "source_identifier": "1605.05045",
+  "source_sha256": "e80954a51d0a2f196ed4e5dbbbd1d30e51fddd2df1e15924e159d07cb77e6f85",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A lifelong learning problem",
+    "motivation": "A lifelong learning approach",
+    "key_insight": "A novel algorithm for object recognition",
+    "contributions": "A novel algorithm for object recognition",
+    "methodology": "A novel incremental variant of the Regularized Least Squares for Classification algorithm"
+  }
+}

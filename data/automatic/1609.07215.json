@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "1609.07215",
+  "doi": null,
+  "title": "A Novel Progressive Multi-label Classifier for Classincremental Data",
+  "year": 2016,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "53c4d79a4b040d8358e81487",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1609.07215v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1609.07215v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1609.07215",
+  "source_sha256": "a2eb0992cab629d1470c4b6949187fd26c344f9b85d58fa629bea78f441b432e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A progressive learning algorithm for multi-label classification",
+    "research_question": "A progressive learning algorithm for multi-label classification",
+    "motivation": "to learn new labels while retaining the knowledge of previous labels",
+    "key_insight": "A progressive learning algorithm for multi-label classification",
+    "contributions": "A progressive learning algorithm for multi-label classification",
+    "methodology": "A progressive learning algorithm for multi-label classification"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "1502.00524",
+  "doi": null,
+  "title": "Unsupervised Incremental Learning and Prediction of Music Signals",
+  "year": 2015,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "b12596ad1cf8589b886bee3c",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1502.00524v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1502.00524v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1502.00524",
+  "source_sha256": "668ab5c4841c4bd56297bfd4715b16c2a2f733b054c94ffa36803e4a8301348e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A system that segments, clusters and predicts musical audio in an unsupervised manner",
+    "contributions": "A system that segments, clusters and predicts musical audio in an unsupervised manner"
+  }
+}

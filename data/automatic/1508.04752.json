@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "1508.04752",
+  "doi": null,
+  "title": "Performance-oriented DevOps: A Research Agenda",
+  "year": 2015,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "974a63f9c7a81d7b10001ec8",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1508.04752v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1508.04752v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1508.04752",
+  "source_sha256": "55b15693d84514524fe44ba79c90e8bd1d258a388232310b6be3d909818f2e78",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "a tighter integration between development and operations",
+    "novelty": "a tighter integration between development and operations",
+    "methodology": "a tighter integration between development and operations",
+    "key_findings": "a tighter integration between development and operations"
+  }
+}

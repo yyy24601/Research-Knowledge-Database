@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "1711.07425",
+  "doi": null,
+  "title": "Modular Continual Learning in a Unified Visual Environment",
+  "year": 2017,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "modular"
+  ],
+  "paper_id": "f30469f5c106b6848be6b7a2",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1711.07425v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1711.07425v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1711.07425",
+  "source_sha256": "fa65ada8c3b38b5cf710cd2949b079b92ad8cbbdf0ad77469f08d09f0ae6634b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We describe a modular continual reinforcement learning paradigm inspired by human intelligence.",
+    "research_problem": "A modular continual reinforcement learning paradigm inspired by human intelligence",
+    "novelty": "A modular continual reinforcement learning paradigm inspired by human intelligence",
+    "conclusion": "We introduce a modular continual reinforcement learning paradigm inspired by human intelligence",
+    "key_insight": "A modular continual reinforcement learning paradigm inspired by human intelligence",
+    "contributions": "A modular continual reinforcement learning paradigm inspired by human intelligence",
+    "methodology": "A modular continual reinforcement learning paradigm inspired by human intelligence"
+  }
+}

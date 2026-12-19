@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "1604.02765",
+  "doi": null,
+  "title": "Study of Distributed Spectrum Estimation Using Alternating Mixed Discrete-Continuous Adaptation",
+  "year": 2016,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "692c10bed71a6222707e6304",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1604.02765v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1604.02765v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1604.02765",
+  "source_sha256": "0b73cb718615d59abe95615ce402982e45d7f1caebb110d42b56f0014a40e7f0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A distributed alternating mixed discrete-continuous algorithm for parameter and spectrum estimation over sensor networks.",
+    "research_problem": "A distributed alternating mixed discrete-continuous algorithm",
+    "research_question": "A distributed alternating mixed discrete-continuous algorithm",
+    "motivation": "A distributed alternating mixed discrete-continuous algorithm",
+    "novelty": "A distributed alternating mixed discrete-continuous algorithm",
+    "conclusion": "A distributed alternating mixed discrete-continuous algorithm",
+    "research_gap": "A distributed alternating mixed discrete-continuous algorithm",
+    "key_insight": "A distributed alternating mixed discrete-continuous algorithm",
+    "contributions": "A distributed alternating mixed discrete-continuous algorithm",
+    "methodology": "Distributed alternating mixed discrete-continuous (DAMDC) algorithm",
+    "key_findings": "A distributed alternating mixed discrete-continuous algorithm"
+  }
+}

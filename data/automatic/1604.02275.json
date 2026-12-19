@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "1604.02275",
+  "doi": null,
+  "title": "Online Open World Recognition",
+  "year": 2016,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "f2d20ceb2f13a8b715a6ac04",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1604.02275v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1604.02275v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1604.02275",
+  "source_sha256": "4760ad9193caad778e1f36b4777449422e3b121ac07ba0b087a09af282735fb7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new metric learning approach to capture the intrinsic dynamic of open world recognition.",
+    "research_problem": "Aim to capture the intrinsic dynamic of open world recognition",
+    "motivation": "to capture the intrinsic dynamic of open world recognition",
+    "contributions": "to capture the intrinsic dynamic of open world recognition"
+  }
+}

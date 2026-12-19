@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "1506.03229",
+  "doi": "10.1371/journal.pone.0140866",
+  "title": "A cognitive neural architecture able to learn and communicate through natural language",
+  "year": 2015,
+  "venue": "PLOS ONE",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "6729f894e76281d96fc13dd6",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1506.03229v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1506.03229v3",
+  "source_provider": "arxiv",
+  "source_identifier": "1506.03229",
+  "source_sha256": "ea372f227801b735ac49c9046d16afe926f595f95352c8726a9092f4f47ce551",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A cognitive system based on a large-scale neural architecture.",
+    "research_problem": "A cognitive system, entirely based on a large-scale neural architecture",
+    "motivation": "to shed light on the procedural knowledge involved in language elaboration",
+    "key_insight": "A cognitive system, entirely based on a large-scale neural architecture",
+    "key_findings": "A cognitive system based on a large-scale neural architecture"
+  }
+}

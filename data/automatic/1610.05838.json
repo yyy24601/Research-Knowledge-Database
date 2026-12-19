@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "1610.05838",
+  "doi": null,
+  "title": "CuMF_SGD: Fast and Scalable Matrix Factorization",
+  "year": 2016,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "d4fa7927bb661f1161065f34",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1610.05838v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1610.05838v3",
+  "source_provider": "arxiv",
+  "source_identifier": "1610.05838",
+  "source_sha256": "33fe862c917faee58aec19569372c67c8325c77022d258f8ed7f7a25a9357e58",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a CUDA-based Stochastic gradient descent solution for large-scale matrix factorization problems.",
+    "conclusion": "We present cuMF_SGD, a CUDA-based SGD solution for large-scale Matrix factorization problems."
+  }
+}

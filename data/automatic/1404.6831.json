@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "1404.6831",
+  "doi": "10.1119/1.4955147",
+  "title": "Attending to experimental physics practices and lifelong learning skills in an introductory laboratory course",
+  "year": 2016,
+  "venue": "American Journal of Physics",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "6c11d48e8af118e94b6434dc",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1404.6831v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1404.6831v4",
+  "source_provider": "arxiv",
+  "source_identifier": "1404.6831",
+  "source_sha256": "7bc87064dade8a243a8cc7d402716681cc49089c246a77b5e479ac5e3d50bd96",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A introductory laboratory course designed to improve experiments and design.",
+    "research_problem": "Iterative improvement of experiments",
+    "research_question": "a thermal expansion activity",
+    "motivation": "Iterative improvement of experiments",
+    "contributions": "Iterative improvement of experiments",
+    "key_findings": "a thermal expansion activity"
+  }
+}

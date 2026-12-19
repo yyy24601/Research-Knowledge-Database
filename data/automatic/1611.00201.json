@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "1611.00201",
+  "doi": null,
+  "title": "Towards Lifelong Self-Supervision: A Deep Learning Direction for Robotics",
+  "year": 2016,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "ecdd43bb65f3d22b8baf5ff8",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1611.00201v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1611.00201v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1611.00201",
+  "source_sha256": "8b20d93e6b49b49eb2d6bf5aed1b15cdd9097e6cc8e172d0172681f961edb29f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to address the need for a lifelong learning architecture",
+    "contributions": "A unified framework to acquire general intelligence"
+  }
+}

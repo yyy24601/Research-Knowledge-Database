@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "1502.05615",
+  "doi": null,
+  "title": "Forgetting and consolidation for incremental and cumulative knowledge acquisition systems",
+  "year": 2015,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "regularization"
+  ],
+  "paper_id": "4f2af37b9360cd64c07d49b7",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1502.05615v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1502.05615v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1502.05615",
+  "source_sha256": "64be02da284b7e3d49aaf798e4ed7d44a6c86dc75cd9609cc7acd3fab0f951a6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A framework for learning chess rules.",
+    "research_problem": "A framework for learning chess rules",
+    "key_insight": "A framework for learning chess rules",
+    "contributions": "A long-life view of knowledge acquisition",
+    "methodology": "A systematic approach to learning chess rules"
+  }
+}

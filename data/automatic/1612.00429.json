@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "1612.00429",
+  "doi": null,
+  "title": "Generalizing Skills with Semi-Supervised Reinforcement Learning",
+  "year": 2016,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "e48e2d3c1ebf11992083d39a",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1612.00429v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1612.00429v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1612.00429",
+  "source_sha256": "b94553500642f6d36e236b47640f8dd69d83b530a213a9d48d4a4b75ef445eea",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "We formalize this problem as semisupervised reinforcement learning",
+    "research_question": "We formalize this problem as semisupervised reinforcement learning",
+    "motivation": "to improve the generalization of a learned deep neural network policy",
+    "conclusion": "We show that our method outperforms direct supervised learning of the reward function"
+  }
+}

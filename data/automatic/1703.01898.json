@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "1703.01898",
+  "doi": null,
+  "title": "Generative and Discriminative Text Classification with Recurrent Neural Networks",
+  "year": 2017,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "ec2b37b0ef44ef9c6919c8a3",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1703.01898v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1703.01898v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1703.01898",
+  "source_sha256": "969676a74100825611c2832ffbe00b89fed419d31eed7a97463060c13dce6eea",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to characterize the performance of RNN-based generative models for text classification",
+    "methodology": "discriminatively trained RNN models"
+  }
+}

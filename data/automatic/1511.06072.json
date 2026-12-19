@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "1511.06072",
+  "doi": null,
+  "title": "Mediated Experts for Deep Convolutional Networks",
+  "year": 2015,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "modular"
+  ],
+  "paper_id": "9a02c119c27f1269d48a27a1",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1511.06072v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1511.06072v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1511.06072",
+  "source_sha256": "62b458513e2856628dfa3d405c8ff12cf1ba5c27e1e1dcc351b62f5974c840c1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A supervised architecture that allows us to improve classification accuracy of Deep Convolutional Networks",
+    "research_question": "A new supervised architecture termed Mediated Mixture-of-Experts",
+    "motivation": "to improve classification accuracy of DCN",
+    "key_insight": "A new supervised architecture termed Mediated Mixture-of-Experts",
+    "contributions": "Improved classification accuracy of DCN",
+    "methodology": "A new supervised architecture termed Mediated Mixture-of-Experts"
+  }
+}

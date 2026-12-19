@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "1608.00619",
+  "doi": null,
+  "title": "Recursion-Free Online Multiple Incremental/Decremental Analysis Based on Ridge Support Vector Learning",
+  "year": 2016,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "1f2494f942a4fc1867f64a83",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1608.00619v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1608.00619v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1608.00619",
+  "source_sha256": "ec04cf87e99468ffe972c109e9065b2541e1299420ff11b6937d7fa63b3655b4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A recursion-free function derived from Weight-Error Curves for support vector analysis.",
+    "research_problem": "A recursion-free function derived from Weight-Error Curves",
+    "motivation": "A recursion-free function for predicting the Lagrangian multipliers of new samples",
+    "conclusion": "A recursion-free function derived from Weight-Error Curves",
+    "contributions": "A recursion-free function derived from Weight-Error Curves",
+    "key_findings": "A recursion-free function derived from Weight-Error Curves"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "1703.03378",
+  "doi": null,
+  "title": "Multi-sensor authentication to improve smartphone security",
+  "year": 2017,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "e6a18429c0d224983d58737f",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1703.03378v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1703.03378v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1703.03378",
+  "source_sha256": "06dcd2446f03b87cf38928e827c662a924c788c97201fd848c007f8156ccccc3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "methodology": "A multi-sensors-based system"
+  }
+}

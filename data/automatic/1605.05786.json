@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "1605.05786",
+  "doi": null,
+  "title": "A Compositional Neuro-Controller for Advanced Motor Control Tasks",
+  "year": 2016,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "8bcbbf5f393fb484e32e510c",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1605.05786v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1605.05786v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1605.05786",
+  "source_sha256": "9c50979622c9acc443ff6accc19a616a2a4d18d9d99cb9e77e6b06c0b21720c1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel compositional neuro-controller that learns new motion styles and switches between them.",
+    "research_problem": "A compositional neuro-controller",
+    "research_question": "A novel biologically inspired compositional neuro-controller",
+    "motivation": "to learn new motion styles",
+    "novelty": "A compositional neuro-controller",
+    "conclusion": "A compositional neuro-controller",
+    "research_gap": "A novel biologically inspired compositional neuro-controller",
+    "contributions": "A novel biologically inspired compositional neuro-controller",
+    "key_findings": "A compositional neuro-controller"
+  }
+}

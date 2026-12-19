@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "1602.06822",
+  "doi": null,
+  "title": "Understanding Visual Concepts with Continuation Learning",
+  "year": 2016,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "b9ed5862b456f0bf890d6327",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1602.06822v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1602.06822v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1602.06822",
+  "source_sha256": "acd6139622f3f8b0fcb3e6692998a63ec236caa6cc3ccea7d8638b06d984a453",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to learn symbolic representations",
+    "methodology": "neural network architecture and a learning algorithm"
+  }
+}

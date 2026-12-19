@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "1512.01891",
+  "doi": null,
+  "title": "Sparsifying Neural Network Connections for Face Recognition",
+  "year": 2015,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "compression"
+  ],
+  "paper_id": "364a36392abf209459ba562d",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1512.01891v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1512.01891v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1512.01891",
+  "source_sha256": "e3007f03216fb8c14939b9f145c96b2a8d816c94c8a796c796de7c78ea951439",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel sparse convNet model for face recognition.",
+    "research_problem": "A novel sparse convNet for face recognition",
+    "research_question": "A new neural correlation-based weight selection criterion",
+    "motivation": "A new neural correlation-based weight selection criterion",
+    "novelty": "A new neural correlation-based weight selection criterion",
+    "research_gap": "A new neural correlation-based weight selection criterion",
+    "key_insight": "A new neural correlation-based weight selection criterion",
+    "contributions": "A new neural correlation-based weight selection criterion",
+    "methodology": "A new neural correlation-based weight selection criterion",
+    "key_findings": "A new neural correlation-based weight selection criterion"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "1606.05382",
+  "doi": null,
+  "title": "Sampling Method for Fast Training of Support Vector Data Description",
+  "year": 2016,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "293df1ca2b5ad3f9246658dd",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1606.05382v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1606.05382v3",
+  "source_provider": "arxiv",
+  "source_identifier": "1606.05382",
+  "source_sha256": "4563b22450b7572e2084c526d8b2ab7d45bcdcf4882c96d6ad0f135c729f81ea",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new iterative sampling-based method for SVDD training.",
+    "research_problem": "Iterative sampling-based method for SVDD training",
+    "research_question": "Iterative sampling-based method for SVDD training",
+    "motivation": "Iterative sampling-based method for SVDD training",
+    "novelty": "Iterative sampling-based method for SVDD training",
+    "conclusion": "Iterative sampling-based method for SVDD training",
+    "key_insight": "Iterative sampling-based method for SVDD training",
+    "contributions": "Iterative sampling-based method for SVDD training",
+    "methodology": "Iterative sampling-based method",
+    "key_findings": "Iterative sampling-based method for SVDD training"
+  }
+}

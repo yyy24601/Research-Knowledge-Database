@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "1602.01325",
+  "doi": null,
+  "title": "On the large time behaviour of the solution of an SDE driven by a Poisson Point Process",
+  "year": 2016,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "524e12c39f53495e6d624ce7",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1602.01325v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1602.01325v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1602.01325",
+  "source_sha256": "98957446fd6f1e6c98eaaa947bb8e0668ee92c9eb3ba46d035531ae52bd8b371",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A stochastic differential equation driven by a Poisson point process",
+    "research_question": "A stochastic differential equation driven by a Poisson point process",
+    "motivation": "to model continuous changes in a population's environment",
+    "novelty": "The process is transient",
+    "contributions": "The process is transient",
+    "methodology": "A Poisson point process"
+  }
+}

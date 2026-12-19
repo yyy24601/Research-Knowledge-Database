@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "1609.02825",
+  "doi": null,
+  "title": "Track Facial Points in Unconstrained Videos",
+  "year": 2016,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "0172d616a1602dc635b4e3b4",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1609.02825v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1609.02825v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1609.02825",
+  "source_sha256": "3da94e1ebfd0f2a545047a9dbd4d48b9192c4c6bc486a63baddc0fc314c469e9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose an incremental learning approach for person-specific alignment in wild conditions.",
+    "research_problem": "A novel method for identifying facial points in unconstrained videos.",
+    "research_question": "A novel method for identifying facial points in unconstrained videos.",
+    "motivation": "Aim to improve the accuracy and efficiency of human-specific modeling",
+    "novelty": "A novel approach to personalized modeling in unconstrained videos.",
+    "research_gap": "A novel method for identifying facial points in unconstrained videos.",
+    "key_insight": "A novel approach to personalized modeling in unconstrained videos.",
+    "contributions": "A novel approach to personalized modeling in unconstrained videos",
+    "methodology": "A novel method for identifying facial points in unconstrained videos.",
+    "key_findings": "A novel approach to a problem of identifying facial points in unconstrained videos."
+  }
+}
