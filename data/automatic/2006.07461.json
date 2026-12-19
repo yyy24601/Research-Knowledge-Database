@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2006.07461",
+  "doi": null,
+  "title": "Learning Causal Models Online",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "94032db919f155a2d6c9d4db",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2006.07461v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2006.07461v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2006.07461",
+  "source_sha256": "a0581455c2579ce68d8497d107e080d3f5c9ff7de0f3cafe55a80ff0c5113ace",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A method for continuous detection of spurious features",
+    "motivation": "to learn causal models",
+    "key_insight": "A method that continually detects and removes spurious features"
+  }
+}

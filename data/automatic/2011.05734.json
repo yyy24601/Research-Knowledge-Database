@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2011.05734",
+  "doi": "10.5220/0008871302170224",
+  "title": "A CNN-based Feature Space for Semi-supervised Incremental Learning in Assisted Living Applications",
+  "year": 2020,
+  "venue": "Proceedings of the 15th International Joint Conference on Computer Vision, Imaging and Computer Graphics Theory and Applications",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "9ebfdfef50b683e3aa7f2d00",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2011.05734v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2011.05734v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2011.05734",
+  "source_sha256": "1916cbcbeabcbc491d59640259c09381a7e1628adae7f2a29e65956180be0a1d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the CNN's classification model",
+    "novelty": "A semi-supervised incremental learning process",
+    "key_insight": "A semi-supervised incremental learning process",
+    "contributions": "A semi-supervised incremental learning process",
+    "methodology": "A semi-supervised incremental learning process"
+  }
+}

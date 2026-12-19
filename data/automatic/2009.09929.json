@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2009.09929",
+  "doi": null,
+  "title": "CVPR 2020 Continual Learning in Computer Vision Competition: Approaches, Results, Current Challenges and Future Directions",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "b8ab6c461e6352ff877169d2",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2009.09929v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2009.09929v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2009.09929",
+  "source_sha256": "19130f7a2ed1c52a136b234ac14f86e9d3b55ff12cb33f94dd28a7c3245955dd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A competition to evaluate different continual learning algorithms on a common hardware.",
+    "research_problem": "Continual Learning in Computer Vision",
+    "research_question": "Continual Learning in Computer Vision",
+    "motivation": "to evaluate different continual learning algorithms",
+    "novelty": "Continual Learning in Computer Vision",
+    "conclusion": "Continual Learning in Computer Vision Challenge",
+    "research_gap": "Continual Learning in Computer Vision",
+    "key_insight": "Continual Learning in Computer Vision",
+    "contributions": "Continual Learning in Computer Vision",
+    "methodology": "Continual Learning in Computer Vision challenge",
+    "key_findings": "Continual Learning in Computer Vision Challenge",
+    "future_work": "Continual Learning in Computer Vision"
+  }
+}

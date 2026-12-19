@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2005.11142",
+  "doi": null,
+  "title": "Two-stage Deep Reinforcement Learning for Inverter-based Volt-VAR Control in Active Distribution Networks",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "cc05168d82f237325c2858c4",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2005.11142v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2005.11142v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2005.11142",
+  "source_sha256": "12e0de323fb4e227ea91511d9fc9dfd78ce84776c1281f9315cd4c2eeb414f20",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel two-stage deep reinforcement learning algorithm to improve the voltage profile by regulating inverter-based energy resources",
+    "motivation": "to improve the voltage profile by regulating inverter-based energy resources"
+  }
+}

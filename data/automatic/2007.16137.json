@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2007.16137",
+  "doi": null,
+  "title": "Continuous Adaptive Cross Approximation for Ill-posed Problems with Chebfun",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "d15f250787b3e1197cbdd3c2",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2007.16137v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2007.16137v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2007.16137",
+  "source_sha256": "a3ef244dca790986770a3f8ac15d6d970c666ead463ac09737c0a83e9e2fe09f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "The Chebfun package is a functional-based solution method for linear ill-posed problems.",
+    "novelty": "The Chebfun package allows a user to work with functions instead of matrices",
+    "contributions": "The Chebfun package to solve ill-posed problems",
+    "key_findings": "The Chebfun package allows a user to work with functions instead of matrices"
+  }
+}

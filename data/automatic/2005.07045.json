@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2005.07045",
+  "doi": null,
+  "title": "Efficient and Stable Algorithms to Extend Greville's Method to Partitioned Matrices Based on Inverse Cholesky Factorization",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "aa6cc00ba261538f1089d274",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2005.07045v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2005.07045v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2005.07045",
+  "source_sha256": "ce2cec058d4983c5b30cb704f6fcff9e351692eb2baa646955f1e9b29f71e13f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve efficiency and numerical stability"
+  }
+}

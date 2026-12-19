@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2007.05196",
+  "doi": null,
+  "title": "Pre-trained Word Embeddings for Goal-conditional Transfer Learning in Reinforcement Learning",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model",
+    "transfer"
+  ],
+  "paper_id": "c1d8d9cff2e244ba8be70564",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2007.05196v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2007.05196v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2007.05196",
+  "source_sha256": "219499501848942e91237973d527ee5e829f6a7cc516ba2af9eed391955bc623",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a task-independent language model that facilitates transfer learning between related tasks.",
+    "research_problem": "A task-independent language model",
+    "motivation": "To improve the sample efficiency of RL algorithms",
+    "novelty": "A task-independent language model",
+    "conclusion": "We propose a task-independent language model that can improve the sample efficiency of RL agents.",
+    "key_insight": "A task-independent language model",
+    "contributions": "A task-independent language model",
+    "methodology": "A task-independent language model"
+  }
+}

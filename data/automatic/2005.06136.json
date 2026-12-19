@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2005.06136",
+  "doi": null,
+  "title": "Self-Supervised Deep Visual Odometry with Online Adaptation",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "ac3cf3879c8c2ea374013da5",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2005.06136v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2005.06136v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2005.06136",
+  "source_sha256": "2a81438a32839d76356252dae7171ba641f5e4494d6c0da01b76dcb313c565ab",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "methodology": "A meta-learning algorithm"
+  }
+}

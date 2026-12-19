@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2008.04388",
+  "doi": null,
+  "title": "GRIMGEP: Learning Progress for Robust Goal Sampling in Visual Deep Reinforcement Learning",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "c69922fd7651cb926a098d78",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2008.04388v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2008.04388v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2008.04388",
+  "source_sha256": "3d9b1723995d8b872c7dd668a4093c0f4adec78be318f8935189d823926ffe21",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to increase the scope of reinforcement learning",
+    "contributions": "Improve overall performance and avoid catastrophic forgetting"
+  }
+}

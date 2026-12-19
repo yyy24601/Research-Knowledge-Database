@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2007.13631",
+  "doi": null,
+  "title": "Memory-Latency-Accuracy Trade-offs for Continual Learning on a RISC-V Extreme-Edge Node",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "cf34b69188c654b006d41c19",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2007.13631v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2007.13631v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2007.13631",
+  "source_sha256": "1658c3998158dc31e8f4709878b902c8db60581a8264cd5782d912b3fc7defbc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel HW/SW platform for incremental learning over locally sensed data.",
+    "motivation": "to improve the decision capabilities based on newly acquired data",
+    "contributions": "A novel HW/SW extreme-edge platform"
+  }
+}

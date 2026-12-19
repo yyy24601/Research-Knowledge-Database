@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2012.11926",
+  "doi": null,
+  "title": "Few-Shot Text Generation with Pattern-Exploiting Training",
+  "year": 2020,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning"
+  ],
+  "paper_id": "b01e16b0b92473e34db6f649",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2012.11926v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2012.11926v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2012.11926",
+  "source_sha256": "b50ec1020f3669683ead3c485f6c732f370e6534f00c1888c95424e8ad4b3a6f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel method for text generation that is based on pattern-exploiting training that only works for classification tasks.",
+    "motivation": "to improve data efficiency in generative settings"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2010.07865",
+  "doi": null,
+  "title": "Update Frequently, Update Fast: Retraining Semantic Parsing Systems in a Fraction of Time",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "cda2bba4f4d7f8e12427bcaf",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2010.07865v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2010.07865v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2010.07865",
+  "source_sha256": "20b9db91f82ae63995211696dbb567fb8d116e1c2be58cb095fe6c8bb0c303d7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to alleviate catastrophic forgetting",
+    "methodology": "Supersampling and EWC regularization"
+  }
+}

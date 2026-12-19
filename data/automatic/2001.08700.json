@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2001.08700",
+  "doi": null,
+  "title": "EventMapper: Detecting Real-World Physical Events Using Corroborative and Probabilistic Sources",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "c64d63f9e73e4e5967c54948",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2001.08700v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2001.08700v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2001.08700",
+  "source_sha256": "53b266b4d54330e4de6dbdbd29715f1b7c62ad92006a00759d73f433206c3c22",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "EventMapper automates machine learning model updates, maintenance, and fine-tuning",
+    "research_gap": "LANDSLOOD, FLOODING, AND FLOODING Detection"
+  }
+}

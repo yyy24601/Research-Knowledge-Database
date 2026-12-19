@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2012.07278",
+  "doi": null,
+  "title": "Learning how to approve updates to machine learning algorithms in non-stationary settings",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "b776cf65a4d402088c52e559",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2012.07278v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2012.07278v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2012.07278",
+  "source_sha256": "6cfda3f361310ce8ba45b0823a87ca66a4deafca9f8ba956b80fa956dcfdf61d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We investigate a learning-to-approve approach that uses accumulating monitoring data to learn how to approve modifications.",
+    "research_problem": "Learning-to-approve approach",
+    "conclusion": "Learning-to-approve approach",
+    "key_insight": "Learning-to-approve approach",
+    "methodology": "Learning-to-approve approach",
+    "key_findings": "Learning-to-approve approach"
+  }
+}

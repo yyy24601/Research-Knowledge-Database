@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2001.08823",
+  "doi": null,
+  "title": "What's a Good Prediction? Challenges in evaluating an agent's knowledge",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "a330d625bd1875513aa45cb1",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2001.08823v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2001.08823v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2001.08823",
+  "source_sha256": "345faee1d3bd732f7968914433833ea05d1c5b03473c19ece361d4e7629debad",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new evaluation approach to evaluating general knowledge.",
+    "research_problem": "evaluation of predictions through their use",
+    "research_question": "evaluation of predictions through their use",
+    "novelty": "A new evaluation approach",
+    "conclusion": "A new evaluation approach",
+    "research_gap": "A first look into evaluation of predictions through their use",
+    "key_insight": "A new evaluation approach",
+    "contributions": "Evaluation of predictions through their use",
+    "methodology": "A general value function framework",
+    "key_findings": "A general value function framework"
+  }
+}

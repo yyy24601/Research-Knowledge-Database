@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2005.13186",
+  "doi": null,
+  "title": "Beware the evolving 'intelligent' web service! An integration architecture tactic to guard AI-first components",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "c43478a53e6e0a5a6fdbc30d",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2005.13186v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2005.13186v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2005.13186",
+  "source_sha256": "e23ceccd6797074b003cedf53f5e1ec406bcef83d1c81c26a931bba1a4d8b165",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A framework for identifying and quantifying the evolution of software behaviour in intelligent services.",
+    "research_problem": "AI-dependent software robustness",
+    "motivation": "to improve intelligent service-dependent software robustness",
+    "key_insight": "A tactic designed to improve intelligent service-dependent software robustness",
+    "contributions": "improved intelligent service-dependent software robustness",
+    "key_findings": "A technical evaluation of our implementation of this architecture"
+  }
+}

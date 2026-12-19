@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2006.03923",
+  "doi": null,
+  "title": "Learning to Model Opponent Learning",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "ce7f9fbb2220156a664428f8",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2006.03923v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2006.03923v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2006.03923",
+  "source_sha256": "3a715e5f4a19c806827fef54726d4ae11d6434c7bd1bacb0603a395d6b3297cd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Learning to Model Opponent Learning",
+    "motivation": "to improve the performance of algorithmic agents in multi-agent settings",
+    "key_insight": "Learning to Model Opponent Learning",
+    "contributions": "Learning to Model Opponent Learning",
+    "methodology": "Learning to Model Opponent Learning",
+    "key_findings": "Learning to Model Opponent Learning"
+  }
+}

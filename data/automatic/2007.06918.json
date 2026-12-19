@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2007.06918",
+  "doi": null,
+  "title": "Lifelong Learning using Eigentasks: Task Separation, Skill Acquisition, and Selective Transfer",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "transfer"
+  ],
+  "paper_id": "d173847c0138baba170ac288",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2007.06918v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2007.06918v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2007.06918",
+  "source_sha256": "c8a1a38562677bd25cee4c5b16a94179cb74847cfbb98d7b6c02ba0cd9fd171a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A wake-sleep cycle of task learning and knowledge consolidation for learning in a lifelong RL application.",
+    "motivation": "to improve lifelong learning",
+    "novelty": "eigentask framework for lifelong learning",
+    "contributions": "eigentask framework for lifelong learning"
+  }
+}

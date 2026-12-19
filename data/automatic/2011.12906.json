@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2011.12906",
+  "doi": null,
+  "title": "A Review of Open-World Learning and Steps Toward Open-World Learning Without Labels",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "91a96180a72cbcba06b02d16",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2011.12906v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2011.12906v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2011.12906",
+  "source_sha256": "06f19588f82354690846967e6d06f644415f7e6ad099f7a7d17bc104e85da0d0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A framework for open-world learning without labels.",
+    "research_problem": "Open-world learning without labels",
+    "research_question": "A new framework for open-world learning without labels",
+    "motivation": "to formalize open-world learning",
+    "novelty": "A framework for open-world learning without labels",
+    "conclusion": "A framework for open-world learning without labels",
+    "key_insight": "A framework for open-world learning without labels",
+    "contributions": "A Framework for Open-World Learning without Labels",
+    "methodology": "A framework for open-world learning without labels",
+    "key_findings": "A framework for open-world learning without labels"
+  }
+}

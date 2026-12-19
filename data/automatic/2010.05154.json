@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2010.05154",
+  "doi": null,
+  "title": "Lambda Learner: Fast Incremental Learning on Data Streams",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "b520b46ca3d823beaf9833f9",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2010.05154v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2010.05154v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2010.05154",
+  "source_sha256": "f6abfa6767fa56f6be31c92849bd4629ec2f83343f0244f4a26039ab5622ff88",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the loss-function over a stale batch model"
+  }
+}

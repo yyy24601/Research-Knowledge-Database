@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2009.07213",
+  "doi": null,
+  "title": "3D_DEN: Open-ended 3D Object Recognition using Dynamically Expandable Networks",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "acd947e6b0c7e39fa5815903",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2009.07213v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2009.07213v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2009.07213",
+  "source_sha256": "6f1059cb071559e30761a325a871f0f7c8d4f2b7218e3b6cece8a672598b4cf4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Continuous learning and 3D object recognition",
+    "methodology": "A dynamic architectural method"
+  }
+}

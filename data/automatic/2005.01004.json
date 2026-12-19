@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2005.01004",
+  "doi": null,
+  "title": "Explaining How Deep Neural Networks Forget by Deep Visualization",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "bf4aff88475bb376735a46ce",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2005.01004v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2005.01004v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2005.01004",
+  "source_sha256": "33c47866ef656e89f0a879fe7535e98ba26bd73533f036baaa7853c86b7b257b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new continuous learning algorithm that attacks catastrophic forgetting.",
+    "motivation": "to explain catastrophic forgetting"
+  }
+}

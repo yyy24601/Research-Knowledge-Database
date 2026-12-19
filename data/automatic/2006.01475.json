@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2006.01475",
+  "doi": null,
+  "title": "Light-in-the-loop: using a photonics co-processor for scalable training of neural networks",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "91b025ebb8c9563b99ea441d",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2006.01475v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2006.01475v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2006.01475",
+  "source_sha256": "d69ada3ba0296c9489b68bd9b791bab3fc938412f75a66ef91b8fab953fe6d09",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to accelerate the training phase of digitally-implemented neural networks",
+    "contributions": "Accelerate the training phase of digitally-implemented neural networks"
+  }
+}

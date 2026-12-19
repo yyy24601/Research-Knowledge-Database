@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2004.12731",
+  "doi": null,
+  "title": "Lifelong Learning Process: Self-Memory Supervising and Dynamically Growing Networks",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "d03046e0cc3d35378791e8d1",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2004.12731v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2004.12731v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2004.12731",
+  "source_sha256": "cc64326aeb854398bf7380c0e20779cc97671664b9d2d352250c297f2e68e38d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We study how to solve two major conflicts on generative models based on the conditional variational autoencoder model.",
+    "motivation": "to solve the uncontinuous conflict",
+    "methodology": "A neural network based on the conditional variational autoencoder(CVAE) model"
+  }
+}

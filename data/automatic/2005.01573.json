@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2005.01573",
+  "doi": null,
+  "title": "Memory Augmented Neural Model for Incremental Session-based Recommendation",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "ba868f5c12ef4d90e82d7746",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2005.01573v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2005.01573v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2005.01573",
+  "source_sha256": "2d0b9c6808bc8abc9642c490c41fe683d9f606192c82ae650596e48d2d43715b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a general framework for incremental SR with a continuously queried and updated nonparametric memory.",
+    "motivation": "We propose a general framework called Memory Augmented Neural model (MAN)",
+    "novelty": "We propose a general framework called Memory Augmented Neural model (MAN)",
+    "research_gap": "We propose a general framework called Memory Augmented Neural model (MAN)",
+    "key_insight": "Memory Augmented Neural model",
+    "contributions": "We propose a general framework called Memory Augmented Neural model (MAN)"
+  }
+}

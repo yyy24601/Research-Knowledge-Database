@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2009.11443",
+  "doi": null,
+  "title": "Neurocoder: Learning General-Purpose Computation Using Stored Neural Programs",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "c60d2fea40e53160fbb851d2",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2009.11443v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2009.11443v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2009.11443",
+  "source_sha256": "840c735abb180e2226220e8ce09c177b50492666647e071a851b0e6e91ff2f9c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to build a neural network",
+    "novelty": "Neurocoder can now access diverse programs to process different data",
+    "conclusion": "Neurocoder is an entirely new class of general-purpose conditional computational machines"
+  }
+}

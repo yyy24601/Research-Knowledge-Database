@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2009.09382",
+  "doi": null,
+  "title": "Instance exploitation for learning temporary concepts from sparsely labeled drifting data streams",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "compression"
+  ],
+  "paper_id": "cf9739e4d95766572abbd67b",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2009.09382v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2009.09382v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2009.09382",
+  "source_sha256": "098c7f11d625e22c7f79d272b04715aaaa4c076ab1d69ae432dc53a8a8cab55d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel instance exploitation technique for continuous learning from streaming data sources.",
+    "research_problem": "Continual learning from streaming data sources",
+    "research_question": "A novel instance exploitation technique",
+    "motivation": "to provide labels for potentially unbounded streams",
+    "novelty": "A novel instance exploitation technique",
+    "conclusion": "We present a novel instance exploitation technique",
+    "key_insight": "A novel instance exploitation technique",
+    "contributions": "A novel instance exploitation technique",
+    "methodology": "a novel instance exploitation technique",
+    "key_findings": "A novel instance exploitation technique"
+  }
+}

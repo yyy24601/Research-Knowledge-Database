@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2011.08096",
+  "doi": null,
+  "title": "The unreasonable effectiveness of Batch-Norm statistics in addressing catastrophic forgetting across medical institutions",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "ae6f2afb85f0f2b6a0d73052",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2011.08096v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2011.08096v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2011.08096",
+  "source_sha256": "cdb773aac302129c2ea0cee2d8142d1679942aa5da554269b0200192185cca41",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a simple yet effective approach to optimize model refinement and retention of previously learned knowledge for the assessment of mammographic breast density.",
+    "research_problem": "meta-analysis of mammographic breast density",
+    "research_question": "trade-off between model refinement and retention of previously learned knowledge",
+    "motivation": "to improve the performance of clinical deep learning models",
+    "novelty": "Adapting Elastic weight consolidation to the global batch normalization statistics of the original dataset",
+    "conclusion": "We propose a simple yet effective approach, adapting Elastic weight consolidation using the global batch normalization statistics of the original dataset.",
+    "contributions": "We propose a simple yet effective approach, adapting Elastic weight consolidation using the global batch normalization statistics of the original dataset"
+  }
+}

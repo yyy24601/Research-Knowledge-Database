@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2004.01377",
+  "doi": null,
+  "title": "Sequential Learning for Domain Generalization",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "af882f2cc31656a0526fdbab",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2004.01377v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2004.01377v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2004.01377",
+  "source_sha256": "198b2f29069d3c1cbee98f34d6334349991fd348c8f89492ea3a91cd13afd9fb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a sequential learning framework for Domain Generalization (DG) that is robust to domain shift by design.",
+    "research_question": "A sequential learning framework for Domain Generalization",
+    "novelty": "A sequential learning framework for Domain Generalization",
+    "conclusion": "We propose a sequential learning framework for Domain Generalization (DG)",
+    "research_gap": "A sequential learning framework for Domain Generalization",
+    "key_insight": "A sequential learning framework for Domain Generalization",
+    "contributions": "A sequential learning framework for Domain Generalization",
+    "methodology": "A sequential learning framework for Domain Generalization",
+    "key_findings": "A sequential learning framework for Domain Generalization"
+  }
+}

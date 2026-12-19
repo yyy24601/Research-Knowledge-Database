@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2006.16684",
+  "doi": null,
+  "title": "Spiking Associative Memory for Spatio-Temporal Patterns",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "9a7c03902feb1c4f77306333",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2006.16684v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2006.16684v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2006.16684",
+  "source_sha256": "b331b5648f7547c718bb39ba8278306858998e670d3d3c9ef63f76b0767f7bf7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "a single-layer associative memory",
+    "research_question": "a single-layer associative memory",
+    "motivation": "to develop a competitive solution for flexible intelligent systems in continuous learning environments",
+    "novelty": "a single-layer associative memory"
+  }
+}

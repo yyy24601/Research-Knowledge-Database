@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2010.15378",
+  "doi": null,
+  "title": "Collaborative Method for Incremental Learning on Classification and Generation",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "9fd01218c23160731da42bdc",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2010.15378v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2010.15378v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2010.15378",
+  "source_sha256": "8349edfb88a07bd8dbbb24e2e4481db79cba7bd5aece7344b8a0f830d9e0faae",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel algorithm for incremental class learning with deep neural networks",
+    "research_question": "A novel algorithm, Incremental Class Learning with Attribute Sharing",
+    "motivation": "A novel algorithm for incremental class learning with deep neural networks",
+    "key_insight": "A novel algorithm, Incremental Class Learning with Attribute Sharing",
+    "contributions": "A novel algorithm for incremental class learning with deep neural networks",
+    "methodology": "A novel algorithm, Incremental Class Learning with Attribute Sharing (ICLAS)",
+    "key_findings": "A novel algorithm, Incremental Class Learning with Attribute Sharing"
+  }
+}

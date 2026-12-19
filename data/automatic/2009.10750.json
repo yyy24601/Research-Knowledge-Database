@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2009.10750",
+  "doi": null,
+  "title": "Lifelong Learning Dialogue Systems: Chatbots that Self-Learn On the Job",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "b0c6e83a4934c5c1fe8f62fd",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2009.10750v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2009.10750v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2009.10750",
+  "source_sha256": "eca4f940e6a22286c5e0d9da01c60f8ef99d108b865f10459897a6e35ab99e76",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel approach to learning from users during conversation.",
+    "research_question": "A key weakness of dialogue systems",
+    "motivation": "to improve user satisfaction",
+    "contributions": "Improve the user satisfaction"
+  }
+}

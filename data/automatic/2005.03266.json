@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2005.03266",
+  "doi": null,
+  "title": "An Empirical Study of Incremental Learning in Neural Network with Noisy Training Set",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "c7d2fe95d22865629cb1ffd1",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2005.03266v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2005.03266v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2005.03266",
+  "source_sha256": "615b4b89c22a3bd8310daedece70642e7ca0f3986e01e95713bcf1d40da1ea95",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We show that the accuracy of the algorithm depends on the location of error.",
+    "research_problem": "The effect of noise in the training phase",
+    "research_question": "The effect of noise in the training phase",
+    "motivation": "to train an ANN algorithm in stages",
+    "novelty": "The accuracy of the algorithm depends on the location of error",
+    "conclusion": "The accuracy of the algorithm depends on the location of error",
+    "research_gap": "The slope of the degradation curve decreases with more sophisticated algorithms",
+    "methodology": "The slope of the degradation curve decreases with more sophisticated algorithms.",
+    "key_findings": "the location of error"
+  }
+}

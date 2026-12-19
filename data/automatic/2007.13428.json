@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2007.13428",
+  "doi": null,
+  "title": "Two-Level Residual Distillation based Triple Network for Incremental Object Detection",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "regularization"
+  ],
+  "paper_id": "a0e584ad4cd8dba88a3232a4",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2007.13428v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2007.13428v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2007.13428",
+  "source_sha256": "379a01f890dd8ffa541e349229083b46de98342ac852088f4d1aa1437041c440",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel incremental object detector based on Faster R-CNN",
+    "research_question": "A novel incremental object detector based on Faster R-CNN",
+    "motivation": "A novel incremental object detector based on Faster R-CNN",
+    "novelty": "A novel incremental object detector based on Faster R-CNN",
+    "research_gap": "A novel incremental object detector based on Faster R-CNN",
+    "key_insight": "A novel incremental object detector based on Faster R-CNN",
+    "contributions": "A novel incremental object detector based on Faster R-CNN",
+    "methodology": "A novel incremental object detector based on Faster R-CNN",
+    "key_findings": "A novel incremental object detector based on Faster R-CNN"
+  }
+}

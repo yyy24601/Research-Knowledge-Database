@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2012.09309",
+  "doi": null,
+  "title": "Robotics Enabling the Workforce",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "9715567cb5715d1b95325525",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2012.09309v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2012.09309v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2012.09309",
+  "source_sha256": "68dd648aacaa6daf952335b5351865a11b52bfb20ad223b0873076f97560500e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "robot technologies can best complement our workforce",
+    "research_question": "What is the best way to complement our workforce with robots?",
+    "methodology": "Investing in basic research, technology development, K-16 education, and lifelong learning"
+  }
+}

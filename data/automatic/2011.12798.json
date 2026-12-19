@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2011.12798",
+  "doi": null,
+  "title": "Adaptive Learning of Hybrid Models for Nonlinear Model Predictive Control of Distillation Columns",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "regularization"
+  ],
+  "paper_id": "9317ddefb810d9b2a8a2c25c",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2011.12798v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2011.12798v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2011.12798",
+  "source_sha256": "af71f51906ebc34fcd10489343beacb65c1067a46501b773f2aeeb4fa17820f1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve computational performance",
+    "key_insight": "A method that utilizes only plant measurement data"
+  }
+}
