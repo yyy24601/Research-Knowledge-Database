@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2604.19394",
+  "doi": null,
+  "title": "Can Continual Pre-training Bridge the Performance Gap between General-purpose and Specialized Language Models in the Medical Domain?",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "domain-adaptation",
+    "model-merging"
+  ],
+  "paper_id": "2d084fa6c4c5ce04432cd9cd",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2604.19394v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.19394v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.19394",
+  "source_sha256": "7c2a8a505fb94b18f2898984ca5da3b3286a26b4660048e6cb7f8fc357cb3e35",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A robust, compliant methodology for developing specialized LLMs.",
+    "novelty": "A robust, compliant methodology for developing specialized LLMs",
+    "research_gap": "specialized non-English data",
+    "key_insight": "A robust, compliant methodology for developing specialized LLMs",
+    "key_findings": "A robust, compliant methodology for developing specialized LLMs"
+  }
+}

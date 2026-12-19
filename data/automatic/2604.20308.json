@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2604.20308",
+  "doi": null,
+  "title": "Sheaf Neural Networks on SPD Manifolds: Second-Order Geometric Representation Learning",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "graph-learning",
+    "representation-learning"
+  ],
+  "paper_id": "29b99065297a45c3b2daf924",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2604.20308v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.20308v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.20308",
+  "source_sha256": "17a8319561b280101e91ce2a293e221ff04a61e2be578ceb632e9ca7f3394d5f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "methodology": "A sheaf neural network operates on the SPD manifold"
+  }
+}

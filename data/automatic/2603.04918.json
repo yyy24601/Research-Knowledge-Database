@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2603.04918",
+  "doi": null,
+  "title": "BandPO: Bridging Trust Regions and Ratio Clipping via Probability-Aware Bounds for LLM Reinforcement Learning",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "2f6854afe0fddc7b130db524",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.04918v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.04918v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.04918",
+  "source_sha256": "816ffdd6ebf9e60c8225584832fec2132c99c4da57b0f8f2b62421f22e8b6332",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a convex optimization problem that effectively solves the exploration bottleneck of the Large Language Model reinforcement learning.",
+    "research_problem": "Band-constrained Policy Optimization",
+    "research_question": "Band-constrained Policy Optimization",
+    "motivation": "to address a critical bottleneck",
+    "novelty": "Band-constrained Policy Optimization",
+    "conclusion": "Band-constrained Policy Optimization",
+    "key_insight": "Band-constrained Policy Optimization",
+    "contributions": "Band-constrained Policy Optimization",
+    "methodology": "Band-constrained Policy Optimization",
+    "key_findings": "Band-constrained Policy Optimization"
+  }
+}

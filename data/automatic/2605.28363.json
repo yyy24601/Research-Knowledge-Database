@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2605.28363",
+  "doi": null,
+  "title": "PubMedCausal: A Span-Level Annotated Corpus for Causal Relation Extraction in Biomedical Text",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "transfer-learning"
+  ],
+  "paper_id": "2f370b3ae44907cbcc1e6988",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.28363v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.28363v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.28363",
+  "source_sha256": "a9148960512f95440462087b6354365a077c5c620f82ba2cb6f8c4c6de408572",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to evaluate biomedical CRE"
+  }
+}

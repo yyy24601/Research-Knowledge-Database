@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2606.08831",
+  "doi": null,
+  "title": "Inference-Time Conformal Reasoning with Valid Factuality Control for Large Language Models",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "2b6a9f885b96a6619bdac9e6",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.08831v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.08831v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.08831",
+  "source_sha256": "94d4960a1e3ce406e3cefbce1dce9648931166e4a476722fe69516a641013d4b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose an inference-time conformal reasoning framework that integrates CP directly into reasoning graph generation.",
+    "research_problem": "Inference-Time Conformal Reasoning",
+    "motivation": "To fill the gap between conformal prediction and post-hoc limitation",
+    "novelty": "A framework that integrates conformal prediction directly into reasoning graph generation",
+    "research_gap": "A framework that integrates conformal prediction directly into reasoning graph generation",
+    "key_insight": "Inference-Time Conformal Reasoning",
+    "contributions": "Inference-Time Conformal Reasoning",
+    "methodology": "Inference-Time Conformal Reasoning",
+    "key_findings": "Valid coverage guarantees for factuality control"
+  }
+}

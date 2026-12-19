@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2601.10079",
+  "doi": null,
+  "title": "Sparse-RL: Breaking the Memory Wall in LLM Reinforcement Learning via Stable Sparse Rollouts",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "2ecb197fa544702ba142a3cf",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.10079v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.10079v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.10079",
+  "source_sha256": "2924febb5852db378a9a872ae55f581f7def873a1ecb523a64890d4a3acc2c3d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Sparse-RL improves RL training under sparse rollouts.",
+    "research_problem": "Sparse-RL empowers stable Reinforcement Learning under sparse rollouts",
+    "motivation": "Sparse-RL empowers stable Reinforcement Learning under sparse rollouts",
+    "novelty": "Sparse-RL empowers stable Reinforcement Learning under sparse rollouts",
+    "conclusion": "Sparse-RL empowers stable Reinforcement Learning under sparse rollouts",
+    "contributions": "Sparse-RL empowers stable Reinforcement Learning under sparse rollouts",
+    "key_findings": "Sparse-RL empowers stable Reinforcement Learning under sparse rollouts"
+  }
+}

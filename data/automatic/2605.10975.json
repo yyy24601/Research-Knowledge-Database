@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2605.10975",
+  "doi": null,
+  "title": "Hierarchical Multi-Scale Graph Neural Networks: Scalable Heterophilous Learning with Oversmoothing and Oversquashing Mitigation",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "2a2d2094808bffe5200df2cd",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.10975v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.10975v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.10975",
+  "source_sha256": "061c1195b6b3dfc5f4ef8521b9c58c5efc381723dc2e8cdf4a4d35fc69276c36",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Hierarchical Multi-view HAAR",
+    "research_question": "Hierarchical Multi-view HAAR",
+    "novelty": "Hierarchical Multi-view HAAR",
+    "research_gap": "Hierarchical Multi-view HAAR",
+    "key_insight": "Hierarchical Multi-view HAAR",
+    "contributions": "Hierarchical Multi-view HAAR",
+    "methodology": "Hierarchical Multi-view HAAR",
+    "key_findings": "Hierarchical Multi-view HAAR"
+  }
+}

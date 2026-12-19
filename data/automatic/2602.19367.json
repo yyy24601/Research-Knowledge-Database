@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2602.19367",
+  "doi": null,
+  "title": "Time Series, Vision, and Language: Exploring the Limits of Alignment in Contrastive Representation Spaces",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "2ab756809918a6694f96a081",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.19367v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.19367v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.19367",
+  "source_sha256": "f12a082db5a556855843081de855360a1e3d4cb9628a14678692bfb9951c9ba4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel approach to the Platonic Representation Hypothesis.",
+    "motivation": "to explore the Platonic Representation Hypothesis",
+    "novelty": "Asymmetric alignment of time series and text",
+    "conclusion": "Asymmetric alignment in contrastive representation spaces improves with model size",
+    "key_insight": "The Platonic Representation Hypothesis",
+    "key_findings": "Asymmetric alignment in contrastive representation spaces improves with model size"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2603.02577",
+  "doi": null,
+  "title": "Towards Parameter-Free Temporal Difference Learning",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "2b43e88a720adcb04258df72",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.02577v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.02577v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.02577",
+  "source_sha256": "6d339e8a7ddc176b7f44d0f8734ab789bfe9e7ad0aa1a61164247af235bca386",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose an exponential step-size schedule for temporal difference learning.",
+    "motivation": "To address the gap between theory and practice",
+    "novelty": "A comparable convergence rate",
+    "key_insight": "A regularized Temporal Difference Learning algorithm with an exponential step-size schedule",
+    "contributions": "A regularized Temporal Difference Learning algorithm",
+    "methodology": "standard TD(0) algorithm",
+    "key_findings": "A regularized TD(0) algorithm with an exponential step-size schedule"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2606.16856",
+  "doi": null,
+  "title": "Video-Based Optimal Transport for Feedback-Efficient Offline Preference-Based Reinforcement Learning",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "distribution-alignment"
+  ],
+  "paper_id": "2d41df513cc1861839d4c15f",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.16856v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.16856v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.16856",
+  "source_sha256": "e160369a4dd5b7ee6faa687bff53f4f23eb317cb21fa5693f428ebeb3b48b54b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Video-based Optimal Transport Preference",
+    "research_question": "Video-based Optimal Transport Preference",
+    "motivation": "Video-based Optimal Transport Preference",
+    "novelty": "Video-based Optimal Transport Preference",
+    "research_gap": "Video-based Optimal Transport Preference",
+    "key_insight": "Video-based Optimal Transport Preference",
+    "contributions": "Video-based Optimal Transport Preference",
+    "methodology": "Video-based Optimal Transport Preference"
+  }
+}

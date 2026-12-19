@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2608.29887",
+  "doi": null,
+  "title": "Check The Scoreboard: An Analysis of Scoring Schemes on Multiple-Choice Evaluation",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "26d5606b3f2e67e6182f320b",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2608.29887v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.29887v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.29887",
+  "source_sha256": "425513409b3e7b760b5ee9a59ea6eb28d8b8bfebb939ec11b89094ed50c2f44d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We explore ways to extend the scoring scheme beyond MCQA to other tasks beyond MCQA.",
+    "research_question": "How alternatives to number right change what MCQA measures",
+    "motivation": "To explore the design choice of MCQA benchmarks",
+    "novelty": "A new scoring scheme that enables learners to evaluate skills beyond accuracy",
+    "conclusion": "We discuss ways to extend them to tasks beyond MCQA.",
+    "key_insight": "A new scoring scheme for multiple-choice question answering",
+    "key_findings": "A new scoring scheme that enables learners to evaluate skills beyond accuracy"
+  }
+}

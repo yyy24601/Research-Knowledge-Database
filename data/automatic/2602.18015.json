@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2602.18015",
+  "doi": null,
+  "title": "Flow Actor-Critic for Offline Reinforcement Learning",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "2ae4d19702b8748f58c5665b",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.18015v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.18015v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.18015",
+  "source_sha256": "61629bf685a8c2fe9c34dfafeafb7ca21a0f4aef877b2962e095852bf2cd3c71",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to capture complex and multi-modal distributions"
+  }
+}

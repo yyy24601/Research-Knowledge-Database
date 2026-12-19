@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2602.01905",
+  "doi": null,
+  "title": "Learning Sparse Visual Representations via Spatial-Semantic Factorization",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "2f57e7b79361edb16498ec34",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.01905v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.01905v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.01905",
+  "source_sha256": "08765a6e378426076aa5273fd78acb8960def4ba1c9acb57ca6446f4aa4ec586",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "STELLAR is a sparse representation that bridges the gap between semantic understanding and image reconstruction.",
+    "motivation": "to bridge the gap between semantic understanding and image reconstruction"
+  }
+}

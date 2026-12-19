@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2605.09920",
+  "doi": null,
+  "title": "Verifier-Free RL for LLMs via Intrinsic Gradient-Norm Reward",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "transfer-learning"
+  ],
+  "paper_id": "2a77dc6e092048a5b6f16e5b",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.09920v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.09920v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.09920",
+  "source_sha256": "dde77a1da874cfa04ded29a465f3ae4834b180611a31a5c4331f14130ed81ecf",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose Verifier-free Intrinsic Gradient-Norm Reward (VIGOR) for Reinforcement Learning with Verifiable Rewards.",
+    "research_problem": "Verifier-free Intrinsic Gradient-Norm Reward",
+    "research_question": "We propose Verifier-free Intrinsic Gradient-Norm Reward (VIGOR)",
+    "motivation": "Verifier-free Intrinsic Gradient-Norm Reward",
+    "novelty": "We propose Verifier-free Intrinsic Gradient-Norm Reward (VIGOR)",
+    "conclusion": "We propose Verifier-free Intrinsic Gradient-Norm Reward (VIGOR)",
+    "key_insight": "Verifier-free Intrinsic Gradient-Norm Reward",
+    "contributions": "Verifier-free Intrinsic Gradient-Norm Reward",
+    "methodology": "Verifier-free Intrinsic Gradient-Norm Reward",
+    "key_findings": "We propose Verifier-free Intrinsic Gradient-Norm Reward (VIGOR)"
+  }
+}

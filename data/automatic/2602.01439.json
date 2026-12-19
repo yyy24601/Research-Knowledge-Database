@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2602.01439",
+  "doi": null,
+  "title": "TQL: Scaling Q-Functions with Transformers by Preventing Attention Collapse",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning",
+    "reinforcement-learning"
+  ],
+  "paper_id": "275bd116db8c4ff1f583c7bc",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.01439v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.01439v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.01439",
+  "source_sha256": "07f29c01f381fbc2010643e1ca5e868978068eaf45643db4f500268d4b0647e3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose Transformer Q-Learning (TQL) to enable the scaling potential of transformers in reinforcement learning.",
+    "research_problem": "We propose Transformer Q-Learning (TQL)",
+    "conclusion": "We propose Transformer Q-Learning (TQL)",
+    "contributions": "We propose Transformer Q-Learning (TQL)"
+  }
+}

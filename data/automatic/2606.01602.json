@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2606.01602",
+  "doi": "10.1145/3770855.3817693",
+  "title": "Estimating Mutual Information between Time Series and Temporal Event Sequences Across Diverse Analysis Tasks",
+  "year": 2026,
+  "venue": "KDD",
+  "ccf": null,
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "285c1e65c6cc6a733059ba41",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.01602v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.01602v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.01602",
+  "source_sha256": "2db342b515e04fce8da5af73ae2371cdc181b69710b8e70f6c08bc23faf00980",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Nonparametric Mutual Information Estimator for Time Series and Event Sequences",
+    "research_problem": "Nonparametric Mutual Information Estimator",
+    "research_question": "Nonparametric Mutual Information Estimator",
+    "motivation": "Nonparametric Mutual Information Estimator",
+    "novelty": "Nonparametric Mutual Information Estimator",
+    "conclusion": "Nonparametric Mutual Information Estimator",
+    "research_gap": "Nonparametric Mutual Information Estimator",
+    "key_insight": "Nonparametric Mutual Information Estimator",
+    "contributions": "Nonparametric Mutual Information Estimator",
+    "methodology": "Nonparametric mutual information estimator",
+    "key_findings": "Nonparametric Mutual Information Estimator"
+  }
+}

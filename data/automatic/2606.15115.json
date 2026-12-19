@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2606.15115",
+  "doi": null,
+  "title": "Diversity-Driven Offline Multi-Objective Optimization via Nested Pareto Set Learning",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "gradient-conflict"
+  ],
+  "paper_id": "27266a2205bcd3b8d73cba93",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.15115v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.15115v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.15115",
+  "source_sha256": "613de1130a7fe2dc1983b693712fd4c1a7cf09e867fa85df18bfe4d186a24bba",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A diversity-driven Offline Multi-Objective Optimization (DOMOO) is proposed to find out a diverse and high-quality set of solutions.",
+    "research_problem": "Diversity-driven Offline Multi-Objective Optimization",
+    "research_question": "Diversity-driven Offline Multi-Objective Optimization",
+    "motivation": "A diversity-driven Offline Multi-Objective Optimization (DOMOO)",
+    "novelty": "Diversity-driven Offline Multi-Objective Optimization",
+    "key_insight": "Diversity-driven Offline Multi-Objective Optimization",
+    "contributions": "Diversity-driven Offline Multi-Objective Optimization",
+    "methodology": "Diversity-driven Offline Multi-Objective Optimization",
+    "key_findings": "Diversity-driven Offline Multi-Objective Optimization"
+  }
+}

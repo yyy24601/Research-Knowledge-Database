@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2509.22637",
+  "doi": null,
+  "title": "Variational Reasoning for Language Models",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "bayesian-learning"
+  ],
+  "paper_id": "298cf11afa229ea638008e9d",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2509.22637v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.22637v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.22637",
+  "source_sha256": "02d96ab5040cd0e98be6b85637e322556ff7348f4261bb2427ae95b93a99e3f6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Variational reasoning framework for language models",
+    "motivation": "to improve the reasoning ability of language models",
+    "key_insight": "Variational reasoning framework for language models"
+  }
+}

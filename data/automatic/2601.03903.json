@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2601.03903",
+  "doi": null,
+  "title": "Unleashing the Potential of Neighbors: Diffusion-based Latent Neighbor Generation for Session-based Recommendation",
+  "year": 2026,
+  "venue": "KDD",
+  "ccf": null,
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "2a19b799b170d2a62b234bac",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.03903v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.03903v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.03903",
+  "source_sha256": "c171dac07f97b34f0f6fa459f7e1c8d708012604a40f44efd93af916067e44ec",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To address the above limitation"
+  }
+}

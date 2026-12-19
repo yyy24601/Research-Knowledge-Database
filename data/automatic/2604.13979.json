@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2604.13979",
+  "doi": "10.18653/v1/2026.eacl-long.26",
+  "title": "Leveraging LLM-GNN Integration for Open-World Question Answering over Knowledge Graphs",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "2e6ccc3a9d859adb779dc50a",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2604.13979v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.13979v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.13979",
+  "source_sha256": "3b1a63f0f0b481931669b7f555979c8998de4f4158066f33702ec414a8e40fbe",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "GLOW is a hybrid system that combines a GNN and an LLM for open-world KGQA."
+  }
+}

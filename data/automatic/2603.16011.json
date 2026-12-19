@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2603.16011",
+  "doi": null,
+  "title": "FormulaCode: Evaluating Agentic Optimization on Large Codebases",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "gradient-conflict"
+  ],
+  "paper_id": "2d484636822e5e8def99a41e",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.16011v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.16011v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.16011",
+  "source_sha256": "cefb4d953b522a683b9a7fcb8da80359130c8d4e8fc3193582c0b82823cf07f5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to evaluate agentic optimization on large, real-world codebases"
+  }
+}

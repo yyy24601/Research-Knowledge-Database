@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2605.26246",
+  "doi": null,
+  "title": "The Bridge-Garden Dilemma in LLM Distillation: Why Mixing Hard and Soft Labels Works",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-compression"
+  ],
+  "paper_id": "273aca5f1ab90c10e67cd05a",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.26246v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.26246v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.26246",
+  "source_sha256": "91a0386cd21f125cd010964457b5cef3f4d20765027c9a981ff7dbf3ac65e1ed",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a Bridge-Garden Decomposition Theory that combines hard and soft labels to achieve better results.",
+    "research_problem": "Bridge-Garden Decomposition theory",
+    "research_question": "Bridge-Garden Decomposition theory",
+    "motivation": "to improve language modeling",
+    "key_insight": "Bridge-Garden Decomposition theory",
+    "methodology": "Bridge-Garden Decomposition theory",
+    "key_findings": "Bridge-Garden Decomposition theory"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2603.09419",
+  "doi": null,
+  "title": "MetaDAT: Generalizable Trajectory Prediction via Meta Pre-training and Data-Adaptive Test-Time Updating",
+  "year": 2026,
+  "venue": "ICRA",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning",
+    "online-learning"
+  ],
+  "paper_id": "3013faee65949ae0ef5b8a6d",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.09419v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.09419v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.09419",
+  "source_sha256": "49e20dc89b8184ed6ad76deb052427d4ff6fdb4945a18ae9588ffb2818c03e7d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to optimize the predictor for fast and accurate online adaptation"
+  }
+}

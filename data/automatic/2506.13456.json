@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2506.13456",
+  "doi": null,
+  "title": "Block-wise Adaptive Caching for Accelerating Diffusion Policy",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "29d549d09f8ca71a81349bf9",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2506.13456v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.13456v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.13456",
+  "source_sha256": "4c7d2ad90ddac59cf8a235f2d58b6d8f7eefb5cf38408e33a8a46fa32a9765a5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose $textbfB$lock-wise $textbfA$daptive $textbfC$aching ($textbfBAC$), a",
+    "motivation": "to accelerate Diffusion Policy by caching intermediate action features",
+    "novelty": "BAC achieves lossless action generation acceleration by caching intermediate action features at the block level",
+    "conclusion": "BAC achieves lossless action generation acceleration by caching intermediate action features at the block level"
+  }
+}

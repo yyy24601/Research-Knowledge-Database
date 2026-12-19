@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2603.02701",
+  "doi": null,
+  "title": "Graph-GRPO: Stabilizing Multi-Agent Topology Learning via Group Relative Policy Optimization",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "2b189e64a9439736a40a0288",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.02701v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.02701v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.02701",
+  "source_sha256": "7a63500d793b7492dce36f8432615a68b034a78371966a7d81d6cd6cdf577e0f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Graph-GRPO is a novel topology optimization framework that integrates Group Relative Policy Optimization.",
+    "motivation": "Graph-GRPO is a novel topology optimization framework that integrates Group Relative Policy Optimization.",
+    "conclusion": "Graph-GRPO is a novel topology optimization framework that integrates Group Relative Policy Optimization."
+  }
+}

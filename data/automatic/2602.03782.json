@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2602.03782",
+  "doi": null,
+  "title": "QVLA: Not All Channels Are Equal in Vision-Language-Action Model's Quantization",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-compression"
+  ],
+  "paper_id": "2ff1efc26b55d45eaccddae3",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.03782v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.03782v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.03782",
+  "source_sha256": "ffa86b2d92ac155fc9cee55dc82e1b08ffcb049e57af539cdb224af3c3932522",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new, principled framework for quantizing Vision-Language-Action models in robotics.",
+    "research_question": "Quantization of Vision-Language-Action models in robotics",
+    "motivation": "to bridge the gap",
+    "conclusion": "We propose a new, principled foundation for compressing VLA models in robotics",
+    "key_findings": "We propose a systematic analysis of VLA model's quantization is fundamentally lacking"
+  }
+}

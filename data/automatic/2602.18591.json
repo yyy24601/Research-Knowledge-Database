@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2602.18591",
+  "doi": null,
+  "title": "Ensemble Prediction of Task Affinity for Efficient Multi-Task Learning",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "multi-task-learning"
+  ],
+  "paper_id": "2c45e1b425d78183a3510f82",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.18591v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.18591v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.18591",
+  "source_sha256": "3c1736e906326171c038436baa7d94dbf114d3802900778b2f653d939b9e31ba",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A fundamental problem in multi-task learning",
+    "conclusion": "We propose ETAP (Ensemble Task Affinity Predictor) to improve MTL gain prediction and enables more effective task grouping.",
+    "contributions": "ETAP improves MTL gain prediction and enables more effective task grouping"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2603.19681",
+  "doi": null,
+  "title": "Unbiased Dynamic Multimodal Fusion",
+  "year": 2026,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "28200a4bafa12fad2605dd88",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.19681v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.19681v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.19681",
+  "source_sha256": "5218edb94a35807b51fb91a38300ed5b2baa241ff755b977eece896ec349aacb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose the Unbiased Dynamic Multimodal Learning framework to address the problem of evaluating modality quality and adapting their contribution accordingly.",
+    "research_problem": "Unbiased Dynamic Multimodal Learning",
+    "research_question": "Unbiased Dynamic Multimodal Learning",
+    "motivation": "to address the challenges of dynamic multimodal learning",
+    "novelty": "Unbiased Dynamic Multimodal Learning",
+    "conclusion": "Unbiased Dynamic Multimodal Learning eliminates the dual suppression effect on the hard-to-learn modality",
+    "research_gap": "Unbiased Dynamic Multimodal Learning",
+    "key_insight": "Unbiased Dynamic Multimodal Learning",
+    "contributions": "Unbiased Dynamic Multimodal Learning",
+    "methodology": "Unbiased Dynamic Multimodal Learning",
+    "key_findings": "noise-aware uncertainty estimator"
+  }
+}

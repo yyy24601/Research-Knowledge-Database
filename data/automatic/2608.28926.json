@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2608.28926",
+  "doi": null,
+  "title": "Leveraging Turn-taking Dynamics for Intent Recognition in Multi-party Conversations",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "multi-task-learning"
+  ],
+  "paper_id": "2cf302881c58d5c38a4aa1cd",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2608.28926v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.28926v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.28926",
+  "source_sha256": "b8657ca87bddfa54c1c08fc74963932148981cbaf93f59a076f429c883f18e66",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A multi-task learning approach for multi-party dialogue intent recognition",
+    "research_question": "A multi-task learning approach for multi-party dialogue intent recognition",
+    "motivation": "A multi-task learning approach for multi-party dialogue intent recognition",
+    "conclusion": "A multi-task learning approach for multi-party dialogue intent recognition",
+    "key_insight": "A multi-task learning approach for multi-party dialogue intent recognition",
+    "contributions": "A multi-task learning approach for multi-party dialogue intent recognition",
+    "methodology": "A multi-task learning approach for multi-party dialogue intent recognition",
+    "key_findings": "A multi-task learning approach for multi-party dialogue intent recognition"
+  }
+}

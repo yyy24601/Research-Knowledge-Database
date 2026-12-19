@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2603.09266",
+  "doi": null,
+  "title": "ForgeDreamer: Industrial Text-to-3D Generation with Multi-Expert LoRA and Cross-View Hypergraph",
+  "year": 2026,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "2f41f406368602fa8615626d",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.09266v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.09266v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.09266",
+  "source_sha256": "1c695c034fb10f41b0fb28625aa6c3fd95abd06fb73f624749f15b1ab0472ec4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To improve the quality of text-to-3D generation",
+    "novelty": "Multi-Expert LoRA Ensemble",
+    "methodology": "Multi-Expert LoRA Ensemble"
+  }
+}

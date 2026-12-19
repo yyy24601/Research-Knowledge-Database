@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2601.08310",
+  "doi": null,
+  "title": "ORBIT: On-policy Exploration-Exploitation for Controllable Multi-Budget Reasoning",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "28c6d963f7180c6e8142b17d",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.08310v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.08310v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.08310",
+  "source_sha256": "89cf881ccd60912894ce80cd3d2fc582791858c0f7163319b097cdaec2361b56",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_gap": "controllable reasoning behavior over multiple modes"
+  }
+}

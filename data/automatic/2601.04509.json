@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2601.04509",
+  "doi": null,
+  "title": "A General Neural Backbone for Mixed-Integer Linear Optimization via Dual Attention",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "graph-learning",
+    "representation-learning"
+  ],
+  "paper_id": "2f416388a229ce327cfded0c",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.04509v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.04509v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.04509",
+  "source_sha256": "dae7823e072fad3dcdd4de4c72da8b6451fd8fc3fc1aa2f386bd6b7725c3f87d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Attention-driven neural backbone",
+    "research_question": "Attention-driven neural backbone",
+    "motivation": "Attention-driven neural backbone",
+    "novelty": "Attention-driven neural backbone",
+    "conclusion": "Attention-driven neural backbone model improves learning-enhanced combinatorial optimization",
+    "key_insight": "Attention-driven neural backbone",
+    "contributions": "Attention-driven neural backbone",
+    "methodology": "Attention-driven neural backbone",
+    "key_findings": "Attention-driven neural architectures outperform GNN-based architectures"
+  }
+}

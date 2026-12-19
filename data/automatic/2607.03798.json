@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2607.03798",
+  "doi": null,
+  "title": "Foundations of Equivariant Deep Learning: Unifying Graph and Sheaf Neural Networks",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "2a6bf9d9364d355a1bafb1dc",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2607.03798v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.03798v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.03798",
+  "source_sha256": "5bf8a4b4dfba8e900800e8dddb716ae08ef7a5f7186776dd840e9947ba7c5d77",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "key_insight": "We develop order-equivariant neural networks (OENN)",
+    "methodology": "We develop order-equivariant neural networks (OENN)"
+  }
+}

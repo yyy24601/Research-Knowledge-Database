@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2603.01563",
+  "doi": null,
+  "title": "Efficient Token-Level Policy Optimization for Masked Diffusion Models via Velocity Alignment",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "26dcc3556d2bad85906f509b",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.01563v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.01563v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.01563",
+  "source_sha256": "996de4a0247c7d663a64bc8d39b0a2105fa71b361fae3c71681e716873147560",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Sequence Likelihood-Free Policy Optimization (LFPO) is an efficient framework for RLVR to align autoregressive models.",
+    "research_problem": "Sequence Likelihood-Free Policy Optimization",
+    "research_question": "Sequence Likelihood-Free Policy Optimization",
+    "motivation": "Sequence Likelihood-Free Policy Optimization",
+    "novelty": "Sequence Likelihood-Free Policy Optimization",
+    "conclusion": "Sequence Likelihood-Free Policy Optimization",
+    "research_gap": "Sequence Likelihood-Free Policy Optimization",
+    "key_insight": "Sequence Likelihood-Free Policy Optimization",
+    "contributions": "Sequence Likelihood-Free Policy Optimization",
+    "methodology": "Sequence Likelihood-Free Policy Optimization",
+    "key_findings": "Sequence Likelihood-Free Policy Optimization"
+  }
+}

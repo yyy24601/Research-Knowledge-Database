@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2603.06652",
+  "doi": null,
+  "title": "PaLMR: Towards Faithful Visual Reasoning via Multimodal Process Alignment",
+  "year": 2026,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "2f730f7dc50b1ed8bd25729f",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.06652v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.06652v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.06652",
+  "source_sha256": "d767b59c99fbf95a2d963a66e08d3280ca63c156dab93d8e64d4876ecfe0c591",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a framework that enables process-aligned multimodal reasoning.",
+    "motivation": "to improve reasoning ability"
+  }
+}

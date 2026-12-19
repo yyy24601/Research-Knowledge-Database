@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2604.19070",
+  "doi": null,
+  "title": "TRN-R1-Zero: Text-rich Network Reasoning via LLMs with Reinforcement Learning Only",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning",
+    "transfer-learning"
+  ],
+  "paper_id": "2e0fef86c34c180df8040d7f",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2604.19070v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.19070v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.19070",
+  "source_sha256": "25363f0bb29def819a3dc979062da6c8479f026201c7e1a35ea67a8e2c74c816",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose TRN-R1-Zero, a post-training framework for text-rich networks trained solely via reinforcement learning.",
+    "motivation": "To train a reinforcement learning framework for zero-shot reasoning on text-rich networks."
+  }
+}

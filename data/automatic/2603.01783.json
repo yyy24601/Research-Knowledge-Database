@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2603.01783",
+  "doi": null,
+  "title": "GAM-RAG: Gain-Adaptive Memory for Evolving Retrieval in Retrieval-Augmented Generation",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "2f5a74a898189eaf2f37cfde",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.01783v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.01783v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.01783",
+  "source_sha256": "4ddc9ccbcc4929a1ee201f069501ef52b841e03de561f16faa3daa4dd1dbb218",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "Motivated by schema-based learning in cognitive neuroscience",
+    "contributions": "GAM-RAG improves average performance"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2602.01348",
+  "doi": null,
+  "title": "Does Faithfulness-Guided Alignment Hurt Accuracy? Unlocking Accurate and Faithful Post-Retrieval Reasoning",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "302988b48e57ce6da782d4d8",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.01348v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.01348v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.01348",
+  "source_sha256": "beb262ef14c89881d65a7612c3651bc9456fbdeeb3b5e3a1c80e535e2a45ba9f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "CRAFT is a reinforcement learning framework for response-generation multi-hop question answering.",
+    "novelty": "CRAFT improves Faithfulness over the Base model",
+    "conclusion": "CRAFT improves Faithfulness over the Base model in all evaluated settings",
+    "contributions": "CRAFT improves Faithfulness over the Base model",
+    "key_findings": "CRAFT improves Faithfulness over the Base model"
+  }
+}

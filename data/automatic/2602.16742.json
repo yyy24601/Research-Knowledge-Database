@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2602.16742",
+  "doi": null,
+  "title": "DeepVision-103K: A Visually Diverse, Broad-Coverage, and Verifiable Mathematical Dataset for Multimodal Reasoning",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "2da6e54d988735b7a1a3b2f6",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.16742v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.16742v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.16742",
+  "source_sha256": "2702be6f9d10a04768eaa9e4541b3afbe1bb59433f0e4e661b0085f09472609d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to validate DeepVision's effectiveness for advancing multimodal reasoning"
+  }
+}

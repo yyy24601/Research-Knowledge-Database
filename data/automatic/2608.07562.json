@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2608.07562",
+  "doi": null,
+  "title": "Mechanistic Interpretability-Guided Selective Fine-Tuning of Vision-Language Models for Centimeter-Level Flood Depth Estimation",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "285ff0d3ec692b5f6ead34fa",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2608.07562v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.07562v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.07562",
+  "source_sha256": "b668d773188efdd941e6ff87c82047d74fc0e8fc1af4829545b9d136e9a96354",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A fully fine-tuned QLoRA baseline for continuous flood-depth estimation from street-level imagery.",
+    "research_problem": "A fully fine-tuned QLoRA baseline for continuous flood-depth estimation from street-level imagery",
+    "research_question": "A fully fine-tuned QLoRA baseline for continuous flood-depth estimation from street-level imagery",
+    "motivation": "A fully fine-tuned QLoRA baseline for continuous flood-depth estimation",
+    "novelty": "A fully fine-tuned QLoRA baseline and a fully fine-tuned FloodLlama-MI5 and FloodLlama-MI6 interpretability-guided sparse variants",
+    "conclusion": "A fully fine-tuned QLoRA baseline for continuous flood-depth estimation from street-level imagery",
+    "key_insight": "A fully fine-tuned QLoRA baseline",
+    "contributions": "Visually fine-tuned flood-depth estimation from street-level imagery",
+    "key_findings": "A fully fine-tuned QLoRA baseline for continuous flood-depth estimation"
+  }
+}

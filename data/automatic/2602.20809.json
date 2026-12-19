@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2602.20809",
+  "doi": null,
+  "title": "Regret-Guided Search Control for Efficient Learning in AlphaZero",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "284bf79355d867bdb5ec79f5",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.20809v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.20809v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.20809",
+  "source_sha256": "64aec95d4190f6afbf9703302ad0471a3ca47704fcc41473ee19b171022c40a6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Regret-Guided Search Control",
+    "research_question": "Regret-Guided Search Control",
+    "motivation": "to improve both efficiency and robustness of AlphaZero training",
+    "novelty": "Regret-Guided Search Control",
+    "conclusion": "Regret-Guided Search Control",
+    "key_insight": "Regret-Guided Search Control",
+    "contributions": "Regret-Guided Search Control",
+    "methodology": "Regret-Guided Search Control",
+    "key_findings": "Regret-Guided Search Control"
+  }
+}

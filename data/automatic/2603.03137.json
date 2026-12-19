@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2603.03137",
+  "doi": null,
+  "title": "RL-Based Coverage Path Planning for Deformable Objects on 3D Surfaces",
+  "year": 2026,
+  "venue": "ICRA",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "2d352200621e77c22200d891",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.03137v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.03137v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.03137",
+  "source_sha256": "9711652e07b560cc6b481970e816c2c7a3b0124579cb168b2dcd3cdd9343bfa1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To address the need for precise robotic manipulation",
+    "key_insight": "A method that leverages efficient and accessible simulators for task execution"
+  }
+}
