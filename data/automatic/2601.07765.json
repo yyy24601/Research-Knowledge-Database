@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2601.07765",
+  "doi": null,
+  "title": "Contrastive Learning with Narrative Twins for Modeling Story Salience",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "59d5d7960c51974b64ce8246",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.07765v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.07765v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.07765",
+  "source_sha256": "6927081c2fe74317d3acdb7810422bcac943f61d3f190457405b8a533b117714",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A contrastive learning framework for modeling narrative salience.",
+    "research_problem": "Contrastive Learning for Modeling Narrative Salience",
+    "research_question": "A contrastive learning framework for modeling narrative salience",
+    "motivation": "Contrastive Learning Framework for Modeling Narrative Salience",
+    "novelty": "Contrastive Learning for Modeling Narrative Salience",
+    "conclusion": "Contrastive learning framework for modeling narrative salience",
+    "key_insight": "Contrastive Learning for Modeling Narrative Salience",
+    "contributions": "Contrastive Learning for Modeling Narrative Salience",
+    "methodology": "Contrastive learning framework for modeling narrative salience",
+    "key_findings": "Contrastive learning framework for modeling narrative salience"
+  }
+}

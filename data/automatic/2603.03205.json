@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2603.03205",
+  "doi": null,
+  "title": "Learning When to Act or Refuse: Guarding Agentic Reasoning Models for Safe Multi-Step Tool Use",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "59b7799aa9d097da1a570067",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.03205v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.03205v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.03205",
+  "source_sha256": "2c96d3299f312246f5cee1d492f2160cfe0a8ac56e8852043efda5c865cc63f5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to make safety decisions explicit and learnable",
+    "key_findings": "MOSAIC mainly recovers benign utility at some cost in safety"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2606.10504",
+  "doi": null,
+  "title": "Cross-Modal Knowledge Distillation without Paired Data: Theoretical Foundation and Algorithm",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "distribution-alignment",
+    "model-compression"
+  ],
+  "paper_id": "59d1f0fa2668a4dc1daaaaaf",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.10504v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.10504v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.10504",
+  "source_sha256": "ac7cf3d2bc22c186042f745bfea492dcbf829697ad6d1a3ce2407b9e3bf216b4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a principled framework for cross-modal knowledge distillation by aligning distributions rather than individual samples.",
+    "research_problem": "Cross-modal knowledge distillation",
+    "motivation": "to mitigate this limitation",
+    "research_gap": "paired data are often costly and impractical",
+    "key_insight": "Cross-modal knowledge distillation",
+    "contributions": "A principled framework for cross-modal knowledge distillation"
+  }
+}

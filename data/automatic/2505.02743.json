@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2505.02743",
+  "doi": null,
+  "title": "Cooperative Variance Estimation and Bayesian Neural Networks for Disentangling Aleatoric and Epistemic Uncertainties",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "bayesian-learning"
+  ],
+  "paper_id": "58a10e53315415579c6e5388",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2505.02743v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.02743v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.02743",
+  "source_sha256": "b20cabe82109b7a463d1dab3e67b27010f1ea41354895ae9300897397051c398",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a cooperative training method for variance estimation with a Bayesian neural network to improve mean estimation.",
+    "research_problem": "Bayesian neural networks predict epistemic uncertainty",
+    "motivation": "to improve mean estimation",
+    "novelty": "Bayesian neural networks predict epistemic uncertainty",
+    "research_gap": "Bayesian neural networks predict epistemic uncertainty",
+    "contributions": "Disentangles aleatoric and epistemic uncertainty while improving mean estimation",
+    "key_findings": "Bayesian neural networks predict epistemic uncertainty"
+  }
+}

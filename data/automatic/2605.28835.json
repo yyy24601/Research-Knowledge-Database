@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2605.28835",
+  "doi": null,
+  "title": "GenesisFunc: Multi-Agent Data Generation for Accurate and Generalizable Function-Calling",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "592239f105378fb981c3322b",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.28835v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.28835v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.28835",
+  "source_sha256": "8bba3d11a66e3dd076665af0ee7c1e47f02d3750b230e4028b239a9463e1e71b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a pipeline for generating function-calling data from synthetic data.",
+    "research_question": "obtaining and annotating real function-calling data",
+    "motivation": "to improve the quality of training data",
+    "novelty": "A pipeline for generating function-calling data",
+    "conclusion": "We present GenesisFunc, an automated pipeline for generating function-calling data."
+  }
+}

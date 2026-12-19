@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2607.15851",
+  "doi": null,
+  "title": "Von Mises-Fisher Mixture Model with Dynamic Shrinkage for Realistic Test-Time Transduction",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "transfer-learning"
+  ],
+  "paper_id": "5f2f7c311ea290e2dba96e7c",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2607.15851v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.15851v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.15851",
+  "source_sha256": "b7d610c56eb94aa49fa0b042562be6796a9302076ea232def7efdad538dd4741",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Mixture of Von Mises-Fisher Models with Dynamic Shrinkage",
+    "motivation": "to improve the performance of vision-language models",
+    "research_gap": "brittleness of transduction methods",
+    "key_insight": "Mixture of Von Mises-Fisher Models with Dynamic Shrinkage",
+    "key_findings": "The model-agnostic, training-free, and requires no task-specific hyperparameter tuning"
+  }
+}

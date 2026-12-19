@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2507.00029",
+  "doi": null,
+  "title": "LoRA-Mixer: Coordinate Modular LoRA Experts Through Serial Attention Routing",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "transferability-estimation"
+  ],
+  "paper_id": "5830cbb0b9bbb43b4293e01a",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2507.00029v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.00029v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.00029",
+  "source_sha256": "2dbff61406096e2cb4d87ee7958b7a97bdccb44e1d2bc1200aa56a02b74472d6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to train robust routers"
+  }
+}

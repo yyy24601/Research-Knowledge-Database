@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2603.08065",
+  "doi": null,
+  "title": "Deterministic Differentiable Structured Pruning for Large Language Models",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-compression"
+  ],
+  "paper_id": "5da587090e53ee4d5b038b4f",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.08065v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.08065v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.08065",
+  "source_sha256": "b9acf5e71d27f985b66fa6cb8b5e3863bc49a55fb939c72a7db785d790f9b340",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "We propose Deterministic Differentiable Pruning (DDP)",
+    "conclusion": "We propose Deterministic Differentiable Pruning (DDP)"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2605.13407",
+  "doi": null,
+  "title": "Vector-Quantized Discrete Latent Factors Meet Financial Priors: Dynamic Cross-Sectional Stock Ranking Prediction for Portfolio Construction",
+  "year": 2026,
+  "venue": "IJCAI",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing",
+    "information-theory"
+  ],
+  "paper_id": "5ea23d9ce5dcf09d194604d0",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.13407v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.13407v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.13407",
+  "source_sha256": "85dc1920bac5e448334952691b4b83f1bfdc1f59c565257673c3e74f1b5c5f95",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Predicting cross-sectional stock returns",
+    "research_question": "Predicting cross-sectional return prediction and portfolio performance"
+  }
+}

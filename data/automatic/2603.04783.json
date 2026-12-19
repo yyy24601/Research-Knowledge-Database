@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2603.04783",
+  "doi": null,
+  "title": "Breaking Contextual Inertia: Reinforcement Learning with Single-Turn Anchors for Stable Multi-Turn Interaction",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization",
+    "reinforcement-learning"
+  ],
+  "paper_id": "58b676316ed5daba8fa58a3f",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.04783v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.04783v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.04783",
+  "source_sha256": "b9d4f5544fbefa15fccd377b4791c9a9dc50fd8eb1cceeaa1eef63f5af4a6bbd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We introduce textbfReinforcement textbfLearning with textbfSingle-textbfTurn text",
+    "research_problem": "textbfReinforcement textbfLearning with textbfSingle-textbfTurn textbf",
+    "research_question": "textbfReinforcement textbfLearning with textbfSingle-textbfTurn textbf",
+    "motivation": "to improve multi-turn reasoning",
+    "novelty": "textbfReinforcement textbfLearning with textbfSingle-textbfTurn textbf",
+    "conclusion": "We introduce textbfReinforcement textbfLearning with textbfSingle-textbfTurn text",
+    "key_insight": "textbfReinforcement textbfLearning with textbfSingle-textbfTurn textbf",
+    "contributions": "textbfRinforcement textbfLearning with textbfSingle-textbfTurn textbf",
+    "methodology": "textbfReinforcement textbfLearning with textbfSingle-textbfTurn textbf",
+    "key_findings": "textbfReinforcement textbfLearning with textbfSingle-textbfTurn textbf"
+  }
+}

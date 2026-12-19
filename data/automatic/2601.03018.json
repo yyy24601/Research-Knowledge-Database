@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2601.03018",
+  "doi": null,
+  "title": "Dementia-R1: Reinforced Pretraining and Reasoning from Unstructured Clinical Notes for Real-World Dementia Prognosis",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "59abbb7a07cf712baa18d9fd",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.03018v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.03018v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.03018",
+  "source_sha256": "07ea7b9b9bab9816ad8005fe6ba9190c6d495277f0abac213eb4b734f9d9b2d3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Dementia-R1 is a RL-based framework for longitudinal dementia prognosis from unstructured clinical notes.",
+    "motivation": "to improve longitudinal dementia prognosis"
+  }
+}

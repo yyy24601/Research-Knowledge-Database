@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2605.27722",
+  "doi": null,
+  "title": "NUCLEUS-MoE: Unified Model of Pool Boiling for Liquid Cooling",
+  "year": 2026,
+  "venue": "KDD",
+  "ccf": null,
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "5cefccf7e973e521a59bf02b",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.27722v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.27722v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.27722",
+  "source_sha256": "9fde0f6adc857d83edef58b7be2d0abad61a8f9a39beb5901444d8aae87912d1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve learning-based surrogates"
+  }
+}

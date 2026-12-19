@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2606.02133",
+  "doi": null,
+  "title": "Variational Learning for Insertion-based Generation",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "bayesian-learning"
+  ],
+  "paper_id": "5a790bad0b344825702818d7",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.02133v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.02133v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.02133",
+  "source_sha256": "2a863f9d148a8c4fcd608e0468ad1e10623202be0d73e366edd8f0eb914219e9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "contributions": "Learning insertion order in variable-length insertion models"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2601.20985",
+  "doi": null,
+  "title": "Distributional Active Inference",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "5e9bfabd244ba4498e03183d",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.20985v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.20985v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.20985",
+  "source_sha256": "dadf910d0f9bc203cdc3c3c92520ed8bc211ab0ed03b2edd20d1c760b789c672",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to provide a formal abstraction of active inference",
+    "contributions": "A formal abstraction of reinforcement learning algorithms",
+    "methodology": "A formal abstraction of reinforcement learning algorithms"
+  }
+}

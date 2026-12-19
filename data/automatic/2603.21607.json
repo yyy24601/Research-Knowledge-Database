@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2603.21607",
+  "doi": null,
+  "title": "INTRYGUE: Induction-Aware Entropy Gating for Reliable RAG Uncertainty Estimation",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "5f0e24b964ea0dbaa37b30ba",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.21607v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.21607v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.21607",
+  "source_sha256": "5faacb30ce3740e80202a3b6a69935c8aad171cda87cf6a89c4f4d93133c48d6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To improve LLM performance"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2603.00629",
+  "doi": null,
+  "title": "Adapt Data to Model: Adaptive Transformation Optimization for Domain-shared Time Series Foundation Models",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "57c396bb9603e72ee31ff602",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.00629v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.00629v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.00629",
+  "source_sha256": "ddb679fe9847f14f061b5b6cf1608f1170a7aaa05301228fae696661770c6d74",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A data-centric framework for time-series adaptive transformation optimization",
+    "research_problem": "time-series adaptive transformation optimization",
+    "research_question": "time-series adaptive transformation optimization",
+    "motivation": "to improve domain-adaptive forecasting performance",
+    "novelty": "TATO consistently and significantly improves domain-adaptive forecasting performance",
+    "key_insight": "time-series adaptive transformation optimization",
+    "contributions": "time-series adaptive transformation optimization",
+    "methodology": "time-series adaptive transformation optimization",
+    "key_findings": "TATO consistently and significantly improves domain-adaptive forecasting performance"
+  }
+}

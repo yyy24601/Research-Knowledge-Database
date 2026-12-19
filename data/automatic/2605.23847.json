@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2605.23847",
+  "doi": "10.1109/icra57385.2026.11696878",
+  "title": "Instrumentation for Imitation Learning: Enhancing Training Datasets for Clothes Hanger Insertion",
+  "year": 2026,
+  "venue": "ICRA",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "5d43dd2faca2acad987d1b2c",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.23847v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.23847v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.23847",
+  "source_sha256": "d0f072bd0a32b6663b086cf083b02ece15b843cde044992a750608e91cdbf249",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Instrumented imitation learning of clothes hanger insertion improves task awareness and improves imitation learning for robotic manipulation.",
+    "research_problem": "a black-box imitation learning policy",
+    "research_question": "a black-box imitation learning policy",
+    "conclusion": "Instrumented imitation learning of clothes hanger insertion",
+    "key_findings": "instrumentation can improve imitation learning for robotic manipulation"
+  }
+}

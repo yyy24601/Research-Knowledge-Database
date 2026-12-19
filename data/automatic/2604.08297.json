@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2604.08297",
+  "doi": null,
+  "title": "Towards Identification and Intervention of Safety-Critical Parameters in Large Language Models",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "5ac65cdce3df4c7eb55f22e2",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2604.08297v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.08297v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.08297",
+  "source_sha256": "31bcaefd074595c677a0d5548e78e6746dc3601fa71cba15be7adad87724dd7d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose the Expected Safety Impact framework for quantifying how different parameters affect LLM safety.",
+    "research_problem": "Ensuring Large Language Model (LLM) safety",
+    "research_question": "Ensuring Large Language Model (LLM) safety",
+    "motivation": "To better understand and control LLM safety",
+    "novelty": "Safety Enhancement Tuning (SET) and Safety Preserving Adaptation (SPA)",
+    "conclusion": "Safety Enhancement Tuning and Safety Preserving Adaptation",
+    "contributions": "Safety Enhancement Tuning and Safety Preserving Adaptation",
+    "key_findings": "Safety Enhancement Tuning and Safety Preserving Adaptation"
+  }
+}

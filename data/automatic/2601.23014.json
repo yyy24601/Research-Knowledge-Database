@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2601.23014",
+  "doi": null,
+  "title": "Mem-T: Densifying Rewards for Long-Horizon Memory Agents",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "5d63c7f02bab69baaee8fe52",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.23014v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.23014v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.23014",
+  "source_sha256": "1e23faf21fdc075f19e9c0704b56fb4134cca19e3d7b76763bcef71319b0c439",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to train memory agents"
+  }
+}

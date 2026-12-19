@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2608.12680",
+  "doi": null,
+  "title": "Demand Transfer Estimation at Scale via Restricted Logit Modeling",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "transferability-estimation"
+  ],
+  "paper_id": "5c9e286e71a0b5363931296c",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2608.12680v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.12680v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.12680",
+  "source_sha256": "0504ccfabe94620ae596607bda48a3a03de5bbb92488fef639c4950e88648b3d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A method for estimating demand transfer coefficients for large item universes.",
+    "research_problem": "A method for forecasting item demand independently",
+    "research_question": "A method for forecasting item demand independently",
+    "motivation": "to improve store assortment optimization",
+    "novelty": "A new approach to forecasting item demand",
+    "research_gap": "A new approach to forecasting item demand",
+    "key_insight": "A method for estimating Demand Transfer coefficients",
+    "contributions": "A new approach to forecasting item demand"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2606.04177",
+  "doi": "10.18653/2026.findings-aacl.10",
+  "title": "A Systematic Analysis of Linguistic Features in AI-Generated English Text Detection Across Domains and Models",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "5819900e20cc4470544ff235",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.04177v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.04177v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.04177",
+  "source_sha256": "61758917b13dd2c9d0b877e55a717880f9e46ce17a5b9adfe3339bbba23f9276",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "We show that linguistic features can reliably distinguish AI-generated text from human-written text.",
+    "contributions": "Robustness of linguistic features for characterizing AI-generated text",
+    "methodology": "A large-scale empirical study"
+  }
+}

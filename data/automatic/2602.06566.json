@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2602.06566",
+  "doi": null,
+  "title": "SPARC: Separating Perception And Reasoning Circuits for Test-time Scaling of VLMs",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "5c90b1c4035a9705f1aa7e62",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.06566v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.06566v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.06566",
+  "source_sha256": "8694acd9bb751a03001637a6bc64a5a72cb410fbf52e0da7c70a4700770a992f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "SPARC is a modular framework that explicitly decouples visual perception from reasoning.",
+    "novelty": "SPARC decouples visual perception from reasoning",
+    "conclusion": "SPARC (Separating Perception And Reasoning Circuits)"
+  }
+}

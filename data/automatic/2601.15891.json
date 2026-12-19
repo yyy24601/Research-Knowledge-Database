@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2601.15891",
+  "doi": null,
+  "title": "RadJEPA: Radiology Encoder for Chest X-Rays via Joint Embedding Predictive Architecture",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-learning"
+  ],
+  "paper_id": "5f1d622ab9692a2713e384ac",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.15891v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.15891v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.15891",
+  "source_sha256": "3728f20a828a5636d5fcd0740ddf5567d0ff64a4e04deab0c49e19fd57e18fff",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A language-free predictive pretraining encoder for radiology report generation.",
+    "research_question": "Does language-free predictive pretraining produce an image encoder that transfers effectively to radiology report generation?",
+    "motivation": "A language-free predictive pretraining for radiology report generation",
+    "novelty": "The encoder is a language-free predictive pretraining that can be used to generate radiology report generation.",
+    "conclusion": "The encoder is a language-free predictive pretraining that can transfer to radiology report generation.",
+    "key_insight": "A language-free predictive pretraining for radiology report generation",
+    "contributions": "The language-free encoder for radiology report generation",
+    "key_findings": "The encoder is a language-free predictive pretraining that can transfer effectively to radiology report generation."
+  }
+}

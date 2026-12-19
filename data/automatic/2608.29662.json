@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2608.29662",
+  "doi": null,
+  "title": "ACTD: Anchor-Based Cross-Tokenizer Distillation with Residual Regularization",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-compression"
+  ],
+  "paper_id": "5d94e6c039efcda19b8b2df3",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2608.29662v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.29662v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.29662",
+  "source_sha256": "2613741a2ccef6296dd666be089d3853275ae34f1938b65b0f35e78f0e2cd3de",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Anchor-Based Cross-Tokenizer Distillation with Residual Regularization",
+    "novelty": "Anchor-Based Cross-Tokenizer Distillation with Residual Regularization",
+    "conclusion": "We further extend this framework to a multi-teacher setting",
+    "research_gap": "Anchor-Based Cross-Tokenizer Distillation with Residual Regularization",
+    "key_insight": "Anchor-Based Cross-Tokenizer Distillation with Residual Regularization",
+    "contributions": "Anchor-Based Cross-Tokenizer Distillation with Residual Regularization",
+    "methodology": "Anchor-Based Cross-Tokenizer Distillation with Residual Regularization",
+    "key_findings": "Anchor-Based Cross-Tokenizer Distillation with Residual Regularization"
+  }
+}

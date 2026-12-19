@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2605.23467",
+  "doi": null,
+  "title": "S$^3$GNN: Efficient Global Mixing and Local Message Passing for Long-Range Graph Learning",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "graph-learning",
+    "information-theory"
+  ],
+  "paper_id": "5bbf763a7bcfa574c8dc0d0d",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.23467v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.23467v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.23467",
+  "source_sha256": "a5cbd4deac82ec8ee64f0fe1e8e8192c77364396e0edf8c02d7ed79bfcd6d595",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose S$3$GNN, which mitigates oversquashing without constraining the Jacobian sensitivity lower bound.",
+    "conclusion": "S$3$GNN mitigates OSQ without such restrictive assumptions",
+    "contributions": "S$3$GNN mitigates OSQ without such restrictive assumptions"
+  }
+}

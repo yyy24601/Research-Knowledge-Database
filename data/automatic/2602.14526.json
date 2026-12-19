@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2602.14526",
+  "doi": null,
+  "title": "TWISTED-RL: Hierarchical Skilled Agents for Knot-Tying without Human Demonstrations",
+  "year": 2026,
+  "venue": "ICRA",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "5e1be26cf7685e52ad097ef8",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.14526v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.14526v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.14526",
+  "source_sha256": "33b8385b660ce8237e9befc15ad57a893a9218be1f462f7c81ccc5057718e712",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To improve on the previous state-of-the-art in demonstration-free knot-tying"
+  }
+}

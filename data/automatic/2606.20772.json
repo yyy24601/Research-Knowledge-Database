@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2606.20772",
+  "doi": null,
+  "title": "Mind the Privileged-to-Camera Gap: Actor-Centric Sidecar Supervision for Camera-First Open-Loop Waypoint Prediction",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-learning"
+  ],
+  "paper_id": "5a55f38ca5141583924b2fae",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.20772v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.20772v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.20772",
+  "source_sha256": "778039a2f740e385a2983d5536c2d507d00d120314e9b75f2dae2dd8e353947c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A supervised representation learning for open-loop waypoint prediction.",
+    "research_problem": "supervised representation learning for open-loop waypoint prediction",
+    "research_question": "supervised representation learning for open-loop waypoint prediction",
+    "motivation": "supervised representation learning for open-loop waypoint prediction",
+    "novelty": "Enhanced waypoint prediction for open-loop simulation diagnostics",
+    "research_gap": "privileged-to-camera gap",
+    "key_insight": "supervised representation learning for open-loop waypoint prediction",
+    "contributions": "supervised representation learning for open-loop waypoint prediction",
+    "methodology": "supervised representation learning for open-loop waypoint prediction",
+    "key_findings": "Enhanced waypoint prediction for open-loop simulation diagnostics"
+  }
+}

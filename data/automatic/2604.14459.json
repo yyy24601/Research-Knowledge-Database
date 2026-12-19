@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2604.14459",
+  "doi": null,
+  "title": "Filling in the Mechanisms: How do LMs Learn Filler-Gap Dependencies under Developmental Constraints?",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "distribution-alignment"
+  ],
+  "paper_id": "58b7f800b83ddbff1dab1ded",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2604.14459v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.14459v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.14459",
+  "source_sha256": "a7a5146a3c081cc4e462cc8fb91896239b825f4b92ff01d70adb81ada4276b4e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to evaluate the transfer of filler-gap dependencies between wh-questions and topicalization"
+  }
+}

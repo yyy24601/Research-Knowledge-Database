@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2608.13250",
+  "doi": null,
+  "title": "Follow the Norm: Accounting for Fine-Tuning and Prompt Effects on Model Rationales",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "5c65c1a919d5d347d4e5ec83",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2608.13250v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.13250v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.13250",
+  "source_sha256": "d26cc668e8b6be4fd37749f52126770c39888a1218524fe4a0c19856d11f5007",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A distributed view of alignment",
+    "methodology": "A distributed view of alignment"
+  }
+}

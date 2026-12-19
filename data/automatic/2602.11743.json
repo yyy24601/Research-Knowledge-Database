@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2602.11743",
+  "doi": null,
+  "title": "Adaptive Debiasing Tsallis Entropy for Test-Time Adaptation",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "5e08d0df1c3ecc2f1de7d544",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.11743v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.11743v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.11743",
+  "source_sha256": "f61b4a1d81df68e7068a5c0ad637c39880093e5c717ae22eae0ee7211f11378a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a generalized form of Shannon Entropy for TTA, which can be used to characterize biased distributions.",
+    "research_problem": "Adaptive Debiasing Tsallis Entropy",
+    "research_question": "Adaptive Debiasing Tsallis Entropy",
+    "novelty": "Adaptive Debiasing Tsallis Entropy",
+    "conclusion": "We propose a generalized form of Shannon Entropy for TTA, and demonstrate that it can be used to characterize biased distributions without introducing hyperparameter tuning.",
+    "research_gap": "Adaptive Debiasing Tsallis Entropy",
+    "key_insight": "Adaptive Debiasing Tsallis Entropy",
+    "contributions": "Adaptive Debiasing Tsallis Entropy",
+    "key_findings": "Adaptive Debiasing Tsallis Entropy"
+  }
+}

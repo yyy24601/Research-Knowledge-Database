@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2605.26509",
+  "doi": null,
+  "title": "SIKA-GP: Accelerating Gaussian Process Inference with Sparse Inducing Kernel Approximations for Bayesian Deep Learning",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "bayesian-learning",
+    "representation-learning",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "59037b903e7668f007b35891",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.26509v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.26509v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.26509",
+  "source_sha256": "d0e454072d8335dafec777fadf69f1b063b96bb709148808dfab3297508b17ed",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a sparse inducing kernel representation for GP inference."
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2511.06781",
+  "doi": null,
+  "title": "On the Mechanisms of Collaborative Learning in VAE Recommenders",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "5b9bcfc5e32d984289dc1167",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2511.06781v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.06781v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.06781",
+  "source_sha256": "e62f952484653e02fb10dd9a5f5f4db6042e5efdf02ab9861895b7466e4f88a0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "key_insight": "A neural anchor regularizer",
+    "methodology": "A common technique in VAE-based collaborative filtering"
+  }
+}
