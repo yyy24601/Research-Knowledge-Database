@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "1803.01078",
+  "doi": null,
+  "title": "Learning in Wireless Control Systems over Non-Stationary Channels",
+  "year": 2018,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "6a794b1799fee2046ec728de",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1803.01078v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1803.01078v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1803.01078",
+  "source_sha256": "cca8a1bde3232762071ab019554e7e686e7ac399ba2b463f6474430657c69dd3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A constrained optimization problem with a fixed budget.",
+    "motivation": "A constrained optimization problem",
+    "novelty": "A constrained optimization problem",
+    "conclusion": "A constrained optimization problem",
+    "contributions": "A constrained optimization problem",
+    "key_findings": "A well-studied problem in machine learning"
+  }
+}

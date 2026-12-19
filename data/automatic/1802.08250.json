@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "1802.08250",
+  "doi": null,
+  "title": "SeNA-CNN: Overcoming Catastrophic Forgetting in Convolutional Neural Networks by Selective Network Augmentation",
+  "year": 2018,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "4ff75703e5d2a27c89486230",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1802.08250v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1802.08250v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1802.08250",
+  "source_sha256": "21439c3c17e2900b226f6fe2d0c6c335cd6d71a47dd99196ed7cbe20d9676d95",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to overcome catastrophic forgetting on convolutional neural networks",
+    "contributions": "A method to overcome catastrophic forgetting on convolutional neural networks"
+  }
+}

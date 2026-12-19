@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "1810.11479",
+  "doi": null,
+  "title": "Accumulating Knowledge for Lifelong Online Learning",
+  "year": 2018,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "c22b9e4b9d200a2a595585b3",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1810.11479v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1810.11479v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1810.11479",
+  "source_sha256": "06dd45546e00e0904630568ebcfede9653c66affeb28ab592bf3b5e032504dd6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A computationally efficient algorithm for lifelong online learning.",
+    "research_question": "A computationally efficient algorithm for lifelong online learning",
+    "motivation": "to improve lifelong learning",
+    "key_insight": "A new framework, lifelong online learning",
+    "contributions": "A computationally efficient algorithm for lifelong online learning",
+    "key_findings": "A computationally efficient algorithm for lifelong online learning"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "1807.04015",
+  "doi": null,
+  "title": "On Catastrophic Forgetting and Mode Collapse in Generative Adversarial Networks",
+  "year": 2018,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "72ccef4803cd1fa77fd4a932",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1807.04015v8",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1807.04015v8",
+  "source_provider": "arxiv",
+  "source_identifier": "1807.04015",
+  "source_sha256": "9e962ea92c76023d1ab5f7438746d86bb9537721ac73ddc5c4c6d3e5fe743419",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Catastrophic forgetting in GANs",
+    "motivation": "To prove that GANs are non-convergent"
+  }
+}

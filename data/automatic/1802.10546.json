@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "1802.10546",
+  "doi": null,
+  "title": "Computational Theories of Curiosity-Driven Learning",
+  "year": 2018,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "73ab1fb5e4fa05b84a8e06ec",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1802.10546v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1802.10546v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1802.10546",
+  "source_sha256": "4311c5952cf27d87e3eb60bd619caffb2c8a43b9982ec99afca15e5a02b2bf66",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "The function of curiosity in humans",
+    "research_question": "The functions of curiosity and learning",
+    "conclusion": "The role of curiosity in self-organizing developmental structures through curriculum learning",
+    "methodology": "ABI, AI, developmental robotics, development, curriculum learning, self-organization",
+    "key_findings": "The role of curiosity in self-organizing developmental structures through curriculum learning"
+  }
+}

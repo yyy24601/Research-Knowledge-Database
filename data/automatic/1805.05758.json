@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "1805.05758",
+  "doi": null,
+  "title": "Continuous Learning in a Hierarchical Multiscale Neural Network",
+  "year": 2018,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "b5b8e13e9661594bfb68946d",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1805.05758v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1805.05758v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1805.05758",
+  "source_sha256": "6d51ccb2b209b94005ab2df8c5cb928f358523cbe9f77542122bf53bb86a3d4c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "key_insight": "A hierarchical multi-scale language model",
+    "contributions": "A Hierarchical Multi-Scale Language Model",
+    "methodology": "A hierarchical multi-scale language model"
+  }
+}

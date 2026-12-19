@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "1810.07096",
+  "doi": null,
+  "title": "Incremental learning abstract discrete planning domains and mappings to continuous perceptions",
+  "year": 2018,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "5ad2942efba883e2915ced91",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1810.07096v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1810.07096v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1810.07096",
+  "source_sha256": "dbc21dfdf0754ae616f60ab427de9280b8693625391ba82e9c6a402ab6003f5e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a formal framework for learning dynamically new states of the planning domain."
+  }
+}

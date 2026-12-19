@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "1805.11119",
+  "doi": null,
+  "title": "Adding New Tasks to a Single Network with Weight Transformations using Binary Masks",
+  "year": 2018,
+  "venue": "Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics)",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "ba884753fef5e4da37b99c13",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1805.11119v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1805.11119v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1805.11119",
+  "source_sha256": "fc8ce6d363ec8808b722bd8005c85659cc796bb61a9f324b850a5c2410c380c4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a generalization of the convolutional weights of a given conv-net using learned binary masks.",
+    "motivation": "to be able to adapt incrementally to new tasks",
+    "methodology": "A deep model trained on a specific, given task"
+  }
+}

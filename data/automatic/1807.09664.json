@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "1807.09664",
+  "doi": null,
+  "title": "Attend Before you Act: Leveraging human visual attention for continual learning",
+  "year": 2018,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "7c5e66528b8e3a87d884be61",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1807.09664v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1807.09664v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1807.09664",
+  "source_sha256": "7c49ef3137ae1e2b4ce9366d3bb0d9c9f32ef9f7cd51976b5c408de0db1625c5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We train a 3D navigation maze agent with original images and foveated images.",
+    "novelty": "Using real-time spectral residual technique",
+    "key_insight": "Using real-time spectral residual technique",
+    "contributions": "Using the UNREAL architecture",
+    "key_findings": "Using a real-time spectral residual technique"
+  }
+}

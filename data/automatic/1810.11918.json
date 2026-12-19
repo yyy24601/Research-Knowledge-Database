@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "1810.11918",
+  "doi": null,
+  "title": "Phylodynamics of rapidly adapting pathogens: extinction and speciation of a Red Queen",
+  "year": 2018,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "8f30e46861c647a29e203d18",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1810.11918v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1810.11918v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1810.11918",
+  "source_sha256": "e1cf13d3cdbdfcff687d63103e9bb7f8dddbca119fe07869b82809309005b929",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "The stability of Red Queen States",
+    "motivation": "to maintain its foothold in the host population",
+    "conclusion": "We investigate the stability of RQS states in large rapidly mutating populations.",
+    "key_insight": "Traveling Wave theory of population genetics",
+    "contributions": "The stability of Red Queen States"
+  }
+}

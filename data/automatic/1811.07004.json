@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "1811.07004",
+  "doi": null,
+  "title": "The Barbados 2018 List of Open Issues in Continual Learning",
+  "year": 2018,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "8bdb0e55f2b19addc7bd1857",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1811.07004v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1811.07004v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1811.07004",
+  "source_sha256": "1f496edc13e6a8f376b58cc3514a5990080bee4335fd4e696e43b0efecade302",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to make progress toward artificial general intelligence"
+  }
+}

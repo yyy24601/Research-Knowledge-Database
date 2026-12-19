@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "1803.10123",
+  "doi": null,
+  "title": "Task Agnostic Continual Learning Using Online Variational Bayes",
+  "year": 2018,
+  "venue": "NeurIPS Workshop",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "bc50d0e1f9dcf9b202783959",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1803.10123v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1803.10123v3",
+  "source_provider": "arxiv",
+  "source_identifier": "1803.10123",
+  "source_sha256": "0f8b7963db98ba6d1b9abfc279a6639c68f1a494e2044bdf827baeaf12ed9880",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Task-agnostic continual learning",
+    "research_question": "task-agnostic continual learning",
+    "motivation": "to prevent catastrophic forgetting",
+    "novelty": "A method for preventing catastrophic forgetting",
+    "research_gap": "a method for preventing catastrophic forgetting",
+    "key_insight": "Task-agnostic continual learning",
+    "methodology": "task-agnostic continual learning",
+    "key_findings": "Task-agnostic continual learning"
+  }
+}

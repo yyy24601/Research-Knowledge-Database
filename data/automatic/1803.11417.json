@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "1803.11417",
+  "doi": null,
+  "title": "Scalable Deep Learning Logo Detection",
+  "year": 2018,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "9be2ac1aba1ed82d5bb2ebab",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1803.11417v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1803.11417v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1803.11417",
+  "source_sha256": "2f7cfd9a8d0f70e2ea7092eb225cdb064924e27ccb04f5fb4b84bf2446419a98",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Scalable Logo Self-co-Learning",
+    "research_question": "A novel incremental learning approach",
+    "motivation": "to improve model capability",
+    "novelty": "Scalable Logo Self-co-Learning",
+    "key_insight": "Scalable Logo Self-co-Learning",
+    "contributions": "Scalable Logo Self-co-Learning",
+    "methodology": "Scalable Logo Self-co-Learning",
+    "key_findings": "A novel incremental learning approach"
+  }
+}

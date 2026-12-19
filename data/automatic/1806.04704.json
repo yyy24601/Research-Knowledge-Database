@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "1806.04704",
+  "doi": null,
+  "title": "Sparse distributed representation, hierarchy, critical periods, metaplasticity: the keys to lifelong fixed-time learning and best-match retrieval",
+  "year": 2018,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "compression",
+    "representation"
+  ],
+  "paper_id": "59fa3c2018760215aab0baa2",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1806.04704v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1806.04704v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1806.04704",
+  "source_sha256": "54210eb6d9c57efa5b0cdae7043794e556e9c69800a35071125d9858a5f98bc1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to prove that Sparsey is a neuromorphic associative memory model",
+    "novelty": "Sparsey does, in principle, possess hallmarks 1 and 3",
+    "conclusion": "Sparsey does, in principle, possess all hallmarks of human intelligence",
+    "contributions": "Sparsey is a neuromorphic associative memory model",
+    "key_findings": "Sparsey does, in principle, possess hallmarks 1 and 3"
+  }
+}

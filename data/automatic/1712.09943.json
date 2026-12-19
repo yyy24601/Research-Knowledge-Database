@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "1712.09943",
+  "doi": null,
+  "title": "Toward Continual Learning for Conversational Agents",
+  "year": 2018,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "7795bb6df3313a711f28219e",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1712.09943v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1712.09943v3",
+  "source_provider": "arxiv",
+  "source_identifier": "1712.09943",
+  "source_sha256": "66bd7fd8e655508300cf57781f329ce8ca31ede434f2b564e26324e6889ed194",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A conversational skill transfer from synthetic dialogs to human-computer conversations",
+    "research_question": "A domain-independent neural conversational model",
+    "motivation": "to address the problem of data-efficient conversation systems",
+    "key_insight": "Continuous learning for neural models",
+    "methodology": "Continuous learning for neural models"
+  }
+}

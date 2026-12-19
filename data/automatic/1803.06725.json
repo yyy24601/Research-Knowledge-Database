@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "1803.06725",
+  "doi": null,
+  "title": "Detection under One-Bit Messaging over Adaptive Networks",
+  "year": 2018,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "c4a18fcb2029b903b0fc54b1",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1803.06725v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1803.06725v3",
+  "source_provider": "arxiv",
+  "source_identifier": "1803.06725",
+  "source_sha256": "80884dda31f4b1e72882a939c627c84dfcc7c8a9f01a5aeeff00ac27763fee75",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A theoretical study of the operation of multi-agent networks engaged in binary decision tasks.",
+    "research_question": "The operation of multi-agent networks engaged in binary decision tasks",
+    "motivation": "to derive performance expressions and performance operating curves under challenging conditions"
+  }
+}

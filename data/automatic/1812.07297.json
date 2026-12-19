@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "1812.07297",
+  "doi": null,
+  "title": "Continual Match Based Training in Pommerman: Technical Report",
+  "year": 2018,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "c603ce5aa1e14e86f5a95b6d",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1812.07297v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1812.07297v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1812.07297",
+  "source_sha256": "931ec7e573acf7e7428f9363cd92e83a527e65db397cd7f0256b09e3c84dd089",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to train a population of advantage-actor-critic agents in Pommerman",
+    "key_insight": "COnitnual Match BAsed Training (COMBAT) framework",
+    "contributions": "We study continual learning from the perspective of the training mechanism",
+    "methodology": "COnitnual Match BAsed Training (COMBAT) framework"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "1811.12273",
+  "doi": null,
+  "title": "On the Transferability of Representations in Neural Networks Between Datasets and Tasks",
+  "year": 2018,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "representation",
+    "transfer"
+  ],
+  "paper_id": "81dd433426be199a8858d23d",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1811.12273v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1811.12273v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1811.12273",
+  "source_sha256": "b8eb6390ea67700a4c42e59c3e0e37b68f9227becc668344359dc9639e8cdeba",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "key_findings": "transferability of representations in deep networks"
+  }
+}

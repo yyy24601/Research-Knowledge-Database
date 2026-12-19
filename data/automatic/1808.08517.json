@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "1808.08517",
+  "doi": null,
+  "title": "An Incremental Construction of Deep Neuro Fuzzy System for Continual Learning of Non-stationary Data Streams",
+  "year": 2018,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "aeca6fa328318cfde3d45666",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1808.08517v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1808.08517v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1808.08517",
+  "source_sha256": "a3a10b6ee37706c3608e0a417aa906cb5bd8284ce18fc8ef913c2e2b8aef2dd7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel self-organizing deep FNN, DEVFNN, is proposed.",
+    "research_problem": "A novel self-organizing deep FNN",
+    "research_question": "This paper proposes a novel self-organizing deep FNN, namely DEVFNN",
+    "motivation": "A novel self-organizing deep FNN",
+    "novelty": "A novel self-organizing deep FNN",
+    "research_gap": "A novel self-organizing deep FNN",
+    "contributions": "A novel self-organizing deep FNN",
+    "key_findings": "A novel self-organizing deep FNN"
+  }
+}

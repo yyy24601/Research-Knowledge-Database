@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "1808.05385",
+  "doi": null,
+  "title": "On the Decision Boundary of Deep Neural Networks",
+  "year": 2018,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "673ca7a57425c87d2f451649",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1808.05385v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1808.05385v3",
+  "source_provider": "arxiv",
+  "source_identifier": "1808.05385",
+  "source_sha256": "558c104c5e37bb0ce3317fce711c3057fe1a1def97893a4de88060c1c2ec6a02",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "the decision boundary of a production deep learning architecture",
+    "motivation": "to bridge the gap",
+    "key_insight": "the decision boundary of a production deep learning architecture",
+    "methodology": "training a neural network as a whole"
+  }
+}

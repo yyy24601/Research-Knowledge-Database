@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "1805.10170",
+  "doi": null,
+  "title": "A Lifelong Learning Approach to Brain MR Segmentation Across Scanners and Protocols",
+  "year": 2018,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "9575aec18cb8ba20d4238c66",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1805.10170v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1805.10170v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1805.10170",
+  "source_sha256": "036b1c3dd8b5b29a9395dbeabec5bf7e761ee95da613c47125fb9c12c1678bc2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the accuracy of CNNs"
+  }
+}

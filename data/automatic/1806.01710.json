@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "1806.01710",
+  "doi": null,
+  "title": "Level-Based Analysis of the Population-Based Incremental Learning Algorithm",
+  "year": 2018,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "7f8da3fa58334d7138d3c564",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1806.01710v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1806.01710v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1806.01710",
+  "source_sha256": "4da07cb0c58120904221fef8dbcf7dc5169d95896c900b67bbc259121c247d6a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "The PBIL optimises the function LeadingOnes in expected time $mathcalO(nlog + n2)$ for a population size $= (log",
+    "research_problem": "Population-Based Incremental Learning",
+    "research_question": "The question still remained open if the PBIL performs equally well",
+    "motivation": "to improve the PBIL",
+    "novelty": "The PBIL optimises function LeadingOnes in expected time $mathcalO(nlog + n2)$ for a population size $= (log n",
+    "conclusion": "The result carries over to BinVal",
+    "key_insight": "Univariate Marginal Distribution Algorithm",
+    "contributions": "The PBIL optimises function LeadingOnes in expected time $mathcalO(nlog + n2)$ for a population size $= (log n",
+    "methodology": "The Univariate Marginal Distribution Algorithm",
+    "key_findings": "The PBIL optimises function LeadingOnes in expected time $mathcalO(nlog + n2)$ for a population size $= (log n"
+  }
+}

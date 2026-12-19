@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "1811.02113",
+  "doi": null,
+  "title": "On the role of neurogenesis in overcoming catastrophic forgetting",
+  "year": 2018,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "859d6520274d8928ddf55c34",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1811.02113v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1811.02113v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1811.02113",
+  "source_sha256": "9aca3a683f456ab6848414a1b754daf40318512130ebadbd1196182dc822f030",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A lifelong learning capability",
+    "motivation": "to improve the lifelong learning capabilities of artificial agents",
+    "novelty": "Dynamically grown networks outperform static networks in incremental learning scenarios",
+    "conclusion": "A dynamically grown network outperforms static networks in incremental learning scenarios",
+    "methodology": "A dynamically grown network",
+    "key_findings": "Dynamically grown networks outperform static networks in incremental learning scenarios"
+  }
+}

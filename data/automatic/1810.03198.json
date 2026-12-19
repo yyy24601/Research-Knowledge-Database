@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "1810.03198",
+  "doi": null,
+  "title": "Reinforcement Evolutionary Learning Method for self-learning",
+  "year": 2018,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "5e6d3f2ebfc51f6b94000694",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1810.03198v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1810.03198v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1810.03198",
+  "source_sha256": "6d54c587daf6b55a9a56c9e2eda761136cc9ea9fe8050c51983db93a6d44cb16",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to solve concept drift problem",
+    "contributions": "Reinforcement learning for auto-learning"
+  }
+}

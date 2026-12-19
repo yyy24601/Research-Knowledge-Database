@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "1801.09300",
+  "doi": "10.1101/255547",
+  "title": "Adaptation of olfactory receptor abundances for efficient coding",
+  "year": 2018,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "88acee6d25f91887742254b4",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1801.09300v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1801.09300v4",
+  "source_provider": "arxiv",
+  "source_identifier": "1801.09300",
+  "source_sha256": "ea0aa6feb9c2102a53122fbdd8fd80f1cf22780295c9d11140a30e2a08772b79",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel odor classification algorithm for predicting olfactory receptor abundances following specific environmental changes.",
+    "research_problem": "olfactory receptor usage is highly heterogeneous",
+    "motivation": "to predict the olfactory receptors' ability to adapt to odor statistics",
+    "novelty": "The model predicts that olfactory receptors should continuously adapt to odor statistics."
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "1805.06875",
+  "doi": null,
+  "title": "NeuralNetwork-Viterbi: A Framework for Weakly Supervised Video Learning",
+  "year": 2018,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "8da0398ec8abda9723ac6467",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1805.06875v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1805.06875v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1805.06875",
+  "source_sha256": "d2caf347cc46c35c7a755504f5c11fcfecec7aa08993f52ef5fcabd1c2e44028",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A novel learning algorithm with a Viterbi-based loss",
+    "motivation": "A novel learning algorithm with a Viterbi-based loss",
+    "contributions": "A novel learning algorithm with a Viterbi-based loss",
+    "methodology": "A novel learning algorithm with a Viterbi-based loss"
+  }
+}

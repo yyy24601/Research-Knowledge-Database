@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "1812.08960",
+  "doi": null,
+  "title": "Lifelong Testing of Smart Autonomous Systems by Shepherding a Swarm of Watchdog Artificial Intelligence Agents",
+  "year": 2018,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "817d5ec5231cdf7388f321ab",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1812.08960v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1812.08960v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1812.08960",
+  "source_sha256": "5c489488acfa2771abbfbbadfc853afad817b42821a91f686c8fdfd6c56fc013",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A watchdog AI agent dedicated to lifelong functional testing of SAS."
+  }
+}

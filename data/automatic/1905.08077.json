@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "1905.08077",
+  "doi": "10.1007/978-3-030-01418-6_48",
+  "title": "Catastrophic forgetting: still a problem for DNNs",
+  "year": 2018,
+  "venue": "Lecture Notes in Computer Science",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "c7483f214d67aa797a5e6d87",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1905.08077v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1905.08077v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1905.08077",
+  "source_sha256": "a2e8c0c347e4e6c4c39e58c27042fa414a4ae6694f76fdd3b19c441c3b39b19c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new evaluation procedure for catastrophic forgetting is proposed.",
+    "motivation": "to evaluate the performance of DNNs when trained on class-incremental visual problems",
+    "novelty": "We find that our new evaluation procedure is completely negated, and that none of the tested methods can avoid catastrophic forgetting in all experiments.",
+    "conclusion": "We find that none of the tested methods can avoid catastrophic forgetting in all experiments.",
+    "key_insight": "A realistic empirical measurement procedure for catastrophic forgetting",
+    "contributions": "A realistic empirical measurement procedure for catastrophic forgetting",
+    "methodology": "A realistic empirical measurement procedure for catastrophic forgetting",
+    "key_findings": "CF behavior is completely negated"
+  }
+}

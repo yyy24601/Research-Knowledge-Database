@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "1805.02508",
+  "doi": null,
+  "title": "A Generic Self-Evolving Neuro-Fuzzy Controller based High-performance Hexacopter Altitude Control System",
+  "year": 2018,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "972aec8b9b3bb8091e23cdf3",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1805.02508v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1805.02508v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1805.02508",
+  "source_sha256": "bdf37fe5e5dfce4bc5cea033d4d2666cd1983832e9e1c9d453a63f0bd9acfaca",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel adaptive controller for rotary wing unmanned air vehicles is proposed.",
+    "motivation": "to address the system's dynamic characteristics",
+    "novelty": "The G-controller does not require any offline training"
+  }
+}

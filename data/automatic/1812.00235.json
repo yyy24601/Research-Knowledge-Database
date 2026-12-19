@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "1812.00235",
+  "doi": null,
+  "title": "Learning to Caption Images through a Lifetime by Asking Questions",
+  "year": 2018,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "b6921c0659cc1c87e30c831e",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1812.00235v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1812.00235v3",
+  "source_provider": "arxiv",
+  "source_identifier": "1812.00235",
+  "source_sha256": "64f96b643c0832432bab37b0d422d1923eb5b709e53e0d70911d376c493b1461",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We present an agent that continuously learns by posing natural language questions to humans.",
+    "research_problem": "A student learning in a classroom",
+    "research_question": "A student learning in a classroom",
+    "motivation": "to continuously expand knowledge",
+    "novelty": "A student learning in a classroom",
+    "key_insight": "A student learning in a classroom",
+    "contributions": "A student learning in a classroom",
+    "methodology": "A student learning in a classroom",
+    "key_findings": "A student learning in a classroom"
+  }
+}

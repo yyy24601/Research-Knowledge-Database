@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "1703.07655",
+  "doi": "10.1109/jetcas.2017.2769684",
+  "title": "ASP: Learning to Forget with Adaptive Synaptic Plasticity in Spiking Neural Networks",
+  "year": 2018,
+  "venue": "IEEE Journal on Emerging and Selected Topics in Circuits and Systems",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "687be780947e7c6590a8ba80",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1703.07655v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1703.07655v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1703.07655",
+  "source_sha256": "adab1062abc543a21736a18b2871e06ccd07d716260d365de1bc0a94f9fb2dd2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "ASP (Adaptive Synaptic Plasticity) for improved recognition with Spiking Neural Networks",
+    "motivation": "ASP (Adaptive Synaptic Plasticity) for improved recognition with Spiking Neural Networks",
+    "novelty": "ASP (Adaptive Synaptic Plasticity) for improved recognition with Spiking Neural Networks",
+    "contributions": "Improved recognition with Spiking Neural Networks"
+  }
+}

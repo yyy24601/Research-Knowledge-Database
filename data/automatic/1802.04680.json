@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "1802.04680",
+  "doi": null,
+  "title": "Training and Inference with Integers in Deep Neural Networks",
+  "year": 2018,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "91e33b913c0a61ef22755c0c",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1802.04680v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1802.04680v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1802.04680",
+  "source_sha256": "8bc7a970c67500332776366a6ae3361ed54940a4bbeaaaf2440f88f82754170f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We develop a new method termed \"WAGE\" to discretize both training and inference processes to low-bitwidth integers.",
+    "research_problem": "We develop a new method termed \"WAGE\" to discretize both training and inference processes to low-bitwidth integers",
+    "research_question": "We develop a new method termed \"WAGE\" to discretize both training and inference processes to low-bitwidth integers",
+    "motivation": "to develop a new method termed \"WAGE\" to discretize both training and inference processes",
+    "conclusion": "We develop a new method termed \"WAGE\" to discretize both training and inference processes to low-bitwidth integers.",
+    "research_gap": "We develop a new method termed \"WAGE\" to discretize both training and inference processes to low-bitwidth integers.",
+    "contributions": "We develop a new method termed \"WAGE\" to discretize both training and inference processes to low-bitwidth integers",
+    "key_findings": "We develop a new method termed \"WAGE\" to discretize both training and inference processes to low-bitwidth integers."
+  }
+}

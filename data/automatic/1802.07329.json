@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "1802.07329",
+  "doi": null,
+  "title": "Bayesian Incremental Learning for Deep Neural Networks",
+  "year": 2018,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "5f195949b1b1522e3928560d",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1802.07329v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1802.07329v3",
+  "source_provider": "arxiv",
+  "source_identifier": "1802.07329",
+  "source_sha256": "38715b6478176d16cefb50587978fecaea0ec1d5c4de0ae277536d1e2dc9e7f3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "contributions": "A Bayesian approach to update the posterior approximation"
+  }
+}

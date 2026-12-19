@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "1802.01569",
+  "doi": "10.1073/pnas.1803839115",
+  "title": "Alleviating catastrophic forgetting using context-dependent gating and synaptic stabilization",
+  "year": 2018,
+  "venue": "Proceedings of the National Academy of Sciences",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "c3f2af1bae10a5c3cbbf24f1",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1802.01569v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1802.01569v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1802.01569",
+  "source_sha256": "03dbcc648b3727d63c947873cb2ff33c8d338b172a8ae5dc4cc3a13c99f2d33a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve ANN design and capability",
+    "contributions": "A complementary method: adding a context-dependent gating signal"
+  }
+}

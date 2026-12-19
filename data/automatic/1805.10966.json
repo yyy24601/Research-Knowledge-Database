@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "1805.10966",
+  "doi": null,
+  "title": "Lifelong Learning of Spatiotemporal Representations with Dual-Memory Recurrent Self-Organization",
+  "year": 2018,
+  "venue": "Frontiers in Neurorobotics",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "representation"
+  ],
+  "paper_id": "a9ec6705716e80f42a1d7da1",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1805.10966v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1805.10966v4",
+  "source_provider": "arxiv",
+  "source_identifier": "1805.10966",
+  "source_sha256": "41ffc1561cfb6ed5ad768a0938f55d951ba3a998c9a71ce66e65c4cc14706c05",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a dual-memory self-organizing architecture for lifelong learning in a novel incremental learning scenario.",
+    "motivation": "to improve lifelong learning",
+    "key_insight": "dual-memory self-organizing architecture for lifelong learning",
+    "methodology": "A dual-memory self-organizing architecture for lifelong learning"
+  }
+}

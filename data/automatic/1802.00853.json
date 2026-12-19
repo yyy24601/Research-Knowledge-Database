@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "1802.00853",
+  "doi": null,
+  "title": "Incremental Classifier Learning with Generative Adversarial Networks",
+  "year": 2018,
+  "venue": "Yun Fu. arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "650f312cb7f00b87ad755f85",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1802.00853v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1802.00853v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1802.00853",
+  "source_sha256": "f38d4389a59135d5d126a93ed0830f5564715a73a904c575743afe00388b8668",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "The incremental classifier learning problem",
+    "motivation": "to address the incremental classifier learning problem",
+    "contributions": "The loss function is not efficient for classification"
+  }
+}

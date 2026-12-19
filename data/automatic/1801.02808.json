@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "1801.02808",
+  "doi": null,
+  "title": "Lifelong Learning for Sentiment Classification",
+  "year": 2018,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "5349d9bc8cf6a06e85566268",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1801.02808v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1801.02808v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1801.02808",
+  "source_sha256": "fa4bb8f791948bfef27944da7bd348b53d9bc49b8415e1b34b3a5131f2bbcea1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel lifelong learning approach to sentiment classification.",
+    "research_problem": "A novel lifelong learning approach to sentiment classification",
+    "research_question": "A novel lifelong learning approach to sentiment classification",
+    "motivation": "A promising research direction",
+    "novelty": "A novel lifelong learning approach to sentiment classification",
+    "conclusion": "A novel lifelong learning approach to sentiment classification",
+    "key_insight": "A novel lifelong learning approach to sentiment classification",
+    "contributions": "A novel lifelong learning approach to sentiment classification",
+    "methodology": "A novel lifelong learning approach to sentiment classification",
+    "key_findings": "A novel lifelong learning approach to sentiment classification"
+  }
+}

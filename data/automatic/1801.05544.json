@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "1801.05544",
+  "doi": null,
+  "title": "NELS -- Never-Ending Learner of Sounds",
+  "year": 2018,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "849023a0e4e2453b51c15602",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1801.05544v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1801.05544v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1801.05544",
+  "source_sha256": "aee7aa26672d700977332b6744ba0c6fc21554f82ba2db19df52a795c711f295",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A system for continuously learning sounds and their associated knowledge.",
+    "research_problem": "Continuous learning of sounds and their associated knowledge",
+    "research_question": "The Never-Ending Learner of Sounds",
+    "motivation": "Continuous learning of sounds and their associated knowledge",
+    "novelty": "Continuous learning of sounds and their associated knowledge",
+    "contributions": "Continuous learning of sounds and their associated knowledge",
+    "methodology": "Continuous learning of sounds and their associated knowledge",
+    "key_findings": "Continuous learning of sounds and their associated knowledge"
+  }
+}

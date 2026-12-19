@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "1902.06494",
+  "doi": null,
+  "title": "A Unifying Bayesian View of Continual Learning",
+  "year": 2018,
+  "venue": "NeurIPS Workshop",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "9b397161d6c5edf78009b353",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1902.06494v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1902.06494v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1902.06494",
+  "source_sha256": "2743bc9c3e79cb87efa3c63688c94dfa4c4389737e3c471075f1be7306538f96",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new approximate Bayesian derivation of the continual learning loss.",
+    "research_problem": "A new approximate Bayesian derivation of the continual learning loss",
+    "research_question": "A new approximate Bayesian derivation of the continual learning loss",
+    "motivation": "A new approximate Bayesian derivation of the continual learning loss",
+    "key_insight": "A new approximate Bayesian derivation of the continual learning loss",
+    "contributions": "A new approximate Bayesian derivation of the continual learning loss",
+    "methodology": "A new approximate Bayesian derivation of the continual learning loss"
+  }
+}
