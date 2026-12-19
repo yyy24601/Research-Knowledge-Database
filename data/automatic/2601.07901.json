@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2601.07901",
+  "doi": null,
+  "title": "Decentralized Online Convex Optimization with Unknown Feedback Delays",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "546a108620896e9e56c08496",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.07901v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.07901v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.07901",
+  "source_sha256": "3cf8b087ae426b19504af3c195b186f591ff1b4a259ad678c406f42bd2234998",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "contributions": "Improved regret bound of O N $$max ln T $$"
+  }
+}

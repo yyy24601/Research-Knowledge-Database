@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2601.11004",
+  "doi": null,
+  "title": "NOVA: NOise-aware Verbal Confidence CAlibration for Robust Large Language Models in RAG Systems",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "538eb30ada18f28ef71c356f",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.11004v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.11004v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.11004",
+  "source_sha256": "845cfdd4d5f39f3d12fb5e7d5c0f9b32ea14b45c3624d4ad5683dc7036158f27",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose NOVA Rules to provide a principled foundation for resolving overconfidence under noise.",
+    "conclusion": "NOVA Rules (NOise-Aware Verbal Confidence CAlibration Rules)"
+  }
+}

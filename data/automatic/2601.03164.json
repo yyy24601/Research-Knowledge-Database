@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2601.03164",
+  "doi": null,
+  "title": "WebAnchor: Anchoring Agent Planning to Stabilize Long-Horizon Web Reasoning",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "53c082a9b6dedd6168aec2de",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.03164v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.03164v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.03164",
+  "source_sha256": "82f35123bba1f302114f79e8f84faa791d0b148d132688e341e27c903f5f31f0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Anchor-GRPO is a two-stage reinforcement learning framework that decouples planning and execution.",
+    "motivation": "A two-stage RL framework that decouples planning and execution",
+    "novelty": "Anchor-GRPO improves task success and tool efficiency",
+    "conclusion": "Anchor-GRPO improves task success and tool efficiency",
+    "key_findings": "Anchor-GRPO improves task success and tool efficiency"
+  }
+}

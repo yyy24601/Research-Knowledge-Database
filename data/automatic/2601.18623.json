@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2601.18623",
+  "doi": null,
+  "title": "Adaptive Domain Shift in Diffusion Models for Cross-Modality Image Translation",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "transfer-learning"
+  ],
+  "paper_id": "539f37c99c426154f72227a7",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.18623v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.18623v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.18623",
+  "source_sha256": "499fce6697f5d76e1e4bf77fdc6ede9f9ba245068ae941d8f8fbffd3b75e991a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a continuous-time framework for domain-shift dynamics that preserves marginal consistency and semantic consistency.",
+    "research_problem": "We embed domain-shift dynamics directly into the generative process",
+    "research_question": "We embed domain-shift dynamics directly into the generative process",
+    "motivation": "We embed domain-shift dynamics directly into the generative process",
+    "research_gap": "We propose a continuous-time framework for domain-shift dynamics that preserves marginal consistency.",
+    "key_insight": "We embed domain-shift dynamics directly into the generative process",
+    "contributions": "We embed domain-shift dynamics directly into the generative process",
+    "methodology": "We embed domain-shift dynamics directly into the generative process",
+    "key_findings": "We embed domain-shift dynamics directly into the generative process"
+  }
+}

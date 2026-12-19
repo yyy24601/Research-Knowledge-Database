@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2602.21218",
+  "doi": null,
+  "title": "EPSVec: Efficient and Private Synthetic Data Generation via Dataset Vectors",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "distribution-alignment"
+  ],
+  "paper_id": "560003f501aa809cba56d261",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.21218v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.21218v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.21218",
+  "source_sha256": "70c5ed63a0f18c7864c9defa0f77add9bca21bd751d2f1d76acfc85a074d6d2c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "EPSVec is a differentially-private lightweight alternative to existing private text generation methods.",
+    "motivation": "A differentially-private lightweight alternative to existing private text generation methods",
+    "novelty": "EPSVec steers LLM generation using *dataset vectors*"
+  }
+}

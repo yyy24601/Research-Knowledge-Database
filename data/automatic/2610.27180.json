@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2610.27180",
+  "doi": null,
+  "title": "Meta-iLaD: Identifiable Latent Dynamics via Meta-Learning of Dynamics Environments",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "5562702a74e35f3da0fcc739",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2610.27180v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.27180v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.27180",
+  "source_sha256": "bbc60cf58383317526bbbf6db624c6741cbad223808072c5f9726f4c8cd89ae1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Meta-iLaD is a novel identifier for locally-stationary latent dynamics.",
+    "novelty": "Meta-iLaD provides a novel identifier for latent dynamics",
+    "conclusion": "Meta-iLaD provides a novel identifier for latent dynamics"
+  }
+}

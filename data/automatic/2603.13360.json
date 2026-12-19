@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2603.13360",
+  "doi": null,
+  "title": "Graph2Video: Leveraging Video Models to Model Dynamic Graph Evolution",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "525f0ab9ad0a6e8671e1be42",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.13360v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.13360v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.13360",
+  "source_sha256": "18800a08fe27fc0cf13e49ed1b50552e4c7754d67facb8653ff435e70512a3ba",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A video-inspired framework for dynamic graph learning.",
+    "novelty": "Graph2Video integrates seamlessly into existing dynamic graph encoders",
+    "conclusion": "Graph2Video integrates seamlessly into existing dynamic graph encoders"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2601.21424",
+  "doi": null,
+  "title": "Lossy Common Information in a Learnable Gray-Wyner Network",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-learning"
+  ],
+  "paper_id": "54b3065515aaa607c88e657b",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.21424v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.21424v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.21424",
+  "source_sha256": "1b7751dd005f7296c3ca658bdc64082f09fe942e3449c4dbc468f3ffee90d9c9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to learn a three-channel codec",
+    "methodology": "A learnable three-channel codec"
+  }
+}

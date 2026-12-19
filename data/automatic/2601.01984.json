@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2601.01984",
+  "doi": null,
+  "title": "Thinking with Blueprints: Assisting Vision-Language Models in Spatial Reasoning via Structured Object Representation",
+  "year": 2026,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "51f488e12d7eea22e2d9d8ad",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.01984v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.01984v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.01984",
+  "source_sha256": "975b656cf6e1e29704205646d64186fbfbc4fc81585530ba9665a9e80813f984",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We integrate the cognitive concept of an object-centric blueprint into vision-language models to enhance spatial reasoning.",
+    "research_problem": "A blueprint-centric blueprint-based model for spatial reasoning",
+    "research_question": "A blueprint-centric blueprint-based vision-language model",
+    "motivation": "A new way to improve spatial reasoning",
+    "novelty": "A blueprint-centric blueprint-based model for spatial reasoning",
+    "conclusion": "We integrate the cognitive concept of an object-centric blueprint into vision-language models to enhance spatial reasoning.",
+    "research_gap": "A blueprint-centric blueprint-based model for spatial reasoning",
+    "key_insight": "A blueprint-centric blueprint",
+    "contributions": "A blueprint-centric blueprint-based model for spatial reasoning",
+    "methodology": "A blueprint-centric blueprint",
+    "key_findings": "We integrate the cognitive concept of an object-centric blueprint into vision-language models to enhance spatial reasoning."
+  }
+}

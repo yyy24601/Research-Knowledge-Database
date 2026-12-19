@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2602.19872",
+  "doi": null,
+  "title": "GOAL: Geometrically Optimal Alignment for Continual Generalized Category Discovery",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "distribution-alignment"
+  ],
+  "paper_id": "5541ce5dfd3610b56c1f24f5",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.19872v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.19872v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.19872",
+  "source_sha256": "b912444d2dd98d1f5d2c3ee12ea428a9cfef1d74f3b04b870091bb7b883d1b9d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "GOAL is a unified framework that introduces a fixed Equiangular Tight Frame classifier to impose a consistent geometric structure throughout learning.",
+    "research_problem": "Continual Generalized Category Discovery (C-GCD)",
+    "novelty": "GOAL outperforms the previous method Happy",
+    "conclusion": "GOAL outperforms the previous method Happy",
+    "key_findings": "GOAL outperforms the previous method Happy"
+  }
+}

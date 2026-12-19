@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2606.15716",
+  "doi": null,
+  "title": "How to Score Experts for One-Shot MoE Expert Pruning: A Systematic Formulation and Selection Principle",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "51cbd48b52fea45e86a95c09",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.15716v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.15716v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.15716",
+  "source_sha256": "5ffffa408e6a423ed02522c64891d71a1914d785b3fc63964cc52312b513eedb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A systematic formulation for one-shot expert pruning based on three factors: routing frequency, gate weighting, and activation strength.",
+    "research_problem": "A systematic formulation for one-shot expert pruning",
+    "contributions": "A systematic formulation for one-shot expert pruning"
+  }
+}

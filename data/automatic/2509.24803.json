@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2509.24803",
+  "doi": null,
+  "title": "TimeOmni-1: Incentivizing Complex Reasoning with Time Series in Large Language Models",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "53f31fb06daa51fdb9cc4a23",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2509.24803v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.24803v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.24803",
+  "source_sha256": "72875700eb853104d9cd7f19f2f437884dc05718c3135c19416d4bee51e694e2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Time Series Reasoning Suite",
+    "research_question": "Time Series Reasoning Suite",
+    "motivation": "To improve time series reasoning accuracy",
+    "conclusion": "We introduce Time Series Reasoning Suite (TSR-Suite)",
+    "key_insight": "Time Series Reasoning Suite",
+    "contributions": "Time Series Reasoning Suite",
+    "methodology": "Time Series Reasoning Suite",
+    "key_findings": "TimeOmni-1 improves causality discovery accuracy"
+  }
+}

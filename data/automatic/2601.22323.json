@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2601.22323",
+  "doi": null,
+  "title": "Models Under SCOPE: Scalable and Controllable Routing via Pre-hoc Reasoning",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "5205807b50f0b341a9042dd7",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.22323v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.22323v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.22323",
+  "source_sha256": "579d29e2c379185baf0639aeceff8ef35fa123396188c10d0a04a92e517876a9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "SCOPE (Scalable and Controllable Outcome Performance Estimator)",
+    "conclusion": "SCOPE turns routing into a dynamic decision problem",
+    "key_findings": "SCOPE turns routing into a dynamic decision problem"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2602.00942",
+  "doi": null,
+  "title": "SALAAD: Sparse And Low-Rank Adaptation via ADMM for Large Language Model Inference",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "53181e6042c02635198a79a9",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.00942v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.00942v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.00942",
+  "source_sha256": "0e6849dc2aa1cc6b7d8dea5184e3f974c7a38006e6b06e42f786f4fc196ac3c4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "SALAAD is a plug-and-play framework that provides explicit control over the evolution of model capacity during training."
+  }
+}

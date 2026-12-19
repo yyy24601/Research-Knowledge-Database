@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2605.23595",
+  "doi": null,
+  "title": "Learning to Evaluate: Cost-Effective Model Evaluation on Unlabeled Data with Meta-Learning",
+  "year": 2026,
+  "venue": "KDD",
+  "ccf": null,
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "50ea975ff51186fc17add639",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.23595v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.23595v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.23595",
+  "source_sha256": "f839c0a43abb3eda90f1e9d4e7a5f16596c547fa9c2e0ce2ec0e23902b4ba104",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to evaluate new models"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2601.20606",
+  "doi": null,
+  "title": "WFR-MFM: One-Step Inference for Dynamic Unbalanced Optimal Transport",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "distribution-alignment"
+  ],
+  "paper_id": "5364e3d26415344aaeab373f",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.20606v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.20606v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.20606",
+  "source_sha256": "e65c939b9854372e9130b66407ffb147f583437db558f57e55f9738f4425c7d0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to solve dynamic unbalanced optimal transport",
+    "key_insight": "Wasserstein-Fisher-Rao Mean Flow Matching",
+    "methodology": "Wasserstein-Fisher-Rao Mean Flow Matching"
+  }
+}

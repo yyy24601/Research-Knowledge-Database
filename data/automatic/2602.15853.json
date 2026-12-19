@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2602.15853",
+  "doi": null,
+  "title": "A Lightweight Explainable Guardrail for Prompt Safety",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "multi-task-learning"
+  ],
+  "paper_id": "55b42d59596e15c596d9ac9f",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.15853v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.15853v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.15853",
+  "source_sha256": "533d63d818ecf079eb2d040a065568a897f72726620c648bd87910cd023dda74",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A lightweight explainable guardrail method to detect unsafe prompts.",
+    "research_problem": "A lightweight explainable guardrail method to detect unsafe prompts",
+    "research_question": "A lightweight explainable guardrail method to detect unsafe prompts",
+    "motivation": "to detect unsafe prompts",
+    "novelty": "The state-of-the-art for both prompt classification and explainability is significantly smaller than the state-of-the-art.",
+    "conclusion": "We propose a lightweight explainable guardrail method to detect unsafe prompts",
+    "contributions": "A lightweight explainable guardrail method to detect unsafe prompts",
+    "methodology": "A lightweight explainable guardrail (LEG) method to detect unsafe prompts"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2601.19063",
+  "doi": null,
+  "title": "Optimizing Conversational Quality in Spoken Dialogue Systems with Reinforcement Learning from AI Feedback",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "52d8e3b1ce8d8b797f27cc4a",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.19063v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.19063v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.19063",
+  "source_sha256": "2d83898c9e6ae9b1f85d0b075cb88134bdb94683fd668e0c1f4f73c849b7548d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a multi-reward framework for reinforcement learning for speech-in/speech-out dialogue systems.",
+    "research_problem": "Reinforcement learning from human or AI feedback for speech-in/speech-out dialogue systems",
+    "motivation": "to improve speech-in/speech-out dialogue systems",
+    "novelty": "Multi-reward reinforcement learning for speech-in/speech-out dialogue systems",
+    "conclusion": "Multi-reward reinforcement learning for speech-in/speech-out dialogue systems",
+    "research_gap": "Multi-reward reinforcement learning for speech-in/speech-out dialogue systems",
+    "key_insight": "Multi-reward reinforcement learning for speech-in/speech-out dialogue systems",
+    "contributions": "Multi-reward reinforcement learning for speech-in/speech-out dialogue systems",
+    "key_findings": "Multi-reward reinforcement learning for speech-in/speech-out dialogue systems"
+  }
+}

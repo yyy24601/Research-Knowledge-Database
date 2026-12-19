@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2602.04583",
+  "doi": null,
+  "title": "PEPR: Privileged Event-based Predictive Regularization for Domain Generalization",
+  "year": 2026,
+  "venue": "CVPR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "distribution-alignment",
+    "domain-generalization"
+  ],
+  "paper_id": "53aa7c945b47bfb81264452d",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.04583v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.04583v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.04583",
+  "source_sha256": "67e040d05823820dbac26dd628f3f1fca0e9e1e3350a023f42594de69ac3c812",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A cross-modal framework for training a robust, single-modality RGB model",
+    "research_question": "A cross-modal framework for training a robust, single-modality RGB model",
+    "motivation": "A cross-modal framework for training a robust, single-modality RGB model",
+    "novelty": "A cross-modal framework for training a robust, single-modality RGB model",
+    "research_gap": "A cross-modal framework for training a robust, single-modality RGB model",
+    "key_insight": "Privileged Event-based Predictive Regularization",
+    "contributions": "Privileged Event-based Predictive Regularization",
+    "key_findings": "A cross-modal framework for training a robust, single-modality RGB model"
+  }
+}

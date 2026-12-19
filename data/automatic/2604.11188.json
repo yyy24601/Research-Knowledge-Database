@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2604.11188",
+  "doi": null,
+  "title": "MathAgent: Adversarial Evolution of Constraint Graphs for Mathematical Reasoning Data Synthesis",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "5306ac795e8fed448b8ea117",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2604.11188v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.11188v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.11188",
+  "source_sha256": "94ac115e3ec0d2fea21f163167c101adeb2e5ec1f23c15b8d4fbe68481bbd1ab",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A hierarchical synthesis framework",
+    "contributions": "A Hierarchical Synthesizer Framework",
+    "methodology": "A hierarchical synthesis framework"
+  }
+}

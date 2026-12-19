@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2602.18117",
+  "doi": null,
+  "title": "Flow Matching with Injected Noise for Offline-to-Online Reinforcement Learning",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "5129ff60c643c8831b6e2723",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.18117v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.18117v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.18117",
+  "source_sha256": "2ccc949bd9a5cfa5706d4d8db02afb967206990fe3e6e088978adde9fae80ff8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Flow matching with injected noise for offline-to-online RL",
+    "research_question": "Flow Matching with Injected Noise for Offline-to-Online RL",
+    "motivation": "Flow matching with injected noise for offline-to-online RL",
+    "conclusion": "Flow Matching with Injected Noise for Offline-to-Online RL",
+    "key_insight": "Flow Matching with Injected Noise for Offline-to-Online RL",
+    "contributions": "Flow Matching with Injected Noise for Offline-to-Online RL",
+    "methodology": "Flow Matching with Injected Noise for Offline-to-Online RL",
+    "key_findings": "Flow matching with injected noise for offline-to-online RL"
+  }
+}

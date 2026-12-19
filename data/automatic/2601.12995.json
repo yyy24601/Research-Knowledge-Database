@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2601.12995",
+  "doi": null,
+  "title": "Graph Reasoning Paradigm: Structured and Symbolic Reasoning with Topology-Aware Reinforcement Learning for Large Language Models",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "55c868d0e24fd5d5b205b81a",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.12995v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.12995v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.12995",
+  "source_sha256": "33f32bff8e0a015df4e812329299f2b77fb7d0ed59ff70fd9bb33175f30fa919",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a graph-structured representation for structured reasoning and a process-aware Stratified Clipping Group Relative Policy Optimization (PASC-GRPO) for process-aware verification.",
+    "motivation": "to improve reasoning capabilities of Large Language Models",
+    "key_findings": "We propose a graph-structured representation for structured reasoning and a process-aware Stratified Clipping Group Relative Policy Optimization (PASC-GRPO) for process-aware verification."
+  }
+}

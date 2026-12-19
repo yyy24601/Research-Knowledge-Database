@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2602.11780",
+  "doi": null,
+  "title": "RELATE: A Reinforcement Learning-Enhanced LLM Framework for Advertising Text Generation",
+  "year": 2026,
+  "venue": "KDD",
+  "ccf": null,
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "51ef3ec95bea8ec99d0666bd",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.11780v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.11780v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.11780",
+  "source_sha256": "9e0bb111a84860ae111fe7d88650c51c6fa21c3ec45faec75f1902f6f1bff38b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "key_findings": "RELATE consistently outperforms baselines"
+  }
+}

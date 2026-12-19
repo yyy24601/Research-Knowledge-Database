@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2502.01383",
+  "doi": null,
+  "title": "InfoBridge: Mutual Information estimation via Bridge Matching",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "information-theory",
+    "transfer-learning"
+  ],
+  "paper_id": "5706c7e1cba2580b133bfdb9",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2502.01383v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.01383v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.01383",
+  "source_sha256": "381da9d41833b3e20a747c3ee6a247f5a4cc2223858aa0132512327342a69ab0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a unbiased estimator for the mutual information estimation between two random variables.",
+    "research_problem": "unbiased estimator for data posing difficulties for conventional MI estimators",
+    "research_question": "A domain transfer problem",
+    "motivation": "to address another important problem in machine learning and information theory",
+    "key_insight": "A unbiased estimator for mutual information estimation",
+    "methodology": "A unbiased estimator for data posing difficulties for conventional MI estimators"
+  }
+}

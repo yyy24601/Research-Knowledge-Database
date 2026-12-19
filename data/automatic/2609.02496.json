@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2609.02496",
+  "doi": null,
+  "title": "Debias-SparseGPT: Bias-Aware Pruning for Large Language Models",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-compression"
+  ],
+  "paper_id": "5624d09a75e931c493076687",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2609.02496v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.02496v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.02496",
+  "source_sha256": "86ec97d265a51c290dac5ee0e381bef2369fe70af2a32c2c47157ad4040c59e2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "Debias-SparseGPT improves pruning-induced bias compared to SparseGPT",
+    "conclusion": "Debias-SparseGPT improves model quality and fairness while preserving computational efficiency of sparse models."
+  }
+}

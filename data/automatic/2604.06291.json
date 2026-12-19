@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2604.06291",
+  "doi": null,
+  "title": "TalkLoRA: Communication-Aware Mixture of Low-Rank Adaptation for Large Language Models",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "5763a3334ea35841ba8ee83d",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2604.06291v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.06291v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.06291",
+  "source_sha256": "9b615fb114d2dfbf00fb27e05e23002fcf7e24107cdfd68f8b914d3825a09ecb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a communication-aware MoELoRA framework that relaxes the independence assumption by introducing expert-level communication prior to routing.",
+    "motivation": "to improve parameter-efficient adaptation"
+  }
+}

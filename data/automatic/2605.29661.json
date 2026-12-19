@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2605.29661",
+  "doi": null,
+  "title": "Geometry-Guided Modeling of Foundation Features Enables Generalizable Object Shape Deformation Learning",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "distribution-alignment"
+  ],
+  "paper_id": "56b90a730cd2898e708ba375",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.29661v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.29661v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.29661",
+  "source_sha256": "0aec320a1effed683efc38b711ed2d4bc8153898f916036e8aca787a1ea7df7f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A geometry-guided feature modeling mechanism that explicitly deforms a category-level shape template to match the target observation.",
+    "research_problem": "achieving robust generalization across arbitrary viewpoints and unseen object categories",
+    "research_question": "achieving robust generalization across arbitrary viewpoints and unseen object categories",
+    "motivation": "to achieve robust generalization across arbitrary viewpoints and unseen object categories",
+    "novelty": "We propose a geometry-guided feature modeling mechanism that explicitly deforms a category-level shape template to match the target observation.",
+    "conclusion": "We present a geometry-guided feature modeling mechanism that explicitly deforms a category-level shape template to match the target observation.",
+    "research_gap": "A geometry-guided feature modeling mechanism",
+    "key_insight": "A geometry-guided feature modeling mechanism",
+    "contributions": "A geometry-guided feature modeling mechanism",
+    "methodology": "geometry-guided feature modeling mechanism",
+    "key_findings": "We propose a geometry-guided feature modeling mechanism that explicitly deforms a category-level shape template to match the target observation."
+  }
+}

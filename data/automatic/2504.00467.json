@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2504.00467",
+  "doi": "10.1609/aaai.v40i43.41000",
+  "title": "Bayesian Network Structural Consensus via Greedy Min-Cut Analysis",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "54f2ff65cd643875316b8370",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2504.00467v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2504.00467v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2504.00467",
+  "source_sha256": "589911e5ea51aa108cc7bb9b144d46e6ef6bd83db10f92ed920adecd9d67669d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A greedy method for structural consensus of Bayesian Networks.",
+    "research_problem": "A greedy method for structural consensus of Bayesian Networks",
+    "research_question": "A greedy method for structural consensus of Bayesian Networks",
+    "motivation": "A greedy method for structural consensus of Bayesian Networks",
+    "novelty": "Unlike methods with fixed treewidth bounds, MCBNC introduces a pruning threshold $$ that can be selected post hoc using only structural information.",
+    "conclusion": "A greedy method for structural consensus of Bayesian Networks",
+    "key_insight": "A greedy method for structural consensus of Bayesian Networks",
+    "contributions": "A greedy method for structural consensus of Bayesian Networks",
+    "methodology": "A greedy method for structural consensus of Bayesian Networks",
+    "key_findings": "A greedy method for structural consensus of Bayesian Networks"
+  }
+}

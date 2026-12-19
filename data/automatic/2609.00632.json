@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2609.00632",
+  "doi": null,
+  "title": "Breaking the Structural Identity: Personalized Federated LoRA Fine-tuning under Rank Heterogeneity",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "federated-learning",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "511c92913a7b678f83c062ca",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2609.00632v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.00632v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.00632",
+  "source_sha256": "1b2709005e648e2e5ceb66e1dc162bbdcacebed83d646bf00a229f79d58041db",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose FedRoRA, a novel framework for federating large language models.",
+    "motivation": "A novel framework for personalization in rank-heterogeneous federations",
+    "novelty": "FedRoRA consistently outperforms state-of-the-art methods",
+    "key_findings": "FedRoRA consistently outperforms state-of-the-art methods"
+  }
+}

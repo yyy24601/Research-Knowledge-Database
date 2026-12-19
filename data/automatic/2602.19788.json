@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2602.19788",
+  "doi": null,
+  "title": "Bayesian Meta-Learning with Expert Feedback for Task-Shift Adaptation through Causal Embeddings",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning",
+    "transfer-learning"
+  ],
+  "paper_id": "511f6bc9635246904c803b8e",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.19788v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.19788v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.19788",
+  "source_sha256": "24ae042c58bd7421ad66c63ab71c350797bebf9cc4a293a0365bc13fa71216e8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a causally-aware Bayesian meta-learning method that mitigates negative transfer under task shift."
+  }
+}

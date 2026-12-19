@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2602.07729",
+  "doi": null,
+  "title": "Do We Need Adam? Surprisingly Strong and Sparse Reinforcement Learning with SGD in LLMs",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "5642d438d61f1f3826f3bbce",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.07729v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.07729v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.07729",
+  "source_sha256": "6d420fc04160cd2f39edbe3e6662e174654ce2c5ce15c402543f75664bf57a25",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We show that the AdamW optimizer is less influential in RL than in SFT, and that SGD is more memory-efficient than AdamW in RL.",
+    "motivation": "to improve training of large language models",
+    "novelty": "AdamW optimizer is less influential in RL than in SFT",
+    "conclusion": "We show that AdamW is less influential in RL than in SFT",
+    "key_findings": "SGD matches or even outperforms AdamW in RL for LLMs"
+  }
+}

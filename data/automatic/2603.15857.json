@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2603.15857",
+  "doi": null,
+  "title": "Regularized Latent Dynamics Prediction is a Strong Baseline For Behavioral Foundation Models",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-learning",
+    "representation-similarity"
+  ],
+  "paper_id": "5470da3755a4d6c55c21dd2a",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.15857v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.15857v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.15857",
+  "source_sha256": "f4b8e3a55129314139a322f510d1eb7c764de6bbac897420ef92c9652be2052c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new approach to RLDP that improves the state-of-the-art state-of-the-art learning objective for zero-shot RL.",
+    "key_insight": "Regularized Latent Dynamics Prediction",
+    "contributions": "Regularized Latent Dynamics Prediction"
+  }
+}

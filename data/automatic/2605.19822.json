@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2605.19822",
+  "doi": null,
+  "title": "ST-TGExplainer: Disentangling Stability and Transition Patterns for Temporal GNN Interpretability",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "graph-learning",
+    "information-theory"
+  ],
+  "paper_id": "570bf4e7d054fcec28f65af9",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.19822v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.19822v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.19822",
+  "source_sha256": "9058cc74e1eadca022d43b2b64ceaca9fd83852301d87d057d5395c6de6cb876",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve temporal explanations",
+    "conclusion": "ST-TGExplainer achieves strong predictive performance and yields more faithful explanations"
+  }
+}

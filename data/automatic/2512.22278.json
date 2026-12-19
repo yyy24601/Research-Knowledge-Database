@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2512.22278",
+  "doi": null,
+  "title": "FETAL-GAUGE: A Benchmark for Assessing Vision-Language Models in Fetal Ultrasound",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "554c5e6445b73258b683565f",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2512.22278v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.22278v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.22278",
+  "source_sha256": "ce77bba74474dc6384189f5496065f366406dbd46998ca94daa7727c23c2b34c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve sonographers' efficiency and support the training of new practitioners",
+    "research_gap": "A benchmark to evaluate vision-language models in fetal ultrasound interpretation"
+  }
+}

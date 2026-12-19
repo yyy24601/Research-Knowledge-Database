@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2601.17133",
+  "doi": null,
+  "title": "Learning to Collaborate: An Orchestrated-Decentralized Framework for Peer-to-Peer LLM Federation",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning",
+    "transfer-learning"
+  ],
+  "paper_id": "5492323b6246f127de475343",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.17133v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.17133v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.17133",
+  "source_sha256": "e7019490fb552f2ad11010b01909c24022bcdec85d906871507b92992b77f564",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "KNEXA-FL is a novel framework for orchestrated decentralization that resolves the trade-off between centralized and random peer-to-peer collaboration.",
+    "motivation": "to build robust and effective decentralized AI ecosystems"
+  }
+}

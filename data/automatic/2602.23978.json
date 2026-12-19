@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2602.23978",
+  "doi": null,
+  "title": "Towards Efficient and Generalizable Retrieval: Adaptive Semantic Quantization and Residual Knowledge Transfer",
+  "year": 2026,
+  "venue": "SIGIR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-learning"
+  ],
+  "paper_id": "579b31723486a716045bb556",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.23978v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.23978v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.23978",
+  "source_sha256": "60427eae0b8ea8682e72d68880a897d62b97f765a8e1b516f452bd5da1f706de",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose the Anchored Curriculum with Sequential Adaptive Quantization ($SA2CRQ$) framework to address the problem of data-sparse tail items.",
+    "research_problem": "Anchored Curriculum with Sequential Adaptive Quantization",
+    "research_question": "The Anchored Curriculum with Sequential Adaptive Quantization",
+    "motivation": "To address a persistent trade-off",
+    "novelty": "The Anchored Curriculum with Sequential Adaptive Quantization framework",
+    "conclusion": "The Anchored Curriculum with Sequential Adaptive Quantization framework",
+    "key_insight": "Anchored Curriculum with Sequential Adaptive Quantization",
+    "contributions": "The Anchored Curriculum with Sequential Adaptive Quantization",
+    "methodology": "Anchored Curriculum with Sequential Adaptive Quantization",
+    "key_findings": "The Anchored Curriculum with Sequential Adaptive Quantization framework"
+  }
+}

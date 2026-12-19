@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2601.15778",
+  "doi": null,
+  "title": "Agentic Confidence Calibration",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "550fbe061821b79a935f6683",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.15778v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.15778v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.15778",
+  "source_sha256": "06deed9e9d7820641a847bf0bcd9c6886192f77f90bf399c1ce9865882ac96b9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new process-centric paradigm for confidence calibration",
+    "research_question": "A new process-centric paradigm for confidence calibration",
+    "motivation": "to address the unique challenges of agentic systems",
+    "conclusion": "We propose Holistic Trajectory Calibration (HTC)",
+    "key_findings": "A new process-centric paradigm for confidence calibration"
+  }
+}

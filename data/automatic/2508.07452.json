@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2508.07452",
+  "doi": null,
+  "title": "Stackelberg Coupling of Online Representation Learning and Reinforcement Learning",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "52c2d1b2c390ebc7e0efc991",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2508.07452v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2508.07452v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2508.07452",
+  "source_sha256": "acc7e2161e35f4d4935df933463252c2e474b9290a14886b76114715f4ee85cc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose Stackelberg Coupled Representation and Reinforcement Learning (SCORER) for deep Q-learning.",
+    "research_problem": "Stackelberg Coupled Representation and Reinforcement Learning",
+    "research_question": "We introduce Stackelberg Coupled Representation and Reinforcement Learning (SCORER)",
+    "motivation": "Asymmetric updates allowing stable co-adaptation",
+    "novelty": "Asymmetric updates allowing stable co-adaptation",
+    "conclusion": "We propose Stackelberg Coupled Representation and Reinforcement Learning (SCORER)",
+    "key_insight": "Stackelberg Coupled Representation and Reinforcement Learning",
+    "contributions": "Stackelberg Coupled Representation and Reinforcement Learning",
+    "methodology": "Stackelberg Coupled Representation and Reinforcement Learning",
+    "key_findings": "We propose Stackelberg Coupled Representation and Reinforcement Learning (SCORER)"
+  }
+}

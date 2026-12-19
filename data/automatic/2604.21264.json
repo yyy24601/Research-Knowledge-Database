@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2604.21264",
+  "doi": null,
+  "title": "Enhancing Online Recruitment with Category-Aware MoE and LLM-based Data Augmentation",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "52202966cbf9d3df1f0e75b7",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2604.21264v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.21264v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.21264",
+  "source_sha256": "059134d6a769a091222a62dbe11f93544ef818fa56a689e060427dfd106a6879",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A large language model-based method for identifying similar candidate-job pairs.",
+    "research_problem": "A large language model based method for person-job fit",
+    "research_question": "A large language model based method for person-job fit",
+    "motivation": "A large language model based method for person-job fit",
+    "novelty": "A large language model based method with two novel techniques",
+    "conclusion": "A large language model based method with two novel techniques",
+    "research_gap": "A large language model based method with two novel techniques",
+    "key_insight": "A large language model based method with two novel techniques",
+    "contributions": "A large language model based method for enhancing the performance of person-job fit",
+    "methodology": "A large language model (LLM) based method",
+    "key_findings": "A large language model based method with two novel techniques"
+  }
+}

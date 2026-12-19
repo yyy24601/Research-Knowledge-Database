@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2602.13944",
+  "doi": null,
+  "title": "Fusing Pixels and Genes: Spatially-Aware Learning in Computational Pathology",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-learning"
+  ],
+  "paper_id": "536cb263d4f85b906004a933",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.13944v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.13944v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.13944",
+  "source_sha256": "72f6195e83c83fc10ad78e0e18a1eaf706583f9a96022bce60ca660e8e7f1745",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve multimodal learning"
+  }
+}

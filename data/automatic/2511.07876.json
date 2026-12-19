@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2511.07876",
+  "doi": null,
+  "title": "LoopLLM: Transferable Energy-Latency Attacks in LLMs via Repetitive Generation",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "transferability-estimation"
+  ],
+  "paper_id": "5711cd7287866124a0ca7d03",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2511.07876v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.07876v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.07876",
+  "source_sha256": "50058fd1441f5324560cf3efc814d3d7c152af147a376ee3bf7ff632edbd7c16",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "contributions": "LoopLLM significantly outperforms existing methods",
+    "key_findings": "LoopLLM significantly outperforms existing methods"
+  }
+}

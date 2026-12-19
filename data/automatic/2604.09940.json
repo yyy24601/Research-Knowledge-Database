@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2604.09940",
+  "doi": null,
+  "title": "New Hybrid Fine-Tuning Paradigm for LLMs: Algorithm Design and Convergence Analysis Framework",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "50fa36e3dc9cb52b0e1b0942",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2604.09940v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.09940v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.09940",
+  "source_sha256": "2ad94c15fcb4d2715adb5b981f5e259ff07ec91a62dc7839aaec4c9e84ed826f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to overcome inherent limitations",
+    "methodology": "reshuffling-type SGD algorithm",
+    "key_findings": "convergence of reshuffling-type SGD algorithm under multiple learning rates"
+  }
+}
