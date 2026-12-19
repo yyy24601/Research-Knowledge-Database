@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "1711.10177",
+  "doi": null,
+  "title": "Gradual Tuning: a better way of Fine Tuning the parameters of a Deep Neural Network",
+  "year": 2017,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "c541bac361b2b1d27a6c0eea",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1711.10177v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1711.10177v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1711.10177",
+  "source_sha256": "9ba215151d30a5870dc7ba30f3579f8e4066d214e24ae635aac3ebbc194bfd8b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A new strategy for fine-tuning the parameters of a network",
+    "research_question": "A technique for fine-tuning the parameters of a network",
+    "motivation": "A new technique for fine-tuning the parameters of a network",
+    "key_insight": "A new technique for fine-tuning the parameters of a network"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "1805.03724",
+  "doi": null,
+  "title": "DReAM: Dynamic Reconfigurable Architecture Modeling (full paper)",
+  "year": 2018,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "f98255b99c553fbfec0e5ab7",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1805.03724v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1805.03724v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1805.03724",
+  "source_sha256": "2d09d55fb119b87f615008264c53ec2c25b75f41555a54918b3510ec35c59a3d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "DReAM framework is a rule-based language that is a synthesis of Interaction Logic and Interaction Logic.",
+    "motivation": "to develop runnable systems"
+  }
+}

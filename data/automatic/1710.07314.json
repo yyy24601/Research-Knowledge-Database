@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "1710.07314",
+  "doi": null,
+  "title": "Power Plant Performance Modeling with Concept Drift",
+  "year": 2017,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "5d7bc594e66039501b5206b9",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1710.07314v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1710.07314v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1710.07314",
+  "source_sha256": "2276f43145766a304edeb8b39ec34fddce9d2a0af058425b1e8d207e7b8bd40c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new ensemble-based online learning method for power plant performance optimization.",
+    "research_problem": "A new ensemble-based online learning method to model power plant performance",
+    "research_question": "A method to model power plant performance",
+    "novelty": "A new ensemble-based online learning method to model power plant performance",
+    "conclusion": "A new ensemble-based online learning method to model power plant performance",
+    "key_insight": "A ensemble-based online learning method to model power plant performance",
+    "contributions": "A new ensemble-based online learning method to model power plant performance",
+    "methodology": "Ensemble-based online learning methods"
+  }
+}

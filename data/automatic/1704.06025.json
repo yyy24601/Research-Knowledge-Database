@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "1704.06025",
+  "doi": null,
+  "title": "Performance Limits of Stochastic Sub-Gradient Learning, Part II: Multi-Agent Case",
+  "year": 2017,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "71982490911936028f0e8d18",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1704.06025v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1704.06025v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1704.06025",
+  "source_sha256": "c5e213c52c6c3917dc9ef56866851e982ea7322a85fbc7f04c939798ad67547f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new study reveals that sub-gradient learning methods have more favorable behavior than previously thought when used to enable continuous adaptation and learning.",
+    "motivation": "to enable continuous adaptation and learning",
+    "contributions": "The results of Part I were exclusive to single-agent adaptation",
+    "key_findings": "The rate of convergence becomes linear for stochastic optimization problems"
+  }
+}

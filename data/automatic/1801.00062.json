@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "1801.00062",
+  "doi": null,
+  "title": "Dendritic error backpropagation in deep cortical microcircuits",
+  "year": 2017,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "7b8aaceb7690b30b4f1c531b",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1801.00062v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1801.00062v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1801.00062",
+  "source_sha256": "0eab929555e996340412596b55563af6b062d24a5b0fd613e9333ec665b94c13",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A multi-area neural network model of synaptic plasticity.",
+    "research_problem": "A multi-area neuronal network model",
+    "research_question": "A multi-area neuronal network model",
+    "motivation": "to learn synaptic plasticity",
+    "novelty": "A multi-area neuronal network model",
+    "conclusion": "A multi-area neuronal network model",
+    "research_gap": "A multi-area neuronal network model",
+    "key_insight": "A multi-area neuronal network model",
+    "contributions": "A multi-area neuronal network model",
+    "methodology": "A multi-area neuronal network model",
+    "key_findings": "A multi-area neuronal network model"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "1808.09930",
+  "doi": null,
+  "title": "A Neural Model of Adaptation in Reading",
+  "year": 2018,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "e0f33ea2bcb8624bbce8a110",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1808.09930v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1808.09930v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1808.09930",
+  "source_sha256": "6365683cd66d9c527e315faa3b8ee50a46a518614677e3499740aafca5f8bb0b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A neural language model that adapts to lexical and syntactic expectations.",
+    "motivation": "A simple adaptation mechanism to a neural language model",
+    "key_insight": "A simple adaptation mechanism to a neural language model"
+  }
+}

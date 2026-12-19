@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "1804.03967",
+  "doi": null,
+  "title": "Incremental Predictive Process Monitoring: How to Deal with the Variability of Real Environments",
+  "year": 2018,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "dc5d4abf2eb206070696ab19",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1804.03967v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1804.03967v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1804.03967",
+  "source_sha256": "6eafa147499183bf427a38a7f2be3e2638f9b8fb7109abfe5fe4dd2c53160e27",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel incremental learning algorithm for predicting process monitoring in real environments.",
+    "research_question": "A characteristic of existing predictive process monitoring techniques",
+    "motivation": "to improve predictive process monitoring"
+  }
+}

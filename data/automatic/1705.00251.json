@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "1705.00251",
+  "doi": null,
+  "title": "Lifelong Learning CRF for Supervised Aspect Extraction",
+  "year": 2017,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "ac9baf4b7480c44ca42afa41",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1705.00251v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1705.00251v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1705.00251",
+  "source_sha256": "e87a838d5e021f1e0268794743906b5ebb1ef37eb488ef4e788e654f0f7f611c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A focus on supervised aspect extraction.",
+    "motivation": "a focus on supervised aspect extraction"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "1707.05173",
+  "doi": null,
+  "title": "Trial without Error: Towards Safe Reinforcement Learning via Human Intervention",
+  "year": 2017,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "4045f03ac55e363ba1953cb8",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1707.05173v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1707.05173v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1707.05173",
+  "source_sha256": "39f4961e51ddb00471d6f221e0939b69fe2f49149c2a79bf82bf2b962f06270b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to train model-free agents without a single catastrophe",
+    "research_gap": "not yet learned to avoid actions that could cause serious harm"
+  }
+}

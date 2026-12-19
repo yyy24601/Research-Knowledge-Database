@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "1811.08318",
+  "doi": null,
+  "title": "Self-Organizing Maps for Storage and Transfer of Knowledge in Reinforcement Learning",
+  "year": 2018,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "transfer"
+  ],
+  "paper_id": "d829a89c4d196601e92b9c1a",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1811.08318v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1811.08318v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1811.08318",
+  "source_sha256": "4bb5d752c0f37aae33de14eb9ab503f8a618659975f2506de9e67d68ac45c237",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the sample efficiency of a reinforcement learning agent",
+    "contributions": "A novel approach for reusing previously acquired knowledge",
+    "methodology": "A variant of the growing self-organizing map algorithm"
+  }
+}

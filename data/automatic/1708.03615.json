@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "1708.03615",
+  "doi": null,
+  "title": "Unsupervised Incremental Learning of Deep Descriptors From Video Streams",
+  "year": 2017,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "0859540cf64c97be7b652231",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1708.03615v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1708.03615v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1708.03615",
+  "source_sha256": "f8880332f8de1c0695186e2b51c5261dd983b738c212e6e22a150a1cda2efa88",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel unsupervised method for face identity learning from video sequences.",
+    "research_problem": "A novel unsupervised method for face identity learning from video sequences",
+    "research_question": "A novel unsupervised method for face identity learning from video sequences",
+    "motivation": "A novel unsupervised method for face identity learning from video sequences",
+    "novelty": "A novel unsupervised method for face identity learning from video sequences",
+    "conclusion": "A novel unsupervised method for face identity learning from video sequences",
+    "key_insight": "A novel unsupervised method for face identity learning from video sequences",
+    "contributions": "A novel unsupervised method for face identity learning from video sequences",
+    "key_findings": "A novel unsupervised method for face identity learning from video sequences"
+  }
+}

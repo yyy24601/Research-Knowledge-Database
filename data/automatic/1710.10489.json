@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "1710.10489",
+  "doi": null,
+  "title": "ILAPF: Incremental Learning Assisted Particle Filtering",
+  "year": 2017,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "4557a13f8738374a7831828d",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1710.10489v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1710.10489v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1710.10489",
+  "source_sha256": "e59a9803e16764611c59d19d2cc1f206bb5b6eaf8389a59b0d896b5e73aa6a64",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A method for dynamic system state estimation based on noisy measurement with the presence of outliers is proposed.",
+    "motivation": "A method to improve state estimation",
+    "novelty": "A more accurate and faster particle filtering algorithm",
+    "conclusion": "A method for evaluating the state estimation of dynamic system state estimation",
+    "key_insight": "A method for particle filtering",
+    "contributions": "A method for detecting outliers in dynamic system state estimation",
+    "methodology": "A particle filtering algorithm",
+    "key_findings": "A more accurate and faster particle filtering algorithm"
+  }
+}

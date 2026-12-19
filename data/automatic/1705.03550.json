@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "1705.03550",
+  "doi": null,
+  "title": "CORe50: a New Dataset and Benchmark for Continuous Object Recognition",
+  "year": 2017,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "69dbc7b7f603d2ed5780e2fe",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1705.03550v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1705.03550v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1705.03550",
+  "source_sha256": "d7e484dbeba6d6d9ff2709a2123b96b4b5e2a2dd09f7d74e88f1de27f4b1070b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "CORe50 is a new, high-dimensional, continuous object recognition benchmark and dataset designed to evaluate and compare emerging techniques.",
+    "research_problem": "Continuous/Lifelong learning of high-dimensional data streams",
+    "motivation": "to evaluate and compare emerging techniques",
+    "conclusion": "CORe50 is a baseline for continuous object recognition"
+  }
+}

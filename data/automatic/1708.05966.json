@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "1708.05966",
+  "doi": null,
+  "title": "Incremental Import Vector Machines for Classifying Hyperspectral Data",
+  "year": 2017,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "2a04eb33626b1da18ac531dc",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1708.05966v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1708.05966v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1708.05966",
+  "source_sha256": "bee8cd0b79a367718805544d67d24d532ed099561e544cb293631cd8eecef2f9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A sparse kernel logistic regression approach for sequential classification of hyperspectral data.",
+    "research_question": "A sparse kernel logistic regression approach for sequential classification of hyperspectral data",
+    "motivation": "A sparse kernel logistic regression approach for sequential classification of hyperspectral data",
+    "novelty": "We propose an incremental learning strategy for import vector machines (IVM)",
+    "conclusion": "We propose an incremental learning strategy for import vector machines (IVM)",
+    "research_gap": "A sparse kernel logistic regression approach for sequential classification of hyperspectral data",
+    "key_insight": "A sparse kernel logistic regression approach for sequential classification of hyperspectral data",
+    "contributions": "A sparse kernel logistic regression approach for sequential classification of hyperspectral data",
+    "methodology": "A sparse kernel logistic regression approach",
+    "key_findings": "A sparse kernel logistic regression approach for sequential classification of hyperspectral data"
+  }
+}

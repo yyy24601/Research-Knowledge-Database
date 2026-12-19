@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "1801.02642",
+  "doi": null,
+  "title": "Boundary Optimizing Network (BON)",
+  "year": 2018,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "ed154a1cf19363ba4fb227d4",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1801.02642v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1801.02642v3",
+  "source_provider": "arxiv",
+  "source_identifier": "1801.02642",
+  "source_sha256": "663f54482cf1a1b2b986f17a4591164d6055c88de8536b1bc94e49988b0a09c7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "We propose the Boundary Optimizing Network (BON)",
+    "motivation": "to generalize deep neural networks",
+    "conclusion": "We propose the Boundary Optimizing Network (BON)"
+  }
+}

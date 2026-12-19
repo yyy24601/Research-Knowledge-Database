@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "1705.01197",
+  "doi": null,
+  "title": "Analyzing Knowledge Transfer in Deep Q-Networks for Autonomously Handling Multiple Intersections",
+  "year": 2017,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "transfer"
+  ],
+  "paper_id": "0a44d0207d7ff154148031f0",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1705.01197v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1705.01197v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1705.01197",
+  "source_sha256": "42274c30beb81e7dad9d41eed160d6c68a736612a010c0782617215909765883",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A need for a long-term memory component to preserve knowledge",
+    "novelty": "A need for a long-term memory component to preserve knowledge",
+    "key_insight": "A need for a long-term memory component to preserve knowledge",
+    "methodology": "A deep reinforcement learning problem",
+    "key_findings": "a need for a long-term memory component to preserve knowledge"
+  }
+}

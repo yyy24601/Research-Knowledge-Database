@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "1702.08653",
+  "doi": null,
+  "title": "Scaffolding Networks: Incremental Learning and Teaching Through Questioning",
+  "year": 2017,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "d60c7547995349c7a6f2d731",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1702.08653v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1702.08653v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1702.08653",
+  "source_sha256": "5e32f98b587a9904f18b91958cbe264ff4cd4005acbd186c52431c8e7e47a0f5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new paradigm of learning for reasoning, understanding, and prediction.",
+    "research_problem": "A new paradigm of learning for reasoning, understanding, and prediction",
+    "motivation": "to learn to do reasoning",
+    "novelty": "A new paradigm of learning for reasoning, understanding, and prediction",
+    "key_insight": "A new paradigm of learning for reasoning, understanding, and prediction",
+    "contributions": "A new paradigm of learning for reasoning, understanding, and prediction",
+    "key_findings": "A scaffolding network that learns to do reasoning in a scalable way"
+  }
+}

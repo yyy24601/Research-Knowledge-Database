@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "1709.03842",
+  "doi": null,
+  "title": "ExprGAN: Facial Expression Editing with Controllable Expression Intensity",
+  "year": 2017,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "4eb658a523f9f3cbe641c1ea",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1709.03842v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1709.03842v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1709.03842",
+  "source_sha256": "60d88b8bf8794214772e679d8db123c6fc4b919e3056f3537085367502b3191a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Facial expression editing with controllable expression intensity",
+    "research_question": "Expression Generative Adversarial Network",
+    "motivation": "To address the challenges of facial expression editing",
+    "novelty": "Expression Generative Adversarial Network",
+    "key_insight": "Expression Generative Adversarial Network",
+    "contributions": "Expression Generative Adversarial Network",
+    "methodology": "Expression Generative Adversarial Network",
+    "key_findings": "A novel Expression Generative Adversarial Network"
+  }
+}

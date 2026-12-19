@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "1709.10205",
+  "doi": null,
+  "title": "Neural and Synaptic Array Transceiver: A Brain-Inspired Computing Framework for Embedded Learning",
+  "year": 2017,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "1bb230329df86909d3c69c2a",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1709.10205v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1709.10205v3",
+  "source_provider": "arxiv",
+  "source_identifier": "1709.10205",
+  "source_sha256": "9ca53bbf22740f930a16db1ce43816eb421cbb6509124bf55f973044dbb8f733",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "neural and synaptic array transceiver",
+    "research_question": "neural and synaptic array transceiver",
+    "motivation": "to provide a novel neural and synaptic array transceiver",
+    "novelty": "neural and synaptic array transceiver",
+    "conclusion": "We propose a neuromorphic framework for flexible and efficient embedded learning",
+    "research_gap": "neural and synaptic array transceiver",
+    "key_insight": "neural and synaptic array transceiver",
+    "contributions": "neural and synaptic array transceiver",
+    "methodology": "neural and synaptic array transceiver",
+    "key_findings": "neural and synaptic array transceiver"
+  }
+}

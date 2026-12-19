@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "1701.07213",
+  "doi": null,
+  "title": "Learning from Label Proportions in Brain-Computer Interfaces: Online Unsupervised Learning with Guarantees",
+  "year": 2017,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "75fb3de216de3df1a0c7b3c3",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1701.07213v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1701.07213v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1701.07213",
+  "source_sha256": "1e599fde70c06d38121b51cfacc16f8b90a28fde002be67b03368523a997cc30",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new unsupervised classification approach for BCIs based on label proportions.",
+    "research_problem": "Learning from label proportions",
+    "motivation": "To improve the accuracy of a BCI classification",
+    "novelty": "Learning from label proportions",
+    "conclusion": "Learning from label proportions is the first unsupervised classification approach for ERP-based BCIs guaranteed to find the true class means.",
+    "key_insight": "Learning from label proportions",
+    "contributions": "Learning from label proportions",
+    "methodology": "Learning from label proportions",
+    "key_findings": "Learning from label proportions"
+  }
+}

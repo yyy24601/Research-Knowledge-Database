@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "1809.10635",
+  "doi": null,
+  "title": "Generative replay with feedback connections as a general strategy for continual learning",
+  "year": 2018,
+  "venue": "Andreas S. Tolias. arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "ce299d39901863ea200a5737",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1809.10635v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1809.10635v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1809.10635",
+  "source_sha256": "ae61c367d7f7fb54e5bb159920762a9cb89f002209caf6f208a0b9d4113be633",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a generative replay approach for continuous learning that can be applied to continuous learning.",
+    "research_problem": "generative replay combined with distillation",
+    "research_question": "generative replay combined with distillation",
+    "motivation": "To enable more meaningful comparisons",
+    "novelty": "generative replay combined with distillation",
+    "conclusion": "We found that regularization-based approaches failed when task identity needed to be inferred.",
+    "key_findings": "generative replay combined with distillation"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "1701.03940",
+  "doi": null,
+  "title": "Scalable and Incremental Learning of Gaussian Mixture Models",
+  "year": 2017,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "08f88689a4c6759ff737e617",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1701.03940v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1701.03940v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1701.03940",
+  "source_sha256": "60220c4c5d5f8acf0c620a32c29bb07405fa99db1267e51585d93d020aeaeb26",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "Fast and scalable algorithm for incremental learning of Gaussian mixture models",
+    "novelty": "Fast and scalable algorithm for incremental learning of Gaussian mixture models",
+    "contributions": "Fast and scalable algorithm for incremental learning of Gaussian mixture models"
+  }
+}

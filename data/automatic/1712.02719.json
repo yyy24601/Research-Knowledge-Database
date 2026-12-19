@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "1712.02719",
+  "doi": null,
+  "title": "Incremental Learning in Deep Convolutional Neural Networks Using Partial Network Sharing",
+  "year": 2017,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "3e83b706b04f1b5dbdd95264",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1712.02719v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1712.02719v4",
+  "source_provider": "arxiv",
+  "source_identifier": "1712.02719",
+  "source_sha256": "ea0d2e56c9d402330640f517fd573f3f45d5ca72ac914446c3aa810767d6e3e8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to learn new tasks",
+    "key_insight": "A clone-and-branch technique",
+    "methodology": "A clone-and-branch technique"
+  }
+}

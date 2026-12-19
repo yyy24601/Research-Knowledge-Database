@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "1701.03866",
+  "doi": null,
+  "title": "Long Timescale Credit Assignment in NeuralNetworks with External Memory",
+  "year": 2017,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "3e877a2c8147d5abc33e494f",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1701.03866v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1701.03866v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1701.03866",
+  "source_sha256": "e305012eeb3d2dc5f6d2d79ecba9687f5a4057b27744891e123b8194352517d3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "key_insight": "recalculate the forward-pass",
+    "contributions": "recalculate the forward-pass"
+  }
+}

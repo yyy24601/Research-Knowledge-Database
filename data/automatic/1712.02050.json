@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "1712.02050",
+  "doi": null,
+  "title": "Unsupervised Multi-Domain Image Translation with Domain-Specific Encoders/Decoders",
+  "year": 2017,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "245f6b6c67594d7ed5a16f67",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1712.02050v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1712.02050v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1712.02050",
+  "source_sha256": "902bc46b1a50a6d161e747c6a3082f73b65b40433b70cbdfcab8bfa3bbb6b5ee",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to achieve state-of-the-art performance"
+  }
+}

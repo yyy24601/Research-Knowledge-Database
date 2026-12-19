@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "1709.00139",
+  "doi": null,
+  "title": "Fast Incremental SVDD Learning Algorithm with the Gaussian Kernel",
+  "year": 2017,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "c28aec1efeb71a5eac207297",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1709.00139v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1709.00139v4",
+  "source_provider": "arxiv",
+  "source_identifier": "1709.00139",
+  "source_sha256": "fc02a954e6d472bfff0565020deffe98ae3bddaea0552549f0f95b6a97deb84f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose an incremental learning algorithm for support vector data description that uses the Gaussian kernel.",
+    "motivation": "A Gaussian kernel-based incremental learning algorithm for support vector data description",
+    "methodology": "A Gaussian kernel-based incremental learning algorithm for support vector data description"
+  }
+}

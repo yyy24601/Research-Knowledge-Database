@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "1802.05818",
+  "doi": null,
+  "title": "Disentangling Aspect and Opinion Words in Target-based Sentiment Analysis using Lifelong Learning",
+  "year": 2018,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "ebb7200db3e3fecbfa68315e",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1802.05818v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1802.05818v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1802.05818",
+  "source_sha256": "d48c19518e964bba838b72f052470f7311f6fdd1ff82833b016fcbb226c9fb3d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A general two-stage approach to target-based sentiment analysis.",
+    "research_problem": "A general two-stage approach to target-based sentiment analysis",
+    "research_question": "A general two-stage approach to target-based sentiment analysis",
+    "motivation": "A general two-stage approach to target-based sentiment analysis",
+    "novelty": "A general two-stage approach to target-based sentiment analysis",
+    "conclusion": "A general two-stage approach to target-based sentiment analysis",
+    "research_gap": "A general two-stage approach to target-based sentiment analysis",
+    "key_insight": "A general two-stage approach to target-based sentiment analysis",
+    "contributions": "A general two-stage approach to target-based sentiment analysis",
+    "methodology": "A general two-stage approach",
+    "key_findings": "A general two-stage approach to target-based sentiment analysis"
+  }
+}

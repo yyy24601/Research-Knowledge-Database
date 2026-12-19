@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "1810.12069",
+  "doi": null,
+  "title": "Marginal Replay vs Conditional Replay for Continual Learning",
+  "year": 2018,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "f10ae3e2e229ca040caec41c",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1810.12069v6",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1810.12069v6",
+  "source_provider": "arxiv",
+  "source_identifier": "1810.12069",
+  "source_sha256": "825900cadfbb5ee3cdd1a55e6393795d39e9213ed040d6672ec6537451e1b369",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A new replay-based method of continual classification learning",
+    "motivation": "A new method of continual classification learning"
+  }
+}

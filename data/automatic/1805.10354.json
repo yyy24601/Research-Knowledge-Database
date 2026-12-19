@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "1805.10354",
+  "doi": null,
+  "title": "Self-Net: Lifelong Learning via Continual Self-Modeling",
+  "year": 2018,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "ecccc01d75de672a077a4b2c",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1805.10354v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1805.10354v3",
+  "source_provider": "arxiv",
+  "source_identifier": "1805.10354",
+  "source_sha256": "6aad8f4ce3650162165453fb1472f7b6a02b863f531e6b8ac6d10c57cce8dd97",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Learning a set of tasks over time",
+    "motivation": "to learn a set of tasks over time"
+  }
+}

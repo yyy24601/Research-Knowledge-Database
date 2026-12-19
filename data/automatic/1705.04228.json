@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "1705.04228",
+  "doi": null,
+  "title": "Incremental Learning Through Deep Adaptation",
+  "year": 2017,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "02b37be996cb1433354b40d6",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1705.04228v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1705.04228v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1705.04228",
+  "source_sha256": "ced01fa4b2c25b2d1ea665f094c9de79562ea5dedc6463cd73188452050afc0b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A method for learning new capabilities without hindering performance of those already learned",
+    "motivation": "A method to learn new capabilities without hindering performance of those already learned",
+    "contributions": "A method for learning new capabilities without hindering performance of those already learned"
+  }
+}

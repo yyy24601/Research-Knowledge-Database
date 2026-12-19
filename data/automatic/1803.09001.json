@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "1803.09001",
+  "doi": null,
+  "title": "Accelerating Learning in Constructive Predictive Frameworks with the Successor Representation",
+  "year": 2018,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "representation"
+  ],
+  "paper_id": "f0f6ac2b86aa25c1d1513d90",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1803.09001v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1803.09001v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1803.09001",
+  "source_sha256": "c3ad97ecd72e791422ac2ece5dbc99142f5cfe70377f762868254cce57b2e2fa",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A reinforcement learning model based on general value functions",
+    "contributions": "SR-based predictions can improve sample efficiency and learning speed",
+    "methodology": "A reinforcement learning system based on general value functions"
+  }
+}

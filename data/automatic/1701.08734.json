@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "1701.08734",
+  "doi": null,
+  "title": "PathNet: Evolution Channels Gradient Descent in Super Neural Networks",
+  "year": 2017,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "multi-task-learning",
+    "reinforcement-learning"
+  ],
+  "paper_id": "7bddf134cb26a4bed6fe3f96",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1701.08734v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1701.08734v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1701.08734",
+  "source_sha256": "84c5eac251b982b79fdb79f34014c255774f93644faf185da5df89c584b585c5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "PathNets have general applicability for neural network training",
+    "contributions": "PathNets have general applicability for neural network training",
+    "key_findings": "PathNets have general applicability for neural network training"
+  }
+}

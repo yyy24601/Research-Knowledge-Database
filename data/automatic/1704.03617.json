@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "1704.03617",
+  "doi": null,
+  "title": "Representation Stability as a Regularizer for Improved Text Analytics Transfer Learning",
+  "year": 2017,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "regularization",
+    "representation",
+    "transfer"
+  ],
+  "paper_id": "2a0c19cff768df3d197fc2fa",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1704.03617v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1704.03617v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1704.03617",
+  "source_sha256": "02c76fee65f725e2d91e7aa939f00f3225f75a9aa82592c6c8e041a53bde8fa6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the integration of prior knowledge",
+    "novelty": "We propose a solution to the catastrophic forgetting problem hindering proper integration of prior knowledge.",
+    "conclusion": "We propose a solution to the catastrophic forgetting problem hindering proper integration of prior knowledge."
+  }
+}

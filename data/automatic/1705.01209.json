@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "1705.01209",
+  "doi": null,
+  "title": "Lifelong Metric Learning",
+  "year": 2017,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "522ab822e597ab6e23e43863",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1705.01209v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1705.01209v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1705.01209",
+  "source_sha256": "4dfd11e992ef9e36c542a0e476cfc0abd3a0bda21eab2d680a36e0e1ff5c1685",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A lifelong metric learning framework",
+    "research_question": "A new metric learning framework",
+    "motivation": "A new metric learning framework",
+    "novelty": "A new metric learning framework",
+    "research_gap": "A new metric learning framework",
+    "key_insight": "A new metric learning framework: lifelong metric learning",
+    "contributions": "A new metric learning framework",
+    "methodology": "A lifelong metric learning framework",
+    "key_findings": "A lifelong metric learning framework"
+  }
+}

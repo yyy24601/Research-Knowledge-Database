@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "1708.02313",
+  "doi": null,
+  "title": "GPLAC: Generalizing Vision-Based Robotic Skills using Weakly Labeled Images",
+  "year": 2017,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "34a8765f93432d7080f09fd0",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1708.02313v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1708.02313v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1708.02313",
+  "source_sha256": "a965e0b168c2220340f152b1e301d0ec51f81ec8db13fa0b753387c39f1ec22b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel approach to learning robotic sensorimotor control policies that generalize to visually diverse and unseen environments.",
+    "research_question": "Achieving broad generalization of sensorimotor control policies"
+  }
+}

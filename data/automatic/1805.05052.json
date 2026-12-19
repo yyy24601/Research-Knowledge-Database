@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "1805.05052",
+  "doi": null,
+  "title": "Machine Learning: The Basics",
+  "year": 2018,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "fb2813197aa6b44b9722e711",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1805.05052v17",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1805.05052v17",
+  "source_provider": "arxiv",
+  "source_identifier": "1805.05052",
+  "source_sha256": "fefcf0f9d01e8cca0b4a3619ff625c151297cb80de1840dfc0bb92c31b91909f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "This book presents a three-component picture of machine learning."
+  }
+}

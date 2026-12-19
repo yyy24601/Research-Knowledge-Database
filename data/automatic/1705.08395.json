@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "1705.08395",
+  "doi": null,
+  "title": "Continual Learning in Generative Adversarial Nets",
+  "year": 2017,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "137de2c4c8fbd10366626f9f",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1705.08395v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1705.08395v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1705.08395",
+  "source_sha256": "c16cc27bea9b4c9f5e69f6ffcb149a68fe9c6d87ae49f075516a6967f3926515",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "generative adversarial networks on a sequence of distinct distributions",
+    "motivation": "to train generative adversarial networks"
+  }
+}

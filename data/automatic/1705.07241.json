@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "1705.07241",
+  "doi": "10.1371/journal.pone.0187736",
+  "title": "Diffusion-based neuromodulation can eliminate catastrophic forgetting in simple neural networks",
+  "year": 2017,
+  "venue": "PLOS ONE",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "97041b3a0f3ef5c9bfdb5339",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1705.07241v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1705.07241v3",
+  "source_provider": "arxiv",
+  "source_identifier": "1705.07241",
+  "source_sha256": "1b57827d776f280b7bff30a4658e1429d0bb2e9440fc862a7d44f526304095e3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose diffusion-based neuromodulation to reduce catastrophic forgetting in artificial neural networks.",
+    "research_question": "The main theory regarding modularity and forgetting",
+    "motivation": "A long-term goal of AI",
+    "conclusion": "We propose diffusion-based neuromodulation that promotes task-specific localized learning and functional modularity"
+  }
+}

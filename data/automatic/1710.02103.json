@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "1710.02103",
+  "doi": null,
+  "title": "Learning Graphical Models from a Distributed Stream",
+  "year": 2017,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "ad80ef6355670c81b8412276",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1710.02103v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1710.02103v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1710.02103",
+  "source_sha256": "5b8d9358e1522533ba7cc6f81e75ebe509a45142fd00e3ba26b6a5f9d1a4421b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A current challenge for data management systems"
+  }
+}
