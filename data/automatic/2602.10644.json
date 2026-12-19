@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2602.10644",
+  "doi": null,
+  "title": "Towards Universal Spatial Transcriptomics Super-Resolution: A Generalist Physically Consistent Flow Matching Framework",
+  "year": 2026,
+  "venue": "KDD",
+  "ccf": null,
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "distribution-alignment",
+    "domain-generalization",
+    "self-supervised-learning"
+  ],
+  "paper_id": "78c4f89092f8b45c047eb746",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.10644v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.10644v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.10644",
+  "source_sha256": "3d8c68ce0c5b608086910bca87c06b6f637f8db8cbaccb9d825538a4188ba4a9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "SRast is a novel physically constrained generalist framework designed for robust spatial transcriptomic super-resolution.",
+    "research_problem": "spatial transcriptomics super-resolution",
+    "motivation": "to address two fundamental limitations",
+    "research_gap": "lack of physical consistency"
+  }
+}

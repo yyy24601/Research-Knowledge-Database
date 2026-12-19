@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2606.18304",
+  "doi": null,
+  "title": "Attribution-Guided and Coverage-Maximized Pruning for Structural MoE Compression",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing",
+    "model-compression"
+  ],
+  "paper_id": "7850215b87520bbd74b44150",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.18304v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.18304v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.18304",
+  "source_sha256": "36f3fc4e519cfd66c8dceba33099dcd4069bf9428cccc034404f7b0ccc29e43c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a structural pruning framework for MoE models.",
+    "research_problem": "Structured pruning for Mixture-of-Experts models",
+    "research_question": "We propose a structural pruning framework tailored for MoE models",
+    "motivation": "to optimize model accuracy",
+    "novelty": "We propose a structural pruning framework tailored for MoE models",
+    "conclusion": "We propose a structural pruning framework tailored for MoE models",
+    "research_gap": "We propose a structural pruning framework tailored for MoE models",
+    "key_insight": "Structured pruning for MoE models",
+    "contributions": "Structured pruning for MoE models",
+    "key_findings": "We propose a structural pruning framework tailored for MoE models"
+  }
+}

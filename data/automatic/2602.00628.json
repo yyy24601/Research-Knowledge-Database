@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2602.00628",
+  "doi": null,
+  "title": "From Associations to Activations: Comparing Behavioral and Hidden-State Semantic Geometry in LLMs",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "7eb10eaef1de6477d0a033e3",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.00628v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.00628v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.00628",
+  "source_sha256": "8887f6677b2f0efb0796cb527fb420e69f026c8339170a8ecfbf188f2eab5709",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A behavioral task to detect hidden-state geometry",
+    "motivation": "A behavioral task to uncover hidden semantic geometry",
+    "novelty": "A behavioral similarity analysis of a LLM's hidden-state geometry",
+    "conclusion": "Behavior-only measurements retain recoverable information about internal semantic geometry",
+    "key_insight": "A behavioral similarity analysis of a LLM",
+    "contributions": "Behavior-only measurements retain recoverable information about internal semantic geometry",
+    "methodology": "Behavior-based similarity analysis",
+    "key_findings": "Behavior-only measurements retain recoverable information about internal semantic geometry"
+  }
+}

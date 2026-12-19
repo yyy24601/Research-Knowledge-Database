@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2601.17469",
+  "doi": null,
+  "title": "Identifying and Correcting Label Noise for Robust GNNs via Influence Contradiction",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "7ba4903a7928e1e7829e933a",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.17469v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.17469v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.17469",
+  "source_sha256": "ac5e5dea605ccd1178626d86af84ba045e44e2210aa52aaef862ee131c7e261d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel approach to learning graph neural networks with noisy labels.",
+    "research_problem": "A novel approach to learning graph neural networks",
+    "motivation": "A novel approach to learning graph neural networks",
+    "key_insight": "A novel approach to learning graph neural networks",
+    "contributions": "A novel approach to learning graph neural networks",
+    "methodology": "A novel approach called ICGNN"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2608.24010",
+  "doi": "10.24963/ijcai.2026/239",
+  "title": "Absorbing Gradient Conflicts: Modeling Semantic Variance via Kent Distributions for Cross-Modal Hashing",
+  "year": 2026,
+  "venue": "IJCAI",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "gradient-conflict"
+  ],
+  "paper_id": "7c819b44cded572145fcbe06",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2608.24010v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.24010v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.24010",
+  "source_sha256": "50038693c3ae1925747f1cb84c8247974362fd414e26dc3829c126e72911211a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Kent-based Distributional Proxy Hashing",
+    "research_question": "We propose Kent-based Distributional Proxy Hashing (KDPH)",
+    "motivation": "to solve gradient contention and optimization collapse",
+    "conclusion": "We propose Kent-based Distributional Proxy Hashing (KDPH)",
+    "key_insight": "Kent-based Distributional Proxy Hashing",
+    "contributions": "KDPH mitigates gradient contention and optimization collapse",
+    "key_findings": "We propose Kent-based Distributional Proxy Hashing (KDPH)"
+  }
+}

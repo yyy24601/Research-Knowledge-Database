@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2606.30814",
+  "doi": null,
+  "title": "When Calibration Rankings Reverse: Accuracy-Controlled Evaluation for Fair Comparison of LLMs",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "distribution-alignment"
+  ],
+  "paper_id": "7c2ffe09b372b28ab902da2d",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.30814v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.30814v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.30814",
+  "source_sha256": "6f4b16684f933845de80cd82bd3caccf3bb3a00093ee1fe361a11de007702e57",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Achieving a fair calibration comparison requires accuracy-aware evaluation",
+    "research_question": "Achieving a fair calibration comparison requires accuracy-aware evaluation",
+    "motivation": "Achieving a fair calibration comparison requires accuracy-aware evaluation",
+    "novelty": "Achieving a fair calibration comparison requires accuracy-aware evaluation",
+    "research_gap": "Raw global calibration metrics are not robust for cross-model comparison",
+    "contributions": "Achieving a fair calibration comparison requires accuracy-aware evaluation",
+    "key_findings": "Achieving a fair calibration comparison requires accuracy-aware evaluation"
+  }
+}

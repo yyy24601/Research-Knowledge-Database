@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2602.01853",
+  "doi": null,
+  "title": "Designing Time Series Experiments in A/B Testing with Transformer Reinforcement Learning",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "78e2033932302ccd37fdfae7",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.01853v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.01853v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.01853",
+  "source_sha256": "45e1ced579053d968d7fcc3e58176e9e32c5227939da4904091ab09020d2d7b9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A transformer reinforcement learning approach to time series experiments",
+    "motivation": "to address both limitations simultaneously",
+    "contributions": "A transformer reinforcement learning approach"
+  }
+}

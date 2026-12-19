@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2509.17107",
+  "doi": null,
+  "title": "CoBEVMoE: Heterogeneity-aware Feature Fusion with Dynamic Mixture-of-Experts for Collaborative Perception",
+  "year": 2026,
+  "venue": "ICRA",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "7b0af2f8c89d54101b10298e",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2509.17107v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.17107v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.17107",
+  "source_sha256": "1a9f171eaa2c59694101dc341bbb2f24c9924a8944c9f48ed8a866d795c34d85",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "CoBEVMoE achieves state-of-the-art performance"
+  }
+}

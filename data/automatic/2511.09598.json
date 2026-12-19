@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2511.09598",
+  "doi": null,
+  "title": "Amortized Multi-Objective Optimization Across Tasks with Generative Solution Modeling",
+  "year": 2026,
+  "venue": "IJCAI",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "gradient-conflict"
+  ],
+  "paper_id": "7b0bf9bd35f77492e0405d41",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2511.09598v5",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2511.09598v5",
+  "source_provider": "arxiv",
+  "source_identifier": "2511.09598",
+  "source_sha256": "b79b2ee50a218f1e7c38093dac854be0b84c1ee5f60839a19e1f574758460ad5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel parametric multi-objective Bayesian optimizer",
+    "research_question": "A novel parameterized Bayesian optimizer",
+    "motivation": "A new parameterized Bayesian optimization method",
+    "research_gap": "A novel parameterized Bayesian optimizer",
+    "key_insight": "A novel parameterized Bayesian optimizer",
+    "contributions": "A novel parameterized Bayesian optimizer",
+    "key_findings": "A novel parameterized Bayesian optimizer"
+  }
+}

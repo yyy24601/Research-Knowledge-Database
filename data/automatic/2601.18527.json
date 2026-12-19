@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2601.18527",
+  "doi": null,
+  "title": "Exploring Fine-Tuning for In-Context Retrieval and Efficient KV-Caching in Long-Context Language Models",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "79f0b37f65bbd8d7674f6a54",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.18527v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.18527v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.18527",
+  "source_sha256": "543556f4adf061eae0989b81d747db163d884d94b3edb9723e9a0b0c4927028b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a training strategy for long-context language models that improves robustness under KV-cache compression.",
+    "motivation": "to improve long-context language model performance",
+    "novelty": "We propose a training strategy that improves long-context language models' ability to identify and use relevant information, and improve their robustness under KV-cache compression.",
+    "key_insight": "A study of training strategies for long-context language models",
+    "methodology": "A training strategy for Long-Context Language Models"
+  }
+}

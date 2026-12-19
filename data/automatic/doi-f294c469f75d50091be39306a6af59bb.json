@@ -1,0 +1,29 @@
+{
+  "arxiv_id": null,
+  "doi": "10.1117/12.3126085",
+  "title": "Scarce samples learning in traffic object detection based on improved YOLOv8s",
+  "year": 2026,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "metric-learning"
+  ],
+  "paper_id": "7929ad90158a269a70a4e35b",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://doi.org/10.1117/12.3126085",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1117/12.3126085",
+  "source_provider": "crossref",
+  "source_identifier": "10.1117/12.3126085",
+  "source_sha256": "e4368275f7df036dc4637631b38c165add124a799e1d33ee56189d4c0c7ab45d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel Feature Similarity Fusion Module (FSFM) for YOLOv8s for scarce traffic samples in domestic road scenes."
+  }
+}

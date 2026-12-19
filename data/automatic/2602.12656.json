@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2602.12656",
+  "doi": null,
+  "title": "PMG: Parameterized Motion Generator for Human-like Locomotion Control",
+  "year": 2026,
+  "venue": "ICRA",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "78a0d170aba0269f0616eb4a",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.12656v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.12656v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.12656",
+  "source_sha256": "8bc316bf0609485c09f903240e30740d779282e7838ca288d65383763c5f7040",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to address practical challenges",
+    "conclusion": "Parameterized Motion Generator produces natural, human-like locomotion"
+  }
+}

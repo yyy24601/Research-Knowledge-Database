@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2507.16795",
+  "doi": null,
+  "title": "Steering Out-of-Distribution Generalization with Concept Ablation Fine-Tuning",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "7cb715d171f0998446abd3dd",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2507.16795v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.16795v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.16795",
+  "source_sha256": "fe202f1f07e745ce7b65baf236211ccdb32e8008719a895750d8c20bfa466aa0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "CAFT is a novel approach for steering large language models away from unintended generalizations.",
+    "research_problem": "Concept Ablation Fine-Tuning",
+    "motivation": "CAFT is a novel approach for steering LLM generalization without modifying training data",
+    "novelty": "CAFT is a novel approach for steering LLM generalization without modifying training data",
+    "conclusion": "CAFT is a novel approach for steering LLM generalization without modifying training data",
+    "key_insight": "Concept Ablation Fine-Tuning",
+    "methodology": "Concept Ablation Fine-Tuning"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2601.04805",
+  "doi": null,
+  "title": "Thinking-Based Non-Thinking: Solving the Reward Hacking Problem in Training Hybrid Reasoning Models via Reinforcement Learning",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "7978603273c6cec3569784a2",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.04805v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.04805v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.04805",
+  "source_sha256": "75a6e76de9fd6d6d286d8b49a4a154b16744e90476ea5546287e7f78b201155d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose Thinking-Based Non-Thinking (TNT) to mitigate the overthinking problem of large reasoning models.",
+    "research_problem": "Thinking-Based Non-Thinking",
+    "research_question": "We propose Thinking-Based Non-Thinking (TNT)",
+    "motivation": "to mitigate the reward hacking problem",
+    "novelty": "We propose Thinking-Based Non-Thinking (TNT)",
+    "conclusion": "We propose Thinking-Based Non-Thinking (TNT)",
+    "key_insight": "Thinking-Based Non-Thinking",
+    "contributions": "Thinking-Based Non-Thinking",
+    "methodology": "Thinking-Based Non-Thinking",
+    "key_findings": "We propose Thinking-Based Non-Thinking (TNT)"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2607.03870",
+  "doi": null,
+  "title": "Evaluating LLM Uncertainty in Long-Form Generation Using Deterministic Ground Truth",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "7f31068e2c75e42fb53f7231",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2607.03870v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.03870v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.03870",
+  "source_sha256": "4af6826e5dc1930b8395db03244ccfbbae3339e33f386ae20950fd9919b5b317",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Single-answer Atomic Long-form Target",
+    "motivation": "To improve accuracy while degrading confidence ranking",
+    "novelty": "SALT enables controlled atom-level interventions throughout generation",
+    "conclusion": "We introduce Single-answer Atomic Long-form Target (SALT)",
+    "key_insight": "Single-answer Atomic Long-form Target",
+    "contributions": "Single-answer Atomic Long-form Target",
+    "methodology": "Single-answer Atomic Long-form Target",
+    "key_findings": "Single-answer Atomic Long-form Target"
+  }
+}

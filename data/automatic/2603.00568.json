@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2603.00568",
+  "doi": null,
+  "title": "Enhancing Molecular Property Predictions by Learning from Bond Modelling and Interactions",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-learning"
+  ],
+  "paper_id": "7a5c77e1623875432d8ae1de",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.00568v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.00568v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.00568",
+  "source_sha256": "8cc5659fd47a88a0d140466641133a47992535c1c8b7730a3845e2bb07b3e3c5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A dual-graph framework for molecular machine learning.",
+    "motivation": "a rigorous information-theoretic analysis",
+    "conclusion": "DeMol establishes a new state-of-the-art, outperforming existing methods",
+    "key_findings": "DeMol establishes a new state-of-the-art, outperforming existing methods"
+  }
+}

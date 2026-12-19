@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2603.02216",
+  "doi": null,
+  "title": "ATPO: Adaptive Tree Policy Optimization for Multi-Turn Medical Dialogue",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "77ce906526e1309ab640fa35",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.02216v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.02216v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.02216",
+  "source_sha256": "04d0e9fefe0b395cbc0761cf3e9b17a2bb321e279ab1ff35e8df37e22e2c87ee",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose an uncertainty-aware Adaptive Tree Policy Optimization algorithm for large language models.",
+    "research_problem": "Adaptive Tree Policy Optimization",
+    "research_question": "A novel uncertainty-aware Adaptive Tree Policy Optimization algorithm",
+    "motivation": "A novel uncertainty-aware Adaptive Tree Policy Optimization algorithm",
+    "novelty": "A novel uncertainty-aware Adaptive Tree Policy Optimization algorithm",
+    "conclusion": "We propose a novel uncertainty-aware Adaptive Tree Policy Optimization algorithm.",
+    "key_insight": "Adaptive Tree Policy Optimization",
+    "contributions": "Adaptive Tree Policy Optimization",
+    "methodology": "Adaptive Tree Policy Optimization",
+    "key_findings": "A novel uncertainty-aware Adaptive Tree Policy Optimization algorithm"
+  }
+}

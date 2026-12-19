@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2601.16486",
+  "doi": null,
+  "title": "Timely Machine: Awareness of Time Makes Test-Time Scaling Agentic",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "7ea3285fc009516999fa779c",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.16486v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.16486v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.16486",
+  "source_sha256": "cd25430383985b12c0beb937e1cf9b40a4305e9c9a94d7a4329e4b3239129ab5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To improve test-time scaling for agentic scenarios"
+  }
+}

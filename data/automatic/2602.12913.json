@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2602.12913",
+  "doi": null,
+  "title": "Hierarchical Reinforcement Learning for Cooperative Air-Ground Delivery in Urban System",
+  "year": 2026,
+  "venue": "KDD",
+  "ccf": null,
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "7d25329152286ec83dc06773",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.12913v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.12913v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.12913",
+  "source_sha256": "a8438c86b969148958376c8bc139a0997270b135d953ced436aee5ef6cf09ef3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A Hierarchical Reinforcement Learning Framework for Cooperative Air-Ground Delivery",
+    "research_question": "A Hierarchical Reinforcement Learning framework for cooperative Air-Ground delivery",
+    "motivation": "to address the scalability bottleneck",
+    "novelty": "A Hierarchical Reinforcement Learning Framework for Cooperative Air-Ground Delivery",
+    "conclusion": "A Hierarchical Reinforcement Learning Framework for Cooperative Air-Ground Delivery",
+    "key_insight": "Hierarchical Reinforcement Learning framework for cooperative Air-Ground delivery",
+    "methodology": "Hierarchical Reinforcement Learning framework for cooperative Air-Ground delivery",
+    "key_findings": "A Hierarchical Reinforcement Learning Framework for Cooperative Air-Ground Delivery"
+  }
+}

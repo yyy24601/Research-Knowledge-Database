@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2607.26153",
+  "doi": null,
+  "title": "A Hierarchical Framework for Graph Structure Learning in Histopathology Image Classification",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "7d2f4e5dbac63069d23cf371",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2607.26153v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.26153v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.26153",
+  "source_sha256": "1f8dc6f0627b173b70a4d019fa7da19d9e5927cd998740af31c773eca6fe9087",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "A two-level graph learning framework for classifying large-scale histopathology images",
+    "motivation": "to learn large-scale histopathology images",
+    "key_findings": "A two-level graph learning framework for classifying large-scale histopathology images"
+  }
+}

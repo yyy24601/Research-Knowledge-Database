@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2601.21754",
+  "doi": null,
+  "title": "Language-based Trial and Error Falls Behind in the Era of Experience",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "783edc6f83a181da1a99baea",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.21754v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.21754v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.21754",
+  "source_sha256": "5e54f620aecc78f0b0e3b67d32ba4ae8a21ed0e8384bdf1e0dda97c6853c01c3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel framework that decouples exploration from exploitation.",
+    "research_question": "The primary bottleneck is the prohibitive cost of exploration",
+    "motivation": "to decouple exploration from exploitation"
+  }
+}

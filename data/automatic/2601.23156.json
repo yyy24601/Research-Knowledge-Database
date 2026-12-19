@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2601.23156",
+  "doi": null,
+  "title": "Unsupervised Hierarchical Skill Discovery",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "7dad58a48bff2c2edfdf3594",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.23156v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.23156v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.23156",
+  "source_sha256": "9e75070a5757c20aaaab642db8ea1bd76f05e3f9236cf2294303bee49e8f2562",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a grammar-based approach to unsupervised skill segmentation and hierarchical structure discovery in reinforcement learning.",
+    "motivation": "A method for unsupervised skill segmentation and hierarchical structure discovery in reinforcement learning",
+    "key_findings": "Hierarchies are more structured and semantically meaningful than existing baselines"
+  }
+}

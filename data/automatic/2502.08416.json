@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2502.08416",
+  "doi": null,
+  "title": "Multifidelity Simulation-based Inference for Computationally Expensive Simulators",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "transfer-learning"
+  ],
+  "paper_id": "7c4e53c2f860e6693c46df53",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2502.08416v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.08416v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.08416",
+  "source_sha256": "81a7ce76875f82ede7893468dc1b327c83e43e713bab764d638a0cef89bb7bc0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A multifidelity approach to neural posterior estimation",
+    "motivation": "to improve simulation efficiency",
+    "key_insight": "A multifidelity approach to neural posterior estimation",
+    "contributions": "Multifidelity approach to neural posterior estimation",
+    "methodology": "Multifidelity approach to neural posterior estimation"
+  }
+}

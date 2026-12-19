@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2607.16252",
+  "doi": null,
+  "title": "SOS-LoRA: Static Orthogonal-Subspace Low-Rank Adaptation with Fixed Multi-Scale Scaling",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "7da6f7ba2d0f4aab5d500a0e",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2607.16252v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.16252v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.16252",
+  "source_sha256": "11fcbd2ceff8ef30c559c63f55120d60b16f52164765cc73740fcca4781b78fd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Static Orthogonal Subspace LoRA",
+    "research_question": "We propose Static Orthogonal Subspace LoRA (SOS-LoRA)",
+    "motivation": "We propose Static Orthogonal Subspace LoRA (SOS-LoRA)",
+    "conclusion": "We propose Static Orthogonal Subspace LoRA (SOS-LoRA)",
+    "key_insight": "Static Orthogonal Subspace LoRA",
+    "contributions": "Static Orthogonal Subspace LoRA",
+    "key_findings": "We propose Static Orthogonal Subspace LoRA (SOS-LoRA)"
+  }
+}

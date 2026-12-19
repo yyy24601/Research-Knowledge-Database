@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2609.00242",
+  "doi": null,
+  "title": "CoLT-Drive: Counterfactual Long-Tail Benchmarking and Knowledge-Preserving Adaptation for Driving Affordance Prediction",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "79fe903ba6affcc665ca2448",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2609.00242v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2609.00242v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2609.00242",
+  "source_sha256": "a92622fdd19468bb928c746c6325e36d17593db6f94ec09c98ca352845a2bbcc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve deployable small VLMs",
+    "conclusion": "CoLT-Drive achieves 60.8% pair accuracy on CoLT-Drive",
+    "key_findings": "CoLT-Drive achieves 60.8% pair accuracy on CoLT-Drive"
+  }
+}

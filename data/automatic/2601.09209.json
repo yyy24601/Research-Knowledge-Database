@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2601.09209",
+  "doi": null,
+  "title": "Pairing-free Group-level Knowledge Distillation for Robust Gastrointestinal Lesion Classification in White-Light Endoscopy",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-compression"
+  ],
+  "paper_id": "7d4d6e4f64a605d12f8be080",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.09209v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.09209v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.09209",
+  "source_sha256": "d612dcdc8566fdd9f589abc5a0a0112097040bbfb4d6206ba58ca14c08f45e50",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To improve endoscopic cancer screening"
+  }
+}

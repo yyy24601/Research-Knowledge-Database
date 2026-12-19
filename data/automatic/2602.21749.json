@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2602.21749",
+  "doi": null,
+  "title": "RABot: Reinforcement-Guided Graph Augmentation for Imbalanced and Noisy Social Bot Detection",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning",
+    "reinforcement-learning"
+  ],
+  "paper_id": "7aef95b0192411e49f125cfd",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.21749v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.21749v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.21749",
+  "source_sha256": "6523a50583d1cfd59f23f32ae6da50765ed3d05452cf0ad91f81a5b119e7b4d1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Reinforcement-guided graph Augmentation social Bot detector",
+    "motivation": "RABot is a multi-granularity graph-augmentation framework that addresses both practical challenges",
+    "novelty": "Reinforcement-guided graph-augmentation social bot detector",
+    "conclusion": "Reinforcement-guided graph-augmentation social bot detector",
+    "research_gap": "Reinforcement-guided graph-augmentation social bot detector",
+    "key_insight": "Reinforcement-guided graph Augmentation social Bot detector",
+    "contributions": "Reinforcement-guided graph-augmentation social bot detector",
+    "methodology": "Reinforcement-guided graph-augmentation social bot detector",
+    "key_findings": "Reinforcement-guided graph Augmentation social Bot detector"
+  }
+}

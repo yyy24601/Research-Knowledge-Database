@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2602.17095",
+  "doi": null,
+  "title": "FLoRG: Federated Fine-tuning with Low-rank Gram Matrices and Procrustes Alignment",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "federated-learning",
+    "parameter-efficient-adaptation"
+  ],
+  "paper_id": "7b63cf89a07252fba8cdaa92",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.17095v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.17095v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.17095",
+  "source_sha256": "e2caa4f27309a95d66b62d360444cc8e4093fd6f27f50a988b7a6c137b83dce6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose federated low-rank Gram-matrix aggregation (FLoRG) for federated fine-tuning.",
+    "research_problem": "federated low-rank Gram-matrix aggregation",
+    "research_question": "federated low-rank Gram-matrix aggregation",
+    "novelty": "federated low-rank Gram-matrix aggregation",
+    "research_gap": "federated low-rank Gram-matrix aggregation",
+    "key_insight": "federated low-rank Gram-matrix aggregation",
+    "contributions": "federated low-rank Gram-matrix aggregation",
+    "methodology": "federated low-rank Gram-matrix aggregation",
+    "key_findings": "federated low-rank Gram-matrix aggregation"
+  }
+}

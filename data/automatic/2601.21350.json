@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2601.21350",
+  "doi": null,
+  "title": "Factored Causal Representation Learning for Robust Reward Modeling in RLHF",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "reinforcement-learning",
+    "representation-learning"
+  ],
+  "paper_id": "7a582887990d08ead580e786",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.21350v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.21350v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.21350",
+  "source_sha256": "8be404142a5c141990803c4596bf52ae7eea3fc2992558a03e49baf602cc7a6d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a causal model for reward prediction and adversarial head training that is able to predict reward from non-causal factors.",
+    "research_problem": "A causal approach to reward learning",
+    "research_question": "A causal approach to reward learning",
+    "motivation": "A reliable reward model",
+    "conclusion": "We propose a causal model for reward prediction and adversarial head training that is effective in mitigating reward hacking behaviors.",
+    "research_gap": "A reliable reward model",
+    "key_insight": "A causal model for reward prediction",
+    "contributions": "A causal model for reward prediction",
+    "methodology": "A factored representation learning framework",
+    "key_findings": "A causal model for reward prediction"
+  }
+}

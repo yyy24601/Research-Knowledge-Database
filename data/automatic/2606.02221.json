@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2606.02221",
+  "doi": null,
+  "title": "CORE-MTL: Rethinking Gradient Balancing via Causal Orthogonal Representations",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization",
+    "multi-task-learning",
+    "transfer-learning"
+  ],
+  "paper_id": "7b0e7ea510322cafb44a6ed3",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.02221v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.02221v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.02221",
+  "source_sha256": "2e24bd1be6e1aaedeaacf1db879e3020259e43595ab8ee2773b0e05ee1d0bf7a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose Causal Orthogonal Representations for Multi-Task Learning (CORE-MTL) to improve multi-task learning in the visual domain.",
+    "research_problem": "Causal Orthogonal Representations for Multi-Task Learning",
+    "research_question": "We propose Causal Orthogonal Representations for Multi-Task Learning (CORE-MTL)",
+    "motivation": "causally motivated representation-centric framework",
+    "conclusion": "We propose Causal Orthogonal Representations for Multi-Task Learning (CORE-MTL)",
+    "research_gap": "Causal Orthogonal Representations for Multi-Task Learning",
+    "key_insight": "Causal Orthogonal Representations for Multi-Task Learning",
+    "contributions": "Causal Orthogonal Representations for Multi-Task Learning",
+    "methodology": "Causal Orthogonal Representations for Multi-Task Learning"
+  }
+}

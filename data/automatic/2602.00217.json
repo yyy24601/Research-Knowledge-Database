@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2602.00217",
+  "doi": null,
+  "title": "Dispersion Loss Counteracts Embedding Condensation and Improves Generalization in Small Language Models",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-compression"
+  ],
+  "paper_id": "7fc9581d10585457575ef83b",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.00217v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.00217v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.00217",
+  "source_sha256": "896f1ddf4d62c6dc204584c90120e1b3b63042676be118ef087e21be91a02ca6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to replicate the representational qualities of larger models in smaller models"
+  }
+}

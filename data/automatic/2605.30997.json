@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2605.30997",
+  "doi": null,
+  "title": "Hedging on the Frontier: Learning New Tasks with Few Samples",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "transfer-learning"
+  ],
+  "paper_id": "7b8ee402058e6492694d5440",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.30997v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.30997v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.30997",
+  "source_sha256": "780117f77d165b05662e7eb6321b4948ed0f8c27edede74c2dd44bc1e524d541",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to learn a new task",
+    "key_findings": "weak monotonicity is often approximately satisfied"
+  }
+}

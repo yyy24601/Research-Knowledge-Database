@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2601.13115",
+  "doi": null,
+  "title": "Agentic Conversational Search with Contextualized Reasoning via Reinforcement Learning",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "7c6a392b5bb2aef53a84fece",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.13115v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.13115v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.13115",
+  "source_sha256": "cd2acf8e24832275d3519d384537224c30aa88effaffb2d70a947856e560e49a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A conversational agent that interleaves search and reasoning across turns",
+    "research_problem": "A conversational agent that interleaves search and reasoning across turns",
+    "research_question": "A conversational agent that interleaves search and reasoning across turns",
+    "motivation": "to improve the performance of large language models",
+    "novelty": "A conversational agent that interleaves search and reasoning across turns",
+    "key_insight": "A conversational agent that interleaves search and reasoning across turns",
+    "contributions": "A conversational agent that interleaves search and reasoning across turns",
+    "methodology": "A conversational agent that interleaves search and reasoning across turns",
+    "key_findings": "A conversational agent that interleaves search and reasoning across turns"
+  }
+}

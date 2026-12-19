@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2602.04037",
+  "doi": null,
+  "title": "DADP: Domain Adaptive Diffusion Policy",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "domain-adaptation",
+    "representation-learning"
+  ],
+  "paper_id": "7c64c97ea84cc9eb06ced9a4",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.04037v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.04037v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.04037",
+  "source_sha256": "735b15979e2ef07bb73c348a71a9cae19e54261dfd44ad33794c7138f16d36e7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Learning domain adaptive policies that can generalize to unseen transition dynamics",
+    "novelty": "DADP achieves robust adaptation through unsupervised disentanglement and domain-aware diffusion injection",
+    "conclusion": "DADP achieves robust adaptation through unsupervised disentanglement and domain-aware diffusion injection"
+  }
+}

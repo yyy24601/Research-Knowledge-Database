@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2605.20581",
+  "doi": null,
+  "title": "TriForces: Augmenting Atomistic GNNs for Transferable Representations",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "77fe78c8f3c9797f798a933c",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.20581v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.20581v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.20581",
+  "source_sha256": "1829ee78d1abe3318d85e30279db754b7d9aee2b1a6e782779cb1a72e03c24e3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to be useful in practice"
+  }
+}
