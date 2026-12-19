@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "1905.01988",
+  "doi": null,
+  "title": "Semi-Unsupervised Lifelong Learning for Sentiment Classification: Less Manual Data Annotation and More Self-Studying",
+  "year": 2019,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "6df1a69f3ee365304bbc837d",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1905.01988v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1905.01988v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1905.01988",
+  "source_sha256": "d0d6ad99d62c2b51ac33759d127bacc87eaa5fa69b7d933a5961e32b7474aa1c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel machine learning paradigm which can continuously accumulate knowledge during learning."
+  }
+}

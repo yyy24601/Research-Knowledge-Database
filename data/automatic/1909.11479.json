@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "1909.11479",
+  "doi": null,
+  "title": "Towards continuous learning for glioma segmentation with elastic weight consolidation",
+  "year": 2019,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "regularization"
+  ],
+  "paper_id": "687924957880993ddb84dab6",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1909.11479v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1909.11479v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1909.11479",
+  "source_sha256": "e83327ee37be794e053d4f0b595e92d4205562e7ea7ce903e2864e4742ffb134",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Elastic Weight Consolidation (EWC) is a recent technique to prevent catastrophic forgetting in convolutional neural networks.",
+    "motivation": "to prevent catastrophic forgetting"
+  }
+}

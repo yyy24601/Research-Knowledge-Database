@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "1901.08612",
+  "doi": null,
+  "title": "Deep Neural Linear Bandits: Overcoming Catastrophic Forgetting through Likelihood Matching",
+  "year": 2019,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "34a579f801add7254b5ae620",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1901.08612v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1901.08612v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1901.08612",
+  "source_sha256": "d49fff62f654cd043357dbb93c3523cd29345a2e1644c0f17d04f403865b03d4",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to solve sequential decision-making problems with high dimensional side information",
+    "methodology": "A neural-linear bandit model"
+  }
+}

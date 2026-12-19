@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "1905.03899",
+  "doi": null,
+  "title": "Integrating Artificial Intelligence into Weapon Systems",
+  "year": 2019,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "5142bd142e70cda5f288de3a",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1905.03899v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1905.03899v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1905.03899",
+  "source_sha256": "602f97892986c936e6f01c68f3529afbf81ab936122c0b98b248efbbca7eba56",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to understand the development of dynamic AI/ML systems"
+  }
+}

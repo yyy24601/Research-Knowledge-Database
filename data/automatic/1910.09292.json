@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "1910.09292",
+  "doi": null,
+  "title": "On Semi-Supervised Multiple Representation Behavior Learning",
+  "year": 2019,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "representation"
+  ],
+  "paper_id": "6f08467b072fc45725b0bcc3",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1910.09292v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1910.09292v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1910.09292",
+  "source_sha256": "e4111d145dd6bcfe1b7c6ae3f812f7985ca24f56c5fdcff72283ea62dca293b1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A novel paradigm of semi-supervised learning",
+    "motivation": "A novel paradigm of semi-supervised learning",
+    "novelty": "A novel paradigm of semi-supervised learning",
+    "key_insight": "A novel paradigm of semi-supervised learning",
+    "contributions": "A novel paradigm of semi-supervised learning",
+    "methodology": "semi-supervised multiple representation behavior learning",
+    "key_findings": "A novel paradigm of semi-supervised learning"
+  }
+}

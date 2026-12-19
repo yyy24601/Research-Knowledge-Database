@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "1912.01592",
+  "doi": null,
+  "title": "Towards an Integrative Educational Recommender for Lifelong Learners",
+  "year": 2019,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "73a8b4a219f2e6ae632e9e64",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1912.01592v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1912.01592v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1912.01592",
+  "source_sha256": "31bf227d3d7fe992b3e9ce9a001a4541a7c4529d5999c56dfae52de94603a9d2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel educational recommendation system for lifelong learning.",
+    "motivation": "to build a novel educational recommender"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "1905.00921",
+  "doi": null,
+  "title": "Continuous Learning for Large-scale Personalized Domain Classification",
+  "year": 2019,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "3efb8505469c1cb2b7682c08",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1905.00921v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1905.00921v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1905.00921",
+  "source_sha256": "5d63abb983dd7c53f67eb6f0edc359e6f036b53f0f7b9da841bec5e9df402ced",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve domain classification"
+  }
+}

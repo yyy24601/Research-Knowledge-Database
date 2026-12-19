@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "1903.08362",
+  "doi": null,
+  "title": "Regularize, Expand and Compress: Multi-task based Lifelong Learning via NonExpansive AutoML",
+  "year": 2019,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "compression",
+    "regularization"
+  ],
+  "paper_id": "525c19f84cb85b5da21c2754",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1903.08362v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1903.08362v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1903.08362",
+  "source_sha256": "98138b79e747f7ace764db74d581fd42561cc2a5ee1eace5744677df2ef1e965",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A nonexpansive framework for lifelong learning of deep neural networks.",
+    "key_insight": "Regularize, Expand and Compress"
+  }
+}

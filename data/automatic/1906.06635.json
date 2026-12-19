@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "1906.06635",
+  "doi": null,
+  "title": "Conditional Computation for Continual Learning",
+  "year": 2019,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "7616e48c3af85ed96a024fb8",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1906.06635v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1906.06635v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1906.06635",
+  "source_sha256": "8df5355b35eceb05305d8ab334c4a164f82a4910be41986f96232ba2e2fe3c88",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a conditional rehearsal method to prevent catastrophic forgetting of neural networks.",
+    "research_problem": "Parameter sharing under the conditional computation framework",
+    "research_question": "Parameter sharing under the conditional computation framework",
+    "motivation": "To improve the performance of neural networks",
+    "key_insight": "A method to prevent catastrophic forgetting of neural networks.",
+    "methodology": "A conditional computation framework"
+  }
+}

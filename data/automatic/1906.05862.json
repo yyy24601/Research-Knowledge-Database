@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "1906.05862",
+  "doi": null,
+  "title": "Sub-policy Adaptation for Hierarchical Reinforcement Learning",
+  "year": 2019,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "7b4e6cdcaf7f9f15a3fc85cc",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1906.05862v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1906.05862v4",
+  "source_provider": "arxiv",
+  "source_identifier": "1906.05862",
+  "source_sha256": "a4f2ada5fa1c4bb99eb0b54dc777244f8638db3adc316c35f53bebc766de9c6e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Hierarchical Proximal Policy Optimization (HiPPO) is a novel algorithm to train all levels of the hierarchy jointly.",
+    "motivation": "to tackle long-horizon decision-making problems with sparse rewards",
+    "novelty": "Hierarchical Proximal Policy Optimization",
+    "conclusion": "Hierarchical Proximal Policy Optimization (HiPPO) improves the robustness of the obtained skills to environment changes",
+    "key_insight": "Hierarchical Proximal Policy Optimization",
+    "contributions": "Hierarchical Proximal Policy Optimization",
+    "methodology": "Hierarchical Proximal Policy Optimization",
+    "key_findings": "Hierarchical Proximal Policy Optimization"
+  }
+}

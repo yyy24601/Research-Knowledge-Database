@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "1906.09000",
+  "doi": null,
+  "title": "Demonstration of a Neural Machine Translation System with Online Learning for Translators",
+  "year": 2019,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "77b362ed2851a8c86b7176e3",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1906.09000v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1906.09000v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1906.09000",
+  "source_sha256": "e75d297993e87576cf185870c2aed777d70ee2bb6ffdaa294e69204e7a2fd32d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to save post-editing effort",
+    "contributions": "a demonstration of our system"
+  }
+}

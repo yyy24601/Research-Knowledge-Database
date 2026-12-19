@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "1908.05672",
+  "doi": null,
+  "title": "Towards Making the Most of BERT in Neural Machine Translation",
+  "year": 2019,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "4f3cf1fa44580bb8a5be9834",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1908.05672v5",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1908.05672v5",
+  "source_provider": "arxiv",
+  "source_identifier": "1908.05672",
+  "source_sha256": "5545c140b8e22801f777a1f51d50236f1443062ddd0385ed8f12bd290e96ea7e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a concerted training framework (CTNMT) that is the key to integrate pre-trained language models to neural machine translation.",
+    "research_problem": "A concerted training framework for neural machine translation",
+    "research_question": "A concerted training framework for neural machine translation",
+    "motivation": "to integrate pre-trained language models to neural machine translation",
+    "novelty": "A concerted training framework for neural machine translation",
+    "key_findings": "A concerted training framework for neural machine translation"
+  }
+}

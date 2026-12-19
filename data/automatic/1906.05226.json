@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "1906.05226",
+  "doi": null,
+  "title": "Continual and Multi-Task Architecture Search",
+  "year": 2019,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "6d9e66ef8342c0e317f0b983",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1906.05226v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1906.05226v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1906.05226",
+  "source_sha256": "e3c30ae6d13839b6da9836530dcccada66cb8380ca633ef3210fe6c66c210259",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to learn a single cell structure",
+    "methodology": "A continual architecture search (CAS) approach"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "1905.00154",
+  "doi": null,
+  "title": "On the Convergence Rates of Learning-based Signature Generation Schemes to Contain Self-propagating Malware",
+  "year": 2019,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "6eed71f7bc8a237eebc29032",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1905.00154v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1905.00154v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1905.00154",
+  "source_sha256": "ced782aeece8f75dadedc92fd2595723ed50d43af913c0c81d6397226680c099",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to combat self-propagating malware",
+    "contributions": "The effectiveness of signature generation algorithms",
+    "methodology": "A defense system's learning rates"
+  }
+}

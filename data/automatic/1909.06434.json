@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "1909.06434",
+  "doi": null,
+  "title": "Adaptive Scheduling for Multi-Task Learning",
+  "year": 2019,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "49990fafb4f4983ce6eda4b2",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1909.06434v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1909.06434v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1909.06434",
+  "source_sha256": "554a46d2a3cfdef1e1b3e1c78ec033a54a996ca23d0307e4f4e261063b6d0672",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We explore non-adaptive task scheduling approaches. We also explore implicit schedules.",
+    "motivation": "to train neural machine translation models simultaneously on multiple tasks",
+    "conclusion": "We explore different task scheduling approaches."
+  }
+}

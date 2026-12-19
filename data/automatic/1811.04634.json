@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "1811.04634",
+  "doi": "10.1007/s11548-019-01984-4",
+  "title": "Extending Pretrained Segmentation Networks with Additional Anatomical Structures",
+  "year": 2019,
+  "venue": "International Journal of Computer Assisted Radiology and Surgery",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "7cb6467beff16b20f138830c",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1811.04634v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1811.04634v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1811.04634",
+  "source_sha256": "ac31172bf76b61f3658dca476fadbde4067864edbe400a1a057f21a80b3cce24",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "methodology": "A class-incremental segmentation framework"
+  }
+}

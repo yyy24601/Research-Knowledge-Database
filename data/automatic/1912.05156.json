@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "1912.05156",
+  "doi": null,
+  "title": "Lifelong learning for text retrieval and recognition in historical handwritten document collections",
+  "year": 2019,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "6d908b8166d8110ecc159397",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1912.05156v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1912.05156v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1912.05156",
+  "source_sha256": "a098ed6c893e36f148e5d1dcea091fd8f87ecf644f45482a4401bb7637e7e141",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "The ball-park principle",
+    "research_question": "The ball-park principle",
+    "novelty": "The ball-park principle",
+    "conclusion": "The ball-park principle",
+    "key_insight": "The ball-park principle",
+    "contributions": "The ball-park principle",
+    "methodology": "The ball-park principle",
+    "key_findings": "The ball-park principle"
+  }
+}

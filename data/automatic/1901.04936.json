@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "1901.04936",
+  "doi": null,
+  "title": "Incremental Reading for Question Answering",
+  "year": 2019,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "372a82af263030f5ff2307bb",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1901.04936v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1901.04936v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1901.04936",
+  "source_sha256": "cef2966e9a13d152b30ba70e50c5ffbf4e19e4fb03d664b6545fd94d9d7da42e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A model for question answering",
+    "motivation": "To improve question answering",
+    "contributions": "A model for question answering",
+    "methodology": "A model for question answering"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "1903.02173",
+  "doi": null,
+  "title": "Representative Task Self-selection for Flexible Clustered Lifelong Learning",
+  "year": 2019,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "80dea3ac8ca9a2dffb5085e0",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1903.02173v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1903.02173v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1903.02173",
+  "source_sha256": "d5c4b732972dde19a20696661561fae530c912e89b2af1cf677d61be6f5d8f17",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "key_insight": "Flexible Clustered Lifelong Learning"
+  }
+}

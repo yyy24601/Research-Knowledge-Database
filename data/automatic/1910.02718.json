@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "1910.02718",
+  "doi": null,
+  "title": "Continual Learning in Neural Networks",
+  "year": 2019,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "5bc5852413a94e24e19d2b0c",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1910.02718v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1910.02718v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1910.02718",
+  "source_sha256": "49d1e6dc77b893ac151147f030032e2af9e2ed1530c6e9004f642535d30daaff",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A study of continuous learning and solutions to mitigate the catastrophic forgetting of previously seen data.",
+    "research_question": "The continual learning problem",
+    "motivation": "to overcome the catastrophic forgetting of previously seen data"
+  }
+}

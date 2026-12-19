@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "1912.10920",
+  "doi": null,
+  "title": "RPGAN: GANs Interpretability via Random Routing",
+  "year": 2019,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "modular"
+  ],
+  "paper_id": "5afc64e6631230cb3c7d41b5",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1912.10920v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1912.10920v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1912.10920",
+  "source_sha256": "ddd71d38104231d3f00339e015c17f3d913780c55c0d3cc28ddd89445b43d460",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A GAN that can serve as a tool for generative model analysis",
+    "research_question": "A tool for generative model analysis",
+    "motivation": "A tool for generative model analysis",
+    "contributions": "A tool for generative model analysis"
+  }
+}

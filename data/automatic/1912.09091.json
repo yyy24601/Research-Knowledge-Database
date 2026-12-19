@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "1912.09091",
+  "doi": null,
+  "title": "Overcoming Long-term Catastrophic Forgetting through Adversarial Neural Pruning and Synaptic Consolidation",
+  "year": 2019,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "compression",
+    "regularization"
+  ],
+  "paper_id": "605a0098c3cdcde90699e009",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1912.09091v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1912.09091v3",
+  "source_provider": "arxiv",
+  "source_identifier": "1912.09091",
+  "source_sha256": "bb8855ca9c577e338b245a7323a4d82a34ac5fbf76350043666cea811bc76de9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To overcome the long-term catastrophic forgetting issue",
+    "novelty": "Adversarial Neural Pruning and synaptic Consolidation",
+    "conclusion": "ANPyC overcomes the long-term catastrophic forgetting issue",
+    "key_insight": "Adversarial Neural Pruning and synaptic Consolidation",
+    "contributions": "Adversarial Neural Pruning and synaptic Consolidation",
+    "methodology": "Adversarial Neural Pruning and synaptic Consolidation",
+    "key_findings": "Adversarial Neural Pruning and synaptic Consolidation"
+  }
+}

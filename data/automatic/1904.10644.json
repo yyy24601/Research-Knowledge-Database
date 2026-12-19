@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "1904.10644",
+  "doi": null,
+  "title": "Facilitating Bayesian Continual Learning by Natural Gradients and Stein Gradients",
+  "year": 2019,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "3d73b02009467879628c32f4",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1904.10644v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1904.10644v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1904.10644",
+  "source_sha256": "6a21daf8c3951dae2d179e394843509786478b16f0c9c165edc5bf1dc3d19493",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "contributions": "Bayesian continual learning can be facilitated",
+    "methodology": "Natural gradients and Stein gradients"
+  }
+}

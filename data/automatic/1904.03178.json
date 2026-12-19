@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "1904.03178",
+  "doi": null,
+  "title": "Reducing catastrophic forgetting when evolving neural networks",
+  "year": 2019,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "59f6d56eb5db1b9a9139d4a0",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1904.03178v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1904.03178v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1904.03178",
+  "source_sha256": "bfb008d031886d9692e127e318bcf9c93c7430a318844d173d9742e7352e519e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel weight protection technique for reducing catastrophic forgetting in evolutionary systems.",
+    "motivation": "to develop an artificial general intelligence"
+  }
+}

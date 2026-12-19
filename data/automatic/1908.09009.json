@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "1908.09009",
+  "doi": null,
+  "title": "Development of a Robotic System for Automatic Wheel Removal and Fitting",
+  "year": 2019,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "7f0ef7f4f0c7ea35ec36b90a",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1908.09009v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1908.09009v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1908.09009",
+  "source_sha256": "cb8d497a7d9ccecb7bb23c9ffad3c6af624416cba8beb89485f16d261e9aefc7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "A robotic system to take over this process",
+    "conclusion": "A robotic system to take over the manual tyre changing process",
+    "key_insight": "A robotic system to take over this process",
+    "key_findings": "A robotic system to take over this process"
+  }
+}

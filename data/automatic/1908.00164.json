@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "1908.00164",
+  "doi": null,
+  "title": "Supervised Learning of the Global Risk Network Activation from Media Event Reports",
+  "year": 2019,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "5356f2cefe52a7cfb2f361eb",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1908.00164v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1908.00164v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1908.00164",
+  "source_sha256": "d77749f4a6b97127e33d3066deed1701fc1d198c95126e85c231bcbc0826d35e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to validate global risk networks",
+    "conclusion": "We build an auto-detection tool which continuously learns keywords relevant to global risks from the event sentences.",
+    "contributions": "We build an auto-detection tool which continuously learns keywords relevant to global risks from the event sentences.",
+    "key_findings": "We find that the relational dependencies of risks in the WEF and Wikipedia networks share over 50% of their edges"
+  }
+}

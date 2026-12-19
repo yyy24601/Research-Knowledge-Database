@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "1912.01238",
+  "doi": null,
+  "title": "Overcoming Catastrophic Forgetting by Generative Regularization",
+  "year": 2019,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "regularization"
+  ],
+  "paper_id": "7f67d27d4a79ba2c13acc49d",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1912.01238v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1912.01238v3",
+  "source_provider": "arxiv",
+  "source_identifier": "1912.01238",
+  "source_sha256": "10ba4b4a6a4461cd5e4fb9a230354e42cc2793568d50c7d9be560ae4a3813249",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to overcome catastrophic forgetting"
+  }
+}

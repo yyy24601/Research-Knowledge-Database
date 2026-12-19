@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "1904.09330",
+  "doi": null,
+  "title": "Continual Learning with Self-Organizing Maps",
+  "year": 2019,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "61f52895b28c0d236d5a570a",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1904.09330v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1904.09330v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1904.09330",
+  "source_sha256": "f1b858e914da26cd1f0896b0cd149b3fba75349d0e6587736e1ba27b79c8ef36",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A memoryless method for continuous learning.",
+    "motivation": "A memoryless method to solve the continual learning problem"
+  }
+}

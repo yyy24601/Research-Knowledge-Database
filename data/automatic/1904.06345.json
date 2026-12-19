@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "1904.06345",
+  "doi": null,
+  "title": "Incremental multi-domain learning with network latent tensor factorization",
+  "year": 2019,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "4d74974ac1f34168b9d776e7",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1904.06345v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1904.06345v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1904.06345",
+  "source_sha256": "acc3c1dc37b2236ea78a8dd173a028cdd9720a3eaee5d44d30b790de4ec20d2c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Adapting the learned classification to new domains and tasks incrementally",
+    "motivation": "to learn new domains and tasks incrementally"
+  }
+}

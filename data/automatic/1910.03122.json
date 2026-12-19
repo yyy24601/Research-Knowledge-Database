@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "1910.03122",
+  "doi": null,
+  "title": "Task-Adaptive Incremental Learning for Intelligent Edge Devices",
+  "year": 2019,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "5554f2f1667a922e9078b6b3",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1910.03122v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1910.03122v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1910.03122",
+  "source_sha256": "5828bd0da08ff9d2ee17702ee1c2c2fd838827c61c942df44528bdef243e078a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To tackle the above two challenges"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "1912.01100",
+  "doi": null,
+  "title": "Latent Replay for Real-Time Continual Learning",
+  "year": 2019,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "replay"
+  ],
+  "paper_id": "4c298e7531ddf8eb5ffec65b",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1912.01100v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1912.01100v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1912.01100",
+  "source_sha256": "792775ddd8fb20ee8267eff46acd576eb3fe891ff3c83927830fa1faf9983220",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new technique called Latent Replay, which can significantly reduce the computation and storage required by native rehearsal.",
+    "research_problem": "A technique called Latent Replay",
+    "research_question": "A technique called Latent Replay",
+    "motivation": "to train deep neural networks at the edge",
+    "research_gap": "A novel technique named \"Latent Replay\"",
+    "key_findings": "We propose a new technique called Latent Replay"
+  }
+}

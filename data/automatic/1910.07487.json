@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "1910.07487",
+  "doi": null,
+  "title": "Embodiment dictates learnability in neural controllers",
+  "year": 2019,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "69a65fb1e96538c3a14611a9",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1910.07487v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1910.07487v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1910.07487",
+  "source_sha256": "45bbf147ca1afb205b0634a3f00cc06c6942ffbcc8b443efc9a450e09d635ffc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A design decision to optimize the loss function can alter the landscape of the loss function itself.",
+    "research_question": "The landscape of the loss function itself",
+    "motivation": "to combat catastrophic forgetting",
+    "conclusion": "reducing or inducing the potential for catastrophic forgetting",
+    "key_insight": "reducing or inducing the potential for catastrophic forgetting",
+    "contributions": "reducing or inducing the potential for catastrophic forgetting"
+  }
+}

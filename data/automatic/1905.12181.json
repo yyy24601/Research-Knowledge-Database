@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "1905.12181",
+  "doi": null,
+  "title": "Leveraging Semantics for Incremental Learning in Multi-Relational Embeddings",
+  "year": 2019,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "497bc8f1eda8a5235924b9d0",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1905.12181v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1905.12181v2",
+  "source_provider": "arxiv",
+  "source_identifier": "1905.12181",
+  "source_sha256": "41fcb289d3c6ad9b2237bf59045e7da384046d820862cf2cefae8349fb31a491",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "We present Incremental Semantic Initialization (ISI)",
+    "motivation": "to improve service robots' performance",
+    "conclusion": "We present Incremental Semantic Initialization (ISI)"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "1907.09189",
+  "doi": null,
+  "title": "Comparative Evaluation of Multiagent Learning Algorithms in a Diverse Set of Ad Hoc Team Problems",
+  "year": 2019,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "3e832f089a67827b05705bfe",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1907.09189v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1907.09189v1",
+  "source_provider": "arxiv",
+  "source_identifier": "1907.09189",
+  "source_sha256": "f5da54c559bba088e07a1c0c9335484ef5784f5c10bf89a964dc2f6448d7aa5f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We evaluate five MAL algorithms in ad hoc team problems.",
+    "research_problem": "Multiagent Learning in Ad Hoc Team Problems",
+    "research_question": "In ad hoc team problems",
+    "motivation": "to evaluate different multiagent learning algorithms",
+    "novelty": "The results of the comparative evaluation show that there is no clear winner.",
+    "conclusion": "There is no clear winner",
+    "key_insight": "Ad hoc team problems"
+  }
+}
