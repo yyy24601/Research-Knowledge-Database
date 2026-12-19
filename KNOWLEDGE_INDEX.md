@@ -2,7 +2,7 @@
 
 Machine candidates are not reviewed. Missing fields are unknown.
 
-Distinct cards: 9805; focus-topic candidates: 9795; intersection candidates: 631; minimum screening fields: 1574.
+Distinct cards: 9806; focus-topic candidates: 9796; intersection candidates: 631; minimum screening fields: 1574.
 
 [Detailed progress and field coverage](data/progress.json)
 
@@ -297,6 +297,7 @@ Distinct cards: 9805; focus-topic candidates: 9795; intersection candidates: 631
 | An Efficient Model Inference Algorithm for Learning-based Testing of Reactive Systems | abstract | machine_candidate_unreviewed | 2 | [Abstract](https://arxiv.org/abs/2008.06268v1) |
 | Explainability in Deep Reinforcement Learning | abstract | machine_candidate_unreviewed | 1 | [Abstract](https://arxiv.org/abs/2008.06693v4) |
 | DyStaB: Unsupervised Object Segmentation via Dynamic-Static Bootstrapping | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2008.07012v2) |
+| Prevalence of neural collapse during the terminal phase of deep learning training | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://doi.org/10.1073/pnas.2015509117) |
 | LIRA: Lifelong Image Restoration from Unknown Blended Distortions | abstract | machine_candidate_unreviewed | 8 | [Abstract](https://arxiv.org/abs/2008.08242v1) |
 | Towards Class-incremental Object Detection with Nearest Mean of Exemplars | abstract | machine_candidate_unreviewed | 5 | [Abstract](https://arxiv.org/abs/2008.08336v3) |
 | Active Class Incremental Learning for Imbalanced Datasets | abstract | machine_candidate_unreviewed | 3 | [Abstract](https://arxiv.org/abs/2008.10968v1) |

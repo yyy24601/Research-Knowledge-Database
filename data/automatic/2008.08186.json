@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2008.08186",
+  "doi": "10.1073/pnas.2015509117",
+  "title": "Prevalence of neural collapse during the terminal phase of deep learning training",
+  "year": 2020,
+  "venue": "Proceedings of the National Academy of Sciences",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "prototype-learning",
+    "representation-learning"
+  ],
+  "paper_id": "70b3c28e8201f524d885d91e",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://doi.org/10.1073/pnas.2015509117",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://doi.org/10.1073/pnas.2015509117",
+  "source_provider": "crossref",
+  "source_identifier": "10.1073/pnas.2015509117",
+  "source_sha256": "c66d72e8b7b45da8a49dcd6b675f87bb5b1eb53f70b4625e02be1333e2a6fe73",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new training methodology for deep neural networks",
+    "research_problem": "A now-standard training methodology",
+    "research_question": "A now-standard training methodology",
+    "motivation": "to understand an important component of the modern deep learning training paradigm",
+    "novelty": "A now-standard training methodology",
+    "contributions": "A now-standard training methodology",
+    "methodology": "A now-standard training methodology",
+    "key_findings": "A symmetric geometry of the deepnet features and the deepnet classifier"
+  }
+}
