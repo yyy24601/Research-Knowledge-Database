@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2006.14422",
+  "doi": null,
+  "title": "Lifelong Learning of Graph Neural Networks for Open-World Node Classification",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "df5133be0f58a0650a423bc5",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2006.14422v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2006.14422v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2006.14422",
+  "source_sha256": "ae8ddc0c301af818c1a0d4b41479826b63ed59537b9ec1d4b1a1f253a804fb12",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the quality of lifelong learning",
+    "contributions": "We systematically analyze the influence of implicit and explicit knowledge",
+    "key_findings": "We systematically analyze the influence of implicit and explicit knowledge."
+  }
+}

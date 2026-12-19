@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2006.12616",
+  "doi": null,
+  "title": "Prediction error-driven memory consolidation for continual learning. On the case of adaptive greenhouse models",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "regularization"
+  ],
+  "paper_id": "e76e279675efe0cdf140a9cd",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2006.12616v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2006.12616v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2006.12616",
+  "source_sha256": "d5f5cf9f12aed5d227af1c2e6891a1d457e739e4c0734bf1d8cf8a95ef7caf84",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A generative model for learning and transfer of greenhouse models.",
+    "motivation": "to learn and transfer knowledge"
+  }
+}

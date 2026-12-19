@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2010.13166",
+  "doi": null,
+  "title": "A Survey on Curriculum Learning",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "survey"
+  ],
+  "paper_id": "f95be12df109e0bf3e2df01d",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2010.13166v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2010.13166v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2010.13166",
+  "source_sha256": "f0ea7b2a20f74ba318712f0ec9d2372a752a704a2396c6538d6a7d936e22d749",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A comprehensive review of curriculum learning.",
+    "research_question": "The relationship between CL and other machine learning concepts",
+    "motivation": "to improve the generalization capacity and convergence rate of various models",
+    "novelty": "A comprehensive review of curriculum learning",
+    "conclusion": "We review curriculum learning from various aspects including motivations, definitions, theories, and applications",
+    "contributions": "a comprehensive review of curriculum learning",
+    "methodology": "a manual predefined curriculum or an automatic curriculum",
+    "key_findings": "A review of curriculum learning",
+    "future_work": "a curriculum learning strategy"
+  }
+}

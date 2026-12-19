@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2012.09605",
+  "doi": null,
+  "title": "Sparsifying networks by traversing Geodesics",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "compression"
+  ],
+  "paper_id": "ed2bd5ab3816f89aba6a6e2e",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2012.09605v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2012.09605v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2012.09605",
+  "source_sha256": "48c212d34da8389d4b474e8c2d04e7db00b2f41207bf1954d6260d0062c54f81",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A mathematical framework to evaluate geodesics in the functional space",
+    "research_question": "A mathematical framework to evaluate geodesics in the functional space",
+    "motivation": "to solve open questions in ML",
+    "novelty": "A mathematical framework to evaluate geodesics in the functional space",
+    "key_insight": "A mathematical framework to evaluate geodesics in the functional space",
+    "contributions": "A mathematical framework to evaluate geodesics in the functional space",
+    "methodology": "A mathematical framework to evaluate geodesics in the functional space",
+    "key_findings": "A mathematical framework to evaluate geodesics in the functional space"
+  }
+}

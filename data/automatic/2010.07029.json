@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2010.07029",
+  "doi": null,
+  "title": "Basic principles and concept design of a real-time clinical decision support system for managing medical emergencies on missions to Mars",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "d5ee66fdf279870cf2321d75",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2010.07029v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2010.07029v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2010.07029",
+  "source_sha256": "156e26d8b7277f1d3e3cabba7a23bccd52089b7dd6476c2180699c2798a21323",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A software suite to provide real-time advice for emergency medical decisions on board space exploration missions.",
+    "motivation": "to provide real-time support for emergency medical decision making",
+    "novelty": "Be fully autonomous from remote facilities"
+  }
+}

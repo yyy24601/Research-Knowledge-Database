@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2004.07941",
+  "doi": null,
+  "title": "Continual Learning for Anomaly Detection in Surveillance Videos",
+  "year": 2020,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "edff82296d65f9d8bc0650f0",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2004.07941v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2004.07941v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2004.07941",
+  "source_sha256": "6eaa96f678bc5f4083c7c359a1f4b7db9d8516972181b71a79ece0a52eee09a3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Anomaly detection in surveillance videos",
+    "research_question": "Anomaly detection in surveillance videos",
+    "motivation": "Motivated by these research gaps",
+    "key_insight": "Anomaly detection in surveillance videos",
+    "contributions": "Anomaly detection in surveillance videos",
+    "methodology": "transfer learning and continual learning",
+    "key_findings": "Anomaly detection in surveillance videos using transfer learning and continual learning"
+  }
+}

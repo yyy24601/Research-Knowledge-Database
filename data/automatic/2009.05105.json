@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2009.05105",
+  "doi": null,
+  "title": "What am I allowed to do here?: Online Learning of Context-Specific Norms by Pepper",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "d253b6afb8fd4e7d4bce7fb1",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2009.05105v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2009.05105v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2009.05105",
+  "source_sha256": "f04390a53195dfe6d6b1168f7403e4af5770c02d749aed408fa35b9db421f639",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A computational framework for learning contexts and social norms on a robot.",
+    "research_question": "A computational framework for learning contexts and related norms on a robot",
+    "motivation": "A computational framework for learning contexts and related norms on a robot",
+    "novelty": "A computational framework for learning contexts and social norms in an online manner on a robot.",
+    "conclusion": "A computational framework for learning contexts and related norms on a robot",
+    "key_findings": "A computational framework for learning contexts and related norms on a robot"
+  }
+}

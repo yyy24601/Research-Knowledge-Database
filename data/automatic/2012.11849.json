@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2012.11849",
+  "doi": null,
+  "title": "Selective Forgetting of Deep Networks at a Finer Level than Samples",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "832b9b42a0ff585b6f5c68c3",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2012.11849v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2012.11849v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2012.11849",
+  "source_sha256": "e24239ea9e53a1c853169bb9188594ea0536101125eaba4f29943f00fc1727e5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "selective forgetting for classification tasks",
+    "motivation": "To improve the model's accuracy"
+  }
+}

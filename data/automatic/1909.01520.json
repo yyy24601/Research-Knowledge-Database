@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "1909.01520",
+  "doi": null,
+  "title": "Lifelong Machine Learning with Deep Streaming Linear Discriminant Analysis",
+  "year": 2020,
+  "venue": "CVPR Workshop",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "83b639ba7d74422ba5269db1",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/1909.01520v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/1909.01520v3",
+  "source_provider": "arxiv",
+  "source_identifier": "1909.01520",
+  "source_sha256": "67c57c3d3c6ee7832280fae7246ddffb6a1fb26390640998f98293191b8dfc55",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new approach to streaming learning that can be applied to a large batch of data.",
+    "motivation": "to overcome catastrophic forgetting",
+    "key_insight": "streaming linear discriminant analysis"
+  }
+}

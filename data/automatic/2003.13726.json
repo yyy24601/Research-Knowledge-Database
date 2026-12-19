@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2003.13726",
+  "doi": null,
+  "title": "Continual Learning with Node-Importance based Adaptive Group Sparse Regularization",
+  "year": 2020,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "compression",
+    "continual-learning",
+    "regularization"
+  ],
+  "paper_id": "87a9016e60389be8e69200b4",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2003.13726v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2003.13726v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2003.13726",
+  "source_sha256": "6b491d2216035c26d278c3c955f1676e8ce1ef0c5dca5c5c9eb98fabc92e4edd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Adaptive Group Sparsity based Continual Learning",
+    "motivation": "A novel regularization-based continual learning method",
+    "key_insight": "Adaptive Group Sparsity based Continual Learning",
+    "contributions": "Adaptive Group Sparsity based Continual Learning",
+    "methodology": "Adaptive Group Sparsity based Continual Learning"
+  }
+}

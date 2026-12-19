@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2006.10701",
+  "doi": null,
+  "title": "Deep Reinforcement Learning amidst Lifelong Non-Stationarity",
+  "year": 2020,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "d2206122414e5f9bc4a3d1a9",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2006.10701v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2006.10701v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2006.10701",
+  "source_sha256": "f28e3225833393cc4bc3d0c54445aca4accca4ffa7b0018dea0e81612b81e572",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A method for reasoning about and addressing lifelong non-stationarity",
+    "key_insight": "A method that can reason about and tackle lifelong non-stationarity",
+    "key_findings": "We further introduce several simulation environments that exhibit lifelong non-stationarity"
+  }
+}

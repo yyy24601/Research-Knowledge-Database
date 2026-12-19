@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2010.08020",
+  "doi": null,
+  "title": "On the Exploration of Incremental Learning for Fine-grained Image Retrieval",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "parameter-efficient"
+  ],
+  "paper_id": "8431a68510a241c0bcaebbb0",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2010.08020v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2010.08020v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2010.08020",
+  "source_sha256": "70083e60ea33607ba1181d5a72db166d73762ff68584c7157bfdb905cbbe0ed5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose an incremental learning method to mitigate the catastrophic forgetting of image retrieval in an incremental setting.",
+    "research_problem": "A method to mitigate catastrophic forgetting",
+    "motivation": "To mitigate the catastrophic forgetting of image retrieval",
+    "key_insight": "A method to mitigate catastrophic forgetting",
+    "methodology": "A incremental learning method"
+  }
+}

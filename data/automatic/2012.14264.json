@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2012.14264",
+  "doi": null,
+  "title": "Lifelong Learning in Multi-Armed Bandits",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "f52434bdb19ac92bf7e67836",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2012.14264v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2012.14264v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2012.14264",
+  "source_sha256": "7257f3232eed02086dd78e8b179b40d3082ad26bc3b8d190b283083c29489a72",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a bandit over bandit approach with greedy algorithms and perform extensive experimental evaluations in both stationary and non-stationary environments.",
+    "research_problem": "A long standing machine learning problem",
+    "research_question": "A long standing machine learning problem",
+    "motivation": "to improve future performance",
+    "novelty": "A bandit over bandit approach",
+    "key_insight": "A bandit over bandit approach",
+    "contributions": "We propose a bandit over bandit approach with greedy algorithms and perform extensive experimental evaluations in both stationary and non-stationary environments.",
+    "methodology": "A bandit over bandit approach",
+    "key_findings": "A bandit over bandit approach"
+  }
+}

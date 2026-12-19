@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2006.11702",
+  "doi": null,
+  "title": "A Universal Representation Transformer Layer for Few-Shot Image Classification",
+  "year": 2020,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "few-shot-learning",
+    "multi-task-learning"
+  ],
+  "paper_id": "ed05892b919d176bf1a7f641",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2006.11702v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2006.11702v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2006.11702",
+  "source_sha256": "f6f242c85a5fd96c3d00fed56dd7306e8541bf6d31b2664b84be2c93370da5e7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "The problem of multi-domain few-shot image classification",
+    "motivation": "to leverage universal features for few-shot classification"
+  }
+}

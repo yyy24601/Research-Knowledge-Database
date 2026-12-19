@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2003.12175",
+  "doi": null,
+  "title": "Incremental Learning Algorithm for Sound Event Detection",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "d74daee1285ba63c0a0f6550",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2003.12175v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2003.12175v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2003.12175",
+  "source_sha256": "2f737d168c974726bae62c87ed0647363cff3618ec2939175c24e2a734ccd342",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A new learning strategy for the Sound Event Detection system",
+    "research_question": "A new learning strategy for the Sound Event Detection system",
+    "motivation": "A new learning strategy for the Sound Event Detection system",
+    "novelty": "A new learning strategy for the Sound Event Detection system",
+    "conclusion": "A new learning strategy for the Sound Event Detection system",
+    "research_gap": "A new learning strategy for the Sound Event Detection system",
+    "key_insight": "A new learning strategy for the Sound Event Detection system",
+    "contributions": "A new learning strategy for the Sound Event Detection system",
+    "methodology": "A neural adapter layer",
+    "key_findings": "A new learning strategy for the Sound Event Detection system"
+  }
+}

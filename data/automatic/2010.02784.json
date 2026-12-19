@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2010.02784",
+  "doi": null,
+  "title": "A Multi-Task Incremental Learning Framework with Category Name Embedding for Aspect-Category Sentiment Analysis",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning",
+    "task-il"
+  ],
+  "paper_id": "e2580a86813acb850738b5b3",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2010.02784v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2010.02784v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2010.02784",
+  "source_sha256": "83ce4d1bd31f4e89bc82b1516b332110431067ecd50109f9055158ee110bbed1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose Category Name Embedding network (CNE-net) for incremental learning.",
+    "research_problem": "We proposed Category Name Embedding network (CNE-net) to make multi-task learning feasible for incremental learning",
+    "research_question": "We proposed Category Name Embedding network (CNE-net) to make multi-task learning feasible for incremental learning",
+    "motivation": "to make multi-task learning feasible for incremental learning",
+    "novelty": "We proposed Category Name Embedding network (CNE-net) to make multi-task learning feasible for incremental learning",
+    "conclusion": "We proposed Category Name Embedding network (CNE-net) to make multi-task learning feasible for incremental learning",
+    "key_insight": "Category Name Embedding network",
+    "contributions": "We proposed Category Name Embedding network (CNE-net) for incremental learning",
+    "methodology": "A Category Name Embedding Network (CNE-net)",
+    "key_findings": "We proposed Category Name Embedding network (CNE-net) to make multi-task learning feasible for incremental learning"
+  }
+}

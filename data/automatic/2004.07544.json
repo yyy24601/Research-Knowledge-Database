@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2004.07544",
+  "doi": null,
+  "title": "Multimodal and multiview distillation for real-time player detection on a football field",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "regularization"
+  ],
+  "paper_id": "f710ad58f7ad3809b7a7bf52",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2004.07544v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2004.07544v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2004.07544",
+  "source_sha256": "bf765f421fc3b46a0b331fef3bd77ee52b80eb3717176b8a8b9b47635d6d8e7c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A knowledge distillation system that detects players from a unique fisheye camera assisted by a single narrow-angle thermal camera.",
+    "motivation": "To evaluate their use and motivate their construction in new places",
+    "methodology": "A knowledge distillation approach"
+  }
+}

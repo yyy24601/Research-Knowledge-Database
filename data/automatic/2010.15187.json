@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2010.15187",
+  "doi": null,
+  "title": "A Study on Efficiency in Continual Learning Inspired by Human Learning",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "d962d3efb9936f13a047db78",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2010.15187v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2010.15187v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2010.15187",
+  "source_sha256": "93bad9567324f7760d65ef2b3ae2979939b9b2c2c87549d35cb575ede63f8863",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to evaluate pruning-based continual learning algorithms"
+  }
+}

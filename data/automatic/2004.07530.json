@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2004.07530",
+  "doi": null,
+  "title": "Continual Reinforcement Learning with Multi-Timescale Replay",
+  "year": 2020,
+  "venue": "ICML Workshop",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "replay"
+  ],
+  "paper_id": "ec440dcf60cab5af032e6de5",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2004.07530v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2004.07530v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2004.07530",
+  "source_sha256": "aa96b20bd3134b6aca22abd2a7078ab397f7659f588017d7ef8c1cefbbf19694",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve continual learning",
+    "methodology": "A multi-timescale replay buffer"
+  }
+}

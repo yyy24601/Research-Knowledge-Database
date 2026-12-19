@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2004.07654",
+  "doi": null,
+  "title": "Numerical simulations of shear-induced consecutive coronal mass ejections",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "821ca4fc4a3f40c9c63de241",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2004.07654v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2004.07654v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2004.07654",
+  "source_sha256": "5723914d6ea291d24bc3fd28906d30590b13571ff43854732491783225c8406e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A method for simulated multiple coronal mass ejections.",
+    "methodology": "simulated sequential CMEs by imposing shearing motions onto the inner boundary"
+  }
+}

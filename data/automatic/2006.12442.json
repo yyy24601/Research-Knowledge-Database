@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2006.12442",
+  "doi": null,
+  "title": "Open-Domain Conversational Agents: Current Progress, Open Problems, and Future Directions",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "803c1099a72a16f9e0a807d1",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2006.12442v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2006.12442v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2006.12442",
+  "source_sha256": "fb239b7d0d4124bfcd2fecb7318bc11322ad7f3a564f8f94b96fa19c85f6b4de",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A discussion of the properties of continuous learning, and how to measure success in providing engaging content.",
+    "motivation": "to build an engaging open-domain conversational agent"
+  }
+}

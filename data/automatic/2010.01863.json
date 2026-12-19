@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2010.01863",
+  "doi": null,
+  "title": "AE-Netv2: Optimization of Image Fusion Efficiency and Network Architecture",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "856b911801769c765692613c",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2010.01863v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2010.01863v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2010.01863",
+  "source_sha256": "44163c93dbe09c67223a2b90c204e08a59952bf422b04563d6e117b139f8fb9b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose an AE-Netv2 image fusion method, dubed by AE-Netv2 and based on deep learning.",
+    "research_problem": "image fusion efficiency and network architecture",
+    "motivation": "to solve image fusion efficiency and network architecture",
+    "novelty": "AE-Netv2 is inspired by human brain cognitive mechanism",
+    "conclusion": "AE-Netv2 is a novel image fusion method based on deep learning.",
+    "research_gap": "AE-Netv2 is inspired by human brain cognitive mechanism",
+    "contributions": "AE-Netv2 is a novel image fusion method",
+    "key_findings": "AE-Netv2 is a novel image fusion method"
+  }
+}

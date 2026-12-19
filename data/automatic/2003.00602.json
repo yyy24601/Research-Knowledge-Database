@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2003.00602",
+  "doi": null,
+  "title": "Federating Recommendations Using Differentially Private Prototypes",
+  "year": 2020,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "RRL",
+    "federated-learning",
+    "prototype-learning"
+  ],
+  "paper_id": "811ed3930438113741c1e675",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2003.00602v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2003.00602v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2003.00602",
+  "source_sha256": "50e1ec11e534ec3ba88a1409c02818d99a173662bbf1502a8e65dd3eaae245a1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to learn global and local private models for recommendation",
+    "key_insight": "federated approach to learning global and local private models for recommendation",
+    "contributions": "A federated approach to learning global and local private models for recommendation"
+  }
+}

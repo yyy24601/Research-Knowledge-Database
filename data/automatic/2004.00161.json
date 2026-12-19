@@ -1,0 +1,28 @@
+{
+  "arxiv_id": "2004.00161",
+  "doi": null,
+  "title": "Towards Lifelong Self-Supervision For Unpaired Image-to-Image Translation",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "825594b3010b91797fc5fbf0",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2004.00161v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2004.00161v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2004.00161",
+  "source_sha256": "d23156212b32d91d1b4f3716284f2a5b144e392adcef82e3f14a1d6a8cf160b1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the performance of continuous learning"
+  }
+}

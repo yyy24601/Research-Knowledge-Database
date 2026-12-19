@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2005.04966",
+  "doi": null,
+  "title": "Prototypical Contrastive Learning of Unsupervised Representations",
+  "year": 2020,
+  "venue": null,
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "metric-learning",
+    "prototype-learning",
+    "self-supervised-learning"
+  ],
+  "paper_id": "829cc539ebd60d1a6dd9eacf",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2005.04966v5",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2005.04966v5",
+  "source_provider": "arxiv",
+  "source_identifier": "2005.04966",
+  "source_sha256": "c7edc9037915d717b7e60bdf51dbec196ac5aa0f2cd9a59a84612c8652029cb3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to address the fundamental limitations of instance-wise contrastive learning"
+  }
+}

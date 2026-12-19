@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2007.01388",
+  "doi": null,
+  "title": "Learn Faster and Forget Slower via Fast and Stable Task Adaptation",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "e758bc9442cec615401f3fa9",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2007.01388v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2007.01388v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2007.01388",
+  "source_sha256": "2df018a77801297b77cbe2da6a7a31173e9dd3dd6403084b1ffd1cad8b3c0837",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new algorithm for adjusting the transfer learning process by introducing a new coarse-tuning algorithm.",
+    "research_question": "The source of this problem",
+    "motivation": "to alleviate the source of this problem"
+  }
+}

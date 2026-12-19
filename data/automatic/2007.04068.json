@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2007.04068",
+  "doi": "10.1007/s13347-020-00405-8",
+  "title": "Decolonial AI: Decolonial Theory as Sociotechnical Foresight in Artificial Intelligence",
+  "year": 2020,
+  "venue": "Philosophy &amp; Technology",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "d231b1d01f412649d20bee23",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2007.04068v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2007.04068v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2007.04068",
+  "source_sha256": "d51d1de977b628557bdb21ac841764317d1ca085d3ed7ac2d4eebcb5fe14b76f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A critical approach to artificial intelligence.",
+    "motivation": "to understand and shape the ongoing advances in artificial intelligence",
+    "novelty": "A decolonial critical approach",
+    "key_insight": "a critical technical practice of AI",
+    "methodology": "A decolonial critical approach",
+    "key_findings": "A decolonial approach to AI"
+  }
+}

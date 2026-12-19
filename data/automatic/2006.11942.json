@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2006.11942",
+  "doi": null,
+  "title": "Generalisation Guarantees for Continual Learning with Orthogonal Gradient Descent",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "Mechanism",
+    "continual-learning",
+    "transferability-estimation"
+  ],
+  "paper_id": "82a63995a9f292b0fa214a38",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2006.11942v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2006.11942v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2006.11942",
+  "source_sha256": "d78117bb4986379ca656ab158b7eeca7653b01a890d48d7b159f726eda4c9da9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Continual Learning with OGD",
+    "research_question": "Continual Learning algorithms in the Neural Tangent Kernel regime",
+    "motivation": "to tackle the challenge of Catastrophic Forgetting"
+  }
+}

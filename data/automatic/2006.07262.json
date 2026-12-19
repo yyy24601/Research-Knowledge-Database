@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2006.07262",
+  "doi": null,
+  "title": "A Brief Look at Generalization in Visual Meta-Reinforcement Learning",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "883e0d72bcd003a3cdab6c6d",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2006.07262v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2006.07262v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2006.07262",
+  "source_sha256": "88c15efb19f5992fab5ba75139f226ad5fdbc7a37a56f6f7f0194d7e407b09c8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We evaluate the generalization performance of meta-reinforcement learning algorithms by leveraging high-dimensional, procedurally generated environments.",
+    "research_problem": "meta-reinforcement learning algorithms",
+    "research_question": "meta-reinforcement learning algorithms",
+    "motivation": "to generalize and scale",
+    "novelty": "A meta-reinforcement learning algorithm that can both generalize and scale",
+    "key_insight": "meta-reinforcement learning algorithms",
+    "contributions": "meta-reinforcement learning algorithms",
+    "methodology": "meta-reinforcement learning algorithms"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2007.02523",
+  "doi": null,
+  "title": "Covariate Distribution Aware Meta-learning",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "fd8fa6bb94b1643709018a6c",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2007.02523v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2007.02523v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2007.02523",
+  "source_sha256": "7abd2219b3a93baa6288d9e6aaf90230e3bbd619b814898a282c99dbf519d9bd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve gradient-based meta-learners",
+    "methodology": "A computationally feasible meta-learning algorithm"
+  }
+}

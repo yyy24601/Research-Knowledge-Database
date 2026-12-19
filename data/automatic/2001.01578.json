@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2001.01578",
+  "doi": null,
+  "title": "Dissecting Catastrophic Forgetting in Continual Learning by Deep Visualization",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "f6bb28188d3bdaa1b065e9eb",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2001.01578v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2001.01578v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2001.01578",
+  "source_sha256": "76f867626df03e075a94a36ca321e699bfa95970cda05e96d0d71e31bc8c9283",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to dissect catastrophic forgetting",
+    "novelty": "The effectiveness of our technique"
+  }
+}

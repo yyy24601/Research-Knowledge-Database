@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2009.04891",
+  "doi": null,
+  "title": "Meta-Learning with Sparse Experience Replay for Lifelong Language Learning",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "compression",
+    "replay"
+  ],
+  "paper_id": "e1c7267806505eb4fd8fa36b",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2009.04891v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2009.04891v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2009.04891",
+  "source_sha256": "cf900664e3f56552c97fef61a4ec3362f124f3dc0f6b43304d937f4e993d98e5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Lifelong learning of language tasks"
+  }
+}

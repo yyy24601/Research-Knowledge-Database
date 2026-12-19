@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2010.00784",
+  "doi": null,
+  "title": "An Empirical Investigation Towards Efficient Multi-Domain Language Model Pre-training",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "foundation-model"
+  ],
+  "paper_id": "eec4fe028e1370c81e5b5315",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2010.00784v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2010.00784v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2010.00784",
+  "source_sha256": "2d28187a4c6c668b793d7363e57806c78a13c7fd701f0198b7568e056acaa927",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a method to mitigate catastrophic forgetting in large language models by utilizing elastic weight consolidation and experience replay methods.",
+    "research_question": "We conduct an empirical investigation into known methods to mitigate catastrophic forgetting",
+    "novelty": "We conduct an empirical investigation into known methods to mitigate catastrophic forgetting",
+    "conclusion": "We conduct an empirical investigation into known methods to mitigate catastrophic forgetting",
+    "research_gap": "We conduct an empirical investigation into known methods to mitigate catastrophic forgetting",
+    "key_insight": "We conduct an empirical investigation into known methods to mitigate catastrophic forgetting",
+    "contributions": "We conduct an empirical investigation into known methods to mitigate catastrophic forgetting",
+    "key_findings": "We conduct an empirical investigation into known methods to mitigate catastrophic forgetting"
+  }
+}

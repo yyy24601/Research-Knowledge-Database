@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2005.04167",
+  "doi": "10.1145/3407197.3407213",
+  "title": "Continuous Learning in a Single-Incremental-Task Scenario with Spike Features",
+  "year": 2020,
+  "venue": "International Conference on Neuromorphic Systems",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "dcd85413c06c54a956780c8d",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2005.04167v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2005.04167v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2005.04167",
+  "source_sha256": "5f1e0dc3e1be57e96686b8eb7c4246d4d840d614f2d2bc309f846ef049efa7f2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "Immunize the network against catastrophic forgetting",
+    "conclusion": "Immunize the network against catastrophic forgetting",
+    "contributions": "Immunize the network against catastrophic forgetting",
+    "methodology": "bio-inspired Spike Timing Dependent Plasticity"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2004.14774",
+  "doi": null,
+  "title": "IROS 2019 Lifelong Robotic Vision Challenge -- Lifelong Object Recognition Report",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "ea876f843098c9d74c16c2fe",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2004.14774v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2004.14774v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2004.14774",
+  "source_sha256": "c35b9e5d9cd2d9bc60b25ff8db6cd35e1cfe251929705f6ad1a1d27d9d3587fd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "IROS 2019-Lifelong Robotic Vision Competition (Lifelong Object Recognition Challenge)",
+    "motivation": "to drive lifelong/continual learning research and application in robotic vision domain",
+    "conclusion": "IROS 2019-Lifelong Robotic Vision Competition"
+  }
+}

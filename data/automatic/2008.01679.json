@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2008.01679",
+  "doi": null,
+  "title": "Applying Incremental Deep Neural Networks-based Posture Recognition Model for Injury Risk Assessment in Construction",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "f818ba9af3665834114c3b80",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2008.01679v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2008.01679v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2008.01679",
+  "source_sha256": "9e0c236d368cc250655fa88f5388a18c5f65738296af4f5bce59621735f1720e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel incremental Convolutional Long Short-Term Memory model for assessing awkward postures in construction.",
+    "research_problem": "Achieving high recognition performance under personalized and generalized learning",
+    "research_question": "Achieving high recognition performance under personalized and generalized modeling",
+    "motivation": "Achieved high recognition performance under personalized and generalized modeling.",
+    "novelty": "Achieved high recognition performance under personalized and generalized modeling.",
+    "conclusion": "A novel incremental Convolutional Long Short-Term Memory model with shallow convolutional layers achieves high recognition performance under personalized and generalized modeling.",
+    "research_gap": "Achieving high recognition performance under personalized and generalized learning",
+    "key_insight": "A novel incremental Convolutional Long Short-Term Memory model for assessing Musculoskeletal Disorders",
+    "contributions": "Achieving high recognition performance under personalized and generalized learning",
+    "methodology": "A incremental Convolutional Long Short-Term Memory model",
+    "key_findings": "Achieving high recognition performance under personalized and generalized learning"
+  }
+}

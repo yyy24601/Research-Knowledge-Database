@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2006.12061",
+  "doi": null,
+  "title": "Object Tracking through Residual and Dense LSTMs",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "e3f0932fde8b5a12f23918fa",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2006.12061v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2006.12061v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2006.12061",
+  "source_sha256": "f22d0d5f6288deb7025827376eb71cefb196b592ea74f7661c01f2bf79d9c278",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A new approach to deep learning-based trackers",
+    "motivation": "enhancing the robustness of other trackers",
+    "contributions": "enhancing the robustness of other trackers"
+  }
+}

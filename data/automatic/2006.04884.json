@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2006.04884",
+  "doi": null,
+  "title": "On the Stability of Fine-tuning BERT: Misconceptions, Explanations, and Strong Baselines",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "df3dab998ec408714162a288",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2006.04884v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2006.04884v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2006.04884",
+  "source_sha256": "0f5f3fcda4c078e51b646f4baf5ebb28e97fa26032594767fc586a54eb51c6ce",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Fine-tuning BERT-based models",
+    "motivation": "to prove that fine-tuning BERT-based models are stable",
+    "key_insight": "bert-stable-fine-tuning"
+  }
+}

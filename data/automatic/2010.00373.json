@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2010.00373",
+  "doi": null,
+  "title": "Task Agnostic Continual Learning Using Online Variational Bayes with Fixed-Point Updates",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD",
+    "continual-learning"
+  ],
+  "paper_id": "d68e76b177045e3b1c653fbf",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2010.00373v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2010.00373v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2010.00373",
+  "source_sha256": "cef237106e4037331a5e82163555728bd50afd503d3ebd504ddf6eb51ab44086",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to approximate the online Bayes update to the weights posterior",
+    "key_findings": "We aim to approximate the online Bayes update to the weights posterior"
+  }
+}

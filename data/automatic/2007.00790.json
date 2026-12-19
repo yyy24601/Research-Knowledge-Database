@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2007.00790",
+  "doi": null,
+  "title": "Incremental Bayesian tensor learning for structural monitoring data imputation and response forecasting",
+  "year": 2020,
+  "venue": "arXiv",
+  "ccf": null,
+  "icore": null,
+  "topics": [
+    "CLRD"
+  ],
+  "paper_id": "d2083c5b574eaaa28b9ad6bb",
+  "source_catalog_revision": "f39eaa8153a4e05d7b48aa3cad60ce4ceb770fd7",
+  "source_url": "https://arxiv.org/abs/2007.00790v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2007.00790v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2007.00790",
+  "source_sha256": "80386aecd96786af5ec3f4608c91a1e0f2ad18808f6164d176392d8e4e5eda24",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A Bayesian tensor learning method for spatial missing data reconstruction and forecasting of structural response.",
+    "research_problem": "A Bayesian tensor learning method for reconstruction of spatiotemporal missing data in structural health monitoring",
+    "motivation": "A probabilistic tensor learning method for spatial missing data imputation",
+    "novelty": "A Bayesian tensor learning method for reconstruction of spatiotemporal missing data in structural health monitoring",
+    "conclusion": "A Bayesian tensor learning method for reconstruction of spatiotemporal missing data in structural health monitoring",
+    "key_insight": "A Bayesian tensor learning method for reconstruction of spatiotemporal missing data in structural health monitoring",
+    "contributions": "A Bayesian tensor learning method for reconstruction of spatiotemporal missing data in structural health monitoring",
+    "methodology": "A probabilistic tensor learning method for reconstruction of spatiotemporal missing data in structural health monitoring",
+    "key_findings": "A Bayesian tensor learning method for reconstruction of spatiotemporal missing data in structural health monitoring"
+  }
+}
