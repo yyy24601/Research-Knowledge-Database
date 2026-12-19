@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2603.04073",
+  "doi": null,
+  "title": "Swimming Under Constraints: A Safe Reinforcement Learning Framework for Quadrupedal Bio-Inspired Propulsion",
+  "year": 2026,
+  "venue": "ICRA",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "4a0fbbc7658b05beada1bd00",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.04073v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.04073v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.04073",
+  "source_sha256": "ff741aee4f661cbb8295f2e4573ce992f109f082c58486d2bed19141565482f0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "ACPPO-PID is a constrained optimization problem that maximizes forward thrust while minimizing destabilizing forces",
+    "novelty": "Accelerated Constrained Proximal Policy Optimization with a PID-regulated Lagrange multiplier",
+    "conclusion": "Accelerated Constrained Proximal Policy Optimization with a PID-Regulated Lagrange Multiplier",
+    "key_insight": "Accelerated Constrained Proximal Policy Optimization with a PID-regulated Lagrange multiplier",
+    "contributions": "Accelerated Constrained Proximal Policy Optimization with a PID-Regulated Lagrange Multiplier",
+    "key_findings": "Improved thrust efficiency, reduced destabilizing forces, and faster convergence"
+  }
+}

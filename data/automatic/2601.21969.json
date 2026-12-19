@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2601.21969",
+  "doi": null,
+  "title": "Token-Guard: Towards Token-Level Hallucination Control via Self-Checking Decoding",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "4395d29a4f872ba31518d118",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.21969v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.21969v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.21969",
+  "source_sha256": "6dc500331cbbb0869fa6c1430711e9ae98bbd4d3b9c0f10c1b38bcbd6411e1cd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Token-Guard is a token-level hallucination control method based on self-checking decoding.",
+    "conclusion": "Token-Guard significantly reduces hallucinations and improves generation accuracy",
+    "key_findings": "Token-Guard significantly reduces hallucinations and improves generation accuracy"
+  }
+}

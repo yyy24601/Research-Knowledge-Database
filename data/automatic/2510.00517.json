@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2510.00517",
+  "doi": null,
+  "title": "Understanding Sensitivity of Differential Attention through the Lens of Adversarial Robustness",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "gradient-conflict"
+  ],
+  "paper_id": "42fe850279665f0e9edd6a08",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2510.00517v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.00517v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.00517",
+  "source_sha256": "76a577e4c16c80d6928c769865e6e0b9035aee70f75b7e57a334fcf51b5b9d55",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a structural fragility of differential attention, which is a key driver of sensitivity amplification."
+  }
+}

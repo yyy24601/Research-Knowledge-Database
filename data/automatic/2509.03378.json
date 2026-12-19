@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2509.03378",
+  "doi": null,
+  "title": "Understanding and Improving Shampoo and SOAP via Kullback-Leibler Minimization",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "covariance-estimation"
+  ],
+  "paper_id": "45b8a7ff4ffd5ad933a1afa6",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2509.03378v10",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.03378v10",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.03378",
+  "source_sha256": "cf87160684865dde2212fc6667452bf629ce30cf41533e4ace44632b564fbcc9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a Kullback-Leibler-based approach to covariance estimation that outperforms SOAP and SOAP in NN pre-training.",
+    "research_problem": "KL-Shampoo/KL-SOAP",
+    "motivation": "to improve the performance of Shampoo and SOAP",
+    "novelty": "KL-Shampoo consistently outperforms SOAP, Shampoo, and even KL-SOAP",
+    "conclusion": "KL-Shampoo consistently outperforms SOAP, Shampoo, and even KL-SOAP",
+    "research_gap": "Kullback-Leibler divergence minimization",
+    "key_insight": "Kullback-Leibler divergence minimization",
+    "contributions": "KL-Shampoo consistently outperforms SOAP, Shampoo, and even KL-SOAP",
+    "methodology": "Kullback-Leibler (KL) divergence minimization",
+    "key_findings": "KL-Shampoo consistently outperforms SOAP, Shampoo, and even KL-SOAP"
+  }
+}

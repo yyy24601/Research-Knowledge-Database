@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2602.00528",
+  "doi": null,
+  "title": "How Far Are LLMs from Professional Poker Players? Revisiting Game-Theoretic Reasoning with Agentic Tool Use",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "46066d8ca194176c8e017afd",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.00528v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.00528v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.00528",
+  "source_sha256": "4448fe82c1f3519d72459836701be142bc870e1ed47d1ccdcf93e3812c48a25c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A systematic study of Large Language Models in multiple realistic poker tasks",
+    "research_question": "A systematic study of Large Language Models in multiple realistic poker tasks",
+    "motivation": "A tool-integrated reasoning framework",
+    "contributions": "A systematic study of Large Language Models in multiple realistic poker tasks"
+  }
+}

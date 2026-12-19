@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2509.08660",
+  "doi": null,
+  "title": "Replicable Reinforcement Learning with Linear Function Approximation",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "covariance-estimation"
+  ],
+  "paper_id": "46d069005b0adf93ddb0392a",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2509.08660v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2509.08660v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2509.08660",
+  "source_sha256": "5ebcc5230fd80ab4b4b3f15122723e989d53555dcf487833c70aaec807ce7118",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose two efficient algorithms for linear Markov decision processes in both generative model and episodic settings.",
+    "research_problem": "Replication of experimental results",
+    "motivation": "to improve the accuracy of neural algorithms",
+    "novelty": "Provably efficient replicable RL algorithms for linear Markov decision processes",
+    "contributions": "Provably replicable algorithms for linear Markov decision processes",
+    "methodology": "Replicable algorithms for linear Markov decision processes",
+    "key_findings": "Provably efficient replicable RL algorithms for linear Markov decision processes"
+  }
+}

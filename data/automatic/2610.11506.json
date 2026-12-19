@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2610.11506",
+  "doi": null,
+  "title": "Compactness and Consistency: A Conjoint Framework for Deep Graph Clustering",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "455d359228a987a861be2aff",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2610.11506v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2610.11506v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2610.11506",
+  "source_sha256": "60c2623b10f0239f0f53aced57b4961f30a2eedc865090faed6c728611f91429",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To address redundancy and noise in graph data",
+    "contributions": "CoCo captures compactness and consistency in learned node representations for deep graph clustering"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2601.22580",
+  "doi": null,
+  "title": "SpanNorm: Reconciling Training Stability and Performance in Deep Transformers",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "4394ca9c8c9f19afb7cc46bc",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.22580v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.22580v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.22580",
+  "source_sha256": "207d2ad803f316d30c8d84e1a36958dd77229f19aac99693e6f9cb4047994864",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose SpanNorm, a novel technique designed to resolve the dilemma of training deep Transformer architectures."
+  }
+}

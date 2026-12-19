@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2606.02280",
+  "doi": null,
+  "title": "Dynamics Are Learned, Not Told: Semi-Supervised Discovery of Latent Dynamics Geometries For Zero-Shot Policy Adaptation",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "43151527e90890af02df8f24",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.02280v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.02280v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.02280",
+  "source_sha256": "4f3bbde4ce851ed0d1e4d4fb5ecd320f381bf48f136095c8670b7dd56ad26666",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A principled mechanism for robust adaptation",
+    "key_insight": "A principled mechanism for robust adaptation"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2602.01103",
+  "doi": null,
+  "title": "Probing RLVR training instability through the lens of objective-level hacking",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "expert-routing",
+    "reinforcement-learning"
+  ],
+  "paper_id": "43224b15b4e5149bf96818b2",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.01103v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.01103v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.01103",
+  "source_sha256": "d29797023b1be3f2aaa910182da55917be0ad3ef3c1690937b0b081668e02569",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "The training dynamics underlying instabilities in Mixture-of-Experts models",
+    "motivation": "to understand training instability",
+    "contributions": "Learning instability through objective-level hacking"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2607.08475",
+  "doi": null,
+  "title": "Frequency-Domain Multi-Modality Transportation Modeling",
+  "year": 2026,
+  "venue": "KDD",
+  "ccf": null,
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "transfer-learning"
+  ],
+  "paper_id": "45ade608f0c6ac43ff7447c6",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2607.08475v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2607.08475v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2607.08475",
+  "source_sha256": "508b8f4d59f007ad8c111b50d39cc79f12f7fd0a12f959afa182e27de9311e2e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Accurate multi-modality transportation forecasting",
+    "research_question": "Accurate multi-modality transportation forecasting",
+    "motivation": "to overcome the limitations of time domain modeling",
+    "novelty": "Frequency-Domain Multi-Modality modeling",
+    "conclusion": "Frequency-Domain Multi-Modality modeling",
+    "research_gap": "Accurate multi-modality transportation forecasting remains challenging",
+    "key_insight": "Frequency-Domain Multi-Modality modeling",
+    "contributions": "Frequency-Domain Multi-Modality modeling",
+    "methodology": "Frequency-Domain Multi-Modality modeling",
+    "key_findings": "Frequency-Domain Multi-Modality modeling"
+  }
+}

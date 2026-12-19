@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2601.19928",
+  "doi": null,
+  "title": "Towards a Mechanistic Understanding of Large Reasoning Models: A Survey of Training, Inference, and Failures",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "44748f46ba29ad589f2f040d",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.19928v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.19928v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.19928",
+  "source_sha256": "de06eec2355dbdd24af7d16b90f868ea358201189e6947cf7f70eb33e96cc345",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A comprehensive survey of the mechanistic understanding of Large Reasoning Models.",
+    "research_question": "The internal mechanisms driving Large Reasoning Models",
+    "motivation": "to bridge the gap between black-box performance and mechanistic transparency",
+    "conclusion": "The mechanistic understanding of Large Reasoning Models",
+    "contributions": "Mechanistic understanding of Large Reasoning Models"
+  }
+}

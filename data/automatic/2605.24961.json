@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2605.24961",
+  "doi": null,
+  "title": "MedMamba: Multi-View State Space Models with Adaptive Graph Learning for Medical Time Series Classification",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "43ae4616e3c09e6e90b31cf6",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.24961v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.24961v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.24961",
+  "source_sha256": "6cf15e7597c815c8c087237bb80c150cfc58a78d4267e61624ae74384b99ede6",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to address state space models with domain-specific inductive biases"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2603.14219",
+  "doi": null,
+  "title": "Safety-Potential Pruning for Enhancing Safety Prompts Against VLM Jailbreaking Without Retraining",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-compression"
+  ],
+  "paper_id": "43d5300843ab4d9183da1618",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.14219v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.14219v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.14219",
+  "source_sha256": "6e4432bad740fad0b7113a4fc8c9d392f591c3f1e472fea7a3643ca0a2e67138",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Safety-Potential Pruning is a one-shot pruning framework that amplifies safety-relevant activations without additional retraining."
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2602.02250",
+  "doi": null,
+  "title": "Well-Posed KL-Regularized Control via Wasserstein and Kalman-Wasserstein KL Divergences",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "495127f161c2420dcabfa0b0",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.02250v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.02250v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.02250",
+  "source_sha256": "d0ad5e4cae04af6658f7c5910b9dff46023d3119244d9fad602728f5b3408408",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Kullback-Leibler divergence regularization",
+    "methodology": "A unified information-geometric framework"
+  }
+}

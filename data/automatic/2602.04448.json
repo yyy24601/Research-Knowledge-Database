@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2602.04448",
+  "doi": null,
+  "title": "Routing-Aware Safety Alignment for Mixture-of-Experts Models",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "49e00cf260d62eaca1e304b5",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.04448v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.04448v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.04448",
+  "source_sha256": "3aa2a64c8b8625cf7a315d731c505cebfee0fc69664b8850cca5a6eb1aa70ee7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To address unique challenges for safety alignment due to their sparse routing mechanisms"
+  }
+}

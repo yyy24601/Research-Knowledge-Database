@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2605.15081",
+  "doi": null,
+  "title": "ML-Embed: Inclusive and Efficient Embeddings for a Multilingual World",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-learning"
+  ],
+  "paper_id": "49bd398609ca272efab2cc46",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.15081v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.15081v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.15081",
+  "source_sha256": "908326c18f0b0db4cc3fb85d13dea0fb456b3f47d2d38f40b08892341bfbd324",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We develop a new framework for 3-Dimensional Matryoshka Learning (ML-ML) that addresses the computational challenge with comprehensive efficiency across the model lifecycle.",
+    "motivation": "to dismantle the three critical barriers"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2605.04847",
+  "doi": null,
+  "title": "Quantile-Free Uncertainty Quantification in Graph Neural Networks",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "46c82c74256e218c0fdf727e",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.04847v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.04847v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.04847",
+  "source_sha256": "19757d055ed3c862bd9f25bacb64959c0f7db9577cbc861269a9708bbd24c077",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a framework that decouples prediction and uncertainty, and decouples coverage and interval width without requiring quantile inputs or post-processing.",
+    "research_problem": "Uncertainty quantification in graph neural networks",
+    "research_question": "Quantile-free Prediction Interval GNN",
+    "motivation": "To improve the accuracy and robustness of graph neural networks",
+    "novelty": "Quantile-free Prediction Interval GNN",
+    "research_gap": "Quantile-free Prediction Interval GNN",
+    "key_insight": "Quantile-free Prediction Interval GNN",
+    "contributions": "Quantile-free Prediction Interval GNN",
+    "methodology": "Quantile-free Prediction Interval GNN",
+    "key_findings": "Quantile-free Prediction Interval GNN"
+  }
+}

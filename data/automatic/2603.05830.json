@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2603.05830",
+  "doi": null,
+  "title": "OpenHEART: Opening Heterogeneous Articulated Objects with a Legged Manipulator",
+  "year": 2026,
+  "venue": "ICRA",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization",
+    "reinforcement-learning"
+  ],
+  "paper_id": "45e4e5da19ceb0b62dbbe747",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.05830v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.05830v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.05830",
+  "source_sha256": "f1cd3a71378365dd141bbc001c115027fcd311667a0a9dfad3db8550bc8516ad",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve cross-domain generalization",
+    "methodology": "Sampling-based Abstracted Feature Extraction"
+  }
+}

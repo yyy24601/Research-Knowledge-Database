@@ -1,0 +1,34 @@
+{
+  "arxiv_id": "2606.10153",
+  "doi": null,
+  "title": "Compositional Generative Modeling from Decentralized Data",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "expert-routing",
+    "federated-learning"
+  ],
+  "paper_id": "48b0ef011bb128b1db8d35a3",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.10153v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.10153v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.10153",
+  "source_sha256": "e0fb6aa51886d0cd28875137120a0161739888257ff197162e7544f1d9edacf0",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Decentralized Compositional Flow Matching",
+    "motivation": "to bridge the gap",
+    "key_insight": "Decentralized Compositional Flow Matching",
+    "contributions": "Decentralized Compositional Flow Matching"
+  }
+}

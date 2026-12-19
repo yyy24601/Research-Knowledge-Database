@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2605.26956",
+  "doi": null,
+  "title": "LELA: An End-to-end LLM-based Entity Linking Framework with Zero-shot Domain Adaptation",
+  "year": 2026,
+  "venue": "IJCAI",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "46dbb2398b1d85c1059ba192",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2605.26956v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2605.26956v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2605.26956",
+  "source_sha256": "82b5594e51927e5a9adf6c2e0a4c357e5582db5f4eeb4e76d2b8d55b7aedf324",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to validate LELA's performance and robustness across diverse entity linking settings"
+  }
+}

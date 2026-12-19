@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2602.23214",
+  "doi": null,
+  "title": "Plug-and-Play Diffusion Meets ADMM: Dual-Variable Coupling for Robust Medical Image Reconstruction",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "45429bfdc6e5462b0c330427",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.23214v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.23214v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.23214",
+  "source_sha256": "81e8be78cf83f3ab981bf62b164599e12f2a7a2f40562099964d78fa06c4527d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Dual-Coupled PnP Diffusion",
+    "research_question": "Dual-Coupled PnP Diffusion",
+    "motivation": "Dual-Coupled PnP Diffusion",
+    "novelty": "Dual-Coupled PnP Diffusion",
+    "conclusion": "Dual-Coupled PnP Diffusion solves the problem of non-vanishing steady-state bias",
+    "key_insight": "Dual-Coupled PnP Diffusion",
+    "contributions": "Dual-Coupled PnP Diffusion",
+    "methodology": "Dual-Coupled PnP Diffusion",
+    "key_findings": "Dual-Coupled PnP Diffusion"
+  }
+}

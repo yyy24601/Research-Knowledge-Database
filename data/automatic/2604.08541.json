@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2604.08541",
+  "doi": null,
+  "title": "Seeing but Not Thinking: Routing Distraction in Multimodal Mixture-of-Experts",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "42ae70e6ff9b1de6afd2fe3d",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2604.08541v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.08541v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.08541",
+  "source_sha256": "9bcfc19f61ac16ddcca5f21fb92e09024f89b33adeda8cfbb31fd3930895128b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a routing-guided intervention method that enhances domain expert activation.",
+    "research_question": "We propose the Routing Distraction hypothesis.",
+    "motivation": "To validate the Routing Distraction hypothesis.",
+    "novelty": "We propose a routing-guided intervention method that enhances domain expert activation",
+    "research_gap": "We propose a routing-guided intervention method that enhances domain expert activation"
+  }
+}

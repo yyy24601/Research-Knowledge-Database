@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2603.07916",
+  "doi": null,
+  "title": "Rel-MOSS: Towards Imbalanced Relational Deep Learning on Relational Databases",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "49d5f2c5454d1a7f8c212a27",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.07916v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.07916v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.07916",
+  "source_sha256": "596c9455b8cb2623c9a6b1b4a538073d881b921f4b02224673e9bbdd6d7fa9a9",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a relation-centric minority synthetic over-sampling GNN for class imbalance in relational deep learning.",
+    "research_problem": "Class imbalance problem in relational databases",
+    "research_question": "Class imbalance problem in relational databases",
+    "motivation": "to fill a critical void in the current literature",
+    "novelty": "We propose a relation-centric minority synthetic over-sampling GNN (Rel-MOSS) for class imbalance in relational deep learning.",
+    "conclusion": "We propose a relation-centric minority synthetic over-sampling GNN for class imbalance in relational deep learning.",
+    "contributions": "We propose a relation-centric minority synthetic over-sampling GNN for class imbalance in relational deep learning",
+    "key_findings": "We propose a relation-centric minority synthetic over-sampling GNN (Rel-MOSS) for class imbalance in relational deep learning"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2602.01685",
+  "doi": null,
+  "title": "Semantic-aware Wasserstein Policy Regularization for Large Language Model Alignment",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "44bec19bdd750afb8a9bde37",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.01685v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.01685v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.01685",
+  "source_sha256": "e906ee57e8787c19910a8ee79786a4d5e46f00aa7da0c05ecdec7f2a72113e6a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose Wasserstein Policy Regularization (WPR), a semantic-aware regularization for reinforcement learning from human feedback framework based on the entropy-regularized Wasserstein distance.",
+    "motivation": "semantic-aware policy distances for alignment"
+  }
+}

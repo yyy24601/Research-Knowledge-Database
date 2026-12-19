@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2608.25824",
+  "doi": null,
+  "title": "Localize-Then-Decide Guarantees for LLM Judgments",
+  "year": 2026,
+  "venue": "EMNLP",
+  "ccf": "B",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "45c95a8dd9cc3bcabd261885",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2608.25824v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2608.25824v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2608.25824",
+  "source_sha256": "457f25dc657950b974c7206acbab6c4e4a1a730c685abb78a067d023cfebfa82",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A localize-then-decide framework for large language models.",
+    "research_problem": "Localize-Then-Decide framework",
+    "research_question": "Localize-Then-Decide framework",
+    "conclusion": "Localize-Then-Decide framework",
+    "key_findings": "Localize-Then-Decide framework"
+  }
+}

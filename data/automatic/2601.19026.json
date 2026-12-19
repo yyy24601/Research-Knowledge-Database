@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2601.19026",
+  "doi": null,
+  "title": "Is Finer Better? The Limits of Microscaling Formats in Large Language Models",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-compression"
+  ],
+  "paper_id": "42af8f6fd29e79b40e043112",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.19026v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.19026v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.19026",
+  "source_sha256": "ad322ed0c01ba8486a42894c23a3d191daaa54e85fa9dae06112dd0ad4271811",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "A surprising behavior associated with microscaling quantization",
+    "motivation": "A surprising behavior associated with microscaling quantization",
+    "novelty": "A surprising behavior associated with microscaling quantization",
+    "research_gap": "A surprising behavior associated with microscaling quantization",
+    "key_insight": "A surprising behavior associated with microscaling quantization",
+    "contributions": "A surprising behavior associated with microscaling quantization",
+    "methodology": "A surprising behavior associated with microscaling quantization",
+    "key_findings": "A surprising behavior associated with microscaling quantization"
+  }
+}

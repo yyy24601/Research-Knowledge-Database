@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2603.16662",
+  "doi": null,
+  "title": "Spectral Property-Driven Data Augmentation for Hyperspectral Single-Source Domain Generalization",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "44db47dba2040a75cd0248c6",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.16662v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.16662v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.16662",
+  "source_sha256": "ff696e63c9bbf4d6b3f6100f7eec547988b84ba64a15bd50506e16dbee94cb02",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A spectral property-driven data augmentation that explicitly accounts for the inherent properties of hyperspectral images.",
+    "research_problem": "Spectral property-driven data augmentation",
+    "research_question": "Spectral property-driven data augmentation",
+    "motivation": "Spectral property-driven data augmentation",
+    "novelty": "Spectral property-driven data augmentation",
+    "conclusion": "Spectral property-driven data augmentation (SPDDA) outperforms state-of-the-art methods",
+    "key_insight": "spectral property-driven data augmentation",
+    "contributions": "Spectral property-driven data augmentation",
+    "methodology": "spectral property-driven data augmentation",
+    "key_findings": "Spectral property-driven data augmentation"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2603.01221",
+  "doi": null,
+  "title": "Epistemic Gain, Aleatoric Cost: Uncertainty Decomposition in Multi-Agent Debate for Math Reasoning",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "reinforcement-learning",
+    "uncertainty-estimation"
+  ],
+  "paper_id": "46327fdddc510c8e9fae285b",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.01221v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.01221v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.01221",
+  "source_sha256": "8d10cc3145203ccf05ced454c0e2dfeca6710bd0a5c7e3560da1b145ab0de36f",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Bayesian uncertainty analysis for Multi-Agent Debate",
+    "motivation": "to improve reasoning and reducing hallucinations",
+    "key_insight": "Bayesian uncertainty analysis framework for Multi-Agent Debate",
+    "contributions": "Bayesian uncertainty analysis framework for Multi-Agent Debate",
+    "methodology": "Bayesian uncertainty analysis framework for Multi-Agent Debate",
+    "key_findings": "Bayesian uncertainty analysis framework for Multi-Agent Debate"
+  }
+}

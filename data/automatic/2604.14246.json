@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2604.14246",
+  "doi": null,
+  "title": "Awakening Dormant Experts:Counterfactual Routing to Mitigate MoE Hallucinations",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "497ecc011469fd578017be83",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2604.14246v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2604.14246v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2604.14246",
+  "source_sha256": "f4ccad9e2f99b78d7c79cf3475e8a14bc5aa463d3d8303671fb04472673bb7fd",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose Counterfactual Routing (CoR) to awaken dormant experts by introducing a training-free inference framework.",
+    "motivation": "To address this fragility stems from static Top-$k$ routing"
+  }
+}

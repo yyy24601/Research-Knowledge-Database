@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2602.20722",
+  "doi": null,
+  "title": "Buffer Matters: Unleashing the Power of Off-Policy Reinforcement Learning in Large Language Model Reasoning",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "44ba38b414f1aa3f7e9ff8e6",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.20722v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.20722v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.20722",
+  "source_sha256": "b3bb54f9dddebfeae6f452106a858197e0fa9a3440ba03c40eafc27a855ac5c3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Batch Adaptation Policy Optimization",
+    "research_question": "Batch Adaptation Policy Optimization",
+    "motivation": "to improve the data efficiency in large language models post-training",
+    "novelty": "Batch Adaptation Policy Optimization",
+    "research_gap": "Batch Adaptation Policy Optimization",
+    "key_insight": "Batch Adaptation Policy Optimization",
+    "contributions": "Batch Adaptation Policy Optimization",
+    "methodology": "Batch Adaptation Policy Optimization",
+    "key_findings": "Batch Adaptation Policy Optimization"
+  }
+}

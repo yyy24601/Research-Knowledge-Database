@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2506.01290",
+  "doi": null,
+  "title": "Rating Quality of Diverse Time Series Data by Meta-learning from LLM Judgment",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation",
+    "meta-learning"
+  ],
+  "paper_id": "46eae6fba9749d202d1cf2f0",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2506.01290v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.01290v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.01290",
+  "source_sha256": "3dcf6fd6e1270f49c795f732f645128b40435960a110f4ff0be4fe307cbfa3d2",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To improve the quality of time series data"
+  }
+}

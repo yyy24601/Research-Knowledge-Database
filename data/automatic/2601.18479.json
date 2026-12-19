@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2601.18479",
+  "doi": null,
+  "title": "Enhancing Control Policy Smoothness by Aligning Actions with Predictions from Preceding States",
+  "year": 2026,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "48d4869f7addd5d0da3829a8",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.18479v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.18479v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.18479",
+  "source_sha256": "01c9b7616c82197dbe90dbb9c3b1ccdc53d087d82cd33c9c4f5a1c3ad5c5e545",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Action Smoothing by Aligning Actions with Predictions from Preceding States",
+    "research_question": "Action Smoothing by Aligning Actions with Predictions from Preceding States",
+    "motivation": "Action Smoothing by Aligning Actions with Predictions from Preceding States",
+    "novelty": "Action Smoothing by Aligning Actions with Predictions from Preceding States",
+    "conclusion": "Action Smoothing by Aligning Actions with Predictions from Preceding States",
+    "research_gap": "Action Smoothing by Aligning Actions with Predictions from Preceding States",
+    "key_insight": "Action Smoothing by Aligning Actions with Predictions from Preceding States",
+    "contributions": "Action Smoothing by Aligning Actions with Predictions from Preceding States",
+    "methodology": "Action Smoothing by Aligning Actions with Predictions from Preceding States",
+    "key_findings": "Action Smoothing by Aligning Actions with Predictions from Preceding States"
+  }
+}

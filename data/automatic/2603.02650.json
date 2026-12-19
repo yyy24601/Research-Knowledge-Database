@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2603.02650",
+  "doi": null,
+  "title": "Improving Diffusion Planners by Self-Supervised Action Gating with Energies",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "43e5d56011d49c0a95836a9f",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.02650v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.02650v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.02650",
+  "source_sha256": "f724d38726061284baf8de6607f7d7dcb634ed19405679498f9765bcebf97478",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Self-supervised Action Gating with Energies",
+    "research_question": "Self-supervised Action Gating with Energies",
+    "motivation": "Self-supervised Action Gating with Energies",
+    "novelty": "Self-supervised Action Gating with Energies",
+    "conclusion": "Self-supervised Action Gating with Energies",
+    "research_gap": "Self-supervised Action Gating with Energies",
+    "key_insight": "Self-supervised Action Gating with Energies",
+    "contributions": "Self-supervised Action Gating with Energies",
+    "methodology": "Self-supervised Action Gating with Energies",
+    "key_findings": "Self-supervised Action Gating with Energies"
+  }
+}

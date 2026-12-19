@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2606.03435",
+  "doi": null,
+  "title": "CP-Agent: Context-Aware Multimodal Reasoning for Cellular Morphological Profiling under Chemical Perturbations",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-learning"
+  ],
+  "paper_id": "44078304f06d08bef26940d5",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2606.03435v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2606.03435v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2606.03435",
+  "source_sha256": "fcfe724a82056ec9fee036f46a74add79f6f3065f27751173953b5289f07956e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "CP-Agent is an agentic multimodal large language model that generates human-interpretable rationales for cell morphological changes under drug perturbations.",
+    "conclusion": "CP-Agent is a novel agentic multimodal large language model that can be used to generate rationales for cell morphological changes under drug perturbations."
+  }
+}

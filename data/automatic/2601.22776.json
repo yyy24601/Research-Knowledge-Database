@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2601.22776",
+  "doi": null,
+  "title": "TSPO: Breaking the Double Homogenization Dilemma in Multi-turn Search Policy Optimization",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "445e1b1b08267717786f3948",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.22776v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.22776v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.22776",
+  "source_sha256": "1496e67cae9b0c7579ab0067a31aba802127cd4843b5883488f878ed3704cebc",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a novel approach to optimization of large language models by introducing the First-Occurrence Latent Reward mechanism.",
+    "research_problem": "Turn-level Stage-aware Policy Optimization",
+    "research_question": "We propose Turn-level Stage-aware Policy Optimization (TSPO)",
+    "motivation": "to improve the performance of large language models",
+    "novelty": "TSPO significantly outperforms state-of-the-art baselines",
+    "conclusion": "We propose Turn-level Stage-aware Policy Optimization (TSPO)",
+    "key_insight": "Turn-level Stage-aware Policy Optimization",
+    "contributions": "Turn-level Stage-aware Policy Optimization",
+    "methodology": "Turn-level Stage-aware Policy Optimization"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2512.19941",
+  "doi": null,
+  "title": "Block-Recurrent Dynamics in Vision Transformers",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "4923a8385d99465f3d19e06a",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2512.19941v6",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2512.19941v6",
+  "source_provider": "arxiv",
+  "source_identifier": "2512.19941",
+  "source_sha256": "cd3ef78824cc3c697d688a5a518131683808628cfc141c32d136492a422f61f7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a compact recurrent program along ViT depth that allows for a low-complexity normative solution to the problem of recurrent architecture.",
+    "research_question": "We introduce the Block-Recurrent Hypothesis (BRH)",
+    "motivation": "A mechanistic account of Vision Transformers",
+    "novelty": "We propose a compact recurrent program that emerges along ViT depth",
+    "conclusion": "We propose a compact recurrent program that emerges along ViT depth",
+    "methodology": "A compact recurrent program emerges along ViT depth",
+    "key_findings": "A compact recurrent program emerges along ViT depth"
+  }
+}

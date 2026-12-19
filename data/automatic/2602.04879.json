@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2602.04879",
+  "doi": null,
+  "title": "Rethinking the Trust Region in LLM Reinforcement Learning",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "487a6f95a1a6e764956de100",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.04879v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.04879v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.04879",
+  "source_sha256": "ef161865f6151a7f020b66b4bb0113f3a12d6a67e9f2a9964825db2966814b8a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new approach to constraining policy updates based on a direct estimate of policy divergence.",
+    "research_problem": "Divergence Proximal Policy Optimization",
+    "research_question": "We propose Divergence Proximal Policy Optimization (DPPO)",
+    "motivation": "to improve training stability and efficiency",
+    "novelty": "DPPO achieves superior training stability and efficiency compared to existing methods",
+    "conclusion": "We propose Divergence Proximal Policy Optimization (DPPO)",
+    "key_insight": "Divergence Proximal Policy Optimization",
+    "contributions": "Divergence Proximal Policy Optimization",
+    "key_findings": "Divergence Proximal Policy Optimization"
+  }
+}

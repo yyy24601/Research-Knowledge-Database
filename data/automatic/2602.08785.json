@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2602.08785",
+  "doi": null,
+  "title": "A Graphop Analysis of Graph Neural Networks on Sparse Graphs: Generalization and Universal Approximation",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "graph-learning"
+  ],
+  "paper_id": "48d5d225d34d8944bd22cce0",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.08785v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.08785v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.08785",
+  "source_sha256": "92a77431999a609b5952635a6d4c70c94b59aa4f955b6f760d174f13fec44c5d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A unified approach to graph limit theory.",
+    "motivation": "to define a compact metric on the space of input graphs"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2602.08194",
+  "doi": null,
+  "title": "Dreaming in Code for Curriculum Learning in Open-Ended Worlds",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "reinforcement-learning"
+  ],
+  "paper_id": "4924c08f520f9b90f160f8d2",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.08194v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.08194v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.08194",
+  "source_sha256": "6d4745e5dd1230ad918d266c9baf9794c7540a1bbd99e3be45311755534c13f7",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose Dreaming in Code (DiCode), an unsupervised environment design framework in which foundation models synthesize executable environment code to scaffold learning toward increasing competence.",
+    "motivation": "To bridge competence gaps in open-ended learning"
+  }
+}

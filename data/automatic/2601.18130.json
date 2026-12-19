@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2601.18130",
+  "doi": null,
+  "title": "RouteMoA: Dynamic Routing without Pre-Inference Boosts Efficient Mixture-of-Agents",
+  "year": 2026,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "expert-routing"
+  ],
+  "paper_id": "47a12bc1014f88dc32674532",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2601.18130v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2601.18130v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2601.18130",
+  "source_sha256": "bcc10d89bfc76a3c8de37341ef13d54930f28c88f4f37b3b28485002cc4ec8de",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "RouteMoA is an efficient mixture-of-agents framework with dynamic routing.",
+    "motivation": "To improve LLM performance through layered collaboration",
+    "contributions": "RouteMoA outperforms MoA across varying tasks and model pool sizes"
+  }
+}

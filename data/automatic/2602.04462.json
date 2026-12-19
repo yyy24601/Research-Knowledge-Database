@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2602.04462",
+  "doi": null,
+  "title": "Temporal Slowness in Central Vision Drives Semantic Object Learning",
+  "year": 2026,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "4931330922fe581181f4d678",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.04462v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.04462v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.04462",
+  "source_sha256": "dd65adfdd452be8d653378c078b28d041cac9ee7e218bea21806652ded706c2c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A time-contrastive self-supervised learning model for semantic object representations from human-like visual experience.",
+    "novelty": "The central vision and slowness learning model improves the encoding of different facets of object semantics.",
+    "key_insight": "central vision and slowness learning"
+  }
+}

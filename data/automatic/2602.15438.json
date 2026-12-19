@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2602.15438",
+  "doi": null,
+  "title": "Logit Distance Bounds Representational Similarity",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-similarity"
+  ],
+  "paper_id": "49f9c41b2f1aa598e50aa657",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2602.15438v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2602.15438v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2602.15438",
+  "source_sha256": "eb580242c0b3d83f4bde3e1757970b975e604bb793e1c1fff9c7a08399680c9c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "conclusion": "Logit-distance distillation yields linear representational similarity and better preservation of linearly recoverable concepts",
+    "contributions": "Logit-distance distillation yields linear representational similarity",
+    "key_findings": "Logit-distance distillation yields linear representational similarity"
+  }
+}

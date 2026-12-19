@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2603.04114",
+  "doi": null,
+  "title": "Any2Any: Unified Arbitrary Modality Translation for Remote Sensing",
+  "year": 2026,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "representation-learning"
+  ],
+  "paper_id": "44b96804854b14947a7dc266",
+  "source_catalog_revision": "8dc15a0eaeb4dc59bbc0e4627a71603bac47625e",
+  "source_url": "https://arxiv.org/abs/2603.04114v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2603.04114v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2603.04114",
+  "source_sha256": "40484fedf2c21038e0c778936f325c41bde20b6bf1349076dcf5c21dc4390c3a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "A unified latent diffusion framework for multi-modal remote sensing",
+    "research_gap": "A unified latent diffusion framework for multi-modal remote sensing"
+  }
+}
