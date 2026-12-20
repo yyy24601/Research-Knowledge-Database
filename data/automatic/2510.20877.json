@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2510.20877",
+  "doi": null,
+  "title": "Multimodal Negative Learning",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "85c38720dcdcd1d2d882e5d0",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2510.20877v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.20877v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.20877",
+  "source_sha256": "3d58b4a64360d1f045f6153823565060c517dde55557dedb56f7e631b7612d25",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a new learning paradigm: \"Learning Not to be\" (Negative Learning) that uses the dominant modality to guide weak modalities to suppress non-target classes.",
+    "research_question": "Learning Not to be",
+    "motivation": "to address the challenge of modality imbalance",
+    "novelty": "Learning Not to be",
+    "conclusion": "We propose a new learning paradigm: \"Learning Not to be\" (Negative Learning)",
+    "contributions": "Learning Not to be",
+    "key_findings": "The empirical error of weak modalities is reduced by increasing the Unimodal Confidence Margin"
+  }
+}

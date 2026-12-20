@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2506.19752",
+  "doi": null,
+  "title": "On the necessity of adaptive regularisation:Optimal anytime online learning on $\\boldsymbol{\\ell_p}$-balls",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "8f466afc61f99f97081bbdf7",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2506.19752v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.19752v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.19752",
+  "source_sha256": "aeaf37caa3ba72ce2a7da0a5b390426a6bf9073e2df1c161a56f7102e969a022",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a convex optimization method for convex convex optimization on $ell_p$-balls in $mathbbRd$ for $p > 2$. We show",
+    "research_problem": "We study online convex optimization on $ell_p$-balls in $mathbbRd$ for $p > 2$. While always sub-linear, the optimal regret exhibits",
+    "research_question": "We study online convex optimization on $ell_p$-balls in $mathbbRd$ for $p > 2$. While always sub-linear, the optimal regret exhibits",
+    "conclusion": "We propose that FTRL with fixed non-adaptive regularisation is anytime optimal for all dimension regimes.",
+    "key_insight": "We propose that FTRL with fixed non-adaptive regularisation is anytime optimal for all dimension regimes.",
+    "methodology": "We study online convex optimization on $ell_p$-balls in $mathbbRd$ for $p > 2$. While always sub-linear, the optimal regret exhibits",
+    "key_findings": "We propose that FTRL with fixed non-adaptive regularisation is anytime optimal for all dimension regimes."
+  }
+}

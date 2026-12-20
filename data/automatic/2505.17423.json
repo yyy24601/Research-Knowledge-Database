@@ -1,0 +1,38 @@
+{
+  "arxiv_id": "2505.17423",
+  "doi": null,
+  "title": "VIBE: Annotation-Free Video-to-Text Information Bottleneck Evaluation for TL;DR",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "91723bda75217af63326dccd",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2505.17423v4",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.17423v4",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.17423",
+  "source_sha256": "f71314d5917370311e28d4c9c2eee10f115bbadd932daefa58e75af045ac73b3",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "Video-to-text Information Bottleneck Evaluation (VIBE) is an annotation-free method that scores visual caption evaluations using two metrics: grounding and utility.",
+    "research_problem": "Video-to-text Information Bottleneck Evaluation",
+    "research_question": "Video-to-text Information Bottleneck Evaluation",
+    "motivation": "to improve human decision-making",
+    "novelty": "Video-to-text Information Bottleneck Evaluation",
+    "conclusion": "Video-to-text Information Bottleneck Evaluation (VIBE)",
+    "key_insight": "Video-to-text Information Bottleneck Evaluation",
+    "contributions": "Video-to-text Information Bottleneck Evaluation",
+    "methodology": "Video-to-text Information Bottleneck Evaluation",
+    "key_findings": "Video-to-text Information Bottleneck Evaluation"
+  }
+}

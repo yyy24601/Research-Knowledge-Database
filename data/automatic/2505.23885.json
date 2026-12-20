@@ -1,0 +1,30 @@
+{
+  "arxiv_id": "2505.23885",
+  "doi": null,
+  "title": "OWL: Optimized Workforce Learning for General Multi-Agent Assistance in Real-World Task Automation",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "transfer-learning"
+  ],
+  "paper_id": "92cf96c1f80dbc68aa76457c",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2505.23885v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.23885v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.23885",
+  "source_sha256": "04e1310e6296db6e045831ec9ea2dc972791bf113b269a81eef322e1884de891",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to automate real-world tasks",
+    "contributions": "Workforce enables scalable generalization and modular domain transfer"
+  }
+}

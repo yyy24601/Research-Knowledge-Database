@@ -1,0 +1,32 @@
+{
+  "arxiv_id": "2505.05464",
+  "doi": null,
+  "title": "Bring Reason to Vision: Understanding Perception and Reasoning through Model Merging",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "849a1d6a207a3dce13297998",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2505.05464v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.05464v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.05464",
+  "source_sha256": "0069882481228ee52c99220a5e302e22905492b2223479b3f564e9f3a84ebd96",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose merging models across modalities to compose perception and reasoning through model merging.",
+    "research_problem": "Model merging allows the incorporation of perception and reasoning into Vision-Language Models",
+    "motivation": "to combine perception and reasoning",
+    "contributions": "a tool for multimodal integration and interpretation"
+  }
+}

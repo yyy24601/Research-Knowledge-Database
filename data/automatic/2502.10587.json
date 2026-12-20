@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2502.10587",
+  "doi": null,
+  "title": "Towards Self-Supervised Covariance Estimation in Deep Heteroscedastic Regression",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "covariance-estimation"
+  ],
+  "paper_id": "8458d0133a0c00c21d861009",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2502.10587v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.10587v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.10587",
+  "source_sha256": "3d6e2ccdd5b81a683693a00c0c0324c348e9c8a3a69d98b66503a04ea8208cb1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a self-supervised covariance estimation in deep heteroscedastic regression.",
+    "research_problem": "Self-supervised covariance estimation in deep heteroscedastic regression",
+    "novelty": "We propose a self-supervised covariance estimation in deep heteroscedastic regression.",
+    "conclusion": "We propose a self-supervised covariance estimation in deep heteroscedastic regression.",
+    "key_insight": "Self-supervised covariance estimation in deep heteroscedastic regression",
+    "contributions": "Self-supervised covariance estimation in deep heteroscedastic regression",
+    "methodology": "Self-supervised covariance estimation in deep heteroscedastic regression",
+    "key_findings": "We propose a self-supervised covariance estimation in deep heteroscedastic regression."
+  }
+}

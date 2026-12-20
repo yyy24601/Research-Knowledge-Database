@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2502.19718",
+  "doi": null,
+  "title": "Learning Mask Invariant Mutual Information for Masked Image Modeling",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "8ff31ac86ef4a4e59716a6c0",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2502.19718v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.19718v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.19718",
+  "source_sha256": "55a596607756dc9379e4e88f40975c9d8881a44f4c235c605731240b7d28eecb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve MAE performance"
+  }
+}

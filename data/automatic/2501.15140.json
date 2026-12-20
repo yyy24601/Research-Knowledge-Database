@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2501.15140",
+  "doi": null,
+  "title": "Analyzing and Boosting the Power of Fine-Grained Visual Recognition for Multi-modal Large Language Models",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "self-supervised-learning"
+  ],
+  "paper_id": "8f7bd5e8f46a6e4e793bd7e9",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2501.15140v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.15140v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.15140",
+  "source_sha256": "c45ab6850182694f36b76eed67a8f8b0cedf47f95287f429b63c0c9ba710117e",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_question": "We revisit three quintessential capabilities of MLLMs for fine-grained visual recognition",
+    "motivation": "to improve the model's FGVR capability",
+    "key_findings": "Finedefics outperforms existing MLLMs of comparable parameter sizes"
+  }
+}

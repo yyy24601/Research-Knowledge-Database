@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2502.06164",
+  "doi": null,
+  "title": "Functional Complexity-adaptive Temporal Tensor Decomposition",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "bayesian-learning"
+  ],
+  "paper_id": "8cada6e45285009bafe6587b",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2502.06164v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.06164v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.06164",
+  "source_sha256": "8dc58df3f83e0e6dd55d9f3d9f6813d1ea47d98ce06c0b35bd8d7fe1bfd2742d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose functional underlineComplexity-underlineAdaptive underlineTemporal underlineTensor dunder",
+    "research_question": "We propose functional underlineComplexity-underlineAdaptive underlineTemporal underlineTensor dunder",
+    "motivation": "To address the challenge of self-adapting model complexity",
+    "novelty": "We propose functional underlineComplexity-underlineAdaptive underlineTemporal underlineTensor dunder",
+    "conclusion": "We propose functional underlineComplexity-underlineAdaptive underlineTemporal underlineTensor dunder",
+    "key_insight": "functional underlineComplexity-underlineAdaptive underlineTemporal underlineTensor dunderline",
+    "key_findings": "We propose functional underlineComplexity-underlineAdaptive underlineTemporal underlineTensor dunder"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2510.14387",
+  "doi": null,
+  "title": "Can MLLMs Absorb Math Reasoning Abilities from LLMs as Free Lunch?",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "model-merging"
+  ],
+  "paper_id": "860905791c2f27b70e2b8931",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2510.14387v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.14387v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.14387",
+  "source_sha256": "b9d5d02e142cc14a1309e68259c16696332a143618046f32de448b84598b765b",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to improve the math reasoning ability of multi-modal LLMs without compromising their other capabilities"
+  }
+}

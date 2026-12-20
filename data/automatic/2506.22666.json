@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2506.22666",
+  "doi": null,
+  "title": "VERA: Variational Inference Framework for Jailbreaking Large Language Models",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "bayesian-learning"
+  ],
+  "paper_id": "8b79724f408e32c1642bac69",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2506.22666v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.22666v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.22666",
+  "source_sha256": "dc03b4ca721f1a109f9bf70db82fe4fabf8ecd3748029ce868583039e897e49c",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "VERA: Variational infErence fRamework for jAilbreaking",
+    "research_problem": "VERA: Variational infErence fRamework for jAilbreaking",
+    "research_question": "VERA: Variational infErence fRamework for jAilbreaking",
+    "motivation": "VERA: Variational infErence fRamework for jAilbreaking",
+    "novelty": "VERA: Variational infErence fRamework for jAilbreaking",
+    "conclusion": "VERA: Variational infErence fRamework for jAilbreaking",
+    "research_gap": "VERA: Variational infErence fRamework for jAilbreaking",
+    "key_insight": "VERA: Variational infErence fRamework for jAilbreaking",
+    "contributions": "VERA: Variational infErence fRamework for jAilbreaking",
+    "methodology": "VERA: Variational infErence fRamework for jAilbreaking",
+    "key_findings": "VERA: Variational infErence fRamework for jAilbreaking"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "arxiv_id": "2505.07525",
+  "doi": null,
+  "title": "Adaptive Latent-Space Constraints in Personalized Federated Learning",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "federated-learning"
+  ],
+  "paper_id": "8eb29659e1e47d4a0298f0f4",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2505.07525v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2505.07525v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2505.07525",
+  "source_sha256": "ce03b9158ad8bb9b12b3ac13f851e21fd96ae11fdb51b10a79baefe0f8caf733",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A state-of-the-art technique for distributed data heterogeneity.",
+    "research_question": "The effectiveness of theoretically supported, adaptive MMD measures in pFL",
+    "motivation": "to improve model performance",
+    "novelty": "Adaptive MMD measures in personalized FL",
+    "conclusion": "The effectiveness of adaptive MMD measures in personalized FL",
+    "contributions": "The effectiveness of adaptive MMD measures in personalized FL",
+    "key_findings": "The effectiveness of adaptive MMD measures in personalized FL"
+  }
+}

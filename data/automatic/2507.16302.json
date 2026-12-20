@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2507.16302",
+  "doi": null,
+  "title": "Towards Resilient Safety-driven Unlearning for Diffusion Models against Downstream Fine-tuning",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "8c3d2608dfb567d8bb5a0cb9",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2507.16302v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.16302v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.16302",
+  "source_sha256": "39b1344240774ac7f09793d8706531d5069e065bc8c31316421155f72d826cb5",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "To mitigate model toxicity"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2510.17103",
+  "doi": null,
+  "title": "Adapting to Stochastic and Adversarial Losses in Episodic MDPs with Aggregate Bandit Feedback",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "8c23ec75344ef097c4f65a8f",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2510.17103v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.17103v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.17103",
+  "source_sha256": "0864c28af3ac20615fee5d5b9bc38382bbaed3a8e3410fd9c27eab0424065dcb",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose the first best-of-both-worlds algorithms for finite-horizon episodic Markov decision processes with aggregate bandit feedback."
+  }
+}

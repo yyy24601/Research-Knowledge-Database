@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2506.13406",
+  "doi": null,
+  "title": "CALM: Consensus-Aware Localized Merging for Multi-Task Learning",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "model-merging",
+    "multi-task-learning"
+  ],
+  "paper_id": "8f582bec93829220c5727ef3",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2506.13406v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.13406v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.13406",
+  "source_sha256": "ed2fa3e69a85c617f0e53b47f4d82f235c81a6a3f6c75bdb13ecb9552797f7f1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A Consensus-Aware Localized Merging method which incorporates localized information aligned with global task consensus.",
+    "research_problem": "Consensus-Aware Localized Merging",
+    "research_question": "Consensus-Aware Localized Merging",
+    "novelty": "Consensus-Aware Localized Merging",
+    "conclusion": "Consensus-Aware Localized Merging",
+    "research_gap": "Consensus-Aware Localized Merging",
+    "key_insight": "Consensus-Aware Localized Merging",
+    "contributions": "Consensus-Aware Localized Merging",
+    "methodology": "Consensus-Aware Localized Merging",
+    "key_findings": "Consensus-Aware Localized Merging"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2502.04040",
+  "doi": null,
+  "title": "Safety Reasoning with Guidelines",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-adaptation"
+  ],
+  "paper_id": "84dcea1b8d63c97f97230687",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2502.04040v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.04040v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.04040",
+  "source_sha256": "37bcf25119d92ecc33c0a6d7f321c3effa87a4bd302d356f6a0e84b18d03c030",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a training model to perform safety reasoning for each query.",
+    "research_question": "Whether OOD attacks inherently surpass the capability of vanilla RT",
+    "motivation": "to improve model generalization against OOD attacks",
+    "novelty": "We propose training model to perform safety reasoning for each query",
+    "conclusion": "We propose training model to perform safety reasoning for each query.",
+    "key_insight": "A training model to perform safety reasoning for each query",
+    "contributions": "Improves model generalization against OOD attacks",
+    "key_findings": "We propose training model to perform safety reasoning for each query"
+  }
+}

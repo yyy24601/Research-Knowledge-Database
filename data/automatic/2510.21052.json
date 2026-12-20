@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2510.21052",
+  "doi": null,
+  "title": "Amortized Active Generation of Pareto Sets",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "gradient-conflict"
+  ],
+  "paper_id": "8494c00958c23cf773d8739e",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2510.21052v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.21052v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.21052",
+  "source_sha256": "bd0d4ed7d8272534e1ea2cbf5a2158acc9d79607a29c0be85f89912b0aa8b244",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A new framework for online discrete black-box multi-objective optimization.",
+    "research_problem": "Active generation of Pareto sets",
+    "motivation": "A-GPS is a new framework for online discrete black-box multi-objective optimization",
+    "novelty": "Active generation of Pareto sets",
+    "conclusion": "Active generation of Pareto sets",
+    "key_insight": "Active generation of Pareto sets",
+    "contributions": "Active generation of Pareto sets",
+    "methodology": "Active generation of Pareto sets",
+    "key_findings": "Active generation of Pareto sets"
+  }
+}

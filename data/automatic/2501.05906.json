@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2501.05906",
+  "doi": "10.1609/aaai.v39i17.33995",
+  "title": "Q-MAML: Quantum Model-Agnostic Meta-Learning for Variational Quantum Algorithms",
+  "year": 2025,
+  "venue": "AAAI",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "meta-learning"
+  ],
+  "paper_id": "86e4da41d1aff822bfb616a9",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2501.05906v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.05906v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.05906",
+  "source_sha256": "f6063f23807859457de9c6cbf29a0bcbe3a95378738c5d386913abdf23b4418d",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a classical optimizer for parameterized quantum circuits that is highly adaptable and is able to be applied to various Hamiltonian optimization problems."
+  }
+}

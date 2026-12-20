@@ -1,0 +1,40 @@
+{
+  "arxiv_id": "2507.07485",
+  "doi": null,
+  "title": "Resolving Token-Space Gradient Conflicts: Token Space Manipulation for Transformer-Based Multi-Task Learning",
+  "year": 2025,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "RRL",
+    "gradient-conflict",
+    "multi-task-learning",
+    "transfer-learning"
+  ],
+  "paper_id": "89a5ac7ec09a2e93d286d41d",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2507.07485v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2507.07485v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2507.07485",
+  "source_sha256": "8cb7cb801d52e0e55713a7c72a8445e2ac8f68034373a2639d6c83019ac6fbd8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "Dynamic Token Modulation and Expansion",
+    "research_question": "We propose Dynamic Token Modulation and Expansion (DTME-MTL)",
+    "motivation": "to improve multi-task learning",
+    "conclusion": "We propose Dynamic Token Modulation and Expansion (DTME-MTL)",
+    "research_gap": "We propose Dynamic Token Modulation and Expansion (DTME-MTL)",
+    "key_insight": "Dynamic Token Modulation and Expansion",
+    "contributions": "Dynamic Token Modulation and Expansion",
+    "methodology": "Dynamic Token Modulation and Expansion",
+    "key_findings": "We propose Dynamic Token Modulation and Expansion (DTME-MTL)"
+  }
+}

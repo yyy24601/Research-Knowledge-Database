@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2405.07914",
+  "doi": null,
+  "title": "Distribution Learning Meets Graph Structure Sampling",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "88a4e1120502b6bbdb0b493b",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2405.07914v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.07914v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.07914",
+  "source_sha256": "b0f054b1ca64e2866ce2ed7a444141558c2ea9cc675bc94924d44a7ccc67ff90",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "research_problem": "PAC-learning high-dimensional graphical models",
+    "conclusion": "We propose a new sampling and sampling algorithm for Bayes nets",
+    "key_findings": "A new sampling algorithm for Bayes nets"
+  }
+}

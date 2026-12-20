@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2510.18352",
+  "doi": null,
+  "title": "Computable universal online learning",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "online-learning"
+  ],
+  "paper_id": "8c476d7753a0bacea6805072",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2510.18352v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.18352v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.18352",
+  "source_sha256": "92afa1727efae103b06197285dc8dd1dc57b3a637270ecd3a5f48c1e32a75a45",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We address the question of when learning is possible for universal online learning.",
+    "research_question": "When learning is possible",
+    "motivation": "To understand when learning is possible"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2510.17845",
+  "doi": null,
+  "title": "MAT-Agent: Adaptive Multi-Agent Training Optimization",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "domain-generalization"
+  ],
+  "paper_id": "8913f6bc1e621203648aedd4",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2510.17845v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2510.17845v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2510.17845",
+  "source_sha256": "1657ebf66a1ec7b749babb1acfe54d92af4c18b134dd063a4bfa8f9d815dfb48",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "novelty": "MAT-Agent reimagines training as a collaborative, real-time optimization process"
+  }
+}

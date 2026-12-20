@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2412.09477",
+  "doi": null,
+  "title": "Bayesian Optimization via Continual Variational Last Layer Training",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "bayesian-learning"
+  ],
+  "paper_id": "847e82b5ac6131c6ac5d5669",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2412.09477v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2412.09477v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2412.09477",
+  "source_sha256": "7b9f24ade3cf6206566a60ca746d6f04e78faa0825737488f3fc4530a4a1dcb8",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose an efficient online training algorithm that interleaves conditioning and optimization on many problem types.",
+    "research_problem": "We propose an efficient online training algorithm that interleaves conditioning and optimization on many problem types, including some that BNNs typically struggle with",
+    "research_question": "We propose an efficient online training algorithm that interleaves conditioning and optimization on many problem types, including some that BNNs typically struggle with",
+    "motivation": "We propose an efficient online training algorithm that interleaves conditioning and optimization",
+    "novelty": "We propose an efficient online training algorithm that interleaves conditioning and optimization on many problem types, including some that BNNs typically struggle with.",
+    "conclusion": "We propose an efficient online training algorithm that interleaves conditioning and optimization on many problem types, including some that BNNs typically struggle with.",
+    "research_gap": "We propose an efficient online training algorithm that interleaves conditioning and optimization on many problem types, including some that BNNs typically struggle with",
+    "key_insight": "We propose an efficient online training algorithm that interleaves conditioning and optimization",
+    "contributions": "We propose an efficient online training algorithm that interleaves conditioning and optimization",
+    "methodology": "We propose an efficient online training algorithm that interleaves conditioning and optimization",
+    "key_findings": "We propose an efficient online training algorithm that interleaves conditioning and optimization"
+  }
+}

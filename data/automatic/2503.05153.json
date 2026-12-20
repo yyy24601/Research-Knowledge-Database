@@ -1,0 +1,33 @@
+{
+  "arxiv_id": "2503.05153",
+  "doi": null,
+  "title": "Generative Trajectory Stitching through Diffusion Composition",
+  "year": 2025,
+  "venue": "NeurIPS",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "transferability-estimation"
+  ],
+  "paper_id": "8d6f4aa043bc1e198c7c102d",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2503.05153v2",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2503.05153v2",
+  "source_provider": "arxiv",
+  "source_identifier": "2503.05153",
+  "source_sha256": "c9a3d586c242b80b9b607cfaeee3b07dbb37d7c20dbf14ee0b0ed1f1804c3194",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel generative approach to generative trajectory stitching for long-horizon planning.",
+    "motivation": "to improve decision-making",
+    "novelty": "CompDiffuser significantly outperforms existing methods",
+    "conclusion": "CompDiffuser significantly outperforms existing methods",
+    "key_findings": "CompDiffuser significantly outperforms existing methods"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2502.01235",
+  "doi": null,
+  "title": "LoRA-One: One-Step Full Gradient Could Suffice for Fine-Tuning Large Language Models, Provably and Efficiently",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "gradient-conflict"
+  ],
+  "paper_id": "8e387bf81158de154c8720de",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2502.01235v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2502.01235v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2502.01235",
+  "source_sha256": "f95acfc82f2a5f20443594e562ca9fcce8e2fc73a3cea0799dceba13e2dfbd40",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "We propose a theory-driven algorithm, LoRA-One, that combines the linear convergence and generalization of LoRA with preconditioners to achieve linear convergence and generalization.",
+    "motivation": "to guide and enhance practical algorithms",
+    "contributions": "Theory can guide and enhance practical algorithms"
+  }
+}

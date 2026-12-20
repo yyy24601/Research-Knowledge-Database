@@ -1,0 +1,31 @@
+{
+  "arxiv_id": "2402.06104",
+  "doi": null,
+  "title": "Gradient Aligned Regression via Pairwise Losses",
+  "year": 2025,
+  "venue": "ICML",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "gradient-conflict"
+  ],
+  "paper_id": "92b3049a3685316d32cec070",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2402.06104v6",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2402.06104v6",
+  "source_provider": "arxiv",
+  "source_identifier": "2402.06104",
+  "source_sha256": "e1a6d494b3080d40c631ad7f75cc96aa9ca096d1326aa3d3cfc2200cab906726",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "GAR (Gradient Aligned Regression) is a competitive alternative method in label space",
+    "novelty": "The proposed method is computationally more expensive than conventional regression loss",
+    "contributions": "GAR (Gradient Aligned Regression)"
+  }
+}

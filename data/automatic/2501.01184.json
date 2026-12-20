@@ -1,0 +1,29 @@
+{
+  "arxiv_id": "2501.01184",
+  "doi": null,
+  "title": "Vulnerability-Aware Spatio-Temporal Learning for Generalizable Deepfake Video Detection",
+  "year": 2025,
+  "venue": "ICCV",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "RRL",
+    "multi-task-learning"
+  ],
+  "paper_id": "91c0714c92a9064032611dde",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2501.01184v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2501.01184v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2501.01184",
+  "source_sha256": "887de4d8689dce7ada2014e487ce0d6ba62ad7fa517942a68686e6700b8e9091",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "motivation": "to tackle the complexity of characterizing spatio-temporal artifacts"
+  }
+}

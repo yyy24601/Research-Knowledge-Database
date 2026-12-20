@@ -1,0 +1,37 @@
+{
+  "arxiv_id": "2405.19650",
+  "doi": null,
+  "title": "Few for Many: Tchebycheff Set Scalarization for Many-Objective Optimization",
+  "year": 2025,
+  "venue": "ICLR",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "gradient-conflict"
+  ],
+  "paper_id": "8a033dce30e965dd4befcb94",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2405.19650v3",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2405.19650v3",
+  "source_provider": "arxiv",
+  "source_identifier": "2405.19650",
+  "source_sha256": "816556ef1eb6d1e467744d8658fa311bb22299c87700446b85eb0c0e5de6d2e1",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel Tchebycheff set scalarization method for multi-objective optimization.",
+    "research_problem": "A novel Tchebycheff set scalarization method for multi-objective optimization",
+    "research_question": "A novel Tchebycheff set scalarization method for multi-objective optimization",
+    "motivation": "to find representative solutions",
+    "novelty": "A novel Tchebycheff set scalarization method",
+    "key_insight": "Tchebycheff set scalarization method",
+    "contributions": "The effectiveness of our proposed method",
+    "methodology": "Tchebycheff set scalarization method",
+    "key_findings": "A novel Tchebycheff set scalarization method for efficient optimization"
+  }
+}

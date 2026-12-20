@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2506.11381",
+  "doi": null,
+  "title": "A Variational Approach for Mitigating Entity Bias in Relation Extraction",
+  "year": 2025,
+  "venue": "ACL",
+  "ccf": "A",
+  "icore": "A*",
+  "topics": [
+    "Mechanism",
+    "information-theory"
+  ],
+  "paper_id": "841e900058b92a3d1b6f6da6",
+  "source_catalog_revision": "ed3da4c139ba69565dcdf60f973a003986c738f4",
+  "source_url": "https://arxiv.org/abs/2506.11381v1",
+  "locator": "Abstract",
+  "scope": "abstract",
+  "source_version": "https://arxiv.org/abs/2506.11381v1",
+  "source_provider": "arxiv",
+  "source_identifier": "2506.11381",
+  "source_sha256": "d4b2a80ee9991a8d86d2d14c21009a75e88b7b141d6da5fd92da2e325548599a",
+  "extractor": "google/flan-t5-base",
+  "model_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "status": "machine_candidate_unreviewed",
+  "claim_type": "candidate_author_reported",
+  "fields": {
+    "abstract_summary": "A novel approach to mitigate entity bias in relation extraction",
+    "research_problem": "A novel approach to mitigate entity bias in Relation Extraction",
+    "research_question": "A novel approach to mitigate entity bias in Relation Extraction",
+    "motivation": "A novel approach to mitigate entity bias",
+    "novelty": "A novel approach to mitigate entity bias in Relation Extraction",
+    "conclusion": "A novel approach to mitigate entity bias in Relation Extraction",
+    "research_gap": "A novel approach to mitigate entity bias in Relation Extraction",
+    "key_insight": "A novel approach to mitigate entity bias in Relation Extraction",
+    "contributions": "A novel approach to mitigate entity bias in Relation Extraction",
+    "methodology": "A novel approach to mitigate entity bias in Relation Extraction",
+    "key_findings": "A novel approach to mitigate entity bias in Relation Extraction"
+  }
+}
